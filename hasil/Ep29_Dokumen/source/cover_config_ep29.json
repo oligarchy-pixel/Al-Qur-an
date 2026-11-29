@@ -1,0 +1,39 @@
+{
+  "episode": 29,
+  "series": "Mengenal Al-Qur'an",
+  "version": 2,
+  "topic": "Kisah talam dari langit — Surah Al-Ma'idah 112–115",
+  "headline_lines": ["KISAH TALAM", "DARI LANGIT"],
+  "hook": "Mengapa talam dari langit menjadi ujian?",
+  "youtube_cover_previous": {
+    "canvas": "1920x1080",
+    "output": "Ep29_Cover_YouTube_HD.png"
+  },
+  "youtube_cover_revision": {
+    "canvas": "1920x1080",
+    "output": "Ep29_Cover_YouTube_HD_v2.png"
+  },
+  "youtube_thumbnail_previous": {
+    "canvas": "1280x720",
+    "output": "Ep29_Thumbnail_YouTube_1280x720.jpg"
+  },
+  "youtube_thumbnail_revision": {
+    "canvas": "1280x720",
+    "output": "Ep29_Thumbnail_YouTube_1280x720_v2.jpg"
+  },
+  "reel": {
+    "canvas": "1080x1920",
+    "output": "Ep29_Cover_Reel.png"
+  },
+  "series_latin_post": {
+    "canvas": "2160x2700",
+    "output": "Ep29_Post_Seri_IG_2160x2700.png"
+  },
+  "cards": [
+    "Surah Al-Ma'idah — surah ke-5, Madaniyah, 120 ayat",
+    "Kisah talam — QS 5:112–115",
+    "Riwayat Tirmidzi 3061 dan atsar tafsir",
+    "Adab memanggil Rasulullah — QS An-Nur 24:63"
+  ],
+  "source_note": "Tidak menyajikan sanad marfu' at-Tirmidzi 3061 sebagai sahih; riwayat panjang talam ditandai gharīb jiddan menurut Ibn Katsir."
+}
