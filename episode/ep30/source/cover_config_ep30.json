@@ -1,0 +1,31 @@
+{
+  "episode": 30,
+  "series": "Mengenal Al-Qur'an",
+  "version": 1,
+  "topic": "Surah Al-Ma'idah: tauhid, pembahasan pemimpin, keadilan, dan nikmat halal",
+  "headline_lines": ["TAUHID & PEMIMPIN", "KEADILAN & HALAL"],
+  "hook": "Memilih pemimpin, berlaku adil, menyikapi nikmat tanpa berlebih.",
+  "youtube_cover": {
+    "canvas": "1920x1080",
+    "output": "Ep30_Cover_YouTube_HD.png"
+  },
+  "youtube_thumbnail": {
+    "canvas": "1280x720",
+    "output": "Ep30_Thumbnail_YouTube_1280x720.jpg"
+  },
+  "reel": {
+    "canvas": "1080x1920",
+    "output": "Ep30_Cover_Reel.png"
+  },
+  "series_latin_post": {
+    "canvas": "2160x2700",
+    "output": "Ep30_Post_Seri_IG_2160x2700.png"
+  },
+  "cards": [
+    "Tauhid — QS Al-Ma'idah 5:72–73 dan An-Nisa 4:171",
+    "Pembahasan pemimpin — QS Al-Ma'idah 5:51, 55–56",
+    "Keadilan — QS Al-Ma'idah 5:8",
+    "Nikmat halal — QS Al-Ma'idah 5:87–88"
+  ],
+  "source_note": "Ayat dicantumkan sebagai rujukan. Penerapan pada pemilihan modern diberi batas sebagai penjelasan penceramah, bukan lafaz eksplisit ayat."
+}
