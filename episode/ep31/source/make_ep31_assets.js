@@ -16,8 +16,6 @@ const ep31 = {
   t1: 'BAGIAN HASIL',
   t2: 'TANAMAN & TERNAK',
   fs: 0.58,
-  reelTitleScale: 0.9,
-  reelTitleTop: 390,
   hook: 'Satu ayat tentang hasil ladang dan ternak,<br>serta bagian yang mereka tetapkan.',
   stamp: '4 POKOK BAHASAN',
   tag1: ['07', '/scripture'],
@@ -75,7 +73,7 @@ fs.writeFileSync(seriesHtmlPath, seriesHtml);
     const renders = [
       { name: 'Ep31_Cover_YouTube_HD.png', w: 1920, h: 1080, dpr: 1, url: `${pathToFileURL(coverHtmlPath).href}?ep=31&v=yt` },
       { name: 'Ep31_Cover_Reel.png', w: 1080, h: 1920, dpr: 1, url: `${pathToFileURL(coverHtmlPath).href}?ep=31&v=reel` },
-      { name: 'Ep31_Post_Seri_IG_2160x2700.png', w: 1080, h: 1350, dpr: 2, url: `${pathToFileURL(seriesHtmlPath).href}?ep=31&l1=BAGIAN%20HASIL%20TANAMAN&l2=%26%20TERNAK&fs=150&at=790&t=SURAH%20AL-AN%E2%80%98%C4%80M%20%C2%B7%20QS%206%3A136&ar=%D8%B3%D9%8F%D9%88%D8%B1%D9%8E%D8%A9%D9%8F%20%D8%A7%D9%84%D9%92%D8%A3%D9%8E%D9%86%D9%92%D8%B9%D9%8E%D8%A7%D9%85%D9%90%20%C2%B7%20%D9%A1%D9%A3%D9%A6` }
+      { name: 'Ep31_Post_Seri_IG_2160x2700.png', w: 1080, h: 1350, dpr: 2, url: `${pathToFileURL(seriesHtmlPath).href}?ep=31&l1=BAGIAN%20HASIL%20TANAMAN&l2=%26%20TERNAK&fs=125&at=790&t=SURAH%20AL-AN%E2%80%98%C4%80M%20%C2%B7%20QS%206%3A136&ar=%D8%B3%D9%8F%D9%88%D8%B1%D9%8E%D8%A9%D9%8F%20%D8%A7%D9%84%D9%92%D8%A3%D9%8E%D9%86%D9%92%D8%B9%D9%8E%D8%A7%D9%85%D9%90%20%C2%B7%20%D9%A1%D9%A3%D9%A6` }
     ];
     for (const item of renders) {
       const page = await browser.newPage({ viewport: { width: item.w, height: item.h }, deviceScaleFactor: item.dpr });
