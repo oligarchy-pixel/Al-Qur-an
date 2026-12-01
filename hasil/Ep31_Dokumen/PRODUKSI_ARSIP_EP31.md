@@ -29,6 +29,11 @@ Selisih sekitar 15 ms antara aliran video dan audio berasal dari pembulatan fram
 
 Rincian pemeriksaan dan daftar rujukan berada di `CEK_SUMBER_EP31.md`. QS 6:136 berbicara tentang pembagian hasil tanaman dan ternak; contoh dua unta adalah penjelasan penceramah, bukan bunyi ayat. Angka 165 adalah hitungan Kūfan; hitungan ayat lain dan riwayat Makki/Madani juga ditemukan. Redaksi yang dinisbatkan kepada Anas dinilai palsu oleh Ibn al-Qaysarānī dan al-Albānī; redaksi sejenis dinukil sebagai ucapan al-Sha‘bī. Nasihat terkait wali dan pernikahan ditemukan dalam *Iḥyā’ ‘Ulūm al-Dīn* karya al-Ghazālī. Tidak ada koreksi ucapan atau vonis derajat hadis di layar; satu tab sumber menggunakan label “◆ pustaka kitab”, tanpa menampilkan nama perpustakaan.
 
+## Pengarsipan GitHub
+
+- **Video final:** berkas `Ep31.mp4` berada di branch `arsip-video`, commit `e60f2483b48ea5649f12878eb21c65fa346704c2` — [buka video arsip](https://github.com/oligarchy-pixel/Al-Qur-an/blob/arsip-video/Ep31.mp4).
+- **Paket source dan dokumentasi:** berada di branch `claude/greeting-c94nj2`, termasuk [folder episode/ep31](https://github.com/oligarchy-pixel/Al-Qur-an/tree/claude/greeting-c94nj2/episode/ep31) dan [folder hasil/Ep31_Dokumen](https://github.com/oligarchy-pixel/Al-Qur-an/tree/claude/greeting-c94nj2/hasil/Ep31_Dokumen).
+
 ## Paket
 
 Folder dokumen memuat MP4 final, cover YouTube, thumbnail 1280×720, cover Reel, post seri Instagram, caption SEO, dan file HTML sumber aset. Arsip episode memuat source render, MP3, transkrip, dossier sumber, storyboard, contact sheets, log overlap, dan frame QC. Tidak ada unggahan ke media sosial.
