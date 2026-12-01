@@ -19,7 +19,7 @@ body{background:#000;color:#fff;font-family:Inter,sans-serif;overflow:hidden}
 <script>
 const EP = new URLSearchParams(location.search).get('ep') || '3';
 const C = {
- '31': {"no":"31","topik":"سُورَةُ الْأَنْعَامِ · ١٣٦","ar":"الْأَنْعَامُ","t1":"BAGIAN HASIL","t2":"TANAMAN & TERNAK","fs":0.58,"hook":"Satu ayat tentang hasil ladang dan ternak,<br>serta bagian yang mereka tetapkan.","stamp":"4 POKOK BAHASAN","tag1":["07","/scripture"],"cards":[["AYAT","QS 6:136 · tanaman & ternak","الْحَرْثِ وَالْأَنْعَامِ","#e9f23a"],["CONTOH","Bagian · hasil · sedekah","نَصِيبًا","#ffffff"],["EKONOMI","Pilihan saat keadaan berubah","الِاقْتِصَادُ","#e9f23a"],["PENDIDIKAN","Sekolah umum · agama","التَّعْلِيمُ","#ffffff"]],"tag2":["08","/citation"],"bpTitle":"POKOK EPISODE","bpCenter":"الْأَنْعَامُ","bpItems":[["Ayat utama","٦:١٣٦"],["Pembagian hasil","الْحَرْثُ وَالْأَنْعَامُ"],["Ekonomi & pendidikan","مِثَالٌ وَتَذْكِيرٌ"],["Doa & penutup","بِإِذْنِ اللَّهِ"]]},
+ '31': {"no":"31","topik":"سُورَةُ الْأَنْعَامِ · ١٣٦","ar":"الْأَنْعَامُ","t1":"BAGIAN HASIL","t2":"TANAMAN & TERNAK","fs":0.58,"reelTitleScale":0.9,"reelTitleTop":390,"hook":"Satu ayat tentang hasil ladang dan ternak,<br>serta bagian yang mereka tetapkan.","stamp":"4 POKOK BAHASAN","tag1":["07","/scripture"],"cards":[["AYAT","QS 6:136 · tanaman & ternak","الْحَرْثِ وَالْأَنْعَامِ","#e9f23a"],["CONTOH","Bagian · hasil · sedekah","نَصِيبًا","#ffffff"],["EKONOMI","Pilihan saat keadaan berubah","الِاقْتِصَادُ","#e9f23a"],["PENDIDIKAN","Sekolah umum · agama","التَّعْلِيمُ","#ffffff"]],"tag2":["08","/citation"],"bpTitle":"POKOK EPISODE","bpCenter":"الْأَنْعَامُ","bpItems":[["Ayat utama","٦:١٣٦"],["Pembagian hasil","الْحَرْثُ وَالْأَنْعَامُ"],["Ekonomi & pendidikan","مِثَالٌ وَتَذْكِيرٌ"],["Doa & penutup","بِإِذْنِ اللَّهِ"]]},
  '25': { no: '25', topik: 'حَدِيثٌ قُدْسِيٌّ', ar: 'لَا يَسْكُنُ فِيكِ', t1: '8 GOLONGAN', t2: 'TAK MASUK', fs: .86, hook: 'surga berkata: <span style="color:#e9f23a">bahagia</span> penghuniku<br>tapi <span style="color:#ff6a5c">8 golongan</span> tidak', stamp: '8 GOLONGAN',
    tag1: ['05', '/exploded-view'], cards: [['PECANDU KHAMR', 'mudmin · terus-menerus tanpa taubat', 'مُدْمِنُ خَمْرٍ', '#e9f23a'], ['DAYYUTS', 'membiarkan keluarga tanpa cemburu', 'دَيُّوثٌ', '#7fd6ff'], ['PEMUTUS SILATURAHMI', 'memutus hubungan keluarga', 'قَاطِعُ رَحِمٍ', '#ffffff'], ['INGKAR SUMPAH', 'bersumpah atas nama Allah, tak ditepati', 'عَهْدُ اللهِ', '#ffffff']],
    tag2: ['23', '/balance'], bpTitle: 'TANDA DOSA BESAR', bpCenter: 'اللَّعْنُ', bpItems: [['sogok-menyogok', 'الرِّشْوَةُ'], ['menyerupai lawan jenis', 'التَّشَبُّهُ'], ['meratap musibah', 'حَلَقَ وَخَرَقَ'], ['menipu sesama', 'الْغِشُّ']] },
@@ -126,7 +126,7 @@ if (v === 'yt') {
 } else {
   h += hud(56, 24) + `
   <div class="ab ar" style="left:60px;top:140px;font-size:110px;line-height:1.5;text-align:left">${C.ar}</div>
-  <div class="ab" style="left:60px;top:350px;font:900 ${136 * (C.fs || 1)}px Inter;line-height:.98;letter-spacing:-.03em">${C.t1}<br><span class="mk">${C.t2}</span><span class="cur"></span></div>
+  <div class="ab" style="left:60px;top:${C.reelTitleTop || 350}px;font:900 ${136 * (C.fs || 1) * (C.reelTitleScale || 1)}px Inter;line-height:.98;letter-spacing:-.03em">${C.t1}<br><span class="mk">${C.t2}</span><span class="cur"></span></div>
   <div class="ab" style="left:60px;top:650px;width:960px;font:800 50px Inter;line-height:1.2">${C.hook}</div>
   <div class="ab" style="left:60px;top:820px">${route(960)}</div>
   <div class="ab" style="left:60px;top:1140px">${layers(960)}</div>

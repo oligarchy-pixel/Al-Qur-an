@@ -125,7 +125,7 @@ if (v === 'yt') {
 } else {
   h += hud(56, 24) + `
   <div class="ab ar" style="left:60px;top:140px;font-size:110px;line-height:1.5;text-align:left">${C.ar}</div>
-  <div class="ab" style="left:60px;top:350px;font:900 ${136 * (C.fs || 1)}px Inter;line-height:.98;letter-spacing:-.03em">${C.t1}<br><span class="mk">${C.t2}</span><span class="cur"></span></div>
+  <div class="ab" style="left:60px;top:${C.reelTitleTop || 350}px;font:900 ${136 * (C.fs || 1) * (C.reelTitleScale || 1)}px Inter;line-height:.98;letter-spacing:-.03em">${C.t1}<br><span class="mk">${C.t2}</span><span class="cur"></span></div>
   <div class="ab" style="left:60px;top:650px;width:960px;font:800 50px Inter;line-height:1.2">${C.hook}</div>
   <div class="ab" style="left:60px;top:820px">${route(960)}</div>
   <div class="ab" style="left:60px;top:1140px">${layers(960)}</div>

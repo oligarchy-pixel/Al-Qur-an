@@ -16,6 +16,8 @@ const ep31 = {
   t1: 'BAGIAN HASIL',
   t2: 'TANAMAN & TERNAK',
   fs: 0.58,
+  reelTitleScale: 0.9,
+  reelTitleTop: 390,
   hook: 'Satu ayat tentang hasil ladang dan ternak,<br>serta bagian yang mereka tetapkan.',
   stamp: '4 POKOK BAHASAN',
   tag1: ['07', '/scripture'],
