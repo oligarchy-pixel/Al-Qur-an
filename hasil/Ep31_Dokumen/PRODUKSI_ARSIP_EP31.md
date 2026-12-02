@@ -36,7 +36,7 @@ Rincian pemeriksaan dan daftar rujukan berada di `CEK_SUMBER_EP31.md`. QS 6:136 
 
 ## Cover Instagram 4:5
 
-Judul pada cover 4:5 disusun menjadi tiga baris: “BAGIAN HASIL” / “TANAMAN” / “TERNAK”. Ukuran huruf dan jarak dengan teks bawah disesuaikan agar seluruh judul jelas. Cover Reel vertikal, cover YouTube, dan thumbnail tetap seperti semula.
+Judul pada cover 4:5 dibuat besar dalam dua baris: “BAGIAN HASIL” / “TANAMAN & TERNAK”. Teks bawah tetap tidak bertumpuk. Cover Reel vertikal, cover YouTube, dan thumbnail tetap seperti semula.
 
 ## Paket
 
