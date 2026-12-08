@@ -1,0 +1,7 @@
+Final AAC loudness analysis (decoded stream):
+Integrated loudness: -14.76 LUFS
+True peak: -1.35 dBTP
+Target used in mix: -15 LUFS / -1.5 dBTP
+Decoded PCM samples per channel: source MP3 23,283,712; final AAC 23,283,712
+Decoded PCM duration per channel at 44.1 kHz: 527.975328798 s
+Final mix: original narration + SFX x1.6; no music/hum.
