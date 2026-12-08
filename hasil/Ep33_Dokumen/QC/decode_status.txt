@@ -1,0 +1,2 @@
+full_decode_exit=0
+decode_errors=0

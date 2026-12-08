@@ -1,9 +1,9 @@
 # Arsip Ep33 — Mengenal Al-Qur’an
 
-Episode ini memakai MP3 dan transkrip pengguna yang disimpan di `source/`. Mesin render, berkas kode Ep33, font, foto penyampai, dan manifes SFX disertakan agar produksi dapat ditelusuri. Storyboard lengkap, 37 beat, frame per beat, tiga contact sheet, serta still outro ada di `storyboard.md` dan `previews/`.
+Episode ini memakai MP3 dan transkrip terbaru pengguna yang tersimpan di `source/`. Paket memuat mesin render, kode Ep33, font, foto penyampai, manifes SFX, storyboard 52 beat/24 kode visual, 52 frame, dan tiga contact sheet.
 
-Pemeriksaan ayat, tafsir, nukilan *Iḥyā’ ‘Ulūm al-Dīn*, dan perbedaan jalur marfū‘ dari Anas dengan ucapan al-Sha‘bī dicatat di `CEK_SUMBER_EP33.md`. Lafaz penceramah pada audio/visual tidak dikoreksi.
+Video final [Ep33 HD](FINAL_Ep33_Mengenal_Alquran_Surah_Al_Araf_46_47_HD.mp4) berdurasi 593,800 detik, H.264 1920×1080/30 fps dengan audio AAC stereo 44,1 kHz. MP3 sumber dipakai utuh pada tingkat sampel; pemeriksaan audio, gambar, dan benturan dijelaskan di [QC.md](QC.md).
 
-Hasil render final H.264 1920×1080/30 fps dan AAC stereo 44,1 kHz berdurasi kontainer 528,000 detik; ukuran 67.701.977 byte. Sampel audio PCM hasil decode sama dengan sumber: 23.283.712 sampel per kanal. SHA-256 video: `7328d3926f25051385720a4c4692da03d494adeb99d79de9fa933d63a89a8130`. Rincian pemeriksaan ada di [QC.md](QC.md), termasuk true peak terukur.
+Pemeriksaan QS Al-A‘rāf 46–47, tafsir, hadis kebaikan kecil, dan perbedaan redaksi riwayat ada di [dossier sumber](../../hasil/Ep33_Dokumen/CEK_SUMBER_EP33.md). Pendapat amal seimbang dicatat sebagai salah satu penafsiran. Perbedaan riwayat perempuan yang memberi minum anjing juga dilaporkan terpisah; ucapan penceramah pada video tidak diubah.
 
-MP4 `Ep33.mp4` disimpan pada branch `arsip-video`, commit `b892d5b96855f010ec7d80f60b4e00f85fc5abd1`. Video disimpan pada branch itu saja agar branch dokumentasi tetap ringan. Sampul, caption, dossier, dan salinan laporan QC ada di `hasil/Ep33_Dokumen/`. Tidak ada konten yang diunggah ke media sosial.
+`Ep33.mp4` pada branch [`arsip-video`](https://github.com/oligarchy-pixel/Al-Qur-an/blob/arsip-video/Ep33.mp4) sudah diperbarui; commit `e50b2b4d7c193ca8b4c92112ec463c1e7de3ee41`. Cover dan caption tersimpan di `../../hasil/Ep33_Dokumen/`. Tidak ada unggahan ke media sosial.

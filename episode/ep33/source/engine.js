@@ -1,7 +1,7 @@
 // Mesin video dokumen investigasi (bangun ulang Ep2) — setTime(t) menggambar frame pada detik t.
 const S = document.getElementById('stage'), CAMEL = document.getElementById('cam');
 const ITEMS = [], SFX = [], CUTS = [], PUNCH = [], LIGHT = [], CAMS = [];
-const TOTAL = 528.013061;
+const TOTAL = 593.815510;
 let SC = null;
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const eo = x => 1 - Math.pow(1 - clamp(x), 3);

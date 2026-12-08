@@ -1,0 +1,6 @@
+source_pcm_bytes 104742912
+final_aac_pcm_bytes 104742912
+source_samples_per_channel 26185728
+final_samples_per_channel 26185728
+sample_count_equal True
+duration_seconds_at_44100 593.7806802721088

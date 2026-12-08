@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; cd "$ROOT"
-D=528.013061; FADE_VIDEO=526.613061
+D=593.815510; FADE_VIDEO=592.415510
 MP3="$ROOT/ep33_Alquran.mp3"; OUT_DIR="$ROOT/out/Ep33_Dokumen"
-FINAL="$OUT_DIR/FINAL_Ep33_Mengenal_Alquran_Surah_Al_Anam_136_HD.mp4"
+FINAL="$OUT_DIR/FINAL_Ep33_Mengenal_Alquran_Surah_Al_Araf_46_47_HD.mp4"
 mkdir -p out/full "$OUT_DIR"
 [[ -f "$MP3" ]] || { echo "MP3 tidak ditemukan: $MP3" >&2; exit 2; }
 node --check ep33.js
@@ -11,7 +11,7 @@ rm -f out/full/c*.mp4 out/full/c*.log out/full/list.txt out/full/v.mp4 out/sfx_e
 node render.js sfx out/sfx_ep33.json
 BK=0 FK=1 python3 sfx_split.py "$D" out/fxonly_ep33.wav out/sfx_ep33.json
 mapfile -t RANGES < <(python3 - <<'PY'
-D=528.013061; start=0.0
+D=593.815510; start=0.0
 while start < D-1e-9:
  end=min(start+30.0,D); print(f'{start:.3f} {end:.3f}'); start=end
 PY

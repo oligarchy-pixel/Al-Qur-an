@@ -1,0 +1,45 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/home/claude/proj33/out/Ep33_Dokumen/FINAL_Ep33_Mengenal_Alquran_Surah_Al_Araf_46_47_HD.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf60.16.100
+  Duration: 00:09:53.80, start: 0.000000, bitrate: 1011 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 808 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 194 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Audio: pcm_s16le, 192000 Hz, stereo, s16, 6144 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 pcm_s16le
+size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    size=N/A time=00:00:09.00 bitrate=N/A speed=16.7x    size=N/A time=00:00:18.60 bitrate=N/A speed=17.9x    size=N/A time=00:00:27.70 bitrate=N/A speed=17.9x    size=N/A time=00:00:37.60 bitrate=N/A speed=18.4x    size=N/A time=00:00:47.20 bitrate=N/A speed=18.5x    size=N/A time=00:00:56.60 bitrate=N/A speed=18.5x    size=N/A time=00:01:05.90 bitrate=N/A speed=18.5x    size=N/A time=00:01:15.80 bitrate=N/A speed=18.7x    size=N/A time=00:01:25.40 bitrate=N/A speed=18.7x    size=N/A time=00:01:35.40 bitrate=N/A speed=18.8x    size=N/A time=00:01:44.60 bitrate=N/A speed=18.8x    size=N/A time=00:01:54.40 bitrate=N/A speed=18.9x    size=N/A time=00:02:03.80 bitrate=N/A speed=18.9x    size=N/A time=00:02:13.60 bitrate=N/A speed=18.9x    size=N/A time=00:02:23.10 bitrate=N/A speed=18.9x    size=N/A time=00:02:32.40 bitrate=N/A speed=18.9x    size=N/A time=00:02:41.50 bitrate=N/A speed=18.8x    size=N/A time=00:02:50.80 bitrate=N/A speed=18.8x    size=N/A time=00:02:59.90 bitrate=N/A speed=18.8x    size=N/A time=00:03:09.00 bitrate=N/A speed=18.8x    size=N/A time=00:03:18.20 bitrate=N/A speed=18.7x    size=N/A time=00:03:27.70 bitrate=N/A speed=18.7x    size=N/A time=00:03:37.30 bitrate=N/A speed=18.8x    size=N/A time=00:03:46.90 bitrate=N/A speed=18.8x    size=N/A time=00:03:56.30 bitrate=N/A speed=18.8x    size=N/A time=00:04:05.90 bitrate=N/A speed=18.8x    size=N/A time=00:04:15.40 bitrate=N/A speed=18.8x    size=N/A time=00:04:24.20 bitrate=N/A speed=18.7x    size=N/A time=00:04:33.30 bitrate=N/A speed=18.7x    size=N/A time=00:04:41.90 bitrate=N/A speed=18.7x    size=N/A time=00:04:50.60 bitrate=N/A speed=18.6x    size=N/A time=00:05:00.40 bitrate=N/A speed=18.6x    size=N/A time=00:05:10.40 bitrate=N/A speed=18.7x    size=N/A time=00:05:20.40 bitrate=N/A speed=18.7x    size=N/A time=00:05:30.10 bitrate=N/A speed=18.7x    size=N/A time=00:05:39.90 bitrate=N/A speed=18.8x    size=N/A time=00:05:49.90 bitrate=N/A speed=18.8x    size=N/A time=00:05:58.90 bitrate=N/A speed=18.8x    size=N/A time=00:06:08.20 bitrate=N/A speed=18.8x    size=N/A time=00:06:17.70 bitrate=N/A speed=18.8x    size=N/A time=00:06:26.80 bitrate=N/A speed=18.7x    size=N/A time=00:06:35.70 bitrate=N/A speed=18.7x    size=N/A time=00:06:44.60 bitrate=N/A speed=18.7x    size=N/A time=00:06:53.60 bitrate=N/A speed=18.7x    size=N/A time=00:07:03.00 bitrate=N/A speed=18.7x    size=N/A time=00:07:12.90 bitrate=N/A speed=18.7x    size=N/A time=00:07:22.30 bitrate=N/A speed=18.7x    size=N/A time=00:07:32.60 bitrate=N/A speed=18.7x    size=N/A time=00:07:42.50 bitrate=N/A speed=18.8x    size=N/A time=00:07:52.60 bitrate=N/A speed=18.8x    size=N/A time=00:08:02.00 bitrate=N/A speed=18.8x    size=N/A time=00:08:11.40 bitrate=N/A speed=18.8x    size=N/A time=00:08:21.50 bitrate=N/A speed=18.8x    size=N/A time=00:08:31.00 bitrate=N/A speed=18.8x    size=N/A time=00:08:40.40 bitrate=N/A speed=18.8x    size=N/A time=00:08:49.70 bitrate=N/A speed=18.8x    size=N/A time=00:08:58.90 bitrate=N/A speed=18.8x    size=N/A time=00:09:09.10 bitrate=N/A speed=18.8x    size=N/A time=00:09:19.20 bitrate=N/A speed=18.8x    size=N/A time=00:09:29.50 bitrate=N/A speed=18.9x    size=N/A time=00:09:39.70 bitrate=N/A speed=18.9x    size=N/A time=00:09:50.00 bitrate=N/A speed=18.9x    [out#0/null @ 0x55929b4a4680] video:0kB audio:445336kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+size=N/A time=00:09:50.90 bitrate=N/A speed=18.9x
+[Parsed_loudnorm_0 @ 0x55929b631880]
+{
+	"input_i" : "-14.71",
+	"input_tp" : "-1.40",
+	"input_lra" : "2.00",
+	"input_thresh" : "-24.73",
+	"output_i" : "-14.93",
+	"output_tp" : "-1.61",
+	"output_lra" : "2.00",
+	"output_thresh" : "-24.94",
+	"normalization_type" : "dynamic",
+	"target_offset" : "-0.07"
+}

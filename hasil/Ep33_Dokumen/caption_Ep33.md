@@ -1,26 +1,20 @@
 # Caption Ep33
 
-## Judul YouTube
+**Judul YouTube:** Tafsir Surah Al-A‘rāf Ayat 46–47 | Penghuni Al-A‘rāf dan Amal Kecil
 
-**Tafsir Surah Al-An‘ām Ayat 136 | Bagian Hasil, Prioritas Sedekah, Pendidikan Agama Anak**
+**Caption:**
 
-## Caption
+Tafsir Surah Al-A‘rāf 46–47: siapakah aṣḥāb al-A‘rāf? 📖
 
-Tafsir Surah Al-An‘ām ayat 136: saat keadaan sempit, apa yang pertama kita kurangi?
+Di antara surga dan neraka, ada pelajaran tentang amal, ucapan, dan hati yang perlu kita jaga.
 
-QS 6:136 menegur pembagian hasil tanaman dan ternak yang berat sebelah. Dalam kajian ini, ayat menjadi cermin untuk menimbang prioritas sedekah, pendidikan agama anak, dan memilih pasangan dengan melihat agama serta akhlak.
+✅ QS 7:46–47 — tanda-tanda penghuni al-A‘rāf dan doa agar dijauhkan dari kezaliman.
+✅ Ṣaḥīḥ Muslim 2626 — jangan meremehkan kebaikan, walau sekadar menyambut saudara dengan wajah ceria.
+✅ Ṣaḥīḥ Muslim 1914c — menyingkirkan gangguan dari jalan.
+✅ Ṣaḥīḥ al-Bukhārī 3321; Ṣaḥīḥ Muslim 2245a — kasih sayang kepada makhluk yang kehausan.
 
-✅ Simak makna ayat dan contoh-contoh yang dibahas dalam kajian.
-✅ Simpan sebagai pengingat; bagikan dengan keluarga yang mungkin memerlukannya.
+Semoga Allah menimbang amal kita dengan rahmat-Nya dan membimbing lisan serta langkah kita. Tulis “Aamiin” di komentar, lalu simpan dan bagikan sebagai pengingat.
 
-💬 Menurutmu, bagaimana menjaga pos kebaikan tetap ada saat pengeluaran harus ditata ulang?
+#fyp #islam #kajianislam #dakwahislam #mengenalalquran
 
-#fyp #islam #kajianislam #sedekah #mengenalalquran
-
-## Tag YouTube
-
-Tafsir Surah Al-An‘ām ayat 136, Al-An‘ām 6:136, makna QS Al-An‘ām, prioritas sedekah, sedekah saat sulit, pendidikan agama anak, memilih pasangan dalam Islam, kajian Islam.
-
-## Catatan atribusi
-
-Nukilan pernikahan yang disebut penceramah ditampilkan sebagai nukilan dalam *Iḥyā’ ‘Ulūm al-Dīn*. Dossier sumber menjelaskan secara terpisah bahwa jalur marfū‘ dari Anas dipermasalahkan dan bahwa redaksi sejenis dinukil sebagai ucapan al-Sha‘bī. Caption tidak mengklaimnya sebagai hadis Nabi yang terverifikasi.
+**Kata kunci YouTube:** tafsir Surah Al-A‘rāf, Al-A‘rāf ayat 46, Al-A‘rāf ayat 47, aṣḥāb al-A‘rāf, timbangan amal, amal kecil, hadis senyum, muhasabah diri
