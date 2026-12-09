@@ -6,7 +6,7 @@ D=599.902041
 FADE_VIDEO=598.502041
 MP3="$ROOT/ep34final_Alquran.mp3"
 OUT_DIR="$ROOT/out/Ep34_Dokumen"
-FINAL="$OUT_DIR/FINAL_Ep34_Timbangan_Amal_HD.mp4"
+FINAL="$OUT_DIR/FINAL_Ep34_Timbangan_Amal_HD_v2.mp4"
 mkdir -p out/full "$OUT_DIR"
 [[ -f "$MP3" ]] || { echo "MP3 tidak ditemukan: $MP3" >&2; exit 2; }
 node --check ep34.js

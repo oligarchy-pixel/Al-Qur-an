@@ -148,5 +148,24 @@ const B=RAW.map((b,i)=>({...b,z:RAW[i+1]?.t??TOTAL34}));
 if(B.length!==82)throw new Error(`Jumlah beat Ep34 seharusnya 82; ditemukan ${B.length}`);
 if(Math.abs(B[0].t)>1e-8||Math.abs(B[B.length-1].z-TOTAL34)>.002)throw new Error('Storyboard tidak menutup durasi audio.');
 for(let i=1;i<B.length;i++)if(Math.abs(B[i].t-B[i-1].z)>.002)throw new Error(`Celah/overlap beat ${i}: ${B[i-1].z} != ${B[i].t}`);
+function addCardSfx(b,t0){if(!b.items?.length)return;const step=Math.min(2,Math.max(.72,(b.z-t0)/(b.items.length+1)));b.items.forEach((_,i)=>sfx(t0+.12+i*step,'click',.3));}
+function scheduleBeatSfx(b){
+ if(b.mode==='source'){
+  const q='الأعراف 8–9 · الميزان · حسن الخلق',typeAt=b.t+1.25;
+  sfx(b.t+.2,'click',.7);for(let i=0;i<q.length;i+=2)sfx(typeAt+i*.05,'tick',.55);
+  sfx(b.t+2.5,'draw',.6);sfx(b.t+3.7,'beep',.35);sfx(b.t+4.9,'click',.9);sfx(b.t+5.5,'paper',.6);return;
+ }
+ if(b.mode==='verse'){
+  const d=b.arDur||3.4;sfx(b.t+.12,'paper',.55);sfx(b.t+.35,'click',.3);sfx(b.t+.46,'mark',.45);
+  for(let i=1;i<=3;i++)sfx(b.t+.46+d*i/4,'tick',.3);return;
+ }
+ if(b.mode==='intro'){sfx(b.t+.15,'paper',.6);sfx(b.t+.35,'mark',.35);addCardSfx(b,b.t+.8);return;}
+ if(b.mode==='outro'){const sub=b.t+Math.max(1.1,(b.z-b.t)*.52);sfx(b.t+.12,'paper',.55);sfx(b.t+.25,'mark',.35);sfx(sub+1.2,'click',.6);return;}
+ if(b.mode==='outroText'){if(b.copy)sfx(b.t+.24,'mark',.3);if(b.sub)sfx(b.t+.55,'tick',.2);return;}
+ if(b.mode==='outroSalam'){sfx(b.t+.2,'paper',.45);return;}
+ if(b.shape)sfx(b.t+.1,'draw',.55);if(b.copy)sfx(b.t+.24,'mark',.3);addCardSfx(b,b.t+.42);
+}
+// Event map disinkronkan ke masuknya diagram, kartu, ayat, pencarian, dan penutup.
+B.forEach(scheduleBeatSfx);
 function renderBeat(b,i){scene(b.t,b.z,{cut:'none'});if(b.mode==='intro'){introBeat(b);return;}if(b.mode==='outro'){outroBeat(b);return;}if(b.mode==='outroText'){outroTextBeat(b);return;}if(b.mode==='outroSalam'){outroSalamBeat(b);return;}if(b.mode==='verse'){verseBeat(b);return;}if(b.mode==='source'){sourceBeat(b);return;}contentBeat(b);}
 B.forEach(renderBeat);

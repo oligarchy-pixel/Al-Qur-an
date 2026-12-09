@@ -27,3 +27,8 @@ Frame QC: [pembuka](final_frames/final_opening.jpg), [QS 7:8–9](final_frames/f
 SHA-256 MP4: `e63e28a0dda40da41faa8fc6e3e7f90ab5b07df88e3722d18b40911b4d98278d`.
 
 Salinan identik disimpan di `episode/ep34/` dan `hasil/Ep34_Dokumen/`. MP4 arsip terpisah akan disimpan sebagai `Ep34.mp4` pada branch `arsip-video`.
+
+
+## Addendum — koreksi SFX setelah umpan balik pengguna
+
+Pemeriksaan ulang menemukan peta SFX v1 kosong dan track FX memiliki peak serta RMS 0. Karena itu, pernyataan di atas bahwa v1 berisi “suara dan SFX” tidak akurat. Berkas MP4 v1 tetap dipertahankan tanpa perubahan; versi yang sudah diperbaiki tersedia pada [video v2](../FINAL_Ep34_Timbangan_Amal_HD_v2.mp4) dan [laporan QC v2](laporan_qc_final_ep34_v2.md).
