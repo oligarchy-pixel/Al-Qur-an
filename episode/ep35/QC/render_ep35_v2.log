@@ -1,0 +1,13 @@
+Audio source length OK: 597.211429s
+ok 707
+SFX checks OK: 707 cues, peak=0.516296, RMS=0.017525
+Render Ep35 v2: 20 segmen, durasi 597.211429 detik.
+Batch 1 selesai (4/20 segmen).
+Batch 2 selesai (8/20 segmen).
+Batch 3 selesai (12/20 segmen).
+Batch 4 selesai (16/20 segmen).
+Batch 5 selesai (20/20 segmen).
+SELESAI: /home/ubuntu/oligarki/hasil/Ep35_Dokumen/FINAL_Ep35_Kisah_Perang_Badar_HD_v2.mp4
+-rw-r--r-- 1 ubuntu ubuntu 101M Dec 10 14:15 /home/ubuntu/oligarki/episode/ep35/source/out/fxonly_ep35_v2.wav
+-rw-r--r-- 1 ubuntu ubuntu  25K Dec 10 14:15 /home/ubuntu/oligarki/episode/ep35/source/out/sfx_ep35_v2.json
+-rw-r--r-- 1 ubuntu ubuntu  47M Dec 10 14:26 /home/ubuntu/oligarki/hasil/Ep35_Dokumen/FINAL_Ep35_Kisah_Perang_Badar_HD_v2.mp4

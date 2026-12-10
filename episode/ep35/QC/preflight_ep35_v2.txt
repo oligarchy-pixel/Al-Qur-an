@@ -1,0 +1,31 @@
+EP35 V2 — PREFLIGHT STORYBOARD / SFX
+Tanggal: 2026-12-10
+
+Storyboard
+- 101 beat, durasi audio sumber 597.211429 detik.
+- Tiga kode visual per beat; 29 label kode unik.
+- Motif pendamping diperbarui agar tidak mengulang motif utama; dua motif diberi cue SFX draw eksplisit.
+- Ekspor storyboard berhasil; 101 frame tahan-baca dan tiga contact sheet 3×4. Browser errors: 0.
+- Contact sheet terbaru dan empat frame 1920×1080 diperiksa. Frame ayat, duel abstrak, tab sumber, dan penutup ditinjau.
+
+Overlap
+- Empat rentang penuh dipindai paralel dengan langkah 0,5 detik.
+- Hasil: 0 tabrakan dan 0 galat. Rincian rentang tersimpan pada overlap_ep35_v2_01.txt sampai _04.txt.
+
+Audio effects
+- Peta SFX v2: 707 cue, termasuk 292 cue draw; rentang cue 0,300–593,250 detik.
+- FX-only WAV: 597.211429 detik, stereo 44,1 kHz, peak 0,516296 dan RMS 0,017525.
+- Jalur bed/musik tidak dipakai (BK=0); full.sh menerapkan gain SFX 1,6 dan limiter pada mux akhir.
+
+Status
+- Render video final belum dimulai.
+- Arsip GitHub belum diperbarui.
+
+FINAL RENDER QC
+- File: FINAL_Ep35_Kisah_Perang_Badar_HD_v2.mp4; H.264 1920×1080, 30 fps, 17.916 frame; AAC-LC stereo 44,1 kHz.
+- Durasi kontainer 597,200 detik; ukuran 49.073.748 byte. File di bawah batas arsip 100 MB.
+- Decode penuh selesai tanpa error. Lima frame final 1920×1080 ditinjau, termasuk pembuka, ayat, duel, tab sumber, dan penutup.
+- MP3 sumber dan AAC final masing-masing menghasilkan 26.335.232 sampel per kanal saat didekode.
+- Loudness final −14,6 LUFS; LRA 1,7 LU; true peak −1,4 dBFS. Audio memakai ceramah asli dan SFX, tanpa musik atau dengung.
+- SHA-256 video: 216d2c930ca2c8071fc4c8cc8c00ad69a68d742b4f3ffe672ca795760cf2ed5a.
+- QC lengkap tersimpan bersama storyboard, source, MP3/transkrip, cover, dan caption. Proses render final selesai.
