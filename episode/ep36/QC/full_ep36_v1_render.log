@@ -1,0 +1,12 @@
+Audio source length OK: 489.221224s
+ok 911
+SFX checks OK: 911 cues, peak=0.516296, RMS=0.019542, stereo 44.1 kHz
+Render Ep36 v1: 17 segmen, durasi 489.221224 detik.
+Batch 1 selesai (4/17 segmen).
+Batch 2 selesai (8/17 segmen).
+Batch 3 selesai (12/17 segmen).
+Batch 4 selesai (16/17 segmen).
+SELESAI: /home/ubuntu/oligarki/hasil/Ep36_Dokumen/FINAL_Ep36_Surah_At-Taubah_HD_v1.mp4
+-rw-r--r-- 1 ubuntu ubuntu 83M Dec 12 07:47 /home/ubuntu/oligarki/episode/ep36/source/out/fxonly_ep36_v1.wav
+-rw-r--r-- 1 ubuntu ubuntu 32K Dec 12 07:46 /home/ubuntu/oligarki/episode/ep36/source/out/sfx_ep36_v1.json
+-rw-r--r-- 1 ubuntu ubuntu 49M Dec 12 07:59 /home/ubuntu/oligarki/hasil/Ep36_Dokumen/FINAL_Ep36_Surah_At-Taubah_HD_v1.mp4

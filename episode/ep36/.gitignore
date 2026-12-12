@@ -1,0 +1,8 @@
+# Cache/dependencies and template audio copied from the technical base
+/source/node_modules/
+/source/ep35final_Alquran.mp3
+
+# Temporary render intermediates; archive the final MP4 on branch arsip-video
+/source/out/full_ep36_v1/
+/source/out/a_ep36_v1.m4a
+/source/out/fxonly_ep36_v1.wav

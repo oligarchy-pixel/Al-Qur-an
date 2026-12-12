@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Amiri;src:url('fonts/Amiri-Regular.ttf')}@font-face{font-family:Amiri;font-weight:700;src:url('fonts/Amiri-Bold.ttf')}
+@font-face{font-family:Bebas;src:url('fonts/BebasNeue-Regular.ttf')}
+*{box-sizing:border-box}html,body{margin:0;background:#000;color:#fff;font-family:Inter,Arial,sans-serif}body{width:2160px;padding:0;display:flex;flex-direction:column;gap:40px;align-items:flex-start}
+.cover{position:relative;overflow:hidden;background:#000;color:#fff;isolation:isolate}
+.cover:before{content:"";position:absolute;z-index:-1;width:620px;height:620px;border:1px solid rgba(233,242,58,.16);border-radius:50%;right:140px;top:210px;box-shadow:0 0 0 95px rgba(0,0,0,0),0 0 0 1px transparent}
+.cover:after{content:"";position:absolute;z-index:-1;width:390px;height:390px;border:1px solid rgba(233,242,58,.10);border-radius:50%;right:255px;top:325px}
+.kicker{font:600 22px 'DejaVu Sans Mono',monospace;letter-spacing:.15em;color:#fff}.file{font:500 19px 'DejaVu Sans Mono',monospace;letter-spacing:.08em;color:#fff}.accent{height:4px;width:160px;background:#e9f23a}.title{font-family:Bebas,Impact,sans-serif;font-weight:400;letter-spacing:.015em;line-height:.83;color:#fff}.arabic{font:700 66px Amiri,serif;direction:rtl;text-align:left;line-height:1.4;color:#fff}.ref{font:600 22px 'DejaVu Sans Mono',monospace;letter-spacing:.08em;color:#fff}.themes{font:700 24px Inter,Arial,sans-serif;letter-spacing:.10em;color:#fff}.yellow{color:#e9f23a}.photo-card{position:absolute;width:350px;padding:12px 12px 42px;background:#f4f1ea;box-shadow:0 22px 55px rgba(0,0,0,.6);transform:rotate(2deg)}.photo-card img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}.photo-card .caption{position:absolute;bottom:13px;left:0;width:100%;text-align:center;color:#111;font:600 14px 'DejaVu Sans Mono',monospace;letter-spacing:.08em}.handle{font:700 25px Inter,Arial,sans-serif;color:#fff}
+#youtube{width:1920px;height:1080px;padding:76px 80px}
+#youtube .kicker{position:absolute;left:95px;top:64px}#youtube .file{position:absolute;right:90px;top:70px;text-align:right}
+#youtube .accent{position:absolute;left:105px;top:205px;width:210px}
+#youtube .title{position:absolute;left:95px;top:255px;width:1100px;font-size:178px}
+#youtube .title span{display:block}#youtube .title .second{font-size:210px;margin-top:-2px}
+#youtube .arabic{position:absolute;left:115px;top:648px;width:1030px;font-size:56px}
+#youtube .ref{position:absolute;left:120px;top:760px}
+#youtube .themes{position:absolute;left:115px;top:880px;font-size:20px}
+#youtube .photo-card{right:145px;top:355px;width:335px}
+#youtube .handle{position:absolute;right:95px;bottom:83px}
+
+#reel{width:1080px;height:1920px;padding:72px 64px}
+#reel:before{width:680px;height:680px;right:-60px;top:560px}#reel:after{width:450px;height:450px;right:55px;top:675px}
+#reel .kicker{position:absolute;left:66px;top:80px;font-size:20px}#reel .file{position:absolute;right:65px;top:132px;font-size:15px;text-align:right}
+#reel .accent{position:absolute;left:70px;top:275px;width:180px}
+#reel .title{position:absolute;left:64px;top:345px;width:930px;font-size:148px;line-height:.85}
+#reel .title span{display:block}#reel .title .second{font-size:190px}
+#reel .arabic{position:absolute;left:72px;top:710px;width:900px;font-size:46px;text-align:center}
+#reel .ref{position:absolute;left:74px;top:830px;font-size:19px}
+#reel .themes{position:absolute;left:72px;top:1010px;width:900px;font-size:18px;line-height:1.9}
+#reel .photo-card{left:375px;top:1272px;width:310px}
+#reel .handle{position:absolute;left:74px;bottom:110px;font-size:29px}
+
+#ig{width:2160px;height:2700px;padding:155px 170px}
+#ig:before{width:1100px;height:1100px;right:160px;top:800px}#ig:after{width:760px;height:760px;right:330px;top:970px}
+#ig .kicker{position:absolute;left:170px;top:170px;font-size:31px;letter-spacing:.19em}
+#ig .file{position:absolute;right:170px;top:182px;font-size:23px}
+#ig .accent{position:absolute;left:175px;top:375px;width:270px;height:5px}
+#ig .title{position:absolute;left:165px;top:455px;width:1830px;font-size:310px;line-height:.82}
+#ig .title span{display:block}#ig .title .second{font-size:365px}
+#ig .arabic{position:absolute;left:180px;top:1150px;width:1760px;font-size:94px;text-align:center}
+#ig .ref{position:absolute;left:180px;top:1395px;width:1760px;font-size:28px;text-align:center}
+#ig .themes{position:absolute;left:180px;top:1620px;width:1760px;font-size:32px;text-align:center;line-height:1.8}
+#ig .photo-card{left:900px;top:1940px;width:360px}
+#ig .handle{position:absolute;left:180px;bottom:240px;width:1760px;text-align:center;font-size:34px}
+.ig-foot{position:absolute;left:180px;bottom:135px;width:1760px;text-align:center;font:600 22px 'DejaVu Sans Mono',monospace;letter-spacing:.12em;color:#fff}
+</style>
+</head>
+<body>
+<section class="cover" id="youtube">
+  <div class="kicker">MENGENAL AL-QUR’AN · EPISODE 36</div>
+  <div class="file">SURAH AT-TAUBAH · 9:104 · 9:118</div>
+  <div class="accent"></div>
+  <div class="title"><span>TAUBAT</span><span class="second">SEDEKAH</span></div>
+  <div class="arabic">التَّوْبَةُ وَالصَّدَقَةُ</div>
+  <div class="ref">QS AT-TAUBAH 9:104 · 9:118</div>
+  <div class="themes">TAUBAT <span class="yellow">·</span> KA‘B BIN MALIK <span class="yellow">·</span> MUHASABAH</div>
+  <div class="photo-card"><img src="user_photo.jpg"><div class="caption">PENYAMPAI</div></div>
+  <div class="handle">@alurziyadahku</div>
+</section>
+<section class="cover" id="reel">
+  <div class="kicker">MENGENAL AL-QUR’AN</div>
+  <div class="file">EPISODE 36 · SURAH AT-TAUBAH</div>
+  <div class="accent"></div>
+  <div class="title"><span>TAUBAT</span><span class="second">SEDEKAH</span></div>
+  <div class="arabic">التَّوْبَةُ وَالصَّدَقَةُ</div>
+  <div class="ref">QS 9:104 · 9:118</div>
+  <div class="themes">TAUBAT <span class="yellow">·</span> KA‘B BIN MALIK <span class="yellow">·</span> MUHASABAH</div>
+  <div class="photo-card"><img src="user_photo.jpg"><div class="caption">PENYAMPAI</div></div>
+  <div class="handle">@alurziyadahku</div>
+</section>
+<section class="cover" id="ig">
+  <div class="kicker">SERIAL MENGENAL AL-QUR’AN</div>
+  <div class="file">EP 36</div>
+  <div class="accent"></div>
+  <div class="title"><span>TAUBAT</span><span class="second">SEDEKAH</span></div>
+  <div class="arabic">التَّوْبَةُ وَالصَّدَقَةُ</div>
+  <div class="ref">SURAH AT-TAUBAH · QS 9:104 · 9:118</div>
+  <div class="themes">TAUBAT <span class="yellow">·</span> KA‘B BIN MALIK <span class="yellow">·</span> MUHASABAH</div>
+  <div class="photo-card"><img src="user_photo.jpg"><div class="caption">PENYAMPAI</div></div>
+  <div class="handle">@alurziyadahku</div>
+  <div class="ig-foot">TAUBAT · SEDEKAH · SURAH AT-TAUBAH</div>
+</section>
+</body></html>
