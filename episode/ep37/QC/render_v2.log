@@ -1,0 +1,13 @@
+Audio source length OK: 592.404898s
+ok 527
+SFX checks OK: 527 cues, peak=0.890564, RMS=0.043531, stereo 44.1 kHz
+Render Ep37 v2: 20 segmen, durasi 592.404898 detik.
+Batch 1 selesai (4/20 segmen).
+Batch 2 selesai (8/20 segmen).
+Batch 3 selesai (12/20 segmen).
+Batch 4 selesai (16/20 segmen).
+Batch 5 selesai (20/20 segmen).
+SELESAI: /home/claude/proj37/out/FINAL_Ep37_Enam_Perkara_Jujur_HD_v2_gaya_Ep9.mp4
+-rw-r--r-- 1 root root  64M Dec 13 09:58 /home/claude/proj37/out/FINAL_Ep37_Enam_Perkara_Jujur_HD_v2_gaya_Ep9.mp4
+-rw-r--r-- 1 root root 100M Dec 13 09:37 /home/claude/proj37/out/fxonly_ep37_v2.wav
+-rw-r--r-- 1 root root  19K Dec 13 09:37 /home/claude/proj37/out/sfx_ep37_v2.json
