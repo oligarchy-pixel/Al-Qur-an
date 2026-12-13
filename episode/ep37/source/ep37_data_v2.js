@@ -1,0 +1,108 @@
+// ===== EP37 storyboard: setiap beat mengikuti timestamp ucapan penyampai =====
+const R=[
+{t:.2,m:'intro',head:'MENGENAL AL-QUR’AN · EPISODE 37',codes:['/teaser','/polaroid','/kinetic-type']},
+{t:5.1,emo:['📖',250,600,120],emoAt:0.5,m:'c',head:'KENAPA DINAMAKAN AT-TAUBAH?',copy:'Karena di dalam surah ini banyak menceritakan tentang taubat',items:['التَّوْبَةُ','= TAUBAT'],shape:'book',codes:['/question-hook','/explainer','/card-stack']},
+{t:13.1,m:'verse',head:'ALLAH BERFIRMAN',ref:'AT-TAUBAH 9:104',ar:'أَلَمْ يَعْلَمُوا أَنَّ اللَّهَ هُوَ [يَقْبَلُ التَّوْبَةَ] عَنْ عِبَادِهِ وَيَأْخُذُ الصَّدَقَاتِ وَأَنَّ اللَّهَ هُوَ التَّوَّابُ الرَّحِيمُ',arAt:14.7,am:[16.4],tr:'Allah menerima [taubat] hamba-hamba-Nya dan menerima [sedekah]',trAt:19.2,tm:[20.2,21.3],arDur:6.8,fs:50,codes:['/scripture','/word-reveal','/paper']},
+{t:22.0,m:'c',head:'TERJEMAH · QS 9:104',copy:'Apakah mereka tidak tahu: Allah menerima taubat dari hamba-hamba-Nya',sub:'…dan menerima sedekah',items:['TAUBAT ✓','SEDEKAH ✓'],shape:'check',codes:['/translation','/checkmark','/card-stack']},
+{t:28.6,m:'names',head:'وَأَنَّ اللَّهَ هُوَ التَّوَّابُ الرَّحِيمُ',panels:[['التَّوَّابُ','Maha Menerima Taubat'],['الرَّحِيمُ','Maha Penyayang']],codes:['/asmaul-husna','/split-panel','/impact']},
+{t:35.0,emo:['🤝',250,600,120],emoAt:0.5,m:'c',head:'ADA SALAH?',copy:'Salah kepada Allah · salah kepada sesama makhluk',sub:'segeralah bertaubat, segeralah meminta maaf',items:['KEPADA ALLAH','KEPADA MAKHLUK'],shape:'split',codes:['/bracket','/explainer','/card-stack']},
+{t:41.9,emo:['💰',200,640,120],emoAt:0.5,m:'k',head:'LEBIH BAIK LAGI',text:'TAUBAT · MAAF · [SEDEKAH]',shape:'coins',codes:['/kinetic-type','/marker','/punch-zoom']},
+{t:44.3,emo:['💰',250,600,120],emoAt:0.5,m:'c',head:'SEDEKAH WALAU SEDIKIT',copy:'Niatkan semata-mata hanya karena Allah',sub:'maka akan diberikan pahala yang besar oleh Allah',items:['SEDIKIT','KARENA ALLAH','PAHALA BESAR'],shape:'coins',codes:['/coins','/flow','/card-stack']},
+{t:53.3,emo:['📜',250,600,120],emoAt:0.5,m:'c',head:'SEPERTI SURAH-SURAH LAINNYA',copy:'At-Taubah juga banyak memberi nasihat dan pesan',sub:'dari Allah kepada kita semua',items:['NASIHAT','PESAN'],shape:'quote',codes:['/quote-card','/explainer','/card-stack']},
+{t:60.0,m:'k',head:'TERKHUSUS UNTUK',text:'HAMBA YANG [BERIMAN]',sub:'kepada Allah سُبْحَانَهُ وَتَعَالَى',shape:'heart',codes:['/kinetic-type','/marker','/orbit']},
+{t:66.6,m:'verse',head:'DI ANTARANYA ALLAH BERFIRMAN',ref:'AT-TAUBAH 9:119',ar:'يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ [الصَّادِقِينَ]',arAt:70.0,am:[73.0],tr:'jadilah kamu bersama orang-orang yang [jujur]',trAt:71.2,tm:[72.6],arDur:3.4,fs:62,codes:['/scripture','/word-reveal','/paper']},
+{t:73.8,m:'c',head:'TERJEMAH · QS 9:119',copy:'Hai orang beriman, bertakwalah kepada Allah',sub:'dan jadilah bersama orang-orang yang benar, yang jujur',items:['BERIMAN','BERTAKWA','BERSAMA ORANG JUJUR'],shape:'links',codes:['/translation','/chain-links','/card-stack']},
+{t:80.5,m:'k',head:'QS 9:119',text:'INILAH [PESAN] DAN [NASIHAT] ALLAH',shape:'rays',codes:['/kinetic-type','/marker','/rays']},
+{t:85.5,m:'counter',head:'IMAM AL-GHAZALI',lbl:'JUJUR ITU ADA',val:6,suf:' PERKARA',dur:1.2,sub:'Kitab Ihya’ ‘Ulum ad-Din',codes:['/counter','/big-number','/punch-zoom']},
+{t:89.8,m:'vs',head:'ENAM PERKARA · DUA GELAR',L:{k:'SEMUA 6 PERKARA',v:'صِدِّيق',ar:1,list:['orang yang sangat jujur']},R:{k:'SEBAGIAN SAJA',v:'صَادِق',ar:1,list:['orang yang jujur']},gap:5.7,codes:['/versus','/split-screen','/arabic-title']},
+{t:99.6,m:'k',head:'PERLU KITA BELAJAR',text:'APA [ENAM] PERKARA JUJUR ITU?',shape:'question',codes:['/question-hook','/kinetic-type','/marker']},
+// 1 · LISAN
+{t:103.1,m:'track',n:1,id:'JUJUR DALAM LISAN',sub:'jujur mulut',codes:['/progress-tracker','/arabic-title','/impact']},
+{t:108.5,m:'def',lines:[{ar:'فَلَا يَتَكَلَّمُ بِالْكَذِبِ',at:.1,dur:1.6}],tr:'Dia tidak akan berkata dusta',trAt:2.1,codes:['/definition-card','/word-reveal','/typewriter']},
+{t:112.3,emo:['🗣️',250,600,120],emoAt:0.5,m:'c',head:'CONTOH',copy:'Orang ini tidak mau berkata dusta',sub:'jujur saja orangnya',shape:'tongue',codes:['/waveform','/explainer','/callout']},
+{t:115.2,m:'badge',head:'BERHAK MENDAPAT GELAR',ar:'صَادِق',lbl:'ORANG YANG JUJUR',codes:['/badge','/seal','/punch-zoom']},
+// 2 · NIAT
+{t:120.4,m:'track',n:2,id:'JUJUR DALAM NIAT',codes:['/progress-tracker','/arabic-title','/impact']},
+{t:125.0,m:'def',lines:[{ar:'فَلَا يَعْمَلُ طَاعَةً إِلَّا لِلَّهِ تَعَالَى',at:.1,dur:2.6}],tr:'Tidak mengerjakan ketaatan kecuali semata-mata karena Allah',trAt:3.0,codes:['/definition-card','/word-reveal','/typewriter']},
+{t:133.9,emo:['❤️',200,640,120],emoAt:0.5,m:'k',head:'JUJUR DALAM NIAT',text:'TIDAK ADA [KARENA LAIN]',shape:'shield',codes:['/kinetic-type','/marker','/shield']},
+{t:136.9,m:'verse',head:'SEBAGAIMANA FIRMAN ALLAH',ref:'AL-INSAN 76:9',ar:'إِنَّمَا نُطْعِمُكُمْ [لِوَجْهِ اللَّهِ] لَا نُرِيدُ مِنْكُمْ جَزَاءً وَلَا شُكُورًا',arAt:140.5,am:[142.2],tr:'memberi makan semata-mata [karena Allah]',trAt:143.4,tm:[144.4],arDur:5.6,fs:58,codes:['/scripture','/word-reveal','/paper']},
+{t:146.6,emo:['🍲',250,600,120],emoAt:0.5,m:'c',head:'TERJEMAH · QS 76:9',copy:'Kami memberi makan semata-mata hanya karena Allah',sub:'tidak mengharap balasan, tidak pula ucapan terima kasih',items:['BALASAN ✗','TERIMA KASIH ✗','KARENA ALLAH ✓'],shape:'droplets',codes:['/translation','/checklist','/card-stack']},
+{t:154.2,m:'k',head:'INI NAMANYA',text:'[IKHLAS]',size:150,sub:'beribadah semata karena Allah, tidak ada kepentingan lain',shape:'seal',codes:['/kinetic-type','/marker','/seal']},
+{t:159.8,m:'check',head:'SUDAH DUA DAPAT KITA',rows:[['صِدْقُ اللِّسَانِ','JUJUR LISAN'],['صِدْقُ النِّيَّةِ','JUJUR NIAT']],at:[164.0,165.1],badge:'2 / 6',codes:['/checklist','/progress','/stamp']},
+// 3 · AZAM
+{t:166.3,m:'track',n:3,id:'JUJUR DALAM CITA-CITA',sub:'al-‘azm · tekad',codes:['/progress-tracker','/arabic-title','/impact']},
+{t:171.4,m:'def',lines:[{ar:'فَلَا يَعْتَرِيهِ عَجْزٌ وَفُتُورٌ فِي عَزْمِهِ',at:.1,dur:2.4},{ar:'كَأَنْ يَعْزِمَ: إِنْ رَزَقَنِيَ اللَّهُ مَالًا تَصَدَّقْتُ بِثُلُثِهِ',at:3.2,dur:3,fs:52}],tr:'Tekadnya tidak dihinggapi lemah dan lesu',trAt:7,codes:['/definition-card','/word-reveal','/typewriter']},
+{t:183.1,emo:['🔋',250,600,120],emoAt:0.5,m:'c',head:'ARTINYA',copy:'Tidak datang kepadanya perihal lemahnya cita-cita',shape:'measure',codes:['/meter','/explainer','/kinetic-type']},
+{t:188.6,emo:['💵',860,880,90],emoAt:0.8,m:'pie',head:'CONTOH · CITA-CITA DI HATI',q:'“Bila nanti aku dapat duit, hendak aku sedekahkan separuhnya atau sepertiganya”',codes:['/pie-chart','/fraction','/quote-card']},
+{t:197.3,m:'k',head:'AZAM ITU',text:'HARUS [KUAT]',size:130,sub:'cita-cita itu harus kuat, jangan sampai ada lemahnya',shape:'ladder',codes:['/kinetic-type','/marker','/punch-zoom']},
+{t:205.7,emo:['😟',1500,730,110],emoAt:0.5,m:'bubble',head:'TIBA-TIBA TERPIKIR…',q:'“Aduh, banyak juga kalau kusedekahkan separuh…”',codes:['/thought-bubble','/typewriter','/inner-voice']},
+{t:210.6,neg:1,m:'vs',head:'TIDAK JUJUR DALAM CITA-CITA',L:{k:'SEBELUMNYA',v:'SEPARUH',list:['“aku hendak menyedekahkan separuh”']},R:{k:'SEKARANG',v:'TAKUT-TAKUT',list:['“banyak juga…”']},gap:3,stamp:'TIDAK JUJUR',stampAt:9.2,stampX:1180,codes:['/versus','/stamp','/split-screen']},
+{t:222.4,emo:['🤒',250,600,120],emoAt:0.5,m:'c',head:'CONTOH · DEMAM',copy:'Sudah berhari-hari demam, lalu berdoa',sub:'“Ya Allah, sembuhkanlah aku”',shape:'thermo',codes:['/thermometer','/explainer','/callout']},
+{t:229.8,emo:['💵',230,400,110],emoAt:0.5,m:'counter',head:'BERCITA-CITA JIKA SEMBUH',lbl:'AKU HENDAK BERSEDEKAH',val:50000,pre:'Rp',dur:1.4,sub:'jika nanti Allah sembuhkan aku',codes:['/counter','/money','/big-number']},
+{t:235.5,m:'counter',head:'SETELAH SEMBUH…',lbl:'“KU SEDEKAHKAN SAJALAH…”',val:50000,pre:'Rp',dur:.3,to:20000,toAt:5.2,quote:'“Aduh, banyak juga lima puluh ribu ini”',qAt:1.2,codes:['/countdown','/money','/strike']},
+{t:244.5,neg:1,m:'k',head:'NAH INI NAMANYA',text:'TIDAK JUJUR DALAM [CITA-CITA]',size:84,shape:'thermo',codes:['/kinetic-type','/marker','/warning']},
+{t:246.9,emo:['👑',250,600,120],emoAt:0.5,m:'c',head:'CONTOH · KEKUASAAN',copy:'“Jika Allah beri aku kekuasaan, wilayah…',sub:'…aku akan bersikap adil kepada rakyatku”',shape:'crown',codes:['/crown','/explainer','/callout']},
+{t:257.3,neg:1,m:'vs',head:'TIBA-TIBA DIBERI WILAYAH',L:{k:'CITA-CITA',v:'ADIL',list:['kepada rakyatku']},R:{k:'KENYATAAN',v:'TIDAK ADIL',list:['setelah berkuasa']},gap:1.2,stamp:'TIDAK JUJUR',stampAt:5,stampX:1180,codes:['/versus','/stamp','/scales']},
+// 4 · MENEPATI
+{t:264.7,m:'track',n:4,id:'JUJUR MENEPATI CITA-CITA',sub:'jujur menepati janji diri',fs:90,codes:['/progress-tracker','/arabic-title','/impact']},
+{t:271.0,m:'c',head:'MAKSUDNYA',copy:'Tidak membatalkan cita-citanya',sub:'sampai betul-betul berhasil semua yang dicita-citakan',shape:'path',items:['NIAT','JALANI','BERHASIL'],codes:['/path','/flow','/card-stack']},
+{t:277.5,m:'story',head:'KISAH DI ZAMAN RASULULLAH ﷺ',tag:'01',ar:'ثَعْلَبَة',name:'TSA‘LABAH',rows:[['JANJI','berjanji kepada Allah'],['KATANYA','“Kalau aku kaya, aku akan…”']],rowGap:3,codes:['/case-file','/dossier','/typewriter']},
+{t:288.4,m:'c',head:'KENYATAANNYA',copy:'Tsa‘labah tidak jujur dalam janjinya',sub:'begitu kaya, bahkan sempat murtad daripada Islam',shape:'decision',codes:['/branch','/explainer','/warning']},
+{t:295.0,emo:['🐑',230,400,120],emoAt:0.5,m:'counter',head:'KENAPA?',lbl:'KAMBING · RIBUAN',val:1000,suf:'+',dur:1.6,sub:'tidak sanggup membayar zakat yang terlalu banyak',subAt:1.8,quote:'“Nah itu berapa zakatnya?”',qAt:5.5,codes:['/counter','/big-number','/punch-zoom']},
+{t:302.9,emo:['🍚',250,600,120],emoAt:0.5,m:'c',head:'DULU · WAKTU FAKIR MISKIN',copy:'Padahal dahulu banyak cita-citanya',items:['BERSEDEKAH','MENOLONG ORANG','MEMBERI MAKAN FAKIR MISKIN','MEMBANTU'],shape:'garden',codes:['/before-after','/card-stack','/flow']},
+{t:312.9,emo:['💸',200,640,120],emoAt:0.5,m:'k',head:'SETELAH DIBERI HARTA OLEH ALLAH',text:'JADI [LUPA]',size:150,shape:'coins',codes:['/kinetic-type','/marker','/punch-zoom']},
+{t:316.7,neg:1,emo:['💔',200,640,120],emoAt:0.5,m:'k',head:'CONTOH ORANG YANG',text:'TIDAK [MENEPATI] JANJI',size:96,shape:'split',codes:['/kinetic-type','/marker','/warning']},
+{t:321.7,emo:['🤲',250,620,120],emoAt:0.5,m:'doaline',head:'MUDAH-MUDAHAN',copy:'Kita semua ditolong Allah dan bisa menepati janji kita',shape:'dua',codes:['/doa-card','/glow','/kinetic-type']},
+{t:326.8,m:'story',head:'ADA JUGA YANG JUJUR MENEPATI JANJI',tag:'02',ar:'أَنَسُ بْنُ النَّضْر',name:'ANAS BIN AN-NADR',rows:[['RIWAYAT','sahabat Baginda Rasulullah ﷺ'],['BADAR','beliau tidak ikut']],rowGap:4,stamp:'JUJUR',stampAt:2.6,codes:['/case-file','/dossier','/typewriter']},
+{t:339.2,m:'tl',head:'SETELAH PERANG BADAR',act:0,nodes:[['BADAR','tidak ikut'],['SUMPAH','dalam hati'],['UHUD','berangkat'],['SYAHID','di Uhud']],sub:'“Lah, kenapa aku tidak ikut?”',subAt:6.5,codes:['/timeline','/node-map','/punch-zoom']},
+{t:348.1,m:'bubble',head:'BERSUMPAH DI DALAM HATI',q:'“Andaikata sesudah Perang Badar ini nanti ada perang lagi, aku akan ikut.”',codes:['/thought-bubble','/typewriter','/oath']},
+{t:356.0,m:'k',head:'“AKU AKAN MEMBELA AGAMA ALLAH”',text:'BERJUANG [MATI-MATIAN]',size:104,sub:'bersama Baginda Rasulullah ﷺ',shape:'shield',codes:['/kinetic-type','/marker','/oath']},
+{t:363.2,m:'tl',head:'KEMUDIAN · PERANG UHUD',act:2,nodes:[['BADAR','tidak ikut'],['SUMPAH','dalam hati'],['UHUD','berangkat'],['SYAHID','di Uhud']],sub:'berangkat dengan persiapan senjata yang lengkap',subAt:2,codes:['/timeline','/node-map','/progress']},
+{t:373.0,emo:['⚔️',250,600,120],emoAt:0.5,m:'c',head:'PERANG UHUD',copy:'Berperang melawan orang-orang kafir',sub:'kemudian wafat, syahid di dalam Perang Uhud',shape:'shield',codes:['/shield','/explainer','/glow']},
+{t:381.9,m:'counter',head:'DIDAPATI DI TUBUHNYA',lbl:'TUSUKAN & SAYATAN PEDANG',val:80,suf:'+',dur:1.8,sub:'lebih daripada delapan puluh',codes:['/counter','/big-number','/punch-zoom']},
+{t:388.4,m:'verse',head:'ALLAH MENURUNKAN AYAT',ref:'AL-AHZAB 33:23 (potongan)',ar:'رِجَالٌ [صَدَقُوا] مَا عَاهَدُوا اللَّهَ عَلَيْهِ',arAt:392.4,am:[393.6],tr:'laki-laki yang [menepati] janjinya kepada Allah',trAt:392.8,tm:[394.0],arDur:2,fs:70,codes:['/scripture','/word-reveal','/paper']},
+{t:394.7,m:'k',head:'INILAH CONTOH',text:'MENEPATI [JANJI] DENGAN ALLAH',size:86,sub:'orang yang jujur dalam menepati janjinya',shape:'check',codes:['/kinetic-type','/marker','/seal']},
+{t:402.2,emo:['🤲',250,620,120],emoAt:0.5,m:'doaline',head:'MUDAH-MUDAHAN',copy:'Kita semua bisa seperti beliau, sahabat Baginda Rasulullah ﷺ',shape:'dua',codes:['/doa-card','/glow','/kinetic-type']},
+// 5 · AMAL
+{t:408.4,m:'track',n:5,id:'JUJUR PERBUATAN',codes:['/progress-tracker','/arabic-title','/impact']},
+{t:414.2,m:'def',lines:[{ar:'فَلَا يَكُونُ ظَاهِرُهُ أَصْلَحَ مِنْ بَاطِنِهِ',at:.1,dur:2.4}],tr:'Tidaklah zahirnya lebih baik daripada hatinya',trAt:2.7,codes:['/definition-card','/word-reveal','/typewriter']},
+{t:420.0,m:'def',lines:[{ar:'بَلْ بَاطِنُهُ أَصْلَحُ مِنْ ظَاهِرِهِ',at:.1,dur:2}],tr:'Bahkan hatinya lebih baik daripada zahirnya',trAt:2.3,codes:['/definition-card','/word-reveal','/typewriter']},
+{t:425.3,m:'ice',head:'ZAHIR & BATIN',sub:'jujur pada seluruh anggota tubuh beserta hatinya',codes:['/iceberg-color','/water-line','/iceberg','/layers','/card-stack']},
+{t:433.3,m:'source',head:'DOA',codes:['/search-tab','/source-check','/camera-tour']},
+{t:445.0,m:'doa',head:'ARTI DOA',ar:'اللَّهُمَّ اجْعَلْ سَرِيرَتِي خَيْرًا مِنْ عَلَانِيَتِي، وَاجْعَلْ عَلَانِيَتِي صَالِحَةً',arDur:1.6,tr:'Ya Allah, jadikan batinku lebih saleh daripada zahirku, dan jadikan zahirku saleh',codes:['/doa-card','/word-reveal','/glow']},
+{t:450.0,m:'scale',head:'ARTINYA',sub:'hati lebih saleh daripada zahir',codes:['/balance','/weigh','/kinetic-type','/marker','/mirror']},
+// 6 · MAQAM
+{t:453.5,m:'track',n:6,id:'JUJUR PADA MAQAM AGAMA',fs:96,codes:['/progress-tracker','/arabic-title','/impact']},
+{t:459.3,m:'ladder',head:'MAQAM-MAQAM AGAMA',steps:[['مَقَامُ التَّوْبَةِ','TAUBAT'],['مَقَامُ الْوَرَعِ','WARA‘'],['مَقَامُ الزُّهْدِ','ZUHUD']],gap:1,codes:['/ladder','/steps','/levels']},
+{t:463.4,emo:['🔒',250,600,120],emoAt:0.5,m:'c',head:'CONTOH · TAUBAT',copy:'Jika sudah benar bertaubat dari satu dosa',sub:'sampai mati tidak akan mau mengulangi dosa tersebut',shape:'lock',codes:['/lock','/explainer','/callout']},
+{t:470.4,m:'k',head:'PETANDA',text:'TAUBAT YANG [BENAR]',size:110,shape:'check',codes:['/kinetic-type','/marker','/seal']},
+{t:474.7,m:'c',head:'BENAR-BENAR BERTAUBAT',copy:'Merasa diri sangat jauh dari maqam wara‘ dan zuhud',sub:'nah ini namanya benar-benar bertaubat',shape:'path',codes:['/humility','/path','/explainer']},
+{t:482.5,neg:1,m:'vs',head:'BAHAYA',L:{k:'BENAR',v:'MERASA JAUH',list:['dari wara‘ & zuhud']},R:{k:'BAHAYA',v:'MERASA SUDAH',list:['menjadi orang wara‘ & zuhud']},gap:.8,stamp:'DUSTA',stampAt:4.8,stampX:1200,codes:['/versus','/stamp','/warning']},
+{t:489.6,emo:['💭',250,600,120],emoAt:0.5,m:'c',head:'KATAKAN DI DALAM HATI',copy:'Kita belum sanggup sampai kepada sifat-sifat mulia itu',items:['MULIA','AGUNG','BELUM SANGGUP'],shape:'heart',codes:['/inner-voice','/orbit','/card-stack']},
+{t:500.7,neg:1,m:'k',head:'JANGAN',text:'MERASA DIRI [HEBAT]',size:110,sub:'dan lupa kepada Allah',shape:'rays',codes:['/kinetic-type','/marker','/warning']},
+{t:504.1,emo:['🤲',250,600,120],emoAt:0.5,m:'c',head:'INGATKAN HATI SELALU',copy:'Kita butuh bantuan serta pertolongan daripada Allah',shape:'rays',codes:['/rays','/explainer','/glow']},
+// RANGKUMAN & GELAR
+{t:510.7,m:'check',head:'BILAMANA KITA BISA ENAM PERKARA INI',rows:[['صِدْقُ اللِّسَانِ','JUJUR LISAN'],['صِدْقُ النِّيَّةِ','JUJUR NIAT'],['صِدْقُ الْعَزْمِ','JUJUR CITA-CITA'],['صِدْقُ الْوَفَاءِ','MENEPATI CITA-CITA'],['صِدْقُ الْعَمَلِ','JUJUR PERBUATAN'],['صِدْقُ الْمَقَامِ','JUJUR DALAM TAUBAT']],at:[513.2,514.3,515.6,518.5,520.0,523.0],badge:'6 / 6',badgeAt:12.6,codes:['/recap','/checklist','/progress']},
+{t:524.1,m:'shield',head:'MAKA KITA MENDAPAT GELAR',ar:'صِدِّيق',in:'SHIDDIQ',lbl:'ORANG YANG SANGAT JUJUR',l:'6 PERKARA',r:'GELAR',codes:['/shield-badge','/title-award','/badge','/seal','/punch-zoom']},
+{t:529.3,m:'k',head:'KALAU ADA YANG BERTANYA',text:'APA GUNANYA GELAR [SHIDDIQ]?',size:84,shape:'question',codes:['/question-hook','/kinetic-type','/marker']},
+{t:533.5,m:'gate',head:'SHIDDIQ ADALAH',ar:'مِنْ أَهْلِ الْجَنَّةِ الْفِرْدَوْسِ',lbl:'PENGHUNI SURGA FIRDAUS',codes:['/gate','/glow','/arabic-title']},
+{t:538.4,emo:['🤲',250,600,120],emoAt:0.5,m:'c',head:'MUDAH-MUDAHAN ALLAH MEMBERIKAN',copy:'Kekuatan, kemampuan, hidayah, taufik dan inayah',items:['KEKUATAN','KEMAMPUAN','HIDAYAH','TAUFIK','INAYAH'],shape:'rays',codes:['/doa-card','/card-stack','/rays']},
+{t:545.1,emo:['🏠',250,600,120],emoAt:0.5,m:'c',head:'AGAR MENJADI ORANG YANG JUJUR',copy:'dalam segala hal ihwal kita',items:['DIRI KITA','KELUARGA','ANAK KETURUNAN','MUSLIMIN & MUSLIMAT'],shape:'tree',codes:['/family-tree','/card-stack','/glow']},
+{t:554.5,m:'doa',head:'SEMOGA MENDAPAT GELAR SHIDDIQ',ar:'مِنْ أَهْلِ الْجَنَّةِ الْفِرْدَوْسِ',arAt:6.4,arDur:1.6,tr:'dan ditempatkan Allah di Surga Firdaus',codes:['/doa-card','/gate','/word-reveal']},
+{t:562.6,m:'doa',ar:'آمِينَ يَا اللَّهُ، آمِينَ يَا رَبَّ الْعَالَمِينَ',arDur:1.4,codes:['/doa-card','/word-reveal','/glow']},
+{t:564.5,m:'doa',head:'SHALAWAT',ar:'اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ',arDur:3.2,codes:['/doa-card','/word-reveal','/glow']},
+{t:568.4,m:'doa',ar:'اللَّهُمَّ أَحْسِنْ عَاقِبَتَنَا فِي الْأُمُورِ كُلِّهَا، وَأَجِرْنَا مِنْ خِزْيِ الدُّنْيَا وَعَذَابِ الْآخِرَةِ',arDur:4,codes:['/doa-card','/word-reveal','/glow']},
+{t:573.0,m:'doa',ar:'اللَّهُمَّ اجْعَلْ آخِرَ كَلَامِنَا لَا إِلَهَ إِلَّا اللَّهُ، مُحَمَّدٌ رَسُولُ اللَّهِ',arDur:5,codes:['/doa-card','/word-reveal','/glow']},
+{t:579.2,m:'doa',head:'DOA UNTUK PALESTINA',ar:'اللَّهُمَّ انْصُرْ إِخْوَانَنَا الْمُجَاهِدِينَ فِي فِلَسْطِينَ',arDur:2.2,codes:['/doa-card','/word-reveal','/glow']},
+{t:583.6,m:'doa',ar:'أَسْتَغْفِرُ اللَّهَ لِلْمُسْلِمِينَ وَالْمُسْلِمَاتِ',arDur:2.2,codes:['/doa-card','/word-reveal','/glow']},
+{t:586.4,m:'outro',head:'TERIMA KASIH',codes:['/end-card','/subscribe','/polaroid']}
+];
+const B=R.map((b,i)=>({...b,z:R[i+1]?.t??TOTAL37}));
+for(let i=1;i<B.length;i++)if(B[i].t<=B[i-1].t)throw new Error('urutan beat '+i);
+B.forEach((b,i)=>{b.mode=b.m;b.codes=b.codes.slice(0,3);if(b.emo)b.codes[2]='/emoji-pop';if((b.t>=277.5&&b.t<408.4)||b.t>=562.6)b.codes[1]='/night-sky';if(b.m==='verse')b.codes[2]='/highlight-verse';if(b.m==='c'||b.m==='k')b.codes[0]=b.codes[0]==='/kinetic-type'?'/live-caption':b.codes[0];});
+B.forEach((b,i)=>codeTag(b.t,b.z,i+1,b.codes));
+function addCardSfx(b,t0){if(!b.items?.length)return;const step=Math.min(2,Math.max(.72,(b.z-t0)/(b.items.length+1)));b.items.forEach((_,i)=>sfx(t0+.12+i*step,'click',.3));}
+function doaLine(b){frame(b.head,b.t,b.z);diagram(b.t+.1,b.z,b.shape||'dua',[960,620,1.2]);lineAt(b.copy,b.t+.3,b.z,'left:300px;top:420px;width:1320px',{fs:50,color:YL});}
+function render37(b){scene(b.t,b.z,{cut:'none'});const M={intro:introBeat,verse:verseBeat,k:kineticBeat,names:namesBeat,track:trackerBeat,def:defBeat,vs:versusBeat,counter:counterBeat,bubble:bubbleBeat,pie:pieBeat,story:storyBeat,tl:timelineBeat,check:checkBeat,badge:badgeBeat,gate:gateBeat,ladder:ladderBeat,doa:doaBeat,doaline:doaLine,source:sourceBeat,outro:outroBeat,shield:shieldBeat,ice:iceBeat,scale:scaleBeat};
+ if(b.m==='c'){contentBeat(b);if(b.shape)sfx(b.t+.1,'draw',.55);if(b.copy)sfx(b.t+.24,'mark',.3);addCardSfx(b,b.t+.42);return;}M[b.m](b);}
+B.forEach(b=>{render37(b);if(b.emo)emoPop(b);});
