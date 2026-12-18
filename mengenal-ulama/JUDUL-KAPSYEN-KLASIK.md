@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 23. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 33. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -31,6 +31,16 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 21 | Hikayat Anak Yatim dari Kenali: Tok Kenali rahimahullah |
 | 22 | Hikayat Hadratussyeikh dari Jombang: KH Hasyim Asy'ari rahimahullah |
 | 23 | Hikayat Tafsir dari Penjara: Buya Hamka rahimahullah |
+| 24 | Hikayat Murid yang Menangis kerana Takut: Imam at-Tirmidzi rahimahullah |
+| 25 | Hikayat Imam yang Berpuasa Selang Sehari: Imam an-Nasa'i rahimahullah |
+| 26 | Hikayat Budak yang Tiada Berdusta: Syeikh 'Abdul Qadir al-Jilani rahimahullah |
+| 27 | Hikayat Qadhi Cordoba yang Tiada Jemu Membaca: Ibnu Rusyd rahimahullah |
+| 28 | Hikayat Pencatat Iktibar Zaman: Ibnu Khaldun rahimahullah |
+| 29 | Hikayat Lautan Ilmu dari Padang Syinqith: Syeikh Muhammad al-Amin asy-Syinqiti rahimahullah |
+| 30 | Hikayat Pentafsir Kalam Allah bagi Sekalian Rakyat: Syeikh Mutawalli asy-Sya'rawi rahimahullah |
+| 31 | Hikayat Teungku Syiah Kuala, Penterjemah Kalam Allah ke Bahasa Melayu: Syeikh 'Abdurrauf as-Singkili rahimahullah |
+| 32 | Hikayat Pengarang Kitab Jawi dari Negeri Patani: Syeikh Daud al-Fathani rahimahullah |
+| 33 | Hikayat Imam Masjidil Haram dari Ranah Minang: Syeikh Ahmad Khatib al-Minangkabawi rahimahullah |
 
 ---
 
@@ -517,4 +527,216 @@ Hatta pada tahun seribu sembilan ratus enam puluh empat, dipenjarakan ia tanpa d
 
 Mengenal Ulama Dunia · Musim 2 · Episod 23
 #buyahamka #tafsiralazhar #hikayatulama #ulamanusantara #maninjau
+```
+
+## Episod 24: Imam at-Tirmidzi
+
+**Judul:** Hikayat Murid yang Menangis kerana Takut: Imam at-Tirmidzi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah sallallahu 'alaihi wa sallam.
+
+Sebermula di negeri Tirmiz, di tebing Sungai Amu Darya, kira-kira pada tahun dua ratus sembilan Hijrah, lahirlah Muhammad bin 'Isa at-Tirmidzi. Mengembaralah ia ke Khurasan, Iraq dan Hijaz menghimpunkan hadis.
+
+Syahdan bergurulah ia kepada Imam al-Bukhari, hingga berkata gurunya itu: aku mengambil manfaat daripadamu lebih daripada engkau mengambil manfaat daripadaku.
+
+Hatta disusunnyalah Jami' at-Tirmidzi, dijelaskannya darjat setiap hadis dan pendapat para fuqaha. Dikarangnya pula Asy-Syama'il tentang sifat dan akhlak Rasulullah. Adapun ia amat kuat menangis kerana takut kepada Allah, hingga hilanglah penglihatannya di akhir hayat.
+
+"Sesungguhnya pada diri Rasulullah itu ada contoh teladan yang baik bagimu."
+
+Mengenal Ulama Dunia · Musim 3 · Episod 24
+#imamtirmidzi #syamail #hikayatulama #mengenalulama #uzbekistan
+```
+
+## Episod 25: Imam an-Nasa'i
+
+**Judul:** Hikayat Imam yang Berpuasa Selang Sehari: Imam an-Nasa'i rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah Allahu akbar kabira.
+
+Alkisah, di negeri Nasa' dalam wilayah Khurasan, pada tahun dua ratus lima belas Hijrah, lahirlah Ahmad bin Syu'aib. Pada usia lima belas tahun berangkatlah ia kepada Qutaibah bin Sa'id di Baghlan, lalu mengembara ke Hijaz, Iraq, Syam dan Mesir.
+
+Syahdan masyhurlah ia kuat beribadah: banyak bersembahyang malam, dan berpuasa selang sehari seperti puasa Nabi Daud.
+
+Hatta disusunnyalah As-Sunan al-Kubra, lalu diringkaskannya menjadi Al-Mujtaba, salah satu daripada enam kitab hadis yang utama. Adapun sangat teliti ia menilai setiap perawi, hingga dikata orang syaratnya lebih ketat daripada ramai ahli hadis.
+
+"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah dengan teliti."
+
+Mengenal Ulama Dunia · Musim 3 · Episod 25
+#imamnasai #sunannasai #hikayatulama #mengenalulama #hadis
+```
+
+## Episod 26: Syeikh 'Abdul Qadir al-Jilani
+
+**Judul:** Hikayat Budak yang Tiada Berdusta: Syeikh 'Abdul Qadir al-Jilani rahimahullah
+
+**Kapsyen:**
+
+```text
+Berzikirlah: ya Hayyu ya Qayyum.
+
+Sebermula di negeri Jilan, di selatan Laut Kaspia, pada tahun empat ratus tujuh puluh Hijrah, lahirlah 'Abdul Qadir. Tatkala berumur lapan belas tahun, berangkatlah ia ke Baghdad. Bondanya menjahit empat puluh dinar di dalam bajunya seraya berpesan: jangan sekali-kali engkau berdusta.
+
+Syahdan diriwayatkan, apabila rombongannya dirompak, berterus teranglah ia akan dinar itu, hingga ketua perompak tersentuh hatinya lalu bertaubat.
+
+Hatta setelah bertahun hidup susah menuntut ilmu, mengajarlah ia di Baghdad. Majlis nasihatnya dihadiri ribuan manusia, dan dikarangnya Al-Ghunyah serta Futuh al-Ghaib.
+
+"Wahai orang beriman, bertakwalah kepada Allah, dan hendaklah kamu bersama orang-orang yang benar."
+
+Mengenal Ulama Dunia · Musim 3 · Episod 26
+#abdulqadiraljilani #hikayatulama #mengenalulama #baghdad #jujur
+```
+
+## Episod 27: Ibnu Rusyd
+
+**Judul:** Hikayat Qadhi Cordoba yang Tiada Jemu Membaca: Ibnu Rusyd rahimahullah
+
+**Kapsyen:**
+
+```text
+Berdoalah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Cordoba, di tanah Andalus, pada tahun lima ratus dua puluh Hijrah, lahirlah Abu al-Walid Ibnu Rusyd, cucu kepada qadhi besar negeri itu. Dihafalnya al-Muwaththa' di hadapan ayahandanya.
+
+Syahdan menurut Ibnu al-Abbar, tiadalah ia meninggalkan membaca sejak dewasa, melainkan pada malam wafat ayahandanya dan malam perkahwinannya.
+
+Hatta dilantiklah ia menjadi qadhi di Seville, kemudian hakim agung di Cordoba, dan tabib kepada khalifah di Marrakesh. Dikarangnya Bidayat al-Mujtahid yang masih diajar hingga kini.
+
+"Allah meninggikan orang beriman di antara kamu dan orang yang diberi ilmu beberapa darjat."
+
+Mengenal Ulama Dunia · Musim 3 · Episod 27
+#ibnurusyd #hikayatulama #mengenalulama #andalus #ilmu
+```
+
+## Episod 28: Ibnu Khaldun
+
+**Judul:** Hikayat Pencatat Iktibar Zaman: Ibnu Khaldun rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Hasbunallah wa ni'mal wakil.
+
+Sebermula di negeri Tunis, pada bulan Ramadhan tahun tujuh ratus tiga puluh dua Hijrah, lahirlah 'Abdurrahman Ibnu Khaldun. Tatkala ia berumur tujuh belas tahun, datanglah wabak taun meragut ayahanda, bonda dan guru-gurunya.
+
+Syahdan setelah berkhidmat di istana Fez dan Granada, beruzlahlah ia di Qal'at Ibn Salamah, lalu dikarangnya al-Muqaddimah dalam masa lima bulan.
+
+Hatta berpindahlah ia ke Mesir menjadi qadhi. Maka karamlah isteri dan anak-anaknya di laut, tetapi ia tetap bersabar dan menulis hingga akhir hayatnya.
+
+"Sesungguhnya pada kisah-kisah mereka itu terdapat iktibar bagi orang yang berakal."
+
+Mengenal Ulama Dunia · Musim 3 · Episod 28
+#ibnukhaldun #hikayatulama #mengenalulama #muqaddimah #iktibar
+```
+
+## Episod 29: Syeikh Muhammad al-Amin asy-Syinqiti
+
+**Judul:** Hikayat Lautan Ilmu dari Padang Syinqith: Syeikh Muhammad al-Amin asy-Syinqiti rahimahullah
+
+**Kapsyen:**
+
+```text
+Bertasbihlah: Subhanallahi wa bihamdihi.
+
+Sebermula di padang pasir Syinqith, di negeri Mauritania, pada tahun seribu tiga ratus dua puluh lima Hijrah, lahirlah Muhammad al-Amin. Yatimlah ia sejak kecil, lalu dipelihara oleh keluarga bondanya, dan tatkala berumur sepuluh tahun telah hafallah ia akan al-Quran.
+
+Syahdan berangkatlah ia menunaikan haji, lalu menetap di Madinah, mengajar tafsir di Masjid Nabawi hingga menjadi guru kepada ulama besar.
+
+Hatta dikarangnya Adhwa' al-Bayan, mentafsir al-Quran dengan al-Quran, dan wafatlah ia di Makkah sesudah haji terakhirnya.
+
+"Dan Kami turunkan kepadamu al-Kitab sebagai penjelasan bagi segala sesuatu."
+
+Mengenal Ulama Dunia · Musim 3 · Episod 29
+#syinqiti #hikayatulama #mengenalulama #tafsir #madinah
+```
+
+## Episod 30: Syeikh Mutawalli asy-Sya'rawi
+
+**Judul:** Hikayat Pentafsir Kalam Allah bagi Sekalian Rakyat: Syeikh Mutawalli asy-Sya'rawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Beristighfarlah: Astaghfirullah al-'azim.
+
+Sebermula di kampung Daqadus, di negeri Mesir, pada tahun seribu sembilan ratus sebelas Masihi, lahirlah Muhammad Mutawalli asy-Sya'rawi. Tatkala berumur sebelas tahun, telah hafallah ia akan al-Quran, lalu menuntut ilmu di al-Azhar.
+
+Syahdan mengajarlah ia di Makkah dan di Algeria, kemudian menjadi menteri wakaf di negerinya.
+
+Hatta diterangkannya al-Quran di kaca televisyen dengan bahasa yang mudah, maka didengarlah oleh jutaan manusia, dan dihimpunkan kuliahnya menjadi Tafsir asy-Sya'rawi.
+
+"Dan sesungguhnya Kami telah memudahkan al-Quran untuk peringatan, maka adakah yang mahu mengambil pelajaran?"
+
+Mengenal Ulama Dunia · Musim 3 · Episod 30
+#syarawi #hikayatulama #mengenalulama #tafsir #mesir
+```
+
+## Episod 31: Syeikh 'Abdurrauf as-Singkili
+
+**Judul:** Hikayat Teungku Syiah Kuala, Penterjemah Kalam Allah ke Bahasa Melayu: Syeikh 'Abdurrauf as-Singkili rahimahullah
+
+**Kapsyen:**
+
+```text
+Berzikirlah: La ilaha illallah.
+
+Sebermula di negeri Singkil, di pantai barat Aceh, lahirlah 'Abdurrauf bin 'Ali. Setelah dewasa, belayarlah ia ke Tanah Arab, menuntut ilmu di Yaman, Makkah dan Madinah kira-kira sembilan belas tahun lamanya.
+
+Syahdan berguru ia dengan Syeikh Ahmad al-Qusyasyi dan Syeikh Ibrahim al-Kurani, lalu kembali ke Aceh menjadi Qadhi Malik al-'Adil di bawah empat orang Sultanah.
+
+Hatta dikarangnya Tarjuman al-Mustafid, tafsir lengkap yang pertama dalam bahasa Melayu, dan wafatlah ia di Kuala Aceh, maka masyhurlah namanya Teungku Syiah Kuala.
+
+"Dan Kami tidak mengutus seorang rasul melainkan dengan bahasa kaumnya."
+
+Mengenal Ulama Dunia · Musim 3 · Episod 31
+#syiahkuala #hikayatulama #mengenalulama #aceh #ulamanusantara
+```
+
+## Episod 32: Syeikh Daud al-Fathani
+
+**Judul:** Hikayat Pengarang Kitab Jawi dari Negeri Patani: Syeikh Daud al-Fathani rahimahullah
+
+**Kapsyen:**
+
+```text
+Berselawatlah: Allahumma salli 'ala Sayyidina Muhammad.
+
+Sebermula di kampung Kerisik, di negeri Patani Darussalam, lahirlah Daud bin 'Abdullah. Mengajilah ia kepada ayahandanya dan ulama Patani, kemudian ke Aceh, lalu belayar ke Tanah Suci Makkah.
+
+Syahdan bertahun-tahun ia berguru di Makkah dan Madinah, hingga duduklah ia mengajar di Masjidil Haram, menjadi ketua sekalian ulama Jawi di sana.
+
+Hatta dikarangnya lebih lima puluh kitab dalam bahasa Melayu tulisan Jawi, seperti Furu' al-Masa'il dan Munyat al-Mushalli, yang masih dikaji di pondok-pondok hingga ke hari ini.
+
+"Supaya mereka mendalami ilmu agama, dan memberi peringatan kepada kaumnya apabila mereka kembali."
+
+Mengenal Ulama Dunia · Musim 3 · Episod 32
+#daudfathani #hikayatulama #mengenalulama #patani #kitabjawi
+```
+
+## Episod 33: Syeikh Ahmad Khatib al-Minangkabawi
+
+**Judul:** Hikayat Imam Masjidil Haram dari Ranah Minang: Syeikh Ahmad Khatib al-Minangkabawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Bertakbirlah: Allahu Akbar.
+
+Sebermula di kampung Koto Tuo, di luhak Agam, Minangkabau, pada tahun seribu dua ratus tujuh puluh enam Hijrah, lahirlah Ahmad bin 'Abdul Lathif. Tatkala masih muda, dibawalah ia oleh ayahandanya ke Makkah, lalu tinggallah ia di sana menuntut ilmu.
+
+Syahdan berguru ia dengan Sayyid Bakri Syatha dan Sayyid Ahmad Zaini Dahlan, hingga diangkat menjadi imam dan khatib di Masjidil Haram.
+
+Hatta datanglah anak-anak Jawi berguru kepadanya, antaranya Kiai Hasyim Asy'ari dan Kiai Ahmad Dahlan, yang kemudian membuka jalan ilmu di Nusantara. Wafatlah ia di Makkah dan dimakamkan di al-Ma'la.
+
+Maka tamatlah hikayat musim yang ketiga.
+
+"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama."
+
+Mengenal Ulama Dunia · Musim 3 · Episod 33
+#ahmadkhatib #hikayatulama #mengenalulama #minangkabau #ulamanusantara
 ```
