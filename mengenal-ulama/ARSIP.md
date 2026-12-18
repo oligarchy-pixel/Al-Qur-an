@@ -4,6 +4,8 @@ Siri video pendek (9:16) tentang 23 ulama dari 15 negara asal, dalam dua musim. 
 
 Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas kini, kemas kini juga arsip ini.
 
+Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada dalam [`JUDUL-KAPSYEN-KLASIK.md`](JUDUL-KAPSYEN-KLASIK.md).
+
 ## Indeks
 
 | Ep | Musim | Ulama | Negara asal | Tahun | Durasi | Narasi | Folder |
@@ -48,6 +50,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 
 ## Episod 01: Imam Asy-Syafi'i
 
+**Hikayat Yatim dari Gaza: Imam Asy-Syafi'i rahimahullah**
+
 *Yatim dari Gaza, imam bagi dunia* · Palestin → Mesir · 150–204 H · Musim 1
 
 **Fail:** [`ep01-imam-asy-syafii.mp4`](ep01-imam-asy-syafii/ep01-imam-asy-syafii.mp4) · [`NASKAH.md`](ep01-imam-asy-syafii/NASKAH.md) · [`cover-cerah-hd.png`](ep01-imam-asy-syafii/cover-cerah-hd.png)
@@ -88,6 +92,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 ---
 
 ## Episod 02: Imam al-Bukhari
+
+**Hikayat Penjaga Hadis dari Bukhara: Imam al-Bukhari rahimahullah**
 
 *1,080 guru · 1 kitab paling sahih* · Uzbekistan · 194–256 H · Musim 1
 
@@ -139,6 +145,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 ---
 
 ## Episod 03: Syeikh Yusuf al-Makassari
+
+**Hikayat Tuanta Salamaka: Syeikh Yusuf al-Makassari rahimahullah**
 
 *Tahanan Belanda, akar Islam di Afrika* · Indonesia → Afrika Selatan · 1626–1699 M · Musim 1
 
@@ -193,6 +201,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 
 ## Episod 04: Imam an-Nawawi
 
+**Hikayat Imam Muda dari Nawa: Imam an-Nawawi rahimahullah**
+
 *Wafat 45 tahun, kitabnya abadi* · Syria · 631–676 H · Musim 1
 
 **Fail:** [`ep04-imam-an-nawawi.mp4`](ep04-imam-an-nawawi/ep04-imam-an-nawawi.mp4) · [`NASKAH.md`](ep04-imam-an-nawawi/NASKAH.md) · [`cover-cerah-hd.png`](ep04-imam-an-nawawi/cover-cerah-hd.png)
@@ -243,6 +253,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 ---
 
 ## Episod 05: Imam Malik bin Anas
+
+**Hikayat Imam Darul Hijrah: Imam Malik bin Anas rahimahullah**
 
 *Imam Darul Hijrah, guru Imam asy-Syafi'i* · Arab Saudi · 93–179 H · Musim 1
 
@@ -296,6 +308,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 
 ## Episod 06: Imam Abu Hanifah
 
+**Hikayat Saudagar Sutera dari Kufah: Imam Abu Hanifah rahimahullah**
+
 *Menolak jawatan, memilih penjara* · Irak · 80–150 H · Musim 1
 
 **Fail:** [`ep06-imam-abu-hanifah.mp4`](ep06-imam-abu-hanifah/ep06-imam-abu-hanifah.mp4) · [`NASKAH.md`](ep06-imam-abu-hanifah/NASKAH.md) · [`cover-cerah-hd.png`](ep06-imam-abu-hanifah/cover-cerah-hd.png)
@@ -347,6 +361,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 ---
 
 ## Episod 07: Imam Ahmad bin Hanbal
+
+**Hikayat Imam yang Teguh di Hari Mihnah: Imam Ahmad bin Hanbal rahimahullah**
 
 *Teguh ketika disebat dan dipenjara* · Irak · 164–241 H · Musim 1
 
@@ -400,6 +416,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 
 ## Episod 08: Imam al-Ghazali
 
+**Hikayat Hujjatul Islam yang Mencari Ikhlas: Imam al-Ghazali rahimahullah**
+
 *Hujjatul Islam yang mencari ikhlas* · Iran · 450–505 H · Musim 1
 
 **Fail:** [`ep08-imam-al-ghazali.mp4`](ep08-imam-al-ghazali/ep08-imam-al-ghazali.mp4) · [`NASKAH.md`](ep08-imam-al-ghazali/NASKAH.md) · [`cover-cerah-hd.png`](ep08-imam-al-ghazali/cover-cerah-hd.png)
@@ -450,6 +468,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 ---
 
 ## Episod 09: Al-Hafiz Ibnu Hajar
+
+**Hikayat Pengarang Fathul Bari: Al-Hafiz Ibnu Hajar al-'Asqalani rahimahullah**
 
 *25 tahun menulis Fathul Bari* · Mesir · 773–852 H · Musim 1
 
@@ -503,6 +523,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 
 ## Episod 10: Syah Waliyullah ad-Dihlawi
 
+**Hikayat Penterjemah Al-Qur'an dari Delhi: Syah Waliyullah ad-Dihlawi rahimahullah**
+
 *Membawa Al-Qur'an dekat kepada umat* · India · 1703–1762 M · Musim 1
 
 **Fail:** [`ep10-syah-waliyullah-ad-dihlawi.mp4`](ep10-syah-waliyullah-ad-dihlawi/ep10-syah-waliyullah-ad-dihlawi.mp4) · [`NASKAH.md`](ep10-syah-waliyullah-ad-dihlawi/NASKAH.md) · [`cover-cerah-hd.png`](ep10-syah-waliyullah-ad-dihlawi/cover-cerah-hd.png)
@@ -551,6 +573,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 ---
 
 ## Episod 11: Syeikh Usman dan Fodio
+
+**Hikayat Guru yang Berjalan di Tanah Hausa: Syeikh Usman dan Fodio rahimahullah**
 
 *Pembaharu dari Afrika Barat* · Nigeria · 1754–1817 M · Musim 1
 
@@ -601,6 +625,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 
 ## Episod 12: Syeikh Nawawi al-Bantani
 
+**Hikayat Anak Tanara, Penghulu Ulama Hijaz: Syeikh Nawawi al-Bantani rahimahullah**
+
 *Anak Banten, Penghulu Ulama Hijaz* · Indonesia → Makkah · 1813–1897 M · Musim 1
 
 **Fail:** [`ep12-syeikh-nawawi-al-bantani.mp4`](ep12-syeikh-nawawi-al-bantani/ep12-syeikh-nawawi-al-bantani.mp4) · [`NASKAH.md`](ep12-syeikh-nawawi-al-bantani/NASKAH.md) · [`cover-cerah-hd.png`](ep12-syeikh-nawawi-al-bantani/cover-cerah-hd.png)
@@ -650,6 +676,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 ---
 
 ## Episod 13: Syeikh Arsyad al-Banjari
+
+**Hikayat Datu Kalampayan: Syeikh Muhammad Arsyad al-Banjari rahimahullah**
 
 *Datu Kalampayan, kebanggaan Nusantara* · Indonesia · 1710–1812 M · Musim 1
 
@@ -703,6 +731,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 
 ## Episod 14: Imam Muslim bin al-Hajjaj
 
+**Hikayat Penyaring Tiga Ratus Ribu Hadis: Imam Muslim bin al-Hajjaj rahimahullah**
+
 *300,000 hadis disaring dalam 15 tahun* · Iran · 204–261 H · Musim 2
 
 **Fail:** [`ep14-imam-muslim.mp4`](ep14-imam-muslim/ep14-imam-muslim.mp4) · [`NASKAH.md`](ep14-imam-muslim/NASKAH.md) · [`cover-cerah-hd.png`](ep14-imam-muslim/cover-cerah-hd.png)
@@ -754,6 +784,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 
 ## Episod 15: Al-Hafiz Ibnu Katsir
 
+**Hikayat Ahli Tafsir dari Syam: Al-Hafiz Ibnu Katsir rahimahullah**
+
 *Tafsirnya dibaca di seluruh dunia* · Syria · 701–774 H · Musim 2
 
 **Fail:** [`ep15-ibnu-katsir.mp4`](ep15-ibnu-katsir/ep15-ibnu-katsir.mp4) · [`NASKAH.md`](ep15-ibnu-katsir/NASKAH.md) · [`cover-cerah-hd.png`](ep15-ibnu-katsir/cover-cerah-hd.png)
@@ -804,6 +836,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 
 ## Episod 16: Imam al-Qurthubi
 
+**Hikayat Anak Cordoba yang Berhijrah: Imam al-Qurthubi rahimahullah**
+
 *Dari Cordoba yang jatuh ke bumi Mesir* · Sepanyol → Mesir · w. 671 H · Musim 2
 
 **Fail:** [`ep16-imam-al-qurthubi.mp4`](ep16-imam-al-qurthubi/ep16-imam-al-qurthubi.mp4) · [`NASKAH.md`](ep16-imam-al-qurthubi/NASKAH.md) · [`cover-cerah-hd.png`](ep16-imam-al-qurthubi/cover-cerah-hd.png)
@@ -852,6 +886,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 ---
 
 ## Episod 17: Imam as-Suyuti
+
+**Hikayat Pengarang Lima Ratus Kitab: Imam as-Suyuti rahimahullah**
 
 *Lebih 500 karya dari tepi Sungai Nil* · Mesir · 849–911 H · Musim 2
 
@@ -905,6 +941,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 
 ## Episod 18: Al-Qadhi 'Iyadh
 
+**Hikayat Pengarang Asy-Syifa: Al-Qadhi 'Iyadh rahimahullah**
+
 *Penulis Asy-Syifa, kebanggaan Maghribi* · Maghribi · 476–544 H · Musim 2
 
 **Fail:** [`ep18-al-qadhi-iyadh.mp4`](ep18-al-qadhi-iyadh/ep18-al-qadhi-iyadh.mp4) · [`NASKAH.md`](ep18-al-qadhi-iyadh/NASKAH.md) · [`cover-cerah-hd.png`](ep18-al-qadhi-iyadh/cover-cerah-hd.png)
@@ -954,6 +992,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 ---
 
 ## Episod 19: Imam al-Haddad
+
+**Hikayat Buta Mata, Terang Hati: Imam al-Haddad rahimahullah**
 
 *Penyusun Ratib al-Haddad* · Yaman · 1044–1132 H · Musim 2
 
@@ -1005,6 +1045,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 
 ## Episod 20: Badiuzzaman Said Nursi
 
+**Hikayat Cahaya dari Balik Penjara: Badiuzzaman Said Nursi rahimahullah**
+
 *Menulis cahaya dari balik penjara* · Turki · 1877–1960 M · Musim 2
 
 **Fail:** [`ep20-badiuzzaman-said-nursi.mp4`](ep20-badiuzzaman-said-nursi/ep20-badiuzzaman-said-nursi.mp4) · [`NASKAH.md`](ep20-badiuzzaman-said-nursi/NASKAH.md) · [`cover-cerah-hd.png`](ep20-badiuzzaman-said-nursi/cover-cerah-hd.png)
@@ -1053,6 +1095,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 ---
 
 ## Episod 21: Tok Kenali
+
+**Hikayat Anak Yatim dari Kenali: Tok Kenali rahimahullah**
 
 *Anak yatim, guru Tanah Melayu* · Malaysia · 1868–1933 M · Musim 2
 
@@ -1105,6 +1149,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 
 ## Episod 22: KH Hasyim Asy'ari
 
+**Hikayat Hadratussyeikh dari Jombang: KH Hasyim Asy'ari rahimahullah**
+
 *Pengasas Nahdlatul Ulama* · Indonesia · 1871–1947 M · Musim 2
 
 **Fail:** [`ep22-kh-hasyim-asyari.mp4`](ep22-kh-hasyim-asyari/ep22-kh-hasyim-asyari.mp4) · [`NASKAH.md`](ep22-kh-hasyim-asyari/NASKAH.md) · [`cover-cerah-hd.png`](ep22-kh-hasyim-asyari/cover-cerah-hd.png)
@@ -1155,6 +1201,8 @@ Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas ki
 ---
 
 ## Episod 23: Buya Hamka
+
+**Hikayat Tafsir dari Penjara: Buya Hamka rahimahullah**
 
 *Tafsir dari penjara, hati yang memaafkan* · Indonesia · 1908–1981 M · Musim 2
 
