@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 43. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 53. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -51,6 +51,16 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 41 | Hikayat Anak Yatim dari Kota Fes: Syeikh Ahmad Zarruq rahimahullah |
 | 42 | Hikayat Ulama yang Meninggalkan Jawatan: Imam al-Birgivi rahimahullah |
 | 43 | Hikayat Muhaddith dari Tanah Jawa: Syeikh Mahfuz at-Tarmasi rahimahullah |
+| 44 | Hikayat Penghulu Tabi'in: Imam al-Hasan al-Basri rahimahullah |
+| 45 | Hikayat Amirul Mukminin dalam Hadis: Imam Sufyan ats-Tsauri rahimahullah |
+| 46 | Hikayat Imam Negeri Mesir yang Pemurah: al-Laits bin Sa'd rahimahullah |
+| 47 | Hikayat Alim, Saudagar dan Mujahid: 'Abdullah bin al-Mubarak rahimahullah |
+| 48 | Hikayat Imam yang Menanggalkan Jubah di Atas Mimbar: Abu al-Hasan al-Asy'ari rahimahullah |
+| 49 | Hikayat Imam Dua Tanah Haram: al-Juwaini rahimahullah |
+| 50 | Hikayat Penulis Tafsir Besar dari Negeri Rayy: Fakhruddin ar-Razi rahimahullah |
+| 51 | Hikayat Imam dari Negeri Granada: asy-Syathibi rahimahullah |
+| 52 | Hikayat Qadhi yang Mengembara Separuh Dunia: Ibnu Bathuthah rahimahullah |
+| 53 | Hikayat Ulama Patani di Tanah Suci: Syeikh Ahmad al-Fathani rahimahullah |
 
 ---
 
@@ -961,4 +971,216 @@ Maka tamatlah hikayat musim yang keempat.
 
 Mengenal Ulama Dunia · Musim 4 · Episod 43
 #mahfuztarmasi #hikayatulama #mengenalulama #pacitan #ulamanusantara
+```
+
+## Episod 44: Imam Hasan al-Basri
+
+**Judul:** Hikayat Penghulu Tabi'in: Imam al-Hasan al-Basri rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di negeri Madinah, pada tahun dua puluh satu Hijrah, lahirlah seorang anak bernama al-Hasan. Adapun ibunya khadam kepada Ummul Mukminin Ummu Salamah, dan Khalifah Umar mendoakannya supaya difahamkan dalam agama.
+
+Syahdan berpindahlah ia ke negeri Basrah. Maka penuhlah majlisnya dengan para penuntut, dan beranilah ia menegur kezaliman al-Hajjaj.
+
+Hatta pada bulan Rejab tahun seratus sepuluh Hijrah, kembalilah ia ke rahmatullah. Maka diiringilah jenazahnya oleh seisi negeri, sehingga tiada solat Asar berjemaah di masjid jami'.
+
+"Dan kehidupan dunia ini tidak lain hanyalah kesenangan yang memperdaya."
+
+Mengenal Ulama Dunia · Musim 5 · Episod 44
+#hasanalbasri #hikayatulama #mengenalulama #tabiin #basrah
+```
+
+## Episod 45: Imam Sufyan ats-Tsauri
+
+**Judul:** Hikayat Amirul Mukminin dalam Hadis: Imam Sufyan ats-Tsauri rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Kufah, pada tahun sembilan puluh tujuh Hijrah, lahirlah Sufyan bin Sa'id. Adapun bondanya memintal benang supaya anakandanya dapat menuntut ilmu.
+
+Syahdan berguru ia kepada enam ratus orang guru, hingga digelar Amirul Mukminin dalam hadis. Ditolaknya jawatan qadhi, lalu murkalah khalifah al-Mansur dan menyuruh didirikan tiang salib baginya.
+
+Hatta wafatlah al-Mansur sebelum sampai ke Makkah. Maka bersembunyilah Sufyan di Basrah, dan di sanalah ia kembali ke rahmatullah.
+
+"Dan sesiapa yang bertakwa kepada Allah, nescaya Dia menjadikan baginya jalan keluar."
+
+Mengenal Ulama Dunia · Musim 5 · Episod 45
+#sufyanatsauri #hikayatulama #mengenalulama #kufah #hadis
+```
+
+## Episod 46: Imam al-Laits bin Sa'd
+
+**Judul:** Hikayat Imam Negeri Mesir yang Pemurah: al-Laits bin Sa'd rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Alhamdulillah.
+
+Sebermula di Qarqasyandah, negeri Mesir, pada tahun sembilan puluh empat Hijrah, lahirlah al-Laits bin Sa'd. Mengajilah ia di Fusthath, lalu berangkat menunaikan haji dan menadah hadis daripada 'Atha', Nafi' dan az-Zuhri.
+
+Syahdan menjadilah ia mufti seisi negeri Mesir. Ditolaknya jawatan gabenor, dan berutus suratlah ia dengan Imam Malik di Madinah.
+
+Adapun hartanya melimpah, tetapi tiada pernah wajib zakat atasnya, kerana habis disedekahkannya sebelum cukup setahun.
+
+"Perumpamaan orang yang membelanjakan hartanya di jalan Allah seperti sebiji benih yang menumbuhkan tujuh tangkai."
+
+Mengenal Ulama Dunia · Musim 5 · Episod 46
+#allaitsbinsaad #hikayatulama #mengenalulama #mesir #sedekah
+```
+
+## Episod 47: Imam 'Abdullah bin al-Mubarak
+
+**Judul:** Hikayat Alim, Saudagar dan Mujahid: 'Abdullah bin al-Mubarak rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahil-'azim.
+
+Sebermula di negeri Marw, tanah Khurasan, pada tahun seratus lapan belas Hijrah, lahirlah 'Abdullah bin al-Mubarak. Tatkala umurnya dua puluh tahun, berangkatlah ia menuntut ilmu ke Iraq, Hijaz, Syam, Mesir dan Yaman.
+
+Syahdan adalah ia seorang saudagar yang kaya, maka dibelanjakannya hartanya kepada para ulama. Berjagalah pula ia di benteng sempadan, lalu dikirimnya syair kepada Fudhail bin 'Iyadh.
+
+Hatta pulanglah ia dari medan jihad, lalu kembali ke rahmatullah di Hit, di tebing Sungai Furat.
+
+"Dan berjihadlah kamu pada jalan Allah dengan jihad yang sebenar-benarnya."
+
+Mengenal Ulama Dunia · Musim 5 · Episod 47
+#ibnualmubarak #hikayatulama #mengenalulama #khurasan #hadis
+```
+
+## Episod 48: Imam Abu al-Hasan al-Asy'ari
+
+**Judul:** Hikayat Imam yang Menanggalkan Jubah di Atas Mimbar: Abu al-Hasan al-Asy'ari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Amantu billahi wa rusulih.
+
+Sebermula di negeri Basrah, pada tahun dua ratus enam puluh Hijrah, lahirlah 'Ali bin Isma'il, daripada zuriat sahabat Abu Musa al-Asy'ari. Adapun ayah tirinya Abu 'Ali al-Jubba'i, penghulu kaum Muktazilah, maka belajarlah ia ilmu kalam daripadanya.
+
+Syahdan timbullah keraguan di dalam hatinya, lalu berkurunglah ia di rumah lima belas hari lamanya. Hatta pada hari Jumaat naiklah ia ke atas mimbar, ditanggalkannya jubahnya, lalu kembalilah ia kepada Sunnah.
+
+Maka berpindahlah ia ke Baghdad, dan di sanalah ia kembali ke rahmatullah.
+
+"Wahai Tuhan kami, janganlah Engkau pesongkan hati kami setelah Engkau beri petunjuk."
+
+Mengenal Ulama Dunia · Musim 5 · Episod 48
+#asyari #hikayatulama #mengenalulama #ahlisunnah #akidah
+```
+
+## Episod 49: Imam al-Haramain al-Juwaini
+
+**Judul:** Hikayat Imam Dua Tanah Haram: al-Juwaini rahimahullah
+
+**Kapsyen:**
+
+```text
+Berdoalah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Nisyapur, tanah Khurasan, pada tahun empat ratus sembilan belas Hijrah, lahirlah 'Abdul Malik bin 'Abdullah al-Juwaini. Adapun ayahandanya sangat memelihara kehalalan makan minumnya.
+
+Syahdan tatkala fitnah melanda negerinya, berangkatlah ia ke Baghdad, lalu mengajar di Makkah dan Madinah empat tahun lamanya, maka digelarlah ia Imam al-Haramain.
+
+Hatta kembalilah ia ke Nisyapur, mengajar di Madrasah Nizhamiyyah hampir tiga puluh tahun, dan antara muridnya Imam al-Ghazali. Tatkala ia wafat, empat ratus muridnya memecahkan pena dan dakwat.
+
+"Allah mengangkat orang-orang yang beriman di antara kamu dan yang diberi ilmu beberapa darjat."
+
+Mengenal Ulama Dunia · Musim 5 · Episod 49
+#imamalharamain #hikayatulama #mengenalulama #nisyapur #usulfiqh
+```
+
+## Episod 50: Imam Fakhruddin ar-Razi
+
+**Judul:** Hikayat Penulis Tafsir Besar dari Negeri Rayy: Fakhruddin ar-Razi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Hasbunallah wa ni'mal wakil.
+
+Sebermula di negeri Rayy, pada tahun lima ratus empat puluh empat Hijrah, lahirlah Muhammad bin 'Umar, anak khatib negeri itu. Mengajilah ia daripada ayahandanya, lalu mendalami ilmu kalam dan tafsir.
+
+Syahdan mengembaralah ia ke Khawarizm dan Bukhara, hingga menetap di negeri Herat, dimuliakan oleh Sultan Khawarizm Syah. Dikarangnya Mafatih al-Ghaib, tafsir yang amat besar.
+
+Hatta menjelang ajalnya, berwasiatlah ia bahawa jalan yang paling dekat itu ialah jalan al-Quran. Maka wafatlah ia pada Hari Raya Aidilfitri.
+
+"Maka tidakkah mereka mentadabbur al-Quran?"
+
+Mengenal Ulama Dunia · Musim 5 · Episod 50
+#fakhruddinarrazi #hikayatulama #mengenalulama #tafsir #herat
+```
+
+## Episod 51: Imam asy-Syathibi
+
+**Judul:** Hikayat Imam dari Negeri Granada: asy-Syathibi rahimahullah
+
+**Kapsyen:**
+
+```text
+Berselawatlah: Allahumma salli 'ala Muhammad.
+
+Sebermula di negeri Granada, benteng terakhir umat Islam di tanah Andalus, lahirlah Ibrahim bin Musa asy-Syathibi. Adapun ia tiada pernah keluar dari negerinya, melainkan menuntut ilmu daripada ulama-ulama Granada jua.
+
+Syahdan ditegurnya amalan yang tiada berasaskan Sunnah, maka dituduhlah ia dengan berbagai-bagai tuduhan. Tetapi teguhlah ia, lalu dikarangnya kitab al-I'tisham.
+
+Hatta dikarangnya pula kitab al-Muwafaqat, yang menerangkan maksud dan hikmah syariat. Maka wafatlah ia di Granada pada tahun tujuh ratus sembilan puluh Hijrah.
+
+"Kemudian Kami jadikan engkau di atas suatu syariat daripada urusan agama, maka ikutilah ia."
+
+Mengenal Ulama Dunia · Musim 5 · Episod 51
+#syathibi #hikayatulama #mengenalulama #andalus #maqasidsyariah
+```
+
+## Episod 52: Ibnu Bathuthah
+
+**Judul:** Hikayat Qadhi yang Mengembara Separuh Dunia: Ibnu Bathuthah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanalladzi sakhkhara lana hadza.
+
+Sebermula di negeri Tangier, tanah Maghribi, pada tahun tujuh ratus tiga Hijrah, lahirlah Muhammad bin 'Abdullah, yang masyhur dengan nama Ibnu Bathuthah. Tatkala umurnya dua puluh dua tahun, keluarlah ia seorang diri hendak mengerjakan haji.
+
+Syahdan tiada ia pulang, melainkan mengembara ke Iraq, Parsi, Afrika dan Asia Tengah, hingga dilantik menjadi qadhi di Delhi dan di Kepulauan Maladewa. Singgahlah ia di negeri Samudera Pasai, dan dipujinya sultan negeri itu sebagai raja yang alim.
+
+Hatta pulanglah ia ke Fez setelah dua puluh empat tahun lamanya, lalu diceritakannya segala perjalanannya kepada Ibnu Juzai.
+
+"Katakanlah: Berjalanlah di muka bumi, lalu perhatikanlah bagaimana Allah memulakan ciptaan."
+
+Mengenal Ulama Dunia · Musim 5 · Episod 52
+#ibnubathuthah #hikayatulama #mengenalulama #samuderapasai #rihlah
+```
+
+## Episod 53: Syeikh Ahmad al-Fathani
+
+**Judul:** Hikayat Ulama Patani di Tanah Suci: Syeikh Ahmad al-Fathani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallah walhamdulillah.
+
+Sebermula di Kampung Jambu, negeri Patani, pada tahun seribu dua ratus tujuh puluh dua Hijrah, lahirlah Wan Ahmad bin Muhammad Zain. Tatkala umurnya empat tahun, dibawalah ia oleh ayahanda bondanya belayar ke Makkah.
+
+Syahdan menuntutlah ia di Masjidil Haram, lalu belajar ilmu perubatan di Baitul Maqdis dan mengaji di al-Azhar negeri Mesir.
+
+Hatta kembalilah ia ke Makkah, dilantik mengawasi percetakan kitab-kitab Melayu, dan antara muridnya Tok Kenali. Maka wafatlah ia di Mina pada hari Tasyrik, dan dimakamkan di al-Ma'la.
+
+Maka tamatlah hikayat musim yang kelima.
+
+"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama."
+
+Mengenal Ulama Dunia · Musim 5 · Episod 53
+#ahmadalfathani #hikayatulama #mengenalulama #patani #kitabjawi
 ```

@@ -1,6 +1,6 @@
 # Arsip Mengenal Ulama Dunia
 
-Siri video pendek (9:16) tentang 43 ulama dari 20 negara asal, dalam empat musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
+Siri video pendek (9:16) tentang 53 ulama dari 20 negara asal, dalam lima musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
 
 Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas kini, kemas kini juga arsip ini.
 
@@ -53,18 +53,28 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 | 41 | 4 | Syeikh Ahmad Zarruq | Maghribi → Libya | 846–899 H | 2:00 | Belum | [`ep41-syeikh-ahmad-zarruq`](ep41-syeikh-ahmad-zarruq/) |
 | 42 | 4 | Imam al-Birgivi | Turki | 929–981 H | 2:00 | Belum | [`ep42-imam-al-birgivi`](ep42-imam-al-birgivi/) |
 | 43 | 4 | Syeikh Mahfuz at-Tarmasi | Indonesia → Makkah | 1285–1338 H | 2:00 | Belum | [`ep43-syeikh-mahfuz-at-tarmasi`](ep43-syeikh-mahfuz-at-tarmasi/) |
+| 44 | 5 | Imam Hasan al-Basri | Arab Saudi → Irak | 21–110 H | 2:00 | Belum | [`ep44-imam-hasan-al-basri`](ep44-imam-hasan-al-basri/) |
+| 45 | 5 | Imam Sufyan ats-Tsauri | Irak | 97–161 H | 2:00 | Belum | [`ep45-imam-sufyan-ats-tsauri`](ep45-imam-sufyan-ats-tsauri/) |
+| 46 | 5 | Imam al-Laits bin Sa'd | Mesir | 94–175 H | 2:00 | Belum | [`ep46-imam-al-laits-bin-saad`](ep46-imam-al-laits-bin-saad/) |
+| 47 | 5 | Imam 'Abdullah bin al-Mubarak | Turkmenistan → Irak | 118–181 H | 2:00 | Belum | [`ep47-abdullah-bin-al-mubarak`](ep47-abdullah-bin-al-mubarak/) |
+| 48 | 5 | Imam Abu al-Hasan al-Asy'ari | Irak | 260–324 H | 2:00 | Belum | [`ep48-imam-abu-al-hasan-al-asyari`](ep48-imam-abu-al-hasan-al-asyari/) |
+| 49 | 5 | Imam al-Haramain al-Juwaini | Iran | 419–478 H | 2:00 | Belum | [`ep49-imam-al-haramain-al-juwaini`](ep49-imam-al-haramain-al-juwaini/) |
+| 50 | 5 | Imam Fakhruddin ar-Razi | Iran → Afghanistan | 544–606 H | 2:00 | Belum | [`ep50-imam-fakhruddin-ar-razi`](ep50-imam-fakhruddin-ar-razi/) |
+| 51 | 5 | Imam asy-Syathibi | Sepanyol | w. 790 H | 2:00 | Belum | [`ep51-imam-asy-syathibi`](ep51-imam-asy-syathibi/) |
+| 52 | 5 | Ibnu Bathuthah | Maghribi | 703–±770 H | 2:00 | Belum | [`ep52-ibnu-bathuthah`](ep52-ibnu-bathuthah/) |
+| 53 | 5 | Syeikh Ahmad al-Fathani | Thailand (Patani) → Makkah | 1272–1325 H | 2:00 | Belum | [`ep53-syeikh-ahmad-al-fathani`](ep53-syeikh-ahmad-al-fathani/) |
 
-**Ringkasan:** 43 ulama · 20 negara asal · rentang 699 M hingga 1998 M · jumlah ±87 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
+**Ringkasan:** 53 ulama · 20 negara asal · rentang 642 M hingga 1998 M · jumlah ±107 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
 
 ## Mengikut wilayah
 
-- **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40)
-- **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37)
+- **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48)
+- **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37), Imam 'Abdullah bin al-Mubarak (Ep 47), Imam al-Haramain al-Juwaini (Ep 49), Imam Fakhruddin ar-Razi (Ep 50)
 - **Asia Selatan:** Syah Waliyullah ad-Dihlawi (Ep 10)
 - **Afrika:** Syeikh Usman dan Fodio (Ep 11), Syeikh Muhammad al-Amin asy-Syinqiti (Ep 29)
-- **Andalus & Maghribi:** Imam al-Qurthubi (Ep 16), Al-Qadhi 'Iyadh (Ep 18), Ibnu Rusyd (Ep 27), Ibnu Khaldun (Ep 28), Imam Ibnu 'Abdil Barr (Ep 38), Syeikh Ahmad Zarruq (Ep 41)
+- **Andalus & Maghribi:** Imam al-Qurthubi (Ep 16), Al-Qadhi 'Iyadh (Ep 18), Ibnu Rusyd (Ep 27), Ibnu Khaldun (Ep 28), Imam Ibnu 'Abdil Barr (Ep 38), Syeikh Ahmad Zarruq (Ep 41), Imam asy-Syathibi (Ep 51), Ibnu Bathuthah (Ep 52)
 - **Anatolia:** Badiuzzaman Said Nursi (Ep 20), Imam al-Birgivi (Ep 42)
-- **Nusantara:** Syeikh Yusuf al-Makassari (Ep 03), Syeikh Nawawi al-Bantani (Ep 12), Syeikh Arsyad al-Banjari (Ep 13), Tok Kenali (Ep 21), KH Hasyim Asy'ari (Ep 22), Buya Hamka (Ep 23), Syeikh 'Abdurrauf as-Singkili (Ep 31), Syeikh Daud al-Fathani (Ep 32), Syeikh Ahmad Khatib al-Minangkabawi (Ep 33), Syeikh Mahfuz at-Tarmasi (Ep 43)
+- **Nusantara:** Syeikh Yusuf al-Makassari (Ep 03), Syeikh Nawawi al-Bantani (Ep 12), Syeikh Arsyad al-Banjari (Ep 13), Tok Kenali (Ep 21), KH Hasyim Asy'ari (Ep 22), Buya Hamka (Ep 23), Syeikh 'Abdurrauf as-Singkili (Ep 31), Syeikh Daud al-Fathani (Ep 32), Syeikh Ahmad Khatib al-Minangkabawi (Ep 33), Syeikh Mahfuz at-Tarmasi (Ep 43), Syeikh Ahmad al-Fathani (Ep 53)
 
 ---
 
@@ -2350,5 +2360,539 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 - Episod penutup Musim 4.
 
 **Rujukan:** Muhammad Mahfuz at-Tarmasi, Kifayat al-Mustafid dan Manhaj Dzawi an-Nazhar; 'Abdullah Mirdad Abu al-Khair, Al-Mukhtashar min Kitab Nasyr an-Nur waz-Zahr; Azyumardi Azra, Jaringan Ulama.
+
+---
+
+## Episod 44: Imam Hasan al-Basri
+
+**Hikayat Penghulu Tabi'in: Imam al-Hasan al-Basri rahimahullah**
+
+*Penghulu para tabi'in* · Arab Saudi → Irak · 21–110 H · Musim 5
+
+**Fail:** [`ep44-imam-hasan-al-basri.mp4`](ep44-imam-hasan-al-basri/ep44-imam-hasan-al-basri.mp4) · [`NASKAH.md`](ep44-imam-hasan-al-basri/NASKAH.md) · [`cover-cerah-hd.png`](ep44-imam-hasan-al-basri/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Sa'id al-Hasan bin Abi al-Hasan Yasar al-Basri |
+| Nama | al-Hasan bin Abi al-Hasan Yasar |
+| Lahir | 21 H / 642 M · Madinah |
+| Wafat | Rejab 110 H / 728 M · Basrah |
+| Usia | ±88 tahun |
+| Gelaran | Sayyid at-Tabi'in |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Astaghfirullahal-'azim. Hari jenazahnya diusung, masjid Basrah tiada solat Asar berjemaah.
+
+**Biodata.** Di Madinah, pada tahun dua puluh satu Hijrah, lahirlah al-Hasan bin Abi al-Hasan al-Basri, rahimahullah, penghulu para tabi'in.
+
+**Madinah.** Ibunya, Khairah, ialah khadam Ummul Mukminin Ummu Salamah. Khalifah Umar mendoakannya: Ya Allah, fahamkanlah dia dalam agama, dan jadikanlah dia dicintai manusia. Setelah dewasa, beliau berpindah ke Basrah.
+
+**Basrah.** Di Basrah beliau menetap. Pernah ke Khurasan sebagai jurutulis gabenornya, dan beliau sempat bertemu ramai sahabat Rasulullah sallallahu 'alaihi wasallam.
+
+**Majlis ilmu.** Halaqahnya di masjid Basrah dipenuhi penuntut. Beliau berani menegur kezaliman al-Hajjaj. Dari majlisnya, Wasil bin 'Atha' memisahkan diri, lalu lahirlah Muktazilah. Beliau juga menulis surat nasihat kepada Umar bin 'Abdul 'Aziz.
+
+**Hikmah.** Beliau tidak meninggalkan kitab, tetapi kata-katanya dicatat oleh para ulama. Antaranya: Wahai anak Adam, engkau hanyalah himpunan hari; apabila berlalu sehari, berlalulah sebahagian dirimu.
+
+**Akhir hayat.** Beliau wafat di Basrah pada bulan Rejab, tahun seratus sepuluh Hijrah. Seluruh penduduk Basrah mengiringi jenazahnya. Seratus hari kemudian, Ibnu Sirin pula menyusul.
+
+**Penutup.** Allah berfirman: "Dan kehidupan dunia ini tidak lain hanyalah kesenangan yang memperdaya." Episod seterusnya: dari Kufah, Amirul Mukminin dalam hadis yang lari daripada jawatan.
+
+### Catatan data
+
+- Lahir 21 H di Madinah, dua tahun sebelum akhir pemerintahan Umar; ayahnya Yasar, maula Zaid bin Tsabit; ibunya Khairah, maula Ummu Salamah (adz-Dzahabi, Siyar A'lam an-Nubala', 4/563 dst.).
+- Doa Umar: «اللهم فقهه في الدين وحببه إلى الناس» (Siyar).
+- Pernah menjadi jurutulis ar-Rabi' bin Ziyad, gabenor Khurasan (Siyar).
+- Menegur al-Hajjaj dan bersembunyi daripadanya; Wasil bin 'Atha' memisahkan diri daripada majlisnya — asal nama Muktazilah (asy-Syahrastani, al-Milal wan-Nihal).
+- Surat al-Hasan kepada Umar bin 'Abdul 'Aziz tentang sifat imam yang adil diriwayatkan dalam Ibnu 'Abd Rabbih, al-'Iqd al-Farid.
+- «يا ابن آدم إنما أنت أيام، كلما ذهب يوم ذهب بعضك» — Abu Nu'aim, Hilyat al-Auliya' 2/148.
+- Wafat Rejab 110 H; Humaid ath-Thawil: jenazahnya diiringi semua orang sehingga solat Asar tidak didirikan di masjid jami' (Ibnu Khallikan, Wafayat al-A'yan 2/72).
+- Ibnu Sirin wafat 100 hari selepas al-Hasan (Siyar).
+- Ayat «وما الحياة الدنيا إلا متاع الغرور» — Surah Ali 'Imran, ayat 185.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala'; Ibnu Khallikan, Wafayat al-A'yan; Abu Nu'aim, Hilyat al-Auliya'; Ibnu Sa'd, Ath-Thabaqat al-Kubra.
+
+---
+
+## Episod 45: Imam Sufyan ats-Tsauri
+
+**Hikayat Amirul Mukminin dalam Hadis: Imam Sufyan ats-Tsauri rahimahullah**
+
+*Amirul Mukminin dalam hadis* · Irak · 97–161 H · Musim 5
+
+**Fail:** [`ep45-imam-sufyan-ats-tsauri.mp4`](ep45-imam-sufyan-ats-tsauri/ep45-imam-sufyan-ats-tsauri.mp4) · [`NASKAH.md`](ep45-imam-sufyan-ats-tsauri/NASKAH.md) · [`cover-cerah-hd.png`](ep45-imam-sufyan-ats-tsauri/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Abdillah Sufyan bin Sa'id bin Masruq ats-Tsauri al-Kufi |
+| Nama | Sufyan bin Sa'id bin Masruq |
+| Lahir | 97 H / 716 M · Kufah |
+| Wafat | Sya'ban 161 H / 778 M · Basrah |
+| Usia | ±64 tahun |
+| Gelaran | Amirul Mukminin fil-Hadis |
+
+**Karya:** Al-Jami' al-Kabir · Al-Jami' ash-Shaghir · Tafsir ats-Tsauri
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: La hawla wa la quwwata illa billah. Khalifah menyiapkan tiang salib untuknya; khalifah wafat dahulu.
+
+**Biodata.** Di Kufah, Iraq, pada tahun sembilan puluh tujuh Hijrah, lahirlah Sufyan bin Sa'id ats-Tsauri, rahimahullah.
+
+**Kufah.** Ayahnya seorang ahli hadis. Ibunya berkata: Wahai anakku, tuntutlah ilmu; aku menanggungmu dengan alat pemintal benangku. Sejak muda, beliau menghafal dan meriwayatkan hadis.
+
+**Guru-guru.** Beliau berguru dengan al-A'masy, Abu Ishaq as-Sabi'i, dan di Makkah dengan 'Amr bin Dinar. Dikatakan, gurunya mencapai enam ratus orang.
+
+**Lari daripada jawatan.** Beliau menolak jawatan qadhi. Khalifah al-Mansur memerintahkan tiang salib didirikan untuknya di Makkah. Sufyan bersumpah, al-Mansur tidak akan memasukinya. Benarlah, al-Mansur wafat sebelum sampai ke Makkah.
+
+**Karya.** Para ulama menggelarnya Amirul Mukminin dalam hadis. Beliau menyusun al-Jami' al-Kabir dan Tafsir ats-Tsauri. Katanya: Tiada yang paling sukar aku rawat selain niatku, kerana ia sentiasa berbolak-balik.
+
+**Akhir hayat.** Beliau bersembunyi di Basrah, dan wafat di rumah muridnya, 'Abdurrahman bin Mahdi, pada bulan Sya'ban, tahun seratus enam puluh satu Hijrah. Antara muridnya, Ibnu al-Mubarak, Waki' dan Yahya al-Qatthan.
+
+**Penutup.** Allah berfirman: "Dan sesiapa yang bertakwa kepada Allah, nescaya Dia menjadikan baginya jalan keluar." Episod seterusnya: dari Mesir, imam yang dikatakan lebih faqih daripada Imam Malik.
+
+### Catatan data
+
+- Lahir 97 H di Kufah (pendapat yang masyhur); ayahnya Sa'id bin Masruq ats-Tsauri, perawi hadis yang thiqah (adz-Dzahabi, Siyar A'lam an-Nubala', 7/229 dst.).
+- Kata ibunya: «يا بني اطلب العلم وأنا أكفيك بمغزلي» (Ibnu al-Jauzi, Shifat ash-Shafwah).
+- Guru: al-A'masy, Abu Ishaq as-Sabi'i, Manshur bin al-Mu'tamir, 'Amr bin Dinar dan lain-lain; adz-Dzahabi: dikatakan jumlah gurunya enam ratus orang.
+- Digelar «أمير المؤمنين في الحديث» oleh Syu'bah, Ibnu 'Uyainah, Abu 'Ashim dan Yahya bin Ma'in.
+- Kisah al-Mansur mengutus tukang kayu mendirikan tiang salib untuk Sufyan di Makkah, sumpah Sufyan, dan kematian al-Mansur sebelum memasuki Makkah (158 H): Siyar 7/251–252; Abu Nu'aim, Hilyat al-Auliya'.
+- «ما عالجت شيئا أشد علي من نيتي، لأنها تتقلب علي» — Hilyat al-Auliya' 7/5.
+- Karya: al-Jami' al-Kabir, al-Jami' ash-Shaghir, Tafsir ats-Tsauri (bercetak).
+- Wafat di Basrah dalam persembunyian, Sya'ban 161 H, di rumah 'Abdurrahman bin Mahdi (Siyar).
+- Murid: 'Abdullah bin al-Mubarak, Waki' bin al-Jarrah, Yahya bin Sa'id al-Qatthan, 'Abdurrahman bin Mahdi.
+- Ayat «ومن يتق الله يجعل له مخرجا» — Surah ath-Thalaq, ayat 2.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala'; Abu Nu'aim, Hilyat al-Auliya'; Ibnu al-Jauzi, Shifat ash-Shafwah; al-Khathib al-Baghdadi, Tarikh Baghdad.
+
+---
+
+## Episod 46: Imam al-Laits bin Sa'd
+
+**Hikayat Imam Negeri Mesir yang Pemurah: al-Laits bin Sa'd rahimahullah**
+
+*Imam ahli Mesir yang pemurah* · Mesir · 94–175 H · Musim 5
+
+**Fail:** [`ep46-imam-al-laits-bin-saad.mp4`](ep46-imam-al-laits-bin-saad/ep46-imam-al-laits-bin-saad.mp4) · [`NASKAH.md`](ep46-imam-al-laits-bin-saad/NASKAH.md) · [`cover-cerah-hd.png`](ep46-imam-al-laits-bin-saad/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu al-Harits al-Laits bin Sa'd bin 'Abdirrahman al-Fahmi al-Mishri |
+| Nama | al-Laits bin Sa'd bin 'Abdirrahman |
+| Lahir | Sya'ban 94 H / 713 M · Qarqasyandah, Mesir |
+| Wafat | 15 Sya'ban 175 H / 791 M · Fusthath |
+| Usia | ±81 tahun |
+| Gelaran | Imam Ahli Mesir |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Alhamdulillah. Pendapatannya puluhan ribu dinar setahun, tetapi tidak pernah wajib zakat.
+
+**Biodata.** Di Qarqasyandah, Mesir, pada tahun sembilan puluh empat Hijrah, lahirlah al-Laits bin Sa'd, rahimahullah, imam ahli Mesir.
+
+**Mesir.** Keluarganya maula kabilah Fahm. Beliau membesar di Fusthath, kota ilmu Mesir, dan berguru dengan ulama besarnya, Yazid bin Abi Habib.
+
+**Hijaz.** Pada tahun seratus tiga belas Hijrah, beliau menunaikan haji, lalu mendengar hadis daripada 'Atha', Nafi' dan Ibnu Syihab az-Zuhri.
+
+**Imam Mesir.** Beliau menjadi mufti seluruh Mesir, dan menolak jawatan gabenor daripada Khalifah al-Mansur. Beliau berutus surat ilmu dengan Imam Malik. Imam asy-Syafi'i berkata: Al-Laits lebih faqih daripada Malik, tetapi murid-muridnya tidak memelihara mazhabnya.
+
+**Kemurahan.** Pendapatannya besar, tetapi hartanya habis disedekahkan sebelum cukup setahun. Seorang wanita meminta sedikit madu, diberinya sebekas penuh. Setiap tahun, beliau mengirim seratus dinar kepada Imam Malik.
+
+**Akhir hayat.** Beliau wafat di Fusthath pada pertengahan Sya'ban, tahun seratus tujuh puluh lima Hijrah, dan dimakamkan di al-Qarafah. Mazhabnya tidak berkembang, tetapi ilmunya terus dinukil para ulama.
+
+**Penutup.** Allah berfirman: "Perumpamaan orang yang membelanjakan hartanya di jalan Allah seperti sebiji benih yang menumbuhkan tujuh tangkai." Episod seterusnya: dari Marw, pedagang, ulama dan pejuang.
+
+### Catatan data
+
+- Lahir Sya'ban 94 H di Qarqasyandah (Qalqasyandah), kira-kira empat farsakh dari Fusthath; maula keluarga Khalid bin Tsabit al-Fahmi (adz-Dzahabi, Siyar A'lam an-Nubala', 8/136 dst.; Ibnu Khallikan, Wafayat al-A'yan 4/127).
+- Guru di Mesir: Yazid bin Abi Habib dan lain-lain. Haji pada 113 H dan mendengar daripada 'Atha' bin Abi Rabah, Ibnu Abi Mulaikah, Nafi' maula Ibnu 'Umar dan Ibnu Syihab az-Zuhri (Siyar).
+- Menolak jawatan gabenor Mesir yang ditawarkan al-Mansur (Siyar).
+- Surat al-Laits kepada Imam Malik tentang amalan ahli Madinah dinukil sepenuhnya oleh Ibnu al-Qayyim, I'lam al-Muwaqqi'in.
+- Ke Baghdad pada 161 H (al-Khathib al-Baghdadi, Tarikh Baghdad).
+- Asy-Syafi'i: «الليث أفقه من مالك إلا أن أصحابه لم يقوموا به» (Siyar; Ibnu Khallikan).
+- Pendapatan tahunannya puluhan ribu dinar (riwayat berbeza tentang jumlahnya) tetapi tidak pernah wajib zakat kerana sentiasa disedekahkan; kisah madu: «سألت على قدرها ونعطيها على قدر نعمة الله علينا» (Siyar).
+- Mengirim seratus dinar setiap tahun kepada Imam Malik (Siyar).
+- Wafat hari Jumaat, 15 Sya'ban 175 H (sebahagian menyebut 14 Sya'ban); dimakamkan di al-Qarafah ash-Shughra (Ibnu Khallikan).
+- Ayat «مثل الذين ينفقون أموالهم في سبيل الله كمثل حبة أنبتت سبع سنابل» — Surah al-Baqarah, ayat 261.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala'; Ibnu Khallikan, Wafayat al-A'yan; Ibnu Hajar, Ar-Rahmah al-Ghaitsiyyah bit-Tarjamah al-Laitsiyyah; Ibnu al-Qayyim, I'lam al-Muwaqqi'in.
+
+---
+
+## Episod 47: Imam 'Abdullah bin al-Mubarak
+
+**Hikayat Alim, Saudagar dan Mujahid: 'Abdullah bin al-Mubarak rahimahullah**
+
+*Alim, pedagang dan mujahid* · Turkmenistan → Irak · 118–181 H · Musim 5
+
+**Fail:** [`ep47-abdullah-bin-al-mubarak.mp4`](ep47-abdullah-bin-al-mubarak/ep47-abdullah-bin-al-mubarak.mp4) · [`NASKAH.md`](ep47-abdullah-bin-al-mubarak/NASKAH.md) · [`cover-cerah-hd.png`](ep47-abdullah-bin-al-mubarak/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Abdirrahman 'Abdullah bin al-Mubarak bin Wadhih al-Hanzhali al-Marwazi |
+| Nama | 'Abdullah bin al-Mubarak bin Wadhih |
+| Lahir | 118 H / 736 M · Marw, Khurasan |
+| Wafat | Ramadan 181 H / 797 M · Hit, Iraq |
+| Usia | ±63 tahun |
+| Gelaran | Alim, pedagang dan mujahid |
+
+**Karya:** Az-Zuhd war-Raqa'iq · Kitab al-Jihad · Al-Musnad
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanallahil-'azim. Pedagang kaya yang membiayai para ulama, lalu wafat pulang dari medan jihad.
+
+**Biodata.** Di Marw, Khurasan, pada tahun seratus lapan belas Hijrah, lahirlah 'Abdullah bin al-Mubarak, rahimahullah.
+
+**Marw.** Ayahnya berketurunan Turk, ibunya dari Khawarizm. Beliau mula menuntut ilmu ketika berusia dua puluh tahun, lalu tidak pernah berhenti sehingga akhir hayatnya.
+
+**Rihlah.** Beliau mengembara ke Iraq, Hijaz, Syam, Mesir dan Yaman, berguru dengan Sufyan ats-Tsauri, Imam Malik, al-Laits dan Abu Hanifah. Katanya, beliau menulis daripada empat ribu guru.
+
+**Pedagang.** Beliau pedagang yang kaya, dan hartanya membiayai para ulama. Kepada Fudhail bin 'Iyadh beliau berkata: Jika bukan kerana kamu semua, aku tidak berdagang. Katanya lagi: Sanad itu sebahagian daripada agama.
+
+**Medan jihad.** Beliau berjaga di benteng sempadan, Tarsus. Dari sana beliau menghantar syair kepada Fudhail: Wahai ahli ibadah di dua Tanah Haram, jika engkau melihat kami, tentu engkau tahu ibadahmu bagai bermain-main.
+
+**Akhir hayat.** Pulang dari medan jihad, beliau wafat di Hit, di tebing Sungai Furat, pada bulan Ramadan, tahun seratus lapan puluh satu Hijrah, dalam usia enam puluh tiga tahun.
+
+**Penutup.** Allah berfirman: "Dan berjihadlah kamu pada jalan Allah dengan jihad yang sebenar-benarnya." Episod seterusnya: dari Basrah, murid tokoh Muktazilah yang kembali kepada Sunnah.
+
+### Catatan data
+
+- Lahir 118 H di Marw; ayahnya Mubarak berketurunan Turk, maula Bani Hanzhalah; ibunya dari Khawarizm (adz-Dzahabi, Siyar A'lam an-Nubala', 8/378 dst.).
+- Mula menuntut ilmu pada usia dua puluh tahun (Siyar).
+- Mengembara ke Hijaz, Iraq, Syam, Mesir, Yaman dan Khurasan; guru: Sufyan ats-Tsauri, Malik, al-Laits bin Sa'd, Abu Hanifah, al-Auza'i, Hisyam bin 'Urwah dan lain-lain.
+- «حملت العلم عن أربعة آلاف شيخ، فرويت عن ألف شيخ» (Siyar).
+- Kepada Fudhail: «لولاك وأصحابك ما اتجرت» (al-Khathib, Tarikh Baghdad).
+- «الإسناد من الدين، ولولا الإسناد لقال من شاء ما شاء» — Muqaddimah Sahih Muslim.
+- Syair «يا عابد الحرمين لو أبصرتنا…» dihantar dari Tarsus kepada Fudhail bin 'Iyadh, diriwayatkan Muhammad bin Ibrahim bin Abi Sukainah (Ibnu 'Asakir, Tarikh Dimasyq).
+- Karya: Kitab az-Zuhd war-Raqa'iq, Kitab al-Jihad, al-Musnad (bercetak).
+- Wafat di Hit, Ramadan 181 H, sewaktu pulang dari peperangan; usia 63 tahun (Siyar; Ibnu Khallikan).
+- Ayat «وجاهدوا في الله حق جهاده» — Surah al-Hajj, ayat 78.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala'; al-Khathib al-Baghdadi, Tarikh Baghdad; Ibnu 'Asakir, Tarikh Dimasyq; Muslim, Muqaddimah Sahih Muslim.
+
+---
+
+## Episod 48: Imam Abu al-Hasan al-Asy'ari
+
+**Hikayat Imam yang Menanggalkan Jubah di Atas Mimbar: Abu al-Hasan al-Asy'ari rahimahullah**
+
+*Kembali dari Muktazilah kepada Sunnah* · Irak · 260–324 H · Musim 5
+
+**Fail:** [`ep48-imam-abu-al-hasan-al-asyari.mp4`](ep48-imam-abu-al-hasan-al-asyari/ep48-imam-abu-al-hasan-al-asyari.mp4) · [`NASKAH.md`](ep48-imam-abu-al-hasan-al-asyari/NASKAH.md) · [`cover-cerah-hd.png`](ep48-imam-abu-al-hasan-al-asyari/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu al-Hasan 'Ali bin Isma'il bin Abi Bisyr Ishaq al-Asy'ari al-Yamani al-Basri |
+| Nama | 'Ali bin Isma'il bin Ishaq |
+| Lahir | 260 H / 874 M · Basrah |
+| Wafat | 324 H / 936 M · Baghdad |
+| Usia | ±64 tahun |
+| Nasab | Keturunan sahabat Abu Musa al-Asy'ari |
+
+**Karya:** Al-Ibanah · Maqalat al-Islamiyyin · Al-Luma'
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Amantu billahi wa rusulih. Berdiri di atas mimbar, menanggalkan jubahnya, lalu meninggalkan Muktazilah.
+
+**Biodata.** Di Basrah, pada tahun dua ratus enam puluh Hijrah, lahirlah Abu al-Hasan 'Ali bin Isma'il al-Asy'ari, rahimahullah.
+
+**Basrah.** Beliau keturunan sahabat Nabi, Abu Musa al-Asy'ari. Ibunya berkahwin dengan Abu 'Ali al-Jubba'i, tokoh besar Muktazilah, lalu daripadanyalah beliau belajar ilmu kalam.
+
+**Muktazilah.** Beliau menjadi murid dan pembela utama gurunya. Namun keraguan timbul, terutama dalam persoalan tiga bersaudara yang tidak mampu dijawab oleh al-Jubba'i.
+
+**Mimbar Basrah.** Beliau berkurung di rumah lima belas hari, meneliti dalil. Kemudian pada hari Jumaat beliau naik ke mimbar masjid Basrah, menanggalkan jubahnya dan berkata: Aku tinggalkan fahamanku dahulu seperti aku menanggalkan jubah ini.
+
+**Baghdad.** Beliau berpindah ke Baghdad, menulis al-Ibanah, Maqalat al-Islamiyyin dan al-Luma'. Katanya: Agama yang kami pegang ialah berpegang teguh dengan Kitab Allah dan sunnah Nabi-Nya.
+
+**Akhir hayat.** Beliau wafat di Baghdad pada tahun tiga ratus dua puluh empat Hijrah. Pesannya: Aku tidak mengkafirkan seorang pun ahli kiblat. Mazhabnya diteruskan oleh al-Baqillani, al-Juwaini dan al-Ghazali.
+
+**Penutup.** Allah berfirman: "Wahai Tuhan kami, janganlah Engkau pesongkan hati kami setelah Engkau beri petunjuk." Episod seterusnya: dari Nisyapur, Imam dua Tanah Haram, guru kepada al-Ghazali.
+
+### Catatan data
+
+- Lahir 260 H di Basrah (ada pendapat 270 H); keturunan Abu Musa al-Asy'ari (Ibnu 'Asakir, Tabyin Kadzib al-Muftari; Ibnu Khallikan, Wafayat al-A'yan 3/284).
+- Ibunya berkahwin dengan Abu 'Ali al-Jubba'i selepas kematian ayahnya; beliau belajar kalam Muktazilah daripadanya (Ibnu 'Asakir).
+- Kisah tiga bersaudara (seorang mukmin, seorang kafir dan seorang yang mati kecil) dalam perdebatan dengan al-Jubba'i — as-Subki, Thabaqat asy-Syafi'iyyah al-Kubra 3/356.
+- Berkurung di rumah lima belas hari, kemudian naik ke mimbar masjid jami' Basrah pada hari Jumaat, menanggalkan bajunya dan mengumumkan peninggalannya daripada Muktazilah (Ibnu 'Asakir, Tabyin; Ibnu Khallikan).
+- Karya: al-Ibanah 'an Ushul ad-Diyanah, Maqalat al-Islamiyyin wa Ikhtilaf al-Mushallin, al-Luma' fir-Radd 'ala Ahl az-Zaigh wal-Bida'.
+- «قولنا الذي نقول به وديانتنا التي ندين بها التمسك بكتاب الله ربنا عز وجل وبسنة نبينا محمد ﷺ» — al-Ibanah.
+- Wafat di Baghdad 324 H (pendapat yang paling masyhur; ada yang menyebut 330 H); dimakamkan antara al-Karkh dan Bab al-Bashrah (Ibnu Khallikan).
+- Kata-kata akhir riwayat Zahir bin Ahmad as-Sarakhsi: «اشهد علي أني لا أكفر أحدا من أهل القبلة» — adz-Dzahabi, Siyar A'lam an-Nubala' 15/88.
+- Ayat «ربنا لا تزغ قلوبنا بعد إذ هديتنا» — Surah Ali 'Imran, ayat 8.
+
+**Rujukan:** Ibnu 'Asakir, Tabyin Kadzib al-Muftari; Ibnu Khallikan, Wafayat al-A'yan; as-Subki, Thabaqat asy-Syafi'iyyah al-Kubra; adz-Dzahabi, Siyar A'lam an-Nubala'.
+
+---
+
+## Episod 49: Imam al-Haramain al-Juwaini
+
+**Hikayat Imam Dua Tanah Haram: al-Juwaini rahimahullah**
+
+*Guru kepada Imam al-Ghazali* · Iran · 419–478 H · Musim 5
+
+**Fail:** [`ep49-imam-al-haramain-al-juwaini.mp4`](ep49-imam-al-haramain-al-juwaini/ep49-imam-al-haramain-al-juwaini.mp4) · [`NASKAH.md`](ep49-imam-al-haramain-al-juwaini/NASKAH.md) · [`cover-cerah-hd.png`](ep49-imam-al-haramain-al-juwaini/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu al-Ma'ali 'Abdul Malik bin 'Abdullah bin Yusuf al-Juwaini an-Naisaburi |
+| Nama | 'Abdul Malik bin 'Abdullah al-Juwaini |
+| Lahir | 18 Muharram 419 H / 1028 M · Nisyapur |
+| Wafat | 25 Rabi'ul Akhir 478 H / 1085 M · Nisyapur |
+| Usia | ±59 tahun |
+| Gelaran | Imam al-Haramain |
+
+**Karya:** Nihayat al-Mathlab · Al-Burhan · Al-Waraqat
+
+### Kisah
+
+**Pembuka.** Berdoalah: Rabbi zidni 'ilma. Hari beliau wafat, empat ratus muridnya memecahkan pena dan dakwat.
+
+**Biodata.** Di Nisyapur, Khurasan, pada tahun empat ratus sembilan belas Hijrah, lahirlah 'Abdul Malik bin 'Abdullah al-Juwaini, rahimahullah.
+
+**Nisyapur.** Ayahnya, Abu Muhammad al-Juwaini, seorang faqih Syafi'i, sangat menjaga kehalalan susu dan makanan anaknya. Apabila ayahnya wafat, beliau menggantikan kerusi mengajarnya sebelum berusia dua puluh tahun.
+
+**Hijrah.** Apabila fitnah melanda Nisyapur, beliau keluar ke Baghdad, kemudian mengajar dan berfatwa di Makkah dan Madinah. Maka beliau digelar Imam al-Haramain, imam dua Tanah Haram.
+
+**Nizhamiyyah.** Nizham al-Mulk membina Madrasah Nizhamiyyah di Nisyapur untuknya, dan beliau mengajar di sana hampir tiga puluh tahun. Antara muridnya, Imam al-Ghazali, Ilkiya al-Harrasi dan al-Khawafi.
+
+**Karya.** Beliau menulis Nihayat al-Mathlab dalam fiqh Syafi'i, al-Burhan dalam usul fiqh, dan al-Waraqat, ringkasan usul fiqh yang masih dihafal penuntut hingga hari ini.
+
+**Akhir hayat.** Beliau wafat pada bulan Rabi'ul Akhir, tahun empat ratus tujuh puluh lapan Hijrah. Jenazahnya dibawa ke Nisyapur, dan empat ratus muridnya memecahkan pena dan dakwat kerana dukacita.
+
+**Penutup.** Allah berfirman: "Allah mengangkat orang-orang yang beriman di antara kamu dan yang diberi ilmu beberapa darjat." Episod seterusnya: dari Rayy, penulis tafsir yang besar dan wasiatnya yang menyentuh.
+
+### Catatan data
+
+- Lahir 18 Muharram 419 H; wafat malam Rabu 25 Rabi'ul Akhir 478 H di Busytaniqan, sebuah kampung Nisyapur, lalu dibawa ke Nisyapur (Ibnu Khallikan, Wafayat al-A'yan 3/167–170).
+- Ayahnya, Abu Muhammad 'Abdullah bin Yusuf al-Juwaini (w. 438 H), faqih Syafi'i; kisah ayahnya memuntahkan susu wanita lain daripada mulut anaknya — as-Subki, Thabaqat asy-Syafi'iyyah al-Kubra 5/168.
+- Menggantikan tempat mengajar ayahnya ketika belum berusia dua puluh tahun (Ibnu Khallikan).
+- Keluar dari Nisyapur ketika fitnah terhadap golongan Asy'ari, ke Baghdad, lalu tinggal di Makkah dan Madinah empat tahun mengajar dan berfatwa — maka digelar Imam al-Haramain (Ibnu Khallikan; as-Subki).
+- Nizham al-Mulk membina Madrasah Nizhamiyyah di Nisyapur; beliau mengajar di sana hampir tiga puluh tahun (Ibnu Khallikan).
+- Murid: Abu Hamid al-Ghazali, Ilkiya al-Harrasi, Abu al-Muzhaffar al-Khawafi.
+- Karya: Nihayat al-Mathlab fi Dirayat al-Madzhab, al-Burhan fi Ushul al-Fiqh, al-Waraqat, al-Irsyad, Ghiyats al-Umam.
+- «وكان تلامذته يومئذ قريبا من أربعمائة نفس، فكسروا محابرهم وأقلامهم» — Ibnu Khallikan.
+- Ayat «يرفع الله الذين آمنوا منكم والذين أوتوا العلم درجات» — Surah al-Mujadilah, ayat 11.
+
+**Rujukan:** Ibnu Khallikan, Wafayat al-A'yan; as-Subki, Thabaqat asy-Syafi'iyyah al-Kubra; adz-Dzahabi, Siyar A'lam an-Nubala'; Ibnu 'Asakir, Tabyin Kadzib al-Muftari.
+
+---
+
+## Episod 50: Imam Fakhruddin ar-Razi
+
+**Hikayat Penulis Tafsir Besar dari Negeri Rayy: Fakhruddin ar-Razi rahimahullah**
+
+*Penulis Mafatih al-Ghaib* · Iran → Afghanistan · 544–606 H · Musim 5
+
+**Fail:** [`ep50-imam-fakhruddin-ar-razi.mp4`](ep50-imam-fakhruddin-ar-razi/ep50-imam-fakhruddin-ar-razi.mp4) · [`NASKAH.md`](ep50-imam-fakhruddin-ar-razi/NASKAH.md) · [`cover-cerah-hd.png`](ep50-imam-fakhruddin-ar-razi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Abdillah Muhammad bin 'Umar bin al-Husain at-Taimi al-Bakri ar-Razi, Fakhruddin |
+| Nama | Muhammad bin 'Umar bin al-Husain |
+| Lahir | 25 Ramadan 544 H / 1150 M · Rayy |
+| Wafat | 1 Syawal 606 H / 1210 M · Herat |
+| Usia | ±62 tahun |
+| Gelaran | Fakhruddin · Ibnu Khathib ar-Rayy |
+
+**Karya:** Mafatih al-Ghaib · Al-Mahshul · Manaqib asy-Syafi'i
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Hasbunallah wa ni'mal wakil. Menulis tafsir yang besar, lalu berwasiat: jalan terdekat ialah jalan al-Quran.
+
+**Biodata.** Di Rayy, berhampiran Tehran, pada tahun lima ratus empat puluh empat Hijrah, lahirlah Muhammad bin 'Umar, Fakhruddin ar-Razi, rahimahullah.
+
+**Rayy.** Ayahnya, Dhiya'uddin 'Umar, ialah khatib kota Rayy. Daripadanyalah beliau belajar fiqh Syafi'i dan usul, kemudian mendalami ilmu kalam, falsafah dan tafsir.
+
+**Rihlah.** Beliau mengembara ke Khawarizm dan berdebat dengan golongan Muktazilah, kemudian ke Bukhara dan Samarqand. Namanya masyhur sebagai pendebat yang hebat.
+
+**Herat.** Akhirnya beliau menetap di Herat, dimuliakan oleh Sultan Khawarizm Syah. Majlisnya dihadiri ramai penuntut dan pembesar, dan beliau berceramah dalam bahasa Arab dan Parsi.
+
+**Karya.** Beliau menulis Mafatih al-Ghaib, tafsir besar yang kini dicetak tiga puluh dua juzuk, al-Mahshul dalam usul fiqh, dan Manaqib al-Imam asy-Syafi'i.
+
+**Wasiat.** Menjelang wafat, beliau berkata: Aku dapati jalan kalam dan falsafah tidak menyembuhkan yang sakit; jalan yang paling dekat ialah jalan al-Quran. Beliau wafat di Herat pada Hari Raya Aidilfitri, tahun enam ratus enam Hijrah.
+
+**Penutup.** Allah berfirman: "Maka tidakkah mereka mentadabbur al-Quran?" Episod seterusnya: dari Granada, Andalus, ulama yang tidak pernah keluar negerinya, tetapi kitabnya dibaca seluruh dunia.
+
+### Catatan data
+
+- Lahir 25 Ramadan 544 H di Rayy (ada pendapat 543 H); wafat Isnin, Hari Raya Aidilfitri, 1 Syawal 606 H di Herat (Ibnu Khallikan, Wafayat al-A'yan 4/248–252).
+- Ayahnya, Dhiya'uddin 'Umar, khatib Rayy dan murid Abu Muhammad al-Baghawi melalui sanad fiqh; ar-Razi belajar daripadanya, kemudian dengan al-Kamal as-Simnani dan al-Majd al-Jili (Ibnu Khallikan; as-Subki, Thabaqat asy-Syafi'iyyah al-Kubra 8/81).
+- Mengembara ke Khawarizm (berdebat dengan Muktazilah) dan Ma Wara' an-Nahr; menetap di Herat dan dimuliakan Sultan 'Ala'uddin Khawarizm Syah (Ibnu Khallikan).
+- Berceramah dalam bahasa Arab dan Parsi (Ibnu Khallikan).
+- Karya: Mafatih al-Ghaib (at-Tafsir al-Kabir; sebahagian akhirnya disempurnakan oleh Syihabuddin al-Khuwayyi dan Najmuddin al-Qamuli), al-Mahshul fi 'Ilm al-Ushul, al-Mathalib al-'Aliyah, Asas at-Taqdis, Manaqib al-Imam asy-Syafi'i.
+- Mafatih al-Ghaib dalam cetakan Dar Ihya' at-Turats al-'Arabi: 32 juzuk.
+- «لقد تأملت الطرق الكلامية والمناهج الفلسفية، فما رأيتها تشفي عليلا، ولا تروي غليلا، ورأيت أقرب الطرق طريقة القرآن» — Aqsam al-Ladzdzat, dinukil adz-Dzahabi, Tarikh al-Islam, dan lain-lain.
+- Wasiatnya diimlakkan kepada muridnya Ibrahim bin Abi Bakr al-Ashfahani pada 21 Muharram 606 H (Ibnu Abi Ushaibi'ah, 'Uyun al-Anba'; as-Subki).
+- Ayat «أفلا يتدبرون القرآن» — Surah an-Nisa', ayat 82.
+
+**Rujukan:** Ibnu Khallikan, Wafayat al-A'yan; as-Subki, Thabaqat asy-Syafi'iyyah al-Kubra; adz-Dzahabi, Siyar A'lam an-Nubala' dan Tarikh al-Islam; Ibnu Abi Ushaibi'ah, 'Uyun al-Anba'.
+
+---
+
+## Episod 51: Imam asy-Syathibi
+
+**Hikayat Imam dari Negeri Granada: asy-Syathibi rahimahullah**
+
+*Penulis al-Muwafaqat* · Sepanyol · w. 790 H · Musim 5
+
+**Fail:** [`ep51-imam-asy-syathibi.mp4`](ep51-imam-asy-syathibi/ep51-imam-asy-syathibi.mp4) · [`NASKAH.md`](ep51-imam-asy-syathibi/NASKAH.md) · [`cover-cerah-hd.png`](ep51-imam-asy-syathibi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Ishaq Ibrahim bin Musa bin Muhammad al-Lakhmi al-Gharnathi asy-Syathibi |
+| Nama | Ibrahim bin Musa bin Muhammad |
+| Lahir | ±720 H / 1320 M · Granada |
+| Wafat | 8 Sya'ban 790 H / 1388 M · Granada |
+| Mazhab | Maliki |
+| Gelaran | Imam Maqasid Syariah |
+
+**Karya:** Al-Muwafaqat · Al-I'tisham · Al-Maqashid asy-Syafiyah
+
+### Kisah
+
+**Pembuka.** Berselawatlah: Allahumma salli 'ala Muhammad. Tidak pernah keluar dari Granada, tetapi kitabnya dibaca seluruh dunia.
+
+**Biodata.** Di Granada, Andalus, sekitar tahun tujuh ratus dua puluh Hijrah, lahirlah Abu Ishaq Ibrahim bin Musa asy-Syathibi, rahimahullah.
+
+**Granada.** Granada ketika itu benteng terakhir umat Islam di Andalus. Nisbahnya kepada Syathibah, kota asal keluarganya. Di Granadalah beliau membesar dan menuntut ilmu.
+
+**Guru-guru.** Beliau belajar bahasa Arab dengan Ibnu al-Fakhkhar al-Ilbiri, juga dengan Abu 'Abdillah al-Maqqari dan Ibnu Marzuq. Beliau tidak pernah mengembara keluar dari Granada.
+
+**Ujian.** Beliau mengajar dan berfatwa dalam mazhab Maliki, dan menegur amalan yang tidak berasaskan Sunnah. Beliau dituduh dengan pelbagai tuduhan, namun tetap teguh, dan kisah ujian itu dicatatnya dalam kitab al-I'tisham.
+
+**Al-Muwafaqat.** Kitab agungnya asalnya bernama at-Ta'rif bi Asrar at-Taklif. Seorang gurunya bermimpi melihatnya memegang kitab bernama al-Muwafaqat, lalu nama itulah yang dipilih. Di dalamnya, lima keperluan asas yang dipelihara syariat: agama, jiwa, keturunan, harta dan akal.
+
+**Akhir hayat.** Beliau wafat di Granada pada lapan Sya'ban, tahun tujuh ratus sembilan puluh Hijrah. Katanya: Tujuan syariat ialah mengeluarkan manusia daripada seruan hawa nafsunya, supaya dia menjadi hamba Allah dengan rela.
+
+**Penutup.** Allah berfirman: "Kemudian Kami jadikan engkau di atas suatu syariat daripada urusan agama, maka ikutilah ia." Episod seterusnya: dari Tangier, keluar mengerjakan haji, pulang dua puluh empat tahun kemudian.
+
+### Catatan data
+
+- Tarikh lahir tidak diketahui dengan pasti; para pengkaji menganggarkan sekitar 720 H. Wafat hari Selasa, 8 Sya'ban 790 H di Granada (Ahmad Baba at-Tinbukti, Nail al-Ibtihaj bi Tathriz ad-Dibaj).
+- Nisbah asy-Syathibi kepada Syathibah (Xàtiva), asal keluarganya; beliau sendiri lahir dan wafat di Granada pada zaman kerajaan Bani Nasr.
+- Guru: Abu 'Abdillah bin al-Fakhkhar al-Ilbiri (bahasa Arab), Abu 'Abdillah al-Maqqari (al-Jadd), Ibnu Marzuq al-Khathib, asy-Syarif at-Tilimsani, Abu Sa'id bin Lubb (Nail al-Ibtihaj).
+- Tidak pernah keluar dari Granada untuk menuntut ilmu.
+- Ujian dan tuduhan yang diterimanya kerana menegur amalan bid'ah (antaranya doa berjemaah yang dilazimkan selepas solat dan menyebut para khalifah dalam khutbah) dicatat dalam muqaddimah al-I'tisham.
+- Muqaddimah al-Muwafaqat: nama asal «at-Ta'rif bi Asrar at-Taklif» dan mimpi seorang gurunya yang melihatnya memegang kitab bernama «al-Muwafaqat».
+- Lima dharuriyyat: agama, jiwa, keturunan, harta dan akal (al-Muwafaqat, kitab al-Maqashid).
+- «المقصد الشرعي من وضع الشريعة إخراج المكلف عن داعية هواه، حتى يكون عبدا لله اختيارا، كما هو عبد لله اضطرارا» — al-Muwafaqat.
+- Bukan Imam asy-Syathibi pengarang matan qira'at asy-Syathibiyyah (al-Qasim bin Firruh, w. 590 H).
+- Ayat «ثم جعلناك على شريعة من الأمر فاتبعها» — Surah al-Jatsiyah, ayat 18.
+
+**Rujukan:** Asy-Syathibi, Al-Muwafaqat dan Al-I'tisham; Ahmad Baba at-Tinbukti, Nail al-Ibtihaj; Muhammad Makhluf, Syajarat an-Nur az-Zakiyyah.
+
+---
+
+## Episod 52: Ibnu Bathuthah
+
+**Hikayat Qadhi yang Mengembara Separuh Dunia: Ibnu Bathuthah rahimahullah**
+
+*Qadhi yang mengembara separuh dunia* · Maghribi · 703–±770 H · Musim 5
+
+**Fail:** [`ep52-ibnu-bathuthah.mp4`](ep52-ibnu-bathuthah/ep52-ibnu-bathuthah.mp4) · [`NASKAH.md`](ep52-ibnu-bathuthah/NASKAH.md) · [`cover-cerah-hd.png`](ep52-ibnu-bathuthah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Abdillah Muhammad bin 'Abdullah bin Muhammad al-Lawati ath-Thanji, Ibnu Bathuthah |
+| Nama | Muhammad bin 'Abdullah al-Lawati |
+| Lahir | 17 Rejab 703 H / 1304 M · Tangier |
+| Wafat | ±770 H / 1369 M · Maghribi |
+| Mazhab | Maliki · qadhi |
+| Kitab | Tuhfat an-Nuzzar (ar-Rihlah) |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanalladzi sakhkhara lana hadza. Keluar mengerjakan haji pada usia dua puluh dua tahun, pulang dua puluh empat tahun kemudian.
+
+**Biodata.** Di Tangier, Maghribi, pada tahun tujuh ratus tiga Hijrah, lahirlah Muhammad bin 'Abdullah al-Lawati, yang dikenali sebagai Ibnu Bathuthah, rahimahullah.
+
+**Tangier.** Beliau daripada keluarga ahli ilmu dan belajar fiqh Maliki. Pada dua Rejab, tahun tujuh ratus dua puluh lima Hijrah, beliau keluar seorang diri menuju Makkah, melalui Tunis, Iskandariah, Kaherah dan Damsyik.
+
+**Ke Timur.** Selepas menunaikan haji, beliau tidak pulang. Beliau meneruskan perjalanan ke Iraq, Parsi, Afrika Timur, Anatolia dan Asia Tengah, lalu menyeberang ke India.
+
+**Qadhi.** Di Delhi, beliau dilantik qadhi Maliki di istana Sultan Muhammad bin Tughluq, kemudian diutus sebagai duta ke negeri China. Dalam perjalanan itu, beliau menjadi qadhi di Kepulauan Maladewa.
+
+**Nusantara.** Beliau singgah di Samudera Pasai, Sumatera, dan memuji sultannya, al-Malik azh-Zhahir, seorang raja yang alim dan bermazhab Syafi'i. Lalu beliau belayar hingga ke Zaitun, China. Jaraknya dianggarkan seratus tujuh belas ribu kilometer.
+
+**Ar-Rihlah.** Beliau pulang ke Fez, lalu mengimlakkan kisahnya kepada Ibnu Juzai, dalam kitab Tuhfat an-Nuzzar, yang dikenali sebagai ar-Rihlah. Beliau wafat di Maghribi sekitar tahun tujuh ratus tujuh puluh Hijrah.
+
+**Penutup.** Allah berfirman: "Katakanlah: Berjalanlah di muka bumi, lalu perhatikanlah bagaimana Allah memulakan ciptaan." Episod seterusnya: dari Patani, ulama yang mengawasi percetakan kitab Melayu di Makkah.
+
+### Catatan data
+
+- Lahir 17 Rejab 703 H (24 Februari 1304 M) di Tangier; keluar dari Tangier pada hari Khamis, 2 Rejab 725 H, seorang diri, berusia 22 tahun (Ibnu Bathuthah, ar-Rihlah, permulaan kitab).
+- Laluan awal: Tilimsan, Bijayah, Tunis, Iskandariah, Kaherah, Syam, kemudian Madinah dan Makkah (haji 726 H).
+- Selepas itu: Iraq, Parsi, Yaman, Afrika Timur (Mogadishu, Kilwa), Anatolia, wilayah Golden Horde, Asia Tengah, dan India.
+- Dilantik qadhi Maliki di Delhi oleh Sultan Muhammad bin Tughluq; diutus sebagai duta ke China (743 H); menjadi qadhi di Kepulauan Maladewa (ar-Rihlah).
+- Di Samudera Pasai, beliau menyifatkan Sultan al-Malik azh-Zhahir sebagai raja yang alim, bermazhab Syafi'i, gemar majlis ilmu dan berjihad (ar-Rihlah).
+- Pulang ke Fez pada 750 H; kemudian ke Andalus (Granada) dan Mali.
+- Kitab «تحفة النظار في غرائب الأمصار وعجائب الأسفار» diimlakkan kepada Ibnu Juzai al-Kalbi atas perintah Sultan Abu 'Inan; siap pada 3 Zulhijjah 756 H.
+- Jarak perjalanan dianggarkan sekitar 117,000 km (anggaran sejarawan moden, cth. Ross E. Dunn, The Adventures of Ibn Battuta).
+- Tarikh wafat tidak pasti: 770 H (1368–69 M) atau 779 H (1377 M); beliau menjadi qadhi di sebuah kota di Maghribi pada akhir hayatnya.
+- Ayat «قل سيروا في الأرض فانظروا كيف بدأ الخلق» — Surah al-'Ankabut, ayat 20.
+
+**Rujukan:** Ibnu Bathuthah, Tuhfat an-Nuzzar fi Ghara'ib al-Amshar wa 'Aja'ib al-Asfar; Ibnu Hajar, Ad-Durar al-Kaminah; Ross E. Dunn, The Adventures of Ibn Battuta.
+
+---
+
+## Episod 53: Syeikh Ahmad al-Fathani
+
+**Hikayat Ulama Patani di Tanah Suci: Syeikh Ahmad al-Fathani rahimahullah**
+
+*Ulama Patani di Tanah Suci* · Thailand (Patani) → Makkah · 1272–1325 H · Musim 5
+
+**Fail:** [`ep53-syeikh-ahmad-al-fathani.mp4`](ep53-syeikh-ahmad-al-fathani/ep53-syeikh-ahmad-al-fathani.mp4) · [`NASKAH.md`](ep53-syeikh-ahmad-al-fathani/NASKAH.md) · [`cover-cerah-hd.png`](ep53-syeikh-ahmad-al-fathani/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Wan Ahmad bin Wan Muhammad Zain bin Wan Mustafa al-Fathani |
+| Nama | Wan Ahmad bin Wan Muhammad Zain |
+| Lahir | 5 Sya'ban 1272 H / 1856 M · Jambu, Patani |
+| Wafat | 11 Zulhijjah 1325 H / 1908 M · Mina |
+| Usia | ±53 tahun |
+| Gelaran | Pengawas percetakan Melayu, Makkah |
+
+**Karya:** Thayyib al-Ihsan · Al-Fatawa al-Fathaniyyah · Faridat al-Fara'id
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanallah walhamdulillah. Anak Patani yang mengawasi percetakan kitab Melayu di Makkah.
+
+**Biodata.** Di Kampung Jambu, Patani, pada tahun seribu dua ratus tujuh puluh dua Hijrah, lahirlah Syeikh Wan Ahmad bin Muhammad Zain al-Fathani, rahimahullah.
+
+**Patani.** Beliau daripada keluarga ulama Patani. Ketika berusia empat tahun, beliau dibawa oleh ibu bapanya belayar ke Makkah, dan membesar di Tanah Suci.
+
+**Rihlah ilmu.** Beliau belajar dengan ulama Masjidil Haram, mempelajari ilmu perubatan di Baitul Maqdis, kemudian menuntut di al-Azhar, Mesir.
+
+**Makkah.** Beliau mengajar di Masjidil Haram, dan dilantik mengawasi bahagian Melayu di percetakan kerajaan Makkah. Beliau menyemak dan mencetak kitab-kitab Jawi, termasuk karya Syeikh Daud al-Fathani. Antara muridnya, Tok Kenali.
+
+**Karya.** Beliau menulis Thayyib al-Ihsan fi Thibb al-Insan, kitab perubatan dalam bahasa Melayu, juga al-Fatawa al-Fathaniyyah dan Faridat al-Fara'id dalam akidah.
+
+**Akhir hayat.** Beliau wafat di Mina, pada sebelas Zulhijjah, tahun seribu tiga ratus dua puluh lima Hijrah, dan dimakamkan di al-Ma'la. Murid-muridnya menyebarkan ilmu di Patani, Kelantan dan Terengganu.
+
+**Penutup.** Allah berfirman: "Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama." Semoga Allah merahmati mereka semua. Tamat musim kelima.
+
+### Catatan data
+
+- Lahir 5 Sya'ban 1272 H (10 April 1856 M) di Kampung Jambu, Jerim, Patani; wafat 11 Zulhijjah 1325 H (14 Januari 1908 M) di Mina, dimakamkan di al-Ma'la (Wan Mohd. Shaghir Abdullah, Syeikh Ahmad al-Fathani: Pemikir Agung Melayu dan Islam).
+- Dibawa ke Makkah oleh ibu bapanya ketika berusia sekitar empat tahun (Wan Mohd. Shaghir Abdullah).
+- Belajar di Makkah, mempelajari perubatan di Baitul Maqdis, kemudian di al-Azhar, Mesir (Wan Mohd. Shaghir Abdullah).
+- Dilantik kerajaan Uthmaniyyah mengawasi dan menyemak cetakan kitab Melayu di Mathba'ah al-Miriyyah, Makkah; antara yang dicetak, karya-karya Syeikh Daud al-Fathani.
+- Murid: Tok Kenali (Haji Muhammad Yusuf, Kelantan) dan ramai ulama Patani, Kelantan dan Terengganu.
+- Karya: Thayyib al-Ihsan fi Thibb al-Insan (perubatan, bahasa Melayu), al-Fatawa al-Fathaniyyah, Faridat al-Fara'id (akidah), Hadiqat al-Azhar war-Rayahin.
+- Ayat «إنما يخشى الله من عباده العلماء» — Surah Fathir, ayat 28.
+- Episod penutup Musim 5.
+
+**Rujukan:** Wan Mohd. Shaghir Abdullah, Syeikh Ahmad al-Fathani: Pemikir Agung Melayu dan Islam; Ismail Che Daud, Tokoh-tokoh Ulama' Semenanjung Melayu; Azyumardi Azra, Jaringan Ulama.
 
 ---
