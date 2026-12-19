@@ -11,7 +11,10 @@ SLUG = os.path.basename(EP)
 VOICE = sys.argv[2] if len(sys.argv) > 2 else ('id-ID-ArdiNeural' if N == 1 else 'ms-MY-OsmanNeural')
 PROXY = os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy')
 SR = 48000
-JEDA = 0.55  # saat, untuk setiap tanda / /
+JEDA = 0.55
+# KLON=1 : warna suara ditukar kepada suara acuan (rakaman Ep2) dengan OpenVoice V2
+KLON = os.environ.get('KLON', '1') == '1'
+ACUAN = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'openvoice_klon', 'acuan-ep02.mp3')  # saat, untuk setiap tanda / /
 
 # Sebutan: hanya untuk suara (teks naskah tidak berubah)
 SEBUT = [
@@ -105,6 +108,19 @@ def main():
         seg.append((mula, w))
         print(f'  babak {k + 1:2d} {a:6.1f}-{b:6.1f}s  suara {L:5.2f}s  rate {rate:+d}%', flush=True)
 
+    if KLON:
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'openvoice_klon'))
+        import klon
+        tgt = klon.se_dari([ACUAN], os.path.join(os.path.dirname(ACUAN), 'se-acuan-ep02.pth'))
+        src = klon.conv().extract_se([w for _, w in seg])
+        baru = []
+        for i, (s0, w) in enumerate(seg):
+            o = os.path.join(tmp, f'klon{i}.wav')
+            klon.tukar(w, o, src, tgt)
+            baru.append((s0, o))
+        seg = baru
+        print('  warna suara ditukar kepada suara acuan Ep2 (OpenVoice)', flush=True)
+
     inp, flt = [], []
     for i, (s, w) in enumerate(seg):
         inp += ['-i', w]
@@ -129,7 +145,7 @@ def main():
         ins = ['-i', vid, '-i', voice]
     subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', f, '-map', '0:v', '-map', '[a]',
                     '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', str(SR), '-t', f'{T:.3f}', '-movflags', '+faststart', out], check=True)
-    print(f'SIAP {out}  ({dur(out):.1f}s, suara {VOICE})')
+    print(f'SIAP {out}  ({dur(out):.1f}s, suara {VOICE}{" + klon Ep2" if KLON else ""})')
 
 
 if __name__ == '__main__':
