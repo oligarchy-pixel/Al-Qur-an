@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 33. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 43. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -41,6 +41,16 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 31 | Hikayat Teungku Syiah Kuala, Penterjemah Kalam Allah ke Bahasa Melayu: Syeikh 'Abdurrauf as-Singkili rahimahullah |
 | 32 | Hikayat Pengarang Kitab Jawi dari Negeri Patani: Syeikh Daud al-Fathani rahimahullah |
 | 33 | Hikayat Imam Masjidil Haram dari Ranah Minang: Syeikh Ahmad Khatib al-Minangkabawi rahimahullah |
+| 34 | Hikayat Imam yang Memilih Hadis daripada Lima Ratus Ribu: Imam Abu Dawud rahimahullah |
+| 35 | Hikayat Imam dari Negeri Qazwin: Imam Ibnu Majah rahimahullah |
+| 36 | Hikayat Penulis Empat Puluh Helai Sehari: Imam ath-Thabari rahimahullah |
+| 37 | Hikayat Pembela Mazhab dari Negeri Baihaq: Imam al-Baihaqi rahimahullah |
+| 38 | Hikayat Hafiz Negeri Maghrib dari Cordoba: Imam Ibnu 'Abdil Barr rahimahullah |
+| 39 | Hikayat Anak Palestin Pengarang al-Mughni: Imam Ibnu Qudamah rahimahullah |
+| 40 | Hikayat Sultan Segala Ulama: Al-'Izz bin 'Abdissalam rahimahullah |
+| 41 | Hikayat Anak Yatim dari Kota Fes: Syeikh Ahmad Zarruq rahimahullah |
+| 42 | Hikayat Ulama yang Meninggalkan Jawatan: Imam al-Birgivi rahimahullah |
+| 43 | Hikayat Muhaddith dari Tanah Jawa: Syeikh Mahfuz at-Tarmasi rahimahullah |
 
 ---
 
@@ -739,4 +749,216 @@ Maka tamatlah hikayat musim yang ketiga.
 
 Mengenal Ulama Dunia · Musim 3 · Episod 33
 #ahmadkhatib #hikayatulama #mengenalulama #minangkabau #ulamanusantara
+```
+
+## Episod 34: Imam Abu Dawud
+
+**Judul:** Hikayat Imam yang Memilih Hadis daripada Lima Ratus Ribu: Imam Abu Dawud rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah Subhanallahi wa bihamdihi.
+
+Alkisah di negeri Sijistan, pada tahun dua ratus dua Hijrah, lahirlah Sulaiman bin al-Asy'ats. Maka mengembaralah ia ke Khurasan, Iraq, Hijaz, Syam dan Mesir, menadah hadis daripada ratusan orang guru.
+
+Syahdan berguru ia dengan Imam Ahmad bin Hanbal di Baghdad. Ditulisnya lima ratus ribu hadis, lalu dipilihnya empat ribu lapan ratus, maka jadilah Sunan Abu Dawud.
+
+Hatta berkata Ibrahim al-Harbi, dilembutkan hadis baginya sebagaimana dilembutkan besi bagi Nabi Daud. Wafatlah ia di Basrah pada tahun dua ratus tujuh puluh lima Hijrah.
+
+"Apa yang diberikan Rasul kepadamu, maka terimalah; dan apa yang dilarangnya, maka tinggalkanlah."
+
+Mengenal Ulama Dunia · Musim 4 · Episod 34
+#imamabudawud #sunanabudawud #hikayatulama #mengenalulama #hadis
+```
+
+## Episod 35: Imam Ibnu Majah
+
+**Judul:** Hikayat Imam dari Negeri Qazwin: Imam Ibnu Majah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah La ilaha illallah.
+
+Sebermula di negeri Qazwin, pada tahun dua ratus sembilan Hijrah, lahirlah Muhammad bin Yazid yang masyhur dengan nama Ibnu Majah. Setelah dewasa berangkatlah ia ke Iraq, Hijaz, Syam dan Mesir menuntut hadis.
+
+Syahdan berguru ia dengan Hisyam bin 'Ammar di Damsyik dan Abu Bakr bin Abi Syaibah, lalu pulang ke kampung halamannya membawa ilmu yang banyak.
+
+Hatta disusunnyalah Sunan Ibnu Majah, tiga puluh dua kitab dan seribu lima ratus bab, yang kemudian dijadikan kitab keenam dalam enam kitab hadis yang utama. Wafatlah ia di Qazwin pada bulan Ramadan, tahun dua ratus tujuh puluh tiga Hijrah.
+
+"Katakanlah: Adakah sama orang-orang yang mengetahui dengan orang-orang yang tidak mengetahui?"
+
+Mengenal Ulama Dunia · Musim 4 · Episod 35
+#imamibnumajah #sunanibnumajah #hikayatulama #mengenalulama #hadis
+```
+
+## Episod 36: Imam ath-Thabari
+
+**Judul:** Hikayat Penulis Empat Puluh Helai Sehari: Imam ath-Thabari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah Astaghfirullah.
+
+Alkisah di negeri Amol dalam wilayah Tabaristan, pada tahun dua ratus dua puluh empat Hijrah, lahirlah Muhammad bin Jarir. Tatkala berumur tujuh tahun telah hafallah ia akan al-Quran, dan pada umur dua belas tahun keluarlah ia menuntut ilmu.
+
+Syahdan mengembaralah ia ke Rayy, Baghdad, Syam dan Mesir, lalu menetap di Baghdad. Ditolaknya jawatan qadhi dan hadiah raja-raja.
+
+Hatta dikarangnyalah Jami' al-Bayan dan Tarikh ar-Rusul wal-Muluk; dikata orang, ditulisnya empat puluh helai setiap hari selama empat puluh tahun. Wafatlah ia di Baghdad pada tahun tiga ratus sepuluh Hijrah.
+
+"Sesungguhnya al-Quran ini memberi petunjuk ke jalan yang paling lurus."
+
+Mengenal Ulama Dunia · Musim 4 · Episod 36
+#imamthabari #tafsirthabari #hikayatulama #mengenalulama #tafsir
+```
+
+## Episod 37: Imam al-Baihaqi
+
+**Judul:** Hikayat Pembela Mazhab dari Negeri Baihaq: Imam al-Baihaqi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah Alhamdulillahi rabbil 'alamin.
+
+Sebermula di Khusraujird, dalam daerah Baihaq, pada tahun tiga ratus lapan puluh empat Hijrah, lahirlah Ahmad bin al-Husain. Berguru ia dengan al-Hakim an-Naisaburi, lalu mengembara ke Baghdad, Kufah dan Makkah.
+
+Syahdan pulanglah ia ke kampungnya, hidup dengan warak dan zuhud, berpuasa hampir sepanjang tahun, lalu mengarang kitab-kitab yang banyak.
+
+Hatta dihimpunnya As-Sunan al-Kubra, Syu'ab al-Iman dan Dala'il an-Nubuwwah, hingga berkata Imam al-Haramain, dialah yang berjasa kepada asy-Syafi'i. Wafatlah ia di Naisabur pada tahun empat ratus lima puluh lapan Hijrah, lalu dibawa pulang ke Baihaq.
+
+"Jika kamu mencintai Allah, maka ikutilah aku, nescaya Allah mencintaimu."
+
+Mengenal Ulama Dunia · Musim 4 · Episod 37
+#imambaihaqi #sunankubra #hikayatulama #mengenalulama #hadis
+```
+
+## Episod 38: Imam Ibnu 'Abdil Barr
+
+**Judul:** Hikayat Hafiz Negeri Maghrib dari Cordoba: Imam Ibnu 'Abdil Barr rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah Subhanallah.
+
+Alkisah di kota Cordoba, negeri Andalus, pada tahun tiga ratus enam puluh lapan Hijrah, lahirlah Yusuf bin 'Abdillah yang masyhur dengan nama Ibnu 'Abdil Barr. Tiada ia mengembara ke negeri Timur, melainkan menuntut ilmu dengan ulama negerinya jua.
+
+Syahdan tatkala fitnah melanda Cordoba, berpindahlah ia ke Denia, Valencia dan Xativa, lalu dijadikan qadhi di Lisbon dan Santarem.
+
+Hatta dikarangnyalah at-Tamhid dan al-Istidzkar, hingga dipuji Ibnu Hazm akan kitabnya, dan digelar orang Hafiz al-Maghrib. Wafatlah ia di Xativa pada tahun empat ratus enam puluh tiga Hijrah.
+
+"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak."
+
+Mengenal Ulama Dunia · Musim 4 · Episod 38
+#ibnuabdilbarr #andalus #hikayatulama #mengenalulama #attamhid
+```
+
+## Episod 39: Imam Ibnu Qudamah al-Maqdisi
+
+**Judul:** Hikayat Anak Palestin Pengarang al-Mughni: Imam Ibnu Qudamah rahimahullah
+
+**Kapsyen:**
+
+```text
+Bertakbirlah: Allahu akbar wa lillahil hamd.
+
+Sebermula di kampung Jamma'il, dekat Nablus di bumi Palestin, pada tahun lima ratus empat puluh satu Hijrah, lahirlah 'Abdullah bin Ahmad bin Qudamah. Tatkala tentera Salib menindas negeri itu, berhijrahlah keluarganya ke Damsyik.
+
+Syahdan berangkatlah ia ke Baghdad, berguru dengan Syeikh 'Abdul Qadir al-Jilani dan Ibnu al-Jauzi, lalu pulang mengajar di Damsyik.
+
+Hatta turutlah ia bersama tentera Sultan Salahuddin tatkala al-Quds dibebaskan, dan dikarangnya al-Mughni yang masyhur itu. Wafatlah ia di Damsyik pada Hari Raya Aidilfitri, tahun enam ratus dua puluh Hijrah.
+
+"Maha Suci Allah yang memperjalankan hamba-Nya dari Masjidil Haram ke Masjidil Aqsa."
+
+Mengenal Ulama Dunia · Musim 4 · Episod 39
+#ibnuqudamah #almughni #hikayatulama #mengenalulama #alquds
+```
+
+## Episod 40: Al-'Izz bin 'Abdissalam
+
+**Judul:** Hikayat Sultan Segala Ulama: Al-'Izz bin 'Abdissalam rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah La hawla wa la quwwata illa billah.
+
+Alkisah di negeri Damsyik, pada tahun lima ratus tujuh puluh tujuh Hijrah, lahirlah 'Abdul 'Aziz bin 'Abdissalam. Lambat ia bermula menuntut ilmu, tetapi cepat pula menguasainya, hingga menjadi khatib Masjid Umawi.
+
+Syahdan tatkala sultan bersekutu dengan tentera Salib, ditegurnya dan tiada lagi didoakannya dalam khutbah, maka dipecat dan dikurunglah ia, lalu berhijrah ke Mesir.
+
+Hatta di Kaherah diputuskannya para amir yang masih hamba itu dijual untuk Baitul Mal, maka digelar oranglah ia Sultan al-'Ulama'. Wafatlah ia di Kaherah pada tahun enam ratus enam puluh Hijrah.
+
+"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan."
+
+Mengenal Ulama Dunia · Musim 4 · Episod 40
+#izzbinabdissalam #sultanulama #hikayatulama #mengenalulama #mesir
+```
+
+## Episod 41: Syeikh Ahmad Zarruq
+
+**Judul:** Hikayat Anak Yatim dari Kota Fes: Syeikh Ahmad Zarruq rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah Ya Hayyu ya Qayyum.
+
+Sebermula di kota Fes, negeri Maghribi, pada tahun lapan ratus empat puluh enam Hijrah, lahirlah Ahmad bin Ahmad yang digelar Zarruq. Belum genap seminggu umurnya, wafatlah kedua ibu bapanya, maka dipeliharalah ia oleh neneknya yang solehah.
+
+Syahdan berangkatlah ia ke Kaherah, berguru dengan al-Hafiz as-Sakhawi, lalu menunaikan haji ke Baitullah.
+
+Hatta dikarangnyalah Qawa'id at-Tasawwuf, ditimbangnya ilmu tasawuf dengan neraca fiqh dan sunnah, maka digelar oranglah ia penimbang segala ulama dan wali. Wafatlah ia di Misrata pada tahun lapan ratus sembilan puluh sembilan Hijrah.
+
+"Sungguh beruntung orang yang menyucikan jiwanya."
+
+Mengenal Ulama Dunia · Musim 4 · Episod 41
+#ahmadzarruq #tasawuf #hikayatulama #mengenalulama #maghribi
+```
+
+## Episod 42: Imam al-Birgivi
+
+**Judul:** Hikayat Ulama yang Meninggalkan Jawatan: Imam al-Birgivi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah Raditu billahi rabba.
+
+Alkisah di negeri Balikesir, tanah Anatolia, pada tahun sembilan ratus dua puluh sembilan Hijrah, lahirlah Muhammad bin Pir 'Ali. Maka berangkatlah ia ke Istanbul menuntut ilmu, lalu menjadi guru di madrasah.
+
+Syahdan dilantiklah ia membahagi harta pusaka di Edirne; tetapi takutlah ia akan harta yang syubhah, maka ditinggalkannya jawatan itu.
+
+Hatta mengajarlah ia di madrasah Birgi, dikarangnyalah at-Tariqah al-Muhammadiyyah dan wasiat iman bagi orang awam. Wafatlah ia di Birgi kerana wabak taun pada tahun sembilan ratus lapan puluh satu Hijrah.
+
+"Janganlah kamu memakan harta sesama kamu dengan jalan yang batil."
+
+Mengenal Ulama Dunia · Musim 4 · Episod 42
+#imambirgivi #uthmaniyyah #hikayatulama #mengenalulama #turki
+```
+
+## Episod 43: Syeikh Mahfuz at-Tarmasi
+
+**Judul:** Hikayat Muhaddith dari Tanah Jawa: Syeikh Mahfuz at-Tarmasi rahimahullah
+
+**Kapsyen:**
+
+```text
+Berselawatlah: Sallallahu 'ala Muhammad.
+
+Sebermula di kampung Tremas, negeri Pacitan di tanah Jawa, pada tahun seribu dua ratus lapan puluh lima Hijrah, lahirlah Muhammad Mahfuz bin 'Abdullah. Mengajilah ia dengan ayahandanya, lalu berguru dengan Kiai Saleh Darat di Semarang.
+
+Syahdan belayarlah ia ke Makkah, berguru dengan Sayyid Abu Bakr Syatha, hingga mengajar Sahih al-Bukhari di Masjidil Haram.
+
+Hatta datanglah anak-anak Jawi berguru kepadanya, antaranya Kiai Hasyim Asy'ari. Dikarangnya Manhaj Dzawi an-Nazhar dan kitab-kitab yang lain. Wafatlah ia di Makkah dan dimakamkan di al-Ma'la.
+
+Maka tamatlah hikayat musim yang keempat.
+
+"Kalimah yang baik seperti pohon yang baik, akarnya teguh dan cabangnya menjulang ke langit."
+
+Mengenal Ulama Dunia · Musim 4 · Episod 43
+#mahfuztarmasi #hikayatulama #mengenalulama #pacitan #ulamanusantara
 ```
