@@ -2344,7 +2344,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 - Mengajar di Masjidil Haram; terkenal sebagai muhaddith dan musnid, khususnya sanad Sahih al-Bukhari.
 - Murid: KH Hasyim Asy'ari (menerima ijazah Sahih al-Bukhari daripadanya), KH Bisri Syansuri, KH Muhammad Dimyathi (adiknya), dan ramai ulama Jawa.
 - Karya: Manhaj Dzawi an-Nazhar (syarah Alfiyyah as-Suyuti dalam mustalah hadis, 1329 H), Mauhibah Dzawi al-Fadhl (Hasyiyah at-Tarmasi atas syarah Muqaddimah al-Hadhramiyyah), Kifayat al-Mustafid, Ghunyat ath-Thalabah (qira'at), As-Siqayah al-Mardhiyyah.
-- Dalam catatan penutup Manhaj Dzawi an-Nazhar disebut kitab itu disiapkan dalam tempoh 4 bulan 14 hari.
+- Manhaj Dzawi an-Nazhar, «Kalimah asy-Syarih» di hujung kitab (cetakan Dar al-Kutub al-'Ilmiyyah, hlm. 367): «ابتدأت في تأليف هذا الشرح … غرة شهر ذي الحجة عام ثمانية وعشرين وثلثمائة بعد الألف … وختمت منه عصر يوم الجمعة رابع عشر شهر ربيع الآخر سنة ١٣٢٩ … فكانت مدة التأليف أربعة أشهر وأربعة عشر يوما، وكل ذلك بمكة المكرمة … نعم كتبت شيئا منه في منى وعرفات حال الوقوف وأيام رمي الجمرات». Iaitu bermula 1 Zulhijjah 1328 H dan selesai petang Jumaat, 14 Rabi'ul Akhir 1329 H.
 - Wafat di Makkah, 1 Rejab 1338 H / Mei 1920 M; dimakamkan di al-Ma'la.
 - Ayat «كلمة طيبة كشجرة طيبة» ialah Surah Ibrahim, ayat 24.
 - Episod penutup Musim 4.
