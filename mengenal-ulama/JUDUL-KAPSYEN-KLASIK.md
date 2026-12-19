@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 53. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 63. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -61,6 +61,16 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 51 | Hikayat Imam dari Negeri Granada: asy-Syathibi rahimahullah |
 | 52 | Hikayat Qadhi yang Mengembara Separuh Dunia: Ibnu Bathuthah rahimahullah |
 | 53 | Hikayat Ulama Patani di Tanah Suci: Syeikh Ahmad al-Fathani rahimahullah |
+| 54 | Hikayat Pengarang Fathul Mu'in di Pantai Malabar: Syeikh Zainuddin al-Malibari rahimahullah |
+| 55 | Hikayat Ulama Palembang yang Suratnya Dirampas Belanda: Syeikh Abdul Samad al-Palimbani rahimahullah |
+| 56 | Hikayat Singa Kaukasus yang Wafat di Madinah: Imam Syamil rahimahullah |
+| 57 | Hikayat Amir yang Adil kepada Musuhnya: Amir Abdul Qadir al-Jazairi rahimahullah |
+| 58 | Hikayat Pujangga Pulau Penyengat: Raja Ali Haji rahimahullah |
+| 59 | Hikayat Guru Al-Qur'an yang Digelar Singa Padang Pasir: Syeikh Umar al-Mukhtar rahimahullah |
+| 60 | Hikayat Ulama Terengganu yang Dibuang Negeri: Haji Abdul Rahman Limbong rahimahullah |
+| 61 | Hikayat Guru Surah al-Ma'un dari Kauman: KH Ahmad Dahlan rahimahullah |
+| 62 | Hikayat Guru Tafsir yang Membangunkan Bangsanya: Syeikh Abdul Hamid bin Badis rahimahullah |
+| 63 | Hikayat Tafsir Tiga Puluh Sembilan Tahun dari Tunis: Syeikh Ibnu 'Asyur rahimahullah |
 
 ---
 
@@ -1183,4 +1193,216 @@ Maka tamatlah hikayat musim yang kelima.
 
 Mengenal Ulama Dunia · Musim 5 · Episod 53
 #ahmadalfathani #hikayatulama #mengenalulama #patani #kitabjawi
+```
+
+## Episod 54: Syeikh Zainuddin al-Malibari
+
+**Judul:** Hikayat Pengarang Fathul Mu'in di Pantai Malabar: Syeikh Zainuddin al-Malibari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di pantai Malabar, negeri Hindi, lahirlah Zainuddin bin Abdul Aziz, cucu pembina Masjid Jamek Ponnani. Adapun pada zaman itu kapal-kapal Portugis menyerang pelabuhan dan kapal orang naik haji.
+
+Syahdan belayarlah ia ke Makkah, menuntut ilmu kepada Syeikh Ibnu Hajar al-Haitami sepuluh tahun lamanya.
+
+Hatta pulanglah ia ke Ponnani, lalu dikarangnya Fathul Mu'in yang dikaji di pondok hingga kini, dan Tuhfat al-Mujahidin yang mencatat kezaliman penjajah.
+
+"Janganlah kamu lemah dan bersedih, padahal kamulah yang paling tinggi, jika kamu orang beriman."
+
+Mengenal Ulama Dunia · Musim 6 · Episod 54
+#fathulmuin #hikayatulama #mengenalulama #malabar #pondok
+```
+
+## Episod 55: Syeikh 'Abdul Samad al-Palimbani
+
+**Judul:** Hikayat Ulama Palembang yang Suratnya Dirampas Belanda: Syeikh Abdul Samad al-Palimbani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La ilaha illallah.
+
+Sebermula di negeri Palembang lahirlah Abdul Samad, lalu belayarlah ia ke Tanah Suci menuntut ilmu. Maka bergurulah ia kepada Syeikh Muhammad as-Samman di Madinah, bersahabat dengan Syeikh Arsyad al-Banjari.
+
+Syahdan menetaplah ia di Makkah, lalu dikirimnya surat kepada raja-raja Jawa supaya mempertahankan agama. Adapun surat itu dirampas oleh Belanda.
+
+Hatta dikarangnya Hidayat as-Salikin dan Sair as-Salikin, menghuraikan Ihya' dalam bahasa Melayu, yang dibaca orang hingga kini.
+
+"Dan orang-orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan kepada mereka jalan-jalan Kami."
+
+Mengenal Ulama Dunia · Musim 6 · Episod 55
+#alpalimbani #hikayatulama #mengenalulama #palembang #kitabjawi
+```
+
+## Episod 56: Imam Syamil ad-Daghistani
+
+**Judul:** Hikayat Singa Kaukasus yang Wafat di Madinah: Imam Syamil rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Hasbiyallahu la ilaha illa huwa.
+
+Sebermula di pergunungan Dagestan lahirlah Syamil, yang mengaji bahasa Arab, fiqh dan tasawuf. Maka dibaiahlah ia menjadi imam bagi kabilah-kabilah gunung.
+
+Syahdan dua puluh lima tahun lamanya ia mempertahankan agama dan negerinya daripada Empayar Rusia. Hatta dikepung oranglah ia di Gunib, lalu menyerahlah ia supaya terpelihara nyawa pengikutnya.
+
+Sepuluh tahun ia dalam buangan, kemudian diizinkan naik haji. Maka wafatlah ia di Madinah, dan dimakamkan di al-Baqi'.
+
+"Berapa banyak golongan yang kecil mengalahkan golongan yang besar dengan izin Allah."
+
+Mengenal Ulama Dunia · Musim 6 · Episod 56
+#imamsyamil #hikayatulama #mengenalulama #dagestan #kaukasus
+```
+
+## Episod 57: Amir 'Abdul Qadir al-Jazairi
+
+**Judul:** Hikayat Amir yang Adil kepada Musuhnya: Amir Abdul Qadir al-Jazairi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdihi.
+
+Sebermula dekat negeri Mascara lahirlah Abdul Qadir, anak Syeikh Muhyiddin. Tatkala umurnya dua puluh empat tahun, dibaiahlah ia menjadi Amir, lalu lima belas tahun lamanya ia menentang penjajah Perancis.
+
+Syahdan menyerahlah ia dengan janji, namun janji itu dimungkiri, lalu ditahanlah ia di negeri Perancis.
+
+Hatta menetaplah ia di Damsyik. Tatkala rusuhan meletus, dilindunginya ribuan orang Nasrani. Maka wafatlah ia di Damsyik dengan nama yang harum.
+
+"Janganlah kebencian kamu terhadap suatu kaum mendorong kamu berlaku tidak adil."
+
+Mengenal Ulama Dunia · Musim 6 · Episod 57
+#amirabdulqadir #hikayatulama #mengenalulama #algeria #damsyik
+```
+
+## Episod 58: Raja Ali Haji
+
+**Judul:** Hikayat Pujangga Pulau Penyengat: Raja Ali Haji rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma solli 'ala Muhammad.
+
+Sebermula di Pulau Penyengat, negeri Riau, lahirlah Raja Ali Haji, cucu Raja Haji Fisabilillah yang syahid di Teluk Ketapang. Maka belayarlah ia bersama ayahandanya menunaikan haji dan menuntut ilmu di Makkah.
+
+Syahdan kembalilah ia ke Penyengat, menjadi ulama dan pujangga istana. Adapun pada tahun 1847 disiapkannyalah Gurindam Dua Belas, nasihat agama dan adab bagi sekalian anak Melayu.
+
+Hatta dikarangnya pula Tuhfat an-Nafis dan Bustan al-Katibin, menjaga bahasa ketika penjajah berkuasa.
+
+"Barang siapa tiada memegang agama, sekali-kali tiada boleh dibilangkan nama."
+
+Mengenal Ulama Dunia · Musim 6 · Episod 58
+#rajaalihaji #hikayatulama #mengenalulama #gurindamduabelas #penyengat
+```
+
+## Episod 59: Syeikh Umar al-Mukhtar
+
+**Judul:** Hikayat Guru Al-Qur'an yang Digelar Singa Padang Pasir: Syeikh Umar al-Mukhtar rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahu akbar wa lillahil-hamd.
+
+Sebermula di tanah Barqah lahirlah Umar al-Mukhtar, yatim sejak kecil, dipelihara oleh zawiyah Sanusiyyah. Maka dihafalnya Al-Qur'an, lalu menjadilah ia guru di Zawiyah al-Qusur.
+
+Syahdan tatkala Itali menyerang negerinya, berangkatlah ia memimpin mujahidin walaupun umurnya telah lanjut. Dua puluh tahun lamanya ia tiada tunduk.
+
+Hatta ditawanlah ia, lalu digantung di Suluq di hadapan rakyatnya. Maka harumlah namanya sebagai syeikh para syuhada.
+
+"Di antara orang beriman ada lelaki yang menepati apa yang telah mereka janjikan kepada Allah."
+
+Mengenal Ulama Dunia · Musim 6 · Episod 59
+#umaralmukhtar #hikayatulama #mengenalulama #libya #syuhada
+```
+
+## Episod 60: Haji 'Abdul Rahman Limbong
+
+**Judul:** Hikayat Ulama Terengganu yang Dibuang Negeri: Haji Abdul Rahman Limbong rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Ya Hayyu ya Qayyum.
+
+Sebermula di Kuala Terengganu lahirlah Abdul Rahman bin Abdul Hamid. Maka belayarlah ia ke Makkah menuntut ilmu, lalu pulang menjadi guru agama, digelar oranglah ia Limbong.
+
+Syahdan tatkala rakyat dikenakan permit untuk membuka tanah sendiri, dibelanyalah mereka di mahkamah, katanya tanah ini hak Allah.
+
+Hatta bangkitlah rakyat Hulu Terengganu pada tahun 1928. Maka ditangkaplah ia, lalu dibuang negeri ke Makkah, dan wafatlah ia di sana.
+
+"Sesungguhnya bumi ini milik Allah."
+
+Mengenal Ulama Dunia · Musim 6 · Episod 60
+#abdulrahmanlimbong #hikayatulama #mengenalulama #terengganu #ulamamelayu
+```
+
+## Episod 61: KH Ahmad Dahlan
+
+**Judul:** Hikayat Guru Surah al-Ma'un dari Kauman: KH Ahmad Dahlan rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di Kauman, negeri Yogyakarta, lahirlah Muhammad Darwis, anak khatib Masjid Gedhe. Tatkala umurnya lima belas tahun, belayarlah ia ke Makkah, lalu ditukar namanya menjadi Ahmad Dahlan.
+
+Syahdan pulanglah ia, dibetulkannya arah kiblat dan dibukanya sekolah, walaupun suraunya dirobohkan orang.
+
+Hatta diajarnya Surah al-Ma'un berulang-ulang, hingga murid-muridnya menyantuni anak yatim. Maka diasaskannyalah Muhammadiyah pada tahun 1912.
+
+"Sesungguhnya Allah tidak mengubah keadaan sesuatu kaum sehingga mereka mengubah diri mereka sendiri."
+
+Mengenal Ulama Dunia · Musim 6 · Episod 61
+#ahmaddahlan #hikayatulama #mengenalulama #muhammadiyah #yogyakarta
+```
+
+## Episod 62: Syeikh 'Abdul Hamid bin Badis
+
+**Judul:** Hikayat Guru Tafsir yang Membangunkan Bangsanya: Syeikh Abdul Hamid bin Badis rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbisyrah li sadri.
+
+Sebermula di negeri Constantine lahirlah Abdul Hamid bin Badis. Maka dihafalnya Al-Qur'an, lalu menuntutlah ia di az-Zaitunah negeri Tunis.
+
+Syahdan tatkala menunaikan haji, bertemulah ia dengan Syeikh al-Basyir al-Ibrahimi di Madinah, lalu mereka berpakat membangunkan ilmu di Algeria.
+
+Hatta dua puluh lima tahun lamanya ia mengajar tafsir di Masjid al-Akhdar, membuka sekolah, dan mempertahankan bahasa Arab dan agama daripada penjajah.
+
+"Hendaklah ada di antara kamu segolongan umat yang menyeru kepada kebaikan."
+
+Mengenal Ulama Dunia · Musim 6 · Episod 62
+#ibnubadis #hikayatulama #mengenalulama #algeria #tafsir
+```
+
+## Episod 63: Syeikh Muhammad ath-Thahir ibnu 'Asyur
+
+**Judul:** Hikayat Tafsir Tiga Puluh Sembilan Tahun dari Tunis: Syeikh Ibnu 'Asyur rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanaka la 'ilma lana illa ma 'allamtana.
+
+Sebermula di al-Marsa, negeri Tunis, lahirlah Muhammad ath-Thahir ibnu 'Asyur daripada keluarga ulama. Tatkala umurnya empat belas tahun, masuklah ia ke Jami' az-Zaitunah.
+
+Syahdan menjadilah ia guru, qadhi dan Syeikh al-Islam, lalu dikarangnya Maqasid asy-Syari'ah, dan tetaplah ia menegaskan puasa Ramadan walaupun didesak pemerintah.
+
+Hatta tiga puluh sembilan tahun enam bulan lamanya ia menulis tafsir at-Tahrir wat-Tanwir. Maka wafatlah ia pada usia sembilan puluh empat tahun.
+
+Maka tamatlah hikayat musim yang keenam.
+
+"Adakah sama orang-orang yang mengetahui dengan orang-orang yang tidak mengetahui?"
+
+Mengenal Ulama Dunia · Musim 6 · Episod 63
+#ibnuasyur #hikayatulama #mengenalulama #tunis #tafsir
 ```

@@ -1,6 +1,6 @@
 # Arsip Mengenal Ulama Dunia
 
-Siri video pendek (9:16) tentang 53 ulama dari 20 negara asal, dalam lima musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
+Siri video pendek (9:16) tentang 63 ulama dari 23 negara asal, dalam enam musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
 
 Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas kini, kemas kini juga arsip ini.
 
@@ -63,18 +63,29 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 | 51 | 5 | Imam asy-Syathibi | Sepanyol | w. 790 H | 2:00 | Belum | [`ep51-imam-asy-syathibi`](ep51-imam-asy-syathibi/) |
 | 52 | 5 | Ibnu Bathuthah | Maghribi | 703–±770 H | 2:00 | Belum | [`ep52-ibnu-bathuthah`](ep52-ibnu-bathuthah/) |
 | 53 | 5 | Syeikh Ahmad al-Fathani | Thailand (Patani) → Makkah | 1272–1325 H | 2:00 | Belum | [`ep53-syeikh-ahmad-al-fathani`](ep53-syeikh-ahmad-al-fathani/) |
+| 54 | 6 | Syeikh Zainuddin al-Malibari | India | ±938–±991 H | 2:00 | Belum | [`ep54-syeikh-zainuddin-al-malibari`](ep54-syeikh-zainuddin-al-malibari/) |
+| 55 | 6 | Syeikh 'Abdul Samad al-Palimbani | Indonesia (Palembang) → Makkah | ±1116–1203 H | 2:00 | Belum | [`ep55-syeikh-abdul-samad-al-palimbani`](ep55-syeikh-abdul-samad-al-palimbani/) |
+| 56 | 6 | Imam Syamil ad-Daghistani | Rusia (Dagestan) → Madinah | 1797–1871 M | 2:00 | Belum | [`ep56-imam-syamil-ad-daghistani`](ep56-imam-syamil-ad-daghistani/) |
+| 57 | 6 | Amir 'Abdul Qadir al-Jazairi | Algeria → Syria | 1808–1883 M | 2:00 | Belum | [`ep57-amir-abdul-qadir-al-jazairi`](ep57-amir-abdul-qadir-al-jazairi/) |
+| 58 | 6 | Raja Ali Haji | Indonesia (Riau) | ±1808–±1873 M | 2:00 | Belum | [`ep58-raja-ali-haji`](ep58-raja-ali-haji/) |
+| 59 | 6 | Syeikh Umar al-Mukhtar | Libya | ±1858–1931 M | 2:00 | Belum | [`ep59-syeikh-umar-al-mukhtar`](ep59-syeikh-umar-al-mukhtar/) |
+| 60 | 6 | Haji 'Abdul Rahman Limbong | Malaysia (Terengganu) → Makkah | 1868–1929 M | 2:00 | Belum | [`ep60-haji-abdul-rahman-limbong`](ep60-haji-abdul-rahman-limbong/) |
+| 61 | 6 | KH Ahmad Dahlan | Indonesia (Yogyakarta) | 1868–1923 M | 2:00 | Belum | [`ep61-kh-ahmad-dahlan`](ep61-kh-ahmad-dahlan/) |
+| 62 | 6 | Syeikh 'Abdul Hamid bin Badis | Algeria | 1889–1940 M | 2:00 | Belum | [`ep62-syeikh-abdul-hamid-bin-badis`](ep62-syeikh-abdul-hamid-bin-badis/) |
+| 63 | 6 | Syeikh Muhammad ath-Thahir ibnu 'Asyur | Tunisia | 1879–1973 M | 2:00 | Belum | [`ep63-syeikh-muhammad-ath-thahir-ibnu-asyur`](ep63-syeikh-muhammad-ath-thahir-ibnu-asyur/) |
 
-**Ringkasan:** 53 ulama · 20 negara asal · rentang 642 M hingga 1998 M · jumlah ±107 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
+**Ringkasan:** 63 ulama · 23 negara asal · rentang 642 M hingga 1998 M · jumlah ±127 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
 
 ## Mengikut wilayah
 
 - **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48)
 - **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37), Imam 'Abdullah bin al-Mubarak (Ep 47), Imam al-Haramain al-Juwaini (Ep 49), Imam Fakhruddin ar-Razi (Ep 50)
-- **Asia Selatan:** Syah Waliyullah ad-Dihlawi (Ep 10)
+- **Asia Selatan:** Syah Waliyullah ad-Dihlawi (Ep 10), Syeikh Zainuddin al-Malibari (Ep 54)
 - **Afrika:** Syeikh Usman dan Fodio (Ep 11), Syeikh Muhammad al-Amin asy-Syinqiti (Ep 29)
-- **Andalus & Maghribi:** Imam al-Qurthubi (Ep 16), Al-Qadhi 'Iyadh (Ep 18), Ibnu Rusyd (Ep 27), Ibnu Khaldun (Ep 28), Imam Ibnu 'Abdil Barr (Ep 38), Syeikh Ahmad Zarruq (Ep 41), Imam asy-Syathibi (Ep 51), Ibnu Bathuthah (Ep 52)
+- **Andalus & Maghribi:** Imam al-Qurthubi (Ep 16), Al-Qadhi 'Iyadh (Ep 18), Ibnu Rusyd (Ep 27), Ibnu Khaldun (Ep 28), Imam Ibnu 'Abdil Barr (Ep 38), Syeikh Ahmad Zarruq (Ep 41), Imam asy-Syathibi (Ep 51), Ibnu Bathuthah (Ep 52), Amir 'Abdul Qadir al-Jazairi (Ep 57), Syeikh Umar al-Mukhtar (Ep 59), Syeikh 'Abdul Hamid bin Badis (Ep 62), Syeikh Muhammad ath-Thahir ibnu 'Asyur (Ep 63)
 - **Anatolia:** Badiuzzaman Said Nursi (Ep 20), Imam al-Birgivi (Ep 42)
-- **Nusantara:** Syeikh Yusuf al-Makassari (Ep 03), Syeikh Nawawi al-Bantani (Ep 12), Syeikh Arsyad al-Banjari (Ep 13), Tok Kenali (Ep 21), KH Hasyim Asy'ari (Ep 22), Buya Hamka (Ep 23), Syeikh 'Abdurrauf as-Singkili (Ep 31), Syeikh Daud al-Fathani (Ep 32), Syeikh Ahmad Khatib al-Minangkabawi (Ep 33), Syeikh Mahfuz at-Tarmasi (Ep 43), Syeikh Ahmad al-Fathani (Ep 53)
+- **Nusantara:** Syeikh Yusuf al-Makassari (Ep 03), Syeikh Nawawi al-Bantani (Ep 12), Syeikh Arsyad al-Banjari (Ep 13), Tok Kenali (Ep 21), KH Hasyim Asy'ari (Ep 22), Buya Hamka (Ep 23), Syeikh 'Abdurrauf as-Singkili (Ep 31), Syeikh Daud al-Fathani (Ep 32), Syeikh Ahmad Khatib al-Minangkabawi (Ep 33), Syeikh Mahfuz at-Tarmasi (Ep 43), Syeikh Ahmad al-Fathani (Ep 53), Syeikh 'Abdul Samad al-Palimbani (Ep 55), Raja Ali Haji (Ep 58), Haji 'Abdul Rahman Limbong (Ep 60), KH Ahmad Dahlan (Ep 61)
+- **Kaukasus:** Imam Syamil ad-Daghistani (Ep 56)
 
 ---
 
@@ -2894,5 +2905,515 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 - Episod penutup Musim 5.
 
 **Rujukan:** Wan Mohd. Shaghir Abdullah, Syeikh Ahmad al-Fathani: Pemikir Agung Melayu dan Islam; Ismail Che Daud, Tokoh-tokoh Ulama' Semenanjung Melayu; Azyumardi Azra, Jaringan Ulama.
+
+---
+
+## Episod 54: Syeikh Zainuddin al-Malibari
+
+**Hikayat Pengarang Fathul Mu'in di Pantai Malabar: Syeikh Zainuddin al-Malibari rahimahullah**
+
+*Pengarang Fathul Mu'in* · India · ±938–±991 H · Musim 6
+
+**Fail:** [`ep54-syeikh-zainuddin-al-malibari.mp4`](ep54-syeikh-zainuddin-al-malibari/ep54-syeikh-zainuddin-al-malibari.mp4) · [`NASKAH.md`](ep54-syeikh-zainuddin-al-malibari/NASKAH.md) · [`cover-cerah-hd.png`](ep54-syeikh-zainuddin-al-malibari/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Zainuddin bin Abdul Aziz bin Zainuddin al-Ma'bari al-Malibari |
+| Nama | Zainuddin bin Abdul Aziz al-Malibari |
+| Lahir | ±938 H / 1531 M · Malabar, India |
+| Wafat | ±991 H / 1583 M · Malabar |
+| Usia | ±52 tahun |
+| Gelaran | Makhdum Ponnani |
+
+**Karya:** Fath al-Mu'in · Irsyad al-'Ibad · Tuhfat al-Mujahidin
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: La hawla wa la quwwata illa billah. Kitab fiqh yang dibaca di pondok kita… ditulis di pantai India, ketika Portugis menyerang.
+
+**Biodata.** Di pantai Malabar, selatan India, sekitar tahun sembilan ratus tiga puluh lapan Hijrah, lahirlah Syeikh Zainuddin bin Abdul Aziz al-Malibari, rahimahullah.
+
+**Malabar.** Beliau cucu Syeikh Zainuddin Makhdum, pembina Masjid Jamek Ponnani. Sejak tahun 1498, kapal-kapal Portugis menyerang pelabuhan Malabar, malah kapal jemaah haji. Dalam suasana itulah beliau belayar ke Makkah.
+
+**Makkah.** Sekitar sepuluh tahun beliau menuntut di Makkah, antaranya di hadapan Syeikh Ibnu Hajar al-Haitami, mendalami fiqh mazhab Syafi'i dan hadis.
+
+**Ponnani.** Pulang ke Ponnani, beliau mengajar di Masjid Jamek, hingga Ponnani digelar Makkah kecil Malabar. Di situlah beliau menyusun Fathul Mu'in, selesai tahun sembilan ratus lapan puluh dua Hijrah. Kitab ini kemudian disyarah oleh Sayyid Bakri Syatha dalam I'anah ath-Thalibin.
+
+**Karya.** Selain Fathul Mu'in, beliau menulis Irsyad al-'Ibad, kitab nasihat dan amalan, dan Tuhfat al-Mujahidin.
+
+**Pena melawan penjajah.** Dalam Tuhfat al-Mujahidin, beliau mencatat kezaliman Portugis di Malabar dan mengajak umat mempertahankan agama dan tanah air. Beliau wafat sekitar sembilan ratus sembilan puluh satu Hijrah, dan kitabnya masih dikaji di pondok dan pesantren kita.
+
+**Penutup.** Allah berfirman: "Janganlah kamu lemah dan bersedih, padahal kamulah yang paling tinggi, jika kamu orang beriman." Episod seterusnya: dari Palembang, surat seorang ulama yang dirampas Belanda.
+
+### Catatan data
+
+- Zainuddin bin Abdul Aziz al-Malibari, dikenali sebagai Zainuddin Makhdum II; tarikh lahir dan wafat tidak dipastikan — pendapat masyhur sekitar 938 H/1531 M hingga sekitar 991 H/1583 M.
+- Datuknya, Syeikh Zainuddin Makhdum I, membina Masjid Jamek Ponnani; keluarga Makhdum memimpin pengajian di Ponnani, yang digelar 'Makkah kecil' Malabar.
+- Vasco da Gama tiba di Calicut pada 1498; Portugis kemudian menyerang pelabuhan dan kapal-kapal Muslim di pantai Malabar.
+- Menuntut di Makkah, antaranya kepada Syeikh Ibnu Hajar al-Haitami (w. 974 H).
+- Fath al-Mu'in bi Syarh Qurrat al-'Ain disiapkan pada 982 H; disyarah oleh Sayyid Abu Bakr Syatha ad-Dimyathi dalam I'anah ath-Thalibin, dan dikaji luas di pondok dan pesantren Nusantara.
+- Tuhfat al-Mujahidin fi Ba'dh Akhbar al-Burtughaliyyin: sejarah kedatangan Islam ke Malabar dan kezaliman Portugis, dipersembahkan kepada Sultan Ali 'Adil Syah I dari Bijapur.
+- Ayat «ولا تهنوا ولا تحزنوا وأنتم الأعلون إن كنتم مؤمنين» — Surah Ali 'Imran, ayat 139.
+
+**Rujukan:** Zainuddin al-Malibari, Tuhfat al-Mujahidin (pendahuluan penyunting); Abu Bakr Syatha, I'anah ath-Thalibin, muqaddimah; Stephen F. Dale, Islamic Society on the South Asian Frontier: The Mappilas of Malabar.
+
+---
+
+## Episod 55: Syeikh 'Abdul Samad al-Palimbani
+
+**Hikayat Ulama Palembang yang Suratnya Dirampas Belanda: Syeikh Abdul Samad al-Palimbani rahimahullah**
+
+*Surat dari Makkah untuk raja Jawa* · Indonesia (Palembang) → Makkah · ±1116–1203 H · Musim 6
+
+**Fail:** [`ep55-syeikh-abdul-samad-al-palimbani.mp4`](ep55-syeikh-abdul-samad-al-palimbani/ep55-syeikh-abdul-samad-al-palimbani.mp4) · [`NASKAH.md`](ep55-syeikh-abdul-samad-al-palimbani/NASKAH.md) · [`cover-cerah-hd.png`](ep55-syeikh-abdul-samad-al-palimbani/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abdul Samad bin Abdullah al-Jawi al-Palimbani |
+| Nama | Abdul Samad al-Jawi al-Palimbani |
+| Lahir | ±1116 H / 1704 M · Palembang |
+| Wafat | Selepas 1203 H / 1789 M |
+| Usia | ±85 tahun |
+| Gelaran | Pengarang Sair as-Salikin |
+
+**Karya:** Hidayat as-Salikin · Sair as-Salikin · Nasihat al-Muslimin
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: La ilaha illallah. Dari Makkah, seorang ulama menulis surat kepada raja Jawa. Surat itu dirampas Belanda.
+
+**Biodata.** Di Palembang, sekitar tahun seribu seratus enam belas Hijrah, lahirlah Syeikh Abdul Samad al-Jawi al-Palimbani, rahimahullah.
+
+**Palembang.** Menurut riwayat Kedah, ayahnya seorang ulama dari Yaman. Sejak muda, beliau belayar ke Tanah Suci untuk menuntut ilmu.
+
+**Haramain.** Di Makkah dan Madinah, beliau berguru kepada Syeikh Muhammad as-Samman al-Madani, bersama sahabat-sahabat Jawi: Syeikh Arsyad al-Banjari, Abdul Wahab Bugis dan Abdul Rahman al-Batawi.
+
+**Pena dan jihad.** Beliau menetap dan mengajar di Makkah. Beliau menulis Nasihat al-Muslimin tentang kelebihan jihad. Pada tahun 1772, suratnya kepada pemerintah Mataram, yang menyeru raja-raja Jawa mempertahankan agama, dirampas oleh Belanda.
+
+**Karya.** Beliau menulis Hidayat as-Salikin, dan Sair as-Salikin yang menghuraikan Ihya' Imam al-Ghazali dalam bahasa Melayu.
+
+**Akhir hayat.** Sair as-Salikin disiapkan di Ta'if pada tahun seribu dua ratus tiga Hijrah. Tarikh dan tempat wafatnya diperselisihkan, namun kitabnya masih dibaca di pondok dan pesantren hingga kini.
+
+**Penutup.** Allah berfirman: "Dan orang-orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan kepada mereka jalan-jalan Kami." Episod seterusnya: dari gunung Kaukasus, imam yang dua puluh lima tahun tidak tunduk kepada Rusia.
+
+### Catatan data
+
+- Tarikh lahir dan wafat tidak dipastikan; lazimnya disebut lahir sekitar 1116 H/1704 M di Palembang. Sair as-Salikin disiapkan di Ta'if pada 1203 H/1788–89 M, karya terakhirnya yang diketahui.
+- Tarikh Salasilah Negeri Kedah menyebut ayahnya Syeikh Abdul Jalil al-Mahdani, ulama dari Yaman yang menjadi mufti Kedah; sumber Arab menyebut namanya Abdul Samad bin Abdullah al-Jawi al-Falimbani.
+- Berguru kepada Syeikh Muhammad bin Abdul Karim as-Samman al-Madani, bersama Syeikh Muhammad Arsyad al-Banjari, Syeikh Abdul Wahab Bugis dan Syeikh Abdul Rahman al-Batawi.
+- Nasihat al-Muslimin wa Tadzkirat al-Mu'minin fi Fadha'il al-Jihad (bahasa Arab) tentang kelebihan jihad.
+- Surat-surat beliau dari Makkah kepada Sultan Hamengkubuwana I dan Pangeran Mangkunegara (1772) dirampas Belanda dan kini tersimpan dalam arkib Belanda (Drewes; Azyumardi Azra).
+- Hidayat as-Salikin (1192 H) dan Sair as-Salikin (4 juzuk, berasaskan Lubab Ihya' 'Ulumiddin).
+- Ada riwayat bahawa beliau syahid dalam perang di Kedah/Patani menentang Siam; riwayat ini tidak disepakati.
+- Ayat «والذين جاهدوا فينا لنهدينهم سبلنا» — Surah al-'Ankabut, ayat 69.
+
+**Rujukan:** Azyumardi Azra, Jaringan Ulama Timur Tengah dan Kepulauan Nusantara; G.W.J. Drewes, Further Data Concerning 'Abd al-Samad al-Palimbani; Wan Mohd. Shaghir Abdullah, Penutup Perdebatan Islam Alaf Kedua.
+
+---
+
+## Episod 56: Imam Syamil ad-Daghistani
+
+**Hikayat Singa Kaukasus yang Wafat di Madinah: Imam Syamil rahimahullah**
+
+*Singa Kaukasus* · Rusia (Dagestan) → Madinah · 1797–1871 M · Musim 6
+
+**Fail:** [`ep56-imam-syamil-ad-daghistani.mp4`](ep56-imam-syamil-ad-daghistani/ep56-imam-syamil-ad-daghistani.mp4) · [`NASKAH.md`](ep56-imam-syamil-ad-daghistani/NASKAH.md) · [`cover-cerah-hd.png`](ep56-imam-syamil-ad-daghistani/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Imam Syamil bin Dengau al-Gimrawi ad-Daghistani |
+| Nama | Syamil bin Dengau al-Gimrawi |
+| Lahir | 1797 M · Gimry, Dagestan |
+| Wafat | 1287 H / Februari 1871 M · Madinah |
+| Usia | ±73 tahun |
+| Gelaran | Imam Dagestan dan Chechnya |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Hasbiyallahu la ilaha illa huwa. Dua puluh lima tahun di gunung Kaukasus, tidak tunduk kepada Rusia.
+
+**Biodata.** Di Gimry, pergunungan Dagestan, pada tahun 1797, lahirlah Imam Syamil, rahimahullah — yang digelar Singa Kaukasus.
+
+**Dagestan.** Beliau belajar bahasa Arab, fiqh dan tasawuf, lalu menjadi sahabat dan murid Ghazi Muhammad, imam pertama Dagestan. Pada tahun 1832, Ghazi Muhammad syahid di Gimry. Syamil terselamat, walaupun cedera parah.
+
+**Imam.** Pada tahun 1834, beliau dibaiah menjadi Imam Dagestan dan Chechnya. Pada tahun 1839, kubunya di Akhulgo dikepung sekitar lapan puluh hari, namun beliau berjaya meloloskan diri.
+
+**Dua puluh lima tahun.** Dua puluh lima tahun beliau memimpin perjuangan menentang Empayar Rusia — pasukan kecil di gunung menghadapi tentera yang besar. Pada tahun 1859, beliau dikepung di Gunib, lalu menyerah demi menyelamatkan pengikutnya.
+
+**Kaluga.** Sepuluh tahun beliau dalam buangan di Kaluga, Rusia, namun tetap menjaga solat, zikir dan kitab. Pada tahun 1869, beliau akhirnya diizinkan menunaikan haji.
+
+**Madinah.** Beliau menunaikan haji, lalu menziarahi Madinah. Di situlah beliau wafat pada bulan Februari 1871, dan dimakamkan di Jannatul Baqi'.
+
+**Penutup.** Allah berfirman: "Berapa banyak golongan yang kecil mengalahkan golongan yang besar dengan izin Allah." Episod seterusnya: dari Algeria, amir yang melindungi musuhnya di Damsyik.
+
+### Catatan data
+
+- Imam Syamil lahir 1797 di Gimry (Avar), Dagestan; wafat di Madinah pada Februari 1871 (Zulkaedah 1287 H) dan dimakamkan di al-Baqi'.
+- Murid dan sahabat Ghazi Muhammad (Ghazi Mulla), imam pertama; dalam pertempuran Gimry 1832 Ghazi Muhammad terbunuh dan Syamil terselamat dengan luka parah.
+- Menjadi imam ketiga Dagestan dan Chechnya pada 1834 selepas Hamzat Bek terbunuh.
+- Pengepungan Akhulgo, Jun–Ogos 1839, berlangsung kira-kira 80 hari; Syamil meloloskan diri bersama segelintir pengikut.
+- Menyerah di Gunib pada 25 Ogos 1859 (25 tahun sebagai imam); ditahan sebagai tawanan terhormat di Kaluga.
+- Diizinkan menunaikan haji pada 1869, melalui Istanbul; wafat di Madinah.
+- Ayat «كم من فئة قليلة غلبت فئة كثيرة بإذن الله» — Surah al-Baqarah, ayat 249.
+
+**Rujukan:** Moshe Gammer, Muslim Resistance to the Tsar: Shamil and the Conquest of Chechnia and Daghestan; Muhammad Tahir al-Qarakhi, Bariqat as-Suyuf ad-Daghistaniyyah fi Ba'dh al-Ghazawat asy-Syamiliyyah.
+
+---
+
+## Episod 57: Amir 'Abdul Qadir al-Jazairi
+
+**Hikayat Amir yang Adil kepada Musuhnya: Amir Abdul Qadir al-Jazairi rahimahullah**
+
+*Adil walau kepada musuh* · Algeria → Syria · 1808–1883 M · Musim 6
+
+**Fail:** [`ep57-amir-abdul-qadir-al-jazairi.mp4`](ep57-amir-abdul-qadir-al-jazairi/ep57-amir-abdul-qadir-al-jazairi.mp4) · [`NASKAH.md`](ep57-amir-abdul-qadir-al-jazairi/NASKAH.md) · [`cover-cerah-hd.png`](ep57-amir-abdul-qadir-al-jazairi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abdul Qadir bin Muhyiddin al-Hasani al-Jazairi |
+| Nama | Abdul Qadir bin Muhyiddin al-Hasani |
+| Lahir | 1222 H / 1808 M · Mascara, Algeria |
+| Wafat | 1300 H / 1883 M · Damsyik |
+| Usia | ±75 tahun |
+| Gelaran | Amir Algeria |
+
+**Karya:** Kitab al-Mawaqif · Dzikra al-'Aqil · Diwan al-Amir
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanallahi wa bihamdihi. Lima belas tahun melawan Perancis… lalu melindungi ribuan penganut Kristian di Damsyik.
+
+**Biodata.** Dekat Mascara, Algeria, pada tahun seribu dua ratus dua puluh dua Hijrah, lahirlah Amir Abdul Qadir bin Muhyiddin al-Jazairi, rahimahullah.
+
+**Mascara.** Ayahnya, Syeikh Muhyiddin, guru tarekat Qadiriyyah. Sejak kecil beliau menghafal Al-Qur'an dan menuntut ilmu, lalu menunaikan haji bersama ayahnya dan menziarahi Baghdad.
+
+**Amir.** Pada tahun 1832, ketika berusia dua puluh empat tahun, beliau dibaiah menjadi Amir. Beliau membina negara — mahkamah syariah, tentera dan kilang senjata — dan menentang penjajahan Perancis selama lima belas tahun.
+
+**Tawanan.** Pada tahun 1847 beliau menyerah, dengan janji boleh berhijrah ke negeri Islam. Janji itu dimungkiri. Hampir lima tahun beliau ditahan di Perancis, termasuk di istana Amboise, sebelum dibebaskan dan berhijrah ke Bursa.
+
+**Damsyik.** Pada tahun 1855 beliau menetap di Damsyik, mengajar di Masjid Umawi, dan menulis Kitab al-Mawaqif serta Dzikra al-'Aqil.
+
+**Fitnah 1860.** Pada tahun 1860, rusuhan meletus di Damsyik dan ribuan penganut Kristian terancam. Amir Abdul Qadir dan pengikutnya melindungi mereka. Beliau wafat di Damsyik pada tahun 1883, dan dimakamkan dekat makam Ibnu Arabi.
+
+**Penutup.** Allah berfirman: "Janganlah kebencian kamu terhadap suatu kaum mendorong kamu berlaku tidak adil. Berlaku adillah." Episod seterusnya: dari Pulau Penyengat, pena yang menjaga bahasa dan agama.
+
+### Catatan data
+
+- Lahir 1808 (1222 H) di al-Qaythanah (Guetna) dekat Mascara; wafat di Damsyik 26 Mei 1883 (Rejab 1300 H); dimakamkan dekat makam Syeikh Muhyiddin Ibnu Arabi. Jenazahnya dipindahkan ke Algeria pada 1966.
+- Ayahnya, Syeikh Muhyiddin, guru tarekat Qadiriyyah; menunaikan haji bersama ayahnya (1825–1828) dan menziarahi Baghdad.
+- Dibaiah sebagai Amir pada November 1832; memimpin penentangan terhadap Perancis hingga menyerah pada Disember 1847.
+- Dijanjikan dihantar ke Iskandariah atau Akka, tetapi ditahan di Perancis (Toulon, Pau, Amboise) hingga dibebaskan oleh Napoleon III pada Oktober 1852; kemudian ke Bursa, dan ke Damsyik pada 1855.
+- Rusuhan Damsyik, Julai 1860: beliau dan pengikut Algerianya melindungi ribuan penganut Kristian; anggaran jumlahnya berbeza antara sumber.
+- Karya: Kitab al-Mawaqif (tasawuf), Dzikra al-'Aqil wa Tanbih al-Ghafil, dan Diwan syairnya.
+- Ayat «ولا يجرمنكم شنآن قوم على ألا تعدلوا اعدلوا» — Surah al-Ma'idah, ayat 8.
+
+**Rujukan:** Muhammad bin Abdul Qadir al-Jazairi, Tuhfat az-Za'ir fi Tarikh al-Jaza'ir wal-Amir 'Abd al-Qadir; John W. Kiser, Commander of the Faithful: The Life and Times of Emir Abd el-Kader.
+
+---
+
+## Episod 58: Raja Ali Haji
+
+**Hikayat Pujangga Pulau Penyengat: Raja Ali Haji rahimahullah**
+
+*Pena penjaga bahasa dan agama* · Indonesia (Riau) · ±1808–±1873 M · Musim 6
+
+**Fail:** [`ep58-raja-ali-haji.mp4`](ep58-raja-ali-haji/ep58-raja-ali-haji.mp4) · [`NASKAH.md`](ep58-raja-ali-haji/NASKAH.md) · [`cover-cerah-hd.png`](ep58-raja-ali-haji/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Raja Ali Haji bin Raja Ahmad bin Raja Haji Fisabilillah |
+| Nama | Raja Ali Haji bin Raja Ahmad |
+| Lahir | ±1808 M · Pulau Penyengat, Riau |
+| Wafat | ±1873 M · Pulau Penyengat |
+| Usia | ±65 tahun |
+| Gelaran | Pengarang Gurindam Dua Belas |
+
+**Karya:** Tuhfat an-Nafis · Bustan al-Katibin · Thamarat al-Muhimmah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma solli 'ala Muhammad. "Barang siapa tiada memegang agama, sekali-kali tiada boleh dibilangkan nama."
+
+**Biodata.** Di Pulau Penyengat, Riau, sekitar tahun 1808, lahirlah Raja Ali Haji bin Raja Ahmad, rahimahullah.
+
+**Penyengat.** Beliau cucu Raja Haji Fisabilillah, yang syahid melawan Belanda di Teluk Ketapang, Melaka, pada tahun 1784. Beliau belajar agama dan bahasa di Pulau Penyengat.
+
+**Tanah Suci.** Pada tahun 1828, beliau menunaikan haji bersama ayahnya, Raja Ahmad, menuntut ilmu agama dan bahasa Arab di Makkah, lalu singgah di Kaherah dalam perjalanan pulang.
+
+**Pena.** Beliau menjadi ulama dan penasihat agama kerajaan Riau-Lingga, mengajar agama dan bahasa di Penyengat. Pada tahun 1847, beliau menyiapkan Gurindam Dua Belas, menjaga bahasa dan adab Melayu ketika Belanda berkuasa.
+
+**Karya.** Beliau menulis Tuhfat an-Nafis, sejarah Melayu dan Bugis; Bustan al-Katibin, tatabahasa Melayu; dan Thamarat al-Muhimmah, adab bagi pemerintah.
+
+**Warisan.** Beliau wafat di Pulau Penyengat sekitar tahun 1873. Bahasa Melayu Riau yang dijaganya menjadi asas bahasa Melayu baku, dan pada tahun 2004 beliau diangkat sebagai Pahlawan Nasional Indonesia.
+
+**Penutup.** Allah berfirman: "Nun. Demi pena, dan apa yang mereka tuliskan." Episod seterusnya: dari padang Libya, guru Al-Qur'an yang menjadi singa padang pasir.
+
+### Catatan data
+
+- Tahun lahir dan wafat tidak dipastikan; pendapat masyhur lahir sekitar 1808 di Pulau Penyengat (ada yang menyebut Selangor) dan wafat sekitar 1873 di Penyengat.
+- Cucu Raja Haji Fisabilillah, Yang Dipertuan Muda Riau IV, yang gugur menentang Belanda di Teluk Ketapang, Melaka, pada 1784.
+- Menunaikan haji bersama ayahnya, Raja Ahmad, sekitar 1827–1828, antara kerabat diraja Riau terawal yang ke Makkah; mereka juga singgah di Mesir.
+- Gurindam Dua Belas (12 pasal) disiapkan pada 1847; dibuka dengan: «Barang siapa tiada memegang agama, sekali-kali tiada boleh dibilangkan nama».
+- Karya lain: Tuhfat an-Nafis (sejarah Melayu-Bugis, sekitar 1865), Bustan al-Katibin (tatabahasa), Kitab Pengetahuan Bahasa (kamus), Thamarat al-Muhimmah, Silsilah Melayu dan Bugis.
+- Diangkat sebagai Pahlawan Nasional Indonesia pada 2004.
+- Ayat «ن والقلم وما يسطرون» — Surah al-Qalam, ayat 1.
+
+**Rujukan:** Raja Ali Haji, Tuhfat al-Nafis (suntingan Virginia Matheson Hooker); Jan van der Putten & Al Azhar, Di Dalam Berkekalan Persahabatan; Hasan Junus, Raja Ali Haji: Budayawan di Gerbang Abad XX.
+
+---
+
+## Episod 59: Syeikh Umar al-Mukhtar
+
+**Hikayat Guru Al-Qur'an yang Digelar Singa Padang Pasir: Syeikh Umar al-Mukhtar rahimahullah**
+
+*Guru Al-Qur'an, Singa Padang Pasir* · Libya · ±1858–1931 M · Musim 6
+
+**Fail:** [`ep59-syeikh-umar-al-mukhtar.mp4`](ep59-syeikh-umar-al-mukhtar/ep59-syeikh-umar-al-mukhtar.mp4) · [`NASKAH.md`](ep59-syeikh-umar-al-mukhtar/NASKAH.md) · [`cover-cerah-hd.png`](ep59-syeikh-umar-al-mukhtar/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Umar bin Mukhtar bin Umar al-Minifi |
+| Nama | Umar bin Mukhtar al-Minifi |
+| Lahir | ±1858 M · al-Butnan, Libya |
+| Wafat | 16 September 1931 · Suluq |
+| Usia | ±73 tahun |
+| Gelaran | Syeikh asy-Syuhada' |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahu akbar wa lillahil-hamd. Seorang guru Al-Qur'an… dua puluh tahun menentang tentera Itali.
+
+**Biodata.** Di al-Butnan, timur Libya, sekitar tahun 1858, lahirlah Syeikh Umar al-Mukhtar, rahimahullah — Singa Padang Pasir.
+
+**Barqah.** Beliau yatim sejak kecil, lalu dipelihara oleh zawiyah Sanusiyyah. Sekitar lapan tahun beliau belajar di Jaghbub, menghafal Al-Qur'an, dan mendalami fiqh serta bahasa Arab.
+
+**Guru Al-Qur'an.** Beliau dilantik menjadi syeikh Zawiyah al-Qusur di Jabal Akhdar, mengajar Al-Qur'an kepada anak-anak kabilah. Sahabatnya bercerita, beliau mengkhatamkan Al-Qur'an setiap tujuh hari.
+
+**Singa Padang Pasir.** Pada tahun 1911, Itali menyerang Libya. Walaupun sudah berusia lebih lima puluh tahun, beliau memimpin mujahidin Jabal Akhdar selama sekitar dua puluh tahun, menghadapi tentera yang jauh lebih besar, hingga Itali membina kem tahanan dan pagar dawai di sempadan.
+
+**Tertawan.** Pada bulan September 1931, beliau tercedera dan ditawan dekat Slonta, lalu dibicarakan di Benghazi dalam masa sehari. Beliau menolak tawaran untuk menyerah.
+
+**Syahid.** Pada enam belas September 1931, beliau dihukum gantung di Suluq, di hadapan ribuan penduduk yang dipaksa menyaksikannya. Namanya menjadi lambang kemerdekaan Libya.
+
+**Penutup.** Allah berfirman: "Di antara orang beriman ada lelaki yang menepati apa yang telah mereka janjikan kepada Allah." Episod seterusnya: dari Terengganu, ulama yang dibuang negeri oleh penjajah ke Makkah.
+
+### Catatan data
+
+- Lahir sekitar 1858 (sesetengah sumber 1862) di Zawiyah Janzur, kawasan al-Butnan dekat Tobruk; dari kabilah al-Minifah.
+- Yatim sejak kecil; dipelihara dan belajar di zawiyah Sanusiyyah, termasuk sekitar lapan tahun di Jaghbub.
+- Dilantik sebagai syeikh Zawiyah al-Qusur di Jabal Akhdar; dikenali sebagai guru Al-Qur'an. Riwayat bahawa beliau mengkhatamkan Al-Qur'an setiap tujuh hari diceritakan oleh sahabat-sahabatnya.
+- Itali menyerang Libya pada Oktober 1911; Umar al-Mukhtar memimpin penentangan di Jabal Akhdar hingga 1931. Itali membina kem tahanan dan pagar dawai berduri di sempadan Mesir.
+- Ditawan dekat Slonta pada 11 September 1931, dibicarakan di Benghazi pada 15 September, dan digantung di kem tahanan Suluq pada 16 September 1931.
+- Ungkapan «نحن لا نستسلم، ننتصر أو نموت» masyhur dinisbahkan kepada beliau.
+- Ayat «من المؤمنين رجال صدقوا ما عاهدوا الله عليه» — Surah al-Ahzab, ayat 23.
+
+**Rujukan:** Muhammad at-Tayyib al-Asyhab, Umar al-Mukhtar; E.E. Evans-Pritchard, The Sanusi of Cyrenaica; Ali Muhammad ash-Shallabi, Umar al-Mukhtar: Nubdzah min Jihad asy-Sya'b al-Libi.
+
+---
+
+## Episod 60: Haji 'Abdul Rahman Limbong
+
+**Hikayat Ulama Terengganu yang Dibuang Negeri: Haji Abdul Rahman Limbong rahimahullah**
+
+*Ulama pejuang Terengganu* · Malaysia (Terengganu) → Makkah · 1868–1929 M · Musim 6
+
+**Fail:** [`ep60-haji-abdul-rahman-limbong.mp4`](ep60-haji-abdul-rahman-limbong/ep60-haji-abdul-rahman-limbong.mp4) · [`NASKAH.md`](ep60-haji-abdul-rahman-limbong/NASKAH.md) · [`cover-cerah-hd.png`](ep60-haji-abdul-rahman-limbong/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Haji Abdul Rahman bin Abdul Hamid bin Abdul Qadir |
+| Nama | Haji Abdul Rahman bin Abdul Hamid |
+| Lahir | 1868 M · Kuala Terengganu |
+| Wafat | 1929 M · Makkah |
+| Usia | ±61 tahun |
+| Gelaran | Tok Limbong |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Ya Hayyu ya Qayyum. Beliau membela petani: tanah ini hak Allah. Lalu beliau dibuang negeri.
+
+**Biodata.** Di Kuala Terengganu, pada tahun 1868, lahirlah Haji Abdul Rahman bin Abdul Hamid, rahimahullah — yang dikenali sebagai Haji Abdul Rahman Limbong.
+
+**Terengganu.** Sejak muda beliau menuntut ilmu agama, lalu belayar ke Makkah untuk mendalaminya.
+
+**Guru.** Di Makkah beliau mendalami fiqh dan tasawuf, kemudian pulang menjadi guru agama di Terengganu. Beliau digelar Limbong, sempena tempat beliau membuka tanah dan mengajar.
+
+**Tanah hak Allah.** Apabila peraturan tanah dan cukai baharu dikuatkuasakan, rakyat perlu permit untuk membuka tanah dan mengambil hasil hutan. Beliau membela para petani di mahkamah, dengan hujah bahawa tanah ini hak Allah. Pengaruhnya meluas, hingga beliau dianggap ancaman oleh penjajah.
+
+**1928.** Pada bulan Mei 1928, rakyat Hulu Terengganu bangkit. Pasukan polis melepaskan tembakan, dan beberapa orang terkorban. Haji Abdul Rahman ditangkap dan dibicarakan, ketika usianya enam puluh tahun.
+
+**Buangan.** Beliau dibuang negeri ke Makkah, dan wafat di sana pada tahun 1929. Beliau dikenang sebagai ulama pejuang Terengganu.
+
+**Penutup.** Allah berfirman: "Sesungguhnya bumi ini milik Allah; diwariskan-Nya kepada sesiapa yang Dia kehendaki daripada hamba-Nya." Episod seterusnya: dari Yogyakarta, guru yang mengajar al-Ma'un berbulan-bulan lamanya.
+
+### Catatan data
+
+- Haji Abdul Rahman bin Abdul Hamid, lahir 1868 di Kuala Terengganu; wafat di Makkah pada 1929.
+- Menuntut ilmu di Makkah dan pulang mengajar agama di Terengganu; gelaran 'Limbong' diambil sempena tempat beliau membuka tanah dan mengajar.
+- Peraturan tanah, permit dan cukai yang dikuatkuasakan di Terengganu di bawah pengaruh British (dari 1919) menimbulkan bantahan rakyat; beliau membela petani yang didakwa, dengan hujah bahawa tanah itu milik Allah.
+- Kebangkitan rakyat Hulu Terengganu pada Mei 1928; polis melepaskan tembakan dan beberapa orang terkorban. Haji Abdul Rahman ditangkap, dibicarakan dan dibuang negeri ke Makkah.
+- Ayat «ولله ملك السماوات والأرض» — Surah Ali 'Imran, ayat 189; ayat «إن الأرض لله يورثها من يشاء من عباده» — Surah al-A'raf, ayat 128.
+
+**Rujukan:** Timah Hamzah, Pemberontakan Tani 1928 di Terengganu; Shaharil Talib, After Its Own Image: The Trengganu Experience 1881–1941; Abdullah Zakaria Ghazali, kajian penentangan rakyat Terengganu.
+
+---
+
+## Episod 61: KH Ahmad Dahlan
+
+**Hikayat Guru Surah al-Ma'un dari Kauman: KH Ahmad Dahlan rahimahullah**
+
+*Guru Surah al-Ma'un* · Indonesia (Yogyakarta) · 1868–1923 M · Musim 6
+
+**Fail:** [`ep61-kh-ahmad-dahlan.mp4`](ep61-kh-ahmad-dahlan/ep61-kh-ahmad-dahlan.mp4) · [`NASKAH.md`](ep61-kh-ahmad-dahlan/NASKAH.md) · [`cover-cerah-hd.png`](ep61-kh-ahmad-dahlan/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Kiai Haji Ahmad Dahlan (Muhammad Darwis) bin Kiai Haji Abu Bakar |
+| Nama | Muhammad Darwis bin Abu Bakar |
+| Lahir | 1 Ogos 1868 · Kauman, Yogyakarta |
+| Wafat | 23 Februari 1923 · Yogyakarta |
+| Usia | ±54 tahun |
+| Gelaran | Pengasas Muhammadiyah |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Raditu billahi rabba. Berbulan-bulan dia mengajar satu surah yang sama… sehingga muridnya beramal.
+
+**Biodata.** Di Kauman, Yogyakarta, pada tahun 1868, lahirlah Muhammad Darwis — yang kemudian dikenali sebagai Kiai Haji Ahmad Dahlan, rahimahullah.
+
+**Kauman.** Beliau anak Kiai Haji Abu Bakar, khatib Masjid Gedhe Kauman. Pada tahun 1883, ketika berusia lima belas tahun, beliau berangkat menunaikan haji.
+
+**Makkah.** Sekitar lima tahun beliau menetap dan belajar di Makkah, dan namanya ditukar menjadi Ahmad Dahlan. Pada tahun 1903 beliau kembali berguru, antaranya kepada Syeikh Ahmad Khatib al-Minangkabawi.
+
+**Kiblat dan sekolah.** Pulang ke Yogyakarta, beliau menjadi khatib Masjid Gedhe, dan membetulkan arah kiblat dengan ilmu falak. Beliau ditentang, hingga suraunya dirobohkan, namun beliau tetap sabar, lalu membuka sekolah yang mengajar ilmu agama dan ilmu moden.
+
+**Al-Ma'un.** Beliau mengajar Surah al-Ma'un berulang-ulang. Apabila murid bertanya, beliau menjawab: sudahkah kamu mengamalkannya? Lalu mereka pun menyantuni anak yatim dan fakir miskin.
+
+**Muhammadiyah.** Pada lapan belas November 1912, beliau mengasaskan Muhammadiyah. Beliau wafat di Yogyakarta pada dua puluh tiga Februari 1923, dan diangkat sebagai Pahlawan Nasional Indonesia.
+
+**Penutup.** Allah berfirman: "Sesungguhnya Allah tidak mengubah keadaan sesuatu kaum sehingga mereka mengubah diri mereka sendiri." Episod seterusnya: dari Constantine, Algeria, ulama yang mendidik bangsa di bawah penjajahan.
+
+### Catatan data
+
+- Lahir 1 Ogos 1868 di Kauman, Yogyakarta, dengan nama Muhammad Darwis; anak KH Abu Bakar, khatib Masjid Gedhe Kauman. Wafat 23 Februari 1923 di Yogyakarta.
+- Menunaikan haji pada 1883 dan menetap sekitar lima tahun di Makkah; namanya ditukar menjadi Ahmad Dahlan. Kembali ke Makkah pada 1903 dan berguru, antaranya kepada Syeikh Ahmad Khatib al-Minangkabawi.
+- Membetulkan arah kiblat dengan ilmu falak; langgar (surau) beliau dirobohkan oleh pihak yang menentang.
+- Kisah pengajaran Surah al-Ma'un yang diulang hingga murid-muridnya beramal masyhur dalam riwayat Muhammadiyah.
+- Muhammadiyah diasaskan pada 18 November 1912 (8 Zulhijjah 1330 H) di Yogyakarta.
+- Diangkat sebagai Pahlawan Nasional Indonesia pada 1961.
+- Ayat al-Ma'un 1–2 dan ar-Ra'd 11.
+
+**Rujukan:** Junus Salam, K.H. Ahmad Dahlan: Amal dan Perjuangannya; Deliar Noer, Gerakan Moderen Islam di Indonesia 1900–1942; Azyumardi Azra, Jaringan Ulama.
+
+---
+
+## Episod 62: Syeikh 'Abdul Hamid bin Badis
+
+**Hikayat Guru Tafsir yang Membangunkan Bangsanya: Syeikh Abdul Hamid bin Badis rahimahullah**
+
+*Pendidik bangsa Algeria* · Algeria · 1889–1940 M · Musim 6
+
+**Fail:** [`ep62-syeikh-abdul-hamid-bin-badis.mp4`](ep62-syeikh-abdul-hamid-bin-badis/ep62-syeikh-abdul-hamid-bin-badis.mp4) · [`NASKAH.md`](ep62-syeikh-abdul-hamid-bin-badis/NASKAH.md) · [`cover-cerah-hd.png`](ep62-syeikh-abdul-hamid-bin-badis/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abdul Hamid bin Muhammad al-Mustafa bin Makki bin Badis |
+| Nama | Abdul Hamid bin Muhammad bin Badis |
+| Lahir | 1307 H / 1889 M · Constantine |
+| Wafat | 1359 H / 16 April 1940 · Constantine |
+| Usia | ±50 tahun |
+| Gelaran | Ketua Persatuan Ulama Algeria |
+
+**Karya:** Majalis at-Tadzkir · Majalis at-Tadzkir · Al-'Aqa'id al-Islamiyyah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbisyrah li sadri. Dua puluh lima tahun mengajar tafsir… untuk membangunkan satu bangsa.
+
+**Biodata.** Di Constantine, Algeria, pada tahun 1889, lahirlah Syeikh Abdul Hamid bin Badis, rahimahullah.
+
+**Constantine.** Beliau daripada keluarga ulama dan orang terkemuka. Pada usia tiga belas tahun beliau menghafal Al-Qur'an, dan pada tahun 1908 beliau menuntut di az-Zaitunah, Tunis.
+
+**Rihlah.** Selepas tamat pengajian, beliau menunaikan haji pada tahun 1913, dan di Madinah bertemu Syeikh al-Basyir al-Ibrahimi. Di situlah mereka merancang kebangkitan ilmu di Algeria.
+
+**Mendidik bangsa.** Pulang ke Constantine, beliau mengajar di Masjid al-Akhdar, membuka sekolah, dan menerbitkan majalah asy-Syihab. Pada tahun 1931, beliau mengetuai Persatuan Ulama Muslimin Algeria, mempertahankan bahasa Arab dan Islam daripada usaha penjajah. Kata syairnya: Bangsa Algeria itu Muslim, dan kepada Arab ia bernasab.
+
+**Tafsir.** Dua puluh lima tahun beliau mengajar tafsir Al-Qur'an, hingga majlis khatam tafsirnya diraikan pada tahun 1938. Pengajarannya dihimpun dalam Majalis at-Tadzkir.
+
+**Akhir hayat.** Beliau wafat di Constantine pada enam belas April 1940, ketika usianya baru sekitar lima puluh tahun. Tarikh wafatnya diraikan di Algeria sebagai Hari Ilmu.
+
+**Penutup.** Allah berfirman: "Hendaklah ada di antara kamu segolongan umat yang menyeru kepada kebaikan." Episod terakhir musim ini: dari Tunis, tafsir yang ditulis hampir empat puluh tahun.
+
+### Catatan data
+
+- Lahir 4 Disember 1889 di Constantine; wafat 16 April 1940 di Constantine. Tarikh wafatnya diraikan di Algeria sebagai Yaum al-'Ilm (Hari Ilmu).
+- Menghafal Al-Qur'an pada usia 13 tahun; menuntut di Jami' az-Zaitunah, Tunis, dari 1908 hingga 1912.
+- Menunaikan haji pada 1913; di Madinah bertemu Syeikh Muhammad al-Basyir al-Ibrahimi, dan mereka merancang gerakan pendidikan di Algeria.
+- Mengajar di Masjid al-Akhdar, Constantine; menerbitkan al-Muntaqid dan kemudian asy-Syihab; mengetuai Jam'iyyat al-'Ulama' al-Muslimin al-Jaza'iriyyin sejak penubuhannya pada 1931.
+- Mengajar tafsir selama sekitar 25 tahun dan mengkhatamkannya pada 1938; pengajaran tafsir dan hadisnya dihimpun sebagai Majalis at-Tadzkir.
+- Syair «شعب الجزائر مسلم وإلى العروبة ينتسب» digubah pada 1937.
+- Ayat «ولتكن منكم أمة يدعون إلى الخير» — Surah Ali 'Imran, ayat 104.
+
+**Rujukan:** Ammar at-Talibi, Ibn Badis: Hayatuhu wa Atharuhu; Ali Merad, Le réformisme musulman en Algérie de 1925 à 1940; Muhammad al-Basyir al-Ibrahimi, Atsar al-Imam Muhammad al-Basyir al-Ibrahimi.
+
+---
+
+## Episod 63: Syeikh Muhammad ath-Thahir ibnu 'Asyur
+
+**Hikayat Tafsir Tiga Puluh Sembilan Tahun dari Tunis: Syeikh Ibnu 'Asyur rahimahullah**
+
+*Tafsir 39 tahun 6 bulan* · Tunisia · 1879–1973 M · Musim 6
+
+**Fail:** [`ep63-syeikh-muhammad-ath-thahir-ibnu-asyur.mp4`](ep63-syeikh-muhammad-ath-thahir-ibnu-asyur/ep63-syeikh-muhammad-ath-thahir-ibnu-asyur.mp4) · [`NASKAH.md`](ep63-syeikh-muhammad-ath-thahir-ibnu-asyur/NASKAH.md) · [`cover-cerah-hd.png`](ep63-syeikh-muhammad-ath-thahir-ibnu-asyur/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad ath-Thahir bin Muhammad bin Muhammad ath-Thahir ibn 'Asyur |
+| Nama | Muhammad ath-Thahir ibn 'Asyur |
+| Lahir | 1296 H / 1879 M · al-Marsa, Tunis |
+| Wafat | 13 Rejab 1393 H / 1973 M · Tunis |
+| Usia | ±94 tahun |
+| Gelaran | Syeikh al-Islam al-Maliki |
+
+**Karya:** At-Tahrir wat-Tanwir · Maqasid asy-Syari'ah · Usul an-Nizam al-Ijtima'i
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanaka la 'ilma lana illa ma 'allamtana. Satu tafsir Al-Qur'an… ditulis tiga puluh sembilan tahun enam bulan.
+
+**Biodata.** Di al-Marsa, Tunis, pada tahun seribu dua ratus sembilan puluh enam Hijrah, lahirlah Syeikh Muhammad ath-Thahir ibnu 'Asyur, rahimahullah.
+
+**Al-Marsa.** Beliau daripada keluarga ulama; datuknya juga ulama besar Tunis. Sejak kecil beliau menghafal Al-Qur'an dan matan-matan ilmu, lalu memasuki Jami' az-Zaitunah pada usia empat belas tahun.
+
+**Az-Zaitunah.** Beliau lulus dan menjadi guru di az-Zaitunah, kemudian qadhi dan mufti mazhab Maliki. Pada tahun 1932, beliau menjadi Syeikh al-Islam al-Maliki dan Syeikh az-Zaitunah.
+
+**Maqasid dan umat.** Pada tahun 1946, beliau menulis Maqasid asy-Syari'ah al-Islamiyyah, menyambung ilmu maqasid Imam asy-Syathibi. Selepas merdeka, beliau menjadi rektor pertama Universiti az-Zaitunah, dan tetap menegaskan kewajipan puasa Ramadan walaupun didesak pemerintah.
+
+**At-Tahrir wat-Tanwir.** Sekitar tahun 1923, beliau mula menulis tafsir at-Tahrir wat-Tanwir. Tafsir itu selesai pada dua belas Rejab, seribu tiga ratus lapan puluh Hijrah — selepas tiga puluh sembilan tahun enam bulan.
+
+**Akhir hayat.** Beliau wafat di Tunis pada tahun 1973, dalam usia sekitar sembilan puluh empat tahun. Tafsirnya kini dikaji di seluruh dunia Islam.
+
+**Penutup.** Allah berfirman: "Katakanlah: Adakah sama orang-orang yang mengetahui dengan orang-orang yang tidak mengetahui?" Semoga Allah merahmati mereka semua. Tamat musim keenam.
+
+### Catatan data
+
+- Lahir 1296 H/1879 M di al-Marsa, Tunis; wafat 13 Rejab 1393 H (12 Ogos 1973) di Tunis.
+- Datuknya, Muhammad ath-Thahir ibn 'Asyur (w. 1284 H), juga ulama besar Tunis.
+- Memasuki Jami' az-Zaitunah pada 1310 H/1893 M; kemudian guru, qadhi Maliki, dan Syeikh al-Islam al-Maliki (1932); Syeikh Jami' az-Zaitunah (1932, 1945) dan rektor pertama Universiti az-Zaitunah selepas kemerdekaan (1956).
+- Maqasid asy-Syari'ah al-Islamiyyah diterbitkan 1946, menyambung kajian maqasid Imam asy-Syathibi dalam al-Muwafaqat.
+- At-Tahrir wat-Tanwir: di penghujung tafsir, beliau mencatat selesai pada 12 Rejab 1380 H setelah 39 tahun 6 bulan.
+- Pada 1960, ketika Presiden Habib Bourguiba mengajak rakyat tidak berpuasa atas alasan pembangunan, beliau menegaskan kewajipan puasa Ramadan.
+- Ayat «قل هل يستوي الذين يعلمون والذين لا يعلمون» — Surah az-Zumar, ayat 9.
+- Episod penutup Musim 6.
+
+**Rujukan:** Muhammad ath-Thahir ibn 'Asyur, at-Tahrir wat-Tanwir (penutup tafsir); Muhammad al-Habib ibn al-Khujah, Syaikh al-Islam al-Imam al-Akbar Muhammad ath-Thahir ibn 'Asyur; Basheer M. Nafi, 'Tahir ibn Ashur: The Career and Thought of a Modern Reformist 'Alim', Journal of Qur'anic Studies.
 
 ---
