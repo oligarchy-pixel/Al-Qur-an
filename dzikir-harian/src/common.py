@@ -382,10 +382,11 @@ def write_wav(path, x):
 
 
 # ---------- kartu standar (intro / fadhilah / outro) ----------
-def card_intro(canvas, t, no, title, sub, col, accent, a_all=1.0, y=860):
+def card_intro(canvas, t, no, title, sub, col, accent, a_all=1.0, y=860, total=None):
+    total = total or (10 if no <= 10 else 20)
     a = window(t, 0.2, 3.2, 0.6, 0.6) * a_all
     if a <= 0: return
-    paste(canvas, text_img(f"DZIKIR HARIAN  ·  {no:02d}/10", "sans", 30, accent, weight=600, track=6), W / 2, y - 150, a)
+    paste(canvas, text_img(f"DZIKIR HARIAN  ·  {no:02d}/{total}", "sans", 30, accent, weight=600, track=6), W / 2, y - 150, a)
     paste(canvas, text_img(title, "serif", 84, col, max_w=900, weight=600, gap=1.05), W / 2, y, a, 0.96 + 0.04 * ease_out(lin(t, 0.2, 1.4)))
     paste(canvas, text_img(sub, "sans", 34, col, max_w=860, weight=400), W / 2, y + 140, a * 0.85)
 
@@ -473,3 +474,25 @@ def with_voice(bed, sfx_track, events, sfx_gain=0.45, voice_gain=1.0, duck=0.45)
     # suara ±8 dB di atas latar
     v = v * (rms_b * 2.5 / (rms_v + 1e-9))
     return bed + sfx_track * sfx_gain + v
+
+
+def seq(names, t0, gap, lead=0.0):
+    """Urutan klip berurutan. -> [(mulai, selesai_suara, nama)], waktu akhir."""
+    out, t = [], t0
+    for n in names:
+        L = voice_len(n)
+        out.append((t, t + L, n)); t += L + gap
+    return out, t
+
+
+def phrase_block(canvas, ar, la, me, y, a, col, accent, ar_font="amiri", ar_size=70, shadow=0, max_w=960):
+    """Teks Arab + latin + arti, berpusat di y (tengah blok Arab)."""
+    if a <= 0: return
+    im = text_img(ar, ar_font, ar_size, col, max_w=max_w, gap=1.45, shadow=shadow)
+    paste(canvas, im, W / 2, y, a)
+    y2 = y + im.height / 2 + 34
+    li = text_img(la, "serif", 38, accent, max_w=940, weight=700, shadow=shadow)
+    paste(canvas, li, W / 2, y2 + li.height / 2 - 10, a)
+    y3 = y2 + li.height + 10
+    mi = text_img(me, "sans", 30, col, max_w=900, weight=400, shadow=shadow)
+    paste(canvas, mi, W / 2, y3 + mi.height / 2 - 10, a * 0.88)
