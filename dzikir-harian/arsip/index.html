@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
     <div>
       <p class="ar">ذِكْرُ اللهِ كُلَّ يَوْمٍ</p>
       <h1>Arsip Dzikir Harian: 10 video siap unggah</h1>
-      <p>Sepuluh animasi dzikir dan amalan harian, masing-masing dengan gaya visual sendiri. Format 9:16 HD (1080×1920) untuk Reels, Shorts, dan TikTok. Setiap video punya cover dan caption lengkap dengan dalil.</p>
+      <p>Sepuluh animasi dzikir dan amalan harian, masing-masing dengan gaya visual sendiri. Format 9:16 HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan suara bacaan dan tempo hitungan yang tenang. Setiap video punya cover dan caption lengkap dengan dalil.</p>
       <div class="row">
         <button class="main" id="zipCC">Unduh semua cover + caption (ZIP)</button>
         <button id="copyAll">Salin semua caption</button>
@@ -72,21 +72,21 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
 <main>
   <div class="wrap"><div class="grid" id="grid"></div></div>
 </main>
-<footer><div class="wrap">Audio berisi suasana alam dan efek hitungan, tanpa musik. Rekaman suara dzikir bisa ditambahkan sendiri. Teks Ayat Kursi memakai Rasm Utsmani (Tanzil). @alurziyadahku</div></footer>
+<footer><div class="wrap">Setiap video berisi suara bacaan dzikir di tiap hitungan, suasana alam, dan efek hitungan, tanpa musik. Suara dzikir dibuat dengan suara sintetis berbahasa Arab; Ayat Kursi memakai tilawah Syaikh Mishary Rashid Alafasy dengan teks Rasm Utsmani (Tanzil). Durasi tiap video di bawah 3 menit. @alurziyadahku</div></footer>
 <div class="toast" id="toast" role="status"></div>
 <script>
 {
 const V = [
-  {n:"01", slug:"01_tasbih_setelah_shalat", t:"Dzikir setelah shalat", ar:"سُبْحَانَ اللهِ · الْحَمْدُ لِلَّهِ · اللهُ أَكْبَرُ", c:"33 · 33 · 33 + 1 tahlil", s:"Cincin tasbih 3D berputar", d:"HR. Muslim 597", dur:"1:12"},
-  {n:"02", slug:"02_istighfar_100", t:"Istighfar 100× sehari", ar:"أَسْتَغْفِرُ اللهَ وَأَتُوبُ إِلَيْهِ", c:"100×", s:"Langit hujan yang perlahan cerah berbintang", d:"HR. Muslim 2702", dur:"1:06"},
-  {n:"03", slug:"03_subhanallahi_wabihamdihi", t:"Subhanallahi wa bihamdihi", ar:"سُبْحَانَ اللهِ وَبِحَمْدِهِ", c:"100× sehari", s:"Laut flat-vector, buih pecah tiap hitungan", d:"HR. Bukhari 6405 · Muslim 2691", dur:"1:06"},
-  {n:"04", slug:"04_kebun_kurma_surga", t:"Satu kalimat, satu pohon kurma", ar:"سُبْحَانَ اللهِ الْعَظِيمِ وَبِحَمْدِهِ", c:"33×", s:"Ilustrasi kebun kurma yang tumbuh", d:"HR. Tirmidzi 3464", dur:"0:54"},
-  {n:"05", slug:"05_tahlil_10", t:"Tahlil 10× sehari", ar:"لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ", c:"10×", s:"Medali geometri Islami garis emas", d:"HR. Bukhari 6404 · Muslim 2693", dur:"0:54"},
-  {n:"06", slug:"06_hauqalah_harta_surga", t:"Harta simpanan surga", ar:"لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ", c:"33×", s:"Peti harta terisi permata", d:"HR. Bukhari 4205 · Muslim 2704", dur:"0:54"},
-  {n:"07", slug:"07_shalawat_10", t:"Shalawat 10×", ar:"اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ", c:"10× → 100 balasan", s:"Lentera terbang di danau senja", d:"HR. Muslim 408", dur:"0:47"},
-  {n:"08", slug:"08_bismillah_pagi_petang", t:"Perisai pagi & petang", ar:"بِسْمِ اللهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ", c:"3× pagi · 3× petang", s:"Paper-cut berlapis, matahari terbit & terbenam", d:"HR. Abu Dawud 5088 · Tirmidzi 3388", dur:"0:45"},
-  {n:"09", slug:"09_ayat_kursi", t:"Ayat Kursi setelah shalat", ar:"ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ", c:"1× tiap selesai shalat fardhu", s:"Tulisan tangan di kertas bergaris", d:"HR. An-Nasa'i, Al-Kubra 9928", dur:"0:58"},
-  {n:"10", slug:"10_empat_kalimat_dicintai_allah", t:"4 kalimat yang paling dicintai Allah", ar:"سُبْحَانَ اللهِ · الْحَمْدُ لِلَّهِ · لَا إِلَٰهَ إِلَّا اللهُ · اللهُ أَكْبَرُ", c:"10 putaran", s:"Tipografi kinetik blok warna", d:"HR. Muslim 2137 · 2695", dur:"0:55"}
+  {n:"01", slug:"01_tasbih_setelah_shalat", t:"Dzikir setelah shalat", ar:"سُبْحَانَ اللهِ · الْحَمْدُ لِلَّهِ · اللهُ أَكْبَرُ", c:"33 · 33 · 33 + 1 tahlil", s:"Cincin tasbih 3D berputar", d:"HR. Muslim 597", dur:"2:44"},
+  {n:"02", slug:"02_istighfar_100", t:"Istighfar 100× sehari", ar:"أَسْتَغْفِرُ اللهَ", c:"100× Astaghfirullah", s:"Langit hujan yang perlahan cerah berbintang", d:"HR. Muslim 2702", dur:"2:41"},
+  {n:"03", slug:"03_subhanallahi_wabihamdihi", t:"Subhanallahi wa bihamdihi", ar:"سُبْحَانَ اللهِ وَبِحَمْدِهِ", c:"100× sehari", s:"Laut flat-vector, buih pecah tiap hitungan", d:"HR. Bukhari 6405 · Muslim 2691", dur:"2:58"},
+  {n:"04", slug:"04_kebun_kurma_surga", t:"Satu kalimat, satu pohon kurma", ar:"سُبْحَانَ اللهِ الْعَظِيمِ وَبِحَمْدِهِ", c:"33×", s:"Ilustrasi kebun kurma yang tumbuh", d:"HR. Tirmidzi 3464", dur:"1:50"},
+  {n:"05", slug:"05_tahlil_10", t:"Tahlil 10× sehari", ar:"لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ", c:"10×", s:"Medali geometri Islami garis emas", d:"HR. Bukhari 6404 · Muslim 2693", dur:"1:36"},
+  {n:"06", slug:"06_hauqalah_harta_surga", t:"Harta simpanan surga", ar:"لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ", c:"33×", s:"Peti harta terisi permata", d:"HR. Bukhari 4205 · Muslim 2704", dur:"1:52"},
+  {n:"07", slug:"07_shalawat_10", t:"Shalawat 10×", ar:"اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ", c:"10× → 100 balasan", s:"Lentera terbang di danau senja", d:"HR. Muslim 408", dur:"0:59"},
+  {n:"08", slug:"08_bismillah_pagi_petang", t:"Perisai pagi & petang", ar:"بِسْمِ اللهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ", c:"3× pagi · 3× petang", s:"Paper-cut berlapis, matahari terbit & terbenam", d:"HR. Abu Dawud 5088 · Tirmidzi 3388", dur:"1:02"},
+  {n:"09", slug:"09_ayat_kursi", t:"Ayat Kursi setelah shalat", ar:"ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ", c:"1× tiap selesai shalat fardhu", s:"Tulisan tangan di kertas bergaris", d:"HR. An-Nasa'i, Al-Kubra 9928", dur:"1:13"},
+  {n:"10", slug:"10_empat_kalimat_dicintai_allah", t:"4 kalimat yang paling dicintai Allah", ar:"سُبْحَانَ اللهِ · الْحَمْدُ لِلَّهِ · لَا إِلَٰهَ إِلَّا اللهُ · اللهُ أَكْبَرُ", c:"10 putaran", s:"Tipografi kinetik blok warna", d:"HR. Muslim 2137 · 2695", dur:"1:35"}
 ];
 const caps = {};
 const $ = id => document.getElementById(id);

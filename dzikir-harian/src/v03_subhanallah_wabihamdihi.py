@@ -6,12 +6,12 @@ NAVY = (18, 48, 78); CORAL = (232, 110, 90); FOAM = (255, 255, 255)
 AR = "سُبْحَانَ اللهِ وَبِحَمْدِهِ"
 LA = "Subhaanallaahi wa bihamdih"
 ME = "Mahasuci Allah dan dengan memuji-Nya"
-T0, DT, N = 3.4, 0.45, 100
+T0, DT, N = 3.4, 1.58, 100
 TE = T0 + N * DT
-T_MSG = (TE + 0.2, TE + 4.4)
-T_FAD = (T_MSG[1] + 0.1, T_MSG[1] + 6.8)
-T_OUT = (T_FAD[1] + 0.1, T_FAD[1] + 4.8)
-DUR = T_OUT[1] + 1.4
+T_MSG = (TE + 0.2, TE + 3.8)
+T_FAD = (T_MSG[1] + 0.1, T_MSG[1] + 6.6)
+T_OUT = (T_FAD[1] + 0.1, T_FAD[1] + 4.5)
+DUR = T_OUT[1] + 1.2
 HZ = 1060
 LAYERS = [(HZ + 30, (120, 200, 205), 14, 0.9, 260), (HZ + 150, (70, 170, 185), 20, 1.2, 300),
           (HZ + 300, (40, 140, 165), 26, 1.5, 340), (HZ + 470, (25, 110, 145), 32, 1.9, 380),
@@ -119,7 +119,7 @@ def audio():
         place(s, p, T0 + i * DT, 0.3, pan=0.4 * math.sin(i * 1.7))
     place(s, sfx("sparkle"), T_MSG[0], 0.35)
     place(s, sfx("whoosh"), T_FAD[0] - 0.3, 0.2)
-    return master(fade_audio(reverb(x + s, 1.2, 0.18)))
+    return master(fade_audio(with_voice(reverb(x + s * 0.5, 1.2, 0.18), np.zeros_like(x), [(T0 + i * DT + 0.05, 'subhanallahiwabihamdihi_fast') for i in range(N)])))
 
 
 CAPTION = f"""

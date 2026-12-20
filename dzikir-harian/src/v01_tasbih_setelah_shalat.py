@@ -8,9 +8,9 @@ PH = [("سُبْحَانَ اللهِ", "Subhanallah", "Mahasuci Allah", (40, 17
       ("اللهُ أَكْبَرُ", "Allahu Akbar", "Allah Mahabesar", (225, 225, 235))]
 TAHLIL = "لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ"
 TAHLIL_L = "Laa ilaaha illallaahu wahdahu laa syariika lah, lahul mulku wa lahul hamdu wa huwa 'alaa kulli syai-in qadiir"
-T0, DT, NB = 3.4, 0.5, 33
+T0, DT, NB = 3.4, 1.4, 33
 T_END_COUNT = T0 + 99 * DT            # 52.9
-T_TAH = (T_END_COUNT + 0.3, T_END_COUNT + 6.6)
+T_TAH = (T_END_COUNT + 0.3, T_END_COUNT + 9.4)
 T_FAD = (T_TAH[1] + 0.2, T_TAH[1] + 6.8)
 T_OUT = (T_FAD[1] + 0.1, T_FAD[1] + 4.8)
 DUR = T_OUT[1] + 1.2
@@ -160,7 +160,8 @@ def audio():
     place(sfxt, sfx("sparkle"), T_TAH[0], 0.4)
     place(sfxt, sfx("whoosh"), T_FAD[0] - 0.3, 0.25)
     place(sfxt, sfx("whoosh"), T_OUT[0] - 0.3, 0.2)
-    return master(fade_audio(reverb(x + sfxt, 1.4, 0.22)))
+    ev = [(T0 + n * DT + 0.08, ['subhanallah', 'alhamdulillah', 'allahuakbar'][n // 33]) for n in range(99)] + [(T_TAH[0] + 0.9, 'tahlil')]
+    return master(fade_audio(with_voice(reverb(x + sfxt * 0.5, 1.4, 0.22), np.zeros_like(x), ev)))
 
 
 CAPTION = f"""

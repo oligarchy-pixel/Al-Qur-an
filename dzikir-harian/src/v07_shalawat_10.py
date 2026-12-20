@@ -6,7 +6,7 @@ WARM = (255, 196, 110); CREAM = (255, 244, 225); TEALD = (12, 40, 52)
 AR = "اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ"
 LA = "Allaahumma shalli 'alaa Muhammad wa 'alaa aali Muhammad"
 ME = "Ya Allah, limpahkanlah shalawat kepada Muhammad dan keluarga Muhammad"
-T0, DT, N = 3.6, 2.6, 10
+T0, DT, N = 3.6, 3.8, 10
 TE = T0 + N * DT
 T_MSG = (TE + 0.4, TE + 4.6)
 T_FAD = (T_MSG[1] + 0.1, T_MSG[1] + 6.8)
@@ -142,7 +142,7 @@ def audio():
         place(s, sfx("sparkle", i), T0 + i * DT + 0.35, 0.25)
     place(s, sfx("sparkle", 99), T_MSG[0], 0.35)
     place(s, sfx("whoosh"), T_FAD[0] - 0.3, 0.15)
-    return master(fade_audio(reverb(x + s, 2.0, 0.3)))
+    return master(fade_audio(with_voice(reverb(x + s * 0.5, 2.0, 0.3), np.zeros_like(x), [(T0 + i * DT + 0.15, 'shalawat') for i in range(N)])))
 
 
 CAPTION = f"""

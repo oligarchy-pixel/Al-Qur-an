@@ -6,7 +6,7 @@ NAVY = (10, 22, 48); GOLD = (222, 184, 100); IVORY = (246, 238, 220); TEAL = (80
 AR = "لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ"
 LA = "Laa ilaaha illallaahu wahdahu laa syariika lah, lahul mulku wa lahul hamdu, wa huwa 'alaa kulli syai-in qadiir"
 ME = "Tidak ada tuhan selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan dan pujian, dan Dia Mahakuasa atas segala sesuatu."
-T0, DT, N = 4.0, 3.6, 10
+T0, DT, N = 4.0, 7.8, 10
 TE = T0 + N * DT
 T_FAD = (TE + 0.4, TE + 7.4)
 T_OUT = (T_FAD[1] + 0.1, T_FAD[1] + 4.8)
@@ -151,7 +151,7 @@ def audio():
         place(s, sfx("pen", i + 20), T0 + i * DT + 1.1, 0.07)
         place(s, sfx("sparkle", i), T0 + (i + 0.75) * DT, 0.14)
     place(s, sfx("whoosh"), T_FAD[0] - 0.3, 0.2)
-    return master(fade_audio(reverb(x + s, 2.0, 0.3)))
+    return master(fade_audio(with_voice(reverb(x + s * 0.5, 2.0, 0.3), np.zeros_like(x), [(T0 + i * DT + 0.2, 'tahlil') for i in range(N)])))
 
 
 CAPTION = f"""

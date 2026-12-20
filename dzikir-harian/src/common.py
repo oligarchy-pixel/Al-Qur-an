@@ -431,3 +431,42 @@ def cover_overlay(im, top_col, lines, h=780):
     im.alpha_composite(Image.fromarray(a), (0, 0))
     for txt, fn, sz, col, wt, y in lines:
         paste(im, text_img(txt, fn, sz, col, max_w=900, weight=wt, gap=0.98, track=7 if fn == "sans" and txt.isupper() else 0), W / 2, y)
+
+
+# ---------- suara bacaan ----------
+VOICE_DIR = os.path.join(ROOT, "src", "voice")
+
+@functools.lru_cache(maxsize=32)
+def voice(name):
+    """Klip suara (wav mono 44.1k) -> array stereo float32, ternormalisasi."""
+    with wave.open(os.path.join(VOICE_DIR, name + ".wav")) as w:
+        ch, n = w.getnchannels(), w.getnframes()
+        x = np.frombuffer(w.readframes(n), np.int16).astype(np.float32) / 32768
+    if ch == 2:
+        x = x.reshape(-1, 2).mean(1)
+    x = x / (np.abs(x).max() + 1e-9)
+    return np.stack([x, x], 1)
+
+
+def voice_len(name):
+    return len(voice(name)) / SR
+
+
+def with_voice(bed, sfx_track, events, sfx_gain=0.45, voice_gain=1.0, duck=0.45):
+    """events: [(t, nama_klip)]. Ambient diredam saat suara terdengar."""
+    v = np.zeros_like(bed)
+    env = np.zeros(len(bed), np.float32)
+    for t, name in events:
+        clip = voice(name)
+        place(v, clip, t, voice_gain)
+        i0, i1 = int(t * SR), min(len(env), int(t * SR) + len(clip))
+        env[max(0, i0):i1] = 1
+    k = int(0.25 * SR)
+    env = np.convolve(env, np.ones(k) / k, "same")
+    bed = bed * (1 - duck * env)[:, None]
+    v = reverb(v, 1.1, 0.14, seed=9)
+    rms_v = np.sqrt(np.mean(v[v != 0] ** 2)) if np.any(v) else 1
+    rms_b = np.sqrt(np.mean((bed + sfx_track) ** 2)) + 1e-9
+    # suara ±8 dB di atas latar
+    v = v * (rms_b * 2.5 / (rms_v + 1e-9))
+    return bed + sfx_track * sfx_gain + v

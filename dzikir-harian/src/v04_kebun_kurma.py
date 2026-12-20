@@ -7,7 +7,7 @@ DEEP = (34, 62, 40); GOLD = (196, 140, 40); CREAM = (255, 250, 232)
 AR = "سُبْحَانَ اللهِ الْعَظِيمِ وَبِحَمْدِهِ"
 LA = "Subhaanallaahil 'azhiimi wa bihamdih"
 ME = "Mahasuci Allah Yang Mahaagung, dan dengan memuji-Nya"
-T0, DT, N = 3.4, 1.0, 33
+T0, DT, N = 3.4, 2.7, 33
 TE = T0 + N * DT
 T_MSG = (TE + 0.4, TE + 4.6)
 T_FAD = (T_MSG[1] + 0.1, T_MSG[1] + 6.8)
@@ -161,7 +161,7 @@ def audio():
         place(s, sfx("thump"), T0 + i * DT, 0.35)
         place(s, sfx("sparkle", i), T0 + i * DT + 0.05, 0.12)
     place(s, sfx("whoosh"), T_FAD[0] - 0.3, 0.2)
-    return master(fade_audio(reverb(x + s, 1.2, 0.2)))
+    return master(fade_audio(with_voice(reverb(x + s * 0.5, 1.2, 0.2), np.zeros_like(x), [(T0 + i * DT + 0.1, 'subhanallahilazhim') for i in range(N)])))
 
 
 CAPTION = f"""

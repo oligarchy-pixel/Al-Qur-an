@@ -6,7 +6,7 @@ WINE = (58, 12, 24); GOLD = (232, 186, 92); CREAM = (252, 240, 220)
 AR = "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ"
 LA = "Laa hawla wa laa quwwata illaa billaah"
 ME = "Tidak ada daya dan kekuatan kecuali dengan pertolongan Allah"
-T0, DT, N = 3.4, 1.0, 33
+T0, DT, N = 3.4, 2.75, 33
 TE = T0 + N * DT
 T_MSG = (TE + 0.4, TE + 4.4)
 T_FAD = (T_MSG[1] + 0.1, T_MSG[1] + 7.0)
@@ -140,7 +140,7 @@ def audio():
         place(s, clink(i), T0 + (i + 0.55) * DT, 0.22, pan=0.4 * math.sin(i))
     place(s, sfx("sparkle"), T_MSG[0], 0.4)
     place(s, sfx("whoosh"), T_FAD[0] - 0.3, 0.2)
-    return master(fade_audio(reverb(x + s, 1.6, 0.25)))
+    return master(fade_audio(with_voice(reverb(x + s * 0.5, 1.6, 0.25), np.zeros_like(x), [(T0 + i * DT + 0.1, 'hauqalah') for i in range(N)])))
 
 
 CAPTION = f"""

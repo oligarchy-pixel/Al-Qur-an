@@ -9,7 +9,7 @@ INK = (40, 46, 70); ACC_M = (214, 110, 80); ACC_E = (120, 80, 170)
 AR = "بِسْمِ اللهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ"
 LA = "Bismillaahilladzii laa yadhurru ma'asmihii syai-un fil ardhi wa laa fis samaa-i wa huwas samii'ul 'aliim"
 ME = "Dengan nama Allah, yang bersama nama-Nya tidak ada sesuatu pun di bumi maupun di langit yang dapat membahayakan. Dia Maha Mendengar lagi Maha Mengetahui."
-T0, DT = 3.6, 4.2
+T0, DT = 3.6, 7.1
 TM = [T0 + i * DT for i in range(3)]
 TR = (TM[-1] + DT, TM[-1] + DT + 2.4)
 TEV = [TR[1] + i * DT for i in range(3)]
@@ -141,7 +141,7 @@ def audio():
         place(s, sfx("thump"), tm, 0.25)
     place(s, sfx("whoosh"), TR[0], 0.2)
     place(s, sfx("whoosh"), T_FAD[0] - 0.3, 0.15)
-    return master(fade_audio(reverb(x + s, 1.3, 0.2)))
+    return master(fade_audio(with_voice(reverb(x + s * 0.5, 1.3, 0.2), np.zeros_like(x), [(tm + 0.25, 'bismillah') for tm in TM + TEV])))
 
 
 CAPTION = f"""

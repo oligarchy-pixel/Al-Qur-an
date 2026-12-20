@@ -17,8 +17,10 @@ SEG = [
 ]
 FULL = " ".join(s[0] for s in SEG)
 T0, WR, TRN = 3.6, 3.0, 1.1
+BOUND = [0.0, 8.0, 13.75, 18.2, 25.8, 31.45, 40.0, 44.45, 47.8, 51.96]   # jeda tilawah Alafasy
+wr = lambda i: (BOUND[i + 1] - BOUND[i]) * 0.8
 BLK = WR + TRN
-TE = T0 + len(SEG) * BLK
+TE = T0 + BOUND[-1]
 T_MSG = (TE + 0.3, TE + 4.3)
 T_FAD = (T_MSG[1] + 0.1, T_MSG[1] + 7.0)
 T_OUT = (T_FAD[1] + 0.1, T_FAD[1] + 4.8)
@@ -70,7 +72,7 @@ def assets():
 
 
 def block_time(i):
-    return T0 + i * BLK
+    return T0 + BOUND[i]
 
 
 def scroll_for(t):
@@ -107,7 +109,7 @@ def frame(t):
     for i, (ims, ys, tr, ty) in enumerate(A["blocks"]):
         tb = block_time(i)
         if t < tb: break
-        f = lin(t, tb, tb + WR)
+        f = lin(t, tb, tb + wr(i))
         tot = sum(im.width for im in ims); acc = 0
         for im, y in zip(ims, ys):
             lf = clamp((f * tot - acc) / im.width); acc += im.width
@@ -117,7 +119,7 @@ def frame(t):
             x0 = MARGIN_R - 30 - im.width
             paste(c, part, x0 + cut, y - sc + 6, 1 - back, anchor="l")
             if 0 < lf < 1: pen_at = (x0 + cut, y - sc + 6)
-        ta = ease(lin(t, tb + WR - 0.2, tb + WR + 0.6)) * (1 - back)
+        ta = ease(lin(t, tb + wr(i) - 0.2, tb + wr(i) + 0.6)) * (1 - back)
         paste(c, tr, W / 2, ty - sc + 8, ta, anchor="t")
     if pen_at and not FLAGS["cover"]:
         wob = 6 * math.sin(t * 40)
@@ -145,11 +147,11 @@ def audio():
     for i in range(len(SEG)):
         tb = block_time(i)
         for k in range(3):
-            place(s, sfx("pen", i * 3 + k), tb + k * 1.0, 0.22)
+            place(s, sfx("pen", i * 3 + k), tb + k * 1.0, 0.08)
         place(s, sfx("paper", i), tb - 0.4, 0.12)
     place(s, sfx("paper", 77), T_MSG[0], 0.3)
     place(s, sfx("whoosh"), T_FAD[0] - 0.3, 0.15)
-    return master(fade_audio(reverb(x + s, 0.9, 0.12)))
+    return master(fade_audio(with_voice(reverb(x + s * 0.5, 0.9, 0.12), np.zeros_like(x), [(T0, 'ayat_kursi_alafasy')])))
 
 
 CAPTION = """
@@ -166,7 +168,7 @@ Artinya:
 Rasulullah ﷺ bersabda: "Barang siapa membaca Ayat Kursi setiap selesai shalat wajib, tidak ada yang menghalanginya masuk surga kecuali kematian." (HR. An-Nasa'i dalam As-Sunan Al-Kubra no. 9928, dishahihkan Syaikh Al-Albani)
 
 Juga dianjurkan dibaca sebelum tidur — Allah akan menjaganya hingga pagi (HR. Bukhari no. 2311) 🤍
-Teks ayat: Rasm Utsmani (Tanzil).
+Teks ayat: Rasm Utsmani (Tanzil). Tilawah: Syaikh Mishary Rashid Alafasy.
 
 💾 Simpan · 📤 Bagikan, semoga jadi amal jariyah
 👉 Follow {H} untuk dzikir harian berikutnya

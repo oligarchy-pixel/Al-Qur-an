@@ -4,10 +4,13 @@ from common import _fft_filter
 
 NAME = "02_istighfar_100"
 SILVER = (214, 222, 240); PALE = (170, 190, 230); WARM = (250, 226, 170)
-AR = "أَسْتَغْفِرُ اللهَ وَأَتُوبُ إِلَيْهِ"
-LA = "Astaghfirullaaha wa atuubu ilaih"
-ME = "Aku memohon ampun kepada Allah dan bertaubat kepada-Nya"
-T0, DT, N = 3.4, 0.45, 100
+AR = "أَسْتَغْفِرُ اللهَ"
+AR_FULL = "أَسْتَغْفِرُ اللهَ وَأَتُوبُ إِلَيْهِ"
+LA = "Astaghfirullaah"
+LA_FULL = "Astaghfirullaaha wa atuubu ilaih"
+ME = "Aku memohon ampun kepada Allah"
+ME_FULL = "Aku memohon ampun kepada Allah dan bertaubat kepada-Nya"
+T0, DT, N = 3.4, 1.4, 100
 TE = T0 + N * DT
 T_CLR = (TE + 0.2, TE + 4.2)
 T_FAD = (T_CLR[1] + 0.1, T_CLR[1] + 6.8)
@@ -153,16 +156,22 @@ def audio():
         place(s, dr, T0 + i * DT, 0.32 + 0.18 * (i / N), pan=0.3 * math.sin(i))
     place(s, sfx("sparkle"), T_CLR[0], 0.35)
     place(s, sfx("whoosh"), T_FAD[0] - 0.3, 0.2)
-    return master(fade_audio(reverb(x + s, 1.8, 0.25)))
+    return master(fade_audio(with_voice(reverb(x + s * 0.5, 1.8, 0.25), np.zeros_like(x), [(T0 + i * DT + 0.06, 'astaghfirullah') for i in range(N)])))
 
 
 CAPTION = f"""
 Istighfar 100× Sehari 🌙
 Seri Dzikir Harian #02
 
+Bacaan di video (100×):
 {AR}
 {LA}
 Artinya: "{ME}."
+
+Lafaz lengkap yang juga bisa diamalkan:
+{AR_FULL}
+{LA_FULL}
+Artinya: "{ME_FULL}."
 
 ✨ Dalilnya
 Rasulullah ﷺ bersabda: "Wahai manusia, bertaubatlah kepada Allah, karena sesungguhnya aku bertaubat kepada-Nya dalam sehari seratus kali." (HR. Muslim no. 2702)

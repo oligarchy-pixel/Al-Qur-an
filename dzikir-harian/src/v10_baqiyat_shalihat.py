@@ -7,7 +7,7 @@ PH = [("سُبْحَانَ اللهِ", "SUBHANALLAH", "Mahasuci Allah", (24, 11
       ("الْحَمْدُ لِلَّهِ", "ALHAMDULILLAH", "Segala puji bagi Allah", (236, 128, 40)),
       ("لَا إِلَٰهَ إِلَّا اللهُ", "LAA ILAAHA ILLALLAH", "Tiada tuhan selain Allah", (28, 44, 110)),
       ("اللهُ أَكْبَرُ", "ALLAHU AKBAR", "Allah Mahabesar", (176, 38, 52))]
-T0, P, R = 3.2, 0.85, 10
+T0, P, R = 3.2, 1.85, 10
 NP = 4 * R
 TE = T0 + NP * P
 T_GRID = (TE, TE + 4.2)
@@ -129,7 +129,7 @@ def audio():
     for i in range(4):
         place(s, sfx("pop"), 0.9 + i * 0.12, 0.25)
     place(s, sfx("whoosh"), T_FAD[0] - 0.3, 0.15)
-    return master(fade_audio(reverb(x + s, 0.8, 0.12)))
+    return master(fade_audio(with_voice(reverb(x + s * 0.5, 0.8, 0.12), np.zeros_like(x), [(T0 + j * P + 0.18, ['subhanallah', 'alhamdulillah', 'lailahaillallah', 'allahuakbar'][j % 4]) for j in range(NP)])))
 
 
 CAPTION = f"""
