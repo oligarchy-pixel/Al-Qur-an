@@ -1,6 +1,6 @@
 # Arsip Mengenal Ulama Dunia
 
-Siri video pendek (9:16) tentang 73 ulama dari 23 negara asal, dalam tujuh musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
+Siri video pendek (9:16) tentang 83 ulama dari 24 negara asal, dalam lapan musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
 
 Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas kini, kemas kini juga arsip ini.
 
@@ -83,16 +83,26 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 | 71 | 7 | Zainab binti al-Kamal | Syria | 646–740 H | 2:00 | Belum | [`ep71-zainab-binti-al-kamal`](ep71-zainab-binti-al-kamal/) |
 | 72 | 7 | Nana Asma'u | Nigeria | 1793–1864 | 2:00 | Belum | [`ep72-nana-asmau`](ep72-nana-asmau/) |
 | 73 | 7 | Rahmah El Yunusiyyah | Indonesia (Padang Panjang) | 1900–1969 | 2:00 | Belum | [`ep73-rahmah-el-yunusiyyah`](ep73-rahmah-el-yunusiyyah/) |
+| 74 | 8 | Imam 'Ashim al-Kufi | Irak (Kufah) | w. 127 H | 2:00 | Belum | [`ep74-imam-ashim-al-kufi`](ep74-imam-ashim-al-kufi/) |
+| 75 | 8 | Imam Nafi' al-Madani | Iran (Isfahan) → Madinah | w. 169 H | 2:00 | Belum | [`ep75-imam-nafi-al-madani`](ep75-imam-nafi-al-madani/) |
+| 76 | 8 | Imam al-Khalil al-Farahidi | Oman → Irak (Basrah) | 100–± 170 H | 2:00 | Belum | [`ep76-imam-al-khalil-al-farahidi`](ep76-imam-al-khalil-al-farahidi/) |
+| 77 | 8 | Imam Sibawaih | Iran (Syiraz) → Irak | ± 140–180 H | 2:00 | Belum | [`ep77-imam-sibawaih`](ep77-imam-sibawaih/) |
+| 78 | 8 | Imam Ibnu Mujahid | Irak (Baghdad) | 245–324 H | 2:00 | Belum | [`ep78-imam-ibnu-mujahid`](ep78-imam-ibnu-mujahid/) |
+| 79 | 8 | Imam Abu 'Amr ad-Dani | Sepanyol (Qurthubah, Daniyah) | 371–444 H | 2:00 | Belum | [`ep79-imam-abu-amr-ad-dani`](ep79-imam-abu-amr-ad-dani/) |
+| 80 | 8 | Imam al-Qasim asy-Syathibi | Sepanyol (Syathibah) → Mesir | 538–590 H | 2:00 | Belum | [`ep80-imam-al-qasim-asy-syathibi`](ep80-imam-al-qasim-asy-syathibi/) |
+| 81 | 8 | Imam Ibnu Malik | Sepanyol (Jayyan) → Syria | 600–672 H | 2:00 | Belum | [`ep81-imam-ibnu-malik`](ep81-imam-ibnu-malik/) |
+| 82 | 8 | Imam Ibnu al-Jazari | Syria (Damsyik) → Iran | 751–833 H | 2:00 | Belum | [`ep82-imam-ibnu-al-jazari`](ep82-imam-ibnu-al-jazari/) |
+| 83 | 8 | Syeikh Mahmud Khalil al-Husari | Mesir (Tanta) | 1917–1980 | 2:00 | Belum | [`ep83-syeikh-mahmud-khalil-al-husari`](ep83-syeikh-mahmud-khalil-al-husari/) |
 
-**Ringkasan:** 73 ulama · 23 negara asal · rentang 614 M hingga 1998 M · jumlah ±147 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
+**Ringkasan:** 83 ulama · 24 negara asal · rentang 614 M hingga 1998 M · jumlah ±167 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
 
 ## Mengikut wilayah
 
-- **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48), Sayyidatina Aisyah (Ep 64), Ummu ad-Darda' as-Sughra (Ep 65), Sayyidah Nafisah (Ep 66), Syuhdah al-Katibah (Ep 70), Zainab binti al-Kamal (Ep 71)
-- **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37), Imam 'Abdullah bin al-Mubarak (Ep 47), Imam al-Haramain al-Juwaini (Ep 49), Imam Fakhruddin ar-Razi (Ep 50), Karimah al-Marwaziyyah (Ep 68), Fatimah as-Samarqandiyyah (Ep 69)
+- **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48), Sayyidatina Aisyah (Ep 64), Ummu ad-Darda' as-Sughra (Ep 65), Sayyidah Nafisah (Ep 66), Syuhdah al-Katibah (Ep 70), Zainab binti al-Kamal (Ep 71), Imam 'Ashim al-Kufi (Ep 74), Imam Nafi' al-Madani (Ep 75), Imam al-Khalil al-Farahidi (Ep 76), Imam Ibnu Mujahid (Ep 78), Imam Ibnu al-Jazari (Ep 82), Syeikh Mahmud Khalil al-Husari (Ep 83)
+- **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37), Imam 'Abdullah bin al-Mubarak (Ep 47), Imam al-Haramain al-Juwaini (Ep 49), Imam Fakhruddin ar-Razi (Ep 50), Karimah al-Marwaziyyah (Ep 68), Fatimah as-Samarqandiyyah (Ep 69), Imam Sibawaih (Ep 77)
 - **Asia Selatan:** Syah Waliyullah ad-Dihlawi (Ep 10), Syeikh Zainuddin al-Malibari (Ep 54)
 - **Afrika:** Syeikh Usman dan Fodio (Ep 11), Syeikh Muhammad al-Amin asy-Syinqiti (Ep 29), Nana Asma'u (Ep 72)
-- **Andalus & Maghribi:** Imam al-Qurthubi (Ep 16), Al-Qadhi 'Iyadh (Ep 18), Ibnu Rusyd (Ep 27), Ibnu Khaldun (Ep 28), Imam Ibnu 'Abdil Barr (Ep 38), Syeikh Ahmad Zarruq (Ep 41), Imam asy-Syathibi (Ep 51), Ibnu Bathuthah (Ep 52), Amir 'Abdul Qadir al-Jazairi (Ep 57), Syeikh Umar al-Mukhtar (Ep 59), Syeikh 'Abdul Hamid bin Badis (Ep 62), Syeikh Muhammad ath-Thahir ibnu 'Asyur (Ep 63), Fatimah al-Fihriyyah (Ep 67)
+- **Andalus & Maghribi:** Imam al-Qurthubi (Ep 16), Al-Qadhi 'Iyadh (Ep 18), Ibnu Rusyd (Ep 27), Ibnu Khaldun (Ep 28), Imam Ibnu 'Abdil Barr (Ep 38), Syeikh Ahmad Zarruq (Ep 41), Imam asy-Syathibi (Ep 51), Ibnu Bathuthah (Ep 52), Amir 'Abdul Qadir al-Jazairi (Ep 57), Syeikh Umar al-Mukhtar (Ep 59), Syeikh 'Abdul Hamid bin Badis (Ep 62), Syeikh Muhammad ath-Thahir ibnu 'Asyur (Ep 63), Fatimah al-Fihriyyah (Ep 67), Imam Abu 'Amr ad-Dani (Ep 79), Imam al-Qasim asy-Syathibi (Ep 80), Imam Ibnu Malik (Ep 81)
 - **Anatolia:** Badiuzzaman Said Nursi (Ep 20), Imam al-Birgivi (Ep 42)
 - **Nusantara:** Syeikh Yusuf al-Makassari (Ep 03), Syeikh Nawawi al-Bantani (Ep 12), Syeikh Arsyad al-Banjari (Ep 13), Tok Kenali (Ep 21), KH Hasyim Asy'ari (Ep 22), Buya Hamka (Ep 23), Syeikh 'Abdurrauf as-Singkili (Ep 31), Syeikh Daud al-Fathani (Ep 32), Syeikh Ahmad Khatib al-Minangkabawi (Ep 33), Syeikh Mahfuz at-Tarmasi (Ep 43), Syeikh Ahmad al-Fathani (Ep 53), Syeikh 'Abdul Samad al-Palimbani (Ep 55), Raja Ali Haji (Ep 58), Haji 'Abdul Rahman Limbong (Ep 60), KH Ahmad Dahlan (Ep 61), Rahmah El Yunusiyyah (Ep 73)
 - **Kaukasus:** Imam Syamil ad-Daghistani (Ep 56)
@@ -3935,5 +3945,516 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 - Ayat an-Nahl 97.
 
 **Rujukan:** Hamka, Ayahku; Aminuddin Rasyad dkk., Hajjah Rahmah El Yunusiyyah dan Zainuddin Labay El Yunusy: Dua Bersaudara Tokoh Pembaharu; arkib Perguruan Diniyyah Puteri Padang Panjang.
+
+---
+
+## Episod 74: Imam 'Ashim al-Kufi
+
+**Hikayat Imam Qiraat Negeri Kufah yang Bacaannya Dibaca Sekalian Umat: Imam 'Ashim rahimahullah**
+
+*Imam qiraat Kufah* · Irak (Kufah) · w. 127 H · Musim 8
+
+**Fail:** [`ep74-imam-ashim-al-kufi.mp4`](ep74-imam-ashim-al-kufi/ep74-imam-ashim-al-kufi.mp4) · [`NASKAH.md`](ep74-imam-ashim-al-kufi/NASKAH.md) · [`cover-cerah-hd.png`](ep74-imam-ashim-al-kufi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | 'Ashim bin Abi an-Najud Bahdalah al-Asadi al-Kufi |
+| Nama | 'Ashim bin Abi an-Najud al-Asadi |
+| Negeri | Kufah, Iraq |
+| Wafat | 127 H · Kufah |
+| Guru | As-Sulami & Zirr bin Hubaisy |
+| Perawi | Syu'bah & Hafs |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: A'udzu billahi minasy-syaitanir-rajim. Al-Qur'an yang tuan baca hari ini, besar kemungkinan melalui sanad lelaki ini.
+
+**Biodata.** Inilah Imam 'Ashim bin Abi an-Najud al-Kufi, rahimahullah — imam qiraat negeri Kufah.
+
+**Sanad emas.** Beliau seorang tabi'in di Kufah. Beliau belajar Al-Qur'an daripada Abu 'Abdirrahman as-Sulami dan Zirr bin Hubaisy, dan sanad mereka bersambung kepada 'Utsman, 'Ali, Ibnu Mas'ud dan Ubay bin Ka'ab, radhiyallahu 'anhum.
+
+**Suara yang fasih.** Beliau menggantikan as-Sulami sebagai imam qiraat Kufah. Suaranya merdu, bahasanya fasih, dan beliau teliti pada setiap huruf dan waqaf.
+
+**Dua perawi.** Beliau mengajar di Kufah puluhan tahun. Dua muridnya menjadi perawi: Abu Bakr Syu'bah, dan Hafs bin Sulaiman, anak tirinya, yang membaca kepadanya berulang kali hingga mantap.
+
+**Riwayat Hafs.** Hafs kemudian mengajar di Baghdad, lalu di Makkah, di sisi Baitullah. Dari situ, riwayat Hafs 'an 'Ashim tersebar ke seluruh dunia.
+
+**Akhir hayat.** Imam 'Ashim wafat di Kufah pada tahun seratus dua puluh tujuh Hijrah. Imam Ahmad berkata: Bacaan penduduk Madinah; jika tiada, maka bacaan 'Ashim.
+
+**Penutup.** Allah berfirman: "Sesungguhnya Kamilah yang menurunkan Al-Qur'an, dan Kamilah yang memeliharanya." Episod seterusnya: dari Madinah, imam yang bacaannya dibaca di Afrika.
+
+### Catatan data
+
+- 'Ashim bin Abi an-Najud al-Asadi al-Kufi; wafat 127 H (ada yang menyebut 128 H) di Kufah (Ibnu al-Jazari, Ghayat an-Nihayah; adz-Dzahabi, Ma'rifat al-Qurra' al-Kibar).
+- Belajar daripada Abu 'Abdirrahman as-Sulami (daripada 'Utsman, 'Ali, Ibnu Mas'ud, Ubay, Zaid) dan Zirr bin Hubaisy (daripada Ibnu Mas'ud).
+- Dua perawi: Syu'bah (Abu Bakr bin 'Ayyasy) dan Hafs bin Sulaiman (wafat 180 H), anak tiri 'Ashim.
+- Hafs mengajar di Baghdad dan berjiran di Makkah (Ghayat an-Nihayah).
+- Kata Imam Ahmad — Ghayat an-Nihayah; Ma'rifat al-Qurra'.
+- Riwayat Hafs 'an 'Ashim dibaca oleh majoriti besar umat Islam hari ini; anggaran peratusan berbeza-beza, maka tiada angka disebut dalam video.
+- Ayat al-Hijr 9.
+
+**Rujukan:** Ibnu al-Jazari, Ghayat an-Nihayah fi Thabaqat al-Qurra'; adz-Dzahabi, Ma'rifat al-Qurra' al-Kibar; Ibnu Mujahid, Kitab as-Sab'ah.
+
+---
+
+## Episod 75: Imam Nafi' al-Madani
+
+**Hikayat Imam Qiraat Madinah yang Bacaannya Hidup di Benua Afrika: Imam Nafi' rahimahullah**
+
+*Imam qiraat Madinah* · Iran (Isfahan) → Madinah · w. 169 H · Musim 8
+
+**Fail:** [`ep75-imam-nafi-al-madani.mp4`](ep75-imam-nafi-al-madani/ep75-imam-nafi-al-madani.mp4) · [`NASKAH.md`](ep75-imam-nafi-al-madani/NASKAH.md) · [`cover-cerah-hd.png`](ep75-imam-nafi-al-madani/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Nafi' bin 'Abdirrahman bin Abi Nu'aim al-Laitsi al-Madani |
+| Nama | Nafi' bin 'Abdirrahman al-Laitsi |
+| Asal | Isfahan, Parsi |
+| Wafat | 169 H · Madinah |
+| Guru | 70 orang tabi'in |
+| Perawi | Qalun & Warsh |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanallahi wa bihamdih. Dari Maghribi hingga Senegal, Al-Qur'an dibaca dengan bacaan imam ini.
+
+**Biodata.** Inilah Imam Nafi' al-Madani, rahimahullah — imam qiraat negeri Madinah.
+
+**Dari Isfahan.** Keluarganya berasal dari Isfahan, namun beliau dibesarkan di Madinah. Katanya: Aku membaca kepada tujuh puluh orang tabi'in, antaranya Abu Ja'far al-Qa'qa' dan 'Abdurrahman al-A'raj.
+
+**Imam Madinah.** Beliau menjadi imam qiraat di Masjid Nabawi, mengajar lebih tujuh puluh tahun. Imam Malik sendiri membaca Al-Qur'an kepadanya, dan berkata: Bacaan Nafi' adalah sunnah.
+
+**Qalun dan Warsh.** Diriwayatkan mulutnya berbau kasturi ketika membaca. Anak tirinya, Qalun, pekak, namun membaca dengan melihat bibirnya. Warsh pula datang dari Mesir dan mengkhatam di hadapannya. Nafi' sendiri yang memberi gelaran kepada kedua-duanya.
+
+**Ke Afrika.** Warsh membawa bacaan Nafi' ke Mesir, lalu tersebar ke Maghribi dan Afrika Barat. Riwayat Qalun pula dibaca di Libya dan Tunisia.
+
+**Akhir hayat.** Imam Nafi' wafat di Madinah pada tahun seratus enam puluh sembilan Hijrah. Bacaannya masih hidup di benua Afrika hingga hari ini.
+
+**Penutup.** Allah berfirman: "Dan sesungguhnya telah Kami mudahkan Al-Qur'an untuk peringatan, maka adakah orang yang mahu mengambil pelajaran?" Episod seterusnya: dari Basrah, lelaki yang mencipta baris fathah dan kasrah.
+
+### Catatan data
+
+- Nafi' bin 'Abdirrahman bin Abi Nu'aim al-Laitsi, asal keluarganya dari Isfahan; wafat 169 H di Madinah (Ibnu al-Jazari, Ghayat an-Nihayah; adz-Dzahabi, Ma'rifat al-Qurra').
+- Katanya «قرأت على سبعين من التابعين» — Ma'rifat al-Qurra'.
+- Imam Malik membaca kepadanya dan berkata «قراءة نافع سنة» — Ghayat an-Nihayah.
+- Riwayat bau kasturi daripada mulutnya ketika membaca, dan mimpinya — Ghayat an-Nihayah; ditandakan 'diriwayatkan'.
+- Qalun ('Isa bin Mina, wafat 220 H), anak tirinya, pekak dan membaca melihat bibir Nafi'; Warsh ('Utsman bin Sa'id al-Misri, wafat 197 H) — gelaran kedua-duanya daripada Nafi'.
+- Riwayat Warsh dibaca di Maghribi, Algeria dan Afrika Barat; Qalun di Libya dan sebahagian Tunisia.
+- Ayat al-Qamar 17.
+
+**Rujukan:** Ibnu al-Jazari, Ghayat an-Nihayah fi Thabaqat al-Qurra'; adz-Dzahabi, Ma'rifat al-Qurra' al-Kibar; Ibnu Mujahid, Kitab as-Sab'ah.
+
+---
+
+## Episod 76: Imam al-Khalil al-Farahidi
+
+**Hikayat Pencipta Baris Mushaf yang Tinggal di Pondok Buluh: Imam al-Khalil al-Farahidi rahimahullah**
+
+*Pencipta baris mushaf* · Oman → Irak (Basrah) · 100–± 170 H · Musim 8
+
+**Fail:** [`ep76-imam-al-khalil-al-farahidi.mp4`](ep76-imam-al-khalil-al-farahidi/ep76-imam-al-khalil-al-farahidi.mp4) · [`NASKAH.md`](ep76-imam-al-khalil-al-farahidi/NASKAH.md) · [`cover-cerah-hd.png`](ep76-imam-al-khalil-al-farahidi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Abdirrahman al-Khalil bin Ahmad al-Farahidi al-Azdi |
+| Nama | Al-Khalil bin Ahmad al-Farahidi |
+| Lahir | 100 H · Oman |
+| Wafat | ± 170 H · Basrah |
+| Guru | Abu 'Amr bin al-'Ala' |
+| Murid | Sibawaih, al-Asma'i |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Fathah, kasrah, dammah — siapakah yang menciptanya?
+
+**Biodata.** Inilah Imam al-Khalil bin Ahmad al-Farahidi, rahimahullah — pencipta baris dan ilmu 'arudh.
+
+**Anak Oman.** Beliau lahir di Oman pada tahun seratus Hijrah, dari kabilah Azd. Beliau berhijrah ke Basrah menuntut ilmu, dan belajar dengan Abu 'Amr bin al-'Ala', salah seorang imam qiraat.
+
+**Baris Al-Qur'an.** Dahulu baris dalam mushaf ditanda dengan titik berwarna. Al-Khalil menggantikannya dengan tanda fathah, kasrah dan dammah, serta mencipta tanda syaddah, sukun dan hamzah.
+
+**Ilmu baru.** Diriwayatkan beliau berdoa di Makkah memohon ilmu yang belum pernah ada. Lalu beliau mengasaskan ilmu 'arudh, timbangan syair Arab, dan mengarang Kitab al-'Ain, kamus Arab yang pertama. Antara muridnya: Sibawaih dan al-Asma'i.
+
+**Zuhud.** Beliau tinggal di pondok buluh di Basrah, dan menolak hadiah gabenor. Kata muridnya: Al-Khalil tidak memiliki dua keping wang, sedang murid-muridnya meraih harta dengan ilmunya.
+
+**Akhir hayat.** Beliau wafat di Basrah sekitar tahun seratus tujuh puluh Hijrah. Setiap baris dalam mushaf kita hari ini adalah warisannya.
+
+**Penutup.** Allah berfirman: "Sesungguhnya Kami menurunkannya sebagai Al-Qur'an berbahasa Arab, agar kamu memahaminya." Episod seterusnya: dari Syiraz, pemuda yang ditegur kerana satu kesalahan nahu.
+
+### Catatan data
+
+- Al-Khalil bin Ahmad al-Farahidi al-Azdi; lahir 100 H, wafat 170 H (ada yang menyebut 175 H) di Basrah (Ibnu Khallikan, Wafayat al-A'yan; adz-Dzahabi, Siyar).
+- Ayahnya disebut orang pertama dinamakan Ahmad selepas zaman Nabi ﷺ (Wafayat al-A'yan).
+- Belajar dengan Abu 'Amr bin al-'Ala' dan 'Isa bin 'Umar; murid: Sibawaih, al-Asma'i, an-Nadhr bin Syumail.
+- Tanda baris (fathah, kasrah, dammah, syaddah, sukun, hamzah) menggantikan titik Abu al-Aswad ad-Du'ali — dinisbahkan kepada al-Khalil oleh ulama rasm seperti ad-Dani (al-Muhkam fi Naqt al-Masahif).
+- Doa di Makkah memohon ilmu baru, dan kematian kerana terlanggar tiang — riwayat dalam Wafayat al-A'yan; ditandakan 'diriwayatkan'.
+- Kata an-Nadhr bin Syumail — Wafayat al-A'yan; diringkaskan.
+- Ayat Yusuf 2.
+
+**Rujukan:** Ibnu Khallikan, Wafayat al-A'yan, jil. 2; adz-Dzahabi, Siyar A'lam an-Nubala', jil. 7; Abu 'Amr ad-Dani, al-Muhkam fi Naqt al-Masahif.
+
+---
+
+## Episod 77: Imam Sibawaih
+
+**Hikayat Pemuda Parsi yang Menjadi Imam Ilmu Nahu: Imam Sibawaih rahimahullah**
+
+*Imam ahli nahu* · Iran (Syiraz) → Irak · ± 140–180 H · Musim 8
+
+**Fail:** [`ep77-imam-sibawaih.mp4`](ep77-imam-sibawaih/ep77-imam-sibawaih.mp4) · [`NASKAH.md`](ep77-imam-sibawaih/NASKAH.md) · [`cover-cerah-hd.png`](ep77-imam-sibawaih/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Bisyr 'Amr bin 'Utsman bin Qanbar, Sibawaih |
+| Nama | 'Amr bin 'Utsman bin Qanbar |
+| Asal | Al-Baidha', dekat Syiraz |
+| Wafat | ± 180 H · Parsi |
+| Guru | Al-Khalil bin Ahmad |
+| Karya | Al-Kitab |
+
+**Karya:** Al-Kitab
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: La hawla wa la quwwata illa billah. Satu kesalahan nahu melahirkan imam bahasa Arab terbesar.
+
+**Biodata.** Inilah Imam Sibawaih, rahimahullah — imam ahli nahu.
+
+**Pemuda Parsi.** Beliau lahir di al-Baidha', negeri Fars. Gelarannya, Sibawaih, bermaksud harum epal. Beliau datang ke Basrah belajar hadis dengan Hammad bin Salamah, lalu ditegur gurunya kerana tersalah i'rab satu perkataan.
+
+**Tekad.** Lalu beliau berkata: Sungguh aku akan menuntut ilmu yang tidak lagi membolehkan engkau menyalahkan bahasaku. Beliau berguru dengan al-Khalil bin Ahmad, Yunus bin Habib dan 'Isa bin 'Umar.
+
+**Al-Kitab.** Beliau menghimpun kaedah nahu dan saraf, berhujah dengan Al-Qur'an, qiraat dan syair Arab. Kitabnya tidak bernama, lalu dikenali sebagai al-Kitab — digelar ulama, Qur'an ilmu nahu.
+
+**Di Baghdad.** Di Baghdad, beliau berdebat dengan al-Kisa'i dalam masalah tebuan. Keputusan memihak al-Kisa'i, lalu Sibawaih berangkat pulang ke Parsi.
+
+**Akhir hayat.** Beliau wafat dalam usia muda, sekitar tahun seratus lapan puluh Hijrah. Muridnya, al-Akhfasy, menyebarkan al-Kitab — dan hingga kini ia rujukan utama ilmu nahu.
+
+**Penutup.** Allah berfirman: "Ia dibawa turun oleh ar-Ruh al-Amin ke dalam hatimu, agar engkau memberi peringatan, dengan bahasa Arab yang jelas." Episod seterusnya: dari Baghdad, imam yang memilih tujuh qiraat.
+
+### Catatan data
+
+- 'Amr bin 'Utsman bin Qanbar, Sibawaih; dari al-Baidha', Fars; wafat sekitar 180 H (riwayat berbeza: 161–194 H), dalam usia muda (Ibnu Khallikan, Wafayat al-A'yan; al-Qifthi, Inbah ar-Ruwat).
+- Kisah teguran Hammad bin Salamah dan tekadnya «لأطلبن علما لا تلحنني فيه» — Inbah ar-Ruwat; Wafayat al-A'yan.
+- Guru: al-Khalil, Yunus bin Habib, 'Isa bin 'Umar; murid utama: al-Akhfasy al-Awsath.
+- Al-Kitab digelar «قرآن النحو»; al-Mubarrid bertanya «هل ركبت البحر؟» kepada yang ingin membacanya (Wafayat al-A'yan).
+- Al-Mas'alah az-Zunburiyyah dengan al-Kisa'i di majlis Yahya bin Khalid al-Barmaki — Wafayat al-A'yan.
+- Ayat asy-Syu'ara' 193–195.
+
+**Rujukan:** Ibnu Khallikan, Wafayat al-A'yan, jil. 3; al-Qifthi, Inbah ar-Ruwat 'ala Anbah an-Nuhat; az-Zubaidi, Thabaqat an-Nahwiyyin wa al-Lughawiyyin.
+
+---
+
+## Episod 78: Imam Ibnu Mujahid
+
+**Hikayat Syeikh al-Qurra' Baghdad yang Menghimpun Qiraat Tujuh: Imam Ibnu Mujahid rahimahullah**
+
+*Penghimpun qiraat tujuh* · Irak (Baghdad) · 245–324 H · Musim 8
+
+**Fail:** [`ep78-imam-ibnu-mujahid.mp4`](ep78-imam-ibnu-mujahid/ep78-imam-ibnu-mujahid.mp4) · [`NASKAH.md`](ep78-imam-ibnu-mujahid/NASKAH.md) · [`cover-cerah-hd.png`](ep78-imam-ibnu-mujahid/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Bakr Ahmad bin Musa bin al-'Abbas bin Mujahid at-Tamimi |
+| Nama | Ahmad bin Musa bin Mujahid |
+| Lahir | 245 H · Baghdad |
+| Wafat | 324 H · Baghdad |
+| Guru | Qunbul al-Makki |
+| Karya | Kitab as-Sab'ah |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahu akbar kabira. Mengapa kita mengenal qiraat tujuh? Jawapannya di Baghdad.
+
+**Biodata.** Inilah Imam Ibnu Mujahid, rahimahullah — penghimpun qiraat tujuh.
+
+**Anak Baghdad.** Beliau lahir di Baghdad pada tahun dua ratus empat puluh lima Hijrah. Beliau membaca Al-Qur'an kepada Qunbul, qari Makkah, dan ramai lagi, hingga menguasai qiraat, tafsir dan bahasa.
+
+**Syeikh al-Qurra'.** Beliau digelar Syeikh al-Qurra' negeri Baghdad. Halaqahnya penuh dengan ratusan penuntut, dengan lapan puluh empat orang pembantu mengajar.
+
+**Kitab as-Sab'ah.** Beliau memilih tujuh imam qiraat yang masyhur: Nafi' di Madinah, Ibnu Katsir di Makkah, Abu 'Amr di Basrah, Ibnu 'Amir di Syam, serta 'Ashim, Hamzah dan al-Kisa'i di Kufah. Lahirlah Kitab as-Sab'ah, asas ilmu qiraat. Namun ingat, tujuh qiraat bukanlah tujuh huruf.
+
+**Menjaga mushaf.** Beliau menolak bacaan yang menyalahi rasm mushaf 'Utsmani. Kata Imam Tsa'lab: Tiada lagi di zaman kita seorang pun yang lebih mengetahui Kitab Allah daripada Abu Bakr bin Mujahid.
+
+**Akhir hayat.** Beliau wafat di Baghdad pada bulan Sya'ban, tahun tiga ratus dua puluh empat Hijrah. Setiap pelajar qiraat hari ini akan bertemu namanya.
+
+**Penutup.** Allah berfirman: "Dan bacalah Al-Qur'an dengan tartil." Episod seterusnya: dari Andalus, imam yang menulis kaedah rasm mushaf.
+
+### Catatan data
+
+- Ahmad bin Musa bin al-'Abbas bin Mujahid at-Tamimi; lahir 245 H, wafat 20 Sya'ban 324 H di Baghdad (Ibnu al-Jazari, Ghayat an-Nihayah; adz-Dzahabi, Ma'rifat al-Qurra').
+- Membaca kepada Qunbul dan 'Abdurrahman bin 'Abdus.
+- Halaqahnya mempunyai 84 orang khalifah (pembantu) — Ghayat an-Nihayah.
+- Kata Tsa'lab — Ghayat an-Nihayah.
+- Kitab as-Sab'ah fi al-Qira'at memilih tujuh imam: Nafi', Ibnu Katsir, Abu 'Amr, Ibnu 'Amir, 'Ashim, Hamzah, al-Kisa'i.
+- Tujuh qiraat tidak sama dengan 'tujuh huruf' (hadis «أنزل القرآن على سبعة أحرف») — ditegaskan oleh Ibnu al-Jazari dan ulama lain.
+- Perbicaraan Ibnu Syanabudz (323 H) di hadapan wazir Ibnu Muqlah, kerana membaca menyalahi mushaf; Ibnu Mujahid antara yang hadir.
+- Ayat al-Muzzammil 4.
+
+**Rujukan:** Ibnu al-Jazari, Ghayat an-Nihayah dan an-Nasyr fi al-Qira'at al-'Asyr; adz-Dzahabi, Ma'rifat al-Qurra' al-Kibar; Ibnu Mujahid, Kitab as-Sab'ah fi al-Qira'at.
+
+---
+
+## Episod 79: Imam Abu 'Amr ad-Dani
+
+**Hikayat Penjaga Ejaan Mushaf dari Tanah Andalus: Imam Abu 'Amr ad-Dani rahimahullah**
+
+*Penjaga rasm mushaf* · Sepanyol (Qurthubah, Daniyah) · 371–444 H · Musim 8
+
+**Fail:** [`ep79-imam-abu-amr-ad-dani.mp4`](ep79-imam-abu-amr-ad-dani/ep79-imam-abu-amr-ad-dani.mp4) · [`NASKAH.md`](ep79-imam-abu-amr-ad-dani/NASKAH.md) · [`cover-cerah-hd.png`](ep79-imam-abu-amr-ad-dani/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Amr 'Utsman bin Sa'id bin 'Utsman al-Umawi ad-Dani |
+| Nama | 'Utsman bin Sa'id ad-Dani |
+| Lahir | 371 H · Qurthubah |
+| Wafat | 444 H · Daniyah |
+| Karya | ± 120 karya |
+| Masyhur | At-Taisir, al-Muqni' |
+
+**Karya:** At-Taisir · Al-Muqni' · Al-Muhkam
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanallahi wa bihamdihi, subhanallahil-'azim. Mengapa mushaf ditulis dengan ejaan yang khas? Imam ini menjaganya.
+
+**Biodata.** Inilah Imam Abu 'Amr ad-Dani, rahimahullah — imam rasm dan qiraat negeri Andalus.
+
+**Anak Qurthubah.** Beliau lahir di Qurthubah pada tahun tiga ratus tujuh puluh satu Hijrah, dan mula menuntut ilmu pada usia empat belas tahun. Pada tahun tiga ratus sembilan puluh tujuh, beliau berangkat ke timur.
+
+**Rihlah.** Empat bulan di Kairouan, setahun di Mesir membaca kepada para qari, lalu menunaikan haji di Makkah.
+
+**Daniyah.** Beliau pulang ke Andalus. Apabila fitnah melanda Qurthubah, beliau berpindah, lalu menetap di Daniyah — dan dengan nama kota itulah beliau dikenali. Beliau mengarang sekitar seratus dua puluh karya.
+
+**Penjaga rasm.** Dalam al-Muqni', beliau menghimpun kaedah ejaan mushaf 'Utsmani. Katanya: Tidak pernah aku melihat sesuatu melainkan aku menulisnya, tidak aku menulisnya melainkan aku menghafalnya, dan tidak aku menghafalnya lalu melupakannya.
+
+**Akhir hayat.** Beliau wafat di Daniyah pada tahun empat ratus empat puluh empat Hijrah. Hingga kini, kaedah rasmnya dipakai dalam percetakan mushaf.
+
+**Penutup.** Allah berfirman: "Sesungguhnya ia adalah Al-Qur'an yang mulia, dalam kitab yang terpelihara." Episod seterusnya: dari Syathibah, imam buta yang syairnya dihafal pelajar qiraat.
+
+### Catatan data
+
+- 'Utsman bin Sa'id ad-Dani; lahir 371 H di Qurthubah, wafat 15 Syawal 444 H di Daniyah (adz-Dzahabi, Siyar, jil. 18; Ibnu al-Jazari, Ghayat an-Nihayah).
+- Rihlah 397–399 H: Kairouan (empat bulan), Mesir (setahun), Makkah — menurut catatannya sendiri yang dinukil adz-Dzahabi.
+- Selepas fitnah Qurthubah berpindah ke Saragossa, kemudian Daniyah pada 417 H.
+- Sekitar 120 karya; antaranya at-Taisir, Jami' al-Bayan, al-Muqni', al-Muhkam, al-Muktafa.
+- Kata-katanya «ما رأيت شيئا قط إلا كتبته...» — Siyar.
+- Asy-Syathibiyyah menyusun at-Taisir dalam bentuk syair.
+- Ayat al-Waqi'ah 77–78.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 18; Ibnu al-Jazari, Ghayat an-Nihayah; Ibnu Basykuwal, ash-Shilah.
+
+---
+
+## Episod 80: Imam al-Qasim asy-Syathibi
+
+**Hikayat Imam Buta yang Syairnya Dihafal Sekalian Pelajar Qiraat: Imam al-Qasim asy-Syathibi rahimahullah**
+
+*Penyusun asy-Syathibiyyah* · Sepanyol (Syathibah) → Mesir · 538–590 H · Musim 8
+
+**Fail:** [`ep80-imam-al-qasim-asy-syathibi.mp4`](ep80-imam-al-qasim-asy-syathibi/ep80-imam-al-qasim-asy-syathibi.mp4) · [`NASKAH.md`](ep80-imam-al-qasim-asy-syathibi/NASKAH.md) · [`cover-cerah-hd.png`](ep80-imam-al-qasim-asy-syathibi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Muhammad al-Qasim bin Firruh bin Khalaf ar-Ru'aini asy-Syathibi |
+| Nama | Al-Qasim bin Firruh asy-Syathibi |
+| Lahir | 538 H · Syathibah |
+| Wafat | 590 H · Kaherah |
+| Keadaan | Buta penglihatan |
+| Karya | Hirz al-Amani |
+
+**Karya:** Hirz al-Amani · 'Aqilat Atrab al-Qasa'id · Nazimat az-Zuhr
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Alhamdulillahi rabbil-'alamin. Seorang imam buta menyusun seribu seratus tujuh puluh tiga bait syair, yang dihafal pelajar qiraat.
+
+**Biodata.** Inilah Imam al-Qasim bin Firruh asy-Syathibi, rahimahullah — penyusun asy-Syathibiyyah. Beliau berbeza dengan Imam asy-Syathibi pengarang al-Muwafaqat.
+
+**Anak Syathibah.** Beliau lahir di Syathibah, Andalus, pada tahun lima ratus tiga puluh lapan Hijrah. Matanya buta, namun hatinya terang. Beliau menghafal Al-Qur'an, menguasai qiraat, dan berguru dengan Ibnu Hudzail di Balansiyah.
+
+**Khatib muda.** Beliau dilantik menjadi khatib Syathibah ketika masih muda — hafiz hadis, mahir bahasa dan tafsir, dan menguasai kitab at-Taisir karya Imam ad-Dani.
+
+**Ke Mesir.** Pada tahun lima ratus tujuh puluh dua, beliau berangkat menunaikan haji, singgah di Iskandariah, lalu ke Kaherah. Al-Qadhi al-Fadhil memuliakannya, dan menjadikannya syeikh Madrasah al-Fadhiliyyah.
+
+**Asy-Syathibiyyah.** Di sana beliau menyusun Hirz al-Amani — kitab at-Taisir dalam seribu seratus tujuh puluh tiga bait. Katanya: Tiada seorang pun membaca qasidahku ini melainkan Allah memberinya manfaat, kerana aku menyusunnya kerana Allah.
+
+**Akhir hayat.** Beliau menziarahi Baitul Maqdis selepas kota itu dibebaskan, lalu wafat di Kaherah pada tahun lima ratus sembilan puluh Hijrah, dan dimakamkan di al-Qarafah.
+
+**Penutup.** Allah berfirman: "Janganlah engkau gerakkan lidahmu untuk tergesa-gesa membacanya. Sesungguhnya atas Kamilah mengumpulkan dan membacakannya." Episod seterusnya: dari Jaén ke Damsyik, seribu bait ilmu nahu.
+
+### Catatan data
+
+- Al-Qasim bin Firruh bin Khalaf ar-Ru'aini asy-Syathibi; lahir 538 H di Syathibah (Xàtiva), wafat 28 Jamadil Akhir 590 H di Kaherah; buta (Ibnu Khallikan, Wafayat al-A'yan; Ibnu al-Jazari, Ghayat an-Nihayah).
+- Berbeza dengan Imam Abu Ishaq asy-Syathibi (Ibrahim bin Musa, wafat 790 H), pengarang al-Muwafaqat — Episod 51.
+- Berguru dengan Ibnu Hudzail di Balansiyah; berangkat haji 572 H; mendengar daripada as-Silafi di Iskandariah; al-Qadhi al-Fadhil melantiknya di Madrasah al-Fadhiliyyah.
+- Hirz al-Amani wa Wajh at-Tahani: 1,173 bait, berima lam, menyusun at-Taisir karya ad-Dani.
+- Kata-katanya tentang qasidahnya — Wafayat al-A'yan.
+- Menziarahi Baitul Maqdis pada 589 H selepas dibebaskan Salahuddin (Ghayat an-Nihayah).
+- Ayat al-Qiyamah 16–17.
+
+**Rujukan:** Ibnu Khallikan, Wafayat al-A'yan, jil. 4; Ibnu al-Jazari, Ghayat an-Nihayah; adz-Dzahabi, Ma'rifat al-Qurra' al-Kibar.
+
+---
+
+## Episod 81: Imam Ibnu Malik
+
+**Hikayat Pengarang Seribu Bait yang Dihafal di Setiap Pondok: Imam Ibnu Malik rahimahullah**
+
+*Pengarang Alfiyyah* · Sepanyol (Jayyan) → Syria · 600–672 H · Musim 8
+
+**Fail:** [`ep81-imam-ibnu-malik.mp4`](ep81-imam-ibnu-malik/ep81-imam-ibnu-malik.mp4) · [`NASKAH.md`](ep81-imam-ibnu-malik/NASKAH.md) · [`cover-cerah-hd.png`](ep81-imam-ibnu-malik/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Jamaluddin Muhammad bin 'Abdillah bin Malik ath-Tha'i al-Jayyani |
+| Nama | Muhammad bin 'Abdillah bin Malik |
+| Lahir | 600 H · Jayyan, Andalus |
+| Wafat | 672 H · Damsyik |
+| Mazhab | Syafi'i |
+| Karya | Alfiyyah Ibnu Malik |
+
+**Karya:** Alfiyyah · At-Tashil · Lamiyyat al-Af'al
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbisy-rahli sadri wa yassir li amri. Seribu bait syair yang dihafal di setiap pondok, dari Andalus ke Nusantara.
+
+**Biodata.** Inilah Imam Ibnu Malik, rahimahullah — pengarang Alfiyyah.
+
+**Anak Jayyan.** Beliau lahir di Jayyan, Andalus, pada tahun enam ratus Hijrah, dan belajar bahasa serta qiraat di negerinya. Apabila Andalus bergolak, beliau berhijrah ke timur.
+
+**Ke Syam.** Beliau menetap di Halab, belajar dengan Ibnu Ya'isy, lalu mengajar bahasa Arab di Halab dan Hamah, hingga namanya masyhur sebagai imam nahu.
+
+**Damsyik.** Kemudian beliau berpindah ke Damsyik dan mengajar di Madrasah al-'Adiliyyah. Di sana beliau menyusun Alfiyyah — ilmu nahu dalam seribu bait — banyak berhujah dengan Al-Qur'an dan hadis.
+
+**Karya.** Beliau juga mengarang at-Tashil dan Lamiyyat al-Af'al. Bait pertama Alfiyyah berbunyi: Berkata Muhammad, iaitu Ibnu Malik: Aku memuji Tuhanku, Allah, sebaik-baik Pemilik.
+
+**Akhir hayat.** Beliau wafat di Damsyik pada tahun enam ratus tujuh puluh dua Hijrah. Diriwayatkan beliau masih menghafal syair bahasa pada hari wafatnya. Alfiyyahnya dihafal di pondok dan pesantren hingga kini.
+
+**Penutup.** Allah berfirman: "Al-Qur'an dalam bahasa Arab yang tiada sebarang kebengkokan, agar mereka bertakwa." Episod seterusnya: dari Damsyik ke Samarqand, imam qiraat sepuluh.
+
+### Catatan data
+
+- Jamaluddin Muhammad bin 'Abdillah bin Malik ath-Tha'i al-Jayyani; lahir 600 H (ada yang menyebut 601 H) di Jayyan (Jaén), wafat 12 Sya'ban 672 H di Damsyik (adz-Dzahabi, Tarikh al-Islam; as-Suyuti, Bughyat al-Wu'at).
+- Belajar di Andalus antaranya dengan asy-Syalaubin; di Halab dengan Ibnu Ya'isy; mengajar di Halab, Hamah dan Damsyik (Madrasah al-'Adiliyyah).
+- Karya: al-Khulasah (Alfiyyah), al-Kafiyah asy-Syafiyah, Tashil al-Fawa'id, Lamiyyat al-Af'al, Syawahid at-Taudhih li Musykilat al-Jami' ash-Shahih.
+- Terkenal banyak berhujah dengan hadis dalam nahu.
+- Riwayat beliau menghafal beberapa syawahid pada hari wafatnya — Bughyat al-Wu'at; ditandakan 'diriwayatkan'.
+- Bilangan bait Alfiyyah sekitar 1,000 (ada yang mengira 1,002).
+- Ayat az-Zumar 28.
+
+**Rujukan:** As-Suyuti, Bughyat al-Wu'at; adz-Dzahabi, Tarikh al-Islam; al-Maqqari, Nafh ath-Thib.
+
+---
+
+## Episod 82: Imam Ibnu al-Jazari
+
+**Hikayat Imam Qiraat yang Ditawan ke Samarqand: Imam Ibnu al-Jazari rahimahullah**
+
+*Imam Qiraat Sepuluh* · Syria (Damsyik) → Iran · 751–833 H · Musim 8
+
+**Fail:** [`ep82-imam-ibnu-al-jazari.mp4`](ep82-imam-ibnu-al-jazari/ep82-imam-ibnu-al-jazari.mp4) · [`NASKAH.md`](ep82-imam-ibnu-al-jazari/NASKAH.md) · [`cover-cerah-hd.png`](ep82-imam-ibnu-al-jazari/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Syamsuddin Abu al-Khair Muhammad bin Muhammad bin Muhammad al-Jazari ad-Dimasyqi |
+| Nama | Muhammad bin Muhammad al-Jazari |
+| Lahir | 751 H · Damsyik |
+| Wafat | 833 H · Syiraz |
+| Mazhab | Syafi'i |
+| Karya | An-Nasyr · al-Muqaddimah |
+
+**Karya:** An-Nasyr · Al-Muqaddimah · Ghayat an-Nihayah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummar-hamna bil-Qur'an. Ditawan oleh Timur, dibawa ke Samarqand, tetapi ilmunya tidak tertawan.
+
+**Biodata.** Inilah Imam Ibnu al-Jazari, rahimahullah — imam qiraat sepuluh.
+
+**Anak Damsyik.** Beliau lahir di Damsyik pada bulan Ramadan, tahun tujuh ratus lima puluh satu Hijrah, dan menghafal Al-Qur'an pada usia tiga belas tahun. Beliau belajar qiraat di Syam, lalu ke Kaherah menghimpun qiraat daripada ulama Mesir.
+
+**Dar al-Qur'an.** Pulang ke Damsyik, beliau membina Dar al-Qur'an dan dilantik menjadi qadhi di Syam. Pada tahun tujuh ratus sembilan puluh lapan Hijrah, beliau berhijrah ke Bursa.
+
+**Tawanan Timur.** Apabila Timur menawan Anatolia, Ibnu al-Jazari dibawa ke Samarqand, dan di sana beliau terus mengajar qiraat. Selepas Timur wafat, beliau menjadi qadhi di Syiraz dan membina madrasah Al-Qur'an. Dua puluh riwayat qiraat dihimpunnya dalam satu kitab.
+
+**Karya.** Kitab itu ialah an-Nasyr fi al-Qira'at al-'Asyr. Beliau juga menulis matan tajwid al-Muqaddimah, yang berbunyi: Membaca dengan tajwid itu wajib yang pasti; sesiapa tidak memperelok bacaan Al-Qur'an, berdosalah ia.
+
+**Akhir hayat.** Beliau wafat di Syiraz pada tahun lapan ratus tiga puluh tiga Hijrah, digelar penutup para muhaqqiq ilmu qiraat. Matan al-Jazariyyah dihafal pelajar tajwid di seluruh dunia.
+
+**Penutup.** Allah berfirman: "Dan bacalah Al-Qur'an dengan tartil." Episod seterusnya, penutup musim: suara pertama yang merakam mushaf murattal.
+
+### Catatan data
+
+- Lahir 25 Ramadan 751 H di Damsyik; wafat 5 Rabi'ul Awwal 833 H di Syiraz (as-Sakhawi, adh-Dhau' al-Lami'; Ibnu al-Jazari sendiri dalam Ghayat an-Nihayah).
+- Menghafal Al-Qur'an pada usia 13 tahun; belajar di Damsyik, Kaherah dan Iskandariah.
+- Membina Dar al-Qur'an di Damsyik; qadhi Syam 793 H.
+- Ke Bursa 798 H di bawah Sultan Bayezid; selepas Pertempuran Ankara 804 H dibawa Timur ke Kesh/Samarqand; selepas Timur wafat 807 H ke Khurasan, Herat, Yazd, Isfahan, lalu menjadi qadhi Syiraz dan membina madrasah.
+- An-Nasyr menghimpun qiraat sepuluh dengan 20 riwayat (dua perawi bagi setiap imam).
+- Bait 'wal-akhdzu bit-tajwidi hatmun lazimu' — al-Muqaddimah al-Jazariyyah.
+- Ayat al-Muzzammil 4.
+
+**Rujukan:** Ibnu al-Jazari, Ghayat an-Nihayah; as-Sakhawi, adh-Dhau' al-Lami'; Ibnu al-'Imad, Syadzarat adz-Dzahab.
+
+---
+
+## Episod 83: Syeikh Mahmud Khalil al-Husari
+
+**Hikayat Suara Pertama yang Merakam Mushaf: Syeikh Mahmud Khalil al-Husari rahimahullah**
+
+*Suara pertama mushaf murattal* · Mesir (Tanta) · 1917–1980 · Musim 8
+
+**Fail:** [`ep83-syeikh-mahmud-khalil-al-husari.mp4`](ep83-syeikh-mahmud-khalil-al-husari/ep83-syeikh-mahmud-khalil-al-husari.mp4) · [`NASKAH.md`](ep83-syeikh-mahmud-khalil-al-husari/NASKAH.md) · [`cover-cerah-hd.png`](ep83-syeikh-mahmud-khalil-al-husari/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Syeikh Mahmud Khalil al-Husari |
+| Nama | Mahmud Khalil al-Husari |
+| Lahir | 1917 · Shubra an-Namlah |
+| Wafat | 1980 · Mesir |
+| Riwayat | Hafs · Warsh · Qalun |
+| Karya | Ahkam Qira'at al-Qur'an |
+
+**Karya:** Riwayat Hafs · Riwayat Warsh · Ahkam Qira'at
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummaj'alil-Qur'ana rabi'a qulubina. Suara pertama yang merakam seluruh mushaf, tiga puluh juzuk murattal.
+
+**Biodata.** Inilah Syeikh Mahmud Khalil al-Husari, rahimahullah — Syaikh al-Maqari' Mesir.
+
+**Anak desa.** Beliau lahir di desa Shubra an-Namlah, dekat Tanta, pada tahun seribu sembilan ratus tujuh belas, dan menghafal Al-Qur'an pada usia lapan tahun. Beliau belajar di Ma'had al-Ahmadi, Tanta, dan mendalami qiraat sepuluh.
+
+**Radio Mesir.** Pada tahun seribu sembilan ratus empat puluh empat, beliau lulus ujian qari Radio Mesir di tempat pertama, lalu menjadi qari Masjid al-Husain di Kaherah.
+
+**Mushaf bersuara.** Pada tahun seribu sembilan ratus enam puluh, beliau dilantik menjadi Syaikh 'Umum al-Maqari' Mesir. Setahun kemudian, beliau merakam mushaf murattal lengkap yang pertama — tiga puluh juzuk riwayat Hafs, dengan tajwid yang amat teliti.
+
+**Warisan.** Beliau turut merakam riwayat Warsh, Qalun dan ad-Duri, serta menulis kitab tajwid. Nabi ﷺ bersabda: Sebaik-baik kamu ialah orang yang mempelajari Al-Qur'an dan mengajarkannya.
+
+**Akhir hayat.** Beliau membina masjid dan institut Al-Qur'an di Tanta, dan wafat pada tahun seribu sembilan ratus lapan puluh. Suaranya masih diperdengarkan di seluruh dunia.
+
+**Penutup.** Allah berfirman: "Sesungguhnya Kamilah yang menurunkan adz-Dzikr, dan Kamilah yang memeliharanya." Semoga Allah merahmati mereka semua. Tamat musim kelapan. Ulama siapa untuk musim seterusnya? Komen di bawah.
+
+### Catatan data
+
+- Lahir 17 September 1917 di Shubra an-Namlah, Gharbiyyah, dekat Tanta; wafat 24 November 1980.
+- Menghafal Al-Qur'an pada usia 8 tahun; belajar di Ma'had al-Ahmadi Tanta (cabang al-Azhar); mendalami qiraat sepuluh.
+- 1944 lulus ujian Radio Mesir (tempat pertama); 1955 qari Masjid al-Husain Kaherah.
+- 1960 Syaikh 'Umum al-Maqari' al-Misriyyah.
+- 1961 rakaman mushaf murattal lengkap pertama (Hafs 'an 'Ashim); kemudian riwayat Warsh, Qalun, ad-Duri.
+- Karya: Ahkam Qira'at al-Qur'an al-Karim dan lain-lain.
+- Membina masjid dan ma'had di Tanta.
+- Hadis 'Khairukum man ta'allamal-Qur'an wa 'allamah' — al-Bukhari; ayat al-Hijr 9.
+
+**Rujukan:** Biografi rasmi Idha'at al-Qur'an al-Karim (Mesir); Ahkam Qira'at al-Qur'an al-Karim; sumber sejarah qurra' Mesir moden.
 
 ---

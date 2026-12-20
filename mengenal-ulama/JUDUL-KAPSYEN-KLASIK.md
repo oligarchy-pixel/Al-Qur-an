@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 73. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 83. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -81,6 +81,16 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 71 | Hikayat Musnidah Negeri Syam, Guru kepada adz-Dzahabi dan Ibnu Bathuthah: Zainab binti al-Kamal rahimahallah |
 | 72 | Hikayat Puteri Mujaddid yang Mendidik Wanita Afrika: Nana Asma'u rahimahallah |
 | 73 | Hikayat Syaikhah Pertama al-Azhar dari Tanah Minangkabau: Rahmah El Yunusiyyah rahimahallah |
+| 74 | Hikayat Imam Qiraat Negeri Kufah yang Bacaannya Dibaca Sekalian Umat: Imam 'Ashim rahimahullah |
+| 75 | Hikayat Imam Qiraat Madinah yang Bacaannya Hidup di Benua Afrika: Imam Nafi' rahimahullah |
+| 76 | Hikayat Pencipta Baris Mushaf yang Tinggal di Pondok Buluh: Imam al-Khalil al-Farahidi rahimahullah |
+| 77 | Hikayat Pemuda Parsi yang Menjadi Imam Ilmu Nahu: Imam Sibawaih rahimahullah |
+| 78 | Hikayat Syeikh al-Qurra' Baghdad yang Menghimpun Qiraat Tujuh: Imam Ibnu Mujahid rahimahullah |
+| 79 | Hikayat Penjaga Ejaan Mushaf dari Tanah Andalus: Imam Abu 'Amr ad-Dani rahimahullah |
+| 80 | Hikayat Imam Buta yang Syairnya Dihafal Sekalian Pelajar Qiraat: Imam al-Qasim asy-Syathibi rahimahullah |
+| 81 | Hikayat Pengarang Seribu Bait yang Dihafal di Setiap Pondok: Imam Ibnu Malik rahimahullah |
+| 82 | Hikayat Imam Qiraat yang Ditawan ke Samarqand: Imam Ibnu al-Jazari rahimahullah |
+| 83 | Hikayat Suara Pertama yang Merakam Mushaf: Syeikh Mahmud Khalil al-Husari rahimahullah |
 
 ---
 
@@ -1625,4 +1635,214 @@ Hatta Syeikh al-Azhar datang berkunjung, dan al-Azhar menganugerahkannya gelaran
 
 Mengenal Ulama Dunia · Musim 7 · Episod 73 · Tamat Musim 7
 #rahmahelyunusiyyah #hikayatulama #mengenalulama #ulamawanita #minangkabau
+```
+
+## Episod 74: Imam 'Ashim al-Kufi
+
+**Judul:** Hikayat Imam Qiraat Negeri Kufah yang Bacaannya Dibaca Sekalian Umat: Imam 'Ashim rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: A'udzu billahi minasy-syaitanir-rajim.
+
+Sebermula adalah seorang tabi'in di negeri Kufah bernama 'Ashim, belajar Al-Qur'an daripada guru-guru yang sanadnya bersambung kepada 'Utsman, 'Ali, Ibnu Mas'ud dan Ubay.
+
+Syahdan merdulah suaranya dan fasih bahasanya, maka menjadilah ia imam qiraat negerinya.
+
+Hatta anak tirinya Hafs membawa bacaannya ke Baghdad dan Makkah, lalu tersebarlah ia ke segala pelosok dunia hingga hari ini.
+
+"Sesungguhnya Kamilah yang menurunkan Al-Qur'an, dan Kamilah yang memeliharanya."
+
+Mengenal Ulama Dunia · Musim 8 · Episod 74
+#imamashim #hikayatulama #mengenalulama #qiraat #alquran
+```
+
+## Episod 75: Imam Nafi' al-Madani
+
+**Judul:** Hikayat Imam Qiraat Madinah yang Bacaannya Hidup di Benua Afrika: Imam Nafi' rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula adalah seorang anak Isfahan yang dibesarkan di Madinah bernama Nafi', membaca Al-Qur'an kepada tujuh puluh orang tabi'in.
+
+Syahdan menjadilah ia imam qiraat di Masjid Nabawi lebih tujuh puluh tahun, hingga Imam Malik berkata: bacaan Nafi' adalah sunnah.
+
+Hatta muridnya Warsh membawa bacaan itu ke Mesir, lalu tersebarlah ia ke Maghribi dan segala negeri Afrika.
+
+"Dan sesungguhnya telah Kami mudahkan Al-Qur'an untuk peringatan."
+
+Mengenal Ulama Dunia · Musim 8 · Episod 75
+#imamnafi #hikayatulama #mengenalulama #qiraat #madinah
+```
+
+## Episod 76: Imam al-Khalil al-Farahidi
+
+**Judul:** Hikayat Pencipta Baris Mushaf yang Tinggal di Pondok Buluh: Imam al-Khalil al-Farahidi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula adalah seorang anak negeri Oman bernama al-Khalil, berhijrah ke Basrah menuntut ilmu bahasa dan qiraat.
+
+Syahdan diciptanyalah tanda fathah, kasrah dan dammah bagi mushaf, dan diasaskannya ilmu 'arudh serta kamus Arab yang pertama.
+
+Hatta tinggallah ia di pondok buluh, menolak hadiah gabenor, padahal murid-muridnya meraih harta dengan ilmunya.
+
+"Sesungguhnya Kami menurunkannya sebagai Al-Qur'an berbahasa Arab, agar kamu memahaminya."
+
+Mengenal Ulama Dunia · Musim 8 · Episod 76
+#alkhalil #hikayatulama #mengenalulama #bahasaarab #basrah
+```
+
+## Episod 77: Imam Sibawaih
+
+**Judul:** Hikayat Pemuda Parsi yang Menjadi Imam Ilmu Nahu: Imam Sibawaih rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula adalah seorang pemuda dari negeri Fars bernama Sibawaih, datang ke Basrah menuntut hadis. Maka ditegur gurunya kerana tersalah i'rab satu perkataan.
+
+Syahdan bertekadlah ia menuntut ilmu bahasa, berguru dengan al-Khalil bin Ahmad, hingga dikarangnya al-Kitab.
+
+Hatta digelarlah kitab itu Qur'an ilmu nahu, dirujuk ulama hingga hari ini.
+
+"Dengan bahasa Arab yang jelas."
+
+Mengenal Ulama Dunia · Musim 8 · Episod 77
+#sibawaih #hikayatulama #mengenalulama #ilmunahu #bahasaarab
+```
+
+## Episod 78: Imam Ibnu Mujahid
+
+**Judul:** Hikayat Syeikh al-Qurra' Baghdad yang Menghimpun Qiraat Tujuh: Imam Ibnu Mujahid rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahu akbar kabira.
+
+Sebermula adalah seorang anak negeri Baghdad bernama Ibnu Mujahid, membaca Al-Qur'an kepada qari-qari besar hingga digelar Syeikh al-Qurra'.
+
+Syahdan halaqahnya penuh dengan ratusan penuntut, dengan lapan puluh empat orang pembantu mengajar.
+
+Hatta dipilihnyalah tujuh imam qiraat dari Madinah, Makkah, Basrah, Syam dan Kufah dalam Kitab as-Sab'ah, menjadi asas ilmu qiraat hingga hari ini.
+
+"Dan bacalah Al-Qur'an dengan tartil."
+
+Mengenal Ulama Dunia · Musim 8 · Episod 78
+#ibnumujahid #hikayatulama #mengenalulama #qiraat #baghdad
+```
+
+## Episod 79: Imam Abu 'Amr ad-Dani
+
+**Judul:** Hikayat Penjaga Ejaan Mushaf dari Tanah Andalus: Imam Abu 'Amr ad-Dani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdihi, subhanallahil-'azim.
+
+Sebermula adalah seorang anak Qurthubah bernama 'Utsman bin Sa'id, berangkat ke timur menuntut ilmu: ke Kairouan, Mesir dan Makkah.
+
+Syahdan pulanglah ia ke Andalus, lalu menetap di Daniyah, dan dikaranglah sekitar seratus dua puluh kitab.
+
+Hatta dihimpunnya kaedah ejaan mushaf 'Utsmani dalam al-Muqni', dipakai orang dalam percetakan mushaf hingga hari ini.
+
+"Sesungguhnya ia adalah Al-Qur'an yang mulia, dalam kitab yang terpelihara."
+
+Mengenal Ulama Dunia · Musim 8 · Episod 79
+#addani #hikayatulama #mengenalulama #rasmutsmani #andalus
+```
+
+## Episod 80: Imam al-Qasim asy-Syathibi
+
+**Judul:** Hikayat Imam Buta yang Syairnya Dihafal Sekalian Pelajar Qiraat: Imam al-Qasim asy-Syathibi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Alhamdulillahi rabbil-'alamin.
+
+Sebermula adalah seorang anak Syathibah di Andalus bernama al-Qasim, buta matanya namun terang hatinya, menghafal Al-Qur'an dan menguasai qiraat.
+
+Syahdan berangkatlah ia menunaikan haji, lalu dimuliakan di Kaherah dan dijadikan syeikh sebuah madrasah.
+
+Hatta disusunnya seribu seratus tujuh puluh tiga bait syair qiraat, dihafal penuntut di segala negeri hingga hari ini.
+
+"Sesungguhnya atas Kamilah mengumpulkan dan membacakannya."
+
+Mengenal Ulama Dunia · Musim 8 · Episod 80
+#asysyathibiyyah #hikayatulama #mengenalulama #qiraat #kaherah
+```
+
+## Episod 81: Imam Ibnu Malik
+
+**Judul:** Hikayat Pengarang Seribu Bait yang Dihafal di Setiap Pondok: Imam Ibnu Malik rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbisy-rahli sadri wa yassir li amri.
+
+Sebermula adalah seorang anak Jayyan di Andalus bernama Muhammad bin Malik, belajar bahasa dan qiraat di negerinya.
+
+Syahdan tatkala Andalus bergolak, berhijrahlah ia ke Syam, mengajar di Halab, Hamah dan Damsyik.
+
+Hatta disusunnya ilmu nahu dalam seribu bait yang dinamakan Alfiyyah, dihafal di pondok dan pesantren hingga hari ini.
+
+"Al-Qur'an dalam bahasa Arab yang tiada sebarang kebengkokan."
+
+Mengenal Ulama Dunia · Musim 8 · Episod 81
+#ibnumalik #hikayatulama #mengenalulama #alfiyyah #ilmunahu
+```
+
+## Episod 82: Imam Ibnu al-Jazari
+
+**Judul:** Hikayat Imam Qiraat yang Ditawan ke Samarqand: Imam Ibnu al-Jazari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummar-hamna bil-Qur'an.
+
+Sebermula adalah seorang anak Damsyik bernama Muhammad al-Jazari, menghafal Al-Qur'an pada usia tiga belas tahun, lalu membina Dar al-Qur'an di negerinya.
+
+Syahdan tatkala Timur menawan Anatolia, dibawalah ia ke Samarqand, namun tiada berhenti ia mengajar kalam Allah.
+
+Hatta dihimpunnya dua puluh riwayat qiraat dalam kitab an-Nasyr, dan wafatlah ia di Syiraz.
+
+"Dan bacalah Al-Qur'an dengan tartil."
+
+Mengenal Ulama Dunia · Musim 8 · Episod 82
+#ibnualjazari #hikayatulama #mengenalulama #tajwid #qiraat
+```
+
+## Episod 83: Syeikh Mahmud Khalil al-Husari
+
+**Judul:** Hikayat Suara Pertama yang Merakam Mushaf: Syeikh Mahmud Khalil al-Husari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummaj'alil-Qur'ana rabi'a qulubina.
+
+Sebermula adalah seorang anak desa Shubra an-Namlah bernama Mahmud Khalil al-Husari, menghafal Al-Qur'an pada usia lapan tahun.
+
+Syahdan dilantiklah ia menjadi Syaikh al-Maqari' negeri Mesir, lalu dirakamnya seluruh mushaf secara murattal, yang pertama di dunia.
+
+Hatta suaranya diperdengarkan di rumah dan madrasah sekalian umat, menjadi guru kepada yang tiada berguru.
+
+"Sesungguhnya Kamilah yang menurunkan adz-Dzikr, dan Kamilah yang memeliharanya."
+
+Mengenal Ulama Dunia · Musim 8 · Episod 83 · Penutup musim
+#alhusari #hikayatulama #mengenalulama #murattal #quran
 ```
