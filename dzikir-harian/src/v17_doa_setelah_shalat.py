@@ -96,7 +96,7 @@ def frame(t):
         ref = radial_glow(60, (255, 236, 190, 120), 1.5).resize((90, 420))
         paste(c, ref, sx, CY + 230, clamp((CY + 40 - sy) / 80) * 0.8)
     if "shade" not in _c:
-        g = np.zeros((760, W, 4), np.uint8); g[..., 3] = (np.linspace(1, 0, 760) ** 1.2 * 120)[:, None].astype(np.uint8)
+        g = np.zeros((760, W, 4), np.uint8); g[..., 3] = (np.linspace(1, 0, 760) ** 1.0 * 175)[:, None].astype(np.uint8)
         _c["shade"] = Image.fromarray(g)
     c.alpha_composite(_c["shade"])
     lc = ln
