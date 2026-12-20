@@ -1718,5 +1718,28 @@
    "url": "https://github.com/oligarchy-pixel/Al-Qur-an/raw/claude/greeting-c94nj2/hasil/Ep48_Dokumen/cover_post_ig_ep48.png",
    "kb": 300
   }
+ ],
+ "49": [
+  {
+   "kind": "YouTube",
+   "label": "cover_youtube_ep49.png",
+   "file": "cover_youtube_ep49.png",
+   "url": "https://github.com/oligarchy-pixel/Al-Qur-an/raw/claude/greeting-c94nj2/hasil/Ep49_Dokumen/cover_youtube_ep49.png",
+   "kb": 300
+  },
+  {
+   "kind": "Reel",
+   "label": "cover_reel_ep49.png",
+   "file": "cover_reel_ep49.png",
+   "url": "https://github.com/oligarchy-pixel/Al-Qur-an/raw/claude/greeting-c94nj2/hasil/Ep49_Dokumen/cover_reel_ep49.png",
+   "kb": 300
+  },
+  {
+   "kind": "Post IG",
+   "label": "cover_post_ig_ep49.png",
+   "file": "cover_post_ig_ep49.png",
+   "url": "https://github.com/oligarchy-pixel/Al-Qur-an/raw/claude/greeting-c94nj2/hasil/Ep49_Dokumen/cover_post_ig_ep49.png",
+   "kb": 300
+  }
  ]
 }
