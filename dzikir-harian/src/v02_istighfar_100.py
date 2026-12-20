@@ -103,7 +103,7 @@ def frame(t):
             d.line([(x, y), (x - 8, y + 46)], fill=(170, 185, 220, int(70 * rain + 20)), width=2)
     c.alpha_composite(A["sil"])
 
-    card_intro(c, t, 2, "Istighfar 100× Sehari", "Seperti kebiasaan Rasulullah SAW setiap hari", SILVER, PALE, y=800)
+    card_intro(c, t, 2, "Istighfar 100× Sehari", "Seperti kebiasaan Rasulullah shallallahu ‘alaihi wa sallam setiap hari", SILVER, PALE, y=800)
 
     ha = window(t, T0 - 0.4, TE + 0.4, 0.4, 0.5)
     if ha > 0:
@@ -174,9 +174,9 @@ Lafaz lengkap yang juga bisa diamalkan:
 Artinya: "{ME_FULL}."
 
 ✨ Dalilnya
-Rasulullah ﷺ bersabda: "Wahai manusia, bertaubatlah kepada Allah, karena sesungguhnya aku bertaubat kepada-Nya dalam sehari seratus kali." (HR. Muslim no. 2702)
+Rasulullah shallallahu 'alaihi wa sallam bersabda: "Wahai manusia, bertaubatlah kepada Allah, karena sesungguhnya aku bertaubat kepada-Nya dalam sehari seratus kali." (HR. Muslim no. 2702)
 
-Beliau ﷺ yang sudah dijamin ampunan saja beristighfar 100× sehari — apalagi kita 🤍
+Beliau shallallahu 'alaihi wa sallam yang sudah dijamin ampunan saja beristighfar 100× sehari — apalagi kita 🤍
 Bisa dicicil: pagi, siang, atau sebelum tidur. Hitung bareng video ini, biarkan awan di hati perlahan tersibak.
 
 💾 Simpan · 📤 Bagikan ke yang kamu sayangi
@@ -191,7 +191,7 @@ def cover(im):
         ("DZIKIR HARIAN · 02", "sans", 32, PALE, 600, 200),
         ("Istighfar", "serif", 150, (255, 255, 255), 700, 360),
         ("100× Sehari", "sans", 78, WARM, 600, 505),
-        ("Kebiasaan harian Rasulullah SAW", "sans", 38, SILVER, 500, 610)])
+        ("Kebiasaan harian Rasulullah\nshallallahu ‘alaihi wa sallam", "sans", 32, SILVER, 500, 620)])
     paste(im, text_img(AR, "amiri", 100, (255, 255, 255), shadow=8), W / 2, 820)
 
 

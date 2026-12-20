@@ -173,7 +173,7 @@ Seri Dzikir Harian #04
 Artinya: "{ME}."
 
 ✨ Keutamaan
-Rasulullah ﷺ bersabda: "Barang siapa mengucapkan subhanallahil 'azhim wa bihamdihi, ditanamkan untuknya satu pohon kurma di surga." (HR. Tirmidzi no. 3464, dishahihkan Syaikh Al-Albani)
+Rasulullah shallallahu 'alaihi wa sallam bersabda: "Barang siapa mengucapkan subhanallahil 'azhim wa bihamdihi, ditanamkan untuknya satu pohon kurma di surga." (HR. Tirmidzi no. 3464, dishahihkan Syaikh Al-Albani)
 
 33 kali = 33 pohon kurma, hanya sekitar 1 menit ⏱️
 Ucapkan sambil menunggu, di perjalanan, atau sebelum tidur — kebunmu di surga terus bertambah, in syaa Allah.

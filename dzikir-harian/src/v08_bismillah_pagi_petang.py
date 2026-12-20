@@ -157,7 +157,7 @@ Artinya: "{ME}"
 Dibaca 3× di pagi hari dan 3× di petang hari.
 
 ✨ Keutamaan
-Rasulullah ﷺ bersabda: "Tidaklah seorang hamba mengucapkan di pagi setiap hari dan di petang setiap malam: Bismillaahilladzii laa yadhurru ma'asmihii syai-un fil ardhi wa laa fis samaa-i wa huwas samii'ul 'aliim tiga kali, melainkan tidak ada sesuatu pun yang membahayakannya." (HR. Abu Dawud no. 5088 & Tirmidzi no. 3388; Tirmidzi: hasan shahih)
+Rasulullah shallallahu 'alaihi wa sallam bersabda: "Tidaklah seorang hamba mengucapkan di pagi setiap hari dan di petang setiap malam: Bismillaahilladzii laa yadhurru ma'asmihii syai-un fil ardhi wa laa fis samaa-i wa huwas samii'ul 'aliim tiga kali, melainkan tidak ada sesuatu pun yang membahayakannya." (HR. Abu Dawud no. 5088 & Tirmidzi no. 3388; Tirmidzi: hasan shahih)
 
 Cuma butuh kurang dari 1 menit — jangan sampai terlewat ya 🤍
 

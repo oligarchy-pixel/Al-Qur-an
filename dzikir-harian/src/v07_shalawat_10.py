@@ -154,7 +154,7 @@ Seri Dzikir Harian #07
 Artinya: "{ME}."
 
 ✨ Keutamaan
-Rasulullah ﷺ bersabda: "Barang siapa bershalawat kepadaku satu kali, maka Allah bershalawat kepadanya sepuluh kali." (HR. Muslim no. 408)
+Rasulullah shallallahu 'alaihi wa sallam bersabda: "Barang siapa bershalawat kepadaku satu kali, maka Allah bershalawat kepadanya sepuluh kali." (HR. Muslim no. 408)
 
 1 shalawat → 10 balasan dari Allah. 10 shalawat → 100 🤍
 Perbanyak shalawat terutama di hari Jumat. Allaahumma shalli 'alaa Muhammad.

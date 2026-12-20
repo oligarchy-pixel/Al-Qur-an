@@ -152,7 +152,7 @@ Seri Dzikir Harian #06
 Artinya: "{ME}."
 
 ✨ Keutamaan
-Rasulullah ﷺ bersabda kepada Abu Musa Al-Asy'ari: "Wahai 'Abdullah bin Qais, maukah aku tunjukkan kepadamu salah satu perbendaharaan (simpanan) surga?" Ia menjawab, "Tentu, wahai Rasulullah." Beliau bersabda: "Ucapkanlah: Laa hawla wa laa quwwata illaa billaah." (HR. Bukhari no. 4205 & Muslim no. 2704)
+Rasulullah shallallahu 'alaihi wa sallam bersabda kepada Abu Musa Al-Asy'ari: "Wahai 'Abdullah bin Qais, maukah aku tunjukkan kepadamu salah satu perbendaharaan (simpanan) surga?" Ia menjawab, "Tentu, wahai Rasulullah." Beliau bersabda: "Ucapkanlah: Laa hawla wa laa quwwata illaa billaah." (HR. Bukhari no. 4205 & Muslim no. 2704)
 
 Kalimat pengakuan bahwa kita lemah, dan hanya Allah sumber kekuatan 🤍
 Ucapkan saat berat, saat lelah, saat bingung — dan kapan pun.

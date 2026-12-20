@@ -135,7 +135,7 @@ def frame(t):
         pop = 1 + 0.15 * (1 - ease_out(lin(k % 1, 0, 0.5))) if t >= T0 else 1
         paste(c, text_img(f"{n}", "sans", 80, IVORY, weight=500), W / 2 - 34, 1655, ha, pop)
         paste(c, text_img("/ 10", "sans", 36, GOLD, weight=500), W / 2 + 50, 1655, ha)
-    card_text(c, t, *T_FAD, "“Barang siapa mengucapkan (tahlil ini) sepuluh kali, maka ia seperti orang yang memerdekakan empat jiwa dari keturunan Nabi Isma‘il.”",
+    card_text(c, t, *T_FAD, "“Barang siapa mengucapkan (tahlil ini) sepuluh kali, maka ia seperti orang yang memerdekakan empat jiwa dari keturunan Nabi Isma‘il ‘alaihissalam.”",
               "HR. BUKHARI 6404 · MUSLIM 2693", IVORY, GOLD, y=520, size=52)
     card_outro(c, t, *T_OUT, IVORY, GOLD, dy=-420)
     watermark(c)
@@ -165,7 +165,7 @@ Seri Dzikir Harian #05
 Artinya: "{ME}"
 
 ✨ Keutamaan
-Rasulullah ﷺ bersabda: "Barang siapa mengucapkan: Laa ilaaha illallaahu wahdahu laa syariika lah, lahul mulku wa lahul hamdu wa huwa 'alaa kulli syai-in qadiir sepuluh kali, maka ia seperti orang yang memerdekakan empat jiwa dari keturunan Isma'il." (HR. Bukhari no. 6404 & Muslim no. 2693)
+Rasulullah shallallahu 'alaihi wa sallam bersabda: "Barang siapa mengucapkan: Laa ilaaha illallaahu wahdahu laa syariika lah, lahul mulku wa lahul hamdu wa huwa 'alaa kulli syai-in qadiir sepuluh kali, maka ia seperti orang yang memerdekakan empat jiwa dari keturunan Nabi Isma'il 'alaihissalam." (HR. Bukhari no. 6404 & Muslim no. 2693)
 
 Setiap ucapan menambah satu lapis pola — seperti amal yang tersusun indah sedikit demi sedikit 🤍
 Cocok diamalkan pagi & petang atau kapan pun dalam sehari.

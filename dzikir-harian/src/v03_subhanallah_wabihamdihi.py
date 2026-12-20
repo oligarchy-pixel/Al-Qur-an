@@ -131,7 +131,7 @@ Seri Dzikir Harian #03
 Artinya: "{ME}."
 
 ✨ Keutamaan
-Rasulullah ﷺ bersabda: "Barang siapa mengucapkan subhanallahi wa bihamdihi seratus kali dalam sehari, dihapuskan kesalahan-kesalahannya walaupun seperti buih di lautan." (HR. Bukhari no. 6405 & Muslim no. 2691)
+Rasulullah shallallahu 'alaihi wa sallam bersabda: "Barang siapa mengucapkan subhanallahi wa bihamdihi seratus kali dalam sehari, dihapuskan kesalahan-kesalahannya walaupun seperti buih di lautan." (HR. Bukhari no. 6405 & Muslim no. 2691)
 
 Bayangkan dosa sebanyak buih di laut… lalu satu per satu pecah dan hilang 🤍
 Kalimatnya ringan di lisan — hanya sekitar 2 menit untuk 100 kali.

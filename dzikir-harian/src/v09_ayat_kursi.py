@@ -165,7 +165,7 @@ Artinya:
 {TR}
 
 ✨ Keutamaan
-Rasulullah ﷺ bersabda: "Barang siapa membaca Ayat Kursi setiap selesai shalat wajib, tidak ada yang menghalanginya masuk surga kecuali kematian." (HR. An-Nasa'i dalam As-Sunan Al-Kubra no. 9928, dishahihkan Syaikh Al-Albani)
+Rasulullah shallallahu 'alaihi wa sallam bersabda: "Barang siapa membaca Ayat Kursi setiap selesai shalat wajib, tidak ada yang menghalanginya masuk surga kecuali kematian." (HR. An-Nasa'i dalam As-Sunan Al-Kubra no. 9928, dishahihkan Syaikh Al-Albani)
 
 Juga dianjurkan dibaca sebelum tidur — Allah akan menjaganya hingga pagi (HR. Bukhari no. 2311) 🤍
 Teks ayat: Rasm Utsmani (Tanzil). Tilawah: Syaikh Mishary Rashid Alafasy.

@@ -390,11 +390,14 @@ def card_intro(canvas, t, no, title, sub, col, accent, a_all=1.0, y=860):
     paste(canvas, text_img(sub, "sans", 34, col, max_w=860, weight=400), W / 2, y + 140, a * 0.85)
 
 
-def card_text(canvas, t, t0, t1, quote, source, col, accent, y=900, size=50, label="KEUTAMAAN"):
+def card_text(canvas, t, t0, t1, quote, source, col, accent, y=900, size=50, label="KEUTAMAAN",
+              says="Rasulullah shallallahu ‘alaihi wa sallam bersabda:"):
     a = window(t, t0, t1, 0.7, 0.6)
     if a <= 0: return
-    paste(canvas, text_img(label, "sans", 28, accent, weight=600, track=8), W / 2, y - 330, a)
     q = text_img(quote, "serif", size, col, max_w=860, gap=1.22, weight=500)
+    paste(canvas, text_img(label, "sans", 28, accent, weight=600, track=8), W / 2, y - q.height / 2 - 150, a)
+    if says:
+        paste(canvas, text_img(says, "serif", 40, accent, max_w=880, weight=600, gap=1.1), W / 2, y - q.height / 2 - 70, a)
     paste(canvas, q, W / 2, y, a, 0.98 + 0.02 * ease_out(lin(t, t0, t0 + 1.5)))
     paste(canvas, text_img(source, "sans", 28, accent, weight=600, track=3), W / 2, y + q.height / 2 + 60, a)
 

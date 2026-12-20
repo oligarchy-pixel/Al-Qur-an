@@ -179,7 +179,7 @@ Subhanallah (33×), Alhamdulillah (33×), Allahu Akbar (33×), lalu genapkan ser
 Artinya: "Mahasuci Allah. Segala puji bagi Allah. Allah Mahabesar. Tidak ada tuhan selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan dan milik-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu."
 
 ✨ Keutamaan
-Rasulullah ﷺ bersabda: "Barang siapa bertasbih kepada Allah setiap selesai shalat 33 kali, bertahmid 33 kali, bertakbir 33 kali — itu 99 — lalu menggenapkan seratus dengan tahlil di atas, maka diampuni kesalahan-kesalahannya walaupun seperti buih di lautan." (HR. Muslim no. 597)
+Rasulullah shallallahu 'alaihi wa sallam bersabda: "Barang siapa bertasbih kepada Allah setiap selesai shalat 33 kali, bertahmid 33 kali, bertakbir 33 kali — itu 99 — lalu menggenapkan seratus dengan tahlil di atas, maka diampuni kesalahan-kesalahannya walaupun seperti buih di lautan." (HR. Muslim no. 597)
 
 Cuma sekitar 2 menit setelah salam. Yuk, hitung bareng tasbih di video ini 📿
 
