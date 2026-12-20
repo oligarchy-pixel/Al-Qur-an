@@ -48,7 +48,7 @@ window.drawCoverData=function(E,n){
   {let fs=110;ctx.font='700 '+fs+'px Playfair';while(ctx.measureText(E.t1+E.t2).width>960&&fs>56){fs-=2;ctx.font='700 '+fs+'px Playfair';}twoTone(E.t1,E.t2,W/2,1445,'#1f3d2e','#b8862b');}
   {let fs=50;ctx.font='italic 400 '+fs+'px Playfair';while(ctx.measureText(E.tag).width>960&&fs>34){fs-=2;ctx.font='italic 400 '+fs+'px Playfair';}}ctx.fillStyle='#4a4636';ctx.fillText(E.tag,W/2,1525);
   ctx.font='600 30px Poppins';const yw=ctx.measureText(E.years).width;rr(W/2-yw/2-30,1565,yw+60,58,29);ctx.fillStyle='#c8962f';ctx.fill();ctx.fillStyle='#fffaf0';ctx.textBaseline='middle';ctx.fillText(E.years,W/2,1595);ctx.textBaseline='alphabetic';
-  ctx.font='italic 400 28px Playfair';ctx.fillStyle='#8c7a50';ctx.fillText('rahimahullah',W/2,1675);
+  ctx.font='italic 400 28px Playfair';ctx.fillStyle='#8c7a50';ctx.fillText(E.doa||'rahimahullah',W/2,1675);
   songket(1720,'#c8962f',.85,22);
   ctx.font='500 26px Poppins';ctx.fillStyle='#8c7a50';spaced(HANDLE,W/2,1830,5);
   ctx.restore();
