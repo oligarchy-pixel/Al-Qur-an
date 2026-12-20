@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 dzikir-harian/output/Dzikir_Harian_Lengkap_10_Video.zip
+dzikir-harian/output/*/_audio.wav
+dzikir-harian/output/*/_video.mp4
