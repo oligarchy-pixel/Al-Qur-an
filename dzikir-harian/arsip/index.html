@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arsip Dzikir Harian</title>
+<meta name="claude:search" content="Arsip sepuluh video animasi dzikir harian vertikal 9:16 yang bisa diputar dan diunduh, lengkap dengan cover dan caption siap salin. Setiap kartu berisi pemutar video, tombol unduh video, cover dan caption, serta teks caption. Tampilan galeri gelap hijau zamrud dengan aksen emas, mirip katalog konten media sosial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f1ea,#0c231c);--card:light-dark(#ffffff,#123328);--ink:light-dark(#14271f,#f2eee2);--mute:light-dark(#56675f,#a9bcb2);--line:light-dark(#dcd8cc,#21483a);--acc:light-dark(#9a6a12,#e7bc5a);--btn:light-dark(#14271f,#e7bc5a);--btnink:light-dark(#fff,#10241c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+header{background:#0c231c;color:#f2eee2;padding:40px 20px 34px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 12px;font-weight:700}
+.ar{font-family:Amiri,serif;direction:rtl}
+header .ar{font-size:30px;color:#e7bc5a;margin:0 0 10px}
+header p{margin:0 0 18px;color:#c9d6cf;max-width:60ch}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.strip img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;display:block;cursor:pointer;border:1px solid #21483a}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+button,.lnk{font:600 15px/1 "Plus Jakarta Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+button.main{background:var(--btn);color:var(--btnink);border-color:transparent}
+header button.main{background:#e7bc5a;color:#10241c}
+header button{color:#f2eee2;border-color:#3a6152}
+button:focus-visible,.lnk:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button:disabled{opacity:.55;cursor:progress}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+header .note{color:#a9bcb2}
+main{padding:34px 0 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px}
+article{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+video{width:100%;aspect-ratio:9/16;background:#000;display:block}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.top{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute)}
+.top b{color:var(--acc)}
+h2{font-size:21px;line-height:1.2;margin:0}
+.body .ar{font-size:24px;line-height:1.6;color:var(--ink);margin:0}
+.meta{font-size:14px;color:var(--mute);margin:0}
+details{border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;font-weight:600;min-height:36px;display:flex;align-items:center}
+pre{white-space:pre-wrap;font:14px/1.55 "Plus Jakarta Sans",sans-serif;margin:8px 0 0;max-height:320px;overflow:auto;background:light-dark(#f6f4ee,#0e2a21);padding:12px;border-radius:12px}
+.btns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:auto}
+.btns button{justify-content:center;padding:0 10px;font-size:14px}
+.btns .main{grid-column:1/-1}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#e7bc5a;color:#10241c;padding:12px 18px;border-radius:999px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:760px){header .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div>
+      <p class="ar">ذِكْرُ اللهِ كُلَّ يَوْمٍ</p>
+      <h1>Arsip Dzikir Harian: 10 video siap unggah</h1>
+      <p>Sepuluh animasi dzikir dan amalan harian, masing-masing dengan gaya visual sendiri. Format 9:16 HD (1080×1920) untuk Reels, Shorts, dan TikTok. Setiap video punya cover dan caption lengkap dengan dalil.</p>
+      <div class="row">
+        <button class="main" id="zipCC">Unduh semua cover + caption (ZIP)</button>
+        <button id="copyAll">Salin semua caption</button>
+      </div>
+      <p class="note" id="dlNote">Tombol unduh berfungsi saat halaman dibuka di claude.ai.</p>
+    </div>
+    <div class="strip" id="strip"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap"><div class="grid" id="grid"></div></div>
+</main>
+<footer><div class="wrap">Audio berisi suasana alam dan efek hitungan, tanpa musik. Rekaman suara dzikir bisa ditambahkan sendiri. Teks Ayat Kursi memakai Rasm Utsmani (Tanzil). @alurziyadahku</div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const V = [
+  {n:"01", slug:"01_tasbih_setelah_shalat", t:"Dzikir setelah shalat", ar:"سُبْحَانَ اللهِ · الْحَمْدُ لِلَّهِ · اللهُ أَكْبَرُ", c:"33 · 33 · 33 + 1 tahlil", s:"Cincin tasbih 3D berputar", d:"HR. Muslim 597", dur:"1:12"},
+  {n:"02", slug:"02_istighfar_100", t:"Istighfar 100× sehari", ar:"أَسْتَغْفِرُ اللهَ وَأَتُوبُ إِلَيْهِ", c:"100×", s:"Langit hujan yang perlahan cerah berbintang", d:"HR. Muslim 2702", dur:"1:06"},
+  {n:"03", slug:"03_subhanallahi_wabihamdihi", t:"Subhanallahi wa bihamdihi", ar:"سُبْحَانَ اللهِ وَبِحَمْدِهِ", c:"100× sehari", s:"Laut flat-vector, buih pecah tiap hitungan", d:"HR. Bukhari 6405 · Muslim 2691", dur:"1:06"},
+  {n:"04", slug:"04_kebun_kurma_surga", t:"Satu kalimat, satu pohon kurma", ar:"سُبْحَانَ اللهِ الْعَظِيمِ وَبِحَمْدِهِ", c:"33×", s:"Ilustrasi kebun kurma yang tumbuh", d:"HR. Tirmidzi 3464", dur:"0:54"},
+  {n:"05", slug:"05_tahlil_10", t:"Tahlil 10× sehari", ar:"لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ", c:"10×", s:"Medali geometri Islami garis emas", d:"HR. Bukhari 6404 · Muslim 2693", dur:"0:54"},
+  {n:"06", slug:"06_hauqalah_harta_surga", t:"Harta simpanan surga", ar:"لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ", c:"33×", s:"Peti harta terisi permata", d:"HR. Bukhari 4205 · Muslim 2704", dur:"0:54"},
+  {n:"07", slug:"07_shalawat_10", t:"Shalawat 10×", ar:"اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ", c:"10× → 100 balasan", s:"Lentera terbang di danau senja", d:"HR. Muslim 408", dur:"0:47"},
+  {n:"08", slug:"08_bismillah_pagi_petang", t:"Perisai pagi & petang", ar:"بِسْمِ اللهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ", c:"3× pagi · 3× petang", s:"Paper-cut berlapis, matahari terbit & terbenam", d:"HR. Abu Dawud 5088 · Tirmidzi 3388", dur:"0:45"},
+  {n:"09", slug:"09_ayat_kursi", t:"Ayat Kursi setelah shalat", ar:"ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ", c:"1× tiap selesai shalat fardhu", s:"Tulisan tangan di kertas bergaris", d:"HR. An-Nasa'i, Al-Kubra 9928", dur:"0:58"},
+  {n:"10", slug:"10_empat_kalimat_dicintai_allah", t:"4 kalimat yang paling dicintai Allah", ar:"سُبْحَانَ اللهِ · الْحَمْدُ لِلَّهِ · لَا إِلَٰهَ إِلَّا اللهُ · اللهُ أَكْبَرُ", c:"10 putaran", s:"Tipografi kinetik blok warna", d:"HR. Muslim 2137 · 2695", dur:"0:55"}
+];
+const caps = {};
+const $ = id => document.getElementById(id);
+const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 2600); };
+
+$("strip").innerHTML = V.slice(0, 10).map(v => `<img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" data-go="v${v.n}" loading="lazy">`).join("");
+$("grid").innerHTML = V.map(v => `
+<article id="v${v.n}">
+  <video src="media/${v.slug}.mp4" poster="media/${v.slug}_cover.jpg" controls preload="none" playsinline></video>
+  <div class="body">
+    <div class="top"><b>Dzikir Harian ${v.n}</b><span>${v.dur} · ${v.c}</span></div>
+    <h2>${v.t}</h2>
+    <p class="ar">${v.ar}</p>
+    <p class="meta">Gaya: ${v.s}<br>Dalil: ${v.d}</p>
+    <details><summary>Lihat caption</summary><pre id="cap${v.n}">Memuat caption…</pre></details>
+    <div class="btns">
+      <button class="main dl" data-file="media/${v.slug}.mp4" data-name="${v.slug}.mp4">Unduh video MP4</button>
+      <button class="dl" data-file="media/${v.slug}_cover.jpg" data-name="${v.slug}_cover.jpg">Unduh cover</button>
+      <button class="dl" data-file="media/${v.slug}_caption.txt" data-name="${v.slug}_caption.txt">Unduh caption</button>
+      <button class="cp" data-n="${v.n}" style="grid-column:1/-1">Salin caption</button>
+    </div>
+  </div>
+</article>`).join("");
+
+V.forEach(v => fetch(`media/${v.slug}_caption.txt`).then(r => r.text()).then(tx => { caps[v.n] = tx; $("cap" + v.n).textContent = tx; }).catch(() => { $("cap" + v.n).textContent = "Caption gagal dimuat."; }));
+
+$("strip").addEventListener("click", e => { const g = e.target.dataset.go; if (g) $(g).scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); });
+
+const copy = async tx => { try { await navigator.clipboard.writeText(tx); toast("Caption disalin"); } catch { toast("Gagal menyalin, salin manual dari kotak caption"); } };
+document.addEventListener("click", e => { const b = e.target.closest(".cp"); if (b) copy(caps[b.dataset.n] || ""); });
+$("copyAll").addEventListener("click", () => copy(V.map(v => (caps[v.n] || "")).join("\n\n────────────\n\n")));
+document.querySelectorAll("video").forEach(vd => vd.addEventListener("play", () => document.querySelectorAll("video").forEach(o => o !== vd && o.pause())));
+
+let dl = null;
+const makeZip = async b => {
+  const old = b.textContent; b.disabled = true;
+  try {
+    if (!window.JSZip) throw {code: "lib"};
+    const zip = new JSZip();
+    let k = 0;
+    for (const v of V) {
+      b.textContent = `Mengemas ${++k}/${V.length}…`;
+      const f = zip.folder(v.slug);
+      for (const ext of ["_cover.jpg", "_caption.txt"]) {
+        const r = await fetch(`media/${v.slug}${ext}`); if (!r.ok) throw {code: "fetch"};
+        f.file(v.slug + ext, await r.blob());
+      }
+    }
+    b.textContent = "Menyiapkan ZIP…";
+    const blob = await zip.generateAsync({type: "blob"});
+    await dl.save({filename: "Dzikir_Harian_Cover_Caption.zip", data: blob});
+    toast("Tersimpan: Dzikir_Harian_Cover_Caption.zip");
+  } catch (err) {
+    toast(err && err.code === "declined" ? "Unduhan dibatalkan" : "ZIP gagal dibuat, coba lagi");
+  } finally { b.disabled = false; b.textContent = old; }
+};
+const allDl = () => document.querySelectorAll(".dl,#zipCC");
+allDl().forEach(b => b.disabled = true);
+window.claude?.use?.("downloads").then(ns => {
+  dl = ns;
+  if (dl) { allDl().forEach(b => b.disabled = false); $("dlNote").textContent = "Klik tombol unduh, lalu setujui konfirmasi yang muncul."; }
+  else $("dlNote").textContent = "Pengunduhan tidak tersedia di tampilan ini. Buka halaman ini di claude.ai untuk mengunduh.";
+}).catch(() => {});
+
+document.addEventListener("click", async e => {
+  const z = e.target.closest("#zipCC");
+  if (z && dl) { makeZip(z); return; }
+  const b = e.target.closest(".dl");
+  if (!b || !dl) return;
+  const file = b.dataset.file, name = b.dataset.name || file.split("/").pop();
+  const old = b.textContent; b.disabled = true; b.textContent = "Menyiapkan…";
+  try {
+    const r = await fetch(file); if (!r.ok) throw {code: "fetch"};
+    const blob = await r.blob();
+    await dl.save({filename: name, data: blob});
+    toast("Tersimpan: " + name);
+  } catch (err) {
+    const c = err && err.code;
+    toast(c === "declined" ? "Unduhan dibatalkan" : c === "rate_limited" ? "Tunggu sebentar, lalu coba lagi" : c === "host_unavailable" ? "Aplikasi ini belum bisa menyimpan file. Buka di browser." : "Unduhan gagal, coba lagi");
+  } finally { b.disabled = false; b.textContent = old; }
+});
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+</body>
+</html>
