@@ -1,0 +1,670 @@
+{
+ "n": 79,
+ "slug": "ep79-imam-abu-amr-ad-dani",
+ "epLabel": "MUSIM 8 · EPISOD 79",
+ "epTitle": "Episod 79",
+ "seriesSub": "Musim kelapan · penjaga kalam Allah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Abu 'Amr ad-Dani",
+  "sub": "rahimahullah · Imam rasm dan qiraat Andalus",
+  "medal": "الداني",
+  "bioAr": "عثمان بن سعيد الداني"
+ },
+ "fullname": "Abu 'Amr 'Utsman bin Sa'id bin 'Utsman al-Umawi ad-Dani",
+ "bio": [
+  [
+   "Nama",
+   "'Utsman bin Sa'id ad-Dani"
+  ],
+  [
+   "Lahir",
+   "371 H · Qurthubah"
+  ],
+  [
+   "Wafat",
+   "444 H · Daniyah"
+  ],
+  [
+   "Karya",
+   "± 120 karya"
+  ],
+  [
+   "Masyhur",
+   "At-Taisir, al-Muqni'"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ سُبْحَانَ اللَّهِ الْعَظِيمِ",
+  "arSize": 48,
+  "latin": "Subhanallahi wa bihamdihi, subhanallahil-'azim",
+  "q": [
+   "Mengapa mushaf ditulis",
+   "dengan ejaan yang khas?",
+   "Imam ini menjaganya."
+  ],
+  "globe": [
+   10,
+   34
+  ],
+  "points": [
+   [
+    0.1,
+    38.84
+   ]
+  ]
+ },
+ "places": {
+  "qurthubah": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Qurthubah · 371 H",
+   "hl": "724"
+  },
+  "kairouan": {
+   "ll": [
+    10.1,
+    35.68
+   ],
+   "label": "Kairouan · 397 H",
+   "hl": "788"
+  },
+  "mesir": {
+   "ll": [
+    31.25,
+    30.03
+   ],
+   "label": "Mesir · setahun menuntut",
+   "hl": "818"
+  },
+  "makkah": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · menunaikan haji",
+   "hl": "682"
+  },
+  "daniyah": {
+   "ll": [
+    0.1,
+    38.84
+   ],
+   "label": "Daniyah · 417 H",
+   "hl": "724"
+  },
+  "daniyah2": {
+   "ll": [
+    0.1,
+    38.84
+   ],
+   "label": "Daniyah · 444 H",
+   "hl": "724"
+  }
+ },
+ "cams": [
+  [
+   0,
+   10,
+   34,
+   330
+  ],
+  [
+   12.2,
+   0,
+   37,
+   330
+  ],
+  [
+   13.6,
+   -4.78,
+   38.33,
+   330
+  ],
+  [
+   14.8,
+   -4.78,
+   38.33,
+   5000
+  ],
+  [
+   40,
+   -4.78,
+   38.33,
+   5100
+  ],
+  [
+   41.1,
+   2.6,
+   37.6,
+   1500
+  ],
+  [
+   42.2,
+   10.1,
+   36.13,
+   5200
+  ],
+  [
+   45.2,
+   10.1,
+   36.13,
+   5300
+  ],
+  [
+   46.3,
+   20.7,
+   33.5,
+   1400
+  ],
+  [
+   47.4,
+   31.25,
+   30.48,
+   5200
+  ],
+  [
+   50.2,
+   31.25,
+   30.48,
+   5300
+  ],
+  [
+   51.2,
+   35.5,
+   26.5,
+   1500
+  ],
+  [
+   52.4,
+   39.83,
+   21.87,
+   5200
+  ],
+  [
+   60.4,
+   39.83,
+   21.87,
+   5300
+  ],
+  [
+   61.6,
+   19,
+   33,
+   460
+  ],
+  [
+   62.6,
+   10,
+   37,
+   520
+  ],
+  [
+   63.8,
+   0.1,
+   39.29,
+   5200
+  ],
+  [
+   120,
+   0.1,
+   39.29,
+   6600
+  ]
+ ],
+ "pins": [
+  [
+   "qurthubah",
+   14.4,
+   40.6
+  ],
+  [
+   "kairouan",
+   42,
+   45.6
+  ],
+  [
+   "mesir",
+   47,
+   50.6
+  ],
+  [
+   "makkah",
+   52,
+   61
+  ],
+  [
+   "daniyah",
+   63.4,
+   94
+  ],
+  [
+   "daniyah2",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "qurthubah",
+   "to": "kairouan",
+   "a": 40.4,
+   "b": 42.2
+  },
+  {
+   "from": "kairouan",
+   "to": "mesir",
+   "a": 45.4,
+   "b": 47.2
+  },
+  {
+   "from": "mesir",
+   "to": "makkah",
+   "a": 50.4,
+   "b": 52.2
+  },
+  {
+   "from": "makkah",
+   "to": "daniyah",
+   "a": 60.6,
+   "b": 63.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK QURTHUBAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Qurthubah, 371 H"
+    ],
+    [
+     25.5,
+     "Mula menuntut ilmu pada usia empat belas tahun"
+    ],
+    [
+     30,
+     "Belajar qiraat, hadis, fiqh dan bahasa"
+    ],
+    [
+     35,
+     "397 H: berangkat ke timur menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "RIHLAH",
+   "items": [
+    [
+     42.5,
+     "Empat bulan di Kairouan"
+    ],
+    [
+     47.2,
+     "Setahun di Mesir, membaca kepada para qari"
+    ],
+    [
+     52.2,
+     "Menunaikan haji di Makkah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DANIYAH",
+   "items": [
+    [
+     60.5,
+     "Pulang ke Andalus, 399 H"
+    ],
+    [
+     64.5,
+     "Fitnah Qurthubah memaksanya berpindah"
+    ],
+    [
+     69,
+     "★ 417 H: menetap di Daniyah, lalu dinisbahkan kepadanya"
+    ],
+    [
+     74.5,
+     "Mengarang sekitar 120 karya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PENJAGA RASM",
+   "items": [
+    [
+     80.5,
+     "Al-Muqni': kaedah ejaan mushaf 'Utsmani"
+    ],
+    [
+     85,
+     "At-Taisir: asas kepada syair asy-Syathibiyyah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Daniyah, Syawal 444 H"
+    ],
+    [
+     98.5,
+     "Jenazahnya diiringi lautan manusia"
+    ],
+    [
+     102.5,
+     "★ Kaedah rasmnya dipakai dalam percetakan mushaf"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "counter",
+   "a": 75,
+   "b": 79.6,
+   "label": "KARYA IMAM AD-DANI",
+   "from": 0,
+   "to": 120,
+   "unit": "karya ±",
+   "sub": "Dalam qiraat, rasm, tajwid dan hadis."
+  },
+  {
+   "type": "books",
+   "a": 80.6,
+   "b": 85.6,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "التيسير",
+     "At-Taisir",
+     "Qiraat tujuh",
+     0
+    ],
+    [
+     "المقنع",
+     "Al-Muqni'",
+     "Rasm mushaf",
+     1
+    ],
+    [
+     "المحكم",
+     "Al-Muhkam",
+     "Titik dan baris mushaf",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "quote",
+   "a": 86.4,
+   "b": 93.6,
+   "title": "KATA IMAM AD-DANI",
+   "ar": "مَا رَأَيْتُ شَيْئًا قَطُّ إِلَّا كَتَبْتُهُ|وَلَا كَتَبْتُهُ إِلَّا حَفِظْتُهُ وَلَا حَفِظْتُهُ فَنَسِيتُهُ",
+   "tr": "\"Tidak aku melihat sesuatu melainkan aku menulisnya, dan tidak aku menulisnya melainkan aku menghafalnya, lalu tidak pula aku melupakannya.\"",
+   "src": "Siyar A'lam an-Nubala'"
+  }
+ ],
+ "timeline": {
+  "start": 371,
+  "end": 444,
+  "unit": "H",
+  "markers": [
+   [
+    371,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    397,
+    "Ke timur",
+    "center",
+    0
+   ],
+   [
+    444,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   371,
+   397,
+   399,
+   417,
+   444
+  ],
+  "keys": [
+   [
+    0,
+    371
+   ],
+   [
+    21,
+    371
+   ],
+   [
+    25.5,
+    385
+   ],
+   [
+    35,
+    397
+   ],
+   [
+    52.2,
+    398
+   ],
+   [
+    60.5,
+    399
+   ],
+   [
+    69,
+    417
+   ],
+   [
+    94.5,
+    444
+   ],
+   [
+    120,
+    444
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "mushaf Al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّهُ لَقُرْآنٌ كَرِيمٌ",
+   "فِي كِتَابٍ مَّكْنُونٍ"
+  ],
+  "tr": [
+   "\"Sesungguhnya ia adalah Al-Qur'an",
+   "yang mulia, dalam kitab",
+   "yang terpelihara.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Waqi'ah, ayat 77–78",
+  "next": {
+   "label": "EPISOD 80",
+   "lines": [
+    "Dari Syathibah,",
+    "imam buta yang syairnya",
+    "dihafal pelajar qiraat"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdihi, subhanallahil-'azim**. / /\nMengapa mushaf ditulis dengan ejaan yang khas? Imam ini menjaganya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kelapan, episod tujuh puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Abu 'Amr ad-Dani**, rahimahullah — imam rasm dan qiraat negeri Andalus."
+  ],
+  [
+   "Anak Qurthubah",
+   "0:21–0:42",
+   "Beliau lahir di Qurthubah pada tahun tiga ratus tujuh puluh satu Hijrah, dan mula menuntut ilmu pada usia empat belas tahun. Pada tahun tiga ratus sembilan puluh tujuh, beliau berangkat ke timur."
+  ],
+  [
+   "Rihlah",
+   "0:42–0:56",
+   "Empat bulan di Kairouan, setahun di Mesir membaca kepada para qari, lalu menunaikan haji di Makkah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta mushaf Al-Qur'an."
+  ],
+  [
+   "Daniyah",
+   "1:00–1:20",
+   "Beliau pulang ke Andalus. Apabila fitnah melanda Qurthubah, beliau berpindah, lalu menetap di **Daniyah** — dan dengan nama kota itulah beliau dikenali. Beliau mengarang sekitar seratus dua puluh karya."
+  ],
+  [
+   "Penjaga rasm",
+   "1:20–1:34",
+   "Dalam *al-Muqni'*, beliau menghimpun kaedah ejaan mushaf 'Utsmani. Katanya: *Tidak pernah aku melihat sesuatu melainkan aku menulisnya, tidak aku menulisnya melainkan aku menghafalnya, dan tidak aku menghafalnya lalu melupakannya.*"
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Daniyah pada tahun empat ratus empat puluh empat Hijrah. Hingga kini, kaedah rasmnya dipakai dalam percetakan mushaf."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya ia adalah Al-Qur'an yang mulia, dalam kitab yang terpelihara.\"* / /\nEpisod seterusnya: dari Syathibah, imam buta yang syairnya dihafal pelajar qiraat."
+  ]
+ ],
+ "pron": "**ad-Dani** (ad-Da-ni), **Qurthubah** (Qur-thu-bah), **Daniyah** (Da-ni-yah), **at-Taisir** (at-Tai-sir), **al-Muqni'** (al-Muq-ni'), **rasm** (rasm).",
+ "notes": [
+  "'Utsman bin Sa'id ad-Dani; lahir 371 H di Qurthubah, wafat 15 Syawal 444 H di Daniyah (adz-Dzahabi, Siyar, jil. 18; Ibnu al-Jazari, Ghayat an-Nihayah).",
+  "Rihlah 397–399 H: Kairouan (empat bulan), Mesir (setahun), Makkah — menurut catatannya sendiri yang dinukil adz-Dzahabi.",
+  "Selepas fitnah Qurthubah berpindah ke Saragossa, kemudian Daniyah pada 417 H.",
+  "Sekitar 120 karya; antaranya at-Taisir, Jami' al-Bayan, al-Muqni', al-Muhkam, al-Muktafa.",
+  "Kata-katanya «ما رأيت شيئا قط إلا كتبته...» — Siyar.",
+  "Asy-Syathibiyyah menyusun at-Taisir dalam bentuk syair.",
+  "Ayat al-Waqi'ah 77–78."
+ ],
+ "refs": "Adz-Dzahabi, *Siyar A'lam an-Nubala'*, jil. 18; Ibnu al-Jazari, *Ghayat an-Nihayah*; Ibnu Basykuwal, *ash-Shilah*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdihi, subhanallahil-'azim 🤍\n\nMengapa mushaf ditulis dengan ejaan yang khas? Seorang imam dari Andalus menghimpun kaedah ejaan mushaf 'Utsmani dalam al-Muqni' — dan kaedahnya masih dipakai dalam percetakan mushaf hari ini.\n\nInilah Imam Abu 'Amr ad-Dani rahimahullah.\n\n\"Sesungguhnya ia adalah Al-Qur'an yang mulia, dalam kitab yang terpelihara.\"\n\nMengenal Ulama Dunia · Musim 8 · Episod 79\nIkuti untuk episod seterusnya.\n\n#addani #rasmutsmani #qiraat #andalus #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penjaga Ejaan Mushaf dari Tanah Andalus: Imam Abu 'Amr ad-Dani rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdihi, subhanallahil-'azim.\n\nSebermula adalah seorang anak Qurthubah bernama 'Utsman bin Sa'id, berangkat ke timur menuntut ilmu: ke Kairouan, Mesir dan Makkah.\n\nSyahdan pulanglah ia ke Andalus, lalu menetap di Daniyah, dan dikaranglah sekitar seratus dua puluh kitab.\n\nHatta dihimpunnya kaedah ejaan mushaf 'Utsmani dalam al-Muqni', dipakai orang dalam percetakan mushaf hingga hari ini.\n\n\"Sesungguhnya ia adalah Al-Qur'an yang mulia, dalam kitab yang terpelihara.\"\n\nMengenal Ulama Dunia · Musim 8 · Episod 79\n#addani #hikayatulama #mengenalulama #rasmutsmani #andalus"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 79",
+  "ar": "المقنع في الرسم",
+  "t1": "Imam ",
+  "t2": "Abu 'Amr ad-Dani",
+  "tag": "Penjaga rasm mushaf",
+  "years": "371 – 444 H",
+  "doa": "rahimahullah",
+  "cam": [
+   16.5,
+   31,
+   730
+  ],
+  "hl": [
+   "724",
+   "788",
+   "818",
+   "682"
+  ],
+  "pts": {
+   "Qurthubah": [
+    -4.78,
+    37.88
+   ],
+   "Kairouan": [
+    10.1,
+    35.68
+   ],
+   "Mesir": [
+    31.25,
+    30.03
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Daniyah": [
+    0.1,
+    38.84
+   ]
+  },
+  "route": [
+   "Qurthubah",
+   "Kairouan",
+   "Mesir",
+   "Makkah"
+  ],
+  "star": "Daniyah",
+  "off": {
+   "Qurthubah": [
+    -14,
+    8,
+    "right"
+   ],
+   "Kairouan": [
+    0,
+    30,
+    "center"
+   ],
+   "Mesir": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Daniyah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
