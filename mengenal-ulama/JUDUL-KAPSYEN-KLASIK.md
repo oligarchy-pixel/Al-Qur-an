@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 63. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 73. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -71,6 +71,16 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 61 | Hikayat Guru Surah al-Ma'un dari Kauman: KH Ahmad Dahlan rahimahullah |
 | 62 | Hikayat Guru Tafsir yang Membangunkan Bangsanya: Syeikh Abdul Hamid bin Badis rahimahullah |
 | 63 | Hikayat Tafsir Tiga Puluh Sembilan Tahun dari Tunis: Syeikh Ibnu 'Asyur rahimahullah |
+| 64 | Hikayat Guru Para Sahabat: Ummul Mukminin Sayyidatina Aisyah radhiyallahu 'anha |
+| 65 | Hikayat Faqihah Negeri Syam yang Majlisnya Dihadiri Khalifah: Ummu ad-Darda' as-Sughra rahimahallah |
+| 66 | Hikayat Permata Ilmu dari Ahlul Bait yang Dikunjungi Imam asy-Syafi'i: Sayyidah Nafisah rahimahallah |
+| 67 | Hikayat Wanita Pembina Universiti Tertua di Dunia: Fatimah al-Fihriyyah rahimahallah |
+| 68 | Hikayat Penjaga Sahih al-Bukhari di Tanah Haram: Karimah al-Marwaziyyah rahimahallah |
+| 69 | Hikayat Faqihah yang Maharnya Sebuah Kitab: Fatimah as-Samarqandiyyah rahimahallah |
+| 70 | Hikayat Kebanggaan Kaum Wanita, Sang Penulis dari Baghdad: Syuhdah al-Katibah rahimahallah |
+| 71 | Hikayat Musnidah Negeri Syam, Guru kepada adz-Dzahabi dan Ibnu Bathuthah: Zainab binti al-Kamal rahimahallah |
+| 72 | Hikayat Puteri Mujaddid yang Mendidik Wanita Afrika: Nana Asma'u rahimahallah |
+| 73 | Hikayat Syaikhah Pertama al-Azhar dari Tanah Minangkabau: Rahmah El Yunusiyyah rahimahallah |
 
 ---
 
@@ -1405,4 +1415,214 @@ Maka tamatlah hikayat musim yang keenam.
 
 Mengenal Ulama Dunia · Musim 6 · Episod 63
 #ibnuasyur #hikayatulama #mengenalulama #tunis #tafsir
+```
+
+## Episod 64: Sayyidatina Aisyah
+
+**Judul:** Hikayat Guru Para Sahabat: Ummul Mukminin Sayyidatina Aisyah radhiyallahu 'anha
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma solli 'ala Muhammadin wa azwajihi.
+
+Sebermula di negeri Makkah lahirlah Aisyah, puteri Abu Bakar as-Siddiq. Maka berhijrahlah ia ke Madinah, lalu menjadi isteri Rasulullah ﷺ.
+
+Syahdan tatkala Rasulullah wafat di rumahnya, menjadilah ia guru bagi sekalian sahabat. Dua ribu dua ratus sepuluh hadis diriwayatkannya, dan tiada sahabat yang bertanya kepadanya melainkan didapati ilmu di sisinya.
+
+Hatta wafatlah ia pada bulan Ramadan, lalu dimakamkan di al-Baqi'.
+
+"Dan ingatlah apa yang dibacakan di rumah-rumah kamu daripada ayat-ayat Allah dan hikmah."
+
+Mengenal Ulama Dunia · Musim 7 · Episod 64
+#sayyidatinaaisyah #hikayatulama #mengenalulama #ulamawanita #madinah
+```
+
+## Episod 65: Ummu ad-Darda' as-Sughra
+
+**Judul:** Hikayat Faqihah Negeri Syam yang Majlisnya Dihadiri Khalifah: Ummu ad-Darda' as-Sughra rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula adalah seorang anak yatim bernama Hujaimah, dipelihara oleh sahabat Nabi, Abu ad-Darda'. Maka belajarlah ia Al-Qur'an dan hadis, lalu menjadi isteri gurunya.
+
+Syahdan tatkala suaminya wafat, ditolaknya pinangan Mu'awiyah, berharap bersama suaminya di syurga.
+
+Hatta mengajarlah ia di Damsyik dan Baitul Maqdis, hingga Khalifah 'Abdul Malik bin Marwan duduk dalam majlisnya sebagai murid.
+
+"Orang-orang beriman, lelaki dan perempuan, sebahagian mereka menjadi penolong bagi sebahagian yang lain."
+
+Mengenal Ulama Dunia · Musim 7 · Episod 65
+#ummuaddarda #hikayatulama #mengenalulama #ulamawanita #damsyik
+```
+
+## Episod 66: Sayyidah Nafisah
+
+**Judul:** Hikayat Permata Ilmu dari Ahlul Bait yang Dikunjungi Imam asy-Syafi'i: Sayyidah Nafisah rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma salli 'ala Muhammad.
+
+Sebermula adalah seorang puteri daripada keturunan Sayyidina al-Hasan, lahir di Makkah dan dibesarkan di Madinah, bernama Nafisah. Maka dihafalnya Al-Qur'an dan didalaminya fiqh serta hadis.
+
+Syahdan berhijrahlah ia ke negeri Mesir, dan rumahnya menjadi tempat orang menuntut ilmu.
+
+Hatta Imam asy-Syafi'i pun datang mendengar hadis daripadanya; dan tatkala imam itu wafat, beliaulah yang menyembahyangkan jenazahnya.
+
+"Sesungguhnya Allah hendak menghilangkan dosa daripada kamu, wahai ahlul bait."
+
+Mengenal Ulama Dunia · Musim 7 · Episod 66
+#sayyidahnafisah #hikayatulama #mengenalulama #ulamawanita #kaherah
+```
+
+## Episod 67: Fatimah al-Fihriyyah
+
+**Judul:** Hikayat Wanita Pembina Universiti Tertua di Dunia: Fatimah al-Fihriyyah rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula adalah seorang puteri saudagar dari Kairouan, bernama Fatimah, berhijrah bersama keluarganya ke negeri Fez. Maka tatkala ayahnya wafat, diwarisinya harta yang banyak.
+
+Syahdan dibelanjakannyalah harta itu pada jalan Allah, membina sebuah masjid pada bulan Ramadan tahun dua ratus empat puluh lima Hijrah; diriwayatkan ia berpuasa sepanjang pembinaannya.
+
+Hatta masjid itu menjadi al-Qarawiyyin, tempat ilmu mengalir lebih seribu tahun lamanya.
+
+"Perumpamaan orang yang membelanjakan hartanya di jalan Allah seperti sebiji benih yang menumbuhkan tujuh tangkai."
+
+Mengenal Ulama Dunia · Musim 7 · Episod 67
+#fatimahalfihri #hikayatulama #mengenalulama #qarawiyyin #fez
+```
+
+## Episod 68: Karimah al-Marwaziyyah
+
+**Judul:** Hikayat Penjaga Sahih al-Bukhari di Tanah Haram: Karimah al-Marwaziyyah rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula adalah seorang wanita dari negeri Marw, bernama Karimah, mendengar Sahih al-Bukhari daripada gurunya di Khurasan. Maka berhijrahlah ia ke Makkah dan menetap di sisi Masjidil Haram.
+
+Syahdan datanglah jemaah haji dari segala negeri berguru kepadanya, dan ia tiada membenarkan kitab disalin melainkan disemak dengan naskhahnya.
+
+Hatta al-Khatib al-Baghdadi membaca seluruh Sahih di hadapannya dalam lima hari.
+
+"Apa yang dibawa Rasul kepadamu, maka terimalah."
+
+Mengenal Ulama Dunia · Musim 7 · Episod 68
+#karimahalmarwaziyyah #hikayatulama #mengenalulama #sahihbukhari #makkah
+```
+
+## Episod 69: Fatimah as-Samarqandiyyah
+
+**Judul:** Hikayat Faqihah yang Maharnya Sebuah Kitab: Fatimah as-Samarqandiyyah rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula adalah seorang puteri faqih di negeri Samarqand, bernama Fatimah, menghafal kitab ayahnya Tuhfat al-Fuqaha'. Maka fatwa ayahnya keluar dengan tandatangan mereka berdua.
+
+Syahdan datanglah raja-raja meminang, semuanya ditolak, hingga murid ayahnya mensyarah kitab itu; maka syarah itulah dijadikan maharnya.
+
+Hatta berpindahlah ia ke Halab, dan fatwa pun keluar dengan tiga tandatangan: dirinya, ayahnya dan suaminya.
+
+"Allah mengangkat orang yang beriman dan orang yang diberi ilmu beberapa darjat."
+
+Mengenal Ulama Dunia · Musim 7 · Episod 69
+#fatimahassamarqandiyyah #hikayatulama #mengenalulama #fiqhhanafi #halab
+```
+
+## Episod 70: Syuhdah al-Katibah
+
+**Judul:** Hikayat Kebanggaan Kaum Wanita, Sang Penulis dari Baghdad: Syuhdah al-Katibah rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Bismillahir-rahmanir-rahim.
+
+Sebermula adalah seorang anak negeri Baghdad bernama Syuhdah, dibawa ayahnya ke majlis-majlis hadis sejak kecil. Maka masyhurlah ia dengan khat yang indah, lalu digelar al-Katibah.
+
+Syahdan datanglah penuntut dari segala negeri, kerana tinggi sanadnya, hingga Ibnu al-Jauzi dan Ibnu Qudamah pun duduk di hadapannya.
+
+Hatta mengajarlah ia hingga usia lebih sembilan puluh tahun, dan digelar Fakhr an-Nisa', kebanggaan kaum wanita.
+
+"Nun. Demi pena dan apa yang mereka tulis."
+
+Mengenal Ulama Dunia · Musim 7 · Episod 70
+#syuhdah #hikayatulama #mengenalulama #ulamawanita #baghdad
+```
+
+## Episod 71: Zainab binti al-Kamal
+
+**Judul:** Hikayat Musnidah Negeri Syam, Guru kepada adz-Dzahabi dan Ibnu Bathuthah: Zainab binti al-Kamal rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahil-'azim.
+
+Sebermula adalah seorang puteri di negeri Damsyik bernama Zainab, dipohonkan ijazah untuknya sejak bayi daripada ulama Baghdad, Mesir dan Syam.
+
+Syahdan tiadalah ia berkahwin, melainkan menumpukan hidupnya pada hadis, hingga sanadnya tertinggi di zamannya.
+
+Hatta Imam adz-Dzahabi belajar daripadanya, dan pengembara Ibnu Bathuthah dari Tanjah singgah menerima ijazahnya.
+
+"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui."
+
+Mengenal Ulama Dunia · Musim 7 · Episod 71
+#zainabbintialkamal #hikayatulama #mengenalulama #ulamawanita #damsyik
+```
+
+## Episod 72: Nana Asma'u
+
+**Judul:** Hikayat Puteri Mujaddid yang Mendidik Wanita Afrika: Nana Asma'u rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbisy-rahli sadri.
+
+Sebermula adalah seorang puteri Syeikh 'Utsman bin Fodio bernama Asma'u, menghafal Al-Qur'an dan menguasai empat bahasa.
+
+Syahdan dikarangnyalah lebih enam puluh syair, tentang tauhid, sirah dan fiqh, dalam bahasa yang mudah difahami rakyat.
+
+Hatta dilatihnya guru-guru wanita di Sokoto, lalu dihantarnya mereka mengajar wanita di segala kampung; maka jaringan itu kekal hingga hari ini.
+
+"Bacalah, dan Tuhanmu Yang Maha Pemurah, yang mengajar dengan pena."
+
+Mengenal Ulama Dunia · Musim 7 · Episod 72
+#nanaasmau #hikayatulama #mengenalulama #ulamawanita #sokoto
+```
+
+## Episod 73: Rahmah El Yunusiyyah
+
+**Judul:** Hikayat Syaikhah Pertama al-Azhar dari Tanah Minangkabau: Rahmah El Yunusiyyah rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula adalah seorang puteri qadhi di Padang Panjang bernama Rahmah, melihat kaum wanita ketinggalan dalam ilmu agama. Maka didirikannyalah Madrasah Diniyyah Puteri pada tahun 1923.
+
+Syahdan runtuhlah sekolah itu dilanda gempa, namun dibinanya semula dengan tabah.
+
+Hatta Syeikh al-Azhar datang berkunjung, dan al-Azhar menganugerahkannya gelaran Syaikhah, wanita pertama yang menerimanya.
+
+"Sesiapa yang beramal soleh, lelaki atau perempuan, sedang dia beriman, Kami beri dia kehidupan yang baik."
+
+Mengenal Ulama Dunia · Musim 7 · Episod 73 · Tamat Musim 7
+#rahmahelyunusiyyah #hikayatulama #mengenalulama #ulamawanita #minangkabau
 ```

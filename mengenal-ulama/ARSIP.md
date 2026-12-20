@@ -1,6 +1,6 @@
 # Arsip Mengenal Ulama Dunia
 
-Siri video pendek (9:16) tentang 63 ulama dari 23 negara asal, dalam enam musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
+Siri video pendek (9:16) tentang 73 ulama dari 23 negara asal, dalam tujuh musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
 
 Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas kini, kemas kini juga arsip ini.
 
@@ -73,18 +73,28 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 | 61 | 6 | KH Ahmad Dahlan | Indonesia (Yogyakarta) | 1868–1923 M | 2:00 | Belum | [`ep61-kh-ahmad-dahlan`](ep61-kh-ahmad-dahlan/) |
 | 62 | 6 | Syeikh 'Abdul Hamid bin Badis | Algeria | 1889–1940 M | 2:00 | Belum | [`ep62-syeikh-abdul-hamid-bin-badis`](ep62-syeikh-abdul-hamid-bin-badis/) |
 | 63 | 6 | Syeikh Muhammad ath-Thahir ibnu 'Asyur | Tunisia | 1879–1973 M | 2:00 | Belum | [`ep63-syeikh-muhammad-ath-thahir-ibnu-asyur`](ep63-syeikh-muhammad-ath-thahir-ibnu-asyur/) |
+| 64 | 7 | Sayyidatina Aisyah | Arab Saudi (Makkah) → Madinah | ±614–678 M | 2:00 | Belum | [`ep64-sayyidatina-aisyah`](ep64-sayyidatina-aisyah/) |
+| 65 | 7 | Ummu ad-Darda' as-Sughra | Yaman (Himyar) → Syria | w. selepas 81 H | 2:00 | Belum | [`ep65-ummu-ad-darda-as-sughra`](ep65-ummu-ad-darda-as-sughra/) |
+| 66 | 7 | Sayyidah Nafisah | Arab Saudi (Makkah) → Mesir | 145–208 H | 2:00 | Belum | [`ep66-sayyidah-nafisah`](ep66-sayyidah-nafisah/) |
+| 67 | 7 | Fatimah al-Fihriyyah | Tunisia (Kairouan) → Maghribi | Ramadan 245 H · 859 M | 2:00 | Belum | [`ep67-fatimah-al-fihriyyah`](ep67-fatimah-al-fihriyyah/) |
+| 68 | 7 | Karimah al-Marwaziyyah | Turkmenistan (Marw) → Makkah | ± 365–463 H | 2:00 | Belum | [`ep68-karimah-al-marwaziyyah`](ep68-karimah-al-marwaziyyah/) |
+| 69 | 7 | Fatimah as-Samarqandiyyah | Uzbekistan (Samarqand) → Syria | Abad ke-6 Hijrah | 2:00 | Belum | [`ep69-fatimah-as-samarqandiyyah`](ep69-fatimah-as-samarqandiyyah/) |
+| 70 | 7 | Syuhdah al-Katibah | Irak | ± 482–574 H | 2:00 | Belum | [`ep70-syuhdah-al-katibah`](ep70-syuhdah-al-katibah/) |
+| 71 | 7 | Zainab binti al-Kamal | Syria | 646–740 H | 2:00 | Belum | [`ep71-zainab-binti-al-kamal`](ep71-zainab-binti-al-kamal/) |
+| 72 | 7 | Nana Asma'u | Nigeria | 1793–1864 | 2:00 | Belum | [`ep72-nana-asmau`](ep72-nana-asmau/) |
+| 73 | 7 | Rahmah El Yunusiyyah | Indonesia (Padang Panjang) | 1900–1969 | 2:00 | Belum | [`ep73-rahmah-el-yunusiyyah`](ep73-rahmah-el-yunusiyyah/) |
 
-**Ringkasan:** 63 ulama · 23 negara asal · rentang 642 M hingga 1998 M · jumlah ±127 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
+**Ringkasan:** 73 ulama · 23 negara asal · rentang 614 M hingga 1998 M · jumlah ±147 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
 
 ## Mengikut wilayah
 
-- **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48)
-- **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37), Imam 'Abdullah bin al-Mubarak (Ep 47), Imam al-Haramain al-Juwaini (Ep 49), Imam Fakhruddin ar-Razi (Ep 50)
+- **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48), Sayyidatina Aisyah (Ep 64), Ummu ad-Darda' as-Sughra (Ep 65), Sayyidah Nafisah (Ep 66), Syuhdah al-Katibah (Ep 70), Zainab binti al-Kamal (Ep 71)
+- **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37), Imam 'Abdullah bin al-Mubarak (Ep 47), Imam al-Haramain al-Juwaini (Ep 49), Imam Fakhruddin ar-Razi (Ep 50), Karimah al-Marwaziyyah (Ep 68), Fatimah as-Samarqandiyyah (Ep 69)
 - **Asia Selatan:** Syah Waliyullah ad-Dihlawi (Ep 10), Syeikh Zainuddin al-Malibari (Ep 54)
-- **Afrika:** Syeikh Usman dan Fodio (Ep 11), Syeikh Muhammad al-Amin asy-Syinqiti (Ep 29)
-- **Andalus & Maghribi:** Imam al-Qurthubi (Ep 16), Al-Qadhi 'Iyadh (Ep 18), Ibnu Rusyd (Ep 27), Ibnu Khaldun (Ep 28), Imam Ibnu 'Abdil Barr (Ep 38), Syeikh Ahmad Zarruq (Ep 41), Imam asy-Syathibi (Ep 51), Ibnu Bathuthah (Ep 52), Amir 'Abdul Qadir al-Jazairi (Ep 57), Syeikh Umar al-Mukhtar (Ep 59), Syeikh 'Abdul Hamid bin Badis (Ep 62), Syeikh Muhammad ath-Thahir ibnu 'Asyur (Ep 63)
+- **Afrika:** Syeikh Usman dan Fodio (Ep 11), Syeikh Muhammad al-Amin asy-Syinqiti (Ep 29), Nana Asma'u (Ep 72)
+- **Andalus & Maghribi:** Imam al-Qurthubi (Ep 16), Al-Qadhi 'Iyadh (Ep 18), Ibnu Rusyd (Ep 27), Ibnu Khaldun (Ep 28), Imam Ibnu 'Abdil Barr (Ep 38), Syeikh Ahmad Zarruq (Ep 41), Imam asy-Syathibi (Ep 51), Ibnu Bathuthah (Ep 52), Amir 'Abdul Qadir al-Jazairi (Ep 57), Syeikh Umar al-Mukhtar (Ep 59), Syeikh 'Abdul Hamid bin Badis (Ep 62), Syeikh Muhammad ath-Thahir ibnu 'Asyur (Ep 63), Fatimah al-Fihriyyah (Ep 67)
 - **Anatolia:** Badiuzzaman Said Nursi (Ep 20), Imam al-Birgivi (Ep 42)
-- **Nusantara:** Syeikh Yusuf al-Makassari (Ep 03), Syeikh Nawawi al-Bantani (Ep 12), Syeikh Arsyad al-Banjari (Ep 13), Tok Kenali (Ep 21), KH Hasyim Asy'ari (Ep 22), Buya Hamka (Ep 23), Syeikh 'Abdurrauf as-Singkili (Ep 31), Syeikh Daud al-Fathani (Ep 32), Syeikh Ahmad Khatib al-Minangkabawi (Ep 33), Syeikh Mahfuz at-Tarmasi (Ep 43), Syeikh Ahmad al-Fathani (Ep 53), Syeikh 'Abdul Samad al-Palimbani (Ep 55), Raja Ali Haji (Ep 58), Haji 'Abdul Rahman Limbong (Ep 60), KH Ahmad Dahlan (Ep 61)
+- **Nusantara:** Syeikh Yusuf al-Makassari (Ep 03), Syeikh Nawawi al-Bantani (Ep 12), Syeikh Arsyad al-Banjari (Ep 13), Tok Kenali (Ep 21), KH Hasyim Asy'ari (Ep 22), Buya Hamka (Ep 23), Syeikh 'Abdurrauf as-Singkili (Ep 31), Syeikh Daud al-Fathani (Ep 32), Syeikh Ahmad Khatib al-Minangkabawi (Ep 33), Syeikh Mahfuz at-Tarmasi (Ep 43), Syeikh Ahmad al-Fathani (Ep 53), Syeikh 'Abdul Samad al-Palimbani (Ep 55), Raja Ali Haji (Ep 58), Haji 'Abdul Rahman Limbong (Ep 60), KH Ahmad Dahlan (Ep 61), Rahmah El Yunusiyyah (Ep 73)
 - **Kaukasus:** Imam Syamil ad-Daghistani (Ep 56)
 
 ---
@@ -3415,5 +3425,515 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 - Episod penutup Musim 6.
 
 **Rujukan:** Muhammad ath-Thahir ibn 'Asyur, at-Tahrir wat-Tanwir (penutup tafsir); Muhammad al-Habib ibn al-Khujah, Syaikh al-Islam al-Imam al-Akbar Muhammad ath-Thahir ibn 'Asyur; Basheer M. Nafi, 'Tahir ibn Ashur: The Career and Thought of a Modern Reformist 'Alim', Journal of Qur'anic Studies.
+
+---
+
+## Episod 64: Sayyidatina Aisyah
+
+**Hikayat Guru Para Sahabat: Ummul Mukminin Sayyidatina Aisyah radhiyallahu 'anha**
+
+*Guru para sahabat* · Arab Saudi (Makkah) → Madinah · ±614–678 M · Musim 7
+
+**Fail:** [`ep64-sayyidatina-aisyah.mp4`](ep64-sayyidatina-aisyah/ep64-sayyidatina-aisyah.mp4) · [`NASKAH.md`](ep64-sayyidatina-aisyah/NASKAH.md) · [`cover-cerah-hd.png`](ep64-sayyidatina-aisyah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ummul Mukminin Aisyah binti Abu Bakar as-Siddiq |
+| Nama | Aisyah binti Abu Bakar as-Siddiq |
+| Lahir | ±4 tahun selepas kenabian · Makkah |
+| Wafat | 17 Ramadan 58 H · Madinah |
+| Usia | ±65 tahun |
+| Gelaran | Ummul Mukminin · as-Siddiqah |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma solli 'ala Muhammadin wa azwajihi. Para sahabat besar datang kepadanya untuk bertanya ilmu.
+
+**Biodata.** Di Makkah, sekitar empat tahun selepas kenabian, lahirlah Ummul Mukminin Aisyah binti Abu Bakar as-Siddiq, radhiyallahu 'anha.
+
+**Makkah.** Beliau puteri Abu Bakar as-Siddiq, dan membesar dalam rumah yang terawal menerima Islam. Kemudian beliau berhijrah ke Madinah.
+
+**Madinah.** Beliau menjadi isteri Rasulullah ﷺ. Wahyu pernah turun ketika Rasulullah bersamanya. Pada tahun sebelas Hijrah, Rasulullah wafat di rumahnya, bersandar di dadanya.
+
+**Guru para sahabat.** Para sahabat bertanya kepadanya tentang hadis dan faraid. Beliau meriwayatkan dua ribu dua ratus sepuluh hadis, dan membetulkan kefahaman yang tersilap dengan dalil. Kata Abu Musa al-Asy'ari: Tidak pernah kami sukar memahami sesuatu hadis lalu bertanya kepada Aisyah, melainkan kami dapati ilmu tentangnya di sisinya.
+
+**Rumah ilmu.** Rumahnya menjadi madrasah; beliau ditanya dari balik tabir. Beliau amat pemurah, hingga bersedekah sampai lupa menyimpan untuk berbuka. Kata Imam az-Zuhri, ilmunya mengatasi ilmu sekalian wanita.
+
+**Akhir hayat.** Beliau wafat di Madinah pada tujuh belas Ramadan, tahun lima puluh lapan Hijrah, disolatkan oleh Abu Hurairah, dan dimakamkan di al-Baqi'.
+
+**Penutup.** Allah berfirman: "Dan ingatlah apa yang dibacakan di rumah-rumah kamu daripada ayat-ayat Allah dan hikmah." Episod seterusnya: dari Damsyik, guru wanita yang majlisnya dihadiri seorang khalifah.
+
+### Catatan data
+
+- Aisyah binti Abu Bakar as-Siddiq lahir di Makkah sekitar tahun keempat atau kelima kenabian; wafat pada malam 17 Ramadan 58 H di Madinah, disolatkan oleh Abu Hurairah dan dimakamkan di al-Baqi' (adz-Dzahabi, Siyar A'lam an-Nubala').
+- Hadis: wahyu turun kepada Rasulullah ketika baginda berada dalam selimut Aisyah (HR. al-Bukhari). Rasulullah wafat di rumahnya pada 12 Rabiulawal 11 H.
+- Jumlah 2,210 hadis menurut Musnad Baqi bin Makhlad, sebagaimana dinukil adz-Dzahabi.
+- Kata Abu Musa al-Asy'ari «ما أشكل علينا أصحاب رسول الله ﷺ حديث قط فسألنا عائشة إلا وجدنا عندها منه علما» — HR. at-Tirmidzi (no. 3883), dipendekkan dalam video.
+- Kata az-Zuhri tentang keunggulan ilmu Aisyah atas sekalian wanita diriwayatkan oleh al-Hakim dan dinukil dalam Siyar.
+- Kisah sedekah ketika berpuasa hingga tiada disimpan untuk berbuka diriwayatkan oleh Ibnu Sa'd dalam ath-Thabaqat.
+- Ayat «واذكرن ما يتلى في بيوتكن من آيات الله والحكمة» — Surah al-Ahzab, ayat 34.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 2; Ibnu Sa'd, ath-Thabaqat al-Kubra, jil. 8; az-Zarkasyi, al-Ijabah li Irad ma Istadrakathu 'A'isyah 'ala ash-Shahabah.
+
+---
+
+## Episod 65: Ummu ad-Darda' as-Sughra
+
+**Hikayat Faqihah Negeri Syam yang Majlisnya Dihadiri Khalifah: Ummu ad-Darda' as-Sughra rahimahallah**
+
+*Faqihah negeri Syam* · Yaman (Himyar) → Syria · w. selepas 81 H · Musim 7
+
+**Fail:** [`ep65-ummu-ad-darda-as-sughra.mp4`](ep65-ummu-ad-darda-as-sughra/ep65-ummu-ad-darda-as-sughra.mp4) · [`NASKAH.md`](ep65-ummu-ad-darda-as-sughra/NASKAH.md) · [`cover-cerah-hd.png`](ep65-ummu-ad-darda-as-sughra/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Hujaimah binti Huyay al-Wassabiyyah al-Himyariyyah |
+| Nama | Hujaimah binti Huyay al-Wassabiyyah |
+| Kabilah | Wassab, Himyar |
+| Wafat | Selepas 81 H · Damsyik |
+| Suami | Abu ad-Darda' radhiyallahu 'anhu |
+| Gelaran | Faqihah negeri Syam |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Astaghfirullahal-'azim. Seorang khalifah duduk sebagai murid, dalam majlis seorang wanita.
+
+**Biodata.** Inilah Ummu ad-Darda' as-Sughra, Hujaimah binti Huyay al-Wassabiyyah, rahimahallah — faqihah negeri Syam.
+
+**Yatim.** Beliau daripada kabilah Wassab, Himyar. Yatim sejak kecil, beliau dipelihara oleh sahabat Nabi, Abu ad-Darda', dan belajar Al-Qur'an dan hadis di majlisnya — kemudian menjadi isterinya.
+
+**Guru-guru.** Beliau meriwayatkan daripada Abu ad-Darda', Salman al-Farisi dan Aisyah. Selepas Abu ad-Darda' wafat pada tahun tiga puluh dua Hijrah, beliau menolak pinangan Mu'awiyah, kerana berharap bersama suaminya di syurga.
+
+**Majlis ilmu.** Beliau mengajar di Damsyik dan Baitul Maqdis — separuh tahun di setiap kota. Khalifah 'Abdul Malik bin Marwan sendiri duduk dalam majlisnya. Antara muridnya: Raja' bin Haiwah, Makhul dan Ibrahim bin Abi 'Ablah.
+
+**Faqihah.** Hadisnya diriwayatkan dalam Sahih Muslim. Katanya: Aku mencari ibadah dalam segala perkara, namun tiada kudapati yang lebih menenangkan jiwa daripada duduk bersama ulama dan berbincang ilmu dengan mereka.
+
+**Akhir hayat.** Beliau wafat di Damsyik, selepas tahun lapan puluh satu Hijrah. Imam adz-Dzahabi menyifatkannya sebagai seorang yang alim dan faqihah.
+
+**Penutup.** Allah berfirman: "Orang-orang beriman, lelaki dan perempuan, sebahagian mereka menjadi penolong bagi sebahagian yang lain." Episod seterusnya: dari Kaherah, wanita yang dikunjungi Imam asy-Syafi'i.
+
+### Catatan data
+
+- Ummu ad-Darda' as-Sughra (yang muda), Hujaimah binti Huyay al-Wassabiyyah, berbeza daripada Ummu ad-Darda' al-Kubra (Khairah binti Abi Hadrad), isteri pertama Abu ad-Darda' yang wafat lebih awal.
+- Yatim yang dipelihara oleh Abu ad-Darda'; meriwayatkan daripadanya, Salman al-Farisi, Aisyah, Abu Hurairah dan lain-lain (adz-Dzahabi, Siyar).
+- Abu ad-Darda' wafat pada 32 H; Mu'awiyah meminangnya dan beliau menolak (Siyar; Tarikh Dimasyq).
+- Mengajar di Damsyik dan Baitul Maqdis; 'Abdul Malik bin Marwan duduk dalam majlisnya (Tarikh Dimasyq, Ibnu 'Asakir).
+- Kata-katanya «لقد طلبت العبادة في كل شيء فما أصبت لنفسي شيئا أشفى من أن أجالس العلماء وأذاكرهم» — Siyar A'lam an-Nubala'; dipendekkan dalam video.
+- Wafat selepas 81 H.
+- Ayat «والمؤمنون والمؤمنات بعضهم أولياء بعض» — Surah at-Taubah, ayat 71.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 4; Ibnu 'Asakir, Tarikh Madinat Dimasyq; Mohammad Akram Nadwi, al-Muhaddithat: The Women Scholars in Islam.
+
+---
+
+## Episod 66: Sayyidah Nafisah
+
+**Hikayat Permata Ilmu dari Ahlul Bait yang Dikunjungi Imam asy-Syafi'i: Sayyidah Nafisah rahimahallah**
+
+*Permata ilmu ahlul bait* · Arab Saudi (Makkah) → Mesir · 145–208 H · Musim 7
+
+**Fail:** [`ep66-sayyidah-nafisah.mp4`](ep66-sayyidah-nafisah/ep66-sayyidah-nafisah.mp4) · [`NASKAH.md`](ep66-sayyidah-nafisah/NASKAH.md) · [`cover-cerah-hd.png`](ep66-sayyidah-nafisah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Nafisah binti al-Hasan bin Zaid bin al-Hasan bin 'Ali bin Abi Thalib |
+| Nama | Nafisah binti al-Hasan bin Zaid |
+| Lahir | 145 H · Makkah |
+| Wafat | 208 H · Kaherah |
+| Nasab | Cicit Sayyidina al-Hasan |
+| Gelaran | Nafisat al-'Ilm |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma salli 'ala Muhammad. Imam asy-Syafi'i datang belajar, di rumah seorang wanita.
+
+**Biodata.** Inilah Sayyidah Nafisah binti al-Hasan, rahimahallah — digelar Nafisat al-'Ilm, permata ilmu.
+
+**Ahlul bait.** Beliau lahir di Makkah pada tahun seratus empat puluh lima Hijrah, cicit Sayyidina al-Hasan. Dibesarkan di Madinah, beliau menghafal Al-Qur'an dan mendalami fiqh serta hadis, lalu berkahwin dengan Ishaq al-Mu'tamin, putera Imam Ja'far ash-Shadiq.
+
+**Ke Mesir.** Pada tahun seratus sembilan puluh tiga Hijrah, beliau berhijrah ke Mesir. Penduduk Kaherah menyambutnya, dan rumahnya menjadi tempat orang menuntut ilmu.
+
+**Imam asy-Syafi'i.** Pada tahun seratus sembilan puluh sembilan, Imam asy-Syafi'i tiba di Mesir. Beliau sering mengunjungi Sayyidah Nafisah dan mendengar hadis daripadanya. Apabila asy-Syafi'i wafat, jenazahnya dibawa ke rumah Sayyidah Nafisah, dan beliau menyembahyangkannya.
+
+**Ahli ibadah.** Beliau terkenal dengan puasa dan qiamullail. Ketika sakit, asy-Syafi'i mengutus orang kepadanya: Sepupumu asy-Syafi'i sedang sakit, dan dia memohon doamu.
+
+**Akhir hayat.** Beliau wafat di Kaherah pada bulan Ramadan, tahun dua ratus lapan Hijrah. Suaminya ingin membawa jenazahnya ke Madinah, tetapi penduduk Mesir merayu, lalu beliau dimakamkan di Kaherah.
+
+**Penutup.** Allah berfirman: "Sesungguhnya Allah hendak menghilangkan dosa daripada kamu, wahai ahlul bait." Episod seterusnya: dari Fez, wanita yang membina universiti tertua dunia.
+
+### Catatan data
+
+- Nafisah binti al-Hasan bin Zaid bin al-Hasan bin 'Ali; lahir di Makkah 145 H, dibesarkan di Madinah (Ibnu Khallikan, Wafayat al-A'yan; adz-Dzahabi, Siyar).
+- Suaminya Ishaq al-Mu'tamin bin Ja'far ash-Shadiq.
+- Tiba di Mesir sekitar 193 H; wafat Ramadan 208 H di Kaherah (Wafayat al-A'yan).
+- Asy-Syafi'i tiba di Mesir 199 H, wafat 204 H; riwayat beliau mengunjungi Nafisah, mendengar hadis daripadanya dan jenazahnya disembahyangkan oleh Nafisah — dalam Wafayat al-A'yan dan kitab-kitab sirah Mesir.
+- Riwayat asy-Syafi'i meminta doa ketika sakit — disebut dalam kitab sirah; ditandakan 'diriwayatkan'.
+- Kisah suaminya ingin membawa jenazah ke Madinah dan penduduk Mesir merayu — Wafayat al-A'yan.
+- Ayat «إنما يريد الله ليذهب عنكم الرجس أهل البيت» — Surah al-Ahzab, ayat 33.
+
+**Rujukan:** Ibnu Khallikan, Wafayat al-A'yan, jil. 5; adz-Dzahabi, Siyar A'lam an-Nubala', jil. 10; as-Sakhawi, Tuhfat al-Ahbab.
+
+---
+
+## Episod 67: Fatimah al-Fihriyyah
+
+**Hikayat Wanita Pembina Universiti Tertua di Dunia: Fatimah al-Fihriyyah rahimahallah**
+
+*Pembina al-Qarawiyyin* · Tunisia (Kairouan) → Maghribi · Ramadan 245 H · 859 M · Musim 7
+
+**Fail:** [`ep67-fatimah-al-fihriyyah.mp4`](ep67-fatimah-al-fihriyyah/ep67-fatimah-al-fihriyyah.mp4) · [`NASKAH.md`](ep67-fatimah-al-fihriyyah/NASKAH.md) · [`cover-cerah-hd.png`](ep67-fatimah-al-fihriyyah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Fatimah binti Muhammad bin 'Abdullah al-Fihri al-Qurasyiyyah |
+| Nama | Fatimah binti Muhammad al-Fihri |
+| Asal | Kairouan, Ifriqiyah |
+| Hijrah | Ke Fez · zaman Idris II |
+| Wafat | ± 265 H / 878 M · Fez |
+| Gelaran | Ummul Banin |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Universiti tertua dunia yang masih beroperasi, dibina oleh seorang wanita.
+
+**Biodata.** Inilah Fatimah al-Fihriyyah, rahimahallah — digelar Ummul Banin.
+
+**Dari Kairouan.** Beliau daripada keluarga Quraisy di Kairouan. Ayahnya, Muhammad al-Fihri, seorang saudagar yang berhijrah ke Fez pada zaman Idris kedua. Apabila ayahnya wafat, Fatimah dan saudaranya Maryam mewarisi harta yang banyak.
+
+**Wakaf.** Kedua-duanya bertekad membelanjakan harta itu pada jalan Allah. Maryam membina Masjid al-Andalus, dan Fatimah membina sebuah masjid di kawasan Qarawiyyin.
+
+**Al-Qarawiyyin.** Pada bulan Ramadan, tahun dua ratus empat puluh lima Hijrah, lapan ratus lima puluh sembilan Masihi, pembinaan bermula. Diriwayatkan beliau berpuasa sepanjang pembinaan, dan tanahnya diambil dari tapak itu sendiri. Masjid itu menjadi pusat pengajian ilmu.
+
+**Universiti.** Di sana diajar fiqh Maliki, bahasa, falak dan perubatan. Rasulullah bersabda: Apabila manusia mati, terputuslah amalnya kecuali tiga: sedekah jariah, ilmu yang dimanfaatkan, atau anak soleh yang mendoakannya.
+
+**Warisan.** Beliau wafat di Fez sekitar tahun lapan ratus tujuh puluh lapan Masihi. Hari ini, al-Qarawiyyin diiktiraf sebagai institusi pengajian tinggi tertua yang masih beroperasi — lebih seribu seratus enam puluh tahun ilmu mengalir.
+
+**Penutup.** Allah berfirman: "Perumpamaan orang yang membelanjakan hartanya di jalan Allah seperti sebiji benih yang menumbuhkan tujuh tangkai." Episod seterusnya: dari Makkah, wanita yang menjaga Sahih al-Bukhari.
+
+### Catatan data
+
+- Kisah Fatimah dan Maryam binti Muhammad al-Fihri, berhijrah dari Kairouan ke Fez pada zaman Idris II, membina Masjid al-Qarawiyyin dan Masjid al-Andalus — Ibnu Abi Zar', al-Anis al-Mutrib bi Rawd al-Qirtas.
+- Permulaan pembinaan: Ramadan 245 H (859 M); riwayat beliau berpuasa hingga siap dan tanah diambil dari tapak — Rawd al-Qirtas; ditandakan 'diriwayatkan'.
+- Pertalian dengan 'Uqbah bin Nafi' al-Fihri disebut sesetengah sumber berdasarkan nisbah al-Fihri.
+- Tarikh wafat sekitar 265 H / 878 M dipetik sumber moden; tidak pasti.
+- Guinness World Records menyenaraikan al-Qarawiyyin sebagai universiti tertua yang masih beroperasi.
+- Ibnu Khaldun pernah berada di Fez dan dikaitkan dengan al-Qarawiyyin.
+- Hadis «إذا مات الإنسان انقطع عنه عمله إلا من ثلاثة» — HR. Muslim no. 1631.
+- Ayat al-Baqarah 261.
+
+**Rujukan:** Ibnu Abi Zar', al-Anis al-Mutrib bi Rawd al-Qirtas; al-Jaznai, Zahrat al-As; 'Abdul Hadi at-Tazi, Jami' al-Qarawiyyin.
+
+---
+
+## Episod 68: Karimah al-Marwaziyyah
+
+**Hikayat Penjaga Sahih al-Bukhari di Tanah Haram: Karimah al-Marwaziyyah rahimahallah**
+
+*Penjaga Sahih al-Bukhari* · Turkmenistan (Marw) → Makkah · ± 365–463 H · Musim 7
+
+**Fail:** [`ep68-karimah-al-marwaziyyah.mp4`](ep68-karimah-al-marwaziyyah/ep68-karimah-al-marwaziyyah.mp4) · [`NASKAH.md`](ep68-karimah-al-marwaziyyah/NASKAH.md) · [`cover-cerah-hd.png`](ep68-karimah-al-marwaziyyah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Karimah binti Ahmad bin Muhammad bin Hatim al-Marwaziyyah |
+| Nama | Karimah binti Ahmad al-Marwaziyyah |
+| Asal | Kusymihan, Marw · Khurasan |
+| Wafat | 463 H · Makkah |
+| Usia | Hampir 100 tahun |
+| Gelaran | Musnidah Makkah |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanallahi wa bihamdih. Ulama besar Baghdad membaca Sahih al-Bukhari, di hadapan seorang wanita.
+
+**Biodata.** Inilah Karimah al-Marwaziyyah, rahimahallah — musnidah Makkah, penjaga Sahih al-Bukhari.
+
+**Khurasan.** Beliau lahir di Kusymihan, negeri Marw, sekitar tahun tiga ratus enam puluh lima Hijrah. Di sana beliau mendengar Sahih al-Bukhari daripada Abu al-Haitsam al-Kusymihani, kemudian berhijrah ke Makkah dan menetap di sana.
+
+**Mujawirah.** Beliau tinggal berdekatan Masjidil Haram, tidak berkahwin, dan menumpukan seluruh hidupnya pada ilmu. Jemaah haji dari seluruh dunia datang berguru kepadanya.
+
+**Sahih al-Bukhari.** Riwayatnya antara yang paling dipercayai. Beliau membenarkan murid menyalin, dengan syarat disemak dengan naskhahnya. Ulama besar Baghdad, al-Khatib al-Baghdadi, membaca seluruh Sahih al-Bukhari di hadapannya dalam lima hari.
+
+**Riwayat Karimah.** Naskhahnya menjadi rujukan para pensyarah hadis, termasuk Ibnu Hajar dalam Fath al-Bari. Rasulullah bersabda: Semoga Allah mencerahkan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.
+
+**Akhir hayat.** Beliau wafat di Makkah pada tahun empat ratus enam puluh tiga Hijrah, dalam usia hampir seratus tahun. Imam adz-Dzahabi menyifatkannya alim, baik dan dhabit.
+
+**Penutup.** Allah berfirman: "Apa yang dibawa Rasul kepadamu, maka terimalah; dan apa yang dilarangnya, maka tinggalkanlah." Episod seterusnya: dari Aleppo, wanita yang fatwanya ditandatangani bersama suami.
+
+### Catatan data
+
+- Karimah binti Ahmad bin Muhammad bin Hatim al-Marwaziyyah; mendengar Sahih al-Bukhari daripada Abu al-Haitsam al-Kusymihani dan daripada Zahir bin Ahmad as-Sarakhsi; menetap di Makkah; tidak berkahwin (adz-Dzahabi, Siyar A'lam an-Nubala', jil. 18).
+- Al-Khatib al-Baghdadi membaca Sahih kepadanya dalam lima hari ketika musim haji (Siyar).
+- Riwayat Abu al-Ghana'im an-Narsi: beliau memberi naskhahnya untuk disalin dengan syarat disemak (Siyar).
+- Wafat 463 H; usia hampir 100 tahun — tarikh lahir sekitar 365 H dianggarkan.
+- Riwayat Karimah antara riwayat Sahih yang disemak oleh Ibnu Hajar dalam Fath al-Bari.
+- Hadis «نضر الله امرأ سمع منا حديثا فحفظه حتى يبلغه» — HR. Abu Dawud no. 3660 dan at-Tirmidzi no. 2656.
+- Ayat al-Hasyr 7.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 18; Ibnu al-'Imad, Syadzarat adz-Dzahab; Mohammad Akram Nadwi, al-Muhaddithat.
+
+---
+
+## Episod 69: Fatimah as-Samarqandiyyah
+
+**Hikayat Faqihah yang Maharnya Sebuah Kitab: Fatimah as-Samarqandiyyah rahimahallah**
+
+*Maharnya sebuah kitab* · Uzbekistan (Samarqand) → Syria · Abad ke-6 Hijrah · Musim 7
+
+**Fail:** [`ep69-fatimah-as-samarqandiyyah.mp4`](ep69-fatimah-as-samarqandiyyah/ep69-fatimah-as-samarqandiyyah.mp4) · [`NASKAH.md`](ep69-fatimah-as-samarqandiyyah/NASKAH.md) · [`cover-cerah-hd.png`](ep69-fatimah-as-samarqandiyyah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Fatimah binti 'Ala'uddin Muhammad bin Ahmad as-Samarqandi |
+| Nama | Fatimah binti 'Ala'uddin as-Samarqandi |
+| Asal | Samarqand · Ma wara' an-Nahr |
+| Ayah | Pengarang Tuhfat al-Fuqaha' |
+| Suami | Al-Kasani · Bada'i' ash-Shana'i' |
+| Wafat | Abad ke-6 H · Halab |
+
+**Karya:** Tuhfat al-Fuqaha' · Bada'i' ash-Shana'i'
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: La hawla wa la quwwata illa billah. Maharnya sebuah kitab fiqh berjilid-jilid.
+
+**Biodata.** Inilah Fatimah as-Samarqandiyyah, rahimahallah — faqihah mazhab Hanafi.
+
+**Puteri faqih.** Ayahnya, 'Ala'uddin as-Samarqandi, faqih besar mazhab Hanafi, pengarang kitab Tuhfat al-Fuqaha'. Fatimah menghafal kitab itu, dan fatwa ayahnya keluar dengan tandatangan mereka berdua.
+
+**Mahar kitab.** Raja-raja datang meminang, semuanya ditolak. Lalu murid ayahnya, al-Kasani, mensyarah Tuhfat al-Fuqaha' dalam kitab Bada'i' ash-Shana'i' — dan syarah itulah yang diterima sebagai maharnya.
+
+**Tiga tandatangan.** Fatimah berpindah bersama suaminya ke Halab, tempat al-Kasani mengajar di Madrasah al-Halawiyyah. Fatwa pun keluar dengan tiga tandatangan: Fatimah, ayahnya dan suaminya. Apabila suaminya ragu, dia merujuk kepada Fatimah.
+
+**Di sisi sultan.** Sultan Nuruddin Zanki turut merujuk pandangannya. Para ulama mengungkapkan: Dia mensyarah kitab Tuhfah gurunya, lalu gurunya mengahwinkannya dengan puterinya.
+
+**Kasih seorang suami.** Fatimah wafat di Halab, mendahului suaminya. Al-Kasani menziarahi kuburnya setiap malam Jumaat, hingga dia sendiri wafat dan dikebumikan di sisinya.
+
+**Penutup.** Allah berfirman: "Allah mengangkat orang yang beriman di antara kamu dan orang yang diberi ilmu beberapa darjat." Episod seterusnya: dari Baghdad, Fakhr an-Nisa', kebanggaan kaum wanita.
+
+### Catatan data
+
+- Kisah Fatimah binti 'Ala'uddin as-Samarqandi: menghafal Tuhfat al-Fuqaha'; fatwa ayahnya keluar dengan tandatangannya; pinangan raja-raja ditolak; dikahwinkan dengan al-Kasani yang mensyarah Tuhfah sebagai mahar; fatwa dengan tiga tandatangan — Ibnu al-'Adim, Bughyat ath-Thalab fi Tarikh Halab; juga al-Qurasyi, al-Jawahir al-Mudhiyyah.
+- Ungkapan «شرح تحفته وزوجه ابنته» masyhur dalam kalangan fuqaha Hanafi (dinukil Ibnu 'Abidin).
+- Al-Kasani mengajar di Madrasah al-Halawiyyah, Halab, pada zaman Nuruddin Zanki; wafat 587 H.
+- Riwayat Nuruddin merujuk kepadanya dan juadah berbuka untuk fuqaha — Bughyat ath-Thalab.
+- Al-Kasani menziarahi kuburnya setiap malam Jumaat dan dikebumikan di sisinya — Bughyat ath-Thalab.
+- Tarikh lahir dan wafat Fatimah tidak pasti; garis masa adalah anggaran.
+- Ayat al-Mujadilah 11.
+
+**Rujukan:** Ibnu al-'Adim, Bughyat ath-Thalab fi Tarikh Halab; 'Abdul Qadir al-Qurasyi, al-Jawahir al-Mudhiyyah fi Thabaqat al-Hanafiyyah; Ibnu 'Abidin, Radd al-Muhtar.
+
+---
+
+## Episod 70: Syuhdah al-Katibah
+
+**Hikayat Kebanggaan Kaum Wanita, Sang Penulis dari Baghdad: Syuhdah al-Katibah rahimahallah**
+
+*Kebanggaan kaum wanita* · Irak · ± 482–574 H · Musim 7
+
+**Fail:** [`ep70-syuhdah-al-katibah.mp4`](ep70-syuhdah-al-katibah/ep70-syuhdah-al-katibah.mp4) · [`NASKAH.md`](ep70-syuhdah-al-katibah/NASKAH.md) · [`cover-cerah-hd.png`](ep70-syuhdah-al-katibah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Syuhdah binti Ahmad bin al-Faraj al-Ibari ad-Dinawari |
+| Nama | Syuhdah binti Ahmad al-Ibari |
+| Asal | Keluarga dari Dinawar |
+| Lahir | ± 482 H · Baghdad |
+| Wafat | 574 H · Baghdad |
+| Gelaran | Fakhr an-Nisa' |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Bismillahir-rahmanir-rahim. Ibnu al-Jauzi dan Ibnu Qudamah pernah duduk di hadapan wanita ini.
+
+**Biodata.** Inilah Syuhdah al-Katibah, rahimahallah — digelar Fakhr an-Nisa', kebanggaan kaum wanita.
+
+**Anak Baghdad.** Keluarganya berasal dari Dinawar. Beliau lahir di Baghdad sekitar tahun empat ratus lapan puluh dua Hijrah. Ayahnya membawanya ke majlis-majlis hadis sejak kecil, mendengar daripada ulama besar zamannya.
+
+**Al-Katibah.** Beliau masyhur dengan tulisan khat yang indah, lalu digelar al-Katibah — sang penulis. Beliau berkahwin dengan Tsiqat ad-Daulah Ibnu al-Anbari, seorang pembesar Baghdad.
+
+**Musnidah Iraq.** Sanadnya tinggi, rantaiannya pendek. Penuntut dari seluruh negeri datang ke Baghdad. Antara muridnya: Ibnu al-Jauzi dan Ibnu Qudamah al-Maqdisi.
+
+**Ahli ibadah.** Beliau dikenali dengan agama dan ibadahnya. Kata Ibnu al-Jauzi: Aku banyak membaca hadis di hadapannya, dan beliau mempunyai tulisan yang indah.
+
+**Akhir hayat.** Beliau wafat di Baghdad pada bulan Muharram, tahun lima ratus tujuh puluh empat Hijrah, dalam usia lebih sembilan puluh tahun. Jenazahnya dihadiri lautan manusia.
+
+**Penutup.** Allah berfirman: "Nun. Demi pena dan apa yang mereka tulis." Episod seterusnya: dari Damsyik, guru wanita kepada Imam adz-Dzahabi.
+
+### Catatan data
+
+- Syuhdah binti Ahmad bin al-Faraj al-Ibari ad-Dinawari, al-Katibah, Fakhr an-Nisa'; wafat Muharram 574 H di Baghdad, usia lebih 90 tahun (adz-Dzahabi, Siyar, jil. 20; Ibnu Khallikan, Wafayat al-A'yan).
+- Mendengar daripada Thirad az-Zainabi, Abu 'Abdillah Ibnu Thalhah an-Ni'ali, Ibnu al-Bathir dan lain-lain (Siyar).
+- Muridnya termasuk Ibnu al-Jauzi dan Ibnu Qudamah al-Maqdisi (Siyar).
+- Suaminya 'Ali bin Muhammad, Tsiqat ad-Daulah Ibnu al-Anbari (Wafayat al-A'yan).
+- Petikan Ibnu al-Jauzi diringkaskan daripada al-Muntazham, jil. 18.
+- Tarikh lahir sekitar 482 H dianggarkan dari usia wafatnya.
+- Ayat al-Qalam 1.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 20; Ibnu Khallikan, Wafayat al-A'yan, jil. 2; Ibnu al-Jauzi, al-Muntazham.
+
+---
+
+## Episod 71: Zainab binti al-Kamal
+
+**Hikayat Musnidah Negeri Syam, Guru kepada adz-Dzahabi dan Ibnu Bathuthah: Zainab binti al-Kamal rahimahallah**
+
+*Musnidah negeri Syam* · Syria · 646–740 H · Musim 7
+
+**Fail:** [`ep71-zainab-binti-al-kamal.mp4`](ep71-zainab-binti-al-kamal/ep71-zainab-binti-al-kamal.mp4) · [`NASKAH.md`](ep71-zainab-binti-al-kamal/NASKAH.md) · [`cover-cerah-hd.png`](ep71-zainab-binti-al-kamal/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Zainab binti Ahmad bin 'Abdurrahim al-Maqdisiyyah |
+| Nama | Zainab binti Ahmad al-Maqdisiyyah |
+| Lahir | 646 H · Damsyik |
+| Wafat | 740 H · Damsyik |
+| Usia | 94 tahun |
+| Gelaran | Musnidah Syam |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanallahil-'azim. Guru kepada Imam adz-Dzahabi dan pengembara Ibnu Bathuthah, ialah seorang wanita.
+
+**Biodata.** Inilah Zainab binti al-Kamal, rahimahallah — musnidah negeri Syam.
+
+**Ijazah sejak bayi.** Beliau lahir di Damsyik pada tahun enam ratus empat puluh enam Hijrah, dalam keluarga Maqdisi yang terkenal dengan ilmu. Sejak bayi, bapa saudaranya memohon ijazah untuknya daripada ulama Baghdad, Mesir dan Syam.
+
+**Hidup untuk hadis.** Beliau tidak berkahwin, dan menumpukan seluruh hidupnya pada riwayat hadis. Walaupun kehilangan sebelah mata, sanadnya menjadi yang tertinggi di zamannya.
+
+**Murid-murid besar.** Imam adz-Dzahabi belajar daripadanya, begitu juga al-Birzali dan Taqiyuddin as-Subki. Pada tahun tujuh ratus dua puluh enam, pengembara dari Tanjah, Ibnu Bathuthah, singgah di Damsyik dan menerima ijazah daripadanya.
+
+**Bebanan seekor unta.** Beliau membaca Musnad, Sahih dan juzuk-juzuk hadis kepada penuntutnya. Kata Ibnu Hajar: Mereka telah membawa riwayat daripadanya seberat muatan seekor unta.
+
+**Akhir hayat.** Beliau wafat di Damsyik pada tahun tujuh ratus empat puluh Hijrah, dalam usia sembilan puluh empat tahun, dan dimakamkan di lereng Qasiyun.
+
+**Penutup.** Allah berfirman: "Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui." Episod seterusnya: dari Sokoto, puteri mujaddid yang mendidik wanita Afrika.
+
+### Catatan data
+
+- Zainab binti Ahmad bin 'Abdurrahim al-Maqdisiyyah, binti al-Kamal; lahir 646 H, wafat Jamadil Awal 740 H di Damsyik (adz-Dzahabi, Mu'jam asy-Syuyukh; Ibnu Hajar, ad-Durar al-Kaminah).
+- Ijazah diminta untuknya sejak kecil daripada ramai ulama; tidak berkahwin; kehilangan sebelah mata (ad-Durar al-Kaminah).
+- Adz-Dzahabi, al-Birzali dan as-Subki antara yang meriwayatkan daripadanya.
+- Ibnu Bathuthah menyebutnya dalam Rihlah antara guru yang memberinya ijazah di Damsyik, 726 H.
+- Ungkapan «حمل بعير» — Ibnu Hajar, ad-Durar al-Kaminah.
+- Ayat an-Nahl 43.
+
+**Rujukan:** Ibnu Hajar, ad-Durar al-Kaminah, jil. 2; adz-Dzahabi, Mu'jam asy-Syuyukh; Ibnu Bathuthah, Tuhfat an-Nuzzar (ar-Rihlah).
+
+---
+
+## Episod 72: Nana Asma'u
+
+**Hikayat Puteri Mujaddid yang Mendidik Wanita Afrika: Nana Asma'u rahimahallah**
+
+*Pendidik wanita Afrika Barat* · Nigeria · 1793–1864 · Musim 7
+
+**Fail:** [`ep72-nana-asmau.mp4`](ep72-nana-asmau/ep72-nana-asmau.mp4) · [`NASKAH.md`](ep72-nana-asmau/NASKAH.md) · [`cover-cerah-hd.png`](ep72-nana-asmau/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Nana Asma'u binti Syeikh 'Utsman bin Fodio |
+| Nama | Nana Asma'u binti 'Utsman bin Fodio |
+| Lahir | 1793 M · Degel |
+| Wafat | 1864 M · Sokoto |
+| Bahasa | Arab, Fulfulde, Hausa, Tamasheq |
+| Karya | Lebih 60 karya puisi |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbisy-rahli sadri. Seorang wanita menghantar guru-guru wanita, ke seluruh pelosok kampung.
+
+**Biodata.** Inilah Nana Asma'u, rahimahallah — penyair dan pendidik dari Sokoto.
+
+**Puteri mujaddid.** Beliau lahir di Degel pada tahun seribu tujuh ratus sembilan puluh tiga, puteri Syeikh 'Utsman bin Fodio, mujaddid Afrika Barat. Beliau menghafal Al-Qur'an, mendalami fiqh, dan menguasai empat bahasa.
+
+**Khilafah Sokoto.** Pada tahun seribu lapan ratus sembilan, kota Sokoto diasaskan. Beliau berkahwin dengan Gidado, wazir Sokoto, dan menjadi penasihat saudaranya, Sultan Muhammad Bello.
+
+**'Yan Taru.** Beliau mengasaskan jaringan guru wanita bernama 'Yan Taru. Guru-guru wanita, dipanggil jaji, dilatih di Sokoto, lalu pulang mengajar wanita di kampung-kampung — melalui syair yang mudah dihafal.
+
+**Penyair.** Beliau menulis lebih enam puluh karya: syair tauhid, sirah, fiqh dan sejarah. Rasulullah bersabda: Menuntut ilmu itu wajib ke atas setiap Muslim.
+
+**Warisan.** Beliau wafat di Sokoto pada tahun seribu lapan ratus enam puluh empat. Jaringan 'Yan Taru terus wujud hingga hari ini.
+
+**Penutup.** Allah berfirman: "Bacalah, dan Tuhanmu Yang Maha Pemurah, yang mengajar dengan pena." Episod seterusnya, finale musim ketujuh: dari Padang Panjang, Syaikhah pertama al-Azhar.
+
+### Catatan data
+
+- Nana Asma'u (1793–1864), puteri Syeikh 'Utsman bin Fodio; lahir di Degel, kembar kepada Hassan; wafat di Sokoto (Jean Boyd & Beverly Mack, The Collected Works of Nana Asma'u).
+- Menguasai bahasa Arab, Fulfulde, Hausa dan Tamasheq; lebih 60 karya yang masih ada.
+- Berkahwin dengan Gidado dan Laima, wazir kepada Sultan Muhammad Bello.
+- Jaringan 'Yan Taru dan jaji bertudung merah (malfa) — Boyd, The Caliph's Sister.
+- Sokoto diasaskan 1809.
+- Hadis «طلب العلم فريضة على كل مسلم» — HR. Ibnu Majah no. 224; dinilai sahih lighairihi oleh sebahagian ulama.
+- Ayat al-'Alaq 3–4.
+
+**Rujukan:** Jean Boyd, The Caliph's Sister: Nana Asma'u; Jean Boyd & Beverly B. Mack, The Collected Works of Nana Asma'u; Beverly Mack & Jean Boyd, One Woman's Jihad.
+
+---
+
+## Episod 73: Rahmah El Yunusiyyah
+
+**Hikayat Syaikhah Pertama al-Azhar dari Tanah Minangkabau: Rahmah El Yunusiyyah rahimahallah**
+
+*Syaikhah pertama al-Azhar* · Indonesia (Padang Panjang) · 1900–1969 · Musim 7
+
+**Fail:** [`ep73-rahmah-el-yunusiyyah.mp4`](ep73-rahmah-el-yunusiyyah/ep73-rahmah-el-yunusiyyah.mp4) · [`NASKAH.md`](ep73-rahmah-el-yunusiyyah/NASKAH.md) · [`cover-cerah-hd.png`](ep73-rahmah-el-yunusiyyah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Rahmah binti Syeikh Muhammad Yunus El Yunusiyyah |
+| Nama | Rahmah El Yunusiyyah |
+| Lahir | 1900 M · Padang Panjang |
+| Wafat | 1969 M · Padang Panjang |
+| Asas | Diniyyah Puteri, 1923 |
+| Gelaran | Syaikhah, al-Azhar 1957 |
+
+**Karya:** 
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummanfa'na bima 'allamtana. Al-Azhar belajar daripada seorang wanita dari Minangkabau.
+
+**Biodata.** Inilah Rahmah El Yunusiyyah, rahimahallah — Syaikhah pertama al-Azhar.
+
+**Anak Padang Panjang.** Beliau lahir di Padang Panjang pada tahun seribu sembilan ratus. Ayahnya, Syeikh Muhammad Yunus, seorang qadhi. Beliau belajar di sekolah Diniyyah milik abangnya, Zainuddin Labay, dan mengaji fiqh dengan Haji Rasul serta ulama Minangkabau.
+
+**Diniyyah Puteri.** Melihat kaum wanita ketinggalan dalam ilmu agama, beliau mengasaskan Madrasah Diniyyah Puteri pada satu November, seribu sembilan ratus dua puluh tiga — sekolah agama khusus wanita yang pertama di Indonesia.
+
+**Ke al-Azhar.** Gempa tahun seribu sembilan ratus dua puluh enam meruntuhkan sekolahnya, namun beliau membinanya semula. Pada tahun seribu sembilan ratus lima puluh lima, Syeikh al-Azhar menziarahi Diniyyah Puteri. Dua tahun kemudian, al-Azhar menganugerahkan beliau gelaran Syaikhah — wanita pertama yang menerimanya.
+
+**Ilham untuk al-Azhar.** Al-Azhar kemudian membuka fakulti khusus wanita, Kulliyyat al-Banat. Rasulullah bersabda: Sebaik-baik manusia ialah yang paling bermanfaat bagi manusia.
+
+**Akhir hayat.** Beliau wafat di Padang Panjang pada dua puluh enam Februari, seribu sembilan ratus enam puluh sembilan, dan dimakamkan di halaman sekolahnya. Diniyyah Puteri terus mendidik hingga hari ini.
+
+**Penutup.** Allah berfirman: "Sesiapa yang beramal soleh, lelaki atau perempuan, sedang dia beriman, Kami beri dia kehidupan yang baik." Semoga Allah merahmati mereka semua. Tamat musim ketujuh — terima kasih kerana mengikuti sepuluh mutiara ilmu. Ulama siapa untuk musim seterusnya? Komen di bawah.
+
+### Catatan data
+
+- Rahmah El Yunusiyyah, lahir 26 Oktober 1900 di Padang Panjang, wafat 26 Februari 1969; puteri Syeikh Muhammad Yunus; adik Zainuddin Labay El Yunusy, pengasas Diniyyah School (1915).
+- Belajar dengan Haji Abdul Karim Amrullah (Haji Rasul) dan ulama Minangkabau lain.
+- Madrasah Diniyyah Puteri diasaskan 1 November 1923; gempa 1926 meruntuhkan bangunannya.
+- Syeikh al-Azhar Dr. 'Abdurrahman Taj menziarahi Diniyyah Puteri pada 1955; pada 1957 al-Azhar menganugerahkan gelaran Syaikhah kepada Rahmah — wanita pertama.
+- Al-Azhar membuka Kulliyyat al-Banat (1962), disebut terilham oleh Diniyyah Puteri.
+- Hadis «خير الناس أنفعهم للناس» — HR. ath-Thabrani dalam al-Mu'jam al-Awsath; dihasankan al-Albani.
+- Ayat an-Nahl 97.
+
+**Rujukan:** Hamka, Ayahku; Aminuddin Rasyad dkk., Hajjah Rahmah El Yunusiyyah dan Zainuddin Labay El Yunusy: Dua Bersaudara Tokoh Pembaharu; arkib Perguruan Diniyyah Puteri Padang Panjang.
 
 ---
