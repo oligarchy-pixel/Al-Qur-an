@@ -59,8 +59,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
   <div class="wrap">
     <div>
       <p class="ar">ذِكْرُ اللهِ كُلَّ يَوْمٍ</p>
-      <h1>Arsip Dzikir Harian: 20 video siap unggah</h1>
-      <p>Dua puluh animasi dzikir dan amalan harian dalam dua seri, masing-masing dengan gaya visual sendiri. Format 9:16 HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan suara bacaan dan tempo hitungan yang tenang. Setiap video punya cover dan caption lengkap dengan dalil.</p>
+      <h1>Arsip Dzikir Harian: 40 video siap unggah</h1>
+      <p>Empat puluh animasi dzikir dan amalan harian dalam tiga seri, masing-masing dengan gaya visual sendiri. Format 9:16 HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan suara bacaan dan tempo hitungan yang tenang. Setiap video punya cover dan caption lengkap dengan dalil.</p>
       <div class="row">
         <button class="main" id="zipCC">Unduh semua cover + caption (ZIP)</button>
         <button id="copyAll">Salin semua caption</button>
@@ -97,13 +97,33 @@ const V = [
   {n:"17", slug:"17_doa_akhir_shalat", t:"Doa di akhir setiap shalat", ar:"اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ", c:"5 waktu shalat", s:"Jam langit minimalis lima waktu", d:"HR. Abu Dawud 1522 · Nasa'i 1303", dur:"1:01"},
   {n:"18", slug:"18_dzikir_setelah_salam", t:"Dzikir setelah salam", ar:"اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ", c:"Istighfar 3× + 1", s:"Tenun songket helai demi helai", d:"HR. Muslim 591", dur:"0:47"},
   {n:"19", slug:"19_audzu_bikalimatillah", t:"Perlindungan di waktu petang", ar:"أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ", c:"3× petang", s:"Low-poly, kubah kristal pelindung", d:"HR. Muslim 2709", dur:"0:44"},
-  {n:"20", slug:"20_radhitu_billahi_rabba", t:"Saat mendengar adzan", ar:"رَضِيتُ بِاللهِ رَبًّا وَبِمُحَمَّدٍ رَسُولًا وَبِالْإِسْلَامِ دِينًا", c:"Saat syahadat adzan", s:"Visualisasi suara melingkar, menara emas", d:"HR. Muslim 386", dur:"0:51"}
+  {n:"20", slug:"20_radhitu_billahi_rabba", t:"Saat mendengar adzan", ar:"رَضِيتُ بِاللهِ رَبًّا وَبِمُحَمَّدٍ رَسُولًا وَبِالْإِسْلَامِ دِينًا", c:"Saat syahadat adzan", s:"Visualisasi suara melingkar, menara emas", d:"HR. Muslim 386", dur:"0:51"},
+  {n:"21", slug:"21_doa_tidur_dan_bangun", t:"Doa sebelum tidur & bangun tidur", ar:"بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا", c:"Menjelang tidur · saat bangun", s:"Jendela kamar melengkung, malam berganti fajar", d:"HR. Bukhari 6312, 6324", dur:"0:52"},
+  {n:"22", slug:"22_tasbih_fatimah", t:"Tasbih Fatimah sebelum tidur", ar:"سُبْحَانَ اللهِ · الْحَمْدُ لِلَّهِ · اللهُ أَكْبَرُ", c:"33× · 33× · 34×", s:"Mozaik 100 bintang segi delapan, tiga warna", d:"HR. Bukhari 3705, Muslim 2727", dur:"2:52"},
+  {n:"23", slug:"23_doa_masuk_keluar_masjid", t:"Doa masuk & keluar masjid", ar:"اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ", c:"Saat masuk · saat keluar", s:"Pintu masjid berukir yang terbuka dalam perspektif", d:"HR. Muslim 713", dur:"0:45"},
+  {n:"24", slug:"24_allahumma_bika_ashbahna", t:"Allaahumma bika ashbahnaa", ar:"اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا", c:"Pagi · petang", s:"Roda langit matahari dan bulan, gaya flat", d:"HR. Tirmidzi 3391, Abu Dawud 5068", dur:"1:09"},
+  {n:"25", slug:"25_bismillah_sebelum_makan", t:"Bismillah sebelum makan", ar:"بِسْمِ اللهِ", c:"Sebelum makan · jika lupa", s:"Flat-lay hidangan dari atas di meja kayu", d:"Abu Dawud 3767, Tirmidzi 1858", dur:"0:42"},
+  {n:"26", slug:"26_doa_setelah_makan", t:"Doa setelah makan", ar:"الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَٰذَا وَرَزَقَنِيهِ", c:"Selesai makan", s:"Ikon garis emas: dari matahari hingga hidangan", d:"Abu Dawud 4023, Tirmidzi 3458", dur:"0:46"},
+  {n:"27", slug:"27_doa_masuk_keluar_kamar_mandi", t:"Doa masuk & keluar kamar mandi", ar:"اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ", c:"Sebelum masuk · setelah keluar", s:"Geometri minimal: perisai berubah jadi tetes air", d:"HR. Bukhari 142, Muslim 375", dur:"0:49"},
+  {n:"28", slug:"28_doa_setelah_wudhu", t:"Doa setelah wudhu", ar:"أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ", c:"Selesai wudhu", s:"Paper-cut: delapan pintu surga terbuka", d:"HR. Muslim 234", dur:"0:46"},
+  {n:"29", slug:"29_doa_naik_kendaraan", t:"Doa naik kendaraan", ar:"سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا", c:"Saat berangkat", s:"Perjalanan senja dengan parallax", d:"HR. Muslim 1342, QS Az-Zukhruf 13–14", dur:"0:50"},
+  {n:"30", slug:"30_doa_ketika_hujan", t:"Doa ketika hujan", ar:"اللَّهُمَّ صَيِّبًا نَافِعًا", c:"Saat hujan turun", s:"Hujan di kaca, bokeh, lalu pelangi", d:"HR. Bukhari 1032", dur:"0:51"},
+  {n:"31", slug:"31_doa_angin_kencang", t:"Doa ketika angin kencang", ar:"اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا", c:"Saat angin bertiup kencang", s:"Garis arus angin generatif di atas bukit pasir", d:"HR. Muslim 899", dur:"0:50"},
+  {n:"32", slug:"32_doa_ketika_marah", t:"Doa ketika marah", ar:"أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ", c:"Saat amarah memuncak", s:"Partikel api mendingin menjadi riak air", d:"HR. Bukhari 3282, Muslim 2610", dur:"0:44"},
+  {n:"33", slug:"33_doa_bersin", t:"Adab bersin", ar:"الْحَمْدُ لِلَّهِ · يَرْحَمُكَ اللهُ", c:"Saat bersin · mendengar bersin", s:"Antarmuka percakapan (chat)", d:"HR. Bukhari 6224", dur:"0:56"},
+  {n:"34", slug:"34_doa_kafaratul_majelis", t:"Doa kafaratul majelis", ar:"سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ", c:"Sebelum bubar dari majelis", s:"Papan tulis kapur: obrolan dihapus", d:"Tirmidzi 3433, Abu Dawud 4858", dur:"0:54"},
+  {n:"35", slug:"35_doa_ketika_musibah", t:"Doa ketika musibah", ar:"إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ", c:"Saat tertimpa musibah", s:"Kintsugi: mangkuk retak disambung emas", d:"HR. Muslim 918", dur:"0:50"},
+  {n:"36", slug:"36_doa_nabi_yunus", t:"Doa Nabi Yunus", ar:"لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ", c:"Saat sulit & bertobat", s:"Laut dalam, paus, dan sinar dari permukaan", d:"QS Al-Anbiya 87, Tirmidzi 3505", dur:"1:18"},
+  {n:"37", slug:"37_doa_sapu_jagat", t:"Doa sapu jagat", ar:"رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً", c:"Kapan saja", s:"Kosmik: planet dunia, cahaya akhirat, perisai", d:"HR. Bukhari 6389, Muslim 2690", dur:"0:54"},
+  {n:"38", slug:"38_doa_huda_tuqa_afaf_ghina", t:"Empat permintaan terbaik", ar:"اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَىٰ وَالتُّقَىٰ", c:"Kapan saja", s:"Papan neon: empat ikon menyala", d:"HR. Muslim 2721", dur:"0:52"},
+  {n:"39", slug:"39_doa_perlindungan_empat_perkara", t:"Berlindung dari 4 perkara", ar:"اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ", c:"Setelah tasyahud akhir", s:"Cetak biru benteng dengan empat menara", d:"HR. Muslim 588", dur:"0:59"},
+  {n:"40", slug:"40_hasbunallah_wa_nimal_wakil", t:"Hasbunallah wa ni‘mal wakil", ar:"حَسْبُنَا اللهُ وَنِعْمَ الْوَكِيلُ", c:"Saat terdesak masalah", s:"Bara api berubah menjadi kelopak bunga", d:"HR. Bukhari 4563, QS Al-Anbiya 69", dur:"1:05"}
 ];
 const caps = {};
 const $ = id => document.getElementById(id);
 const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 2600); };
 
-$("strip").innerHTML = V.slice(10, 20).map(v => `<img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" data-go="v${v.n}" loading="lazy">`).join("");
+$("strip").innerHTML = V.filter(v => ["22","28","30","31","35","36","37","38","39","40"].includes(v.n)).map(v => `<img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" data-go="v${v.n}" loading="lazy">`).join("");
 const card = v => `
 <article id="v${v.n}">
   <video src="media/${v.slug}.mp4" poster="media/${v.slug}_cover.jpg" controls preload="none" playsinline></video>
@@ -121,7 +141,7 @@ const card = v => `
     </div>
   </div>
 </article>`;
-$("grid").innerHTML = [["Seri 2 · 11–20", V.slice(10)], ["Seri 1 · 01–10", V.slice(0, 10)]].map(([h, L]) => `<h2 class="sec">${h}</h2>` + L.map(card).join("")).join("");
+$("grid").innerHTML = [["Seri 3 · 21–40", V.slice(20)], ["Seri 2 · 11–20", V.slice(10, 20)], ["Seri 1 · 01–10", V.slice(0, 10)]].map(([h, L]) => `<h2 class="sec">${h}</h2>` + L.map(card).join("")).join("");
 
 V.forEach(v => fetch(`media/${v.slug}_caption.txt`).then(r => r.text()).then(tx => { caps[v.n] = tx; $("cap" + v.n).textContent = tx; }).catch(() => { $("cap" + v.n).textContent = "Caption gagal dimuat."; }));
 
