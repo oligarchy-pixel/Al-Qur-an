@@ -1,0 +1,575 @@
+{
+ "n": 84,
+ "slug": "ep84-muadz-bin-jabal",
+ "epLabel": "MUSIM 9 · EPISOD 84",
+ "epTitle": "Episod 84",
+ "seriesSub": "Musim kesembilan · sahabat pembawa ilmu",
+ "name": {
+  "t1": "Sayyidina ",
+  "t2": "Mu'adz bin Jabal",
+  "sub": "radhiyallahu 'anhu · Paling tahu halal dan haram",
+  "medal": "معاذ",
+  "bioAr": "معاذ بن جبل الأنصاري"
+ },
+ "fullname": "Abu 'Abdirrahman Mu'adz bin Jabal al-Ansari al-Khazraji",
+ "bio": [
+  [
+   "Nama",
+   "Mu'adz bin Jabal al-Ansari"
+  ],
+  [
+   "Lahir",
+   "±18 tahun sebelum Hijrah · Yathrib"
+  ],
+  [
+   "Wafat",
+   "18 H · lembah Jordan"
+  ],
+  [
+   "Kabilah",
+   "Khazraj, Ansar"
+  ],
+  [
+   "Gelaran",
+   "Paling tahu halal dan haram"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+  "arSize": 44,
+  "latinSize": 30,
+  "latin": "Allahumma a'inni 'ala dzikrika wa syukrika wa husni 'ibadatik",
+  "q": [
+   "Doa ini diajarkan Rasulullah",
+   "kepada seorang pemuda",
+   "yang baginda cintai."
+  ],
+  "globe": [
+   40,
+   24
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "madinah": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Yathrib · Khazraj",
+   "hl": "682"
+  },
+  "yaman": {
+   "ll": [
+    44.13,
+    13.68
+   ],
+   "label": "al-Janad · Yaman",
+   "hl": "887"
+  },
+  "madinah2": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 11 H",
+   "hl": "682"
+  },
+  "syam": {
+   "ll": [
+    35.6,
+    32.35
+   ],
+   "label": "Syam · guru Al-Qur'an",
+   "hl": "400"
+  },
+  "syam2": {
+   "ll": [
+    35.6,
+    32.35
+   ],
+   "label": "Lembah Jordan · 18 H",
+   "hl": "400"
+  }
+ },
+ "cams": [
+  [
+   0,
+   40,
+   24,
+   330
+  ],
+  [
+   12.2,
+   39.7,
+   24.5,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   42.2,
+   42,
+   19.5,
+   1300
+  ],
+  [
+   43.4,
+   44.13,
+   14.13,
+   5500
+  ],
+  [
+   59,
+   44.13,
+   14.13,
+   5600
+  ],
+  [
+   59.6,
+   42,
+   19.5,
+   1300
+  ],
+  [
+   60.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   65.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   66.6,
+   37.6,
+   28.6,
+   1500
+  ],
+  [
+   67.8,
+   35.6,
+   32.8,
+   5500
+  ],
+  [
+   120,
+   35.6,
+   32.8,
+   6800
+  ]
+ ],
+ "pins": [
+  [
+   "madinah",
+   14.4,
+   42
+  ],
+  [
+   "yaman",
+   43.2,
+   59.4
+  ],
+  [
+   "madinah2",
+   60.6,
+   66.4
+  ],
+  [
+   "syam",
+   67.8,
+   94
+  ],
+  [
+   "syam2",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "madinah",
+   "to": "yaman",
+   "a": 42,
+   "b": 43.4
+  },
+  {
+   "from": "yaman",
+   "to": "madinah2",
+   "a": 59.4,
+   "b": 60.6
+  },
+  {
+   "from": "madinah2",
+   "to": "syam",
+   "a": 66.4,
+   "b": 67.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "PEMUDA YATHRIB",
+   "items": [
+    [
+     21.5,
+     "Lahir di Yathrib, daripada kabilah Khazraj"
+    ],
+    [
+     25.5,
+     "Memeluk Islam pada usia ±18 tahun"
+    ],
+    [
+     30,
+     "Hadir dalam Bai'ah 'Aqabah kedua"
+    ],
+    [
+     35,
+     "Salah seorang yang Rasulullah suruh ambil Al-Qur'an daripadanya"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "UTUSAN KE YAMAN",
+   "items": [
+    [
+     43.2,
+     "10 H: diutus ke Yaman sebagai guru dan qadhi"
+    ],
+    [
+     47,
+     "Rasulullah berjalan di sisinya ketika mengiringinya"
+    ],
+    [
+     51,
+     "\"Barangkali engkau tidak akan bertemu aku lagi.\" Mu'adz menangis"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU NEGERI SYAM",
+   "items": [
+    [
+     60.5,
+     "Pulang ke Madinah selepas Rasulullah wafat"
+    ],
+    [
+     64.8,
+     "Dihantar 'Umar mengajar Al-Qur'an di Syam"
+    ],
+    [
+     70,
+     "★ Paling mengetahui halal dan haram"
+    ],
+    [
+     76,
+     "Halaqahnya dipenuhi tabi'in negeri Syam"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DICINTAI",
+   "items": [
+    [
+     80.5,
+     "\"Wahai Mu'adz, demi Allah, aku mencintaimu.\""
+    ],
+    [
+     85,
+     "Diajar doa untuk dibaca setiap selepas solat"
+    ],
+    [
+     89.5,
+     "Pemurah hingga habis hartanya kerana memberi"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat kerana taun 'Amwas, 18 H"
+    ],
+    [
+     98.5,
+     "Usianya belum mencecah empat puluh tahun"
+    ],
+    [
+     102.5,
+     "★ Datang di hadapan para ulama pada hari kiamat"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "counter",
+   "a": 64.8,
+   "b": 69.2,
+   "label": "SAHABAT RUJUKAN AL-QUR'AN",
+   "from": 0,
+   "to": 4,
+   "unit": "orang",
+   "sub": "Ibnu Mas'ud, Salim, Mu'adz dan Ubay — HR. al-Bukhari."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SABDA RASULULLAH",
+   "ar": "وَأَعْلَمُهُمْ بِالْحَلَالِ وَالْحَرَامِ|مُعَاذُ بْنُ جَبَلٍ",
+   "tr": "\"Dan yang paling mengetahui tentang halal dan haram dalam kalangan mereka ialah Mu'adz bin Jabal.\"",
+   "src": "HR. at-Tirmidzi"
+  }
+ ],
+ "timeline": {
+  "start": 603,
+  "end": 639,
+  "unit": "M",
+  "markers": [
+   [
+    603,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    639,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   622,
+   632,
+   639
+  ],
+  "keys": [
+   [
+    0,
+    603
+   ],
+   [
+    21,
+    603
+   ],
+   [
+    30,
+    621
+   ],
+   [
+    42,
+    631
+   ],
+   [
+    60.5,
+    632
+   ],
+   [
+    67.8,
+    636
+   ],
+   [
+    94.5,
+    639
+   ],
+   [
+    120,
+    639
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para sahabat Nabi"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ",
+   "لِّيَتَفَقَّهُوا فِي الدِّينِ"
+  ],
+  "tr": [
+   "\"Mengapa tidak pergi daripada",
+   "setiap golongan beberapa orang",
+   "untuk mendalami agama?\""
+  ],
+  "trSize": 40,
+  "src": "— Surah at-Taubah, ayat 122",
+  "next": {
+   "label": "EPISOD 85",
+   "lines": [
+    "Penggembala kambing",
+    "yang menjadi",
+    "guru negeri Kufah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma a'inni 'ala dzikrika wa syukrika wa husni 'ibadatik**. / /\nDoa ini diajarkan Rasulullah ﷺ kepada seorang pemuda yang baginda cintai."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kesembilan: *Sahabat Pembawa Ilmu*. Episod lapan puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Sayyidina Mu'adz bin Jabal**, radhiyallahu 'anhu — sahabat yang paling mengetahui halal dan haram."
+  ],
+  [
+   "Pemuda Yathrib",
+   "0:21–0:42",
+   "Beliau lahir di Yathrib daripada kabilah Khazraj, memeluk Islam pada usia sekitar lapan belas tahun, dan hadir dalam Bai'ah 'Aqabah. Beliau antara empat sahabat yang Rasulullah suruh umat mengambil Al-Qur'an daripada mereka."
+  ],
+  [
+   "Utusan ke Yaman",
+   "0:42–0:56",
+   "Pada tahun sepuluh Hijrah, beliau diutus ke Yaman sebagai guru dan qadhi. Rasulullah berjalan di sisinya, lalu bersabda: *Barangkali engkau tidak akan bertemu aku lagi.* Mu'adz pun menangis."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para sahabat Nabi ﷺ."
+  ],
+  [
+   "Guru negeri Syam",
+   "1:00–1:20",
+   "Beliau pulang ke Madinah selepas Rasulullah wafat, lalu dihantar Khalifah 'Umar mengajar Al-Qur'an di Syam. Rasulullah bersabda: *Yang paling mengetahui tentang halal dan haram dalam kalangan mereka ialah Mu'adz bin Jabal.*"
+  ],
+  [
+   "Dicintai",
+   "1:20–1:34",
+   "Rasulullah pernah memegang tangannya dan bersabda: *Wahai Mu'adz, demi Allah, aku mencintaimu,* lalu mengajarnya doa untuk dibaca selepas setiap solat. Beliau juga amat pemurah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat kerana taun 'Amwas pada tahun lapan belas Hijrah, sebelum usianya mencecah empat puluh. Rasulullah mengkhabarkan, Mu'adz akan datang pada hari kiamat di hadapan para ulama."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mengapa tidak pergi daripada setiap golongan beberapa orang untuk mendalami agama?\"* / /\nEpisod seterusnya: penggembala kambing yang menjadi guru negeri Kufah."
+  ]
+ ],
+ "pron": "**Mu'adz** (Mu-'adz), **Khazraj** (Khaz-raj), **'Aqabah** ('A-qa-bah), **al-Janad** (al-Ja-nad), **'Amwas** ('Am-was).",
+ "notes": [
+  "Mu'adz bin Jabal bin 'Amr al-Ansari al-Khazraji; memeluk Islam pada usia 18 tahun dan hadir dalam Bai'ah 'Aqabah kedua serta Badar (Ibnu Sa'd, ath-Thabaqat; adz-Dzahabi, Siyar).",
+  "Hadis 'Ambillah Al-Qur'an daripada empat orang: Ibnu Mas'ud, Salim maula Abi Hudzaifah, Ubay bin Ka'b dan Mu'adz bin Jabal' — HR. al-Bukhari dan Muslim.",
+  "Diutus ke Yaman pada 10 H; hadis Rasulullah berjalan di sisinya dan sabda 'barangkali engkau tidak bertemu aku lagi' — HR. Ahmad.",
+  "Hadis 'وأعلمهم بالحلال والحرام معاذ بن جبل' — HR. at-Tirmidzi (no. 3791), dinilai sahih oleh at-Tirmidzi.",
+  "Hadis 'يا معاذ والله إني لأحبك' dan doa 'اللهم أعني على ذكرك وشكرك وحسن عبادتك' — HR. Abu Dawud dan an-Nasa'i.",
+  "Wafat dalam taun 'Amwas 18 H di lembah Jordan; usia disebut antara 33 hingga 38 tahun.",
+  "Hadis Mu'adz datang pada hari kiamat di hadapan ulama sejauh lontaran batu (رتوة) — HR. Ahmad dan lain-lain.",
+  "Ayat at-Taubah 122."
+ ],
+ "refs": "Adz-Dzahabi, *Siyar A'lam an-Nubala'*, jil. 1; Ibnu Sa'd, *ath-Thabaqat al-Kubra*; Ibnu Hajar, *al-Ishabah*.",
+ "caption": "Ucapkanlah: Allahumma a'inni 'ala dzikrika wa syukrika wa husni 'ibadatik 🤍\n\n\"Wahai Mu'adz, demi Allah, aku mencintaimu.\" Pemuda Ansar yang diutus Rasulullah ke Yaman, lalu menjadi guru negeri Syam — sahabat yang paling mengetahui halal dan haram.\n\nInilah Sayyidina Mu'adz bin Jabal radhiyallahu 'anhu — pembuka musim sahabat pembawa ilmu.\n\n\"Mengapa tidak pergi daripada setiap golongan beberapa orang untuk mendalami agama?\"\n\nMengenal Ulama Dunia · Musim 9 · Episod 84\nIkuti untuk episod seterusnya.\n\n#muadzbinjabal #sahabatnabi #ilmu #fiqh #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pemuda yang Dicintai Rasulullah dan Diutus ke Yaman: Sayyidina Mu'adz bin Jabal radhiyallahu 'anhu",
+  "kapsyen": "Ucapkanlah: Allahumma a'inni 'ala dzikrika wa syukrika wa husni 'ibadatik.\n\nSebermula seorang pemuda Ansar bernama Mu'adz bin Jabal, memeluk Islam pada usia lapan belas tahun dan hadir dalam Bai'ah 'Aqabah.\n\nSyahdan diutuslah ia oleh Rasulullah ﷺ ke negeri Yaman, dan baginda berjalan di sisinya seraya bersabda, barangkali tiada lagi engkau bertemu aku.\n\nHatta menjadilah ia guru negeri Syam, sahabat yang paling mengetahui halal dan haram, lalu wafat dalam taun 'Amwas.\n\n\"Mengapa tidak pergi daripada setiap golongan beberapa orang untuk mendalami agama?\"\n\nMengenal Ulama Dunia · Musim 9 · Episod 84\n#muadzbinjabal #hikayatulama #mengenalulama #sahabatnabi #ilmu"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 84",
+  "ar": "معاذ بن جبل",
+  "t1": "Sayyidina ",
+  "t2": "Mu'adz bin Jabal",
+  "tag": "Paling tahu halal dan haram",
+  "years": "±603 – 639 M",
+  "doa": "radhiyallahu 'anhu",
+  "cam": [
+   40,
+   23.5,
+   950
+  ],
+  "hl": [
+   "682",
+   "887",
+   "400"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Yaman": [
+    44.13,
+    13.68
+   ],
+   "Syam": [
+    35.6,
+    32.35
+   ]
+  },
+  "route": [
+   "Yaman",
+   "Madinah",
+   "Syam"
+  ],
+  "star": "Syam",
+  "off": {
+   "Madinah": [
+    16,
+    8,
+    "left"
+   ],
+   "Yaman": [
+    0,
+    30,
+    "center"
+   ],
+   "Syam": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
