@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 83. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 103. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -91,6 +91,26 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 81 | Hikayat Pengarang Seribu Bait yang Dihafal di Setiap Pondok: Imam Ibnu Malik rahimahullah |
 | 82 | Hikayat Imam Qiraat yang Ditawan ke Samarqand: Imam Ibnu al-Jazari rahimahullah |
 | 83 | Hikayat Suara Pertama yang Merakam Mushaf: Syeikh Mahmud Khalil al-Husari rahimahullah |
+| 84 | Hikayat Pemuda yang Dicintai Rasulullah dan Diutus ke Yaman: Sayyidina Mu'adz bin Jabal radhiyallahu 'anhu |
+| 85 | Hikayat Penggembala Kambing yang Menjadi Guru Negeri Kufah: Sayyidina 'Abdullah bin Mas'ud radhiyallahu 'anhu |
+| 86 | Hikayat Penulis Wahyu yang Menghimpun Mushaf: Sayyidina Zaid bin Tsabit radhiyallahu 'anhu |
+| 87 | Hikayat Pencari Kebenaran dari Negeri Parsi: Sayyidina Salman al-Farisi radhiyallahu 'anhu |
+| 88 | Hikayat Saudagar yang Menjadi Hakim al-Ummah: Sayyidina Abu ad-Darda' radhiyallahu 'anhu |
+| 89 | Hikayat Pemilik Seruling Keluarga Dawud dari Negeri Yaman: Sayyidina Abu Musa al-Asy'ari radhiyallahu 'anhu |
+| 90 | Hikayat Ahlus Suffah yang Menghafal Ribuan Hadis: Sayyidina Abu Hurairah radhiyallahu 'anhu |
+| 91 | Hikayat Sahabat yang Mengikut Jejak Rasulullah: Sayyidina 'Abdullah bin 'Umar radhiyallahu 'anhuma |
+| 92 | Hikayat Pelayan Rasulullah Sepuluh Tahun: Sayyidina Anas bin Malik radhiyallahu 'anhu |
+| 93 | Hikayat Penterjemah Al-Qur'an, Lautan Ilmu Umat: Sayyidina 'Abdullah bin 'Abbas radhiyallahu 'anhuma |
+| 94 | Hikayat Penghulu Tabi'in yang Menolak Pinangan Khalifah: Imam Sa'id bin al-Musayyib rahimahullah |
+| 95 | Hikayat Hiasan Ahli Ibadah yang Bersedekah dalam Gelap: Imam 'Ali Zainal 'Abidin rahimahullah |
+| 96 | Hikayat Bekas Hamba yang Menjadi Mufti Tanah Haram: Imam 'Atha' bin Abi Rabah rahimahullah |
+| 97 | Hikayat Imam Ahli Tafsir yang Bertanya pada Setiap Ayat: Imam Mujahid bin Jabr rahimahullah |
+| 98 | Hikayat Merak Para Qurra' yang Menolak Wang Gabenor: Imam Thawus bin Kaisan rahimahullah |
+| 99 | Hikayat Syahid Ahli Ilmu di Hadapan al-Hajjaj: Imam Sa'id bin Jubair rahimahullah |
+| 100 | Hikayat Pedagang Basrah yang Dipenjara kerana Wara': Imam Muhammad bin Sirin rahimahullah |
+| 101 | Hikayat 'Allamah Tabi'in yang Menghafal Tanpa Menulis: Imam 'Amir asy-Sya'bi rahimahullah |
+| 102 | Hikayat Pembuku Hadis yang Pertama: Imam Ibnu Syihab az-Zuhri rahimahullah |
+| 103 | Hikayat Khalifah yang Adil, Khulafa' ar-Rasyidin Kelima: 'Umar bin 'Abdul 'Aziz rahimahullah |
 
 ---
 
@@ -1845,4 +1865,424 @@ Hatta suaranya diperdengarkan di rumah dan madrasah sekalian umat, menjadi guru 
 
 Mengenal Ulama Dunia · Musim 8 · Episod 83 · Penutup musim
 #alhusari #hikayatulama #mengenalulama #murattal #quran
+```
+
+## Episod 84: Sayyidina Mu'adz bin Jabal
+
+**Judul:** Hikayat Pemuda yang Dicintai Rasulullah dan Diutus ke Yaman: Sayyidina Mu'adz bin Jabal radhiyallahu 'anhu
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma a'inni 'ala dzikrika wa syukrika wa husni 'ibadatik.
+
+Sebermula seorang pemuda Ansar bernama Mu'adz bin Jabal, memeluk Islam pada usia lapan belas tahun dan hadir dalam Bai'ah 'Aqabah.
+
+Syahdan diutuslah ia oleh Rasulullah ﷺ ke negeri Yaman, dan baginda berjalan di sisinya seraya bersabda, barangkali tiada lagi engkau bertemu aku.
+
+Hatta menjadilah ia guru negeri Syam, sahabat yang paling mengetahui halal dan haram, lalu wafat dalam taun 'Amwas.
+
+"Mengapa tidak pergi daripada setiap golongan beberapa orang untuk mendalami agama?"
+
+Mengenal Ulama Dunia · Musim 9 · Episod 84
+#muadzbinjabal #hikayatulama #mengenalulama #sahabatnabi #ilmu
+```
+
+## Episod 85: Sayyidina 'Abdullah bin Mas'ud
+
+**Judul:** Hikayat Penggembala Kambing yang Menjadi Guru Negeri Kufah: Sayyidina 'Abdullah bin Mas'ud radhiyallahu 'anhu
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula seorang penggembala kambing di Makkah bernama 'Abdullah bin Mas'ud, orang keenam yang memeluk Islam.
+
+Syahdan dibacanya Al-Qur'an dengan lantang di hadapan Quraisy, lalu dipukul mereka, namun tiada ia gentar. Diambilnya tujuh puluh surah dari lisan Rasulullah ﷺ.
+
+Hatta diutus Khalifah 'Umar ke Kufah, maka menjadilah ia guru sebuah negeri, dan ilmunya sampai kepada Imam Abu Hanifah.
+
+"Bagaimanakah apabila Kami datangkan saksi daripada setiap umat?"
+
+Mengenal Ulama Dunia · Musim 9 · Episod 85
+#ibnumasud #hikayatulama #mengenalulama #sahabatnabi #kufah
+```
+
+## Episod 86: Sayyidina Zaid bin Tsabit
+
+**Judul:** Hikayat Penulis Wahyu yang Menghimpun Mushaf: Sayyidina Zaid bin Tsabit radhiyallahu 'anhu
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbana taqabbal minna innaka antas-sami'ul-'alim.
+
+Sebermula seorang anak Yathrib bernama Zaid bin Tsabit, telah menghafal tujuh belas surah tatkala Rasulullah ﷺ tiba, lalu menjadi penulis wahyu.
+
+Syahdan setelah ramai qurra' gugur di Yamamah, diperintahlah ia menghimpun Al-Qur'an, suatu kerja yang katanya lebih berat daripada memindahkan gunung.
+
+Hatta disalin mushaf itu dan dihantar ke segala negeri, dan dibaca umat hingga hari ini.
+
+"Sesungguhnya atas tanggungan Kamilah mengumpulkannya dan membacakannya."
+
+Mengenal Ulama Dunia · Musim 9 · Episod 86
+#zaidbintsabit #hikayatulama #mengenalulama #sahabatnabi #mushaf
+```
+
+## Episod 87: Sayyidina Salman al-Farisi
+
+**Judul:** Hikayat Pencari Kebenaran dari Negeri Parsi: Sayyidina Salman al-Farisi radhiyallahu 'anhu
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma arinal-haqqa haqqan warzuqnat-tiba'ah.
+
+Sebermula seorang anak dihqan di Isfahan bernama Salman, menjaga api Majusi yang tiada boleh padam.
+
+Syahdan ditinggalkannya negerinya mencari kebenaran, berguru dari Syam hingga 'Ammuriyah, lalu ditipu dan dijual sebagai hamba hingga sampai ke Yathrib.
+
+Hatta bertemulah ia dengan Rasulullah ﷺ, dimerdekakan, dan kemudian menjadi gabenor Mada'in yang hidup daripada menganyam bakul.
+
+"Dan orang-orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami."
+
+Mengenal Ulama Dunia · Musim 9 · Episod 87
+#salmanalfarisi #hikayatulama #mengenalulama #sahabatnabi #parsi
+```
+
+## Episod 88: Sayyidina Abu ad-Darda'
+
+**Judul:** Hikayat Saudagar yang Menjadi Hakim al-Ummah: Sayyidina Abu ad-Darda' radhiyallahu 'anhu
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma inni as'aluka 'ilman nafi'a.
+
+Sebermula seorang saudagar Madinah bernama 'Uwaimir, yang digelar Abu ad-Darda', lambat memeluk Islam namun cepat mendahului dalam ibadah.
+
+Syahdan ditinggalkannya perniagaan demi ilmu, lalu diutus ke Syam mengajar Al-Qur'an, hingga muridnya lebih seribu enam ratus orang.
+
+Hatta menjadilah ia qadhi Damsyik, meriwayatkan bahawa ulama itu pewaris para nabi, dan wafat di negeri itu.
+
+"Sesungguhnya yang takut kepada Allah dalam kalangan hamba-hamba-Nya hanyalah para ulama."
+
+Mengenal Ulama Dunia · Musim 9 · Episod 88
+#abuaddarda #hikayatulama #mengenalulama #sahabatnabi #damsyik
+```
+
+## Episod 89: Sayyidina Abu Musa al-Asy'ari
+
+**Judul:** Hikayat Pemilik Seruling Keluarga Dawud dari Negeri Yaman: Sayyidina Abu Musa al-Asy'ari radhiyallahu 'anhu
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummaghfir li dzanbi wa adkhilni mudkhalan karima.
+
+Sebermula seorang anak Yaman bernama 'Abdullah bin Qais, berlayar bersama kaumnya menuju Rasulullah ﷺ, lalu kapalnya dihanyut angin ke Habsyah.
+
+Syahdan sampailah mereka di Khaibar, dan Rasulullah memuji suaranya bagai seruling keluarga Dawud.
+
+Hatta menjadilah ia gabenor Basrah dan Kufah, mengajar Al-Qur'an kepada ratusan qurra'.
+
+"Dan sesungguhnya Kami telah mudahkan Al-Qur'an untuk peringatan."
+
+Mengenal Ulama Dunia · Musim 9 · Episod 89
+#abumusaalasyari #hikayatulama #mengenalulama #sahabatnabi #basrah
+```
+
+## Episod 90: Sayyidina Abu Hurairah
+
+**Judul:** Hikayat Ahlus Suffah yang Menghafal Ribuan Hadis: Sayyidina Abu Hurairah radhiyallahu 'anhu
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma inni as'aluka 'ilman la yunsa.
+
+Sebermula seorang anak Daus bernama 'Abdurrahman, digelar Abu Hurairah kerana kucing kecil yang dibelainya.
+
+Syahdan tinggallah ia di Suffah masjid Rasulullah ﷺ, menahan lapar demi mendengar sabda baginda, hingga tiada lagi ia lupa apa yang didengarnya.
+
+Hatta diriwayatkannya ribuan hadis, dan lebih lapan ratus orang mengambil ilmu daripadanya.
+
+"Apa yang dibawa Rasul kepadamu, maka terimalah."
+
+Mengenal Ulama Dunia · Musim 9 · Episod 90
+#abuhurairah #hikayatulama #mengenalulama #sahabatnabi #hadis
+```
+
+## Episod 91: Sayyidina 'Abdullah bin 'Umar
+
+**Judul:** Hikayat Sahabat yang Mengikut Jejak Rasulullah: Sayyidina 'Abdullah bin 'Umar radhiyallahu 'anhuma
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbighfir li wa tub 'alayya innaka antat-tawwabur-rahim.
+
+Sebermula putera Amirul Mukminin 'Umar bernama 'Abdullah, memeluk Islam semasa kecil dan berhijrah ke Madinah.
+
+Syahdan dipesan Rasulullah ﷺ supaya menjadi di dunia seperti orang asing, maka diikutnya jejak baginda di setiap tempat baginda berhenti.
+
+Hatta berfatwalah ia enam puluh tahun, memerdekakan seribu hamba, dan wafat di Makkah.
+
+"Sesungguhnya pada diri Rasulullah itu terdapat teladan yang baik."
+
+Mengenal Ulama Dunia · Musim 9 · Episod 91
+#ibnuumar #hikayatulama #mengenalulama #sahabatnabi #sunnah
+```
+
+## Episod 92: Sayyidina Anas bin Malik
+
+**Judul:** Hikayat Pelayan Rasulullah Sepuluh Tahun: Sayyidina Anas bin Malik radhiyallahu 'anhu
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma barik lana fima a'thaitana.
+
+Sebermula seorang anak kecil bernama Anas diserahkan ibunya, Ummu Sulaim, untuk melayani Rasulullah ﷺ.
+
+Syahdan sepuluh tahun lamanya ia melayani baginda, dan tiada sekali pun baginda berkata 'ah' kepadanya. Didoakan baginda harta, anak dan keberkatannya.
+
+Hatta berpindahlah ia ke Basrah, mengajar hadis hingga usianya lebih seratus tahun.
+
+"Dan sesungguhnya engkau benar-benar berada di atas akhlak yang agung."
+
+Mengenal Ulama Dunia · Musim 9 · Episod 92
+#anasbinmalik #hikayatulama #mengenalulama #sahabatnabi #basrah
+```
+
+## Episod 93: Sayyidina 'Abdullah bin 'Abbas
+
+**Judul:** Hikayat Penterjemah Al-Qur'an, Lautan Ilmu Umat: Sayyidina 'Abdullah bin 'Abbas radhiyallahu 'anhuma
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din wa 'allimnat-ta'wil.
+
+Sebermula seorang kanak-kanak Bani Hasyim bernama 'Abdullah bin 'Abbas, didoakan Rasulullah ﷺ agar faham akan agama dan takwil.
+
+Syahdan setelah baginda wafat, didatanginya rumah para sahabat, berbaring di depan pintu ditiup debu, menanti gurunya keluar.
+
+Hatta digelarlah ia penterjemah Al-Qur'an, mengajar di Masjidil Haram, dan muridnya menjadi imam para tabi'in.
+
+"Adakah sama orang-orang yang mengetahui dengan orang-orang yang tidak mengetahui?"
+
+Mengenal Ulama Dunia · Musim 9 · Episod 93 · Penutup musim
+#ibnuabbas #hikayatulama #mengenalulama #sahabatnabi #tafsir
+```
+
+## Episod 94: Imam Sa'id bin al-Musayyib
+
+**Judul:** Hikayat Penghulu Tabi'in yang Menolak Pinangan Khalifah: Imam Sa'id bin al-Musayyib rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbij'alni muqimas-solati wa min dzurriyyati.
+
+Sebermula di negeri Madinah lahirlah Sa'id bin al-Musayyib pada zaman 'Umar, berguru kepada para sahabat dan menjadi menantu Abu Hurairah.
+
+Syahdan empat puluh tahun lamanya tiada ia tertinggal takbir pertama berjemaah, dan sudah berada di masjid sebelum azan.
+
+Hatta dipinang khalifah akan puterinya, ditolaknya, lalu dinikahkannya dengan seorang murid yang miskin.
+
+"Lelaki-lelaki yang tidak dilalaikan oleh perniagaan dan jual beli daripada mengingati Allah."
+
+Mengenal Ulama Dunia · Musim 10 · Episod 94
+#saidbinalmusayyib #hikayatulama #mengenalulama #tabiin #madinah
+```
+
+## Episod 95: Imam 'Ali Zainal 'Abidin
+
+**Judul:** Hikayat Hiasan Ahli Ibadah yang Bersedekah dalam Gelap: Imam 'Ali Zainal 'Abidin rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma inni as'aluka hubbaka wa hubba man yuhibbuk.
+
+Sebermula cicit Rasulullah ﷺ bernama 'Ali bin al-Husain, terselamat dari Karbala lalu dibawa sebagai tawanan ke Damsyik.
+
+Syahdan pulanglah ia ke Madinah, menekuni ilmu dan ibadah, dan setiap malam dipikulnya makanan ke rumah orang miskin tanpa diketahui sesiapa.
+
+Hatta apabila ia wafat, terlihatlah kesan pikulan di belakangnya, dan seratus rumah kehilangan pemberi mereka.
+
+"Dan mereka memberi makan yang mereka sukai kepada orang miskin, anak yatim dan orang tawanan."
+
+Mengenal Ulama Dunia · Musim 10 · Episod 95
+#zainalabidin #hikayatulama #mengenalulama #tabiin #ahlulbait
+```
+
+## Episod 96: Imam 'Atha' bin Abi Rabah
+
+**Judul:** Hikayat Bekas Hamba yang Menjadi Mufti Tanah Haram: Imam 'Atha' bin Abi Rabah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula seorang hamba berkulit hitam dari negeri Yaman bernama 'Atha', dibesarkan di Makkah lalu dimerdekakan.
+
+Syahdan dua puluh tahun lamanya Masjidil Haram menjadi rumahnya, berguru kepada Ibnu 'Abbas dan dua ratus orang sahabat.
+
+Hatta tiada yang dibenarkan berfatwa pada musim haji melainkan dia, dan khalifah pun duduk di hadapannya bertanya.
+
+"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa."
+
+Mengenal Ulama Dunia · Musim 10 · Episod 96
+#athabinabirabah #hikayatulama #mengenalulama #tabiin #makkah
+```
+
+## Episod 97: Imam Mujahid bin Jabr
+
+**Judul:** Hikayat Imam Ahli Tafsir yang Bertanya pada Setiap Ayat: Imam Mujahid bin Jabr rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummarhamni bil-Qur'an.
+
+Sebermula di negeri Makkah lahirlah Mujahid bin Jabr, lalu berguru kepada Ibnu 'Abbas sejak mudanya.
+
+Syahdan tiga kali dibentangkannya Al-Qur'an di hadapan gurunya, berhenti pada setiap ayat, bertanya untuk apa ia diturunkan.
+
+Hatta kata Sufyan ats-Tsauri: apabila datang kepadamu tafsir daripada Mujahid, cukuplah ia bagimu.
+
+"Sebuah kitab yang Kami turunkan kepadamu, penuh berkat, agar mereka merenungi ayat-ayatnya."
+
+Mengenal Ulama Dunia · Musim 10 · Episod 97
+#mujahid #hikayatulama #mengenalulama #tabiin #tafsir
+```
+
+## Episod 98: Imam Thawus bin Kaisan
+
+**Judul:** Hikayat Merak Para Qurra' yang Menolak Wang Gabenor: Imam Thawus bin Kaisan rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Hasbunallahu wa ni'mal wakil.
+
+Sebermula di negeri Yaman lahirlah Thawus bin Kaisan, berguru kepada Ibnu 'Abbas dan lima puluh orang sahabat.
+
+Syahdan dihadiahkan wang oleh gabenor, tiada disentuhnya, dan dinasihatinya khalifah tanpa gentar.
+
+Hatta wafatlah ia di Makkah sehari sebelum Tarwiyah, dan jenazahnya disolatkan oleh khalifah sendiri.
+
+"Sesiapa yang bertakwa kepada Allah, Dia jadikan baginya jalan keluar."
+
+Mengenal Ulama Dunia · Musim 10 · Episod 98
+#thawus #hikayatulama #mengenalulama #tabiin #yaman
+```
+
+## Episod 99: Imam Sa'id bin Jubair
+
+**Judul:** Hikayat Syahid Ahli Ilmu di Hadapan al-Hajjaj: Imam Sa'id bin Jubair rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma la tusallithhu 'ala ahadin ba'di.
+
+Sebermula di negeri Kufah lahirlah Sa'id bin Jubair, berguru kepada Ibnu 'Abbas, mencatat ilmunya hingga di pelana dan kasut.
+
+Syahdan bangkitlah ia menentang kezaliman al-Hajjaj, lalu bersembunyi dua belas tahun lamanya hingga ditangkap di Makkah.
+
+Hatta dibunuhlah ia di Wasith sambil membaca Al-Qur'an, dan dimakbulkan Allah doanya: al-Hajjaj tiada membunuh sesiapa lagi selepasnya.
+
+"Daripadanya Kami ciptakan kamu, kepadanya Kami kembalikan kamu."
+
+Mengenal Ulama Dunia · Musim 10 · Episod 99
+#saidbinjubair #hikayatulama #mengenalulama #tabiin #kufah
+```
+
+## Episod 100: Imam Muhammad bin Sirin
+
+**Judul:** Hikayat Pedagang Basrah yang Dipenjara kerana Wara': Imam Muhammad bin Sirin rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummakfini bihalalika 'an haramik.
+
+Sebermula di negeri Basrah lahirlah Muhammad anak Sirin, maula Anas bin Malik, lalu berguru kepada tiga puluh orang sahabat.
+
+Syahdan dibuangnya minyak yang tercemar, hingga menanggung hutang dan masuk penjara, kerana takut menjual yang haram.
+
+Hatta tiada pernah ia mengumpat sesiapa, ketawa di siang hari dan menangis di malam hari.
+
+"Janganlah sebahagian kamu mengumpat sebahagian yang lain."
+
+Mengenal Ulama Dunia · Musim 10 · Episod 100
+#ibnusirin #hikayatulama #mengenalulama #tabiin #basrah
+```
+
+## Episod 101: Imam 'Amir asy-Sya'bi
+
+**Judul:** Hikayat 'Allamah Tabi'in yang Menghafal Tanpa Menulis: Imam 'Amir asy-Sya'bi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbisyrah li sadri wa yassir li amri.
+
+Sebermula di negeri Kufah lahirlah 'Amir asy-Sya'bi, kecil tubuhnya tetapi besar ingatannya, menemui lima ratus orang sahabat.
+
+Syahdan tiada pernah ia menulis hitam di atas putih, namun tiada satu hadis pun yang dilupakannya.
+
+Hatta diutuslah ia oleh khalifah kepada raja Rom, dan kagumlah raja itu akan kepintarannya.
+
+"Bahkan ia adalah ayat-ayat yang nyata di dalam dada orang-orang yang diberi ilmu."
+
+Mengenal Ulama Dunia · Musim 10 · Episod 101
+#asysyabi #hikayatulama #mengenalulama #tabiin #kufah
+```
+
+## Episod 102: Imam Ibnu Syihab az-Zuhri
+
+**Judul:** Hikayat Pembuku Hadis yang Pertama: Imam Ibnu Syihab az-Zuhri rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma inni as'aluka 'ilman nafi'a.
+
+Sebermula di negeri Madinah lahirlah Muhammad bin Muslim az-Zuhri, menghafal Al-Qur'an dalam lapan puluh malam.
+
+Syahdan didatanginya rumah-rumah orang Ansar, ditulisnya setiap yang didengarnya, hingga tiada yang lebih alim tentang sunnah daripadanya.
+
+Hatta diperintahkan khalifah agar hadis dibukukan, maka dialah orang pertama yang melaksanakannya.
+
+"Sesungguhnya Kamilah yang menurunkan peringatan, dan Kamilah yang benar-benar memeliharanya."
+
+Mengenal Ulama Dunia · Musim 10 · Episod 102
+#azzuhri #hikayatulama #mengenalulama #tabiin #hadis
+```
+
+## Episod 103: Khalifah 'Umar bin 'Abdul 'Aziz
+
+**Judul:** Hikayat Khalifah yang Adil, Khulafa' ar-Rasyidin Kelima: 'Umar bin 'Abdul 'Aziz rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummaj'alna minal-'adilin.
+
+Sebermula cicit 'Umar al-Faruq bernama 'Umar bin 'Abdul 'Aziz, dibesarkan di Madinah dan hidup dalam kemewahan.
+
+Syahdan apabila dilantik menjadi khalifah, menangislah ia, lalu diserahkannya hartanya ke Baitulmal dan dikembalikannya harta yang dirampas kepada tuannya.
+
+Hatta dalam dua tahun setengah, tiadalah lagi orang miskin yang mahu menerima zakat.
+
+"Sesungguhnya Allah menyuruh berlaku adil dan berbuat ihsan."
+
+Mengenal Ulama Dunia · Musim 10 · Episod 103 · Penutup musim
+#umarbinabdulaziz #hikayatulama #mengenalulama #khalifah #keadilan
 ```

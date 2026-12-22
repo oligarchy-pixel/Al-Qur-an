@@ -1,6 +1,6 @@
 # Arsip Mengenal Ulama Dunia
 
-Siri video pendek (9:16) tentang 83 ulama dari 24 negara asal, dalam lapan musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
+Siri video pendek (9:16) tentang 103 ulama dari 24 negara asal, dalam sepuluh musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
 
 Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas kini, kemas kini juga arsip ini.
 
@@ -93,13 +93,33 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 | 81 | 8 | Imam Ibnu Malik | Sepanyol (Jayyan) → Syria | 600–672 H | 2:00 | Belum | [`ep81-imam-ibnu-malik`](ep81-imam-ibnu-malik/) |
 | 82 | 8 | Imam Ibnu al-Jazari | Syria (Damsyik) → Iran | 751–833 H | 2:00 | Belum | [`ep82-imam-ibnu-al-jazari`](ep82-imam-ibnu-al-jazari/) |
 | 83 | 8 | Syeikh Mahmud Khalil al-Husari | Mesir (Tanta) | 1917–1980 | 2:00 | Belum | [`ep83-syeikh-mahmud-khalil-al-husari`](ep83-syeikh-mahmud-khalil-al-husari/) |
+| 84 | 9 | Sayyidina Mu'adz bin Jabal | Arab Saudi (Madinah) → Jordan | ±603–639 M | 2:00 | Belum | [`ep84-muadz-bin-jabal`](ep84-muadz-bin-jabal/) |
+| 85 | 9 | Sayyidina 'Abdullah bin Mas'ud | Arab Saudi (Makkah) → Irak (Kufah) | w. 32 H | 2:00 | Belum | [`ep85-abdullah-bin-masud`](ep85-abdullah-bin-masud/) |
+| 86 | 9 | Sayyidina Zaid bin Tsabit | Arab Saudi (Madinah) | ±611–665 M | 2:00 | Belum | [`ep86-zaid-bin-tsabit`](ep86-zaid-bin-tsabit/) |
+| 87 | 9 | Sayyidina Salman al-Farisi | Iran (Isfahan) → Irak (Mada'in) | w. ±35 H | 2:00 | Belum | [`ep87-salman-al-farisi`](ep87-salman-al-farisi/) |
+| 88 | 9 | Sayyidina Abu ad-Darda' | Arab Saudi (Madinah) → Syria (Damsyik) | w. 32 H | 2:00 | Belum | [`ep88-abu-ad-darda`](ep88-abu-ad-darda/) |
+| 89 | 9 | Sayyidina Abu Musa al-Asy'ari | Yaman → Irak (Basrah, Kufah) | w. ±44 H | 2:00 | Belum | [`ep89-abu-musa-al-asyari`](ep89-abu-musa-al-asyari/) |
+| 90 | 9 | Sayyidina Abu Hurairah | Arab Saudi (Daus) → Madinah | w. ±57 H | 2:00 | Belum | [`ep90-abu-hurairah`](ep90-abu-hurairah/) |
+| 91 | 9 | Sayyidina 'Abdullah bin 'Umar | Arab Saudi (Makkah, Madinah) | ±613–692 M | 2:00 | Belum | [`ep91-abdullah-bin-umar`](ep91-abdullah-bin-umar/) |
+| 92 | 9 | Sayyidina Anas bin Malik | Arab Saudi (Madinah) → Irak (Basrah) | ±612–712 M | 2:00 | Belum | [`ep92-anas-bin-malik`](ep92-anas-bin-malik/) |
+| 93 | 9 | Sayyidina 'Abdullah bin 'Abbas | Arab Saudi (Makkah) → Tha'if | 619–688 M | 2:00 | Belum | [`ep93-abdullah-bin-abbas`](ep93-abdullah-bin-abbas/) |
+| 94 | 10 | Imam Sa'id bin al-Musayyib | Arab Saudi (Madinah) | 15–94 H | 2:00 | Belum | [`ep94-said-bin-al-musayyib`](ep94-said-bin-al-musayyib/) |
+| 95 | 10 | Imam 'Ali Zainal 'Abidin | Arab Saudi (Madinah) | ±38–94 H | 2:00 | Belum | [`ep95-ali-zainal-abidin`](ep95-ali-zainal-abidin/) |
+| 96 | 10 | Imam 'Atha' bin Abi Rabah | Yaman (al-Janad) → Makkah | ±27–114 H | 2:00 | Belum | [`ep96-atha-bin-abi-rabah`](ep96-atha-bin-abi-rabah/) |
+| 97 | 10 | Imam Mujahid bin Jabr | Arab Saudi (Makkah) | 21–±104 H | 2:00 | Belum | [`ep97-mujahid-bin-jabr`](ep97-mujahid-bin-jabr/) |
+| 98 | 10 | Imam Thawus bin Kaisan | Yaman → Makkah | ±33–106 H | 2:00 | Belum | [`ep98-thawus-bin-kaisan`](ep98-thawus-bin-kaisan/) |
+| 99 | 10 | Imam Sa'id bin Jubair | Irak (Kufah) → Wasith | ±46–95 H | 2:00 | Belum | [`ep99-said-bin-jubair`](ep99-said-bin-jubair/) |
+| 100 | 10 | Imam Muhammad bin Sirin | Irak (Basrah) | 33–110 H | 2:00 | Belum | [`ep100-muhammad-bin-sirin`](ep100-muhammad-bin-sirin/) |
+| 101 | 10 | Imam 'Amir asy-Sya'bi | Irak (Kufah) | ±21–104 H | 2:00 | Belum | [`ep101-amir-asy-syabi`](ep101-amir-asy-syabi/) |
+| 102 | 10 | Imam Ibnu Syihab az-Zuhri | Arab Saudi (Madinah) → Syam | ±50–124 H | 2:00 | Belum | [`ep102-ibnu-syihab-az-zuhri`](ep102-ibnu-syihab-az-zuhri/) |
+| 103 | 10 | Khalifah 'Umar bin 'Abdul 'Aziz | Arab Saudi (Madinah) → Syria | ±61–101 H | 2:00 | Belum | [`ep103-umar-bin-abdul-aziz`](ep103-umar-bin-abdul-aziz/) |
 
-**Ringkasan:** 83 ulama · 24 negara asal · rentang 614 M hingga 1998 M · jumlah ±167 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
+**Ringkasan:** 103 ulama · 24 negara asal · rentang 570 M hingga 1998 M · jumlah ±207 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
 
 ## Mengikut wilayah
 
-- **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48), Sayyidatina Aisyah (Ep 64), Ummu ad-Darda' as-Sughra (Ep 65), Sayyidah Nafisah (Ep 66), Syuhdah al-Katibah (Ep 70), Zainab binti al-Kamal (Ep 71), Imam 'Ashim al-Kufi (Ep 74), Imam Nafi' al-Madani (Ep 75), Imam al-Khalil al-Farahidi (Ep 76), Imam Ibnu Mujahid (Ep 78), Imam Ibnu al-Jazari (Ep 82), Syeikh Mahmud Khalil al-Husari (Ep 83)
-- **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37), Imam 'Abdullah bin al-Mubarak (Ep 47), Imam al-Haramain al-Juwaini (Ep 49), Imam Fakhruddin ar-Razi (Ep 50), Karimah al-Marwaziyyah (Ep 68), Fatimah as-Samarqandiyyah (Ep 69), Imam Sibawaih (Ep 77)
+- **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48), Sayyidatina Aisyah (Ep 64), Ummu ad-Darda' as-Sughra (Ep 65), Sayyidah Nafisah (Ep 66), Syuhdah al-Katibah (Ep 70), Zainab binti al-Kamal (Ep 71), Imam 'Ashim al-Kufi (Ep 74), Imam Nafi' al-Madani (Ep 75), Imam al-Khalil al-Farahidi (Ep 76), Imam Ibnu Mujahid (Ep 78), Imam Ibnu al-Jazari (Ep 82), Syeikh Mahmud Khalil al-Husari (Ep 83), Sayyidina Mu'adz bin Jabal (Ep 84), Sayyidina 'Abdullah bin Mas'ud (Ep 85), Sayyidina Zaid bin Tsabit (Ep 86), Sayyidina Abu ad-Darda' (Ep 88), Sayyidina Abu Musa al-Asy'ari (Ep 89), Sayyidina Abu Hurairah (Ep 90), Sayyidina 'Abdullah bin 'Umar (Ep 91), Sayyidina Anas bin Malik (Ep 92), Sayyidina 'Abdullah bin 'Abbas (Ep 93), Imam Sa'id bin al-Musayyib (Ep 94), Imam 'Ali Zainal 'Abidin (Ep 95), Imam 'Atha' bin Abi Rabah (Ep 96), Imam Mujahid bin Jabr (Ep 97), Imam Thawus bin Kaisan (Ep 98), Imam Sa'id bin Jubair (Ep 99), Imam Muhammad bin Sirin (Ep 100), Imam 'Amir asy-Sya'bi (Ep 101), Imam Ibnu Syihab az-Zuhri (Ep 102), Khalifah 'Umar bin 'Abdul 'Aziz (Ep 103)
+- **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37), Imam 'Abdullah bin al-Mubarak (Ep 47), Imam al-Haramain al-Juwaini (Ep 49), Imam Fakhruddin ar-Razi (Ep 50), Karimah al-Marwaziyyah (Ep 68), Fatimah as-Samarqandiyyah (Ep 69), Imam Sibawaih (Ep 77), Sayyidina Salman al-Farisi (Ep 87)
 - **Asia Selatan:** Syah Waliyullah ad-Dihlawi (Ep 10), Syeikh Zainuddin al-Malibari (Ep 54)
 - **Afrika:** Syeikh Usman dan Fodio (Ep 11), Syeikh Muhammad al-Amin asy-Syinqiti (Ep 29), Nana Asma'u (Ep 72)
 - **Andalus & Maghribi:** Imam al-Qurthubi (Ep 16), Al-Qadhi 'Iyadh (Ep 18), Ibnu Rusyd (Ep 27), Ibnu Khaldun (Ep 28), Imam Ibnu 'Abdil Barr (Ep 38), Syeikh Ahmad Zarruq (Ep 41), Imam asy-Syathibi (Ep 51), Ibnu Bathuthah (Ep 52), Amir 'Abdul Qadir al-Jazairi (Ep 57), Syeikh Umar al-Mukhtar (Ep 59), Syeikh 'Abdul Hamid bin Badis (Ep 62), Syeikh Muhammad ath-Thahir ibnu 'Asyur (Ep 63), Fatimah al-Fihriyyah (Ep 67), Imam Abu 'Amr ad-Dani (Ep 79), Imam al-Qasim asy-Syathibi (Ep 80), Imam Ibnu Malik (Ep 81)
@@ -4456,5 +4476,1016 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 - Hadis 'Khairukum man ta'allamal-Qur'an wa 'allamah' — al-Bukhari; ayat al-Hijr 9.
 
 **Rujukan:** Biografi rasmi Idha'at al-Qur'an al-Karim (Mesir); Ahkam Qira'at al-Qur'an al-Karim; sumber sejarah qurra' Mesir moden.
+
+---
+
+## Episod 84: Sayyidina Mu'adz bin Jabal
+
+**Hikayat Pemuda yang Dicintai Rasulullah dan Diutus ke Yaman: Sayyidina Mu'adz bin Jabal radhiyallahu 'anhu**
+
+*Paling tahu halal dan haram* · Arab Saudi (Madinah) → Jordan · ±603–639 M · Musim 9
+
+**Fail:** [`ep84-muadz-bin-jabal.mp4`](ep84-muadz-bin-jabal/ep84-muadz-bin-jabal.mp4) · [`NASKAH.md`](ep84-muadz-bin-jabal/NASKAH.md) · [`cover-cerah-hd.png`](ep84-muadz-bin-jabal/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Abdirrahman Mu'adz bin Jabal al-Ansari al-Khazraji |
+| Nama | Mu'adz bin Jabal al-Ansari |
+| Lahir | ±18 tahun sebelum Hijrah · Yathrib |
+| Wafat | 18 H · lembah Jordan |
+| Kabilah | Khazraj, Ansar |
+| Gelaran | Paling tahu halal dan haram |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma a'inni 'ala dzikrika wa syukrika wa husni 'ibadatik. Doa ini diajarkan Rasulullah ﷺ kepada seorang pemuda yang baginda cintai.
+
+**Biodata.** Inilah Sayyidina Mu'adz bin Jabal, radhiyallahu 'anhu — sahabat yang paling mengetahui halal dan haram.
+
+**Pemuda Yathrib.** Beliau lahir di Yathrib daripada kabilah Khazraj, memeluk Islam pada usia sekitar lapan belas tahun, dan hadir dalam Bai'ah 'Aqabah. Beliau antara empat sahabat yang Rasulullah suruh umat mengambil Al-Qur'an daripada mereka.
+
+**Utusan ke Yaman.** Pada tahun sepuluh Hijrah, beliau diutus ke Yaman sebagai guru dan qadhi. Rasulullah berjalan di sisinya, lalu bersabda: Barangkali engkau tidak akan bertemu aku lagi. Mu'adz pun menangis.
+
+**Guru negeri Syam.** Beliau pulang ke Madinah selepas Rasulullah wafat, lalu dihantar Khalifah 'Umar mengajar Al-Qur'an di Syam. Rasulullah bersabda: Yang paling mengetahui tentang halal dan haram dalam kalangan mereka ialah Mu'adz bin Jabal.
+
+**Dicintai.** Rasulullah pernah memegang tangannya dan bersabda: Wahai Mu'adz, demi Allah, aku mencintaimu, lalu mengajarnya doa untuk dibaca selepas setiap solat. Beliau juga amat pemurah.
+
+**Akhir hayat.** Beliau wafat kerana taun 'Amwas pada tahun lapan belas Hijrah, sebelum usianya mencecah empat puluh. Rasulullah mengkhabarkan, Mu'adz akan datang pada hari kiamat di hadapan para ulama.
+
+**Penutup.** Allah berfirman: "Mengapa tidak pergi daripada setiap golongan beberapa orang untuk mendalami agama?" Episod seterusnya: penggembala kambing yang menjadi guru negeri Kufah.
+
+### Catatan data
+
+- Mu'adz bin Jabal bin 'Amr al-Ansari al-Khazraji; memeluk Islam pada usia 18 tahun dan hadir dalam Bai'ah 'Aqabah kedua serta Badar (Ibnu Sa'd, ath-Thabaqat; adz-Dzahabi, Siyar).
+- Hadis 'Ambillah Al-Qur'an daripada empat orang: Ibnu Mas'ud, Salim maula Abi Hudzaifah, Ubay bin Ka'b dan Mu'adz bin Jabal' — HR. al-Bukhari dan Muslim.
+- Diutus ke Yaman pada 10 H; hadis Rasulullah berjalan di sisinya dan sabda 'barangkali engkau tidak bertemu aku lagi' — HR. Ahmad.
+- Hadis 'وأعلمهم بالحلال والحرام معاذ بن جبل' — HR. at-Tirmidzi (no. 3791), dinilai sahih oleh at-Tirmidzi.
+- Hadis 'يا معاذ والله إني لأحبك' dan doa 'اللهم أعني على ذكرك وشكرك وحسن عبادتك' — HR. Abu Dawud dan an-Nasa'i.
+- Wafat dalam taun 'Amwas 18 H di lembah Jordan; usia disebut antara 33 hingga 38 tahun.
+- Hadis Mu'adz datang pada hari kiamat di hadapan ulama sejauh lontaran batu (رتوة) — HR. Ahmad dan lain-lain.
+- Ayat at-Taubah 122.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 1; Ibnu Sa'd, ath-Thabaqat al-Kubra; Ibnu Hajar, al-Ishabah.
+
+---
+
+## Episod 85: Sayyidina 'Abdullah bin Mas'ud
+
+**Hikayat Penggembala Kambing yang Menjadi Guru Negeri Kufah: Sayyidina 'Abdullah bin Mas'ud radhiyallahu 'anhu**
+
+*Guru negeri Kufah* · Arab Saudi (Makkah) → Irak (Kufah) · w. 32 H · Musim 9
+
+**Fail:** [`ep85-abdullah-bin-masud.mp4`](ep85-abdullah-bin-masud/ep85-abdullah-bin-masud.mp4) · [`NASKAH.md`](ep85-abdullah-bin-masud/NASKAH.md) · [`cover-cerah-hd.png`](ep85-abdullah-bin-masud/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Abdirrahman 'Abdullah bin Mas'ud al-Hudzali |
+| Nama | 'Abdullah bin Mas'ud al-Hudzali |
+| Lahir | Sebelum kenabian · Makkah |
+| Wafat | 32 H · Madinah |
+| Islam | Orang keenam memeluk Islam |
+| Gelaran | Ibnu Ummi 'Abd |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Penggembala kambing yang menjadi guru sebuah negeri.
+
+**Biodata.** Inilah Sayyidina 'Abdullah bin Mas'ud, radhiyallahu 'anhu — guru negeri Kufah.
+
+**Penggembala Makkah.** Beliau seorang penggembala kambing di Makkah, dan orang keenam yang memeluk Islam. Beliau menjadi pelayan Rasulullah, membawa sandal dan siwak baginda, dan orang pertama yang membaca Al-Qur'an dengan lantang di Makkah, walaupun dipukul kerananya.
+
+**Hijrah.** Beliau berhijrah ke Habsyah, kemudian ke Madinah, dan mengambil lebih tujuh puluh surah terus dari lisan Rasulullah. Apabila beliau membaca Surah an-Nisa' di hadapan baginda, Rasulullah menangis.
+
+**Kufah.** Khalifah 'Umar mengutus beliau ke Kufah sebagai guru dan bendahari. Rasulullah pernah bersabda: Sesiapa yang suka membaca Al-Qur'an segar seperti ketika diturunkan, bacalah seperti bacaan Ibnu Ummi 'Abd. Kufah pun menjadi kota ilmu dan qiraat.
+
+**Madrasah Kufah.** Murid-muridnya, seperti 'Alqamah, al-Aswad dan Masruq, mewariskan ilmunya hingga sampai kepada Imam Abu Hanifah. Betisnya kecil, tetapi Rasulullah bersabda, pada timbangan ia lebih berat daripada Bukit Uhud.
+
+**Akhir hayat.** Beliau pulang ke Madinah dan wafat pada tahun tiga puluh dua Hijrah, dalam usia sekitar enam puluh tahun, lalu dimakamkan di al-Baqi'.
+
+**Penutup.** Allah berfirman: "Bagaimanakah apabila Kami datangkan saksi daripada setiap umat, dan Kami datangkan engkau sebagai saksi atas mereka?" Episod seterusnya: pemuda penulis wahyu yang menghimpun mushaf Al-Qur'an.
+
+### Catatan data
+
+- 'Abdullah bin Mas'ud bin Ghafil al-Hudzali; menggembala kambing 'Uqbah bin Abi Mu'ith; berkata 'aku orang keenam daripada enam' yang memeluk Islam (Ibnu Sa'd; adz-Dzahabi, Siyar).
+- Orang pertama membaca Al-Qur'an secara lantang di Makkah (Surah ar-Rahman) dan dipukul Quraisy — Ibnu Ishaq, as-Sirah.
+- Hijrah ke Habsyah dan Madinah; hadir di Badar.
+- 'Demi Allah, aku mengambil dari lisan Rasulullah tujuh puluh lebih surah' — HR. al-Bukhari (no. 5000).
+- Rasulullah meminta beliau membaca; sampai an-Nisa' 41, baginda menangis — HR. al-Bukhari dan Muslim.
+- Hadis 'من أحب أن يقرأ القرآن غضا كما أنزل فليقرأه على قراءة ابن أم عبد' — HR. Ahmad dan Ibnu Majah.
+- 'Umar mengutusnya ke Kufah sebagai guru dan pengurus Baitul Mal (sekitar 21 H).
+- Hadis betisnya lebih berat daripada Uhud di timbangan — HR. Ahmad.
+- Wafat di Madinah 32 H, dimakamkan di al-Baqi'; usia sekitar 60-an.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 1; Ibnu Sa'd, ath-Thabaqat al-Kubra, jil. 3; Ibnu Hajar, al-Ishabah.
+
+---
+
+## Episod 86: Sayyidina Zaid bin Tsabit
+
+**Hikayat Penulis Wahyu yang Menghimpun Mushaf: Sayyidina Zaid bin Tsabit radhiyallahu 'anhu**
+
+*Penghimpun mushaf Al-Qur'an* · Arab Saudi (Madinah) · ±611–665 M · Musim 9
+
+**Fail:** [`ep86-zaid-bin-tsabit.mp4`](ep86-zaid-bin-tsabit/ep86-zaid-bin-tsabit.mp4) · [`NASKAH.md`](ep86-zaid-bin-tsabit/NASKAH.md) · [`cover-cerah-hd.png`](ep86-zaid-bin-tsabit/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Sa'id Zaid bin Tsabit al-Ansari an-Najjari |
+| Nama | Zaid bin Tsabit al-Ansari |
+| Lahir | ±11 tahun sebelum Hijrah · Yathrib |
+| Wafat | 45 H · Madinah |
+| Kabilah | Bani an-Najjar, Ansar |
+| Tugas | Penulis wahyu |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbana taqabbal minna innaka antas-sami'ul-'alim. Lebih berat daripada memindahkan sebuah gunung: menghimpun Al-Qur'an.
+
+**Biodata.** Inilah Sayyidina Zaid bin Tsabit, radhiyallahu 'anhu — penghimpun mushaf Al-Qur'an.
+
+**Anak Yathrib.** Beliau lahir di Yathrib sekitar sebelas tahun sebelum Hijrah, dan telah menghafal tujuh belas surah sebelum Rasulullah tiba. Beliau ditolak ke Badar kerana masih kecil, tetapi atas perintah Rasulullah, beliau mempelajari tulisan Yahudi dalam kurang setengah bulan.
+
+**Penulis wahyu.** Beliau menjadi penulis wahyu Rasulullah. Pada tahun dua belas Hijrah, ramai qurra' gugur di Yamamah, lalu Khalifah Abu Bakar memerintah beliau menghimpun Al-Qur'an.
+
+**Menghimpun mushaf.** Beliau mengumpulkannya daripada pelepah tamar, kepingan batu dan dada para huffaz. Katanya: Demi Allah, andai mereka menyuruhku memindahkan sebuah gunung, tidaklah lebih berat bagiku daripada menghimpun Al-Qur'an. Pada zaman 'Utsman, beliau mengetuai penyalinan mushaf.
+
+**Ke segala negeri.** Salinan mushaf itu dihantar ke Makkah, Basrah, Kufah dan Syam. Ibnu 'Abbas pernah memegang tali kenderaannya sambil berkata: Begini kami diperintah memuliakan ulama kami.
+
+**Akhir hayat.** Beliau wafat di Madinah pada tahun empat puluh lima Hijrah. Kata Abu Hurairah: Hari ini telah wafat ulama umat ini. Mushaf yang dihimpunnya dibaca di seluruh dunia.
+
+**Penutup.** Allah berfirman: "Sesungguhnya atas tanggungan Kamilah mengumpulkannya dan membacakannya." Episod seterusnya: dari Parsi ke Madinah, seorang pencari kebenaran.
+
+### Catatan data
+
+- Zaid bin Tsabit bin adh-Dhahhak al-Ansari an-Najjari; berusia 11 tahun ketika Rasulullah tiba di Madinah; ditolak ke Badar kerana kecil (Ibnu Sa'd; adz-Dzahabi, Siyar).
+- Telah menghafal 17 surah ketika Rasulullah tiba — HR. Ahmad; diperintah mempelajari tulisan Yahudi dan menguasainya dalam kurang setengah bulan — HR. at-Tirmidzi dan Abu Dawud; al-Bukhari secara ta'liq.
+- Pengumpulan Al-Qur'an zaman Abu Bakar selepas Perang Yamamah (12 H) dan kata-kata 'نقل جبل' — HR. al-Bukhari (no. 4986).
+- Ketua jawatankuasa penyalinan mushaf zaman 'Utsman sekitar 25 H; salinan dihantar ke beberapa wilayah, antaranya Makkah, Basrah, Kufah dan Syam — HR. al-Bukhari (no. 4987); bilangan salinan diperselisihkan.
+- 'وأفرضهم زيد بن ثابت' — HR. at-Tirmidzi.
+- Kisah Ibnu 'Abbas memegang tali kenderaan Zaid — diriwayatkan Ibnu Sa'd dan lain-lain.
+- Tahun wafat diperselisihkan (45, 48 atau 51 H); video memakai 45 H. Kata Abu Hurairah 'mata hibrul ummah' dinukil Ibnu Sa'd.
+- Ayat al-Qiyamah 17.
+
+**Rujukan:** Al-Bukhari, Sahih, Kitab Fadha'il al-Qur'an; adz-Dzahabi, Siyar A'lam an-Nubala', jil. 2; Ibnu Sa'd, ath-Thabaqat al-Kubra.
+
+---
+
+## Episod 87: Sayyidina Salman al-Farisi
+
+**Hikayat Pencari Kebenaran dari Negeri Parsi: Sayyidina Salman al-Farisi radhiyallahu 'anhu**
+
+*Pencari kebenaran dari Parsi* · Iran (Isfahan) → Irak (Mada'in) · w. ±35 H · Musim 9
+
+**Fail:** [`ep87-salman-al-farisi.mp4`](ep87-salman-al-farisi/ep87-salman-al-farisi.mp4) · [`NASKAH.md`](ep87-salman-al-farisi/NASKAH.md) · [`cover-cerah-hd.png`](ep87-salman-al-farisi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Abdillah Salman al-Farisi |
+| Nama | Salman al-Farisi |
+| Asal | Jayy, Isfahan · Parsi |
+| Wafat | ±35 H · Mada'in |
+| Gelaran | Salman al-Khair |
+| Jawatan | Gabenor Mada'in |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma arinal-haqqa haqqan warzuqnat-tiba'ah. Dari penjaga api Majusi, ia mengembara mencari kebenaran hingga bertemu Rasulullah.
+
+**Biodata.** Inilah Sayyidina Salman al-Farisi, radhiyallahu 'anhu — pencari kebenaran dari Parsi.
+
+**Anak Isfahan.** Beliau anak seorang dihqan Majusi di Jayy, Isfahan, dan ditugaskan menjaga api yang tidak boleh padam. Apabila tertarik dengan ibadah orang Nasrani, beliau lari ke Syam mencari kebenaran.
+
+**Pengembaraan.** Beliau berguru di Syam, Mosul, Nusaybin hingga 'Ammuriyah. Guru terakhirnya berpesan: akan muncul seorang nabi di negeri bertamar. Dalam perjalanan, beliau ditipu dan dijual sebagai hamba, hingga sampai ke Yathrib.
+
+**Madinah.** Di Madinah beliau bertemu Rasulullah dan mengenali tanda-tanda kenabian. Untuk memerdekakannya, Rasulullah sendiri menanam pohon tamar. Baginda meletakkan tangan pada Salman dan bersabda: Andai iman berada di bintang Thurayya, nescaya ia akan dicapai oleh lelaki-lelaki daripada mereka ini. Dalam Perang Khandaq, beliaulah yang mencadangkan parit.
+
+**Gabenor Mada'in.** Pada zaman 'Umar, beliau menjadi gabenor Mada'in, namun hidup daripada menganyam bakul dan menyedekahkan gajinya. Apabila beliau menasihati Abu ad-Darda', Rasulullah bersabda: Salman benar.
+
+**Akhir hayat.** Beliau wafat di Mada'in sekitar tahun tiga puluh lima Hijrah, dengan harta yang sangat sedikit — penghujung perjalanan panjang seorang pencari kebenaran.
+
+**Penutup.** Allah berfirman: "Dan orang-orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan kepada mereka jalan-jalan Kami." Episod seterusnya: ahli ibadah Madinah yang menjadi qadhi Damsyik.
+
+### Catatan data
+
+- Kisah Salman dari Jayy (Isfahan), anak dihqan Majusi, penjaga api, ke Syam, Mosul, Nusaybin dan 'Ammuriyah, lalu dijual sebagai hamba hingga ke Yathrib — HR. Ahmad (hadis panjang daripada Ibnu 'Abbas, daripada Salman).
+- Pembebasan melalui mukatabah: 300 pohon tamar yang ditanam Rasulullah dan 40 uqiyah — HR. Ahmad.
+- Hadis 'لو كان الإيمان عند الثريا لناله رجال من هؤلاء' — HR. al-Bukhari (no. 4897) dan Muslim.
+- Cadangan parit dalam Perang Khandaq (5 H) — Ibnu Sa'd dan ahli sirah.
+- Kisah Salman menasihati Abu ad-Darda' dan sabda 'صدق سلمان' — HR. al-Bukhari (no. 1968).
+- Gabenor Mada'in; hidup daripada menganyam daun tamar — Ibnu Sa'd, adz-Dzahabi.
+- Wafat di Mada'in sekitar 33–36 H; dakwaan umur yang sangat panjang tidak disahkan oleh para muhaqqiq.
+
+**Rujukan:** Musnad Ahmad, hadis Salman; adz-Dzahabi, Siyar A'lam an-Nubala', jil. 1; Ibnu Hajar, al-Ishabah.
+
+---
+
+## Episod 88: Sayyidina Abu ad-Darda'
+
+**Hikayat Saudagar yang Menjadi Hakim al-Ummah: Sayyidina Abu ad-Darda' radhiyallahu 'anhu**
+
+*Hakim al-Ummah* · Arab Saudi (Madinah) → Syria (Damsyik) · w. 32 H · Musim 9
+
+**Fail:** [`ep88-abu-ad-darda.mp4`](ep88-abu-ad-darda/ep88-abu-ad-darda.mp4) · [`NASKAH.md`](ep88-abu-ad-darda/NASKAH.md) · [`cover-cerah-hd.png`](ep88-abu-ad-darda/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu ad-Darda' 'Uwaimir bin Zaid al-Ansari al-Khazraji |
+| Nama | 'Uwaimir bin Zaid al-Ansari |
+| Asal | Khazraj · Madinah |
+| Wafat | 32 H · Damsyik |
+| Jawatan | Qadhi Damsyik |
+| Gelaran | Hakim al-Ummah |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma inni as'aluka 'ilman nafi'a. Saudagar yang meninggalkan perniagaannya demi ilmu dan ibadah.
+
+**Biodata.** Inilah Sayyidina Abu ad-Darda', radhiyallahu 'anhu — Hakim al-Ummah, orang bijak umat ini.
+
+**Saudagar Madinah.** Beliau seorang saudagar Khazraj di Madinah, dan orang terakhir di rumahnya yang memeluk Islam. Berhalanya dipecahkan oleh sahabatnya, 'Abdullah bin Rawahah, lalu beliau memeluk Islam selepas Perang Badar.
+
+**Ahli ibadah.** Beliau cuba menghimpunkan perniagaan dan ibadah, lalu memilih ibadah dan ilmu. Rasulullah mempersaudarakan beliau dengan Salman al-Farisi.
+
+**Damsyik.** Khalifah 'Umar mengutus beliau mengajar Al-Qur'an di Syam. Halaqahnya di Masjid Damsyik dihitung lebih seribu enam ratus orang. Beliau meriwayatkan sabda Rasulullah: Sesungguhnya ulama itu pewaris para nabi, dan para nabi tidak mewariskan dinar mahupun dirham; mereka mewariskan ilmu.
+
+**Qadhi Damsyik.** Pada zaman 'Utsman, beliau menjadi qadhi Damsyik. Antara kata hikmahnya: Berfikir sesaat lebih baik daripada solat semalam. Isterinya, Ummu ad-Darda', juga seorang faqihah.
+
+**Akhir hayat.** Beliau wafat di Damsyik pada tahun tiga puluh dua Hijrah dan dimakamkan di Bab ash-Shaghir — pewaris ilmu, bukan pewaris harta.
+
+**Penutup.** Allah berfirman: "Sesungguhnya yang takut kepada Allah dalam kalangan hamba-hamba-Nya hanyalah para ulama." Episod seterusnya: dari Yaman, pemilik suara seindah keluarga Dawud.
+
+### Catatan data
+
+- 'Uwaimir bin Zaid (ada yang menyebut bin 'Amir) al-Ansari al-Khazraji; orang terakhir di rumahnya memeluk Islam; berhalanya dipecahkan oleh 'Abdullah bin Rawahah (Ibnu Sa'd; adz-Dzahabi, Siyar).
+- Kata-katanya: cuba menghimpun perniagaan dan ibadah lalu memilih ibadah — adz-Dzahabi, Siyar.
+- Dipersaudarakan dengan Salman al-Farisi — HR. al-Bukhari (no. 1968).
+- Diutus 'Umar ke Syam untuk mengajar Al-Qur'an; Muslim bin Misykam menghitung murid halaqahnya lebih 1,600 orang — adz-Dzahabi, Siyar.
+- Hadis 'إن العلماء ورثة الأنبياء...' — HR. Abu Dawud (no. 3641) dan at-Tirmidzi (no. 2682) daripada Abu ad-Darda'.
+- Qadhi Damsyik pada zaman 'Utsman. Kata 'تفكر ساعة خير من قيام ليلة' dinisbahkan kepada Abu ad-Darda' — Ibnu al-Mubarak, az-Zuhd.
+- Wafat 32 H di Damsyik; dimakamkan di Bab ash-Shaghir.
+- Ayat Fathir 28.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 2; Ibnu 'Asakir, Tarikh Dimasyq; Ibnu Sa'd, ath-Thabaqat al-Kubra.
+
+---
+
+## Episod 89: Sayyidina Abu Musa al-Asy'ari
+
+**Hikayat Pemilik Seruling Keluarga Dawud dari Negeri Yaman: Sayyidina Abu Musa al-Asy'ari radhiyallahu 'anhu**
+
+*Seruling keluarga Dawud* · Yaman → Irak (Basrah, Kufah) · w. ±44 H · Musim 9
+
+**Fail:** [`ep89-abu-musa-al-asyari.mp4`](ep89-abu-musa-al-asyari/ep89-abu-musa-al-asyari.mp4) · [`NASKAH.md`](ep89-abu-musa-al-asyari/NASKAH.md) · [`cover-cerah-hd.png`](ep89-abu-musa-al-asyari/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Musa 'Abdullah bin Qais al-Asy'ari |
+| Nama | 'Abdullah bin Qais al-Asy'ari |
+| Asal | Kabilah al-Asy'ari · Yaman |
+| Wafat | ±44 H |
+| Jawatan | Gabenor Basrah dan Kufah |
+| Istimewa | Suara bacaan merdu |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummaghfir li dzanbi wa adkhilni mudkhalan karima. Rasulullah berhenti di luar rumahnya untuk mendengar bacaannya.
+
+**Biodata.** Inilah Sayyidina Abu Musa al-Asy'ari, radhiyallahu 'anhu — pemilik suara bacaan yang paling merdu.
+
+**Anak Yaman.** Beliau daripada kabilah al-Asy'ari di Yaman. Beliau datang ke Makkah, memeluk Islam, lalu pulang berdakwah kepada kaumnya, kemudian berlayar bersama mereka menuju Rasulullah.
+
+**Kapal ke Habsyah.** Kapal mereka dihanyut angin ke Habsyah, hingga mereka tiba di Khaibar bersama Ja'far bin Abi Thalib pada tahun tujuh Hijrah. Kemudian Rasulullah mengutus beliau ke Yaman dengan pesan: Permudahkan, jangan menyukarkan.
+
+**Basrah.** Pada zaman 'Umar, beliau menjadi gabenor Basrah dan mengajar Al-Qur'an di masjidnya; tiga ratus qurra' pernah dihimpunnya. Rasulullah bersabda kepadanya: Wahai Abu Musa, sesungguhnya engkau telah dikurniakan seruling daripada seruling-seruling keluarga Dawud.
+
+**Kufah.** Pada zaman 'Utsman, beliau menjadi gabenor Kufah, dan fiqhnya diwarisi ahli Basrah dan Kufah. Rasulullah pernah mendoakan agar beliau dimasukkan ke tempat yang mulia pada hari kiamat.
+
+**Akhir hayat.** Beliau wafat sekitar tahun empat puluh empat Hijrah; para ulama berselisih sama ada di Kufah atau di Makkah. Bacaannya menjadi teladan para qari sepanjang zaman.
+
+**Penutup.** Allah berfirman: "Dan sesungguhnya Kami telah mudahkan Al-Qur'an untuk peringatan, maka adakah orang yang mahu mengambil pelajaran?" Episod seterusnya: sahabat yang paling banyak meriwayatkan hadis Nabi.
+
+### Catatan data
+
+- 'Abdullah bin Qais bin Sulaim al-Asy'ari; kabilah al-Asy'ari dari Yaman (adz-Dzahabi, Siyar).
+- Kisah kapal al-Asy'ariyyin yang dihanyut ke Habsyah dan tiba bersama Ja'far ketika pembukaan Khaibar (7 H) — HR. al-Bukhari (no. 4230) dan Muslim.
+- Diutus ke Yaman bersama Mu'adz dengan pesan 'يسرا ولا تعسرا' — HR. al-Bukhari dan Muslim.
+- Hadis 'لقد أوتيت مزمارا من مزامير آل داود' dan Rasulullah mendengar bacaannya pada waktu malam — HR. al-Bukhari (no. 5048) dan Muslim (no. 793).
+- Gabenor Basrah zaman 'Umar (±17 H); menghimpun sekitar 300 qurra' Basrah — HR. Muslim (no. 1050).
+- Surat 'Umar tentang adab kehakiman ditujukan kepada Abu Musa — ad-Daraquthni, al-Baihaqi.
+- Doa 'اللهم اغفر لعبد الله بن قيس ذنبه وأدخله يوم القيامة مدخلا كريما' — HR. al-Bukhari dan Muslim.
+- Tahun dan tempat wafat diperselisihkan (42–53 H; Kufah atau Makkah).
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 2; Ibnu Sa'd, ath-Thabaqat al-Kubra; Ibnu Hajar, al-Ishabah.
+
+---
+
+## Episod 90: Sayyidina Abu Hurairah
+
+**Hikayat Ahlus Suffah yang Menghafal Ribuan Hadis: Sayyidina Abu Hurairah radhiyallahu 'anhu**
+
+*Penghafal hadis Rasulullah* · Arab Saudi (Daus) → Madinah · w. ±57 H · Musim 9
+
+**Fail:** [`ep90-abu-hurairah.mp4`](ep90-abu-hurairah/ep90-abu-hurairah.mp4) · [`NASKAH.md`](ep90-abu-hurairah/NASKAH.md) · [`cover-cerah-hd.png`](ep90-abu-hurairah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Hurairah 'Abdurrahman bin Shakhr ad-Dausi |
+| Nama | 'Abdurrahman bin Shakhr ad-Dausi |
+| Asal | Kabilah Daus · selatan Hijaz |
+| Wafat | 57 H · Madinah |
+| Hadis | 5,374 riwayat |
+| Jawatan | Gabenor Bahrain |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma inni as'aluka 'ilman la yunsa. Ilmu yang tidak dilupakan: doa seorang sahabat yang diaminkan Rasulullah.
+
+**Biodata.** Inilah Sayyidina Abu Hurairah, radhiyallahu 'anhu — penghafal hadis Rasulullah.
+
+**Anak Daus.** Beliau daripada kabilah Daus di selatan Hijaz, dan memeluk Islam melalui dakwah ath-Thufail bin 'Amr. Namanya 'Abdurrahman, dan beliau digelar Abu Hurairah kerana seekor kucing kecil yang selalu dibelainya.
+
+**Ahlus Suffah.** Beliau tiba di Madinah ketika Khaibar dibuka, lalu tinggal di Suffah masjid dan sering menahan lapar. Rasulullah mendoakan ibunya, lalu ibunya memeluk Islam.
+
+**Penghafal hadis.** Rasulullah menyuruhnya membentang selendang, dan selepas itu beliau tidak lupa lagi apa yang didengarnya. Lebih lapan ratus perawi mengambil hadis daripadanya. Rasulullah bersabda: Aku menyangka tiada siapa akan bertanya kepadaku tentang hal ini lebih dahulu daripadamu, kerana aku melihat kesungguhanmu terhadap hadis.
+
+**Bahrain.** Pada zaman 'Umar, beliau menjadi gabenor Bahrain. Ingatannya pernah diuji; setahun kemudian, hadis yang dibacanya tetap sama. Malamnya dibahagi tiga: tidur, solat dan mengulang hadis.
+
+**Akhir hayat.** Beliau wafat di Madinah sekitar tahun lima puluh tujuh Hijrah dan dimakamkan di al-Baqi' — sahabat yang paling banyak meriwayatkan hadis.
+
+**Penutup.** Allah berfirman: "Apa yang dibawa Rasul kepadamu, maka terimalah; dan apa yang dilarangnya, maka tinggalkanlah." Episod seterusnya: sahabat yang paling kuat mengikut jejak Nabi.
+
+### Catatan data
+
+- Nama yang paling masyhur: 'Abdurrahman bin Shakhr ad-Dausi; namanya diperselisihkan (adz-Dzahabi, Siyar).
+- Memeluk Islam melalui ath-Thufail bin 'Amr ad-Dausi; berhijrah ke Madinah ketika Khaibar (7 H).
+- Gelaran kerana kucing kecil — HR. at-Tirmidzi dan disebut Ibnu Sa'd.
+- Kisah Ahlus Suffah dan kelaparannya — HR. al-Bukhari. Doa untuk ibunya — HR. Muslim (no. 2491).
+- Kisah selendang dan tidak lupa — HR. al-Bukhari (no. 119) dan Muslim.
+- Hadis 'لقد ظننت يا أبا هريرة أن لا يسألني عن هذا الحديث أحد أول منك لما رأيت من حرصك على الحديث' — HR. al-Bukhari (no. 99).
+- Al-Bukhari: lebih 800 ahli ilmu meriwayatkan daripadanya (dinukil adz-Dzahabi). Jumlah 5,374 hadis menurut Musnad Baqi bin Makhlad.
+- Doa 'ilman la yunsa' diaminkan Rasulullah — HR. an-Nasa'i dalam al-Kubra dan al-Hakim.
+- Ujian hafalan oleh Marwan bin al-Hakam — al-Hakim, al-Mustadrak.
+- Gabenor Bahrain zaman 'Umar; wafat 57–59 H di al-'Aqiq, dimakamkan di al-Baqi'.
+- Ayat al-Hasyr 7.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 2; Ibnu Hajar, al-Ishabah; Ibnu Sa'd, ath-Thabaqat al-Kubra.
+
+---
+
+## Episod 91: Sayyidina 'Abdullah bin 'Umar
+
+**Hikayat Sahabat yang Mengikut Jejak Rasulullah: Sayyidina 'Abdullah bin 'Umar radhiyallahu 'anhuma**
+
+*Pengikut jejak Rasulullah* · Arab Saudi (Makkah, Madinah) · ±613–692 M · Musim 9
+
+**Fail:** [`ep91-abdullah-bin-umar.mp4`](ep91-abdullah-bin-umar/ep91-abdullah-bin-umar.mp4) · [`NASKAH.md`](ep91-abdullah-bin-umar/NASKAH.md) · [`cover-cerah-hd.png`](ep91-abdullah-bin-umar/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Abdirrahman 'Abdullah bin 'Umar bin al-Khattab |
+| Nama | 'Abdullah bin 'Umar al-Khattab |
+| Lahir | ±3 tahun selepas kenabian · Makkah |
+| Wafat | 73 H · Makkah |
+| Hadis | 2,630 riwayat |
+| Murid | Nafi', Salim, dan ramai lagi |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbighfir li wa tub 'alayya innaka antat-tawwabur-rahim. Ibnu 'Umar menghitung, Rasulullah membacanya seratus kali dalam satu majlis.
+
+**Biodata.** Inilah Sayyidina 'Abdullah bin 'Umar, radhiyallahu 'anhuma — sahabat yang paling kuat mengikut jejak Nabi.
+
+**Putera 'Umar.** Beliau lahir di Makkah, putera 'Umar bin al-Khattab, dan memeluk Islam ketika kecil. Beliau berhijrah ke Madinah lebih dahulu daripada ayahnya, dan ditolak ke Perang Uhud kerana baru berusia empat belas tahun.
+
+**Sahabat muda.** Pada usia lima belas tahun, beliau diterima dalam Perang Khandaq. Rasulullah bersabda: Sebaik-baik lelaki 'Abdullah, sekiranya dia solat malam. Sejak itu, sedikit sekali beliau tidur malam.
+
+**Mengikut jejak.** Beliau berhenti di tempat Rasulullah pernah berhenti, dan meriwayatkan dua ribu enam ratus tiga puluh hadis. Rasulullah memegang bahunya dan berpesan: Jadilah engkau di dunia seakan-akan orang asing, atau seorang pengembara. Beliau berfatwa kepada umat selama enam puluh tahun.
+
+**Zuhud.** Beliau menjauhi fitnah dan perebutan kuasa, dan memerdekakan lebih seribu hamba. Daripada muridnya Nafi', lahirlah sanad emas: Malik, daripada Nafi', daripada Ibnu 'Umar.
+
+**Akhir hayat.** Beliau wafat di Makkah pada tahun tujuh puluh tiga Hijrah, dalam usia sekitar lapan puluh enam tahun — sahabat yang paling kuat mengikut sunnah.
+
+**Penutup.** Allah berfirman: "Sesungguhnya pada diri Rasulullah itu terdapat teladan yang baik bagi kamu." Episod seterusnya: pelayan Rasulullah selama sepuluh tahun.
+
+### Catatan data
+
+- 'Abdullah bin 'Umar bin al-Khattab; lahir di Makkah sekitar tahun ketiga kenabian; berhijrah sebelum ayahnya (adz-Dzahabi, Siyar).
+- Ditolak ke Uhud pada usia 14 dan diterima ke Khandaq pada usia 15 — HR. al-Bukhari (no. 2664) dan Muslim.
+- Hadis 'نعم الرجل عبد الله لو كان يصلي من الليل' — HR. al-Bukhari (no. 1121) dan Muslim.
+- Hadis 'كن في الدنيا كأنك غريب أو عابر سبيل' — HR. al-Bukhari (no. 6416).
+- Jumlah 2,630 hadis menurut Musnad Baqi bin Makhlad (dinukil adz-Dzahabi).
+- Ibnu 'Umar menghitung istighfar 'رب اغفر لي وتب علي إنك أنت التواب الرحيم' seratus kali dalam satu majlis — HR. Abu Dawud dan at-Tirmidzi.
+- Memerdekakan lebih seribu hamba — kata Nafi' (adz-Dzahabi, Siyar). Sanad Malik-Nafi'-Ibnu 'Umar digelar silsilah adz-dzahab oleh al-Bukhari.
+- Berfatwa selama 60 tahun — adz-Dzahabi. Wafat di Makkah 73 H, usia 84–87 tahun.
+- Ayat al-Ahzab 21.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 3; Ibnu Sa'd, ath-Thabaqat al-Kubra, jil. 4; Ibnu Hajar, al-Ishabah.
+
+---
+
+## Episod 92: Sayyidina Anas bin Malik
+
+**Hikayat Pelayan Rasulullah Sepuluh Tahun: Sayyidina Anas bin Malik radhiyallahu 'anhu**
+
+*Pelayan Rasulullah* · Arab Saudi (Madinah) → Irak (Basrah) · ±612–712 M · Musim 9
+
+**Fail:** [`ep92-anas-bin-malik.mp4`](ep92-anas-bin-malik/ep92-anas-bin-malik.mp4) · [`NASKAH.md`](ep92-anas-bin-malik/NASKAH.md) · [`cover-cerah-hd.png`](ep92-anas-bin-malik/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Hamzah Anas bin Malik al-Ansari an-Najjari |
+| Nama | Anas bin Malik al-Ansari |
+| Lahir | ±10 tahun sebelum Hijrah · Yathrib |
+| Wafat | 93 H · Basrah |
+| Ibu | Ummu Sulaim |
+| Hadis | 2,286 riwayat |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma barik lana fima a'thaitana. Sepuluh tahun melayani Rasulullah, tidak sekali pun baginda memarahinya.
+
+**Biodata.** Inilah Sayyidina Anas bin Malik, radhiyallahu 'anhu — pelayan Rasulullah.
+
+**Anak Ummu Sulaim.** Beliau lahir di Yathrib sekitar sepuluh tahun sebelum Hijrah. Ibunya, Ummu Sulaim, menyerahkannya kepada Rasulullah, lalu beliau melayani baginda selama sepuluh tahun.
+
+**Pelayan Rasulullah.** Katanya: Tidak pernah baginda berkata 'ah' kepadaku. Rasulullah mendoakan harta, anak dan keberkatannya, hingga kebunnya berbuah dua kali setahun.
+
+**Basrah.** Beliau berpindah ke Basrah dan mengajar hadis, meriwayatkan dua ribu dua ratus lapan puluh enam hadis. Doa Rasulullah untuknya dikabulkan: Ya Allah, banyakkanlah harta dan anaknya, dan berkatilah apa yang Engkau kurniakan kepadanya. Anak cucunya lebih seratus orang.
+
+**Guru Basrah.** Murid-muridnya termasuk al-Hasan al-Basri, Qatadah dan Tsabit al-Bunani. Kata Abu Hurairah, solatnya paling menyerupai solat Rasulullah. Beliau pernah dihina oleh al-Hajjaj, namun tetap bersabar.
+
+**Akhir hayat.** Beliau wafat di Basrah pada tahun sembilan puluh tiga Hijrah, dalam usia melebihi seratus tahun — sahabat terakhir yang wafat di Basrah.
+
+**Penutup.** Allah berfirman: "Dan sesungguhnya engkau benar-benar berada di atas akhlak yang agung." Episod seterusnya, penutup musim: penterjemah Al-Qur'an, sepupu Rasulullah.
+
+### Catatan data
+
+- Anas bin Malik bin an-Nadhr al-Ansari an-Najjari; diserahkan ibunya Ummu Sulaim untuk melayani Rasulullah pada usia 10 tahun (adz-Dzahabi, Siyar).
+- 'Aku melayani Rasulullah sepuluh tahun; tidak pernah baginda berkata ah kepadaku' — HR. al-Bukhari (no. 6038) dan Muslim.
+- Doa 'اللهم أكثر ماله وولده وبارك له فيما أعطيته' — HR. al-Bukhari (no. 6344) dan Muslim; kebunnya berbuah dua kali setahun — HR. at-Tirmidzi.
+- Jumlah 2,286 hadis menurut Musnad Baqi bin Makhlad.
+- Kata Abu Hurairah: tidak pernah aku melihat solat yang lebih menyerupai solat Rasulullah daripada solat pemuda ini (Anas) — HR. an-Nasa'i.
+- Dihina al-Hajjaj lalu mengadu kepada 'Abdul Malik bin Marwan — adz-Dzahabi, Siyar.
+- Wafat di Basrah 93 H (ada yang menyebut 91 atau 92 H); usia sekitar 103 tahun; sahabat terakhir yang wafat di Basrah.
+- Ayat al-Qalam 4.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 3; Ibnu Sa'd, ath-Thabaqat al-Kubra, jil. 7; Ibnu Hajar, al-Ishabah.
+
+---
+
+## Episod 93: Sayyidina 'Abdullah bin 'Abbas
+
+**Hikayat Penterjemah Al-Qur'an, Lautan Ilmu Umat: Sayyidina 'Abdullah bin 'Abbas radhiyallahu 'anhuma**
+
+*Penterjemah Al-Qur'an* · Arab Saudi (Makkah) → Tha'if · 619–688 M · Musim 9
+
+**Fail:** [`ep93-abdullah-bin-abbas.mp4`](ep93-abdullah-bin-abbas/ep93-abdullah-bin-abbas.mp4) · [`NASKAH.md`](ep93-abdullah-bin-abbas/NASKAH.md) · [`cover-cerah-hd.png`](ep93-abdullah-bin-abbas/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu al-'Abbas 'Abdullah bin 'Abbas bin 'Abdil Muththalib al-Hasyimi |
+| Nama | 'Abdullah bin 'Abbas al-Hasyimi |
+| Lahir | 3 tahun sebelum Hijrah · Makkah |
+| Wafat | 68 H · Tha'if |
+| Nasab | Sepupu Rasulullah |
+| Gelaran | Hibr al-Ummah |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma faqqihna fid-din wa 'allimnat-ta'wil. Didoakan Rasulullah ketika masih kanak-kanak, lalu menjadi lautan ilmu.
+
+**Biodata.** Inilah Sayyidina 'Abdullah bin 'Abbas, radhiyallahu 'anhuma — penterjemah Al-Qur'an.
+
+**Anak Bani Hasyim.** Beliau lahir di Syi'b Abi Thalib, tiga tahun sebelum Hijrah — sepupu Rasulullah, putera al-'Abbas. Rasulullah mendoakannya: Ya Allah, fahamkanlah dia dalam agama dan ajarkanlah dia takwil. Ketika Rasulullah wafat, usianya baru sekitar tiga belas tahun.
+
+**Menuntut ilmu.** Beliau mendatangi rumah para sahabat untuk bertanya hadis, berbaring di depan pintu ditiup debu sambil menunggu gurunya keluar. Khalifah 'Umar pula mendudukkannya bersama tokoh-tokoh Badar.
+
+**Basrah.** Pada zaman 'Ali, beliau menjadi gabenor Basrah. Beliau meriwayatkan seribu enam ratus enam puluh hadis. Kata Ibnu Mas'ud: Sebaik-baik penterjemah Al-Qur'an ialah Ibnu 'Abbas. Beliau berhujah dengan Khawarij hingga ramai yang kembali.
+
+**Halaqah Makkah.** Di Masjidil Haram, beliau mengajar tafsir, fiqh dan syair. Murid-muridnya ialah Mujahid, 'Ikrimah, Sa'id bin Jubair, 'Atha' dan Thawus. Beliau digelar Hibr al-Ummah, lautan ilmu umat ini.
+
+**Akhir hayat.** Beliau wafat di Tha'if pada tahun enam puluh lapan Hijrah, dalam usia sekitar tujuh puluh satu tahun. Ilmunya diwarisi para tabi'in.
+
+**Penutup.** Allah berfirman: "Katakanlah: Adakah sama orang-orang yang mengetahui dengan orang-orang yang tidak mengetahui?" Semoga Allah meredhai mereka semua. Tamat musim kesembilan. Musim kesepuluh: murid-murid para sahabat.
+
+### Catatan data
+
+- 'Abdullah bin 'Abbas bin 'Abdil Muththalib; lahir di Syi'b Abi Thalib tiga tahun sebelum Hijrah; berusia 13 tahun (ada riwayat 10 atau 15) ketika Rasulullah wafat (adz-Dzahabi, Siyar).
+- Doa 'اللهم فقهه في الدين' — HR. al-Bukhari (no. 143); tambahan 'وعلمه التأويل' — HR. Ahmad.
+- Kisah menunggu di pintu sahabat Ansar ditiup debu — HR. ad-Darimi dan al-Hakim.
+- 'Umar memasukkannya bersama tokoh Badar dan ujian Surah an-Nasr — HR. al-Bukhari (no. 4970).
+- Kata Ibnu Mas'ud 'نعم ترجمان القرآن ابن عباس' — Ibnu Sa'd, al-Hakim; dinukil adz-Dzahabi.
+- Jumlah 1,660 hadis menurut Musnad Baqi bin Makhlad.
+- Gabenor Basrah pada zaman 'Ali; dialog dengan Khawarij — HR. al-Hakim dan an-Nasa'i dalam al-Khasha'is; bilangan yang kembali diperselisihkan.
+- Wafat di Tha'if 68 H, usia ±71 tahun; buta pada akhir hayat.
+- Ayat az-Zumar 9.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 3; Ibnu Sa'd, ath-Thabaqat al-Kubra; Ibnu Hajar, al-Ishabah.
+
+---
+
+## Episod 94: Imam Sa'id bin al-Musayyib
+
+**Hikayat Penghulu Tabi'in yang Menolak Pinangan Khalifah: Imam Sa'id bin al-Musayyib rahimahullah**
+
+*Penghulu para tabi'in* · Arab Saudi (Madinah) · 15–94 H · Musim 10
+
+**Fail:** [`ep94-said-bin-al-musayyib.mp4`](ep94-said-bin-al-musayyib/ep94-said-bin-al-musayyib.mp4) · [`NASKAH.md`](ep94-said-bin-al-musayyib/NASKAH.md) · [`cover-cerah-hd.png`](ep94-said-bin-al-musayyib/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Muhammad Sa'id bin al-Musayyib bin Hazn al-Makhzumi |
+| Nama | Sa'id bin al-Musayyib al-Makhzumi |
+| Lahir | 15 H · Madinah |
+| Wafat | 94 H · Madinah |
+| Gelaran | Sayyid at-Tabi'in |
+| Mertua | Abu Hurairah |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbij'alni muqimas-solati wa min dzurriyyati. Empat puluh tahun, tidak pernah tertinggal takbir pertama berjemaah.
+
+**Biodata.** Inilah Imam Sa'id bin al-Musayyib, rahimahullah — penghulu para tabi'in.
+
+**Anak Madinah.** Beliau lahir di Madinah pada tahun lima belas Hijrah, zaman Khalifah 'Umar. Ayah dan datuknya sahabat Nabi. Beliau berguru kepada 'Utsman, 'Aisyah, Zaid bin Tsabit dan Abu Hurairah, lalu berkahwin dengan puteri Abu Hurairah.
+
+**Penghulu tabi'in.** Beliau paling mengetahui keputusan-keputusan 'Umar, dan seorang daripada tujuh fuqaha' Madinah. Beliau berniaga minyak zaitun dan menolak pemberian penguasa.
+
+**Masjid Nabawi.** Halaqahnya di Masjid Nabawi. Empat puluh tahun beliau tidak tertinggal takbir pertama solat berjemaah. Katanya: Tidaklah muazzin melaungkan azan sejak tiga puluh tahun, melainkan aku sudah berada di dalam masjid.
+
+**Menolak khalifah.** Khalifah 'Abdul Malik meminang puterinya untuk putera mahkota al-Walid, tetapi beliau menolak, lalu menikahkan puterinya dengan seorang murid yang miskin. Beliau juga dipukul kerana enggan membai'ah dua putera mahkota sekali gus.
+
+**Akhir hayat.** Beliau wafat di Madinah pada tahun sembilan puluh empat Hijrah. Kerana ramai ulama wafat pada tahun itu, ia digelar tahun para fuqaha'.
+
+**Penutup.** Allah berfirman: "Lelaki-lelaki yang tidak dilalaikan oleh perniagaan dan jual beli daripada mengingati Allah." Episod seterusnya: cicit Rasulullah, hiasan para ahli ibadah.
+
+### Catatan data
+
+- Sa'id bin al-Musayyib bin Hazn al-Makhzumi; lahir dua tahun selepas 'Umar menjadi khalifah (±15 H); wafat 94 H di Madinah (adz-Dzahabi, Siyar, jil. 4).
+- Berguru kepada 'Umar (mendengar sedikit), 'Utsman, 'Aisyah, Zaid bin Tsabit dan Abu Hurairah; menantu Abu Hurairah.
+- Paling mengetahui keputusan 'Umar — dinukil Ibnu Sa'd dan adz-Dzahabi. Seorang daripada tujuh fuqaha' Madinah.
+- 'Tidak tertinggal takbir pertama selama 40 tahun' dan 'ما أذن المؤذن منذ ثلاثين سنة إلا وأنا في المسجد' — Ibnu Sa'd, ath-Thabaqat; Abu Nu'aim, al-Hilyah.
+- Menolak pinangan 'Abdul Malik untuk al-Walid dan menikahkan puterinya dengan Abu Wada'ah — Abu Nu'aim, al-Hilyah.
+- Dipukul oleh gabenor Madinah kerana enggan membai'ah al-Walid dan Sulaiman serentak — adz-Dzahabi, Siyar.
+- Tahun 94 H digelar 'sanat al-fuqaha'' kerana ramai fuqaha' wafat.
+- Ayat an-Nur 37.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 4; Ibnu Sa'd, ath-Thabaqat al-Kubra, jil. 5; Abu Nu'aim, Hilyat al-Auliya'.
+
+---
+
+## Episod 95: Imam 'Ali Zainal 'Abidin
+
+**Hikayat Hiasan Ahli Ibadah yang Bersedekah dalam Gelap: Imam 'Ali Zainal 'Abidin rahimahullah**
+
+*Hiasan para ahli ibadah* · Arab Saudi (Madinah) · ±38–94 H · Musim 10
+
+**Fail:** [`ep95-ali-zainal-abidin.mp4`](ep95-ali-zainal-abidin/ep95-ali-zainal-abidin.mp4) · [`NASKAH.md`](ep95-ali-zainal-abidin/NASKAH.md) · [`cover-cerah-hd.png`](ep95-ali-zainal-abidin/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu al-Hasan 'Ali bin al-Husain bin 'Ali bin Abi Thalib |
+| Nama | 'Ali bin al-Husain bin 'Ali |
+| Lahir | ±38 H · Madinah |
+| Wafat | 94 H · Madinah |
+| Nasab | Cicit Rasulullah |
+| Gelaran | Zain al-'Abidin, as-Sajjad |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma inni as'aluka hubbaka wa hubba man yuhibbuk. Setiap malam memikul makanan ke rumah orang miskin; tiada siapa tahu siapa dia.
+
+**Biodata.** Inilah Imam 'Ali bin al-Husain Zainal 'Abidin, rahimahullah — hiasan para ahli ibadah.
+
+**Cicit Rasulullah.** Beliau lahir di Madinah sekitar tahun tiga puluh lapan Hijrah — putera al-Husain, cucu 'Ali dan Fatimah. Beliau membesar dalam rumah ilmu dan ibadah, dan berguru kepada ayahnya, Ibnu 'Abbas dan para sahabat.
+
+**Karbala.** Pada tahun enam puluh satu Hijrah, beliau berada di Karbala dalam keadaan sakit, dan terselamat daripada pembunuhan itu. Beliau dibawa sebagai tawanan ke Damsyik.
+
+**Pulang ke Madinah.** Beliau pulang ke Madinah dan menekuni ilmu dan ibadah. Pada waktu malam, beliau memikul makanan ke rumah fakir miskin secara rahsia. Kata Imam az-Zuhri: Tidak pernah aku melihat seorang Quraisy yang lebih utama daripada 'Ali bin al-Husain.
+
+**Hiasan ahli ibadah.** Beliau digelar Zain al-'Abidin, hiasan para ahli ibadah. Di Makkah, orang ramai memberi laluan kepadanya ke Hajar Aswad kerana hormat. Beliau juga memaafkan orang yang mencelanya.
+
+**Akhir hayat.** Beliau wafat di Madinah pada tahun sembilan puluh empat Hijrah. Ketika dimandikan, terlihat kesan pikulan di belakangnya, dan seratus rumah kehilangan pemberi rahsia mereka.
+
+**Penutup.** Allah berfirman: "Dan mereka memberi makan yang mereka sukai kepada orang miskin, anak yatim dan orang tawanan." Episod seterusnya: bekas hamba yang menjadi mufti Makkah.
+
+### Catatan data
+
+- 'Ali bin al-Husain bin 'Ali bin Abi Thalib; lahir sekitar 38 H; wafat 94 H di Madinah dan dimakamkan di al-Baqi' (adz-Dzahabi, Siyar, jil. 4).
+- Berada di Karbala (61 H) dalam keadaan sakit dan terselamat; dibawa bersama ahli keluarga ke Kufah dan Damsyik.
+- Kata az-Zuhri 'ما رأيت قرشيا أفضل من علي بن الحسين' — adz-Dzahabi, Siyar.
+- Memikul makanan pada waktu malam kepada keluarga miskin Madinah; selepas wafatnya, sekitar 100 rumah kehilangan bekalan dan kesan pikulan terlihat di belakangnya — Abu Nu'aim, al-Hilyah.
+- Pucat ketika berwudhu — Ibnu Sa'd, al-Hilyah.
+- Kisah orang ramai memberi laluan kepadanya di Hajar Aswad (dengan syair al-Farazdaq) — Abu Nu'aim dan lain-lain.
+- Ayat al-Insan 8.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 4; Abu Nu'aim, Hilyat al-Auliya', jil. 3; Ibnu Sa'd, ath-Thabaqat al-Kubra, jil. 5.
+
+---
+
+## Episod 96: Imam 'Atha' bin Abi Rabah
+
+**Hikayat Bekas Hamba yang Menjadi Mufti Tanah Haram: Imam 'Atha' bin Abi Rabah rahimahullah**
+
+*Mufti Makkah* · Yaman (al-Janad) → Makkah · ±27–114 H · Musim 10
+
+**Fail:** [`ep96-atha-bin-abi-rabah.mp4`](ep96-atha-bin-abi-rabah/ep96-atha-bin-abi-rabah.mp4) · [`NASKAH.md`](ep96-atha-bin-abi-rabah/NASKAH.md) · [`cover-cerah-hd.png`](ep96-atha-bin-abi-rabah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Muhammad 'Atha' bin Abi Rabah Aslam al-Qurasyi |
+| Nama | 'Atha' bin Abi Rabah |
+| Lahir | ±27 H · al-Janad, Yaman |
+| Wafat | 114 H · Makkah |
+| Asal | Bekas hamba berkulit hitam |
+| Gelaran | Mufti Makkah |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Bekas hamba berkulit hitam, namun khalifah duduk di hadapannya bertanya.
+
+**Biodata.** Inilah Imam 'Atha' bin Abi Rabah, rahimahullah — mufti Makkah.
+
+**Anak hamba.** Beliau lahir di al-Janad, Yaman, sekitar tahun dua puluh tujuh Hijrah. Kulitnya hitam, hidungnya pesek dan sebelah matanya cacat. Beliau seorang hamba milik penduduk Makkah, dibesarkan di sana, lalu dimerdekakan.
+
+**Masjidil Haram.** Masjidil Haram menjadi rumahnya sekitar dua puluh tahun. Beliau berguru kepada Ibnu 'Abbas, 'Aisyah dan Abu Hurairah, dan menemui sekitar dua ratus orang sahabat.
+
+**Mufti Makkah.** Kata Ibnu 'Abbas kepada penduduk Makkah: Kalian bertanya kepadaku, sedangkan di tengah kalian ada 'Atha'? Beliaulah yang paling alim tentang manasik haji, hingga pemerintah melarang orang lain berfatwa pada musim haji. Kata Imam Abu Hanifah: Tidak pernah aku melihat seorang pun yang lebih utama daripada 'Atha'.
+
+**Zuhud dan khusyuk.** Beliau mengerjakan haji sekitar tujuh puluh kali. Ketika sudah tua, beliau masih membaca dua ratus ayat surah Al-Baqarah dalam solat, dan menasihati penguasa tanpa gentar.
+
+**Akhir hayat.** Beliau wafat di Makkah pada tahun seratus empat belas Hijrah, dalam usia sekitar lapan puluh lapan tahun — guru Abu Hanifah dan imam-imam Makkah.
+
+**Penutup.** Allah berfirman: "Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa." Episod seterusnya: tiga kali menadah Al-Qur'an di hadapan Ibnu 'Abbas.
+
+### Catatan data
+
+- 'Atha' bin Abi Rabah (Aslam); lahir di al-Janad, Yaman, pada zaman 'Utsman (±27 H); maula keluarga Abi Khutsaim al-Fihri di Makkah; wafat 114 H (ada yang menyebut 115 H) dalam usia ±88 (adz-Dzahabi, Siyar, jil. 5).
+- Sifat fizikalnya: hitam, pesek, cacat mata, tempang — dinukil adz-Dzahabi dan Ibnu Khallikan.
+- 'Aku menemui 200 orang sahabat' — dinukil adz-Dzahabi.
+- Masjidil Haram menjadi tempat tinggalnya (firasy) ±20 tahun — Ibnu Sa'd.
+- Kata Ibnu 'Abbas 'تجتمعون إليّ يا أهل مكة وعندكم عطاء' — adz-Dzahabi.
+- Bani Umayyah mengumumkan pada musim haji: tiada yang berfatwa melainkan 'Atha' — Ibnu Sa'd, adz-Dzahabi.
+- Kisah Khalifah Sulaiman bin 'Abdul Malik bertanya manasik kepadanya — Ibnu Khallikan, Wafayat al-A'yan.
+- Haji ±70 kali; membaca 200 ayat al-Baqarah ketika tua — adz-Dzahabi.
+- Kata Abu Hanifah 'ما رأيت أحدا أفضل من عطاء' — adz-Dzahabi.
+- Ayat al-Hujurat 13.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 5; Ibnu Sa'd, ath-Thabaqat al-Kubra; Ibnu Khallikan, Wafayat al-A'yan.
+
+---
+
+## Episod 97: Imam Mujahid bin Jabr
+
+**Hikayat Imam Ahli Tafsir yang Bertanya pada Setiap Ayat: Imam Mujahid bin Jabr rahimahullah**
+
+*Imam ahli tafsir* · Arab Saudi (Makkah) · 21–±104 H · Musim 10
+
+**Fail:** [`ep97-mujahid-bin-jabr.mp4`](ep97-mujahid-bin-jabr/ep97-mujahid-bin-jabr.mp4) · [`NASKAH.md`](ep97-mujahid-bin-jabr/NASKAH.md) · [`cover-cerah-hd.png`](ep97-mujahid-bin-jabr/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu al-Hajjaj Mujahid bin Jabr al-Makki |
+| Nama | Mujahid bin Jabr al-Makki |
+| Lahir | 21 H · Makkah |
+| Wafat | ±104 H · Makkah |
+| Guru | Ibnu 'Abbas |
+| Bidang | Tafsir Al-Qur'an |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummarhamni bil-Qur'an. Tiga kali membentangkan Al-Qur'an, berhenti pada setiap ayat, bertanya: untuk apa ia turun?
+
+**Biodata.** Inilah Imam Mujahid bin Jabr, rahimahullah — imam ahli tafsir.
+
+**Anak Makkah.** Beliau lahir di Makkah pada tahun dua puluh satu Hijrah, zaman Khalifah 'Umar, seorang maula Bani Makhzum. Sejak muda beliau berguru kepada Ibnu 'Abbas, dan juga kepada Abu Hurairah, 'Aisyah dan Ibnu 'Umar.
+
+**Murid Ibnu 'Abbas.** Katanya: Aku membentangkan Al-Qur'an kepada Ibnu 'Abbas tiga kali, berhenti pada setiap ayat dan bertanya tentangnya. Ibnu 'Abbas pula pernah memegang kenderaannya kerana hormat.
+
+**Imam ahli tafsir.** Beliaulah yang paling alim tentang tafsir pada zamannya. Kata Sufyan ats-Tsauri: Apabila datang kepadamu tafsir daripada Mujahid, maka cukuplah ia bagimu. Tafsirnya dinukil al-Bukhari dan ath-Thabari.
+
+**Pengembara ilmu.** Beliau mengembara ke Kufah dan negeri-negeri lain, mencari keajaiban ciptaan Allah, lalu pulang ke Makkah dan mengajar hingga tua.
+
+**Akhir hayat.** Beliau wafat di Makkah sekitar tahun seratus empat Hijrah. Dikatakan beliau wafat dalam sujud. Tafsirnya menjadi asas kitab-kitab tafsir selepasnya.
+
+**Penutup.** Allah berfirman: "Sebuah kitab yang Kami turunkan kepadamu, penuh berkat, agar mereka merenungi ayat-ayatnya." Episod seterusnya: ulama Yaman yang menolak hadiah raja.
+
+### Catatan data
+
+- Mujahid bin Jabr al-Makki, maula as-Sa'ib bin Abi as-Sa'ib al-Makhzumi; lahir 21 H; wafat di Makkah antara 100–104 H (adz-Dzahabi, Siyar, jil. 4).
+- 'عرضت المصحف على ابن عباس ثلاث عرضات أقف عند كل آية أسأله' — riwayat Ibnu Ishaq; dinukil adz-Dzahabi dan Ibnu Katsir. Ada riwayat lain menyebut 30 kali khatam bersama Ibnu 'Abbas.
+- Ibnu 'Abbas memegang tali kenderaannya — dinukil adz-Dzahabi.
+- Kata ats-Tsauri 'إذا جاءك التفسير عن مجاهد فحسبك به' — Ibnu Katsir, Muqaddimah Tafsir; Ibnu Taimiyah, Muqaddimah fi Ushul at-Tafsir.
+- Pengembaraannya mencari keajaiban (Babil, sumur Barhut) — adz-Dzahabi.
+- Wafat dalam sujud — dinukil adz-Dzahabi dengan lafaz 'قيل'.
+- Ayat Sad 29.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 4; Ibnu Katsir, Tafsir al-Qur'an al-'Azhim, muqaddimah; Ibnu Sa'd, ath-Thabaqat al-Kubra.
+
+---
+
+## Episod 98: Imam Thawus bin Kaisan
+
+**Hikayat Merak Para Qurra' yang Menolak Wang Gabenor: Imam Thawus bin Kaisan rahimahullah**
+
+*Ulama negeri Yaman* · Yaman → Makkah · ±33–106 H · Musim 10
+
+**Fail:** [`ep98-thawus-bin-kaisan.mp4`](ep98-thawus-bin-kaisan/ep98-thawus-bin-kaisan.mp4) · [`NASKAH.md`](ep98-thawus-bin-kaisan/NASKAH.md) · [`cover-cerah-hd.png`](ep98-thawus-bin-kaisan/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Abdirrahman Thawus bin Kaisan al-Yamani al-Himyari |
+| Nama | Thawus bin Kaisan al-Yamani |
+| Lahir | ±33 H · Yaman |
+| Wafat | 106 H · Makkah |
+| Asal | Keturunan Parsi |
+| Guru | Ibnu 'Abbas |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Hasbunallahu wa ni'mal wakil. Dihadiahkan wang oleh gabenor, beliau tidak menyentuhnya walau seujung jari.
+
+**Biodata.** Inilah Imam Thawus bin Kaisan, rahimahullah — ulama negeri Yaman.
+
+**Anak Yaman.** Beliau lahir di Yaman sekitar tahun tiga puluh tiga Hijrah, keturunan Parsi, maula kaum Himyar. Nama sebenarnya Dzakwan; Thawus bererti merak, kerana beliau digelar merak para qurra'.
+
+**Berguru di Makkah.** Beliau menemui sekitar lima puluh orang sahabat, dan paling rapat dengan Ibnu 'Abbas. Kata Ibnu 'Abbas: Aku menyangka Thawus termasuk ahli syurga.
+
+**Ulama Yaman.** Beliau pulang dan menjadi ulama Yaman, dan mengerjakan haji sekitar empat puluh kali. Gabenor Yaman menghadiahkannya wang, tetapi beliau menolaknya. Kata 'Amr bin Dinar: Tidak pernah aku melihat seorang pun yang lebih menjaga diri daripada harta manusia selain Thawus. Beliau juga menasihati Khalifah Hisyam tanpa gentar.
+
+**Wara' dan tegas.** Beliau tidak mahu duduk bersama penguasa yang zalim, dan berdoa agar dilindungi daripada harta yang melalaikan. Murid-muridnya termasuk anaknya 'Abdullah, Mujahid dan az-Zuhri.
+
+**Akhir hayat.** Beliau wafat di Makkah pada tahun seratus enam Hijrah, sehari sebelum hari Tarwiyah. Jenazahnya disolatkan Khalifah Hisyam, dan orang ramai berasak-asak hingga kerandanya sukar diusung.
+
+**Penutup.** Allah berfirman: "Sesiapa yang bertakwa kepada Allah, Dia jadikan baginya jalan keluar, dan memberinya rezeki dari arah yang tidak disangka." Episod seterusnya: syahid di tangan al-Hajjaj.
+
+### Catatan data
+
+- Thawus bin Kaisan al-Yamani al-Himyari, maula Bahir bin Raisan; asal Parsi; dikatakan namanya Dzakwan dan Thawus ialah gelaran (adz-Dzahabi, Siyar, jil. 5).
+- 'Aku menemui 50 orang sahabat' — dinukil adz-Dzahabi.
+- Kata Ibnu 'Abbas 'إني لأظن طاوسا من أهل الجنة' — dinukil adz-Dzahabi.
+- Haji 40 kali — riwayat 'Amr bin Dinar/adz-Dzahabi.
+- Kisah menolak wang gabenor Yaman (Muhammad bin Yusuf, saudara al-Hajjaj) — Abu Nu'aim, al-Hilyah.
+- Kata 'Amr bin Dinar 'ما رأيت أحدا أعف عما في أيدي الناس من طاوس' — adz-Dzahabi.
+- Nasihatnya kepada Hisyam bin 'Abdul Malik — Ibnu Khallikan, Wafayat.
+- Wafat di Makkah 106 H sehari sebelum Tarwiyah; disolatkan oleh Hisyam; kesesakan pada jenazahnya — adz-Dzahabi, Ibnu Khallikan.
+- Ayat ath-Thalaq 2–3.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 5; Abu Nu'aim, Hilyat al-Auliya', jil. 4; Ibnu Khallikan, Wafayat al-A'yan.
+
+---
+
+## Episod 99: Imam Sa'id bin Jubair
+
+**Hikayat Syahid Ahli Ilmu di Hadapan al-Hajjaj: Imam Sa'id bin Jubair rahimahullah**
+
+*Syahid ahli ilmu* · Irak (Kufah) → Wasith · ±46–95 H · Musim 10
+
+**Fail:** [`ep99-said-bin-jubair.mp4`](ep99-said-bin-jubair/ep99-said-bin-jubair.mp4) · [`NASKAH.md`](ep99-said-bin-jubair/NASKAH.md) · [`cover-cerah-hd.png`](ep99-said-bin-jubair/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Abdillah Sa'id bin Jubair al-Asadi al-Kufi |
+| Nama | Sa'id bin Jubair al-Asadi |
+| Lahir | ±46 H · Kufah |
+| Wafat | 95 H · Wasith |
+| Asal | Maula, keturunan Habsyah |
+| Guru | Ibnu 'Abbas |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma la tusallithhu 'ala ahadin ba'di. Doa terakhirnya sebelum dibunuh. Selepas itu, al-Hajjaj tidak membunuh sesiapa lagi.
+
+**Biodata.** Inilah Imam Sa'id bin Jubair, rahimahullah — syahid ahli ilmu.
+
+**Anak Kufah.** Beliau lahir di Kufah sekitar tahun empat puluh enam Hijrah, maula Bani Walibah, berkulit hitam. Sejak muda beliau menuntut ilmu, menghafal Al-Qur'an dan qira'atnya.
+
+**Murid Ibnu 'Abbas.** Beliau berguru kepada Ibnu 'Abbas dan Ibnu 'Umar, mencatat ilmu gurunya hingga di pelana dan di kasutnya. Apabila penduduk Kufah bertanya, Ibnu 'Abbas berkata: Bukankah di tengah kalian ada Ibnu Ummi ad-Dahma'?
+
+**Imam Kufah.** Di Kufah, beliau mengimami solat dan mengajar, dan mengkhatam Al-Qur'an setiap dua malam. Kata Imam Ahmad: Sa'id bin Jubair dibunuh, sedangkan tiada seorang pun di muka bumi melainkan berhajat kepada ilmunya. Beliau bangkit bersama Ibnu al-Asy'ats menentang kezaliman al-Hajjaj.
+
+**Diburu al-Hajjaj.** Beliau bersembunyi sekitar dua belas tahun, akhirnya di Makkah. Lalu beliau ditangkap dan dibawa ke hadapan al-Hajjaj, dan berdialog dengannya dengan tenang, tanpa gentar.
+
+**Syahid.** Beliau dibunuh di Wasith pada tahun sembilan puluh lima Hijrah, sambil membaca: Daripadanya Kami ciptakan kamu. Doanya dimakbulkan; al-Hajjaj wafat beberapa bulan kemudian tanpa membunuh sesiapa lagi.
+
+**Penutup.** Allah berfirman: "Daripadanya Kami ciptakan kamu, kepadanya Kami kembalikan kamu, dan daripadanya Kami keluarkan kamu sekali lagi." Episod seterusnya, episod keseratus: penghurai mimpi yang paling wara' di Basrah.
+
+### Catatan data
+
+- Sa'id bin Jubair bin Hisyam al-Asadi al-Walibi, maula Bani Walibah; berkulit hitam; lahir ±46 H; dibunuh al-Hajjaj di Wasith pada Sya'ban 95 H dalam usia ±49 (adz-Dzahabi, Siyar, jil. 4).
+- Mencatat ilmu Ibnu 'Abbas di pelana dan kasut — dinukil adz-Dzahabi dan ad-Darimi.
+- Ibnu 'Abbas: 'أليس فيكم ابن أم الدهماء' — adz-Dzahabi.
+- Khatam setiap dua malam — Abu Nu'aim, al-Hilyah.
+- Kata Imam Ahmad 'قتل الحجاج سعيد بن جبير وما على وجه الأرض أحد إلا وهو مفتقر إلى علمه' — adz-Dzahabi.
+- Turut dalam pemberontakan Ibnu al-Asy'ats (81–83 H), bersembunyi ±12 tahun, ditangkap di Makkah oleh Khalid al-Qasri.
+- Dialognya dengan al-Hajjaj, bacaan Thaha 55 dan doa 'اللهم لا تسلطه على أحد يقتله بعدي' — Abu Nu'aim, Ibnu Khallikan; al-Hajjaj wafat Ramadhan 95 H.
+- Ayat Thaha 55.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 4; Abu Nu'aim, Hilyat al-Auliya', jil. 4; Ibnu Khallikan, Wafayat al-A'yan.
+
+---
+
+## Episod 100: Imam Muhammad bin Sirin
+
+**Hikayat Pedagang Basrah yang Dipenjara kerana Wara': Imam Muhammad bin Sirin rahimahullah**
+
+*Imam Basrah yang wara'* · Irak (Basrah) · 33–110 H · Musim 10
+
+**Fail:** [`ep100-muhammad-bin-sirin.mp4`](ep100-muhammad-bin-sirin/ep100-muhammad-bin-sirin.mp4) · [`NASKAH.md`](ep100-muhammad-bin-sirin/NASKAH.md) · [`cover-cerah-hd.png`](ep100-muhammad-bin-sirin/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Bakr Muhammad bin Sirin al-Anshari al-Bashri |
+| Nama | Muhammad bin Sirin al-Bashri |
+| Lahir | 33 H · Basrah |
+| Wafat | 110 H · Basrah |
+| Ayah | Sirin, maula Anas bin Malik |
+| Kerja | Pedagang kain |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummakfini bihalalika 'an haramik. Dipenjara kerana hutang, kerana tidak mahu menjual minyak yang tercemar.
+
+**Biodata.** Inilah Imam Muhammad bin Sirin, rahimahullah — imam Basrah yang wara'.
+
+**Anak Sirin.** Beliau lahir di Basrah pada tahun tiga puluh tiga Hijrah. Ayahnya, Sirin, tawanan perang 'Ain at-Tamr dan maula Anas bin Malik; ibunya Shafiyyah, maula Abu Bakr. Pernikahan ibu bapanya dihadiri lapan belas orang sahabat ahli Badar.
+
+**Menemui sahabat.** Beliau menemui sekitar tiga puluh orang sahabat, berguru kepada Abu Hurairah, Ibnu 'Umar dan Anas, dan hanya meriwayatkan hadis dengan lafaz yang tepat.
+
+**Pedagang Basrah.** Beliau berniaga kain di pasar Basrah. Suatu ketika beliau membuang minyak yang tercemar, lalu menanggung hutang empat puluh ribu dirham hingga dipenjara. Katanya: Sesungguhnya ilmu ini adalah agama, maka lihatlah daripada siapa kamu mengambil agamamu. Beliau ketawa di siang hari dan menangis di malam hari.
+
+**Imam yang wara'.** Beliau tidak pernah mengumpat sesiapa. Beliau masyhur dalam ilmu takbir mimpi, namun sangat berhati-hati, dan berpuasa selang sehari.
+
+**Akhir hayat.** Beliau wafat di Basrah pada tahun seratus sepuluh Hijrah, seratus hari selepas al-Hasan al-Basri. Hutangnya dilunaskan anaknya sebelum beliau dikebumikan.
+
+**Penutup.** Allah berfirman: "Wahai orang yang beriman, jauhilah banyak prasangka, dan janganlah sebahagian kamu mengumpat sebahagian yang lain." Episod seterusnya: menemui lima ratus sahabat, menghafal tanpa menulis.
+
+### Catatan data
+
+- Muhammad bin Sirin; ayahnya Sirin daripada tawanan 'Ain at-Tamr, maula Anas bin Malik; ibunya Shafiyyah maula Abu Bakr; lahir 33 H (dua tahun berbaki daripada khilafah 'Utsman); wafat Syawal 110 H, 100 hari selepas al-Hasan al-Basri (adz-Dzahabi, Siyar, jil. 4).
+- Walimah ibu bapanya dihadiri 18 ahli Badar, termasuk Ubay bin Ka'b — Ibnu Sa'd.
+- Menemui 30 orang sahabat — dinukil adz-Dzahabi.
+- Kisah minyak tercemar dan hutang 40,000 dirham hingga dipenjara — Ibnu Khallikan, Wafayat; adz-Dzahabi.
+- 'إن هذا العلم دين فانظروا عمن تأخذون دينكم' — Muqaddimah Shahih Muslim.
+- Ketawa siang, menangis malam; tidak mengumpat; puasa selang sehari — Ibnu Sa'd, adz-Dzahabi.
+- Masyhur dalam takbir mimpi; kitab Tafsir al-Ahlam yang dinisbahkan kepadanya tidak sahih nisbahnya.
+- Hutangnya dilunaskan anaknya 'Abdullah — adz-Dzahabi.
+- Ayat al-Hujurat 12.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 4; Ibnu Sa'd, ath-Thabaqat al-Kubra, jil. 7; Ibnu Khallikan, Wafayat al-A'yan.
+
+---
+
+## Episod 101: Imam 'Amir asy-Sya'bi
+
+**Hikayat 'Allamah Tabi'in yang Menghafal Tanpa Menulis: Imam 'Amir asy-Sya'bi rahimahullah**
+
+*'Allamah para tabi'in* · Irak (Kufah) · ±21–104 H · Musim 10
+
+**Fail:** [`ep101-amir-asy-syabi.mp4`](ep101-amir-asy-syabi/ep101-amir-asy-syabi.mp4) · [`NASKAH.md`](ep101-amir-asy-syabi/NASKAH.md) · [`cover-cerah-hd.png`](ep101-amir-asy-syabi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu 'Amr 'Amir bin Syarahil asy-Sya'bi al-Hamdani |
+| Nama | 'Amir bin Syarahil asy-Sya'bi |
+| Lahir | ±21 H · Kufah |
+| Wafat | ±104 H · Kufah |
+| Jawatan | Qadhi Kufah |
+| Gelaran | 'Allamah at-Tabi'in |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbisyrah li sadri wa yassir li amri. Tidak pernah menulis hitam di atas putih, namun ilmunya tidak dilupa.
+
+**Biodata.** Inilah Imam 'Amir asy-Sya'bi, rahimahullah — 'allamah para tabi'in.
+
+**Anak Kufah.** Beliau lahir di Kufah sekitar tahun dua puluh satu Hijrah, zaman Khalifah 'Umar, daripada kabilah Hamdan. Tubuhnya kecil dan kurus, namun hafalannya luar biasa.
+
+**Menemui sahabat.** Beliau menemui sekitar lima ratus orang sahabat, berguru kepada 'Ali, Ibnu 'Umar, Abu Hurairah dan 'Aisyah. Katanya: Tidak pernah aku menulis hitam di atas putih, dan tidaklah seseorang menceritakan hadis kepadaku melainkan aku menghafalnya.
+
+**'Allamah tabi'in.** Beliau menjadi qadhi Kufah, pewaris ilmu negeri itu selepas Ibnu Mas'ud. Apabila Ibnu 'Umar mendengarnya menceritakan peperangan Nabi, beliau berkata: Dia lebih hafal daripadaku, walaupun aku menyaksikannya. Beliau pernah bangkit bersama Ibnu al-Asy'ats, lalu dimaafkan.
+
+**Utusan khalifah.** Khalifah 'Abdul Malik mengutusnya kepada raja Rom di Konstantinopel, dan raja itu kagum dengan kepintarannya. Beliau pulang ke Kufah, dan antara muridnya ialah Imam Abu Hanifah.
+
+**Akhir hayat.** Beliau wafat di Kufah sekitar tahun seratus empat Hijrah, dalam usia sekitar lapan puluh dua tahun. Kata az-Zuhri: ulama itu empat — Ibnu al-Musayyib di Madinah, asy-Sya'bi di Kufah, al-Hasan di Basrah, dan Makhul di Syam.
+
+**Penutup.** Allah berfirman: "Bahkan ia adalah ayat-ayat yang nyata di dalam dada orang-orang yang diberi ilmu." Episod seterusnya: orang pertama yang membukukan hadis Nabi.
+
+### Catatan data
+
+- 'Amir bin Syarahil asy-Sya'bi al-Hamdani; lahir pada pertengahan khilafah 'Umar (±21 H); wafat ±103–104 H dalam usia ±82 (adz-Dzahabi, Siyar, jil. 4).
+- 'أدركت خمسمائة من الصحابة' — dinukil adz-Dzahabi.
+- 'ما كتبت سوداء في بيضاء...' — adz-Dzahabi.
+- Ibnu 'Umar mendengarnya menceritakan al-maghazi: 'لهو أحفظ لها مني وإن كنت قد شهدتها' — adz-Dzahabi.
+- Qadhi Kufah pada zaman 'Umar bin 'Abdul 'Aziz; turut bersama Ibnu al-Asy'ats lalu dimaafkan al-Hajjaj.
+- Utusan 'Abdul Malik kepada raja Rom (Byzantium) — Ibnu Khallikan, adz-Dzahabi.
+- Kata az-Zuhri 'العلماء أربعة...' — adz-Dzahabi.
+- Guru Abu Hanifah.
+- Ayat al-'Ankabut 49.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 4; Ibnu Sa'd, ath-Thabaqat al-Kubra, jil. 6; Ibnu Khallikan, Wafayat al-A'yan.
+
+---
+
+## Episod 102: Imam Ibnu Syihab az-Zuhri
+
+**Hikayat Pembuku Hadis yang Pertama: Imam Ibnu Syihab az-Zuhri rahimahullah**
+
+*Pembuku hadis pertama* · Arab Saudi (Madinah) → Syam · ±50–124 H · Musim 10
+
+**Fail:** [`ep102-ibnu-syihab-az-zuhri.mp4`](ep102-ibnu-syihab-az-zuhri/ep102-ibnu-syihab-az-zuhri.mp4) · [`NASKAH.md`](ep102-ibnu-syihab-az-zuhri/NASKAH.md) · [`cover-cerah-hd.png`](ep102-ibnu-syihab-az-zuhri/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Bakr Muhammad bin Muslim bin 'Ubaidillah bin Syihab az-Zuhri al-Qurasyi |
+| Nama | Muhammad bin Muslim az-Zuhri |
+| Lahir | ±50 H · Madinah |
+| Wafat | 124 H · Syaghb, Hijaz |
+| Kabilah | Bani Zuhrah, Quraisy |
+| Jasa | Pembuku hadis pertama |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma inni as'aluka 'ilman nafi'a. Menghafal Al-Qur'an dalam lapan puluh malam, lalu menjadi pembuku hadis yang pertama.
+
+**Biodata.** Inilah Imam Ibnu Syihab az-Zuhri, rahimahullah — pembuku hadis yang pertama.
+
+**Anak Madinah.** Beliau lahir di Madinah sekitar tahun lima puluh Hijrah, daripada Bani Zuhrah, kaum ibu Rasulullah. Beliau menghafal Al-Qur'an dalam lapan puluh malam, lalu berguru kepada Sa'id bin al-Musayyib selama lapan tahun.
+
+**Menuntut ilmu.** Beliau mendatangi rumah-rumah orang Ansar, bertanya kepada yang tua dan yang muda. Beliau berguru kepada Anas, Ibnu 'Umar dan 'Urwah, dan menulis setiap yang didengarnya.
+
+**Damsyik.** Beliau ke Damsyik, istana Khalifah 'Abdul Malik, dan meriwayatkan sekitar dua ribu dua ratus hadis. Kata 'Umar bin 'Abdul 'Aziz: Tidak tinggal seorang pun yang lebih alim tentang sunnah yang telah lalu daripadanya. Beliau dihormati para khalifah Bani Umayyah.
+
+**Pembuku hadis.** Apabila 'Umar bin 'Abdul 'Aziz memerintahkan agar hadis dibukukan, az-Zuhrilah orang pertama yang melaksanakannya, dan salinannya dihantar ke setiap wilayah Islam.
+
+**Akhir hayat.** Beliau wafat di Syaghb, di sempadan Hijaz dan Syam, pada tahun seratus dua puluh empat Hijrah, dan berwasiat agar dikebumikan di tepi jalan supaya didoakan orang yang lalu. Murid-muridnya ialah Imam Malik, al-Laits dan Ibnu 'Uyainah.
+
+**Penutup.** Allah berfirman: "Sesungguhnya Kamilah yang menurunkan peringatan, dan Kamilah yang benar-benar memeliharanya." Episod seterusnya, penutup musim: khalifah yang digelar khulafa' kelima.
+
+### Catatan data
+
+- Muhammad bin Muslim bin 'Ubaidillah bin 'Abdillah bin Syihab az-Zuhri; lahir ±50 H; wafat 17 Ramadhan 124 H di hartanya di Syaghb dan Bada, sempadan Hijaz–Syam (adz-Dzahabi, Siyar, jil. 5).
+- Menghafal Al-Qur'an dalam 80 malam — dinukil adz-Dzahabi.
+- Bersama Sa'id bin al-Musayyib lapan tahun — adz-Dzahabi.
+- Mendatangi rumah orang Ansar — Abu Nu'aim, adz-Dzahabi.
+- Jumlah ±2200 hadis — 'Ali bin al-Madini/Abu Dawud, dinukil adz-Dzahabi.
+- Kata 'Umar bin 'Abdul 'Aziz 'لم يبق أحد أعلم بسنة ماضية منه' — adz-Dzahabi.
+- Kata az-Zuhri: 'أمرنا عمر بن عبد العزيز بجمع السنن فكتبناها دفترا دفترا فبعث إلى كل أرض له عليها سلطان دفترا' — Ibnu 'Abdil Barr, Jami' Bayan al-'Ilm.
+- Wasiat dikebumikan di tepi jalan — adz-Dzahabi.
+- Ayat al-Hijr 9.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 5; Ibnu 'Abdil Barr, Jami' Bayan al-'Ilm; Abu Nu'aim, Hilyat al-Auliya'.
+
+---
+
+## Episod 103: Khalifah 'Umar bin 'Abdul 'Aziz
+
+**Hikayat Khalifah yang Adil, Khulafa' ar-Rasyidin Kelima: 'Umar bin 'Abdul 'Aziz rahimahullah**
+
+*Khulafa' ar-Rasyidin kelima* · Arab Saudi (Madinah) → Syria · ±61–101 H · Musim 10
+
+**Fail:** [`ep103-umar-bin-abdul-aziz.mp4`](ep103-umar-bin-abdul-aziz/ep103-umar-bin-abdul-aziz.mp4) · [`NASKAH.md`](ep103-umar-bin-abdul-aziz/NASKAH.md) · [`cover-cerah-hd.png`](ep103-umar-bin-abdul-aziz/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu Hafsh 'Umar bin 'Abdil 'Aziz bin Marwan al-Umawi al-Qurasyi |
+| Nama | 'Umar bin 'Abdul 'Aziz bin Marwan |
+| Lahir | ±61 H · Madinah |
+| Wafat | 101 H · Dair Sim'an, Syam |
+| Nasab | Cicit 'Umar al-Faruq |
+| Khalifah | 99 – 101 H |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummaj'alna minal-'adilin. Hanya dua tahun setengah memerintah, hingga tiada lagi orang miskin yang mahu menerima zakat.
+
+**Biodata.** Inilah Khalifah 'Umar bin 'Abdul 'Aziz, rahimahullah — khulafa' ar-rasyidin kelima.
+
+**Cicit al-Faruq.** Beliau lahir sekitar tahun enam puluh satu Hijrah dan dibesarkan di Madinah. Ibunya cucu 'Umar bin al-Khaththab. Ketika kecil, dahinya ditanduk kuda, lalu digelar Asyajj Bani Umayyah. Beliau menghafal Al-Qur'an sejak kecil dan berguru kepada para ulama Madinah.
+
+**Gabenor Madinah.** Beliau menjadi gabenor Madinah dari tahun lapan puluh tujuh hingga sembilan puluh tiga Hijrah, dan membentuk majlis sepuluh fuqaha' Madinah. Ketika itu hidupnya mewah dan pakaiannya paling harum.
+
+**Berubah.** Pada tahun sembilan puluh sembilan Hijrah, beliau dilantik menjadi khalifah, lalu menangis. Beliau memerintah hanya dua tahun setengah, namun mengembalikan harta rampasan kepada pemiliknya dan menyerahkan hartanya sendiri ke Baitulmal. Kata Sufyan ats-Tsauri: Khalifah-khalifah itu lima: Abu Bakr, 'Umar, 'Utsman, 'Ali dan 'Umar bin 'Abdul 'Aziz.
+
+**Khalifah yang adil.** Beliau memadamkan lampu negara apabila berbincang urusan peribadi. Beliau memerintahkan hadis dibukukan, dan di sebahagian wilayah, zakat tidak lagi menemui penerimanya.
+
+**Akhir hayat.** Beliau wafat di Dair Sim'an, Syam, pada tahun seratus satu Hijrah, dalam usia sekitar empat puluh tahun, dengan meninggalkan sedikit harta. Beliau digelar khulafa' ar-rasyidin kelima.
+
+**Penutup.** Allah berfirman: "Sesungguhnya Allah menyuruh berlaku adil dan berbuat ihsan." Semoga Allah merahmati mereka semua. Tamat musim kesepuluh. Siapa ulama yang tuan nantikan? Komen di bawah.
+
+### Catatan data
+
+- 'Umar bin 'Abdul 'Aziz bin Marwan; ibunya Ummu 'Ashim binti 'Ashim bin 'Umar bin al-Khaththab; lahir 61 H (ada yang menyebut 63 H) di Madinah atau Hulwan, Mesir; dibesarkan di Madinah (adz-Dzahabi, Siyar, jil. 5).
+- Gelaran 'أشج بني أمية' kerana luka di dahi ditendang kuda — adz-Dzahabi.
+- Gabenor Madinah 87–93 H; majlis sepuluh fuqaha' — ath-Thabari, Tarikh.
+- Kemewahan sebelum menjadi khalifah — Ibnu 'Abdil Hakam, Sirah 'Umar.
+- Dilantik Safar 99 H; wafat 25 Rejab 101 H di Dair Sim'an (dekat Ma'arrat an-Nu'man), usia ±39–40.
+- Kata Sufyan ats-Tsauri 'الخلفاء خمسة...' — Abu Dawud, as-Sunan (no. 4631).
+- Kisah memadam lampu negara; mengembalikan mazhalim — Ibnu 'Abdil Hakam; Ibnu al-Jauzi, Sirah 'Umar.
+- Zakat tiada penerima di Afrika (Yahya bin Sa'id) — Ibnu 'Abdil Hakam.
+- Perintah membukukan hadis — al-Bukhari, Kitab al-'Ilm (ta'liq).
+- Ayat an-Nahl 90.
+
+**Rujukan:** Adz-Dzahabi, Siyar A'lam an-Nubala', jil. 5; Ibnu 'Abdil Hakam, Sirah 'Umar bin 'Abdil 'Aziz; Ibnu al-Jauzi, Sirah wa Manaqib 'Umar bin 'Abdil 'Aziz.
 
 ---
