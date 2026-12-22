@@ -383,7 +383,7 @@ def write_wav(path, x):
 
 # ---------- kartu standar (intro / fadhilah / outro) ----------
 def card_intro(canvas, t, no, title, sub, col, accent, a_all=1.0, y=860, total=None):
-    total = total or (10 if no <= 10 else 20)
+    total = total or (10 if no <= 10 else 20 if no <= 20 else 40)
     a = window(t, 0.2, 3.2, 0.6, 0.6) * a_all
     if a <= 0: return
     paste(canvas, text_img(f"DZIKIR HARIAN  ·  {no:02d}/{total}", "sans", 30, accent, weight=600, track=6), W / 2, y - 150, a)
@@ -496,3 +496,30 @@ def phrase_block(canvas, ar, la, me, y, a, col, accent, ar_font="amiri", ar_size
     y3 = y2 + li.height + 10
     mi = text_img(me, "sans", 30, col, max_w=900, weight=400, shadow=shadow)
     paste(canvas, mi, W / 2, y3 + mi.height / 2 - 10, a * 0.88)
+
+
+def dark_panel(canvas, a, box=(60, 100, W - 60, 960), col=(0, 0, 0), alpha=225, r=36):
+    """Panel gelap membulat untuk kartu dalil."""
+    if a <= 0: return
+    pnl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(pnl).rounded_rectangle(box, r, fill=tuple(col) + (int(alpha * a),))
+    canvas.alpha_composite(pnl)
+
+
+def counter_dots(canvas, i, n, y, col, x0=None, gap=40, r=8):
+    d = ImageDraw.Draw(canvas)
+    x0 = W / 2 - (n - 1) * gap / 2 if x0 is None else x0
+    for j in range(n):
+        x = x0 + j * gap
+        d.ellipse((x - r, y - r, x + r, y + r), fill=col if j <= i else None, outline=col, width=2)
+
+
+def show_seq(canvas, t, SEQ, PH, y, col, accent, t_end, ar_size=70, shadow=0, ar_font="amiri", pre=0.3):
+    """Tampilkan PH[i] selama klip SEQ[i] (hingga klip berikutnya)."""
+    for i, (s, e, _) in enumerate(SEQ):
+        nxt = SEQ[i + 1][0] if i + 1 < len(SEQ) else t_end
+        a = window(t, s - pre, nxt, 0.4, 0.4)
+        if a > 0:
+            p = PH[i]
+            phrase_block(canvas, p[0], p[1], p[2], y, a, col, accent, ar_font=ar_font,
+                         ar_size=p[3] if len(p) > 3 else ar_size, shadow=shadow)
