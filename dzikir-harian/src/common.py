@@ -466,7 +466,9 @@ def with_voice(bed, sfx_track, events, sfx_gain=0.45, voice_gain=1.0, duck=0.45)
         i0, i1 = int(t * SR), min(len(env), int(t * SR) + len(clip))
         env[max(0, i0):i1] = 1
     k = int(0.25 * SR)
-    env = np.convolve(env, np.ones(k) / k, "same")
+    pad = k // 2
+    cs = np.cumsum(np.concatenate([[0.0], np.pad(env, (pad, k - 1 - pad))]))
+    env = ((cs[k:] - cs[:-k]) / k).astype(np.float32)
     bed = bed * (1 - duck * env)[:, None]
     v = reverb(v, 1.1, 0.14, seed=9)
     rms_v = np.sqrt(np.mean(v[v != 0] ** 2)) if np.any(v) else 1
