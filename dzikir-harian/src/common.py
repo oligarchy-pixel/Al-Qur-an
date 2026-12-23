@@ -12,7 +12,7 @@ HANDLE = "@alurziyadahku"
 FONTS = {
     "amiri": "Amiri-Regular.ttf", "amiri_b": "Amiri-Bold.ttf", "quran": "AmiriQuran-Regular.ttf",
     "ruqaa": "ArefRuqaa-Regular.ttf", "kufi": "ReemKufi.ttf", "naskh": "NotoNaskhArabic.ttf",
-    "serif": "CormorantGaramond.ttf", "sans": "Montserrat.ttf", "hand": "Caveat.ttf",
+    "serif": "CormorantGaramond.ttf", "sans": "Montserrat.ttf", "hand": "Caveat.ttf", "mono": "JetBrainsMono-Bold.ttf",
 }
 VAR_W = {"sans": True, "serif": True, "kufi": True, "naskh": True, "hand": True}
 
@@ -383,7 +383,7 @@ def write_wav(path, x):
 
 # ---------- kartu standar (intro / fadhilah / outro) ----------
 def card_intro(canvas, t, no, title, sub, col, accent, a_all=1.0, y=860, total=None):
-    total = total or (10 if no <= 10 else 20 if no <= 20 else 40 if no <= 40 else 60 if no <= 60 else 70)
+    total = total or (10 if no <= 10 else 20 if no <= 20 else 40 if no <= 40 else 60 if no <= 60 else 70 if no <= 70 else 95)
     a = window(t, 0.2, 3.2, 0.6, 0.6) * a_all
     if a <= 0: return
     paste(canvas, text_img(f"DZIKIR HARIAN  ·  {no:02d}/{total}", "sans", 30, accent, weight=600, track=6), W / 2, y - 150, a)
@@ -453,7 +453,13 @@ def voice(name):
 
 
 def voice_len(name):
+    if isinstance(name, (int, float)): return float(name)
     return len(voice(name)) / SR
+
+
+def rlen(ar, k=0.62, base=1.0):
+    """Lama tampil satu bacaan (tanpa suara): sesuai jumlah kata Arab."""
+    return max(2.4, base + k * len(ar.replace("،", " ").split()))
 
 
 def with_voice(bed, sfx_track, events, sfx_gain=0.45, voice_gain=1.0, duck=0.45):
