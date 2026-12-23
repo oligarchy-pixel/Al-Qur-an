@@ -1,0 +1,672 @@
+{
+ "n": 120,
+ "slug": "ep120-syeikh-ihsan-jampes",
+ "epLabel": "MUSIM 12 · EPISOD 120",
+ "epTitle": "Episod 120",
+ "seriesSub": "Musim kedua belas · pelita Alam Melayu",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ihsan Jampes",
+  "sub": "rahimahullah · Penulis Siraj ath-Thalibin",
+  "medal": "سراج الطالبين",
+  "bioAr": "إحسان بن محمد دحلان الجمفسي"
+ },
+ "fullname": "KH Ihsan bin Muhammad Dahlan al-Jampesi al-Kediri",
+ "bio": [
+  [
+   "Nama",
+   "Ihsan bin Muhammad Dahlan"
+  ],
+  [
+   "Lahir",
+   "1901 M · Jampes, Kediri"
+  ],
+  [
+   "Wafat",
+   "1952 M · Jampes"
+  ],
+  [
+   "Belajar",
+   "Pesantren di Jawa"
+  ],
+  [
+   "Karya",
+   "Siraj ath-Thalibin"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا",
+  "arSize": 38,
+  "latinSize": 30,
+  "latin": "Rabbana zalamna anfusana wa in lam taghfir lana wa tarhamna",
+  "q": [
+   "Pemuda yang gemar berjudi",
+   "bertaubat, lalu menulis kitab",
+   "yang dicetak di Mesir."
+  ],
+  "globe": [
+   108,
+   -3
+  ],
+  "points": [
+   [
+    111.98,
+    -7.83
+   ]
+  ]
+ },
+ "places": {
+  "jampes": {
+   "ll": [
+    111.98,
+    -7.83
+   ],
+   "label": "Jampes · Kediri",
+   "hl": "360"
+  },
+  "bangkalan": {
+   "ll": [
+    112.73,
+    -7.03
+   ],
+   "label": "Bangkalan · Kiai Kholil",
+   "hl": "360"
+  },
+  "semarang": {
+   "ll": [
+    110.42,
+    -6.99
+   ],
+   "label": "Pesantren Jawa Tengah",
+   "hl": "360"
+  },
+  "jampes2": {
+   "ll": [
+    111.98,
+    -7.83
+   ],
+   "label": "Pesantren Jampes",
+   "hl": "360"
+  },
+  "kaherah": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · kitabnya dicetak",
+   "hl": "818"
+  },
+  "jampes3": {
+   "ll": [
+    111.98,
+    -7.83
+   ],
+   "label": "Jampes · 1952",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   108,
+   -3,
+   330
+  ],
+  [
+   12.2,
+   111,
+   -6,
+   330
+  ],
+  [
+   13.6,
+   111.98,
+   -7.38,
+   330
+  ],
+  [
+   14.8,
+   111.98,
+   -7.38,
+   4500
+  ],
+  [
+   41.4,
+   111.98,
+   -7.38,
+   4600
+  ],
+  [
+   42.4,
+   112.35,
+   -7.0,
+   3200
+  ],
+  [
+   43.6,
+   112.73,
+   -6.58,
+   4500
+  ],
+  [
+   48.4,
+   112.73,
+   -6.58,
+   4600
+  ],
+  [
+   49.2,
+   111.6,
+   -6.6,
+   3200
+  ],
+  [
+   50.2,
+   110.42,
+   -6.54,
+   4500
+  ],
+  [
+   58.6,
+   110.42,
+   -6.54,
+   4600
+  ],
+  [
+   59.6,
+   111.2,
+   -7,
+   3200
+  ],
+  [
+   61,
+   111.98,
+   -7.38,
+   4500
+  ],
+  [
+   80,
+   111.98,
+   -7.38,
+   4600
+  ],
+  [
+   80.8,
+   72,
+   10,
+   420
+  ],
+  [
+   81.8,
+   72,
+   10,
+   430
+  ],
+  [
+   82.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   87.6,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   88.4,
+   72,
+   10,
+   420
+  ],
+  [
+   89.6,
+   72,
+   10,
+   430
+  ],
+  [
+   90.8,
+   111.98,
+   -7.38,
+   4500
+  ],
+  [
+   120,
+   111.98,
+   -7.38,
+   5800
+  ]
+ ],
+ "pins": [
+  [
+   "jampes",
+   14.4,
+   41.8
+  ],
+  [
+   "bangkalan",
+   43.6,
+   48.8
+  ],
+  [
+   "semarang",
+   50.2,
+   59
+  ],
+  [
+   "jampes2",
+   61,
+   80.4
+  ],
+  [
+   "kaherah",
+   82.6,
+   88
+  ],
+  [
+   "jampes3",
+   90.8,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "jampes",
+   "to": "bangkalan",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "bangkalan",
+   "to": "semarang",
+   "a": 48.8,
+   "b": 50.2
+  },
+  {
+   "from": "semarang",
+   "to": "jampes2",
+   "a": 59,
+   "b": 61
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "PEMUDA JAMPES",
+   "items": [
+    [
+     21.5,
+     "Lahir di Jampes, Kediri, 1901"
+    ],
+    [
+     25.5,
+     "Anak KH Dahlan, pengasas Pesantren Jampes"
+    ],
+    [
+     30,
+     "Ketika muda gemar wayang dan berjudi"
+    ],
+    [
+     35,
+     "Menurut riwayat, bertaubat selepas sebuah mimpi"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DARI PESANTREN KE PESANTREN",
+   "items": [
+    [
+     43.6,
+     "Belajar sebentar dengan Kiai Kholil Bangkalan"
+    ],
+    [
+     46.5,
+     "Juga di Bendo Pare, Jamsaren dan pesantren lain"
+    ],
+    [
+     50.5,
+     "Tidak pernah belajar di luar tanah Jawa"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SIRAJ ATH-THALIBIN",
+   "items": [
+    [
+     61,
+     "Memimpin Pesantren Jampes selepas ayahnya wafat"
+    ],
+    [
+     64.8,
+     "Menulis syarah Minhaj al-'Abidin karya al-Ghazali"
+    ],
+    [
+     70,
+     "★ Siraj ath-Thalibin siap, ±1932"
+    ],
+    [
+     76,
+     "Ditulis dalam bahasa Arab yang fasih"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SAMPAI KE MESIR",
+   "items": [
+    [
+     82.6,
+     "Kitabnya dicetak di Kaherah"
+    ],
+    [
+     85.5,
+     "Dibaca di pesantren dan negeri-negeri Islam"
+    ],
+    [
+     90.8,
+     "Menurut riwayat, menolak undangan mengajar di luar negeri"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Jampes, 1952"
+    ],
+    [
+     98.5,
+     "Usianya sekitar lima puluh satu tahun"
+    ],
+    [
+     102.5,
+     "★ Bukti ulama pesantren mampu menulis untuk dunia"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "counter",
+   "a": 64.8,
+   "b": 69.2,
+   "label": "SIRAJ ATH-THALIBIN",
+   "from": 0,
+   "to": 800,
+   "unit": "halaman",
+   "sub": "Lebih daripada itu, dalam dua jilid mengikut cetakan yang beredar."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "HADIS TENTANG TAUBAT",
+   "ar": "التَّائِبُ مِنَ الذَّنْبِ|كَمَنْ لَا ذَنْبَ لَهُ",
+   "tr": "\"Orang yang bertaubat daripada dosa seperti orang yang tiada dosa baginya.\"",
+   "src": "Riwayat Ibnu Majah"
+  },
+  {
+   "type": "books",
+   "a": 88.8,
+   "b": 93.8,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "سراج|الطالبين",
+     "Siraj ath-Thalibin",
+     "Syarah Minhaj al-'Abidin",
+     0
+    ],
+    [
+     "مناهج|الإمداد",
+     "Manahij al-Imdad",
+     "Syarah Irsyad al-'Ibad",
+     1
+    ],
+    [
+     "تصريح|العبارات",
+     "Tashrih al-'Ibarat",
+     "Ilmu falak",
+     2
+    ]
+   ]
+  }
+ ],
+ "timeline": {
+  "start": 1901,
+  "end": 1952,
+  "unit": "M",
+  "markers": [
+   [
+    1901,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1932,
+    "Siraj",
+    "center",
+    0
+   ],
+   [
+    1952,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1901,
+   1952
+  ],
+  "keys": [
+   [
+    0,
+    1901
+   ],
+   [
+    21,
+    1901
+   ],
+   [
+    35,
+    1915
+   ],
+   [
+    43.6,
+    1918
+   ],
+   [
+    50.5,
+    1924
+   ],
+   [
+    61,
+    1928
+   ],
+   [
+    70,
+    1932
+   ],
+   [
+    82.6,
+    1934
+   ],
+   [
+    94.5,
+    1952
+   ],
+   [
+    120,
+    1952
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan percaya",
+  "pintu taubat terbuka"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ"
+  ],
+  "tr": [
+   "\"Janganlah kamu",
+   "berputus asa",
+   "daripada rahmat Allah.\""
+  ],
+  "trSize": 44,
+  "src": "— Surah az-Zumar, ayat 53",
+  "next": {
+   "label": "EPISOD 121",
+   "lines": [
+    "Mufti Pulau Pinang",
+    "dan tarikh",
+    "kemerdekaan"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbana zalamna anfusana wa in lam taghfir lana wa tarhamna**. / /\nPemuda yang gemar berjudi bertaubat, lalu menulis kitab yang dicetak di Mesir."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua belas, episod seratus dua puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ihsan Jampes**, rahimahullah — penulis Siraj ath-Thalibin."
+  ],
+  [
+   "Pemuda Jampes",
+   "0:21–0:42",
+   "Beliau lahir di Jampes, Kediri, pada tahun seribu sembilan ratus satu, anak Kiai Dahlan, pengasas Pesantren Jampes. Ketika muda beliau gemar menonton wayang dan berjudi. Menurut riwayat, beliau bertaubat selepas sebuah mimpi."
+  ],
+  [
+   "Dari pesantren ke pesantren",
+   "0:42–0:56",
+   "Beliau belajar sebentar dengan Kiai Kholil Bangkalan, juga di Bendo Pare, Jamsaren dan pesantren-pesantren lain. Beliau tidak pernah belajar di luar tanah Jawa."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan percaya pintu taubat sentiasa terbuka."
+  ],
+  [
+   "Siraj ath-Thalibin",
+   "1:00–1:20",
+   "Beliau memimpin Pesantren Jampes selepas ayahnya wafat, lalu menulis Siraj ath-Thalibin, syarah Minhaj al-'Abidin karya Imam al-Ghazali, lebih lapan ratus halaman dalam bahasa Arab yang fasih. Sabda Nabi: *Orang yang bertaubat daripada dosa seperti orang yang tiada dosa baginya.*"
+  ],
+  [
+   "Sampai ke Mesir",
+   "1:20–1:34",
+   "Kitab itu dicetak di Kaherah dan dibaca di pesantren serta negeri-negeri Islam. Menurut riwayat, beliau menolak undangan mengajar di luar negeri, memilih kekal di pesantrennya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Jampes pada tahun seribu sembilan ratus lima puluh dua, dalam usia sekitar lima puluh satu tahun — bukti ulama pesantren mampu menulis untuk dunia."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Janganlah kamu berputus asa daripada rahmat Allah.\"* / /\nEpisod seterusnya: Mufti Pulau Pinang dan tarikh kemerdekaan."
+  ]
+ ],
+ "pron": "**Ihsan Jampes** (Ih-san Jam-pes), **Siraj ath-Thalibin** (Si-raj ath-Tha-li-bin), **Minhaj al-'Abidin** (Min-haj al-'A-bi-din), **Jamsaren** (Jam-sa-ren).",
+ "notes": [
+  "KH Ihsan bin Muhammad Dahlan al-Jampesi; lahir 1901 M di Jampes, Kediri; wafat 1952 M (Martin van Bruinessen, Kitab Kuning; biografi Pesantren Jampes).",
+  "Masa muda gemar wayang dan judi, lalu bertaubat — riwayat keluarga pesantren.",
+  "Belajar di pesantren Bendo (Pare), Jamsaren (Solo), Bangkalan (Kiai Kholil), dan lain-lain; tidak belajar ke luar negeri — van Bruinessen.",
+  "Siraj ath-Thalibin 'ala Minhaj al-'Abidin ila Jannat Rabb al-'Alamin; siap sekitar 1932; dicetak di Kaherah (Mustafa al-Babi al-Halabi) — van Bruinessen.",
+  "Kisah undangan mengajar di luar negeri — riwayat popular, tidak dapat dipastikan.",
+  "Hadis 'التائب من الذنب كمن لا ذنب له' — Ibnu Majah.",
+  "Ayat az-Zumar 53."
+ ],
+ "refs": "Martin van Bruinessen, *Kitab Kuning, Pesantren dan Tarekat*; KH Ihsan Jampes, *Siraj ath-Thalibin*; riwayat Pesantren Jampes, Kediri.",
+ "caption": "Ucapkanlah: Rabbana zalamna anfusana wa in lam taghfir lana wa tarhamna 🤍\n\nKetika muda beliau gemar berjudi. Setelah bertaubat, beliau belajar dari pesantren ke pesantren di Jawa — tidak pernah ke luar negeri — lalu menulis Siraj ath-Thalibin, syarah kitab al-Ghazali yang dicetak di Kaherah.\n\nInilah Syeikh Ihsan Jampes rahimahullah.\n\n\"Janganlah kamu berputus asa daripada rahmat Allah.\"\n\nMengenal Ulama Dunia · Musim 12 · Episod 120\nIkuti untuk episod seterusnya.\n\n#ihsanjampes #sirajaththalibin #pesantren #taubat #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pemuda yang Bertaubat lalu Menyalakan Pelita: Syeikh Ihsan Jampes rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbana zalamna anfusana wa in lam taghfir lana wa tarhamna.\n\nSebermula di Jampes, negeri Kediri, lahirlah Ihsan anak Kiai Dahlan, yang pada mudanya lalai dengan wayang dan judi.\n\nSyahdan bertaubatlah ia, lalu berguru dari pesantren ke pesantren di tanah Jawa.\n\nHatta dikarangnya Siraj ath-Thalibin dalam bahasa Arab yang fasih, lalu dicetak orang di negeri Mesir.\n\n\"Janganlah kamu berputus asa daripada rahmat Allah.\"\n\nMengenal Ulama Dunia · Musim 12 · Episod 120\n#ihsanjampes #hikayatulama #mengenalulama #kediri #nusantara"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 120",
+  "ar": "سراج الطالبين",
+  "t1": "Syeikh ",
+  "t2": "Ihsan Jampes",
+  "tag": "Penulis Siraj ath-Thalibin",
+  "years": "1901 – 1952 M",
+  "doa": "rahimahullah",
+  "cam": [
+   111.6,
+   -7.35,
+   7000
+  ],
+  "hl": [
+   "360"
+  ],
+  "pts": {
+   "Jampes": [
+    111.98,
+    -7.83
+   ],
+   "Bangkalan": [
+    112.73,
+    -7.03
+   ],
+   "Semarang": [
+    110.42,
+    -6.99
+   ]
+  },
+  "route": [
+   "Jampes",
+   "Bangkalan",
+   "Semarang",
+   "Jampes"
+  ],
+  "star": "Jampes",
+  "off": {
+   "Jampes": [
+    0,
+    30,
+    "center"
+   ],
+   "Bangkalan": [
+    16,
+    8,
+    "left"
+   ],
+   "Semarang": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}
