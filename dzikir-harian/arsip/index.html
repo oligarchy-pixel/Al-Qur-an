@@ -60,7 +60,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
     <div>
       <p class="ar">ذِكْرُ اللهِ كُلَّ يَوْمٍ</p>
       <h1>Arsip Dzikir Harian: 60 video siap unggah</h1>
-      <p>Enam puluh animasi dzikir dan doa harian dalam empat seri, masing-masing dengan gaya visual sendiri. Format 9:16 Full HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan suara bacaan dan tempo yang tenang. Setiap video punya cover dan caption lengkap dengan dalil.</p>
+      <p>Enam puluh episode animasi dzikir dan doa harian, dari episode 1 sampai 60, masing-masing dengan gaya visual sendiri. Format 9:16 Full HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan suara bacaan dan tempo yang tenang. Setiap video punya cover dan caption lengkap dengan dalil.</p>
       <div class="row">
         <button class="main" id="zipCC">Unduh semua cover + caption (ZIP)</button>
         <button id="copyAll">Salin semua caption</button>
@@ -143,7 +143,7 @@ const caps = {};
 const $ = id => document.getElementById(id);
 const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 2600); };
 
-$("strip").innerHTML = V.filter(v => ["36","40","44","48","51","54","55","56","59","60"].includes(v.n)).map(v => `<img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" data-go="v${v.n}" loading="lazy">`).join("");
+$("strip").innerHTML = V.filter(v => ["01","02","07","12","22","36","40","48","54","60"].includes(v.n)).map(v => `<img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" data-go="v${v.n}" loading="lazy">`).join("");
 const card = v => `
 <article id="v${v.n}">
   <video src="media/${v.slug}.mp4" poster="media/${v.slug}_cover.jpg" controls preload="none" playsinline></video>
@@ -161,7 +161,7 @@ const card = v => `
     </div>
   </div>
 </article>`;
-$("grid").innerHTML = [["Seri 4 · 41–60", V.slice(40)], ["Seri 3 · 21–40", V.slice(20, 40)], ["Seri 2 · 11–20", V.slice(10, 20)], ["Seri 1 · 01–10", V.slice(0, 10)]].map(([h, L]) => `<h2 class="sec">${h}</h2>` + L.map(card).join("")).join("");
+$("grid").innerHTML = `<h2 class="sec">Episode 01–60</h2>` + V.map(card).join("");
 
 V.forEach(v => fetch(`media/${v.slug}_caption.txt`).then(r => r.text()).then(tx => { caps[v.n] = tx; $("cap" + v.n).textContent = tx; }).catch(() => { $("cap" + v.n).textContent = "Caption gagal dimuat."; }));
 
