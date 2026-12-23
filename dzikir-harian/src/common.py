@@ -457,7 +457,16 @@ def voice_len(name):
 
 
 def with_voice(bed, sfx_track, events, sfx_gain=0.45, voice_gain=1.0, duck=0.45):
-    """events: [(t, nama_klip)]. Ambient diredam saat suara terdengar."""
+    """events: [(t, nama_klip)]. Tanpa suara AI: hanya latar + SFX, ditambah
+    ketukan biji tasbih lembut setiap bacaan muncul sebagai penanda hitungan."""
+    tick = np.zeros_like(bed)
+    for j, (t, name) in enumerate(events):
+        place(tick, sfx("bead", 3000 + j), t, 0.22)
+    tick = reverb(tick, 0.9, 0.12, seed=11)
+    return bed + sfx_track * sfx_gain + tick
+
+
+def _with_voice_old(bed, sfx_track, events, sfx_gain=0.45, voice_gain=1.0, duck=0.45):
     v = np.zeros_like(bed)
     env = np.zeros(len(bed), np.float32)
     for t, name in events:
