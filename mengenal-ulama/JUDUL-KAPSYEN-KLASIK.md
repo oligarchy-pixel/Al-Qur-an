@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 123. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 133. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -131,6 +131,16 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 121 | Hikayat Mufti Pulau Pinang dan Tarikh Merdeka: Syeikh Abdullah Fahim rahimahullah |
 | 122 | Hikayat Anak Padang Musnid Sekalian Dunia: Syeikh Yasin al-Fadani rahimahullah |
 | 123 | Hikayat Penyusun Kamus Bergambar: Syeikh Idris al-Marbawi rahimahullah |
+| 124 | Hikayat Anak Bangsawan yang Menuai Gandum: Imam Ibrahim bin Adham rahimahullah |
+| 125 | Hikayat Penyamun yang Menjadi 'Abid Tanah Haram: Imam Fudhail bin 'Iyadh rahimahullah |
+| 126 | Hikayat Zahid Karkh yang Memiliki Puncak Ilmu: Syeikh Ma'ruf al-Karkhi rahimahullah |
+| 127 | Hikayat Zahid Berkaki Ayam yang Memuliakan Nama Tuhannya: Imam Bisyr al-Hafi rahimahullah |
+| 128 | Hikayat Imam yang Menghisab Dirinya: Imam al-Harith al-Muhasibi rahimahullah |
+| 129 | Hikayat Penghulu Ahli Hati yang Berpegang pada Kitab dan Sunnah: Imam al-Junaid al-Baghdadi rahimahullah |
+| 130 | Hikayat Pengarang Santapan Hati: Imam Abu Thalib al-Makki rahimahullah |
+| 131 | Hikayat Pengarang ar-Risalah dari Negeri Naisabur: Imam al-Qusyairi rahimahullah |
+| 132 | Hikayat Pengembara dari Pergunungan Maghribi: Imam Abu al-Hasan asy-Syadzili rahimahullah |
+| 133 | Hikayat Pengarang Kitab al-Hikam, Penutup Musim Pelita Hati: Imam Ibnu 'Athaillah as-Sakandari rahimahullah |
 
 ---
 
@@ -2725,4 +2735,216 @@ Hatta pulanglah ia ke tanah air dalam usia tua, dan kamusnya kekal di tangan pen
 
 Mengenal Ulama Dunia · Musim 12 · Episod 123 · Tamat Musim
 #almarbawi #hikayatulama #mengenalulama #kamus #nusantara
+```
+
+## Episod 124: Imam Ibrahim bin Adham
+
+**Judul:** Hikayat Anak Bangsawan yang Menuai Gandum: Imam Ibrahim bin Adham rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummarzuqna halalan thayyiba.
+
+Sebermula di negeri Balkh adalah seorang anak bangsawan bernama Ibrahim bin Adham, hidup dalam kemewahan.
+
+Syahdan menurut riwayat insaflah ia, lalu ditinggalkannya istana dan berhijrah ke Syam, menuai gandum dengan tangannya sendiri.
+
+Hatta wafatlah ia dalam perjalanan jihad, dan namanya disebut orang sebagai lambang zuhud hingga kini.
+
+"Makanlah yang baik-baik dan beramallah dengan amal soleh."
+
+Mengenal Ulama Dunia · Musim 13 · Episod 124
+#ibrahimbinadham #hikayatulama #mengenalulama #zuhud #syam
+```
+
+## Episod 125: Imam Fudhail bin 'Iyadh
+
+**Judul:** Hikayat Penyamun yang Menjadi 'Abid Tanah Haram: Imam Fudhail bin 'Iyadh rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullaha wa atubu ilaih.
+
+Sebermula adalah Fudhail bin 'Iyadh, pada masa mudanya seorang penyamun di jalanan Khurasan.
+
+Syahdan pada suatu malam didengarnya orang membaca ayat Allah, lalu berkatalah ia: Benar, wahai Tuhanku, sudah tiba masanya.
+
+Hatta menuntutlah ia di Kufah dan menetap di Makkah, menjadi guru kepada Imam asy-Syafi'i dan menasihati khalifah hingga menangis.
+
+"Belum tibakah masanya bagi orang beriman untuk khusyuk hati mereka?"
+
+Mengenal Ulama Dunia · Musim 13 · Episod 125
+#fudhailbiniyadh #hikayatulama #mengenalulama #taubat #makkah
+```
+
+## Episod 126: Syeikh Ma'ruf al-Karkhi
+
+**Judul:** Hikayat Zahid Karkh yang Memiliki Puncak Ilmu: Syeikh Ma'ruf al-Karkhi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummarzuqna khasyatak.
+
+Sebermula di Karkh, negeri Baghdad, adalah seorang zahid bernama Ma'ruf, yang doanya mustajab dan majlisnya penuh nasihat.
+
+Syahdan ditanya orang kepada Imam Ahmad akan ilmunya, maka jawab Imam: padanya ada puncak ilmu, iaitu takut kepada Allah.
+
+Hatta daripada muridnya Sari as-Saqathi lahirlah al-Junaid, maka bersambunglah pelita hati di negeri Baghdad.
+
+"Yang takut kepada Allah hanyalah para ulama."
+
+Mengenal Ulama Dunia · Musim 13 · Episod 126
+#marufalkarkhi #hikayatulama #mengenalulama #zuhud #baghdad
+```
+
+## Episod 127: Imam Bisyr al-Hafi
+
+**Judul:** Hikayat Zahid Berkaki Ayam yang Memuliakan Nama Tuhannya: Imam Bisyr al-Hafi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Bismillahir-rahmanir-rahim.
+
+Sebermula di negeri Marw lahirlah Bisyr bin al-Harits, yang menurut riwayat memungut kertas bertulis nama Allah lalu diharumkannya.
+
+Syahdan berpindahlah ia ke Baghdad, menuntut hadis dan berjalan tanpa alas kaki, maka digelar orang al-Hafi.
+
+Hatta Imam Ahmad sendiri memuliakannya, dan tatkala wafat jenazahnya diiringi lautan manusia.
+
+"Memuliakan syiar Allah itu daripada ketakwaan hati."
+
+Mengenal Ulama Dunia · Musim 13 · Episod 127
+#bisyralhafi #hikayatulama #mengenalulama #zuhud #baghdad
+```
+
+## Episod 128: Imam al-Harith al-Muhasibi
+
+**Judul:** Hikayat Imam yang Menghisab Dirinya: Imam al-Harith al-Muhasibi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma ashlih qulubana.
+
+Sebermula di negeri Basrah lahirlah al-Harith bin Asad, yang kemudian menetap di Baghdad menuntut ilmu.
+
+Syahdan sentiasalah ia menghisab dirinya sebelum dihisab, maka digelar orang al-Muhasibi, dan dikarangnya kitab ar-Ri'ayah tentang penyakit hati.
+
+Hatta kitab-kitabnya menjadi pelita bagi ulama kemudian, Imam al-Ghazali antaranya.
+
+"Hendaklah setiap diri melihat apa yang disediakan untuk hari esok."
+
+Mengenal Ulama Dunia · Musim 13 · Episod 128
+#almuhasibi #hikayatulama #mengenalulama #muhasabah #baghdad
+```
+
+## Episod 129: Imam al-Junaid al-Baghdadi
+
+**Judul:** Hikayat Penghulu Ahli Hati yang Berpegang pada Kitab dan Sunnah: Imam al-Junaid al-Baghdadi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummahdinash-shirathal-mustaqim.
+
+Sebermula di negeri Baghdad adalah al-Junaid bin Muhammad, anak peniaga kaca, dididik bapa saudaranya Sari as-Saqathi.
+
+Syahdan berfatwalah ia pada usia muda, lalu digelar orang penghulu golongan sufi; maka katanya: ilmu kami terikat dengan al-Qur'an dan as-Sunnah.
+
+Hatta wafatlah ia sambil membaca al-Qur'an, dan dikebumikan di sisi gurunya.
+
+"Jika kamu mencintai Allah, ikutilah aku."
+
+Mengenal Ulama Dunia · Musim 13 · Episod 129
+#aljunaid #hikayatulama #mengenalulama #sunnah #baghdad
+```
+
+## Episod 130: Imam Abu Thalib al-Makki
+
+**Judul:** Hikayat Pengarang Santapan Hati: Imam Abu Thalib al-Makki rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma ahyi qulubana bidzikrik.
+
+Sebermula adalah Abu Thalib, membesar di Tanah Haram Makkah, lalu berguru di Basrah akan ilmu hati.
+
+Syahdan menetaplah ia di Baghdad dan dikarangnya kitab Qut al-Qulub, yakni santapan hati, tentang zikir dan muamalah dengan Tuhan.
+
+Hatta kitab itu tersebar dari Andalus hingga Khurasan, dan Imam al-Ghazali pun mengambil daripadanya.
+
+"Dengan mengingati Allah hati menjadi tenang."
+
+Mengenal Ulama Dunia · Musim 13 · Episod 130
+#abuthalibalmakki #hikayatulama #mengenalulama #qutalqulub #baghdad
+```
+
+## Episod 131: Imam al-Qusyairi
+
+**Judul:** Hikayat Pengarang ar-Risalah dari Negeri Naisabur: Imam al-Qusyairi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Ustuwa, negeri Khurasan, lahirlah 'Abdul Karim bin Hawazin, yatim sejak kecil.
+
+Syahdan datanglah ia ke Naisabur kerana urusan cukai kampungnya, lalu bertemu gurunya ad-Daqqaq, yang menyuruhnya menuntut syariat dahulu.
+
+Hatta dikarangnya ar-Risalah, menyeru agar ilmu hati terikat dengan syariat, dan kitab itu dibaca orang hingga kini.
+
+"Beruntunglah orang yang menyucikan jiwanya."
+
+Mengenal Ulama Dunia · Musim 13 · Episod 131
+#alqusyairi #hikayatulama #mengenalulama #arrisalah #naisabur
+```
+
+## Episod 132: Imam Abu al-Hasan asy-Syadzili
+
+**Judul:** Hikayat Pengembara dari Pergunungan Maghribi: Imam Abu al-Hasan asy-Syadzili rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Hasbunallahu wa ni'mal wakil.
+
+Sebermula di pergunungan Ghumarah, negeri Maghribi, lahirlah 'Ali bin 'Abdillah, lalu berguru kepada 'Abdussalam bin Masyisy.
+
+Syahdan tinggallah ia di Syadzilah dekat Tunis, kemudian berhijrah ke Iskandariah, dan majlisnya dihadiri ulama besar negeri Mesir.
+
+Hatta wafatlah ia di gurun timur dalam perjalanan ke Makkah, dan jalannya diteruskan murid-muridnya.
+
+"Sesiapa bertawakal kepada Allah, Dia mencukupinya."
+
+Mengenal Ulama Dunia · Musim 13 · Episod 132
+#asysyadzili #hikayatulama #mengenalulama #tawakal #iskandariah
+```
+
+## Episod 133: Imam Ibnu 'Athaillah as-Sakandari
+
+**Judul:** Hikayat Pengarang Kitab al-Hikam, Penutup Musim Pelita Hati: Imam Ibnu 'Athaillah as-Sakandari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La haula wa la quwwata illa billah.
+
+Sebermula di negeri Iskandariah lahirlah Ahmad bin Muhammad bin 'Athaillah, seorang faqih yang pada mulanya mengingkari jalan ahli hati.
+
+Syahdan bertemulah ia dengan Abu al-'Abbas al-Mursi, lalu berguru dua belas tahun lamanya, dan dikarangnya kitab al-Hikam.
+
+Hatta kitab itu sampai ke Tanah Melayu dan masih dibaca di surau dan pondok hingga hari ini.
+
+"Janganlah kamu berputus asa daripada rahmat Allah."
+
+Maka tamatlah Musim 13. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 13 · Episod 133
+#ibnuathaillah #hikayatulama #mengenalulama #alhikam #iskandariah
 ```
