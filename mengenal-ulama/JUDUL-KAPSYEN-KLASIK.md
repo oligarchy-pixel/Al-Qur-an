@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 103. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 123. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -111,6 +111,26 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 101 | Hikayat 'Allamah Tabi'in yang Menghafal Tanpa Menulis: Imam 'Amir asy-Sya'bi rahimahullah |
 | 102 | Hikayat Pembuku Hadis yang Pertama: Imam Ibnu Syihab az-Zuhri rahimahullah |
 | 103 | Hikayat Khalifah yang Adil, Khulafa' ar-Rasyidin Kelima: 'Umar bin 'Abdul 'Aziz rahimahullah |
+| 104 | Hikayat Hafiz Samarqand yang Menolak Dunia: Imam ad-Darimi rahimahullah |
+| 105 | Hikayat Imam Para Imam dari Naisabur: Imam Ibnu Khuzaimah rahimahullah |
+| 106 | Hikayat Hafiz Sijistan yang Mewakafkan Kitabnya: Imam Ibnu Hibban rahimahullah |
+| 107 | Hikayat Hafiz Baghdad yang Tunggal Zamannya: Imam ad-Daraqutni rahimahullah |
+| 108 | Hikayat Penyusun al-Mustadrak dari Naisabur: Imam al-Hakim rahimahullah |
+| 109 | Hikayat Tiga Doa di Telaga Zamzam: al-Khathib al-Baghdadi rahimahullah |
+| 110 | Hikayat Penyusun Pintu Ilmu Hadis: Imam Ibnu ash-Shalah rahimahullah |
+| 111 | Hikayat Penjaga Nama Para Perawi: Imam al-Mizzi rahimahullah |
+| 112 | Hikayat Anak Tukang Emas Penulis Sejarah Umat: Imam adz-Dzahabi rahimahullah |
+| 113 | Hikayat Pensyarah Hadis yang Menyediakan Kuburnya: Imam Ibnu Rajab rahimahullah |
+| 114 | Hikayat Syeikh al-Islam dari Ranir di Negeri Aceh: Syeikh Nuruddin ar-Raniri rahimahullah |
+| 115 | Hikayat Tuan Guru di Pulau Manis: Syeikh 'Abdul Malik rahimahullah |
+| 116 | Hikayat Permata Banjar Penulis ad-Durr an-Nafis: Syeikh Muhammad Nafis rahimahullah |
+| 117 | Hikayat Guru Para Kiai dari Bangkalan: Syaikhona Kholil rahimahullah |
+| 118 | Hikayat Ulama Paloh Pelindung Pahlawan: Tok Ku Paloh rahimahullah |
+| 119 | Hikayat Ahli Falak Penunjuk Kiblat: Syeikh Tahir Jalaluddin rahimahullah |
+| 120 | Hikayat Pemuda yang Bertaubat lalu Menyalakan Pelita: Syeikh Ihsan Jampes rahimahullah |
+| 121 | Hikayat Mufti Pulau Pinang dan Tarikh Merdeka: Syeikh Abdullah Fahim rahimahullah |
+| 122 | Hikayat Anak Padang Musnid Sekalian Dunia: Syeikh Yasin al-Fadani rahimahullah |
+| 123 | Hikayat Penyusun Kamus Bergambar: Syeikh Idris al-Marbawi rahimahullah |
 
 ---
 
@@ -2285,4 +2305,424 @@ Hatta dalam dua tahun setengah, tiadalah lagi orang miskin yang mahu menerima za
 
 Mengenal Ulama Dunia · Musim 10 · Episod 103 · Penutup musim
 #umarbinabdulaziz #hikayatulama #mengenalulama #khalifah #keadilan
+```
+
+## Episod 104: Imam ad-Darimi
+
+**Judul:** Hikayat Hafiz Samarqand yang Menolak Dunia: Imam ad-Darimi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'ni bima 'allamtani wa 'allimni ma yanfa'uni.
+
+Sebermula di negeri Samarqand lahirlah 'Abdullah ad-Darimi, lalu merantau ke Haramain, Iraq, Syam dan Mesir menuntut sanad yang tinggi.
+
+Syahdan pulanglah ia menjadi hafiz negerinya, dan disusunnya Sunan ad-Darimi.
+
+Hatta dipaksa menjadi qadhi, diadilinya satu perkara lalu diletakkannya jawatan itu, kerana takut akan Tuhannya.
+
+"Apa yang dibawa Rasul kepadamu maka terimalah."
+
+Mengenal Ulama Dunia · Musim 11 · Episod 104
+#addarimi #hikayatulama #mengenalulama #hadis #samarqand
+```
+
+## Episod 105: Imam Ibnu Khuzaimah
+
+**Judul:** Hikayat Imam Para Imam dari Naisabur: Imam Ibnu Khuzaimah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma inni as'aluka 'ilman nafi'an wa rizqan wasi'a.
+
+Sebermula di negeri Naisabur lahirlah Muhammad bin Ishaq bin Khuzaimah, menghafal Al-Qur'an sejak kecil lalu merantau ke Iraq, Syam dan Mesir.
+
+Syahdan diminumnya air zamzam seraya memohon ilmu yang bermanfaat, maka dikabulkan Allah doanya.
+
+Hatta lebih seratus empat puluh kitab dikarangnya, dan digelarlah ia imam para imam.
+
+"Allah mengangkat orang-orang yang beriman dan orang yang diberi ilmu beberapa darjat."
+
+Mengenal Ulama Dunia · Musim 11 · Episod 105
+#ibnukhuzaimah #hikayatulama #mengenalulama #hadis #naisabur
+```
+
+## Episod 106: Imam Ibnu Hibban
+
+**Judul:** Hikayat Hafiz Sijistan yang Mewakafkan Kitabnya: Imam Ibnu Hibban rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi hab li hukman wa alhiqni bis-salihin.
+
+Sebermula di negeri Bust lahirlah Muhammad bin Hibban, lalu berguru kepada Ibnu Khuzaimah dan merantau hingga Iskandariah.
+
+Syahdan lebih dua ribu guru ditulisnya hadis, dan menjadilah ia qadhi di Samarqand.
+
+Hatta pulanglah ia ke Bust, dibinanya rumah ilmu dan diwakafkannya kitab-kitabnya bagi penuntut sesudahnya.
+
+"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama."
+
+Mengenal Ulama Dunia · Musim 11 · Episod 106
+#ibnuhibban #hikayatulama #mengenalulama #hadis #sijistan
+```
+
+## Episod 107: Imam ad-Daraqutni
+
+**Judul:** Hikayat Hafiz Baghdad yang Tunggal Zamannya: Imam ad-Daraqutni rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummarzuqni hifzan wa fahma.
+
+Sebermula di kampung Dar al-Quthn, Baghdad, lahirlah 'Ali bin 'Umar, menuntut hadis sejak kecil.
+
+Syahdan dituduh orang ia tiada mendengar, lalu dibacanya semula lapan belas hadis dengan sanadnya, tiada tersilap satu pun.
+
+Hatta menjadilah ia tunggal pada zamannya dalam hafalan, kefahaman dan wara'.
+
+"Sesungguhnya Kamilah yang menurunkan peringatan, dan Kamilah yang benar-benar memeliharanya."
+
+Mengenal Ulama Dunia · Musim 11 · Episod 107
+#addaraqutni #hikayatulama #mengenalulama #hadis #baghdad
+```
+
+## Episod 108: Imam al-Hakim an-Naisaburi
+
+**Judul:** Hikayat Penyusun al-Mustadrak dari Naisabur: Imam al-Hakim rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Naisabur lahirlah Abu 'Abdillah al-Hakim, dibawa ayahnya ke majlis hadis sejak berumur sembilan tahun.
+
+Syahdan merantaulah ia ke Iraq dan Hijaz, hingga hampir dua ribu syeikh menjadi gurunya.
+
+Hatta dikarangnya al-Mustadrak dan Ma'rifat 'Ulum al-Hadits, menjaga sanad yang menjadi sebahagian daripada agama.
+
+"Wahai orang-orang yang beriman, jika datang kepadamu orang fasiq membawa berita, selidikilah."
+
+Mengenal Ulama Dunia · Musim 11 · Episod 108
+#alhakim #hikayatulama #mengenalulama #hadis #naisabur
+```
+
+## Episod 109: Al-Khathib al-Baghdadi
+
+**Judul:** Hikayat Tiga Doa di Telaga Zamzam: al-Khathib al-Baghdadi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma inni as'aluka 'ilman nafi'a.
+
+Sebermula lahirlah Ahmad bin 'Ali, anak seorang khatib, lalu merantau ke Basrah, Naisabur dan Isfahan menuntut sanad.
+
+Syahdan diminumnya air zamzam seraya memohon tiga hajat: mengarang Tarikh Baghdad, mengimla' hadis di Jami' al-Mansur, dan berkubur di sisi Bisyr al-Hafi.
+
+Hatta dikabulkan Allah ketiga-tiganya, dan diwakafkannya segala kitabnya bagi umat.
+
+"Berdoalah kepada-Ku, nescaya Aku perkenankan bagimu."
+
+Mengenal Ulama Dunia · Musim 11 · Episod 109
+#alkhathib #hikayatulama #mengenalulama #hadis #baghdad
+```
+
+## Episod 110: Imam Ibnu ash-Shalah
+
+**Judul:** Hikayat Penyusun Pintu Ilmu Hadis: Imam Ibnu ash-Shalah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbisy-rah li sadri wa yassir li amri.
+
+Sebermula di negeri Syahrazur lahirlah 'Utsman anak ash-Shalah, belajar fiqh pada ayahandanya sejak kecil.
+
+Syahdan merantaulah ia ke Mosul, Baghdad dan Khurasan, lalu menetap di Damsyik menjadi syeikh Dar al-Hadits.
+
+Hatta diimla'kannya sebuah kitab yang membahagi ilmu hadis kepada enam puluh lima jenis, menjadi pintu bagi segala penuntut sesudahnya.
+
+"Wahai Tuhanku, tambahkanlah aku ilmu."
+
+Mengenal Ulama Dunia · Musim 11 · Episod 110
+#ibnushalah #hikayatulama #mengenalulama #hadis #damsyik
+```
+
+## Episod 111: Imam al-Mizzi
+
+**Judul:** Hikayat Penjaga Nama Para Perawi: Imam al-Mizzi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma inni a'udzu bika min 'ilmin la yanfa'.
+
+Sebermula di negeri Halab lahirlah Yusuf al-Mizzi, lalu dibesarkan di desa al-Mizzah dekat Damsyik.
+
+Syahdan merantaulah ia ke Mesir dan Hijaz, lalu dikarangnya Tahdzib al-Kamal yang menghimpun nama segala perawi.
+
+Hatta dua puluh empat tahun lamanya ia memimpin Dar al-Hadits, dan Ibnu Katsir menjadi menantunya.
+
+"Janganlah kamu mengikuti sesuatu yang kamu tidak mempunyai ilmu tentangnya."
+
+Mengenal Ulama Dunia · Musim 11 · Episod 111
+#almizzi #hikayatulama #mengenalulama #hadis #damsyik
+```
+
+## Episod 112: Imam adz-Dzahabi
+
+**Judul:** Hikayat Anak Tukang Emas Penulis Sejarah Umat: Imam adz-Dzahabi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbanagh-fir lana wa li ikhwaninal-ladzina sabaquna bil-iman.
+
+Sebermula di negeri Damsyik lahirlah Muhammad anak seorang tukang emas, lalu digelar orang adz-Dzahabi.
+
+Syahdan merantaulah ia ke Mesir dan Hijaz, lalu dikarangnya Siyar A'lam an-Nubala' dan Tarikh al-Islam.
+
+Hatta digelar oleh muridnya 'emas zamannya pada makna dan lafaz', walau buta matanya pada hujung usia.
+
+"Pada kisah-kisah mereka terdapat pengajaran bagi orang yang berakal."
+
+Mengenal Ulama Dunia · Musim 11 · Episod 112
+#adzdzahabi #hikayatulama #mengenalulama #sejarah #damsyik
+```
+
+## Episod 113: Imam Ibnu Rajab al-Hanbali
+
+**Judul:** Hikayat Pensyarah Hadis yang Menyediakan Kuburnya: Imam Ibnu Rajab rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma ahsin 'aqibatana fil-umuri kulliha.
+
+Sebermula di negeri Baghdad lahirlah 'Abdurrahman bin Rajab, lalu dibawa ayahandanya ke Damsyik menuntut ilmu.
+
+Syahdan dikarangnya Jami' al-'Ulum wal-Hikam dan Latha'if al-Ma'arif, yang melembutkan hati segala pembacanya.
+
+Hatta diriwayatkan dipintanya digali sebuah kubur, lalu berbaring ia di dalamnya, dan beberapa hari kemudian kembalilah ia ke rahmat Tuhannya.
+
+"Setiap yang bernyawa pasti akan merasai mati."
+
+Mengenal Ulama Dunia · Musim 11 · Episod 113 · Tamat Musim
+#ibnurajab #hikayatulama #mengenalulama #hadis #damsyik
+```
+
+## Episod 114: Syeikh Nuruddin ar-Raniri
+
+**Judul:** Hikayat Syeikh al-Islam dari Ranir di Negeri Aceh: Syeikh Nuruddin ar-Raniri rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbana taqabbal minna innaka antas-sami'ul-'alim.
+
+Sebermula di negeri Ranir, Gujarat, lahirlah Nuruddin Muhammad, menuntut ilmu di Tarim dan Haramain.
+
+Syahdan belayarlah ia ke Aceh Darussalam, lalu dirajakan sebagai Syeikh al-Islam oleh Sultan Iskandar Tsani.
+
+Hatta dikarangnya Sirat al-Mustaqim dan Bustan as-Salatin dalam bahasa Melayu, menjadi pelita bagi segala surau dan pondok.
+
+"Tunjukilah kami jalan yang lurus."
+
+Mengenal Ulama Dunia · Musim 12 · Episod 114
+#arraniri #hikayatulama #mengenalulama #aceh #nusantara
+```
+
+## Episod 115: Tok Pulau Manis
+
+**Judul:** Hikayat Tuan Guru di Pulau Manis: Syeikh 'Abdul Malik rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi awzi'ni an asykura ni'matak.
+
+Sebermula di Kampung Pauh, Hulu Terengganu, lahirlah 'Abdul Malik bin 'Abdullah, lalu belayar ke Aceh berguru kepada Syeikh 'Abdurrauf.
+
+Syahdan sampailah ia ke Makkah dan Madinah, menuntut ilmu pada Syeikh Ibrahim al-Kurani.
+
+Hatta pulanglah ia membuka pondok di Pulau Manis, dan disyarahkannya kitab al-Hikam dalam bahasa Melayu bagi anak negeri.
+
+"Dengan mengingati Allah, hati menjadi tenteram."
+
+Mengenal Ulama Dunia · Musim 12 · Episod 115
+#tokpulaumanis #hikayatulama #mengenalulama #terengganu #nusantara
+```
+
+## Episod 116: Syeikh Muhammad Nafis al-Banjari
+
+**Judul:** Hikayat Permata Banjar Penulis ad-Durr an-Nafis: Syeikh Muhammad Nafis rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma inni as'alukal-huda wat-tuqa wal-'afafa wal-ghina.
+
+Sebermula di negeri Martapura, Banjar, lahirlah Muhammad Nafis bin Idris, daripada zuriat bangsawan negeri.
+
+Syahdan belayarlah ia ke Makkah dan Madinah, lalu dikarangnya ad-Durr an-Nafis dalam bahasa Melayu, menghuraikan empat martabat tauhid.
+
+Hatta pulanglah ia ke Banjar, berdakwah hingga ke pedalaman Hulu Sungai, dan bermakam di Kelua.
+
+"Allah yang menciptakan kamu dan apa yang kamu perbuat."
+
+Mengenal Ulama Dunia · Musim 12 · Episod 116
+#muhammadnafis #hikayatulama #mengenalulama #banjar #nusantara
+```
+
+## Episod 117: Syaikhona Kholil Bangkalan
+
+**Judul:** Hikayat Guru Para Kiai dari Bangkalan: Syaikhona Kholil rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbij-'alni muqimas-salati wa min dzurriyyati.
+
+Sebermula di negeri Bangkalan, Madura, lahirlah Muhammad Kholil, berkelana dari pesantren ke pesantren lalu belayar ke Makkah.
+
+Syahdan pulanglah ia membuka pesantren, hingga daripadanya lahir sekalian kiai besar tanah Jawa.
+
+Hatta dikirimnya sebatang tongkat kepada muridnya, Kiai Hasyim Asy'ari, menjadi isyarat restu bagi suatu perjuangan.
+
+"Bertolong-tolonglah kamu dalam kebaikan dan takwa."
+
+Mengenal Ulama Dunia · Musim 12 · Episod 117
+#syaikhonakholil #hikayatulama #mengenalulama #madura #nusantara
+```
+
+## Episod 118: Tok Ku Paloh
+
+**Judul:** Hikayat Ulama Paloh Pelindung Pahlawan: Tok Ku Paloh rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Hasbunallahu wa ni'mal wakil.
+
+Sebermula di negeri Kuala Terengganu lahirlah Saiyid 'Abdul Rahman al-'Aidrus, anak kepada Tok Ku Tuan Besar.
+
+Syahdan menuntut ilmulah ia di Makkah, lalu pulang membuka pengajian di Paloh dan menjadi penasihat Sultan Zainal Abidin.
+
+Hatta tatkala pahlawan Pahang berundur ke Terengganu, dilindunginya mereka dan ditiupkannya semangat ke dada mereka.
+
+"Janganlah kamu lemah dan bersedih, kamulah yang paling tinggi jika kamu orang beriman."
+
+Mengenal Ulama Dunia · Musim 12 · Episod 118
+#tokkupaloh #hikayatulama #mengenalulama #terengganu #nusantara
+```
+
+## Episod 119: Syeikh Tahir Jalaluddin
+
+**Judul:** Hikayat Ahli Falak Penunjuk Kiblat: Syeikh Tahir Jalaluddin rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbana ma khalaqta hadza batilan subhanak.
+
+Sebermula di Ampek Angkek, negeri Minangkabau, lahirlah Muhammad Tahir, yatim sejak kecil, lalu dibawa ke Makkah pada umur sebelas tahun.
+
+Syahdan berguru ia kepada Syeikh Ahmad Khatib, dan menuntut ilmu falak di al-Azhar, lalu menerbitkan al-Imam di Singapura.
+
+Hatta dihitungnya dengan logaritma arah kiblat dan waktu solat, hingga dibetulkan arah masjid-masjid di negeri Melayu.
+
+"Maka hadapkanlah wajahmu ke arah Masjidil Haram."
+
+Mengenal Ulama Dunia · Musim 12 · Episod 119
+#tahirjalaluddin #hikayatulama #mengenalulama #falak #nusantara
+```
+
+## Episod 120: Syeikh Ihsan Jampes
+
+**Judul:** Hikayat Pemuda yang Bertaubat lalu Menyalakan Pelita: Syeikh Ihsan Jampes rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbana zalamna anfusana wa in lam taghfir lana wa tarhamna.
+
+Sebermula di Jampes, negeri Kediri, lahirlah Ihsan anak Kiai Dahlan, yang pada mudanya lalai dengan wayang dan judi.
+
+Syahdan bertaubatlah ia, lalu berguru dari pesantren ke pesantren di tanah Jawa.
+
+Hatta dikarangnya Siraj ath-Thalibin dalam bahasa Arab yang fasih, lalu dicetak orang di negeri Mesir.
+
+"Janganlah kamu berputus asa daripada rahmat Allah."
+
+Mengenal Ulama Dunia · Musim 12 · Episod 120
+#ihsanjampes #hikayatulama #mengenalulama #kediri #nusantara
+```
+
+## Episod 121: Syeikh Abdullah Fahim
+
+**Judul:** Hikayat Mufti Pulau Pinang dan Tarikh Merdeka: Syeikh Abdullah Fahim rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbij-'al hadzal-balada amina.
+
+Sebermula di Makkah al-Mukarramah lahirlah Abdullah Fahim, anak keluarga Patani, lalu mengajar di Masjidil Haram.
+
+Syahdan pulanglah ia ke Tanah Melayu, dibinanya madrasah di Kepala Batas, dan dilantik menjadi Mufti Pulau Pinang.
+
+Hatta menurut riwayat, dinasihatkannya tarikh tiga puluh satu Ogos, maka pada hari itulah merdekanya Tanah Melayu.
+
+"Jika kamu bersyukur, nescaya Aku akan menambah nikmat kepadamu."
+
+Mengenal Ulama Dunia · Musim 12 · Episod 121
+#abdullahfahim #hikayatulama #mengenalulama #merdeka #nusantara
+```
+
+## Episod 122: Syeikh Yasin al-Fadani
+
+**Judul:** Hikayat Anak Padang Musnid Sekalian Dunia: Syeikh Yasin al-Fadani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma wa alhiqni bis-salihin.
+
+Sebermula di Makkah al-Mukarramah lahirlah Muhammad Yasin, anak keluarga Padang, menuntut ilmu di ash-Shaulatiyyah dan Dar al-'Ulum.
+
+Syahdan dihimpunnya sanad daripada ratusan guru, hingga digelar orang Musnid ad-Dunya.
+
+Hatta dikunjunginya Nusantara memberi ijazah, dan sanadnya bersambung kepada sekalian penuntut di serata alam.
+
+"Tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam."
+
+Mengenal Ulama Dunia · Musim 12 · Episod 122
+#yasinalfadani #hikayatulama #mengenalulama #sanad #nusantara
+```
+
+## Episod 123: Syeikh Idris al-Marbawi
+
+**Judul:** Hikayat Penyusun Kamus Bergambar: Syeikh Idris al-Marbawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Iqra' wa rabbukal-akram.
+
+Sebermula di Misfalah, Makkah, lahirlah Muhammad Idris, anak keluarga Lubuk Merbau, lalu pulang mengaji di pondok-pondok Perak.
+
+Syahdan menuntutlah ia di al-Azhar dan menetap di Mesir puluhan tahun, lalu disusunnya kamus Arab-Melayu bergambar.
+
+Hatta pulanglah ia ke tanah air dalam usia tua, dan kamusnya kekal di tangan penuntut hingga kini.
+
+"Bacalah dengan nama Tuhanmu yang telah menciptakan."
+
+Mengenal Ulama Dunia · Musim 12 · Episod 123 · Tamat Musim
+#almarbawi #hikayatulama #mengenalulama #kamus #nusantara
 ```
