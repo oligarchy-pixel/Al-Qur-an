@@ -1,0 +1,559 @@
+{
+ "n": 160,
+ "slug": "ep160-syeikh-abdurrahman-shiddiq-al-banjari",
+ "epLabel": "MUSIM 16 · EPISOD 160",
+ "epTitle": "Episod 160",
+ "seriesSub": "Musim keenam belas · cahaya Nusantara II",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Abdurrahman Shiddiq al-Banjari",
+  "sub": "rahimahullah · Tuan Guru Sapat, Mufti Indragiri",
+  "medal": "البنجري",
+  "bioAr": "عبد الرحمن صديق البنجري",
+  "hsize": 40
+ },
+ "fullname": "Syeikh 'Abdurrahman Shiddiq al-Banjari (Tuan Guru Sapat)",
+ "bio": [
+  [
+   "Nama",
+   "'Abdurrahman Shiddiq"
+  ],
+  [
+   "Lahir",
+   "1857 M · Dalam Pagar, Martapura"
+  ],
+  [
+   "Wafat",
+   "1939 M · Sapat, Indragiri"
+  ],
+  [
+   "Jawatan",
+   "Mufti Kerajaan Indragiri"
+  ],
+  [
+   "Nasab",
+   "Zuriat Syeikh Arsyad al-Banjari"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Zuriat Syeikh Arsyad al-Banjari,",
+   "belajar di Makkah,",
+   "lalu mufti di Indragiri."
+  ],
+  "globe": [
+   124.8,
+   -8.4
+  ],
+  "points": [
+   [
+    114.85,
+    -3.41
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    114.85,
+    -3.41
+   ],
+   "label": "Dalam Pagar, Martapura · tempat lahir",
+   "hl": "360"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · menuntut ilmu",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    103.27,
+    -0.55
+   ],
+   "label": "Sapat, Indragiri · mufti",
+   "hl": "360"
+  },
+  "d": {
+   "ll": [
+    103.27,
+    -0.55
+   ],
+   "label": "Sapat, Indragiri · 1939",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   124.8,
+   -8.4,
+   330
+  ],
+  [
+   12.2,
+   119.82,
+   -5.91,
+   330
+  ],
+  [
+   13.6,
+   114.85,
+   -2.96,
+   330
+  ],
+  [
+   14.8,
+   114.85,
+   -2.96,
+   5600
+  ],
+  [
+   41.4,
+   114.85,
+   -2.96,
+   5700
+  ],
+  [
+   42.4,
+   77.34,
+   9.01,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   71.55,
+   10.44,
+   380
+  ],
+  [
+   61.8,
+   103.27,
+   -0.1,
+   5600
+  ],
+  [
+   94,
+   103.27,
+   -0.1,
+   6000
+  ],
+  [
+   120,
+   103.27,
+   -0.1,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6,
+   "sea": true
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MARTAPURA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Dalam Pagar, Martapura, 1857"
+    ],
+    [
+     25.5,
+     "Zuriat Syeikh Muhammad Arsyad al-Banjari"
+    ],
+    [
+     29.5,
+     "Dibesarkan dalam suasana pengajian keluarga"
+    ],
+    [
+     34,
+     "Belajar al-Qur'an dan kitab di kampung halaman"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT DI MAKKAH",
+   "items": [
+    [
+     43.6,
+     "Belayar ke Makkah menuntut ilmu"
+    ],
+    [
+     46.5,
+     "Berguru dengan ulama Masjid al-Haram"
+    ],
+    [
+     51,
+     "Pulang dan berdakwah di Pulau Bangka"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUFTI INDRAGIRI",
+   "items": [
+    [
+     61.8,
+     "Berhijrah ke Sapat, Indragiri, Riau"
+    ],
+    [
+     64.8,
+     "Membuka parit, kebun dan pengajian"
+    ],
+    [
+     70,
+     "★ Dilantik Mufti Kerajaan Indragiri"
+    ],
+    [
+     76,
+     "Murid-muridnya datang dari Riau hingga Tanah Melayu"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PENGARANG JAWI",
+   "items": [
+    [
+     80.5,
+     "Mengarang kitab Melayu tulisan Jawi"
+    ],
+    [
+     84.2,
+     "Syair Ibarat dan Khabar Kiamat"
+    ],
+    [
+     89.5,
+     "Menulis salasilah dan sejarah ulama Banjar"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Sapat, Indragiri, 1939"
+    ],
+    [
+     98.5,
+     "Dikebumikan di Sapat, Indragiri Hilir"
+    ],
+    [
+     102.5,
+     "★ Makamnya diziarahi hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MUFTI KERAJAAN INDRAGIRI",
+   "ar": "مُفْتِي إِنْدْرَاغِيرِي",
+   "tr": "\"Dari pengajiannya di Sapat, ilmu dan fatwa tersebar ke seluruh Indragiri dan sekitarnya.\"",
+   "src": "Sejarah Kesultanan Indragiri"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أسرار|الصلاة",
+     "Asrar ash-Shalah",
+     "Rahsia solat",
+     0
+    ],
+    [
+     "فتح|العالم",
+     "Fath al-'Alim",
+     "Adab menuntut ilmu",
+     1
+    ],
+    [
+     "شجرة|الأرشدية",
+     "Syajarah al-Arsyadiyyah",
+     "Salasilah ulama Banjar",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 82,
+   "unit": "tahun",
+   "plain": true,
+   "sub": "1857 – 1939 M"
+  }
+ ],
+ "timeline": {
+  "start": 1857,
+  "end": 1939,
+  "unit": "M",
+  "markers": [
+   [
+    1857,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1939,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1857,
+   1939
+  ],
+  "keys": [
+   [
+    0,
+    1857
+   ],
+   [
+    21,
+    1857
+   ],
+   [
+    34,
+    1870
+   ],
+   [
+    43.6,
+    1880
+   ],
+   [
+    61.8,
+    1910
+   ],
+   [
+    80.5,
+    1925
+   ],
+   [
+    94.5,
+    1939
+   ],
+   [
+    120,
+    1939
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Nusantara"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ"
+  ],
+  "tr": [
+   "\"Allah meninggikan",
+   "orang beriman dan orang berilmu",
+   "beberapa darjat.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Mujadilah, ayat 11",
+  "next": {
+   "label": "EPISOD 161",
+   "lines": [
+    "Ayahanda Buya Hamka,",
+    "pembaharu",
+    "dari Maninjau"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nZuriat Syeikh Arsyad al-Banjari, belajar di Makkah, lalu mufti di Indragiri."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keenam belas, episod seratus enam puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Abdurrahman Shiddiq al-Banjari**, rahimahullah — tuan Guru Sapat, Mufti Indragiri."
+  ],
+  [
+   "Anak martapura",
+   "0:21–0:42",
+   "Beliau lahir di Dalam Pagar, Martapura, pada tahun 1857, dan termasuk zuriat Syeikh Muhammad Arsyad al-Banjari. Beliau dibesarkan dalam suasana pengajian keluarga, belajar al-Qur'an dan kitab-kitab asas di kampung halamannya."
+  ],
+  [
+   "Menuntut di makkah",
+   "0:42–0:56",
+   "Beliau belayar ke Makkah, berguru dengan ulama Masjid al-Haram, kemudian pulang dan berdakwah di Pulau Bangka."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Nusantara."
+  ],
+  [
+   "Mufti indragiri",
+   "1:00–1:20",
+   "Kemudian beliau berhijrah ke Sapat, Indragiri, di Riau. Di sana beliau membuka parit, kebun dan pengajian, lalu dilantik menjadi Mufti Kerajaan Indragiri. Murid-muridnya datang dari Riau hingga Tanah Melayu."
+  ],
+  [
+   "Pengarang jawi",
+   "1:20–1:34",
+   "Beliau mengarang kitab Melayu tulisan Jawi, antaranya Syair Ibarat dan Khabar Kiamat, serta menulis salasilah dan sejarah ulama Banjar."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Sapat pada tahun 1939 dan dikebumikan di sana. Makamnya diziarahi orang hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"* / /\nEpisod seterusnya: ayahanda Buya Hamka, pembaharu dari Maninjau."
+  ]
+ ],
+ "pron": "**Shiddiq** (Shid-diq), **Martapura** (Mar-ta-pu-ra), **Sapat** (Sa-pat), **Indragiri** (In-dra-gi-ri).",
+ "notes": [
+  "Syeikh 'Abdurrahman Shiddiq al-Banjari, dikenali sebagai Tuan Guru Sapat; lahir 1857 M di Dalam Pagar, Martapura; wafat 1939 M di Sapat, Indragiri Hilir — biografi ulama Banjar.",
+  "Zuriat Syeikh Muhammad Arsyad al-Banjari (Episod 13).",
+  "Belajar di Makkah; berdakwah di Bangka sebelum ke Indragiri — dipermudah.",
+  "Mufti Kerajaan Indragiri.",
+  "Karya: Syair Ibarat dan Khabar Kiamat, Asrar ash-Shalah, Fath al-'Alim fi Tartib at-Ta'lim, Syajarah al-Arsyadiyyah.",
+  "Ayat al-Mujadilah 11."
+ ],
+ "refs": "Biografi ulama Banjar; kajian sejarah Kesultanan Indragiri; karya-karya Syeikh 'Abdurrahman Shiddiq.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nZuriat Syeikh Arsyad al-Banjari yang belajar di Makkah, berdakwah di Bangka, lalu menetap di Sapat dan menjadi Mufti Kerajaan Indragiri. Kitab-kitabnya ditulis dalam bahasa Melayu tulisan Jawi.\n\nInilah Syeikh Abdurrahman Shiddiq al-Banjari rahimahullah.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 16 · Episod 160\nIkuti untuk episod seterusnya.\n\n#abdurrahmanshiddiq #tuangurusapat #indragiri #ulamabanjar #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Tuan Guru Sapat yang Menjadi Mufti Indragiri: Syeikh Abdurrahman Shiddiq al-Banjari rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Martapura lahirlah 'Abdurrahman Shiddiq, daripada zuriat Syeikh Arsyad yang masyhur itu.\n\nSyahdan belayarlah ia ke Makkah menuntut ilmu, lalu kembali berdakwah di Bangka, kemudian menetap di Sapat negeri Indragiri.\n\nHatta dilantik ia menjadi mufti kerajaan, dan dikarangnya kitab-kitab Jawi yang dibaca anak negeri.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 16 · Episod 160\n#tuangurusapat #hikayatulama #mengenalulama #nusantara #banjar"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 160",
+  "ar": "عبد الرحمن صديق البنجري",
+  "t1": "Syeikh ",
+  "t2": "Abdurrahman Shiddiq al-Banjari",
+  "tag": "Mufti Indragiri",
+  "years": "1857 – 1939 M",
+  "doa": "rahimahullah",
+  "cam": [
+   109.06,
+   -2.28,
+   1532
+  ],
+  "hl": [
+   "360",
+   "682"
+  ],
+  "pts": {
+   "Martapura": [
+    114.85,
+    -3.41
+   ],
+   "Sapat": [
+    103.27,
+    -0.55
+   ]
+  },
+  "route": [
+   "Martapura",
+   "Sapat"
+  ],
+  "star": "Sapat",
+  "off": {
+   "Martapura": [
+    0,
+    -24,
+    "center"
+   ],
+   "Sapat": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
