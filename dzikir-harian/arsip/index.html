@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arsip Dzikir Harian</title>
-<meta name="claude:search" content="Arsip enam puluh video animasi dzikir harian vertikal 9:16 yang bisa diputar dan diunduh, lengkap dengan cover dan caption siap salin. Setiap kartu berisi pemutar video, tombol unduh video, cover dan caption, serta teks caption. Tampilan galeri gelap hijau zamrud dengan aksen emas, mirip katalog konten media sosial.">
+<meta name="claude:search" content="Halaman utama arsip sembilan puluh lima video animasi dzikir harian vertikal 9:16. Setiap kartu menampilkan cover, teks Arab, dalil, caption siap salin, serta tautan ke video kualitas asli Full HD yang dibagi dalam tiga bagian. Galeri gelap hijau zamrud dengan aksen emas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -22,6 +22,11 @@ header p{margin:0 0 18px;color:#c9d6cf;max-width:60ch}
 .strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
 .strip img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;display:block;cursor:pointer;border:1px solid #21483a}
 .row{display:flex;flex-wrap:wrap;gap:10px}
+header .lnk{color:#f2eee2;border-color:#3a6152}
+.poster{position:relative;display:block;aspect-ratio:9/16;background:#000}
+.poster img{width:100%;height:100%;object-fit:cover;display:block}
+.poster span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#e7bc5a;color:#10241c;font-weight:700;padding:12px 18px;border-radius:999px;white-space:nowrap}
+.btns a.main{grid-column:1/-1;justify-content:center;background:var(--btn);color:var(--btnink);border-color:transparent;font-size:14px}
 button,.lnk{font:600 15px/1 "Plus Jakarta Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
 button.main{background:var(--btn);color:var(--btnink);border-color:transparent}
 header button.main{background:#e7bc5a;color:#10241c}
@@ -60,10 +65,15 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
     <div>
       <p class="ar">ذِكْرُ اللهِ كُلَّ يَوْمٍ</p>
       <h1>Arsip Dzikir Harian: 95 video siap unggah</h1>
-      <p>Sembilan puluh lima episode animasi dzikir dan doa harian, dari episode 1 sampai 95, masing-masing dengan gaya visual sendiri. Format 9:16 Full HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan efek suara lembut (tanpa suara bacaan) dan tempo yang tenang. Setiap video punya cover dan caption lengkap dengan dalil.</p>
+      <p>Sembilan puluh lima episode animasi dzikir dan doa harian, dari episode 1 sampai 95, masing-masing dengan gaya visual sendiri. Format 9:16 Full HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan efek suara lembut (tanpa suara bacaan) dan tempo yang tenang. Setiap video punya cover dan caption lengkap dengan dalil. Video tersimpan dalam kualitas asli (tanpa kompres ulang), dibagi tiga bagian karena batas ukuran arsip; klik cover atau tombol tonton untuk membuka videonya.</p>
       <div class="row">
         <button class="main" id="zipCC">Unduh semua cover + caption (ZIP)</button>
         <button id="copyAll">Salin semua caption</button>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <a class="lnk" href="https://claude.ai/artifact/V4KfuhSnmoFNTx18gyUM8a">Video HD bagian 1 · Ep 01–28</a>
+        <a class="lnk" href="https://claude.ai/artifact/5o9BF2k3YeTsZ4vbqNbGx2">Video HD bagian 2 · Ep 29–61</a>
+        <a class="lnk" href="https://claude.ai/artifact/UNdHJz8hb54Ly9eckcrKDQ">Video HD bagian 3 · Ep 62–95</a>
       </div>
       <p class="note" id="dlNote">Tombol unduh berfungsi saat halaman dibuka di claude.ai.</p>
     </div>
@@ -77,6 +87,9 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
 <div class="toast" id="toast" role="status"></div>
 <script>
 {
+const PU = ["https://claude.ai/artifact/V4KfuhSnmoFNTx18gyUM8a", "https://claude.ai/artifact/5o9BF2k3YeTsZ4vbqNbGx2", "https://claude.ai/artifact/UNdHJz8hb54Ly9eckcrKDQ"];
+const PR = [[1, 28], [29, 61], [62, 95]];
+const pu = v => { const n = +v.n; const i = PR.findIndex(([a, b]) => n >= a && n <= b); return [PU[i] + "#v" + v.n, i + 1]; };
 const V = [
   {n:"01", slug:"01_tasbih_setelah_shalat", t:"Dzikir setelah shalat", ar:"سُبْحَانَ اللهِ · الْحَمْدُ لِلَّهِ · اللهُ أَكْبَرُ", c:"33 · 33 · 33 + 1 tahlil", s:"Cincin tasbih 3D berputar", d:"HR. Muslim 597", dur:"2:44"},
   {n:"02", slug:"02_istighfar_100", t:"Istighfar 100× sehari", ar:"أَسْتَغْفِرُ اللهَ", c:"100× Astaghfirullah", s:"Langit hujan yang perlahan cerah berbintang", d:"HR. Muslim 2702", dur:"2:41"},
@@ -181,7 +194,7 @@ const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("o
 $("strip").innerHTML = V.filter(v => ["01","02","07","12","22","36","40","48","54","60","66","68","79","85","95"].includes(v.n)).map(v => `<img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" data-go="v${v.n}" loading="lazy">`).join("");
 const card = v => `
 <article id="v${v.n}">
-  <video src="media/${v.slug}.mp4" poster="media/${v.slug}_cover.jpg" controls preload="none" playsinline></video>
+  <a class="poster" href="${pu(v)[0]}"><img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" loading="lazy"><span>Tonton video HD</span></a>
   <div class="body">
     <div class="top"><b>Dzikir Harian ${v.n}</b><span>${v.dur} · ${v.c}</span></div>
     <h2>${v.t}</h2>
@@ -189,7 +202,7 @@ const card = v => `
     <p class="meta">Gaya: ${v.s}<br>Dalil: ${v.d}</p>
     <details><summary>Lihat caption</summary><pre id="cap${v.n}">Memuat caption…</pre></details>
     <div class="btns">
-      <button class="main dl" data-file="media/${v.slug}.mp4" data-name="${v.slug}.mp4">Unduh video MP4</button>
+      <a class="lnk main" href="${pu(v)[0]}">Tonton &amp; unduh video HD (bagian ${pu(v)[1]})</a>
       <button class="dl" data-file="media/${v.slug}_cover.jpg" data-name="${v.slug}_cover.jpg">Unduh cover</button>
       <button class="dl" data-file="media/${v.slug}_caption.txt" data-name="${v.slug}_caption.txt">Unduh caption</button>
       <button class="cp" data-n="${v.n}" style="grid-column:1/-1">Salin caption</button>
@@ -205,7 +218,6 @@ $("strip").addEventListener("click", e => { const g = e.target.dataset.go; if (g
 const copy = async tx => { try { await navigator.clipboard.writeText(tx); toast("Caption disalin"); } catch { toast("Gagal menyalin, salin manual dari kotak caption"); } };
 document.addEventListener("click", e => { const b = e.target.closest(".cp"); if (b) copy(caps[b.dataset.n] || ""); });
 $("copyAll").addEventListener("click", () => copy(V.map(v => (caps[v.n] || "")).join("\n\n────────────\n\n")));
-document.querySelectorAll("video").forEach(vd => vd.addEventListener("play", () => document.querySelectorAll("video").forEach(o => o !== vd && o.pause())));
 
 let dl = null;
 const makeZip = async b => {
