@@ -1,0 +1,587 @@
+{
+ "n": 159,
+ "slug": "ep159-kiai-ahmad-rifai-kalisalak",
+ "epLabel": "MUSIM 16 · EPISOD 159",
+ "epTitle": "Episod 159",
+ "seriesSub": "Musim keenam belas · cahaya Nusantara II",
+ "name": {
+  "t1": "Kiai ",
+  "t2": "Ahmad Rifa'i Kalisalak",
+  "sub": "rahimahullah · Pengarang kitab Tarajumah",
+  "medal": "رفاعي",
+  "bioAr": "أحمد رفاعي"
+ },
+ "fullname": "Kiai Haji Ahmad Rifa'i bin Muhammad Marhum al-Jawi",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad Rifa'i"
+  ],
+  [
+   "Lahir",
+   "1786 M · Tempuran, Kendal"
+  ],
+  [
+   "Wafat",
+   "1870 M · Tondano, Minahasa"
+  ],
+  [
+   "Pondok",
+   "Kalisalak, Batang"
+  ],
+  [
+   "Gelaran",
+   "Pahlawan Nasional (2004)"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Kitabnya ditulis dalam syair Jawa,",
+   "dan kerana dakwahnya",
+   "beliau dibuang jauh ke timur."
+  ],
+  "globe": [
+   120.2,
+   -11.9
+  ],
+  "points": [
+   [
+    110.2,
+    -6.93
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    110.2,
+    -6.93
+   ],
+   "label": "Tempuran, Kendal · tempat lahir",
+   "hl": "360"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · menuntut ilmu",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    109.83,
+    -7.0
+   ],
+   "label": "Kalisalak, Batang · pesantren",
+   "hl": "360"
+  },
+  "d": {
+   "ll": [
+    124.91,
+    1.3
+   ],
+   "label": "Tondano, Minahasa · 1870",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   120.2,
+   -11.9,
+   330
+  ],
+  [
+   12.2,
+   115.2,
+   -9.41,
+   330
+  ],
+  [
+   13.6,
+   110.2,
+   -6.48,
+   330
+  ],
+  [
+   14.8,
+   110.2,
+   -6.48,
+   5600
+  ],
+  [
+   41.4,
+   110.2,
+   -6.48,
+   5700
+  ],
+  [
+   42.4,
+   75.02,
+   7.25,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   74.83,
+   7.21,
+   380
+  ],
+  [
+   61.8,
+   109.83,
+   -6.55,
+   5600
+  ],
+  [
+   94,
+   109.83,
+   -6.55,
+   6000
+  ],
+  [
+   94.8,
+   117.37,
+   -2.85,
+   780
+  ],
+  [
+   95.6,
+   124.91,
+   1.75,
+   5400
+  ],
+  [
+   120,
+   124.91,
+   1.75,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6,
+   "sea": true
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8,
+   "sea": true
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KENDAL",
+   "items": [
+    [
+     21.5,
+     "Lahir di Tempuran, Kendal, 1786"
+    ],
+    [
+     25.5,
+     "Ayahnya wafat ketika beliau masih kecil"
+    ],
+    [
+     29.5,
+     "Diasuh di Kaliwungu oleh kakak iparnya"
+    ],
+    [
+     34,
+     "Mendalami al-Qur'an dan kitab-kitab asas"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE TANAH SUCI",
+   "items": [
+    [
+     43.6,
+     "Belayar ke Makkah untuk haji dan menuntut ilmu"
+    ],
+    [
+     46.5,
+     "Bertahun-tahun berguru di Tanah Suci"
+    ],
+    [
+     51,
+     "Pulang ke Jawa dengan azam membetulkan amalan"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PESANTREN KALISALAK",
+   "items": [
+    [
+     61.8,
+     "Membuka pesantren di Kalisalak, Batang"
+    ],
+    [
+     64.8,
+     "Mengajar dengan bahasa Jawa yang mudah difahami"
+    ],
+    [
+     70,
+     "★ Menulis kitab Tarajumah dalam syair Jawa"
+    ],
+    [
+     76,
+     "Murid-muridnya datang dari pelbagai daerah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PENA MELAWAN PENJAJAH",
+   "items": [
+    [
+     80.5,
+     "Mengkritik penjajah Belanda dalam syairnya"
+    ],
+    [
+     84.2,
+     "Menyeru umat berpegang pada syariat"
+    ],
+    [
+     89.5,
+     "Kitab-kitabnya disalin tangan oleh para murid"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "DIBUANG KE TIMUR",
+   "items": [
+    [
+     94.5,
+     "Dibuang ke Ambon, 1859, lalu ke Manado"
+    ],
+    [
+     98.5,
+     "Wafat di Kampung Jawa Tondano, 1870"
+    ],
+    [
+     102.5,
+     "★ Diangkat Pahlawan Nasional Indonesia, 2004"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB TARAJUMAH",
+   "ar": "تَرْجُمَة",
+   "tr": "\"Ilmu fiqh, tauhid dan tasawuf diterjemah ke dalam syair Jawa supaya orang awam dapat memahami dan mengamalkannya.\"",
+   "src": "Tradisi pengajian Kalisalak"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "رعاية|الهمة",
+     "Ri'ayat al-Himmah",
+     "Fiqh dan tasawuf",
+     0
+    ],
+    [
+     "تبيين|الإصلاح",
+     "Tabyin al-Ishlah",
+     "Fiqh nikah",
+     1
+    ],
+    [
+     "أبيان|الحوائج",
+     "Abyan al-Hawaij",
+     "Syair ibadah",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 84,
+   "unit": "tahun",
+   "plain": true,
+   "sub": "1786 – 1870 M"
+  }
+ ],
+ "timeline": {
+  "start": 1786,
+  "end": 1870,
+  "unit": "M",
+  "markers": [
+   [
+    1786,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1870,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1786,
+   1859,
+   1870
+  ],
+  "keys": [
+   [
+    0,
+    1786
+   ],
+   [
+    21,
+    1786
+   ],
+   [
+    34,
+    1800
+   ],
+   [
+    43.6,
+    1815
+   ],
+   [
+    61.8,
+    1835
+   ],
+   [
+    80.5,
+    1850
+   ],
+   [
+    94.5,
+    1870
+   ],
+   [
+    120,
+    1870
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu yang mudah difahami"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ"
+  ],
+  "tr": [
+   "\"Serulah ke jalan Tuhanmu",
+   "dengan hikmah",
+   "dan nasihat yang baik.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 125",
+  "next": {
+   "label": "EPISOD 160",
+   "lines": [
+    "Zuriat Syeikh Arsyad,",
+    "Tuan Guru Sapat,",
+    "Mufti Indragiri"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nKitabnya ditulis dalam syair Jawa, dan kerana dakwahnya beliau dibuang jauh ke timur."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keenam belas, episod seratus lima puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Kiai Ahmad Rifa'i Kalisalak**, rahimahullah — pengarang kitab Tarajumah."
+  ],
+  [
+   "Anak kendal",
+   "0:21–0:42",
+   "Beliau lahir di Tempuran, Kendal, pada tahun 1786. Ayahnya wafat ketika beliau masih kecil, lalu beliau diasuh di Kaliwungu oleh kakak iparnya, dan mendalami al-Qur'an serta kitab-kitab asas."
+  ],
+  [
+   "Ke tanah suci",
+   "0:42–0:56",
+   "Beliau belayar ke Makkah untuk menunaikan haji dan menuntut ilmu, berguru bertahun-tahun di Tanah Suci, lalu pulang ke Jawa dengan azam membetulkan amalan umat."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu yang mudah difahami."
+  ],
+  [
+   "Pesantren kalisalak",
+   "1:00–1:20",
+   "Beliau membuka pesantren di Kalisalak, Batang, dan mengajar dengan bahasa Jawa yang mudah difahami. Ilmu fiqh, tauhid dan tasawuf ditulisnya dalam syair Jawa bertulisan pegon, yang dikenali sebagai kitab Tarajumah."
+  ],
+  [
+   "Pena melawan penjajah",
+   "1:20–1:34",
+   "Dalam syair-syairnya beliau mengkritik penjajah Belanda dan menyeru umat berpegang pada syariat. Kitab-kitabnya disalin tangan oleh para murid dan tersebar luas."
+  ],
+  [
+   "Dibuang ke timur",
+   "1:34–1:47",
+   "Kerana itu Belanda membuangnya ke Ambon pada tahun 1859, lalu ke Manado. Beliau wafat di Kampung Jawa Tondano pada tahun 1870, dan diangkat sebagai Pahlawan Nasional Indonesia pada tahun 2004."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"* / /\nEpisod seterusnya: zuriat Syeikh Arsyad, Tuan Guru Sapat, Mufti Indragiri."
+  ]
+ ],
+ "pron": "**Kalisalak** (Ka-li-sa-lak), **Tarajumah** (Ta-ra-ju-mah), **Tondano** (Ton-da-no), **pegon** (pe-gon).",
+ "notes": [
+  "Kiai Ahmad Rifa'i bin Muhammad Marhum; lahir 1786 M di Tempuran, Kendal; wafat 1870 M di Kampung Jawa Tondano, Minahasa — biografi Pahlawan Nasional Indonesia (2004).",
+  "Tempoh pengajian di Makkah berbeza menurut sumber — dipermudah.",
+  "Kitab Tarajumah: fiqh, usuluddin dan tasawuf dalam syair Jawa bertulisan pegon, antaranya Ri'ayat al-Himmah, Tabyin al-Ishlah dan Abyan al-Hawaij.",
+  "Dibuang ke Ambon pada 1859, kemudian ke Manado.",
+  "Ayat an-Nahl 125."
+ ],
+ "refs": "Abdul Djamil, *Perlawanan Kiai Desa: Pemikiran dan Gerakan Islam KH Ahmad Rifa'i Kalisalak*; Ahmad Adaby Darban, *Rifa'iyah: Gerakan Sosial Keagamaan di Pedesaan Jawa*.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nBeliau mengajar fiqh, tauhid dan tasawuf dalam syair Jawa supaya orang awam faham. Kerana dakwah dan tegurannya terhadap penjajah, Belanda membuangnya ke Ambon dan Manado.\n\nInilah Kiai Ahmad Rifa'i Kalisalak rahimahullah.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 16 · Episod 159\nIkuti untuk episod seterusnya.\n\n#ahmadrifai #kalisalak #tarajumah #ulamanusantara #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Kiai Kalisalak yang Menyusun Ilmu dalam Syair Jawa: Kiai Ahmad Rifa'i rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Kendal lahirlah Ahmad Rifa'i, yatim semenjak kecil, lalu dipelihara oleh kaum kerabatnya yang alim.\n\nSyahdan belayarlah ia ke Tanah Suci menuntut ilmu, kemudian kembali membuka pondok di Kalisalak dan mengarang kitab dalam syair Jawa.\n\nHatta kerana teguhnya ia menegur penjajah, dibuanglah ia ke negeri timur, dan di Tondano jua ia kembali ke rahmatullah.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 16 · Episod 159\n#ahmadrifai #hikayatulama #mengenalulama #nusantara #jawa"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 159",
+  "ar": "أحمد رفاعي",
+  "t1": "Kiai ",
+  "t2": "Ahmad Rifa'i Kalisalak",
+  "tag": "Pengarang Tarajumah",
+  "years": "1786 – 1870 M",
+  "doa": "rahimahullah",
+  "cam": [
+   117.37,
+   -3.15,
+   1299
+  ],
+  "hl": [
+   "360",
+   "682"
+  ],
+  "pts": {
+   "Kendal": [
+    110.2,
+    -6.93
+   ],
+   "Kalisalak": [
+    109.83,
+    -7.0
+   ],
+   "Tondano": [
+    124.91,
+    1.3
+   ]
+  },
+  "route": [
+   "Kendal",
+   "Kalisalak",
+   "Tondano"
+  ],
+  "star": "Tondano",
+  "off": {
+   "Kendal": [
+    16,
+    8,
+    "left"
+   ],
+   "Kalisalak": [
+    -14,
+    8,
+    "right"
+   ],
+   "Tondano": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
