@@ -1,0 +1,596 @@
+{
+ "n": 166,
+ "slug": "ep166-abu-al-walid-al-baji",
+ "epLabel": "MUSIM 17 · EPISOD 166",
+ "epTitle": "Episod 166",
+ "seriesSub": "Musim ketujuh belas · bintang Andalus dan Maghrib",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Abu al-Walid al-Baji",
+  "sub": "rahimahullah · Pengarang al-Muntaqa",
+  "medal": "الباجي",
+  "bioAr": "سليمان بن خلف الباجي"
+ },
+ "fullname": "Abu al-Walid Sulaiman bin Khalaf bin Sa'd at-Tujibi al-Baji al-Andalusi",
+ "bio": [
+  [
+   "Nama",
+   "Sulaiman bin Khalaf"
+  ],
+  [
+   "Lahir",
+   "403 H · Batalyaus"
+  ],
+  [
+   "Wafat",
+   "474 H · Almeria"
+  ],
+  [
+   "Mazhab",
+   "Maliki"
+  ],
+  [
+   "Karya",
+   "Al-Muntaqa"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Tiga belas tahun merantau",
+   "dari Andalus ke Baghdad,",
+   "pulang membawa ilmu."
+  ],
+  "globe": [
+   3.0,
+   33.9
+  ],
+  "points": [
+   [
+    -6.97,
+    38.88
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -6.97,
+    38.88
+   ],
+   "label": "Batalyaus · tempat lahir",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · menuntut ilmu",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    2.65,
+    39.57
+   ],
+   "label": "Mayurqah · munazarah",
+   "hl": "724"
+  },
+  "d": {
+   "ll": [
+    -2.46,
+    36.84
+   ],
+   "label": "Almeria · 474 H",
+   "hl": "724"
+  }
+ },
+ "cams": [
+  [
+   0,
+   3.0,
+   33.9,
+   330
+  ],
+  [
+   12.2,
+   -1.98,
+   36.39,
+   330
+  ],
+  [
+   13.6,
+   -6.97,
+   39.33,
+   330
+  ],
+  [
+   14.8,
+   -6.97,
+   39.33,
+   5600
+  ],
+  [
+   41.4,
+   -6.97,
+   39.33,
+   5700
+  ],
+  [
+   42.4,
+   18.7,
+   36.09,
+   380
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   60.2,
+   23.5,
+   36.44,
+   380
+  ],
+  [
+   61.8,
+   2.65,
+   40.02,
+   5600
+  ],
+  [
+   94,
+   2.65,
+   40.02,
+   6000
+  ],
+  [
+   94.8,
+   0.09,
+   38.2,
+   1924
+  ],
+  [
+   95.6,
+   -2.46,
+   37.29,
+   5400
+  ],
+  [
+   120,
+   -2.46,
+   37.29,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BATALYAUS",
+   "items": [
+    [
+     21.5,
+     "Lahir di Batalyaus, Andalus, 403 H"
+    ],
+    [
+     25.5,
+     "Keluarganya berasal dari Baja"
+    ],
+    [
+     29.5,
+     "Belajar di Andalus sejak muda"
+    ],
+    [
+     34,
+     "Berangkat ke timur menuntut ilmu, 426 H"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "PERANTAUAN TIMUR",
+   "items": [
+    [
+     43.6,
+     "Menunaikan haji dan berguru di Makkah"
+    ],
+    [
+     46.5,
+     "Belajar fiqh dan usul di Baghdad"
+    ],
+    [
+     51,
+     "Tiga belas tahun merantau di negeri timur"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PULANG KE ANDALUS",
+   "items": [
+    [
+     61.8,
+     "Pulang ke Andalus dengan ilmu yang luas"
+    ],
+    [
+     64.8,
+     "Berdebat dengan Ibnu Hazm di Mayurqah"
+    ],
+    [
+     70,
+     "★ Al-Muntaqa: syarah al-Muwaththa'"
+    ],
+    [
+     76,
+     "Menjadi qadhi di beberapa kota Andalus"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "USUL DAN HADITH",
+   "items": [
+    [
+     80.5,
+     "Ihkam al-Fusul dalam usul fiqh"
+    ],
+    [
+     84.2,
+     "At-Ta'dil wa at-Tajrih tentang perawi al-Bukhari"
+    ],
+    [
+     89.5,
+     "Pernah bekerja memukul emas untuk menyara diri"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Berusaha menyatukan raja-raja Andalus"
+    ],
+    [
+     98.5,
+     "Wafat di Almeria, 474 H"
+    ],
+    [
+     102.5,
+     "★ Al-Muntaqa menjadi rujukan mazhab Maliki"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SYARAH AL-MUWATHTHA'",
+   "ar": "الْمُنْتَقَى شَرْحُ الْمُوَطَّأِ",
+   "tr": "\"Al-Muntaqa menghuraikan al-Muwaththa' Imam Malik dengan dalil dan perbahasan fiqh yang mendalam.\"",
+   "src": "Kitab al-Muntaqa"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "المنتقى",
+     "Al-Muntaqa",
+     "Syarah al-Muwaththa'",
+     0
+    ],
+    [
+     "إحكام|الفصول",
+     "Ihkam al-Fusul",
+     "Usul fiqh",
+     1
+    ],
+    [
+     "التعديل|والتجريح",
+     "At-Ta'dil wa at-Tajrih",
+     "Perawi al-Bukhari",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 71,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "403 – 474 H"
+  }
+ ],
+ "timeline": {
+  "start": 403,
+  "end": 474,
+  "unit": "H",
+  "markers": [
+   [
+    403,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    474,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   403,
+   426,
+   439,
+   474
+  ],
+  "keys": [
+   [
+    0,
+    403
+   ],
+   [
+    21,
+    403
+   ],
+   [
+    34,
+    426
+   ],
+   [
+    43.6,
+    430
+   ],
+   [
+    61.8,
+    439
+   ],
+   [
+    80.5,
+    450
+   ],
+   [
+    94.5,
+    474
+   ],
+   [
+    120,
+    474
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "perantau ilmu"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا"
+  ],
+  "tr": [
+   "\"Orang yang bersungguh-sungguh",
+   "pada jalan Kami, pasti Kami",
+   "tunjukkan jalan-jalan Kami.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-'Ankabut, ayat 69",
+  "next": {
+   "label": "EPISOD 167",
+   "lines": [
+    "Datuk Ibnu Rusyd,",
+    "Qadhi al-Jama'ah",
+    "Cordoba"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nTiga belas tahun merantau dari Andalus ke Baghdad, pulang membawa ilmu."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketujuh belas, episod seratus enam puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Abu al-Walid al-Baji**, rahimahullah — pengarang al-Muntaqa."
+  ],
+  [
+   "Anak batalyaus",
+   "0:21–0:42",
+   "Beliau lahir di Batalyaus, Andalus, pada tahun empat ratus tiga Hijrah, daripada keluarga yang berasal dari Baja. Beliau belajar di Andalus sejak muda, lalu pada tahun empat ratus dua puluh enam Hijrah berangkat ke timur menuntut ilmu."
+  ],
+  [
+   "Perantauan timur",
+   "0:42–0:56",
+   "Beliau menunaikan haji, berguru di Makkah, dan mendalami fiqh serta usul di Baghdad. Tiga belas tahun lamanya beliau merantau di negeri timur."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta perantau ilmu."
+  ],
+  [
+   "Pulang ke andalus",
+   "1:00–1:20",
+   "Beliau pulang ke Andalus dengan ilmu yang luas, berdebat dengan Ibnu Hazm di Mayurqah, dan menjadi qadhi di beberapa kota. Karya agungnya, al-Muntaqa, ialah syarah al-Muwaththa' Imam Malik."
+  ],
+  [
+   "Usul dan hadith",
+   "1:20–1:34",
+   "Beliau juga mengarang Ihkam al-Fusul dalam usul fiqh, dan kitab tentang perawi al-Bukhari. Pada awalnya beliau hidup sederhana, pernah bekerja memukul emas untuk menyara diri."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau berusaha menyatukan raja-raja Andalus yang berpecah, dan wafat di Almeria pada tahun empat ratus tujuh puluh empat Hijrah. Al-Muntaqa kekal menjadi rujukan mazhab Maliki."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"* / /\nEpisod seterusnya: datuk Ibnu Rusyd, Qadhi al-Jama'ah Cordoba."
+  ]
+ ],
+ "pron": "**al-Baji** (al-Ba-ji), **Batalyaus** (Ba-thal-yaus), **al-Muntaqa** (al-Mun-ta-qa).",
+ "notes": [
+  "Abu al-Walid Sulaiman bin Khalaf al-Baji; lahir 403 H di Batalyaus (Badajoz); wafat 474 H di Almeria — al-Qadhi 'Iyadh, *Tartib al-Madarik*; adz-Dzahabi, *Siyar*.",
+  "Merantau ke timur sejak 426 H selama kira-kira tiga belas tahun (Makkah, Baghdad, Syam).",
+  "Munazarah dengan Ibnu Hazm di Mayurqah.",
+  "Karya: al-Muntaqa Syarh al-Muwaththa', Ihkam al-Fusul fi Ahkam al-Ushul, at-Ta'dil wa at-Tajrih.",
+  "Ayat al-'Ankabut 69."
+ ],
+ "refs": "Al-Qadhi 'Iyadh, *Tartib al-Madarik*; adz-Dzahabi, *Siyar A'lam an-Nubala'*.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nTiga belas tahun beliau merantau dari Andalus ke Makkah dan Baghdad, lalu pulang dengan ilmu yang luas. Beliau berdebat dengan Ibnu Hazm dan mengarang al-Muntaqa, syarah al-Muwaththa'.\n\nInilah Imam Abu al-Walid al-Baji rahimahullah.\n\n\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 166\nIkuti untuk episod seterusnya.\n\n#albaji #almuntaqa #andalus #maliki #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Perantau Ilmu dari Batalyaus: Imam Abu al-Walid al-Baji rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di negeri Batalyaus lahirlah Sulaiman bin Khalaf, lalu berangkatlah ia ke negeri timur menuntut ilmu.\n\nSyahdan tiga belas tahun lamanya ia merantau di Makkah dan Baghdad, kemudian kembali ke Andalus dan berhujah dengan Ibnu Hazm di Mayurqah.\n\nHatta dikarangnya al-Muntaqa, syarah kitab Imam Malik, yang dirujuk ulama sesudahnya.\n\n\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 166\n#albaji #hikayatulama #mengenalulama #andalus #maliki"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 166",
+  "ar": "سليمان بن خلف الباجي",
+  "t1": "Imam ",
+  "t2": "Abu al-Walid al-Baji",
+  "tag": "Pengarang al-Muntaqa",
+  "years": "403 – 474 H",
+  "doa": "rahimahullah",
+  "cam": [
+   18.7,
+   36.14,
+   505
+  ],
+  "hl": [
+   "724",
+   "368"
+  ],
+  "pts": {
+   "Batalyaus": [
+    -6.97,
+    38.88
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Mayurqah": [
+    2.65,
+    39.57
+   ],
+   "Almeria": [
+    -2.46,
+    36.84
+   ]
+  },
+  "route": [
+   "Batalyaus",
+   "Baghdad",
+   "Mayurqah",
+   "Almeria"
+  ],
+  "star": "Almeria",
+  "off": {
+   "Batalyaus": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Mayurqah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Almeria": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
