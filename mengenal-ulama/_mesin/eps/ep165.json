@@ -1,0 +1,595 @@
+{
+ "n": 165,
+ "slug": "ep165-ibnu-hazm-al-andalusi",
+ "epLabel": "MUSIM 17 · EPISOD 165",
+ "epTitle": "Episod 165",
+ "seriesSub": "Musim ketujuh belas · bintang Andalus dan Maghrib",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Hazm al-Andalusi",
+  "sub": "rahimahullah · Pengarang al-Muhalla",
+  "medal": "ابن حزم",
+  "bioAr": "علي بن أحمد بن حزم الأندلسي"
+ },
+ "fullname": "Abu Muhammad 'Ali bin Ahmad bin Sa'id bin Hazm al-Andalusi al-Qurthubi",
+ "bio": [
+  [
+   "Nama",
+   "'Ali bin Ahmad"
+  ],
+  [
+   "Lahir",
+   "384 H · Cordoba"
+  ],
+  [
+   "Wafat",
+   "456 H · Manta Lisham"
+  ],
+  [
+   "Mazhab",
+   "Zahiri"
+  ],
+  [
+   "Karya",
+   "Al-Muhalla"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Anak menteri Cordoba",
+   "yang meninggalkan istana",
+   "untuk dunia ilmu."
+  ],
+  "globe": [
+   5.2,
+   32.9
+  ],
+  "points": [
+   [
+    -4.78,
+    37.88
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · tempat lahir",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    -0.52,
+    38.99
+   ],
+   "label": "Xativa · Tauq al-Hamamah",
+   "hl": "724"
+  },
+  "c": {
+   "ll": [
+    2.65,
+    39.57
+   ],
+   "label": "Mayurqah · munazarah",
+   "hl": "724"
+  },
+  "d": {
+   "ll": [
+    -6.68,
+    37.36
+   ],
+   "label": "Manta Lisham · 456 H",
+   "hl": "724"
+  }
+ },
+ "cams": [
+  [
+   0,
+   5.2,
+   32.9,
+   330
+  ],
+  [
+   12.2,
+   0.21,
+   35.39,
+   330
+  ],
+  [
+   13.6,
+   -4.78,
+   38.33,
+   330
+  ],
+  [
+   14.8,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   41.4,
+   -4.78,
+   38.33,
+   5700
+  ],
+  [
+   42.4,
+   -2.65,
+   38.44,
+   2342
+  ],
+  [
+   43.6,
+   -0.52,
+   39.44,
+   5500
+  ],
+  [
+   59.4,
+   -0.52,
+   39.44,
+   5600
+  ],
+  [
+   60.2,
+   1.06,
+   39.28,
+   2872
+  ],
+  [
+   61.8,
+   2.65,
+   40.02,
+   5600
+  ],
+  [
+   94,
+   2.65,
+   40.02,
+   6000
+  ],
+  [
+   94.8,
+   -2.01,
+   38.47,
+   1294
+  ],
+  [
+   95.6,
+   -6.68,
+   37.81,
+   5400
+  ],
+  [
+   120,
+   -6.68,
+   37.81,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8,
+   "sea": true
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ISTANA CORDOBA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Cordoba, 384 H"
+    ],
+    [
+     25.5,
+     "Ayahnya menteri kerajaan Bani Umayyah"
+    ],
+    [
+     29.5,
+     "Dibesarkan di istana dan diajar al-Qur'an"
+    ],
+    [
+     34,
+     "Fitnah perang saudara menimpa Cordoba"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "HIDUP MERANTAU",
+   "items": [
+    [
+     43.6,
+     "Berpindah-randah selepas Cordoba dilanda fitnah"
+    ],
+    [
+     46.5,
+     "Mengarang Tauq al-Hamamah di Xativa"
+    ],
+    [
+     51,
+     "Beralih sepenuhnya kepada ilmu agama"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUNAZARAH MAYURQAH",
+   "items": [
+    [
+     61.8,
+     "Menyebarkan mazhab Zahiri"
+    ],
+    [
+     64.8,
+     "Berdebat dengan Abu al-Walid al-Baji di Mayurqah"
+    ],
+    [
+     70,
+     "★ Al-Muhalla: ensiklopedia fiqh berdalil"
+    ],
+    [
+     76,
+     "Teguh berhujah dengan nas al-Qur'an dan Sunnah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PENA YANG TAJAM",
+   "items": [
+    [
+     80.5,
+     "Al-Fisal, kitab perbandingan agama"
+    ],
+    [
+     84.2,
+     "Al-Ihkam fi Ushul al-Ahkam"
+    ],
+    [
+     89.5,
+     "Kitab-kitabnya pernah dibakar di Seville"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Pulang ke kampung keluarganya, Manta Lisham"
+    ],
+    [
+     98.5,
+     "Wafat di sana, 456 H"
+    ],
+    [
+     102.5,
+     "★ Karyanya tetap dikaji hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "LIDAH DAN PEDANG",
+   "ar": "لِسَانُ ابْنِ حَزْمٍ وَسَيْفُ الْحَجَّاجِ|شَقِيقَانِ",
+   "tr": "\"Lidah Ibnu Hazm dan pedang al-Hajjaj adalah saudara kembar — kerana tajamnya beliau berhujah.\"",
+   "src": "Ungkapan ulama, dinukil Ibnu Khallikan"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "المحلى",
+     "Al-Muhalla",
+     "Fiqh berdalil",
+     0
+    ],
+    [
+     "الفصل في|الملل والنحل",
+     "Al-Fisal",
+     "Perbandingan agama",
+     1
+    ],
+    [
+     "طوق|الحمامة",
+     "Tauq al-Hamamah",
+     "Adab dan jiwa",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 72,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "384 – 456 H"
+  }
+ ],
+ "timeline": {
+  "start": 384,
+  "end": 456,
+  "unit": "H",
+  "markers": [
+   [
+    384,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    456,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   384,
+   456
+  ],
+  "keys": [
+   [
+    0,
+    384
+   ],
+   [
+    21,
+    384
+   ],
+   [
+    34,
+    399
+   ],
+   [
+    43.6,
+    418
+   ],
+   [
+    61.8,
+    439
+   ],
+   [
+    80.5,
+    450
+   ],
+   [
+    94.5,
+    456
+   ],
+   [
+    120,
+    456
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu yang berdalil"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَفَوْقَ كُلِّ ذِي عِلْمٍ عَلِيمٌ"
+  ],
+  "tr": [
+   "\"Dan di atas",
+   "setiap yang berilmu",
+   "ada lagi yang lebih mengetahui.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Yusuf, ayat 76",
+  "next": {
+   "label": "EPISOD 166",
+   "lines": [
+    "Perantau ilmu",
+    "dari Batalyaus",
+    "ke Baghdad"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nAnak menteri Cordoba yang meninggalkan istana untuk dunia ilmu."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketujuh belas, episod seratus enam puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Hazm al-Andalusi**, rahimahullah — pengarang al-Muhalla."
+  ],
+  [
+   "Anak istana cordoba",
+   "0:21–0:42",
+   "Beliau lahir di Cordoba pada tahun tiga ratus lapan puluh empat Hijrah. Ayahnya seorang menteri kerajaan Bani Umayyah, dan beliau dibesarkan di istana serta diajar al-Qur'an. Kemudian fitnah perang saudara menimpa Cordoba."
+  ],
+  [
+   "Hidup merantau",
+   "0:42–0:56",
+   "Beliau hidup berpindah-randah, mengarang Tauq al-Hamamah di Xativa, lalu beralih sepenuhnya kepada ilmu agama."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu yang berdalil."
+  ],
+  [
+   "Munazarah mayurqah",
+   "1:00–1:20",
+   "Beliau menyebarkan mazhab Zahiri dan berdebat dengan Abu al-Walid al-Baji di Mayurqah. Karyanya al-Muhalla menjadi ensiklopedia fiqh yang berpegang teguh pada nas al-Qur'an dan Sunnah."
+  ],
+  [
+   "Pena yang tajam",
+   "1:20–1:34",
+   "Beliau juga mengarang al-Fisal tentang perbandingan agama dan al-Ihkam dalam usul fiqh. Kerana tajam hujahnya, kitab-kitabnya pernah dibakar di Seville."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Akhirnya beliau pulang ke kampung keluarganya di Manta Lisham dan wafat di sana pada tahun empat ratus lima puluh enam Hijrah. Karyanya tetap dikaji hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui.\"* / /\nEpisod seterusnya: perantau ilmu dari Batalyaus ke Baghdad."
+  ]
+ ],
+ "pron": "**Ibnu Hazm** (Ib-nu Hazm), **al-Muhalla** (al-Mu-hal-la), **Xativa** (Sya-ti-ba), **Manta Lisham** (Man-ta Li-syam).",
+ "notes": [
+  "Abu Muhammad 'Ali bin Ahmad bin Hazm; lahir akhir Ramadan 384 H di Cordoba; wafat 456 H di Manta Lisham (berhampiran Niebla) — adz-Dzahabi, *Siyar*; Ibnu Khallikan, *Wafayat al-A'yan*.",
+  "Tauq al-Hamamah dikarang di Xativa.",
+  "Munazarah dengan Abu al-Walid al-Baji di Mayurqah (Majorca).",
+  "Kitab-kitabnya dibakar di Seville pada zaman al-Mu'tadid bin 'Abbad.",
+  "Ungkapan 'lidah Ibnu Hazm dan pedang al-Hajjaj' dinukil Ibnu Khallikan daripada Abu al-'Abbas Ibnu al-'Arif.",
+  "Ayat Yusuf 76."
+ ],
+ "refs": "Adz-Dzahabi, *Siyar A'lam an-Nubala'*; Ibnu Khallikan, *Wafayat al-A'yan*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nAnak menteri Cordoba yang meninggalkan istana untuk ilmu. Beliau mengarang al-Muhalla, al-Fisal dan Tauq al-Hamamah, dan masyhur dengan hujahnya yang tajam.\n\nInilah Imam Ibnu Hazm al-Andalusi rahimahullah.\n\n\"Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 165\nIkuti untuk episod seterusnya.\n\n#ibnuhazm #almuhalla #cordoba #andalus #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Anak Menteri Cordoba yang Tajam Penanya: Imam Ibnu Hazm al-Andalusi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Cordoba lahirlah 'Ali bin Ahmad, anak seorang menteri, dibesarkan di dalam istana.\n\nSyahdan apabila fitnah menimpa negeri, berpindah-randahlah ia, lalu ditinggalkannya dunia istana dan diselaminya lautan ilmu.\n\nHatta dikarangnya al-Muhalla, dan masyhurlah lidahnya setajam pedang dalam berhujah.\n\n\"Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 165\n#ibnuhazm #hikayatulama #mengenalulama #andalus #cordoba"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 165",
+  "ar": "علي بن أحمد بن حزم الأندلسي",
+  "t1": "Imam ",
+  "t2": "Ibnu Hazm al-Andalusi",
+  "tag": "Pengarang al-Muhalla",
+  "years": "384 – 456 H",
+  "doa": "rahimahullah",
+  "cam": [
+   -2.01,
+   38.17,
+   1731
+  ],
+  "hl": [
+   "724"
+  ],
+  "pts": {
+   "Cordoba": [
+    -4.78,
+    37.88
+   ],
+   "Xativa": [
+    -0.52,
+    38.99
+   ],
+   "Mayurqah": [
+    2.65,
+    39.57
+   ],
+   "Manta Lisham": [
+    -6.68,
+    37.36
+   ]
+  },
+  "route": [
+   "Cordoba",
+   "Xativa",
+   "Mayurqah",
+   "Manta Lisham"
+  ],
+  "star": "Manta Lisham",
+  "off": {
+   "Cordoba": [
+    0,
+    -24,
+    "center"
+   ],
+   "Xativa": [
+    0,
+    30,
+    "center"
+   ],
+   "Mayurqah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Manta Lisham": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
