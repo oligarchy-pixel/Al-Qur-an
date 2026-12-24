@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 158: Sayyid Alwi bin Tahir al-Haddad rahimahullah
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±194
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±196
 
 ## Cara merakam
 
@@ -44,7 +44,7 @@
 
 ### 10. Penutup — 1:47–2:00
 > Allah berfirman: *"Dan tidak sepatutnya orang-orang mukmin itu semuanya pergi berperang"* — hendaklah ada yang mendalami agama. / /
-> Episod seterusnya: ulama Kelantan, guru pondok, Tok Kenali. / /
+> Episod seterusnya: kiai pejuang, penulis syair Jawa, dibuang ke Minahasa. / /
 
 ---
 
