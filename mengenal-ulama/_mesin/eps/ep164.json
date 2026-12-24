@@ -1,0 +1,556 @@
+{
+ "n": 164,
+ "slug": "ep164-ibnu-abi-zaid-al-qairawani",
+ "epLabel": "MUSIM 17 · EPISOD 164",
+ "epTitle": "Episod 164",
+ "seriesSub": "Musim ketujuh belas · bintang Andalus dan Maghrib",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Abi Zaid al-Qairawani",
+  "sub": "rahimahullah · Malik ash-Shaghir",
+  "medal": "القيرواني",
+  "bioAr": "عبد الله بن أبي زيد القيرواني",
+  "hsize": 40
+ },
+ "fullname": "Abu Muhammad 'Abdullah bin Abi Zaid 'Abd ar-Rahman an-Nafzi al-Qairawani",
+ "bio": [
+  [
+   "Nama",
+   "'Abdullah bin Abi Zaid"
+  ],
+  [
+   "Lahir",
+   "310 H · Qairawan"
+  ],
+  [
+   "Wafat",
+   "386 H · Qairawan"
+  ],
+  [
+   "Mazhab",
+   "Maliki"
+  ],
+  [
+   "Gelaran",
+   "Malik ash-Shaghir"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Digelar Malik kecil,",
+   "kitab Risalahnya",
+   "dihafal pelajar Maghribi."
+  ],
+  "globe": [
+   20.1,
+   30.7
+  ],
+  "points": [
+   [
+    10.1,
+    35.68
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    10.1,
+    35.68
+   ],
+   "label": "Qairawan · tempat lahir",
+   "hl": "788"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji dan menuntut ilmu",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    10.1,
+    35.68
+   ],
+   "label": "Qairawan · mengajar dan mengarang",
+   "hl": "788"
+  },
+  "d": {
+   "ll": [
+    10.1,
+    35.68
+   ],
+   "label": "Qairawan · 386 H",
+   "hl": "788"
+  }
+ },
+ "cams": [
+  [
+   0,
+   20.1,
+   30.7,
+   330
+  ],
+  [
+   12.2,
+   15.1,
+   33.19,
+   330
+  ],
+  [
+   13.6,
+   10.1,
+   36.13,
+   330
+  ],
+  [
+   14.8,
+   10.1,
+   36.13,
+   5600
+  ],
+  [
+   41.4,
+   10.1,
+   36.13,
+   5700
+  ],
+  [
+   42.4,
+   24.96,
+   28.55,
+   428
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   24.96,
+   28.55,
+   428
+  ],
+  [
+   61.8,
+   10.1,
+   36.13,
+   5600
+  ],
+  [
+   94,
+   10.1,
+   36.13,
+   6000
+  ],
+  [
+   120,
+   10.1,
+   36.13,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK QAIRAWAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Qairawan, Ifriqiyah, 310 H"
+    ],
+    [
+     25.5,
+     "Keluarganya berasal dari kabilah Nafzah"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an dan belajar fiqh Maliki"
+    ],
+    [
+     34,
+     "Berguru dengan ulama besar Qairawan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE TANAH SUCI",
+   "items": [
+    [
+     43.6,
+     "Menunaikan haji ke Makkah"
+    ],
+    [
+     46.5,
+     "Mendengar hadith daripada ulama Hijaz"
+    ],
+    [
+     51,
+     "Pulang membawa sanad dan ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MALIK ASH-SHAGHIR",
+   "items": [
+    [
+     61.8,
+     "Menjadi imam mazhab Maliki di Maghribi"
+    ],
+    [
+     64.8,
+     "Digelar Malik ash-Shaghir, Malik kecil"
+    ],
+    [
+     70,
+     "★ Mengarang ar-Risalah ketika masih muda"
+    ],
+    [
+     76,
+     "Risalah menjadi kitab asas fiqh Maliki"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA BESAR",
+   "items": [
+    [
+     80.5,
+     "An-Nawadir wa az-Ziyadat, himpunan fiqh Maliki"
+    ],
+    [
+     84.2,
+     "Mukhtasar al-Mudawwanah"
+    ],
+    [
+     89.5,
+     "Membela akidah Ahli Sunnah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Qairawan, 386 H"
+    ],
+    [
+     98.5,
+     "Murid-muridnya menyebarkan ilmu hingga ke Andalus"
+    ],
+    [
+     102.5,
+     "★ Risalahnya masih disyarah dan dihafal"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MALIK ASH-SHAGHIR",
+   "ar": "مَالِكٌ الصَّغِيرُ",
+   "tr": "\"Beliau digelar Malik kecil kerana kedalaman ilmunya dalam mazhab Imam Malik.\"",
+   "src": "Al-Qadhi 'Iyadh, Tartib al-Madarik"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الرسالة",
+     "Ar-Risalah",
+     "Fiqh Maliki asas",
+     0
+    ],
+    [
+     "النوادر|والزيادات",
+     "An-Nawadir wa az-Ziyadat",
+     "Himpunan fiqh",
+     1
+    ],
+    [
+     "مختصر|المدونة",
+     "Mukhtasar al-Mudawwanah",
+     "Ringkasan al-Mudawwanah",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 76,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "310 – 386 H"
+  }
+ ],
+ "timeline": {
+  "start": 310,
+  "end": 386,
+  "unit": "H",
+  "markers": [
+   [
+    310,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    386,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   310,
+   386
+  ],
+  "keys": [
+   [
+    0,
+    310
+   ],
+   [
+    21,
+    310
+   ],
+   [
+    34,
+    325
+   ],
+   [
+    43.6,
+    335
+   ],
+   [
+    61.8,
+    350
+   ],
+   [
+    80.5,
+    370
+   ],
+   [
+    94.5,
+    386
+   ],
+   [
+    120,
+    386
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Adakah sama",
+   "orang yang mengetahui",
+   "dengan orang yang tidak mengetahui?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah az-Zumar, ayat 9",
+  "next": {
+   "label": "EPISOD 165",
+   "lines": [
+    "Anak menteri Cordoba,",
+    "pengarang",
+    "al-Muhalla"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nDigelar Malik kecil, kitab Risalahnya dihafal pelajar Maghribi."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketujuh belas — Bintang Andalus dan Maghrib — episod seratus enam puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Abi Zaid al-Qairawani**, rahimahullah — malik ash-Shaghir."
+  ],
+  [
+   "Anak qairawan",
+   "0:21–0:42",
+   "Beliau lahir di Qairawan, Ifriqiyah, pada tahun tiga ratus sepuluh Hijrah, daripada keluarga yang berasal dari kabilah Nafzah. Beliau menghafal al-Qur'an, belajar fiqh Maliki, dan berguru dengan ulama besar Qairawan."
+  ],
+  [
+   "Ke tanah suci",
+   "0:42–0:56",
+   "Beliau menunaikan haji ke Makkah, mendengar hadith daripada ulama Hijaz, lalu pulang membawa sanad dan ilmu."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Malik ash-shaghir",
+   "1:00–1:20",
+   "Beliau menjadi imam mazhab Maliki di Maghribi sehingga digelar Malik ash-Shaghir, Malik kecil. Ketika masih muda beliau mengarang ar-Risalah, yang menjadi kitab asas fiqh Maliki."
+  ],
+  [
+   "Karya besar",
+   "1:20–1:34",
+   "Beliau juga menghimpun an-Nawadir wa az-Ziyadat, meringkaskan al-Mudawwanah, dan membela akidah Ahli Sunnah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Qairawan pada tahun tiga ratus lapan puluh enam Hijrah. Murid-muridnya menyebarkan ilmu hingga ke Andalus, dan Risalahnya masih disyarah dan dihafal hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"* / /\nEpisod seterusnya: anak menteri Cordoba, pengarang al-Muhalla."
+  ]
+ ],
+ "pron": "**Qairawan** (Qai-ra-wan), **ash-Shaghir** (ash-Sha-ghir), **an-Nawadir** (an-Na-wa-dir).",
+ "notes": [
+  "Abu Muhammad 'Abdullah bin Abi Zaid al-Qairawani; lahir 310 H, wafat 386 H di Qairawan — al-Qadhi 'Iyadh, *Tartib al-Madarik*; adz-Dzahabi, *Siyar A'lam an-Nubala'*.",
+  "Gelaran Malik ash-Shaghir.",
+  "Ar-Risalah dikarang ketika usianya masih muda (menurut riwayat, tujuh belas tahun).",
+  "An-Nawadir wa az-Ziyadat 'ala ma fi al-Mudawwanah min Ghairiha min al-Ummahat.",
+  "Ayat az-Zumar 9."
+ ],
+ "refs": "Al-Qadhi 'Iyadh, *Tartib al-Madarik*; adz-Dzahabi, *Siyar A'lam an-Nubala'*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nImam mazhab Maliki di Qairawan yang digelar Malik kecil. Kitabnya ar-Risalah dikarang ketika masih muda, dan hingga kini dihafal serta disyarah di Maghribi dan Afrika Barat.\n\nInilah Imam Ibnu Abi Zaid al-Qairawani rahimahullah.\n\n\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 164\nIkuti untuk episod seterusnya.\n\n#ibnuabizaid #arrisalah #qairawan #maliki #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Malik Kecil dari Qairawan: Imam Ibnu Abi Zaid al-Qairawani rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Qairawan lahirlah 'Abdullah bin Abi Zaid, lalu dihafalnya al-Qur'an dan diselaminya fiqh Imam Malik.\n\nSyahdan berangkatlah ia ke Tanah Suci menunaikan haji, kemudian kembali mengajar di negerinya.\n\nHatta dikarangnya kitab ar-Risalah semasa muda, dan masyhurlah ia dengan gelaran Malik ash-Shaghir.\n\n\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 164\n#ibnuabizaid #hikayatulama #mengenalulama #maghribi #maliki"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 164",
+  "ar": "عبد الله بن أبي زيد القيرواني",
+  "t1": "Imam ",
+  "t2": "Ibnu Abi Zaid al-Qairawani",
+  "tag": "Malik ash-Shaghir",
+  "years": "310 – 386 H",
+  "doa": "rahimahullah",
+  "cam": [
+   24.96,
+   28.25,
+   795
+  ],
+  "hl": [
+   "788",
+   "682"
+  ],
+  "pts": {
+   "Qairawan": [
+    10.1,
+    35.68
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Qairawan",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Qairawan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
