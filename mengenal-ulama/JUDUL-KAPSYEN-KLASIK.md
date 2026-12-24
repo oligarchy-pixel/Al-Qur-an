@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 133. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 158. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -141,6 +141,31 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 131 | Hikayat Pengarang ar-Risalah dari Negeri Naisabur: Imam al-Qusyairi rahimahullah |
 | 132 | Hikayat Pengembara dari Pergunungan Maghribi: Imam Abu al-Hasan asy-Syadzili rahimahullah |
 | 133 | Hikayat Pengarang Kitab al-Hikam, Penutup Musim Pelita Hati: Imam Ibnu 'Athaillah as-Sakandari rahimahullah |
+| 134 | Hikayat Mufassir Buta yang Hatinya Melihat: Imam Qatadah bin Di'amah rahimahullah |
+| 135 | Hikayat Penghimpun Kisah Turunnya Ayat: Imam al-Wahidi rahimahullah |
+| 136 | Hikayat Penghidup Sunnah dari Negeri Khurasan: Imam al-Baghawi rahimahullah |
+| 137 | Hikayat Qadhi Andalus yang Mengarang Tafsir: Ibnu 'Athiyyah al-Andalusi rahimahullah |
+| 138 | Hikayat Yatim yang Menjadi Khatib Negeri Baghdad: Imam Ibnu al-Jauzi rahimahullah |
+| 139 | Hikayat Qadhi Syiraz yang Menyalakan Cahaya Tafsir: Qadhi al-Baidhawi rahimahullah |
+| 140 | Hikayat Faqih Nasaf yang Mengarang Empat Kitab Teras: Imam Abu al-Barakat an-Nasafi rahimahullah |
+| 141 | Hikayat Pengembara Andalus Pengarang Lautan Tafsir: Imam Abu Hayyan al-Andalusi rahimahullah |
+| 142 | Hikayat Mufti Baghdad Pengarang Jiwa Makna: Imam al-Alusi rahimahullah |
+| 143 | Hikayat Pengarang Pilihan Tafsir, Penutup Musim Lautan Tafsir: Syeikh 'Ali ash-Shabuni rahimahullah |
+| 144 | Hikayat Anak Miskin Kufah yang Menjadi Qadhi al-Qudhat: Imam Abu Yusuf rahimahullah |
+| 145 | Hikayat Penulis Mazhab yang Berguru kepada Dua Imam: Imam Muhammad bin al-Hasan asy-Syaibani rahimahullah |
+| 146 | Hikayat Faqih Qairawan Penghimpun al-Mudawwanah: Imam Sahnun rahimahullah |
+| 147 | Hikayat Penolong Mazhab asy-Syafi'i di Negeri Mesir: Imam al-Muzani rahimahullah |
+| 148 | Hikayat Qadhi yang Menyembunyikan Kitabnya kerana Takut Riak: Imam al-Mawardi rahimahullah |
+| 149 | Hikayat Faqih Miskin yang Dimuliakan Serata Negeri: Imam Abu Ishaq asy-Syirazi rahimahullah |
+| 150 | Hikayat Faqih yang Bermaharkan Kitab: Imam al-Kasani rahimahullah |
+| 151 | Hikayat Faqih Qazwin, Salah Seorang Dua Syaikh Mazhab: Imam ar-Rafi'i rahimahullah |
+| 152 | Hikayat Faqih Mesir Pembeza Kaedah-Kaedah: Imam al-Qarafi rahimahullah |
+| 153 | Hikayat Anak Yatim Mesir Pengarang Tuhfah, Penutup Musim Mutiara Fiqh: Imam Ibnu Hajar al-Haitami rahimahullah |
+| 154 | Hikayat Tuan Guru yang Membuka Kampung Babussalam: Syeikh Abdul Wahab Rokan rahimahullah |
+| 155 | Hikayat Kiai Semarang yang Menerangkan al-Qur'an dalam Bahasa Kaumnya: Kiai Saleh Darat rahimahullah |
+| 156 | Hikayat Parewa yang Bertaubat lalu Menjadi Ahli Falak: Syeikh Muhammad Jamil Jambek rahimahullah |
+| 157 | Hikayat Inyiak Canduang Penegak Adat Bersendi Syarak: Syeikh Sulaiman ar-Rasuli rahimahullah |
+| 158 | Hikayat Sayyid dari Hadhramaut yang Menjadi Mufti Johor: Sayyid Alwi bin Tahir al-Haddad rahimahullah |
 
 ---
 
@@ -2947,4 +2972,533 @@ Maka tamatlah Musim 13. Semoga Allah merahmati mereka semua.
 
 Mengenal Ulama Dunia · Musim 13 · Episod 133
 #ibnuathaillah #hikayatulama #mengenalulama #alhikam #iskandariah
+```
+
+## Episod 134: Imam Qatadah bin Di'amah
+
+**Judul:** Hikayat Mufassir Buta yang Hatinya Melihat: Imam Qatadah bin Di'amah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Basrah lahirlah Qatadah dalam keadaan buta, namun hatinya terang menyimpan ilmu.
+
+Syahdan tiadalah ia meminta gurunya mengulang, kerana sekali didengar terus dihafalnya, hingga Imam Ahmad memuji akan hafalannya.
+
+Hatta tafsirnya dinukil orang dalam kitab-kitab besar hingga hari ini.
+
+"Supaya mereka mentadabbur ayat-ayat-Nya."
+
+Mengenal Ulama Dunia · Musim 14 · Episod 134
+#qatadah #hikayatulama #mengenalulama #tafsir #basrah
+```
+
+## Episod 135: Imam al-Wahidi
+
+**Judul:** Hikayat Penghimpun Kisah Turunnya Ayat: Imam al-Wahidi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbisyrah li shadri.
+
+Sebermula di negeri Naisabur adalah 'Ali bin Ahmad al-Wahidi, anak seorang peniaga yang memilih jalan ilmu.
+
+Syahdan berguru ia kepada ats-Tsa'labi, lalu dihimpunnya sebab-sebab turunnya ayat dalam sebuah kitab.
+
+Hatta dikarangnya pula tiga tafsir, panjang, sederhana dan ringkas, maka masyhurlah namanya.
+
+"Al-Qur'an Kami turunkan berperingkat."
+
+Mengenal Ulama Dunia · Musim 14 · Episod 135
+#alwahidi #hikayatulama #mengenalulama #asbabannuzul #naisabur
+```
+
+## Episod 136: Imam al-Baghawi
+
+**Judul:** Hikayat Penghidup Sunnah dari Negeri Khurasan: Imam al-Baghawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma ahyina 'alas-sunnah.
+
+Sebermula di kampung Baghsyur, antara Marw dan Herat, lahirlah al-Husain bin Mas'ud, anak penjual kulit bulu.
+
+Syahdan berguru ia kepada al-Qadhi Husain, lalu dikarangnya tafsir Ma'alim at-Tanzil yang bersih daripada riwayat palsu.
+
+Hatta makannya hanya roti kering, dan tiadalah ia mengajar melainkan dalam keadaan bersuci.
+
+"Pada diri Rasulullah ada teladan yang baik."
+
+Mengenal Ulama Dunia · Musim 14 · Episod 136
+#albaghawi #hikayatulama #mengenalulama #tafsir #sunnah
+```
+
+## Episod 137: Imam Ibnu 'Athiyyah al-Andalusi
+
+**Judul:** Hikayat Qadhi Andalus yang Mengarang Tafsir: Ibnu 'Athiyyah al-Andalusi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummarhamna bil-Qur'an.
+
+Sebermula di negeri Gharnathah, tanah Andalus, lahirlah 'Abdul Haq bin Ghalib bin 'Athiyyah, anak seorang hafiz hadis.
+
+Syahdan menjadilah ia faqih, sasterawan dan mujahid, lalu dikarangnya tafsir al-Muharrar al-Wajiz yang dipuji para ulama.
+
+Hatta menjadi qadhi di al-Mariyyah, dan wafatlah ia di Lurqah dalam perjalanan.
+
+"Al-Qur'an ini memberi petunjuk ke jalan yang paling lurus."
+
+Mengenal Ulama Dunia · Musim 14 · Episod 137
+#ibnuathiyyah #hikayatulama #mengenalulama #tafsir #andalus
+```
+
+## Episod 138: Imam Ibnu al-Jauzi
+
+**Judul:** Hikayat Yatim yang Menjadi Khatib Negeri Baghdad: Imam Ibnu al-Jauzi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma tub 'alaina.
+
+Sebermula di negeri Baghdad adalah seorang yatim bernama 'Abdurrahman, dibawa ibu saudaranya ke majlis ilmu sejak kecil.
+
+Syahdan menjadilah ia khatib yang majlisnya dihadiri khalifah dan rakyat, dan dikarangnya tafsir Zad al-Masir.
+
+Hatta pada hujung usianya dibuang ke Wasit, namun tiada berhenti ia membaca dan menulis.
+
+"Demi masa, sesungguhnya manusia dalam kerugian."
+
+Mengenal Ulama Dunia · Musim 14 · Episod 138
+#ibnualjauzi #hikayatulama #mengenalulama #tafsir #baghdad
+```
+
+## Episod 139: Qadhi al-Baidhawi
+
+**Judul:** Hikayat Qadhi Syiraz yang Menyalakan Cahaya Tafsir: Qadhi al-Baidhawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma nawwir qulubana bil-Qur'an.
+
+Sebermula di negeri al-Baidha', dekat Syiraz, lahirlah 'Abdullah bin 'Umar, anak seorang qadhi besar.
+
+Syahdan menjadi qadhi al-qudhat ia, kemudian ditinggalkannya jawatan itu dan berpindah ke Tabriz, lalu dikarangnya tafsir Anwar at-Tanzil.
+
+Hatta kitab itu dibaca di madrasah Istanbul hingga ke pondok-pondok di Tanah Melayu.
+
+"Telah datang kepadamu cahaya daripada Allah."
+
+Mengenal Ulama Dunia · Musim 14 · Episod 139
+#albaidhawi #hikayatulama #mengenalulama #tafsir #syiraz
+```
+
+## Episod 140: Imam Abu al-Barakat an-Nasafi
+
+**Judul:** Hikayat Faqih Nasaf yang Mengarang Empat Kitab Teras: Imam Abu al-Barakat an-Nasafi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbana taqabbal minna.
+
+Sebermula di negeri Nasaf, seberang sungai Jihun, adalah 'Abdullah bin Ahmad, yang menuntut ilmu di Bukhara.
+
+Syahdan mengajarlah ia di Kerman, lalu dikarangnya tafsir Madarik dan kitab-kitab fiqh, usul dan akidah.
+
+Hatta wafatlah ia di Idhaj, dan kitab-kitabnya dibaca orang di madrasah serata dunia.
+
+"Kami jadikan kamu umat yang pertengahan."
+
+Mengenal Ulama Dunia · Musim 14 · Episod 140
+#annasafi #hikayatulama #mengenalulama #tafsir #hanafi
+```
+
+## Episod 141: Imam Abu Hayyan al-Andalusi
+
+**Judul:** Hikayat Pengembara Andalus Pengarang Lautan Tafsir: Imam Abu Hayyan al-Andalusi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Gharnathah lahirlah Muhammad bin Yusuf, yang mencintai nahu dan qiraat sejak kecil.
+
+Syahdan ditinggalkannya Andalus, diseberanginya Maghribi dan Tunis hingga sampai ke Kaherah, lalu menjadi imam nahu di sana.
+
+Hatta dikarangnya al-Bahr al-Muhith, lautan tafsir yang mengupas bahasa al-Qur'an.
+
+"Kami turunkan al-Qur'an berbahasa Arab agar kamu memahaminya."
+
+Mengenal Ulama Dunia · Musim 14 · Episod 141
+#abuhayyan #hikayatulama #mengenalulama #tafsir #andalus
+```
+
+## Episod 142: Imam al-Alusi
+
+**Judul:** Hikayat Mufti Baghdad Pengarang Jiwa Makna: Imam al-Alusi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummarzuqna fahma kitabik.
+
+Sebermula di negeri Baghdad lahirlah Mahmud al-Alusi, yang mengajar dan berfatwa sejak usia muda.
+
+Syahdan menjadi mufti ia, lalu dikarangnya tafsir Ruh al-Ma'ani yang menghimpun ilmu para mufassir terdahulu.
+
+Hatta dibawanya tafsir itu ke Istanbul, dan pulanglah ia ke Baghdad dengan dimuliakan orang.
+
+"Kami berikan kepadamu al-Qur'an yang agung."
+
+Mengenal Ulama Dunia · Musim 14 · Episod 142
+#alalusi #hikayatulama #mengenalulama #tafsir #baghdad
+```
+
+## Episod 143: Syeikh Muhammad 'Ali ash-Shabuni
+
+**Judul:** Hikayat Pengarang Pilihan Tafsir, Penutup Musim Lautan Tafsir: Syeikh 'Ali ash-Shabuni rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummaj'alil-Qur'ana rabi'a qulubina.
+
+Sebermula di negeri Halab lahirlah Muhammad 'Ali ash-Shabuni, anak seorang alim, lalu menuntut di al-Azhar.
+
+Syahdan mengajarlah ia di Makkah hampir tiga puluh tahun, dan dikarangnya Shafwat at-Tafasir dalam bahasa yang mudah.
+
+Hatta kitab-kitabnya sampai ke pondok dan universiti di Tanah Melayu.
+
+"Kami telah memudahkan al-Qur'an untuk peringatan."
+
+Maka tamatlah Musim 14. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 14 · Episod 143
+#ashshabuni #hikayatulama #mengenalulama #tafsir #makkah
+```
+
+## Episod 144: Imam Abu Yusuf
+
+**Judul:** Hikayat Anak Miskin Kufah yang Menjadi Qadhi al-Qudhat: Imam Abu Yusuf rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Kufah adalah seorang budak miskin bernama Ya'qub, yang disuruh ibunya bekerja mencari nafkah.
+
+Syahdan gurunya Abu Hanifah memberi belanja kepada keluarganya, supaya tiada putus ia daripada majlis ilmu.
+
+Hatta Harun ar-Rasyid menjadikannya Qadhi al-Qudhat, yang pertama dengan gelaran itu.
+
+"Sesiapa yang Allah kehendaki kebaikan, Dia fahamkan ia dalam agama."
+
+Mengenal Ulama Dunia · Musim 15 · Episod 144
+#abuyusuf #hikayatulama #mengenalulama #fiqh #hanafi
+```
+
+## Episod 145: Imam Muhammad bin al-Hasan asy-Syaibani
+
+**Judul:** Hikayat Penulis Mazhab yang Berguru kepada Dua Imam: Imam Muhammad bin al-Hasan asy-Syaibani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbisy-syrah li shadri.
+
+Sebermula di negeri Kufah duduklah seorang pemuda di majlis Abu Hanifah, kemudian berangkat ia ke Madinah berguru kepada Imam Malik.
+
+Syahdan di Baghdad datanglah asy-Syafi'i menuntut daripadanya, lalu dibawanya ilmu seberat muatan seekor unta.
+
+Hatta wafatlah ia di ar-Rayy sehari dengan al-Kisa'i, maka kata khalifah: telah kukebumikan fiqh dan nahu.
+
+"Bertanyalah kepada ahli ilmu."
+
+Mengenal Ulama Dunia · Musim 15 · Episod 145
+#asysyaibani #hikayatulama #mengenalulama #fiqh #hanafi
+```
+
+## Episod 146: Imam Sahnun
+
+**Judul:** Hikayat Faqih Qairawan Penghimpun al-Mudawwanah: Imam Sahnun rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma 'allimna ma yanfa'una.
+
+Sebermula di negeri Qairawan lahirlah 'Abd as-Salam yang digelar Sahnun, tajam fikirannya seperti burung yang bernama demikian.
+
+Syahdan belayarlah ia ke Mesir berguru kepada murid-murid Imam Malik, lalu pulang dan dihimpunnya al-Mudawwanah.
+
+Hatta menjadi qadhi ia pada usia tua, tiada mahu mengambil gaji daripada raja.
+
+"Jangan katakan dengan lidahmu: ini halal dan ini haram."
+
+Mengenal Ulama Dunia · Musim 15 · Episod 146
+#sahnun #hikayatulama #mengenalulama #fiqh #maliki
+```
+
+## Episod 147: Imam al-Muzani
+
+**Judul:** Hikayat Penolong Mazhab asy-Syafi'i di Negeri Mesir: Imam al-Muzani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbana atina min ladunka rahmah.
+
+Sebermula di negeri Mesir adalah Isma'il bin Yahya, yang duduk di majlis asy-Syafi'i sejak gurunya itu sampai ke Mesir.
+
+Syahdan berkatalah asy-Syafi'i: inilah penolong mazhabku. Maka dikarangnya al-Mukhtashar, dan pada setiap masalah ia bersolat dua rakaat.
+
+Hatta dikebumikanlah ia hampir dengan makam gurunya.
+
+"Allah mengangkat orang yang diberi ilmu beberapa darjat."
+
+Mengenal Ulama Dunia · Musim 15 · Episod 147
+#almuzani #hikayatulama #mengenalulama #fiqh #syafii
+```
+
+## Episod 148: Imam al-Mawardi
+
+**Judul:** Hikayat Qadhi yang Menyembunyikan Kitabnya kerana Takut Riak: Imam al-Mawardi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummaj'al 'amalana khalishan li wajhik.
+
+Sebermula di negeri Basrah lahirlah 'Ali bin Muhammad, anak keluarga penjual air mawar, lalu menjadi qadhi besar di Baghdad.
+
+Syahdan dikarangnya kitab fiqh, kitab pemerintahan dan kitab adab, tetapi disembunyikannya semuanya kerana takut tiada ikhlas.
+
+Hatta ketika ajalnya, terbukalah tangannya, maka tersebarlah kitab-kitab itu ke serata negeri.
+
+"Sembahlah Allah dengan ikhlas."
+
+Mengenal Ulama Dunia · Musim 15 · Episod 148
+#almawardi #hikayatulama #mengenalulama #fiqh #ikhlas
+```
+
+## Episod 149: Imam Abu Ishaq asy-Syirazi
+
+**Judul:** Hikayat Faqih Miskin yang Dimuliakan Serata Negeri: Imam Abu Ishaq asy-Syirazi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummarzuqnal-qana'ah.
+
+Sebermula di negeri Fairuzabad lahirlah Ibrahim bin 'Ali, miskin hartanya tetapi tekun ia mengulang ilmu.
+
+Syahdan dibina orang Madrasah Nizamiyyah di Baghdad, maka dialah guru yang pertama mengajar di dalamnya.
+
+Hatta apabila ia berangkat ke Naisabur, keluarlah penduduk negeri menyambutnya dengan hormat.
+
+"Kekayaan itu ialah kaya jiwa."
+
+Mengenal Ulama Dunia · Musim 15 · Episod 149
+#asysyirazi #hikayatulama #mengenalulama #fiqh #syafii
+```
+
+## Episod 150: Imam al-Kasani
+
+**Judul:** Hikayat Faqih yang Bermaharkan Kitab: Imam al-Kasani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbana hab lana min azwajina wa dzurriyyatina qurrata a'yun.
+
+Sebermula di negeri Farghana adalah Abu Bakr al-Kasani, yang berguru kepada 'Ala' ad-Din as-Samarqandi di Samarqand.
+
+Syahdan disyarahnya kitab gurunya, lalu syarah itulah dijadikan mahar bagi puteri gurunya, Fathimah yang alim.
+
+Hatta wafatlah ia di Halab dan dikebumikan di sisi isterinya.
+
+"Dia jadikan di antara kamu kasih sayang dan rahmat."
+
+Mengenal Ulama Dunia · Musim 15 · Episod 150
+#alkasani #hikayatulama #mengenalulama #fiqh #hanafi
+```
+
+## Episod 151: Imam ar-Rafi'i
+
+**Judul:** Hikayat Faqih Qazwin, Salah Seorang Dua Syaikh Mazhab: Imam ar-Rafi'i rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di negeri Qazwin lahirlah 'Abd al-Karim ar-Rafi'i, yang belajar daripada ayahnya sendiri.
+
+Syahdan dikarangnya Fath al-'Aziz dan al-Muharrar, lalu an-Nawawi di Damsyik meringkaskan kedua-duanya.
+
+Hatta disebutlah mereka berdua asy-Syaikhan, dan kitab al-Minhaj sampai ke pondok-pondok di Tanah Melayu.
+
+"Di atas setiap yang berilmu ada yang lebih mengetahui."
+
+Mengenal Ulama Dunia · Musim 15 · Episod 151
+#arrafii #hikayatulama #mengenalulama #fiqh #syafii
+```
+
+## Episod 152: Imam al-Qarafi
+
+**Judul:** Hikayat Faqih Mesir Pembeza Kaedah-Kaedah: Imam al-Qarafi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma arinal-haqqa haqqa.
+
+Sebermula di negeri Mesir lahirlah Ahmad bin Idris, yang berguru kepada al-'Izz bin 'Abd as-Salam.
+
+Syahdan dikarangnya al-Furuq, membezakan kaedah yang serupa rupanya tetapi berlainan hukumnya.
+
+Hatta masyhurlah ia sebagai imam mazhab Maliki, lagi pandai mencipta jam dan alat yang bergerak.
+
+"Mereka mendengar perkataan lalu mengikut yang terbaik."
+
+Mengenal Ulama Dunia · Musim 15 · Episod 152
+#alqarafi #hikayatulama #mengenalulama #fiqh #maliki
+```
+
+## Episod 153: Imam Ibnu Hajar al-Haitami
+
+**Judul:** Hikayat Anak Yatim Mesir Pengarang Tuhfah, Penutup Musim Mutiara Fiqh: Imam Ibnu Hajar al-Haitami rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din wa 'allimnat-ta'wil.
+
+Sebermula di negeri Mesir lahirlah Ahmad bin Hajar, yatim sejak kecil, lalu menuntut di al-Azhar.
+
+Syahdan berhijrahlah ia ke Makkah, mengajar dan berfatwa di Masjid al-Haram, dan dikarangnya Tuhfat al-Muhtaj.
+
+Hatta kitab itu menjadi pegangan para mufti hingga ke Tanah Melayu.
+
+"Hendaklah ada yang mendalami ilmu agama."
+
+Maka tamatlah Musim 15. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 15 · Episod 153
+#ibnuhajar #hikayatulama #mengenalulama #fiqh #syafii
+```
+
+## Episod 154: Syeikh Abdul Wahab Rokan
+
+**Judul:** Hikayat Tuan Guru yang Membuka Kampung Babussalam: Syeikh Abdul Wahab Rokan rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La ilaha illallah.
+
+Sebermula di negeri Rokan lahirlah seorang budak bernama Abu Qasim, yang kemudian belayar ke Makkah menuntut ilmu.
+
+Syahdan pulanglah ia, lalu dianugerahi Sultan Langkat sebidang tanah, maka dibukanya Kampung Babussalam tempat orang berzikir dan mengaji.
+
+Hatta hiduplah ia lebih seratus tahun, meninggalkan wasiat kepada anak muridnya.
+
+"Dengan mengingati Allah hati menjadi tenteram."
+
+Mengenal Ulama Dunia · Musim 16 · Episod 154
+#abdulwahabrokan #hikayatulama #mengenalulama #nusantara #langkat
+```
+
+## Episod 155: Kiai Saleh Darat
+
+**Judul:** Hikayat Kiai Semarang yang Menerangkan al-Qur'an dalam Bahasa Kaumnya: Kiai Saleh Darat rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi yassir wa la tu'assir.
+
+Sebermula di negeri Jepara lahirlah Muhammad Shalih, anak seorang pejuang, lalu belayar ia ke Makkah menuntut ilmu.
+
+Syahdan pulanglah ia ke Semarang dan dibukanya pondok di Darat, dikarangnya tafsir dalam bahasa Jawa supaya orang kebanyakan faham.
+
+Hatta murid-muridnya menjadi kiai besar di tanah Jawa.
+
+"Setiap rasul diutus dengan bahasa kaumnya."
+
+Mengenal Ulama Dunia · Musim 16 · Episod 155
+#kiaisalehdarat #hikayatulama #mengenalulama #nusantara #jawa
+```
+
+## Episod 156: Syeikh Muhammad Jamil Jambek
+
+**Judul:** Hikayat Parewa yang Bertaubat lalu Menjadi Ahli Falak: Syeikh Muhammad Jamil Jambek rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di negeri Bukittinggi adalah seorang anak penghulu, yang masa mudanya jauh daripada surau.
+
+Syahdan bertaubatlah ia dan belayar ke Makkah, berguru kepada Syeikh Ahmad Khatib, lalu mahirlah ia dalam ilmu falak.
+
+Hatta pulanglah ia mengajar di Surau Tangah Sawah, menghitung waktu solat dan awal bulan bagi anak negeri.
+
+"Matahari dan bulan beredar menurut perhitungan."
+
+Mengenal Ulama Dunia · Musim 16 · Episod 156
+#syeikhjambek #hikayatulama #mengenalulama #nusantara #minangkabau
+```
+
+## Episod 157: Syeikh Sulaiman ar-Rasuli
+
+**Judul:** Hikayat Inyiak Canduang Penegak Adat Bersendi Syarak: Syeikh Sulaiman ar-Rasuli rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbij'alni muqimash-shalah.
+
+Sebermula di negeri Candung lahirlah Sulaiman, anak seorang alim, lalu belayar ia ke Makkah berguru kepada Syeikh Ahmad Khatib.
+
+Syahdan pulanglah ia, didirikannya Madrasah Tarbiyah Islamiyah, dan dipertahankannya adat yang bersendi syarak.
+
+Hatta hiduplah ia hampir seratus tahun, dan madrasahnya masih mendidik anak negeri.
+
+"Al-Qur'an ini memberi petunjuk ke jalan yang paling lurus."
+
+Mengenal Ulama Dunia · Musim 16 · Episod 157
+#inyiakcanduang #hikayatulama #mengenalulama #nusantara #minangkabau
+```
+
+## Episod 158: Sayyid Alwi bin Tahir al-Haddad
+
+**Judul:** Hikayat Sayyid dari Hadhramaut yang Menjadi Mufti Johor: Sayyid Alwi bin Tahir al-Haddad rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di lembah Hadhramaut lahirlah 'Alwi bin Thahir, daripada keturunan yang alim.
+
+Syahdan belayarlah ia ke Tanah Jawa mengajar, kemudian dijemput ke negeri Johor lalu dilantik menjadi mufti.
+
+Hatta dikarangnya sejarah Islam di Timur Jauh, dan fatwanya menjadi rujukan anak negeri.
+
+"Hendaklah ada yang mendalami agama."
+
+Mengenal Ulama Dunia · Musim 16 · Episod 158
+#alwialhaddad #hikayatulama #mengenalulama #nusantara #johor
 ```
