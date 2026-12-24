@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arsip Dzikir Harian</title>
-<meta name="claude:search" content="Halaman utama arsip sembilan puluh lima video animasi dzikir harian vertikal 9:16. Setiap kartu menampilkan cover, teks Arab, dalil, caption siap salin, serta tautan ke video kualitas asli Full HD yang dibagi dalam tiga bagian. Galeri gelap hijau zamrud dengan aksen emas.">
+<meta name="claude:search" content="Halaman utama arsip seratus dua puluh video animasi dzikir harian vertikal 9:16. Setiap kartu menampilkan cover, teks Arab, dalil, caption siap salin, serta tautan ke video kualitas asli Full HD yang dibagi dalam lima bagian. Galeri gelap hijau zamrud dengan aksen emas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -64,8 +64,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
   <div class="wrap">
     <div>
       <p class="ar">ذِكْرُ اللهِ كُلَّ يَوْمٍ</p>
-      <h1>Arsip Dzikir Harian: 95 video siap unggah</h1>
-      <p>Sembilan puluh lima episode animasi dzikir dan doa harian, dari episode 1 sampai 95, masing-masing dengan gaya visual sendiri. Format 9:16 Full HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan efek suara lembut (tanpa suara bacaan) dan tempo yang tenang. Setiap video punya cover dan caption lengkap dengan dalil. Video tersimpan dalam kualitas asli (tanpa kompres ulang), dibagi tiga bagian karena batas ukuran arsip; klik cover atau tombol tonton untuk membuka videonya.</p>
+      <h1>Arsip Dzikir Harian: 120 video siap unggah</h1>
+      <p>Seratus dua puluh episode animasi dzikir dan doa harian, dari episode 1 sampai 120, masing-masing dengan gaya visual sendiri. Format 9:16 Full HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan efek suara lembut (tanpa suara bacaan) dan tempo yang tenang. Setiap video punya cover dan caption lengkap dengan dalil. Video tersimpan dalam kualitas asli (tanpa kompres ulang), dibagi lima bagian karena batas ukuran arsip; klik cover atau tombol tonton untuk membuka videonya.</p>
       <div class="row">
         <button class="main" id="zipCC">Unduh semua cover + caption (ZIP)</button>
         <button id="copyAll">Salin semua caption</button>
@@ -74,6 +74,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
         <a class="lnk" href="https://claude.ai/artifact/V4KfuhSnmoFNTx18gyUM8a">Video HD bagian 1 · Ep 01–28</a>
         <a class="lnk" href="https://claude.ai/artifact/5o9BF2k3YeTsZ4vbqNbGx2">Video HD bagian 2 · Ep 29–61</a>
         <a class="lnk" href="https://claude.ai/artifact/UNdHJz8hb54Ly9eckcrKDQ">Video HD bagian 3 · Ep 62–95</a>
+        <a class="lnk" href="https://claude.ai/artifact/JjzXLGFpMztxHZW2owMcyw">Video HD bagian 4 · Ep 96–110</a>
+        <a class="lnk" href="https://claude.ai/artifact/HNi2CLCuW5A61zcsc9K6ae">Video HD bagian 5 · Ep 111–120</a>
       </div>
       <p class="note" id="dlNote">Tombol unduh berfungsi saat halaman dibuka di claude.ai.</p>
     </div>
@@ -87,8 +89,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
 <div class="toast" id="toast" role="status"></div>
 <script>
 {
-const PU = ["https://claude.ai/artifact/V4KfuhSnmoFNTx18gyUM8a", "https://claude.ai/artifact/5o9BF2k3YeTsZ4vbqNbGx2", "https://claude.ai/artifact/UNdHJz8hb54Ly9eckcrKDQ"];
-const PR = [[1, 28], [29, 61], [62, 95]];
+const PU = ["https://claude.ai/artifact/V4KfuhSnmoFNTx18gyUM8a", "https://claude.ai/artifact/5o9BF2k3YeTsZ4vbqNbGx2", "https://claude.ai/artifact/UNdHJz8hb54Ly9eckcrKDQ", "https://claude.ai/artifact/JjzXLGFpMztxHZW2owMcyw", "https://claude.ai/artifact/HNi2CLCuW5A61zcsc9K6ae"];
+const PR = [[1, 28], [29, 61], [62, 95], [96, 110], [111, 120]];
 const pu = v => { const n = +v.n; const i = PR.findIndex(([a, b]) => n >= a && n <= b); return [PU[i] + "#v" + v.n, i + 1]; };
 const V = [
   {n:"01", slug:"01_tasbih_setelah_shalat", t:"Dzikir setelah shalat", ar:"سُبْحَانَ اللهِ · الْحَمْدُ لِلَّهِ · اللهُ أَكْبَرُ", c:"33 · 33 · 33 + 1 tahlil", s:"Cincin tasbih 3D berputar", d:"HR. Muslim 597", dur:"2:44"},
@@ -185,13 +187,38 @@ const V = [
   {"n": "92", "slug": "92_doa_safar", "t": "Doa safar", "ar": "اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا", "c": "2×", "s": "Peta perjalanan vintage", "d": "HR. Muslim 1342", "dur": "1:08"},
   {"n": "93", "slug": "93_doa_keberkahan_buah_pertama", "t": "Doa keberkahan buah pertama", "ar": "اللَّهُمَّ بَارِكْ لَنَا فِي ثَمَرِنَا", "c": "2×", "s": "Retro geometris 70-an: kebun", "d": "HR. Muslim 1373", "dur": "1:10"},
   {"n": "94", "slug": "94_doa_perbaikan_agama_dunia_akhirat", "t": "Doa perbaikan agama, dunia & akhirat", "ar": "اللَّهُمَّ أَصْلِحْ لِي دِينِيَ الَّذِي هُوَ عِصْمَةُ أَمْرِي", "c": "2×", "s": "Diorama triptych tiga panel", "d": "HR. Muslim 2720", "dur": "1:16"},
-  {"n": "95", "slug": "95_berlindung_dari_hilangnya_nikmat", "t": "Berlindung dari hilangnya nikmat", "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ", "c": "2×", "s": "Terarium kaca", "d": "HR. Muslim 2739", "dur": "1:15"}
+  {"n": "95", "slug": "95_berlindung_dari_hilangnya_nikmat", "t": "Berlindung dari hilangnya nikmat", "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ", "c": "2×", "s": "Terarium kaca", "d": "HR. Muslim 2739", "dur": "1:15"},
+  {"n": "96", "slug": "96_doa_iftitah_allahumma_baaid", "t": "Doa iftitah Allaahumma baa'id", "ar": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ", "c": "2×", "s": "Kain putih di malam bersalju", "d": "HR. Bukhari 744, Muslim 598", "dur": "1:52"},
+  {"n": "97", "slug": "97_tasbih_rukuk_dan_sujud", "t": "Tasbih rukuk & sujud", "ar": "سُبْحَانَ رَبِّيَ الْعَظِيمِ", "c": "2×", "s": "Kufi kotak (square kufic)", "d": "HR. Muslim 772", "dur": "1:40"},
+  {"n": "98", "slug": "98_bacaan_itidal_hamdan_katsiiran", "t": "Bacaan i'tidal hamdan katsiiran", "ar": "سَمِعَ اللهُ لِمَنْ حَمِدَهُ", "c": "3×", "s": "Dashboard infografis", "d": "HR. Bukhari 799", "dur": "1:33"},
+  {"n": "99", "slug": "99_doa_duduk_di_antara_dua_sujud", "t": "Doa duduk di antara dua sujud", "ar": "اللَّهُمَّ اغْفِرْ لِي", "c": "3×", "s": "Kaleidoskop permata", "d": "HR. Tirmidzi 284, Abu Dawud 850", "dur": "1:41"},
+  {"n": "100", "slug": "100_doa_qunut_witir", "t": "Doa qunut witir", "ar": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ", "c": "1× (lengkap)", "s": "Teater bayang (shadow play)", "d": "HR. Abu Dawud 1425, Tirmidzi 464", "dur": "1:27"},
+  {"n": "101", "slug": "101_subbuhun_qudduus", "t": "Subbuuhun qudduus", "ar": "سُبُّوحٌ قُدُّوسٌ", "c": "3×", "s": "Lukisan cahaya long-exposure", "d": "HR. Muslim 487", "dur": "1:09"},
+  {"n": "102", "slug": "102_doa_ampunan_seluruh_dosa", "t": "Ampunan untuk seluruh dosa", "ar": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ", "c": "2×", "s": "Kaca berembun diusap", "d": "HR. Muslim 483", "dur": "1:20"},
+  {"n": "103", "slug": "103_dzikir_terbangun_di_malam_hari", "t": "Dzikir ketika terbangun malam", "ar": "لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ", "c": "2×", "s": "Flat duotone kota malam", "d": "HR. Bukhari 1154", "dur": "2:02"},
+  {"n": "104", "slug": "104_doa_ainni_ala_dzikrika", "t": "Allaahumma a'innii 'alaa dzikrika", "ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ", "c": "3×", "s": "Roda gigi steampunk", "d": "HR. Abu Dawud 1522", "dur": "1:24"},
+  {"n": "105", "slug": "105_doa_memohon_akhlak_mulia", "t": "Doa memohon akhlak mulia", "ar": "اللَّهُمَّ أَحْسَنْتَ خَلْقِي", "c": "4×", "s": "Roda tembikar", "d": "HR. Ahmad 3823", "dur": "1:21"},
+  {"n": "106", "slug": "106_doa_berlindung_dari_keburukan_amal", "t": "Berlindung dari keburukan amal", "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا عَمِلْتُ", "c": "3×", "s": "Labirin & kompas", "d": "HR. Muslim 2716", "dur": "1:24"},
+  {"n": "107", "slug": "107_doa_berlindung_dari_akhlak_buruk", "t": "Berlindung dari akhlak mungkar", "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الْأَخْلَاقِ", "c": "3×", "s": "Synthwave retro", "d": "HR. Tirmidzi 3591", "dur": "1:27"},
+  {"n": "108", "slug": "108_doa_memohon_afiyah", "t": "Doa memohon 'afiyah", "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ", "c": "2×", "s": "Cetak risograf dua warna", "d": "HR. Abu Dawud 5074, Ibnu Majah 3871", "dur": "1:28"},
+  {"n": "109", "slug": "109_doa_dimudahkan_urusan_laa_sahla", "t": "Doa agar urusan dimudahkan", "ar": "اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا", "c": "3×", "s": "Voxel isometrik", "d": "HR. Ibnu Hibban 974", "dur": "1:24"},
+  {"n": "110", "slug": "110_ya_hayyu_ya_qayyum_birahmatika_astaghits", "t": "Yaa hayyu yaa qayyuum", "ar": "يَا حَيُّ يَا قَيُّومُ", "c": "4×", "s": "Seni ASCII terminal", "d": "HR. Tirmidzi 3524", "dur": "1:24"},
+  {"n": "111", "slug": "111_masya_allah_la_quwwata_illa_billah", "t": "Maa syaa Allaah laa quwwata illaa billaah", "ar": "مَا شَاءَ اللهُ", "c": "3×", "s": "Ukiran botani sepia", "d": "QS. Al-Kahfi: 39", "dur": "1:13"},
+  {"n": "112", "slug": "112_dzikir_saat_mendengar_guruh", "t": "Dzikir saat mendengar guruh", "ar": "سُبْحَانَ الَّذِي يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ", "c": "3×", "s": "Film noir hitam-putih", "d": "Atsar Ibnu az-Zubair, Al-Adab al-Mufrad 723", "dur": "1:16"},
+  {"n": "113", "slug": "113_doa_perlindungan_untuk_anak", "t": "Doa perlindungan untuk anak", "ar": "أُعِيذُكُمَا بِكَلِمَاتِ اللهِ التَّامَّةِ", "c": "2×", "s": "Selimut perca (patchwork)", "d": "HR. Bukhari 3371", "dur": "1:15"},
+  {"n": "114", "slug": "114_doa_allahumma_musharrifal_quluub", "t": "Allaahumma musharrifal quluub", "ar": "اللَّهُمَّ مُصَرِّفَ الْقُلُوبِ", "c": "3×", "s": "Kincir angin vektor gradasi", "d": "HR. Muslim 2654", "dur": "1:13"},
+  {"n": "115", "slug": "115_doa_nabi_ibrahim_negeri_yang_aman", "t": "Doa Nabi Ibrahim: negeri yang aman", "ar": "رَبِّ اجْعَلْ هَذَا الْبَلَدَ آمِنًا", "c": "3×", "s": "Relief batu pasir", "d": "QS. Ibrahim: 35", "dur": "1:19"},
+  {"n": "116", "slug": "116_doa_asiyah_rumah_di_surga", "t": "Doa Asiyah: rumah di surga", "ar": "رَبِّ ابْنِ لِي عِنْدَكَ بَيْتًا فِي الْجَنَّةِ", "c": "2×", "s": "Wireframe 3D emas", "d": "QS. At-Tahrim: 11", "dur": "1:19"},
+  {"n": "117", "slug": "117_doa_nabi_luth_selamatkan_keluarga", "t": "Doa Nabi Luth: selamatkan keluarga", "ar": "رَبِّ نَجِّنِي وَأَهْلِي", "c": "3×", "s": "Stensil cat semprot", "d": "QS. Asy-Syu'ara: 169", "dur": "1:09"},
+  {"n": "118", "slug": "118_doa_tahajjud_lakal_hamdu", "t": "Doa pembuka shalat tahajjud", "ar": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ", "c": "1× (awal doa)", "s": "Partikel cahaya generatif", "d": "HR. Bukhari 1120", "dur": "1:18"},
+  {"n": "119", "slug": "119_doa_rabbanaghfir_lanaa_dzunuubanaa", "t": "Rabbanaghfir lanaa dzunuubanaa", "ar": "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا", "c": "2×", "s": "Tipografi letterpress", "d": "QS. Ali 'Imran: 147", "dur": "1:23"},
+  {"n": "120", "slug": "120_doa_rabbanaa_alaika_tawakkalnaa", "t": "Rabbanaa 'alaika tawakkalnaa", "ar": "رَبَّنَا عَلَيْكَ تَوَكَّلْنَا", "c": "2×", "s": "Kain flanel (felt craft)", "d": "QS. Al-Mumtahanah: 4", "dur": "1:09"}
 ];
 const caps = {};
 const $ = id => document.getElementById(id);
 const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 2600); };
 
-$("strip").innerHTML = V.filter(v => ["01","02","07","12","22","36","40","48","54","60","66","68","79","85","95"].includes(v.n)).map(v => `<img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" data-go="v${v.n}" loading="lazy">`).join("");
+$("strip").innerHTML = V.filter(v => ["01","02","07","12","22","36","40","48","54","60","66","68","79","85","95","100","104","111","116","120"].includes(v.n)).map(v => `<img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" data-go="v${v.n}" loading="lazy">`).join("");
 const card = v => `
 <article id="v${v.n}">
   <a class="poster" href="${pu(v)[0]}"><img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" loading="lazy"><span>Tonton video HD</span></a>
@@ -209,7 +236,7 @@ const card = v => `
     </div>
   </div>
 </article>`;
-$("grid").innerHTML = `<h2 class="sec">Episode 01–95</h2>` + V.map(card).join("");
+$("grid").innerHTML = `<h2 class="sec">Episode 01–120</h2>` + V.map(card).join("");
 
 V.forEach(v => fetch(`media/${v.slug}_caption.txt`).then(r => r.text()).then(tx => { caps[v.n] = tx; $("cap" + v.n).textContent = tx; }).catch(() => { $("cap" + v.n).textContent = "Caption gagal dimuat."; }));
 
