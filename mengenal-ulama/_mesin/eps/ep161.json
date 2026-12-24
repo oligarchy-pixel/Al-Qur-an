@@ -1,0 +1,563 @@
+{
+ "n": 161,
+ "slug": "ep161-haji-abdul-karim-amrullah",
+ "epLabel": "MUSIM 16 · EPISOD 161",
+ "epTitle": "Episod 161",
+ "seriesSub": "Musim keenam belas · cahaya Nusantara II",
+ "name": {
+  "t1": "Haji ",
+  "t2": "Abdul Karim Amrullah",
+  "sub": "rahimahullah · Haji Rasul, ayahanda Buya Hamka",
+  "medal": "رسول",
+  "bioAr": "عبد الكريم أمر الله"
+ },
+ "fullname": "Syeikh Haji 'Abdul Karim Amrullah (Haji Rasul)",
+ "bio": [
+  [
+   "Nama",
+   "'Abdul Karim Amrullah"
+  ],
+  [
+   "Lahir",
+   "1879 M · Sungai Batang, Maninjau"
+  ],
+  [
+   "Wafat",
+   "1950 M · Jakarta"
+  ],
+  [
+   "Gelaran",
+   "Haji Rasul"
+  ],
+  [
+   "Guru",
+   "Syeikh Ahmad Khatib"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Ayahanda Buya Hamka,",
+   "pembaharu dari Maninjau,",
+   "doktor kehormat al-Azhar."
+  ],
+  "globe": [
+   110.2,
+   -5.3
+  ],
+  "points": [
+   [
+    100.2,
+    -0.3
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    100.2,
+    -0.3
+   ],
+   "label": "Sungai Batang, Maninjau · tempat lahir",
+   "hl": "360"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · menuntut ilmu",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    100.41,
+    -0.46
+   ],
+   "label": "Padang Panjang · Sumatera Thawalib",
+   "hl": "360"
+  },
+  "d": {
+   "ll": [
+    106.83,
+    -6.2
+   ],
+   "label": "Jakarta · 1950",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   110.2,
+   -5.3,
+   330
+  ],
+  [
+   12.2,
+   105.2,
+   -2.8,
+   330
+  ],
+  [
+   13.6,
+   100.2,
+   0.15,
+   330
+  ],
+  [
+   14.8,
+   100.2,
+   0.15,
+   5600
+  ],
+  [
+   41.4,
+   100.2,
+   0.15,
+   5700
+  ],
+  [
+   42.4,
+   70.02,
+   10.56,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   70.12,
+   10.48,
+   380
+  ],
+  [
+   61.8,
+   100.41,
+   -0.01,
+   5600
+  ],
+  [
+   94,
+   100.41,
+   -0.01,
+   6000
+  ],
+  [
+   94.8,
+   103.62,
+   -3.33,
+   1413
+  ],
+  [
+   95.6,
+   106.83,
+   -5.75,
+   5400
+  ],
+  [
+   120,
+   106.83,
+   -5.75,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6,
+   "sea": true
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8,
+   "sea": true
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MANINJAU",
+   "items": [
+    [
+     21.5,
+     "Lahir di Sungai Batang, Maninjau, 1879"
+    ],
+    [
+     25.5,
+     "Anak Syeikh Muhammad Amrullah, ulama tarekat"
+    ],
+    [
+     29.5,
+     "Belajar al-Qur'an dan kitab sejak kecil"
+    ],
+    [
+     34,
+     "Belayar ke Makkah pada usia remaja, 1894"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID SYEIKH AHMAD KHATIB",
+   "items": [
+    [
+     43.6,
+     "Berguru dengan Syeikh Ahmad Khatib al-Minangkabawi"
+    ],
+    [
+     46.5,
+     "Menetap bertahun-tahun di Makkah"
+    ],
+    [
+     51,
+     "Pulang ke Minangkabau sebagai ulama muda"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SUMATERA THAWALIB",
+   "items": [
+    [
+     61.8,
+     "Mengajar di Surau Jembatan Besi, Padang Panjang"
+    ],
+    [
+     64.8,
+     "Menerbitkan majalah al-Munir bersama rakan-rakan"
+    ],
+    [
+     70,
+     "★ Sumatera Thawalib menjadi pusat pembaharuan"
+    ],
+    [
+     76,
+     "Murid-muridnya menjadi ulama dan pejuang"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DOKTOR KEHORMAT",
+   "items": [
+    [
+     80.5,
+     "Menerima ijazah kehormat al-Azhar, 1926"
+    ],
+    [
+     84.2,
+     "Bersama Syeikh Abdullah Ahmad dari Padang"
+    ],
+    [
+     89.5,
+     "Menolak paksaan membongkok kepada matahari Jepun"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Dibuang Belanda ke Sukabumi, 1941"
+    ],
+    [
+     98.5,
+     "Wafat di Jakarta, 2 Jun 1950"
+    ],
+    [
+     102.5,
+     "★ Puteranya, Buya Hamka, meneruskan perjuangannya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SUMATERA THAWALIB",
+   "ar": "سُومَطْرَا ثَوَالِب",
+   "tr": "\"Dari surau di Padang Panjang lahir sekolah yang melahirkan ulama dan pejuang Minangkabau.\"",
+   "src": "Sejarah pendidikan Islam Minangkabau"
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 71,
+   "unit": "tahun",
+   "plain": true,
+   "sub": "1879 – 1950 M"
+  }
+ ],
+ "timeline": {
+  "start": 1879,
+  "end": 1950,
+  "unit": "M",
+  "markers": [
+   [
+    1879,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1950,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1879,
+   1894,
+   1926,
+   1950
+  ],
+  "keys": [
+   [
+    0,
+    1879
+   ],
+   [
+    21,
+    1879
+   ],
+   [
+    34,
+    1894
+   ],
+   [
+    43.6,
+    1901
+   ],
+   [
+    61.8,
+    1918
+   ],
+   [
+    80.5,
+    1926
+   ],
+   [
+    94.5,
+    1950
+   ],
+   [
+    120,
+    1950
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu dan keberanian"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ"
+  ],
+  "tr": [
+   "\"Hendaklah ada di antara kamu",
+   "segolongan yang menyeru",
+   "kepada kebaikan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Ali 'Imran, ayat 104",
+  "next": {
+   "label": "EPISOD 162",
+   "lines": [
+    "Anak Mandailing,",
+    "guru di",
+    "Masjid al-Haram"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nAyahanda Buya Hamka, pembaharu dari Maninjau, doktor kehormat al-Azhar."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keenam belas, episod seratus enam puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Haji Abdul Karim Amrullah**, rahimahullah — haji Rasul, ayahanda Buya Hamka."
+  ],
+  [
+   "Anak maninjau",
+   "0:21–0:42",
+   "Beliau lahir di Sungai Batang, Maninjau, pada tahun 1879, anak kepada Syeikh Muhammad Amrullah, seorang ulama tarekat. Sejak kecil beliau belajar al-Qur'an dan kitab, lalu belayar ke Makkah pada tahun 1894."
+  ],
+  [
+   "Murid syeikh ahmad khatib",
+   "0:42–0:56",
+   "Di Makkah beliau berguru dengan Syeikh Ahmad Khatib al-Minangkabawi dan menetap bertahun-tahun, lalu pulang ke Minangkabau sebagai ulama muda."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu dan keberanian."
+  ],
+  [
+   "Sumatera thawalib",
+   "1:00–1:20",
+   "Beliau mengajar di Surau Jembatan Besi, Padang Panjang, dan bersama rakan-rakannya menerbitkan majalah al-Munir. Pengajiannya berkembang menjadi Sumatera Thawalib, pusat pembaharuan yang melahirkan ulama dan pejuang."
+  ],
+  [
+   "Doktor kehormat",
+   "1:20–1:34",
+   "Pada tahun 1926 beliau menerima ijazah kehormat daripada al-Azhar bersama Syeikh Abdullah Ahmad. Pada zaman Jepun, beliau menolak paksaan membongkok kepada matahari."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Belanda pernah membuangnya ke Sukabumi pada tahun 1941. Beliau wafat di Jakarta pada 2 Jun 1950, dan puteranya, Buya Hamka, meneruskan perjuangannya."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"* / /\nEpisod seterusnya: anak Mandailing, guru di Masjid al-Haram."
+  ]
+ ],
+ "pron": "**Amrullah** (Am-rul-lah), **Maninjau** (Ma-nin-jau), **Thawalib** (Tha-wa-lib).",
+ "notes": [
+  "Haji 'Abdul Karim Amrullah (Haji Rasul); lahir 10 Februari 1879 di Sungai Batang, Maninjau; wafat 2 Jun 1950 di Jakarta — Hamka, *Ayahku*.",
+  "Belajar di Makkah sejak 1894 dengan Syeikh Ahmad Khatib al-Minangkabawi (Episod 33).",
+  "Majalah al-Munir (1911) dan Sumatera Thawalib di Padang Panjang.",
+  "Ijazah kehormat al-Azhar 1926 bersama Syeikh Abdullah Ahmad — Hamka, *Ayahku*.",
+  "Menolak seikerei pada zaman Jepun; dibuang ke Sukabumi oleh Belanda pada 1941.",
+  "Ayat Ali 'Imran 104."
+ ],
+ "refs": "Hamka, *Ayahku: Riwayat Hidup Dr. H. Abdul Karim Amrullah dan Perjuangan Kaum Agama di Sumatera*; Deliar Noer, *Gerakan Modern Islam di Indonesia 1900–1942*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nAyahanda Buya Hamka yang berguru dengan Syeikh Ahmad Khatib di Makkah, lalu menghidupkan pengajian Sumatera Thawalib di Padang Panjang. Beliau menerima ijazah kehormat al-Azhar dan tidak tunduk kepada paksaan Jepun.\n\nInilah Haji Abdul Karim Amrullah rahimahullah.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 16 · Episod 161\nIkuti untuk episod seterusnya.\n\n#hajirasul #abdulkarimamrullah #sumaterathawalib #minangkabau #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Haji Rasul dari Maninjau yang Teguh Hatinya: Haji Abdul Karim Amrullah rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di tepi Danau Maninjau lahirlah 'Abdul Karim, anak seorang ulama tarekat.\n\nSyahdan belayarlah ia ke Makkah berguru kepada Syeikh Ahmad Khatib, lalu kembali membuka pengajian di Padang Panjang yang masyhur dengan nama Sumatera Thawalib.\n\nHatta tiadalah ia mahu membongkok melainkan kepada Allah, dan anakandanya Hamka jua yang menyambung perjuangannya.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 16 · Episod 161\n#hajirasul #hikayatulama #mengenalulama #nusantara #minangkabau"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 161",
+  "ar": "عبد الكريم أمر الله",
+  "t1": "Haji ",
+  "t2": "Abdul Karim Amrullah",
+  "tag": "Haji Rasul",
+  "years": "1879 – 1950 M",
+  "doa": "rahimahullah",
+  "cam": [
+   103.52,
+   -3.55,
+   1914
+  ],
+  "hl": [
+   "360",
+   "682"
+  ],
+  "pts": {
+   "Maninjau": [
+    100.2,
+    -0.3
+   ],
+   "Padang Panjang": [
+    100.41,
+    -0.46
+   ],
+   "Jakarta": [
+    106.83,
+    -6.2
+   ]
+  },
+  "route": [
+   "Maninjau",
+   "Padang Panjang",
+   "Jakarta"
+  ],
+  "star": "Jakarta",
+  "off": {
+   "Maninjau": [
+    -14,
+    8,
+    "right"
+   ],
+   "Padang Panjang": [
+    16,
+    8,
+    "left"
+   ],
+   "Jakarta": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
