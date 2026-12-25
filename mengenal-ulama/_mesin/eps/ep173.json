@@ -1,0 +1,595 @@
+{
+ "n": 173,
+ "slug": "ep173-ibnu-ajibah",
+ "epLabel": "MUSIM 17 · EPISOD 173",
+ "epTitle": "Episod 173",
+ "seriesSub": "Musim ketujuh belas · bintang Andalus dan Maghrib",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ibnu 'Ajibah",
+  "sub": "rahimahullah · Pengarang al-Bahr al-Madid",
+  "medal": "ابن عجيبة",
+  "bioAr": "أحمد بن محمد بن عجيبة الحسني"
+ },
+ "fullname": "Abu al-'Abbas Ahmad bin Muhammad bin al-Mahdi bin 'Ajibah al-Hasani at-Tithwani",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "1160 H · Anjra"
+  ],
+  [
+   "Wafat",
+   "1224 H · Ghumarah"
+  ],
+  [
+   "Tarekat",
+   "Darqawiyyah"
+  ],
+  [
+   "Karya",
+   "Al-Bahr al-Madid"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Ulama Tetouan",
+   "yang meninggalkan kemegahan",
+   "untuk menempuh jalan hati."
+  ],
+  "globe": [
+   4.5,
+   30.8
+  ],
+  "points": [
+   [
+    -5.52,
+    35.83
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -5.52,
+    35.83
+   ],
+   "label": "Anjra · tempat lahir",
+   "hl": "504"
+  },
+  "b": {
+   "ll": [
+    -5.0,
+    34.03
+   ],
+   "label": "Fes · menuntut ilmu",
+   "hl": "504"
+  },
+  "c": {
+   "ll": [
+    -5.37,
+    35.57
+   ],
+   "label": "Tetouan · mengajar",
+   "hl": "504"
+  },
+  "d": {
+   "ll": [
+    -4.95,
+    35.3
+   ],
+   "label": "Ghumarah · 1224 H",
+   "hl": "504"
+  }
+ },
+ "cams": [
+  [
+   0,
+   4.5,
+   30.8,
+   330
+  ],
+  [
+   12.2,
+   -0.51,
+   33.31,
+   330
+  ],
+  [
+   13.6,
+   -5.52,
+   36.28,
+   330
+  ],
+  [
+   14.8,
+   -5.52,
+   36.28,
+   5600
+  ],
+  [
+   41.4,
+   -5.52,
+   36.28,
+   5700
+  ],
+  [
+   42.4,
+   -5.26,
+   34.93,
+   3872
+  ],
+  [
+   43.6,
+   -5.0,
+   34.48,
+   5500
+  ],
+  [
+   59.4,
+   -5.0,
+   34.48,
+   5600
+  ],
+  [
+   60.2,
+   -5.19,
+   34.8,
+   4185
+  ],
+  [
+   61.8,
+   -5.37,
+   36.02,
+   5600
+  ],
+  [
+   94,
+   -5.37,
+   36.02,
+   6000
+  ],
+  [
+   94.8,
+   -5.16,
+   35.44,
+   4800
+  ],
+  [
+   95.6,
+   -4.95,
+   35.75,
+   5400
+  ],
+  [
+   120,
+   -4.95,
+   35.75,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ANJRA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Anjra, utara Maghribi, 1160 H"
+    ],
+    [
+     25.5,
+     "Daripada keturunan Hasani"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     34,
+     "Belajar di Tetouan dan Ksar el-Kebir"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT DI FES",
+   "items": [
+    [
+     43.6,
+     "Mendalami ilmu di Fes"
+    ],
+    [
+     46.5,
+     "Berguru dengan ulama besar al-Qarawiyyin"
+    ],
+    [
+     51,
+     "Pulang menjadi ulama terkenal di Tetouan"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MENEMPUH JALAN HATI",
+   "items": [
+    [
+     61.8,
+     "Berguru dengan Syeikh Muhammad al-Buzidi"
+    ],
+    [
+     64.8,
+     "Masuk tarekat Darqawiyyah"
+    ],
+    [
+     70,
+     "★ Meninggalkan kemegahan, hidup zuhud dan tawaduk"
+    ],
+    [
+     76,
+     "Berjalan dari kampung ke kampung berdakwah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PENGARANG",
+   "items": [
+    [
+     80.5,
+     "Al-Bahr al-Madid, tafsir zahir dan isyarat"
+    ],
+    [
+     84.2,
+     "Iqazh al-Himam, syarah al-Hikam"
+    ],
+    [
+     89.5,
+     "Al-Futuhat al-Ilahiyyah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Menulis riwayat hidupnya sendiri, al-Fahrasah"
+    ],
+    [
+     98.5,
+     "Wafat dalam wabak taun di Ghumarah, 1224 H"
+    ],
+    [
+     102.5,
+     "★ Tafsirnya dikaji di seluruh dunia Islam"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-BAHR AL-MADID",
+   "ar": "الْبَحْرُ الْمَدِيدُ فِي تَفْسِيرِ|الْقُرْآنِ الْمَجِيدِ",
+   "tr": "\"Lautan yang panjang dalam mentafsir al-Qur'an yang mulia — menghimpun tafsir zahir dan isyarat hati.\"",
+   "src": "Judul tafsir Ibnu 'Ajibah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "البحر|المديد",
+     "Al-Bahr al-Madid",
+     "Tafsir",
+     0
+    ],
+    [
+     "إيقاظ|الهمم",
+     "Iqazh al-Himam",
+     "Syarah al-Hikam",
+     1
+    ],
+    [
+     "الفهرسة",
+     "Al-Fahrasah",
+     "Riwayat hidup",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 64,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1160 – 1224 H"
+  }
+ ],
+ "timeline": {
+  "start": 1160,
+  "end": 1224,
+  "unit": "H",
+  "markers": [
+   [
+    1160,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1224,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1160,
+   1208,
+   1224
+  ],
+  "keys": [
+   [
+    0,
+    1160
+   ],
+   [
+    21,
+    1160
+   ],
+   [
+    34,
+    1175
+   ],
+   [
+    43.6,
+    1185
+   ],
+   [
+    61.8,
+    1208
+   ],
+   [
+    80.5,
+    1215
+   ],
+   [
+    94.5,
+    1224
+   ],
+   [
+    120,
+    1224
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "hati yang bersih"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ"
+  ],
+  "tr": [
+   "\"Ingatlah,",
+   "dengan mengingati Allah",
+   "hati menjadi tenteram.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah ar-Ra'd, ayat 28",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 17",
+   "lines": [
+    "Sepuluh ulama,",
+    "dari Qairawan",
+    "hingga Tetouan"
+   ],
+   "q": false,
+   "cta": "Musim 18: Cahaya dari Timur. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nUlama Tetouan yang meninggalkan kemegahan untuk menempuh jalan hati."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketujuh belas, episod seratus tujuh puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ibnu 'Ajibah**, rahimahullah — pengarang al-Bahr al-Madid."
+  ],
+  [
+   "Anak anjra",
+   "0:21–0:42",
+   "Beliau lahir di Anjra, utara Maghribi, pada tahun seribu seratus enam puluh Hijrah, daripada keturunan Hasani. Beliau menghafal al-Qur'an sejak kecil, lalu belajar di Tetouan dan Ksar el-Kebir."
+  ],
+  [
+   "Menuntut di fes",
+   "0:42–0:56",
+   "Beliau mendalami ilmu di Fes, berguru dengan ulama al-Qarawiyyin, lalu pulang menjadi ulama terkenal di Tetouan."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta hati yang bersih."
+  ],
+  [
+   "Menempuh jalan hati",
+   "1:00–1:20",
+   "Kemudian beliau berguru dengan Syeikh Muhammad al-Buzidi dan masuk tarekat Darqawiyyah. Beliau meninggalkan kemegahan, hidup zuhud dan tawaduk, berjalan dari kampung ke kampung berdakwah."
+  ],
+  [
+   "Pengarang",
+   "1:20–1:34",
+   "Beliau mengarang al-Bahr al-Madid, tafsir yang menghimpun makna zahir dan isyarat hati, Iqazh al-Himam syarah al-Hikam, dan al-Futuhat al-Ilahiyyah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menulis riwayat hidupnya sendiri, al-Fahrasah, dan wafat dalam wabak taun di Ghumarah pada tahun seribu dua ratus dua puluh empat Hijrah. Tafsirnya dikaji di seluruh dunia Islam."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 17: sepuluh ulama, dari Qairawan hingga Tetouan. Musim 18: Cahaya dari Timur."
+  ]
+ ],
+ "pron": "**Ibnu 'Ajibah** (Ib-nu 'A-ji-bah), **Anjra** (An-jra), **Darqawiyyah** (Dar-qa-wiy-yah).",
+ "notes": [
+  "Abu al-'Abbas Ahmad bin Muhammad bin 'Ajibah al-Hasani; lahir 1160 H di Anjra (berhampiran Tetouan); wafat 1224 H dalam wabak taun di Ghumarah — *al-Fahrasah* (autobiografi beliau).",
+  "Berguru dengan Syeikh Muhammad al-Buzidi, murid Syeikh al-'Arabi ad-Darqawi.",
+  "Karya: al-Bahr al-Madid fi Tafsir al-Qur'an al-Majid, Iqazh al-Himam fi Syarh al-Hikam, al-Futuhat al-Ilahiyyah.",
+  "Ayat ar-Ra'd 28."
+ ],
+ "refs": "Ibnu 'Ajibah, *al-Fahrasah*; mukadimah *al-Bahr al-Madid*.",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nUlama Tetouan yang meninggalkan kemegahan untuk menempuh jalan hati. Tafsirnya al-Bahr al-Madid dan syarahnya atas al-Hikam dikaji di seluruh dunia Islam.\n\nInilah Syeikh Ibnu 'Ajibah rahimahullah.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 173 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#ibnuajibah #albahralmadid #tetouan #maghribi #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ulama Tetouan yang Menempuh Jalan Hati: Syeikh Ibnu 'Ajibah rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula di Anjra, di utara Maghribi, lahirlah Ahmad bin 'Ajibah, lalu menuntutlah ia hingga ke Fes.\n\nSyahdan setelah masyhur ilmunya, ditinggalkannya kemegahan dan berguru kepada Syeikh al-Buzidi, menempuh jalan hati.\n\nHatta dikarangnya al-Bahr al-Madid, tafsir yang menghimpun makna zahir dan isyarat.\n\nMaka tamatlah Musim 17. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 17 · Episod 173\n#ibnuajibah #hikayatulama #mengenalulama #maghribi #tasawuf"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 173",
+  "ar": "أحمد بن محمد بن عجيبة الحسني",
+  "t1": "Syeikh ",
+  "t2": "Ibnu 'Ajibah",
+  "tag": "al-Bahr al-Madid",
+  "years": "1160 – 1224 H",
+  "doa": "rahimahullah",
+  "cam": [
+   -5.23,
+   34.63,
+   10169
+  ],
+  "hl": [
+   "504"
+  ],
+  "pts": {
+   "Anjra": [
+    -5.52,
+    35.83
+   ],
+   "Fes": [
+    -5.0,
+    34.03
+   ],
+   "Tetouan": [
+    -5.37,
+    35.57
+   ],
+   "Ghumarah": [
+    -4.95,
+    35.3
+   ]
+  },
+  "route": [
+   "Anjra",
+   "Fes",
+   "Tetouan",
+   "Ghumarah"
+  ],
+  "star": "Ghumarah",
+  "off": {
+   "Anjra": [
+    -14,
+    -14,
+    "right"
+   ],
+   "Fes": [
+    0,
+    30,
+    "center"
+   ],
+   "Tetouan": [
+    16,
+    8,
+    "left"
+   ],
+   "Ghumarah": [
+    16,
+    14,
+    "left"
+   ]
+  }
+ }
+}
