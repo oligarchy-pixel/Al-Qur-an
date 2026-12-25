@@ -1,0 +1,560 @@
+{
+ "n": 192,
+ "slug": "ep192-imam-al-qasthallani",
+ "epLabel": "MUSIM 19 · EPISOD 192",
+ "epTitle": "Episod 192",
+ "seriesSub": "Musim kesembilan belas · pelita Syam dan Mesir",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Qasthallani",
+  "sub": "rahimahullah · Pengarang Irsyad as-Sari",
+  "medal": "القسطلاني",
+  "bioAr": "أحمد بن محمد القسطلاني"
+ },
+ "fullname": "Syihab ad-Din Abu al-'Abbas Ahmad bin Muhammad bin Abi Bakr al-Qasthallani al-Mishri",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "851 H · Kaherah"
+  ],
+  [
+   "Wafat",
+   "923 H · Kaherah"
+  ],
+  [
+   "Bidang",
+   "Hadith, qira'at"
+  ],
+  [
+   "Guru",
+   "As-Sakhawi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Syarah al-Bukhari yang ringkas,",
+   "dan kitab sirah",
+   "yang dibaca seluruh dunia."
+  ],
+  "globe": [
+   41.2,
+   25.0
+  ],
+  "points": [
+   [
+    31.24,
+    30.04
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · berguru",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · bermukim",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 923 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   25.0,
+   330
+  ],
+  [
+   12.2,
+   36.22,
+   27.52,
+   330
+  ],
+  [
+   13.6,
+   31.24,
+   30.49,
+   330
+  ],
+  [
+   14.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   41.4,
+   31.24,
+   30.49,
+   5700
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   35.53,
+   25.73,
+   1058
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   35.53,
+   25.73,
+   1058
+  ],
+  [
+   95.6,
+   31.24,
+   30.49,
+   5400
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KAHERAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kaherah, 851 H"
+    ],
+    [
+     25.5,
+     "Menghafal al-Qur'an dan asy-Syathibiyyah"
+    ],
+    [
+     29.5,
+     "Belajar qira'at dengan ulama Kaherah"
+    ],
+    [
+     34,
+     "Tekun sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Berguru hadith dengan as-Sakhawi"
+    ],
+    [
+     46.5,
+     "Mendalami fiqh Syafi'i"
+    ],
+    [
+     51,
+     "Bermukim di Makkah beberapa lama"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PENDAKWAH KAHERAH",
+   "items": [
+    [
+     61.8,
+     "Memberi nasihat di masjid-masjid Kaherah"
+    ],
+    [
+     64.8,
+     "Ramai hadir mendengar ceramahnya"
+    ],
+    [
+     70,
+     "★ Irsyad as-Sari, syarah Sahih al-Bukhari"
+    ],
+    [
+     76,
+     "Ringkas dan mudah dirujuk"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-MAWAHIB",
+   "items": [
+    [
+     80.5,
+     "Al-Mawahib al-Laduniyyah, sirah Nabi ﷺ"
+    ],
+    [
+     84.2,
+     "Lata'if al-Isyarat dalam qira'at"
+    ],
+    [
+     89.5,
+     "Disyarah az-Zurqani dalam lapan jilid"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah, 923 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di Kaherah"
+    ],
+    [
+     102.5,
+     "★ Irsyad as-Sari dibaca hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-MAWAHIB AL-LADUNIYYAH",
+   "ar": "الْمَوَاهِبُ اللَّدُنِّيَّةُ",
+   "tr": "\"Kitab sirah dan syamail Nabi ﷺ yang disyarah dan dibaca di seluruh dunia Islam.\"",
+   "src": "Kitab al-Mawahib al-Laduniyyah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "إرشاد|الساري",
+     "Irsyad as-Sari",
+     "Syarah al-Bukhari",
+     0
+    ],
+    [
+     "المواهب|اللدنية",
+     "Al-Mawahib al-Laduniyyah",
+     "Sirah Nabi ﷺ",
+     1
+    ],
+    [
+     "لطائف|الإشارات",
+     "Lata'if al-Isyarat",
+     "Qira'at",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 72,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "851 – 923 H"
+  }
+ ],
+ "timeline": {
+  "start": 851,
+  "end": 923,
+  "unit": "H",
+  "markers": [
+   [
+    851,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    923,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   851,
+   923
+  ],
+  "keys": [
+   [
+    0,
+    851
+   ],
+   [
+    21,
+    851
+   ],
+   [
+    34,
+    865
+   ],
+   [
+    43.6,
+    880
+   ],
+   [
+    61.8,
+    895
+   ],
+   [
+    80.5,
+    915
+   ],
+   [
+    94.5,
+    923
+   ],
+   [
+    120,
+    923
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "Rasulullah ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ"
+  ],
+  "tr": [
+   "\"Sesungguhnya pada diri Rasulullah",
+   "ada teladan yang baik",
+   "bagi kamu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Ahzab, ayat 21",
+  "next": {
+   "label": "EPISOD 193",
+   "lines": [
+    "Pengarang",
+    "Radd al-Muhtar,",
+    "faqih Damsyik"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nSyarah al-Bukhari yang ringkas, dan kitab sirah yang dibaca seluruh dunia."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kesembilan belas, episod seratus sembilan puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Qasthallani**, rahimahullah — pengarang Irsyad as-Sari."
+  ],
+  [
+   "Anak kaherah",
+   "0:21–0:42",
+   "Beliau lahir di Kaherah pada tahun lapan ratus lima puluh satu Hijrah. Beliau menghafal al-Qur'an dan asy-Syathibiyyah, belajar qira'at dengan ulama Kaherah, dan tekun sejak kecil."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau berguru hadith dengan as-Sakhawi, mendalami fiqh Syafi'i, dan bermukim di Makkah beberapa lama."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta Rasulullah ﷺ."
+  ],
+  [
+   "Pendakwah kaherah",
+   "1:00–1:20",
+   "Beliau memberi nasihat di masjid-masjid Kaherah, dan ramai hadir mendengar ceramahnya. Beliau mengarang Irsyad as-Sari, syarah Sahih al-Bukhari yang ringkas dan mudah dirujuk."
+  ],
+  [
+   "Al-mawahib",
+   "1:20–1:34",
+   "Beliau juga mengarang al-Mawahib al-Laduniyyah tentang sirah dan syamail Nabi ﷺ, yang disyarah az-Zurqani dalam lapan jilid, serta Lata'if al-Isyarat dalam ilmu qira'at."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah pada tahun sembilan ratus dua puluh tiga Hijrah. Irsyad as-Sari dan al-Mawahib masih dibaca hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"* / /\nEpisod seterusnya: pengarang Radd al-Muhtar, faqih Damsyik."
+  ]
+ ],
+ "pron": "**al-Qasthallani** (al-Qas-thal-la-ni), **Irsyad as-Sari** (Ir-syad as-Sa-ri), **al-Mawahib** (al-Ma-wa-hib).",
+ "notes": [
+  "Syihab ad-Din Ahmad bin Muhammad al-Qasthallani; lahir 12 Zulkaedah 851 H di Kaherah; wafat Muharam 923 H di Kaherah — as-Sakhawi, *adh-Dhau' al-Lami'*; al-Ghazzi, *al-Kawakib as-Sa'irah*.",
+  "Murid as-Sakhawi (Episod 190).",
+  "Al-Mawahib al-Laduniyyah disyarah oleh Muhammad az-Zurqani.",
+  "Ayat al-Ahzab 21."
+ ],
+ "refs": "As-Sakhawi, *adh-Dhau' al-Lami'*; al-Ghazzi, *al-Kawakib as-Sa'irah*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUlama Kaherah, murid as-Sakhawi, pengarang Irsyad as-Sari syarah Sahih al-Bukhari, dan al-Mawahib al-Laduniyyah tentang sirah Nabi ﷺ yang dibaca di seluruh dunia Islam.\n\nInilah Imam al-Qasthallani rahimahullah.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 192\nIkuti untuk episod seterusnya.\n\n#alqasthallani #irsyadassari #almawahib #sirah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pensyarah al-Bukhari dan Pengarang Sirah: Imam al-Qasthallani rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di kota Kaherah lahirlah Ahmad bin Muhammad, menghafal al-Qur'an dan qira'atnya semenjak kecil.\n\nSyahdan berguru ia kepada as-Sakhawi, lalu memberi nasihat di masjid-masjid hingga ramai orang datang mendengar.\n\nHatta dikarangnya Irsyad as-Sari dan al-Mawahib, kitab sirah Nabi ﷺ yang dibaca di serata negeri.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 192\n#alqasthallani #hikayatulama #mengenalulama #sirah #hadith"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 192",
+  "ar": "أحمد بن محمد القسطلاني",
+  "t1": "Imam ",
+  "t2": "al-Qasthallani",
+  "tag": "Pengarang al-Mawahib",
+  "years": "851 – 923 H",
+  "doa": "rahimahullah",
+  "cam": [
+   35.53,
+   25.43,
+   1562
+  ],
+  "hl": [
+   "818",
+   "682"
+  ],
+  "pts": {
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Kaherah",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
