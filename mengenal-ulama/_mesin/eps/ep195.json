@@ -1,0 +1,559 @@
+{
+ "n": 195,
+ "slug": "ep195-syeikh-ibrahim-al-kurani",
+ "epLabel": "MUSIM 20 · EPISOD 195",
+ "epTitle": "Episod 195",
+ "seriesSub": "Musim kedua puluh · guru-guru Haramain",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ibrahim al-Kurani",
+  "sub": "rahimahullah · Guru ulama Jawi di Madinah",
+  "medal": "الكوراني",
+  "bioAr": "إبراهيم بن حسن الكوراني"
+ },
+ "fullname": "Burhan ad-Din Ibrahim bin Hasan bin Syihab ad-Din al-Kurani asy-Syahrazuri al-Madani",
+ "bio": [
+  [
+   "Nama",
+   "Ibrahim bin Hasan"
+  ],
+  [
+   "Lahir",
+   "1025 H · Syahrazur"
+  ],
+  [
+   "Wafat",
+   "1101 H · Madinah"
+  ],
+  [
+   "Guru",
+   "Al-Qusyasyi"
+  ],
+  [
+   "Murid",
+   "As-Singkili"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Menjawab soalan",
+   "penduduk Jawi",
+   "dengan sebuah kitab."
+  ],
+  "globe": [
+   55.9,
+   30.3
+  ],
+  "points": [
+   [
+    45.9,
+    35.3
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    45.9,
+    35.3
+   ],
+   "label": "Syahrazur, Kurdistan · lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · menuntut ilmu",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · mengajar",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 1101 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   55.9,
+   30.3,
+   330
+  ],
+  [
+   12.2,
+   50.9,
+   32.8,
+   330
+  ],
+  [
+   13.6,
+   45.9,
+   35.75,
+   330
+  ],
+  [
+   14.8,
+   45.9,
+   35.75,
+   5600
+  ],
+  [
+   41.4,
+   45.9,
+   35.75,
+   5700
+  ],
+  [
+   42.4,
+   41.09,
+   34.41,
+   1273
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   60.2,
+   37.95,
+   28.99,
+   1289
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KURDISTAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Syahrazur, Kurdistan, 1025 H"
+    ],
+    [
+     25.5,
+     "Belajar bahasa Arab, Parsi dan Turki"
+    ],
+    [
+     29.5,
+     "Mendalami nahu dan mantiq"
+    ],
+    [
+     34,
+     "Merantau menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MERANTAU",
+   "items": [
+    [
+     43.6,
+     "Belajar di Baghdad dan Damsyik"
+    ],
+    [
+     46.5,
+     "Singgah di Kaherah"
+    ],
+    [
+     51,
+     "Tiba di Madinah dan berguru dengan al-Qusyasyi"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU DI MADINAH",
+   "items": [
+    [
+     61.8,
+     "Menggantikan al-Qusyasyi mengajar"
+    ],
+    [
+     64.8,
+     "Mengajar hadith, kalam dan tasawuf"
+    ],
+    [
+     70,
+     "★ Guru as-Singkili dan Yusuf al-Makassari"
+    ],
+    [
+     76,
+     "Majlisnya dihadiri pelajar pelbagai bangsa"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "ITHAF ADZ-DZAKI",
+   "items": [
+    [
+     80.5,
+     "Menjawab soalan penduduk Jawi"
+    ],
+    [
+     84.2,
+     "Tentang kitab at-Tuhfah al-Mursalah"
+    ],
+    [
+     89.5,
+     "Mengarang puluhan risalah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Madinah, 1101 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di al-Baqi'"
+    ],
+    [
+     102.5,
+     "★ Penghubung ilmu Haramain dengan Nusantara"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "ITHAF ADZ-DZAKI",
+   "ar": "إِتْحَافُ الذَّكِيِّ",
+   "tr": "\"Risalah jawapan kepada pertanyaan penduduk negeri Jawi tentang kitab at-Tuhfah al-Mursalah.\"",
+   "src": "Kitab Ithaf adz-Dzaki"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "إتحاف|الذكي",
+     "Ithaf adz-Dzaki",
+     "Jawapan untuk Jawi",
+     0
+    ],
+    [
+     "الأمم|لإيقاظ الهمم",
+     "Al-Amam li Iqazh al-Himam",
+     "Sanad",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 76,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1025 – 1101 H"
+  }
+ ],
+ "timeline": {
+  "start": 1025,
+  "end": 1101,
+  "unit": "H",
+  "markers": [
+   [
+    1025,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1101,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1025,
+   1101
+  ],
+  "keys": [
+   [
+    0,
+    1025
+   ],
+   [
+    21,
+    1025
+   ],
+   [
+    34,
+    1040
+   ],
+   [
+    43.6,
+    1050
+   ],
+   [
+    61.8,
+    1065
+   ],
+   [
+    80.5,
+    1085
+   ],
+   [
+    94.5,
+    1101
+   ],
+   [
+    120,
+    1101
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Haramain"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Maka bertanyalah",
+   "kepada ahli ilmu",
+   "jika kamu tidak mengetahui.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 43",
+  "next": {
+   "label": "EPISOD 196",
+   "lines": [
+    "Pensyarah",
+    "Riyadh ash-Shalihin",
+    "dari Makkah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nMenjawab soalan penduduk Jawi dengan sebuah kitab."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh, episod seratus sembilan puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ibrahim al-Kurani**, rahimahullah — guru ulama Jawi di Madinah."
+  ],
+  [
+   "Anak kurdistan",
+   "0:21–0:42",
+   "Beliau lahir di Syahrazur, Kurdistan, pada tahun seribu dua puluh lima Hijrah. Beliau belajar bahasa Arab, Parsi dan Turki, mendalami nahu dan mantiq, lalu merantau menuntut ilmu."
+  ],
+  [
+   "Merantau",
+   "0:42–0:56",
+   "Beliau belajar di Baghdad dan Damsyik, singgah di Kaherah, kemudian tiba di Madinah dan berguru dengan Syeikh Ahmad al-Qusyasyi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Haramain."
+  ],
+  [
+   "Guru di madinah",
+   "1:00–1:20",
+   "Beliau menggantikan gurunya mengajar di Madinah: hadith, kalam dan tasawuf. Antara muridnya ialah Syeikh Abdurrauf as-Singkili dan Syeikh Yusuf al-Makassari."
+  ],
+  [
+   "Ithaf adz-dzaki",
+   "1:20–1:34",
+   "Beliau mengarang Ithaf adz-Dzaki, menjawab pertanyaan penduduk negeri Jawi tentang kitab at-Tuhfah al-Mursalah, serta puluhan risalah lain."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Madinah pada tahun seribu seratus satu Hijrah dan dikebumikan di al-Baqi'. Beliau menjadi penghubung ilmu Haramain dengan Nusantara."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"* / /\nEpisod seterusnya: pensyarah Riyadh ash-Shalihin dari Makkah."
+  ]
+ ],
+ "pron": "**al-Kurani** (al-Ku-ra-ni), **Syahrazur** (Syah-ra-zur), **Ithaf** (It-haf).",
+ "notes": [
+  "Burhan ad-Din Ibrahim bin Hasan al-Kurani; lahir 1025 H di Syahrazur; wafat 1101 H di Madinah — al-Muradi, *Silk ad-Durar*; al-Kattani, *Fihris al-Faharis*.",
+  "Murid dan pengganti Ahmad al-Qusyasyi (Episod 194); guru as-Singkili (Episod 31) dan Yusuf al-Makassari (Episod 3).",
+  "Ithaf adz-Dzaki ditulis menjawab soalan dari Jawi tentang at-Tuhfah al-Mursalah karya Fadhlullah al-Burhanpuri — Azyumardi Azra.",
+  "Ayat an-Nahl 43."
+ ],
+ "refs": "Al-Muradi, *Silk ad-Durar*; Azyumardi Azra, *Jaringan Ulama Timur Tengah dan Kepulauan Nusantara*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama dari Kurdistan yang mengajar di Madinah, guru Syeikh Abdurrauf as-Singkili dan Syeikh Yusuf al-Makassari. Beliau menulis Ithaf adz-Dzaki untuk menjawab soalan penduduk negeri Jawi.\n\nInilah Syeikh Ibrahim al-Kurani rahimahullah.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 195\nIkuti untuk episod seterusnya.\n\n#ibrahimalkurani #madinah #ulamajawi #nusantara #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ulama Kurdistan yang Menjawab Soalan Orang Jawi: Syeikh Ibrahim al-Kurani rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Syahrazur lahirlah Ibrahim bin Hasan, lalu merantaulah ia ke Baghdad, Damsyik dan Mesir.\n\nSyahdan sampailah ia ke Madinah, berguru kepada al-Qusyasyi lalu menggantikannya mengajar.\n\nHatta datanglah pertanyaan dari negeri Jawi, maka dikarangnya Ithaf adz-Dzaki sebagai jawapan.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 195\n#ibrahimalkurani #hikayatulama #mengenalulama #madinah #nusantara"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 195",
+  "ar": "إبراهيم بن حسن الكوراني",
+  "t1": "Syeikh ",
+  "t2": "Ibrahim al-Kurani",
+  "tag": "Guru ulama Jawi",
+  "years": "1025 – 1101 H",
+  "doa": "rahimahullah",
+  "cam": [
+   41.09,
+   29.58,
+   1358
+  ],
+  "hl": [
+   "368",
+   "760",
+   "682"
+  ],
+  "pts": {
+   "Syahrazur": [
+    45.9,
+    35.3
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Syahrazur",
+   "Damsyik",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Syahrazur": [
+    0,
+    -24,
+    "center"
+   ],
+   "Damsyik": [
+    0,
+    30,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
