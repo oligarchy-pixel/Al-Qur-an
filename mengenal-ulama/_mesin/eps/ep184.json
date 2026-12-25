@@ -1,0 +1,559 @@
+{
+ "n": 184,
+ "slug": "ep184-imam-al-auzai",
+ "epLabel": "MUSIM 19 · EPISOD 184",
+ "epTitle": "Episod 184",
+ "seriesSub": "Musim kesembilan belas · pelita Syam dan Mesir",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Auza'i",
+  "sub": "rahimahullah · Imam penduduk Syam",
+  "medal": "الأوزاعي",
+  "bioAr": "عبد الرحمن بن عمرو الأوزاعي"
+ },
+ "fullname": "Abu 'Amr 'Abd ar-Rahman bin 'Amr bin Yuhmid al-Auza'i asy-Syami",
+ "bio": [
+  [
+   "Nama",
+   "'Abd ar-Rahman bin 'Amr"
+  ],
+  [
+   "Lahir",
+   "88 H · Baalbek"
+  ],
+  [
+   "Wafat",
+   "157 H · Beirut"
+  ],
+  [
+   "Gelaran",
+   "Imam ahli Syam"
+  ],
+  [
+   "Guru",
+   "'Atha', az-Zuhri"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Mazhabnya diikuti",
+   "penduduk Syam dan Andalus",
+   "hampir dua abad."
+  ],
+  "globe": [
+   46.2,
+   29.0
+  ],
+  "points": [
+   [
+    36.2,
+    34.0
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.2,
+    34.0
+   ],
+   "label": "Baalbek · tempat lahir",
+   "hl": "422"
+  },
+  "b": {
+   "ll": [
+    46.72,
+    24.63
+   ],
+   "label": "Yamamah · berguru",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    35.5,
+    33.89
+   ],
+   "label": "Beirut · berjaga di pantai",
+   "hl": "422"
+  },
+  "d": {
+   "ll": [
+    35.5,
+    33.89
+   ],
+   "label": "Beirut · 157 H",
+   "hl": "422"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.2,
+   29.0,
+   330
+  ],
+  [
+   12.2,
+   41.2,
+   31.5,
+   330
+  ],
+  [
+   13.6,
+   36.2,
+   34.45,
+   330
+  ],
+  [
+   14.8,
+   36.2,
+   34.45,
+   5600
+  ],
+  [
+   41.4,
+   36.2,
+   34.45,
+   5700
+  ],
+  [
+   42.4,
+   41.46,
+   29.31,
+   932
+  ],
+  [
+   43.6,
+   46.72,
+   25.08,
+   5500
+  ],
+  [
+   59.4,
+   46.72,
+   25.08,
+   5600
+  ],
+  [
+   60.2,
+   41.11,
+   29.26,
+   906
+  ],
+  [
+   61.8,
+   35.5,
+   34.34,
+   5600
+  ],
+  [
+   94,
+   35.5,
+   34.34,
+   6000
+  ],
+  [
+   120,
+   35.5,
+   34.34,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BAALBEK",
+   "items": [
+    [
+     21.5,
+     "Lahir di Baalbek, 88 H"
+    ],
+    [
+     25.5,
+     "Yatim dan dibesarkan ibunya"
+    ],
+    [
+     29.5,
+     "Berpindah-pindah bersama ibunya"
+    ],
+    [
+     34,
+     "Menuntut ilmu sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MERANTAU MENUNTUT",
+   "items": [
+    [
+     43.6,
+     "Berguru dengan Yahya bin Abi Katsir di Yamamah"
+    ],
+    [
+     46.5,
+     "Mendengar daripada 'Atha' dan az-Zuhri"
+    ],
+    [
+     51,
+     "Menghafal hadith dan fiqh para tabi'in"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "IMAM AHLI SYAM",
+   "items": [
+    [
+     61.8,
+     "Menetap di Beirut, berjaga di pantai"
+    ],
+    [
+     64.8,
+     "Menjadi rujukan fatwa penduduk Syam"
+    ],
+    [
+     70,
+     "★ Berani menasihati pemerintah 'Abbasiyyah"
+    ],
+    [
+     76,
+     "Mazhabnya diikuti di Syam dan Andalus"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "ILMU DAN ZUHUD",
+   "items": [
+    [
+     80.5,
+     "Banyak beribadah pada waktu malam"
+    ],
+    [
+     84.2,
+     "Lembut dengan murid, tegas dalam kebenaran"
+    ],
+    [
+     89.5,
+     "Dipuji Imam Malik dan Sufyan ats-Tsauri"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Beirut, 157 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di Beirut"
+    ],
+    [
+     102.5,
+     "★ Mazhabnya hidup hampir dua abad"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "IMAM AHLI SYAM",
+   "ar": "إِمَامُ أَهْلِ الشَّامِ",
+   "tr": "\"Gelaran yang diberikan ulama kepadanya kerana beliau rujukan fatwa negeri Syam di zamannya.\"",
+   "src": "Kitab-kitab tarajum"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "KARYA YANG DIRIWAYATKAN",
+   "books": [
+    [
+     "السنن",
+     "As-Sunan",
+     "Hadith (hilang)",
+     0
+    ],
+    [
+     "المسائل",
+     "Al-Masa'il",
+     "Fatwa fiqh",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 69,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "88 – 157 H"
+  }
+ ],
+ "timeline": {
+  "start": 88,
+  "end": 157,
+  "unit": "H",
+  "markers": [
+   [
+    88,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    157,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   88,
+   157
+  ],
+  "keys": [
+   [
+    0,
+    88
+   ],
+   [
+    21,
+    88
+   ],
+   [
+    34,
+    105
+   ],
+   [
+    43.6,
+    120
+   ],
+   [
+    61.8,
+    135
+   ],
+   [
+    80.5,
+    150
+   ],
+   [
+    94.5,
+    157
+   ],
+   [
+    120,
+    157
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama yang berani"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ"
+  ],
+  "tr": [
+   "\"Hendaklah ada di antara kamu",
+   "segolongan yang menyeru",
+   "kepada kebaikan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Ali 'Imran, ayat 104",
+  "next": {
+   "label": "EPISOD 185",
+   "lines": [
+    "Hafiz Syam,",
+    "pengarang",
+    "Tarikh Dimasyq"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nMazhabnya diikuti penduduk Syam dan Andalus hampir dua abad."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kesembilan belas — Pelita Syam dan Mesir — episod seratus lapan puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Auza'i**, rahimahullah — imam penduduk Syam."
+  ],
+  [
+   "Anak baalbek",
+   "0:21–0:42",
+   "Beliau lahir di Baalbek pada tahun lapan puluh lapan Hijrah. Ayahnya wafat ketika beliau kecil, lalu beliau dibesarkan ibunya, berpindah dari satu negeri ke negeri lain, dan menuntut ilmu sejak kecil."
+  ],
+  [
+   "Merantau menuntut",
+   "0:42–0:56",
+   "Beliau berguru dengan Yahya bin Abi Katsir di Yamamah, mendengar daripada 'Atha' bin Abi Rabah dan Ibnu Syihab az-Zuhri, dan menghafal hadith serta fiqh para tabi'in."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama yang berani."
+  ],
+  [
+   "Imam ahli syam",
+   "1:00–1:20",
+   "Beliau menetap di Beirut, berjaga di pantai Syam, dan menjadi rujukan fatwa penduduknya. Beliau berani menasihati pemerintah 'Abbasiyyah, dan mazhabnya diikuti di Syam dan Andalus."
+  ],
+  [
+   "Ilmu dan zuhud",
+   "1:20–1:34",
+   "Beliau banyak beribadah pada waktu malam, lembut dengan murid dan tegas dalam kebenaran. Imam Malik dan Sufyan ats-Tsauri memuji ilmunya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Beirut pada tahun seratus lima puluh tujuh Hijrah. Mazhabnya terus diikuti hampir dua abad sebelum digantikan mazhab lain."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"* / /\nEpisod seterusnya: hafiz Syam, pengarang Tarikh Dimasyq."
+  ]
+ ],
+ "pron": "**al-Auza'i** (al-Au-za-'i), **Baalbek** (Ba-'al-bek), **Yamamah** (Ya-ma-mah).",
+ "notes": [
+  "'Abd ar-Rahman bin 'Amr al-Auza'i; lahir 88 H di Baalbek; wafat 157 H di Beirut — adz-Dzahabi, *Siyar A'lam an-Nubala'* 7/107; Ibnu Sa'd, *ath-Thabaqat*.",
+  "Berguru dengan Yahya bin Abi Katsir di Yamamah, 'Atha' dan az-Zuhri.",
+  "Kisah keberanian di hadapan 'Abdullah bin 'Ali selepas jatuhnya Bani Umayyah — Siyar.",
+  "Mazhab al-Auza'i diamalkan di Syam dan Andalus sebelum digantikan mazhab Syafi'i dan Maliki.",
+  "Ayat Ali 'Imran 104."
+ ],
+ "refs": "Adz-Dzahabi, *Siyar A'lam an-Nubala'*; Ibnu 'Asakir, *Tarikh Dimasyq*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nImam ahli Syam dari Baalbek yang berjaga di pantai Beirut. Berani menasihati pemerintah, dan mazhabnya diikuti penduduk Syam dan Andalus hampir dua abad.\n\nInilah Imam al-Auza'i rahimahullah.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 184\nIkuti untuk episod seterusnya.\n\n#alauzai #imamsyam #beirut #tabiuttabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Ahli Syam yang Berjaga di Pantai Beirut: Imam al-Auza'i rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di negeri Baalbek lahirlah 'Abd ar-Rahman bin 'Amr, yatim semenjak kecil lalu dipelihara ibundanya.\n\nSyahdan menuntutlah ia ke Yamamah dan berguru kepada 'Atha' dan az-Zuhri, lalu menetap berjaga di pantai Beirut.\n\nHatta jadilah ia imam ahli Syam, berani berkata benar di hadapan raja, dan mazhabnya diikuti orang hampir dua abad.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 184\n#alauzai #hikayatulama #mengenalulama #syam #beirut"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 184",
+  "ar": "عبد الرحمن بن عمرو الأوزاعي",
+  "t1": "Imam ",
+  "t2": "al-Auza'i",
+  "tag": "Imam ahli Syam",
+  "years": "88 – 157 H",
+  "doa": "rahimahullah",
+  "cam": [
+   41.11,
+   29.01,
+   1486
+  ],
+  "hl": [
+   "422",
+   "682"
+  ],
+  "pts": {
+   "Baalbek": [
+    36.2,
+    34.0
+   ],
+   "Yamamah": [
+    46.72,
+    24.63
+   ],
+   "Beirut": [
+    35.5,
+    33.89
+   ]
+  },
+  "route": [
+   "Baalbek",
+   "Yamamah",
+   "Beirut"
+  ],
+  "star": "Beirut",
+  "off": {
+   "Baalbek": [
+    16,
+    8,
+    "left"
+   ],
+   "Yamamah": [
+    0,
+    30,
+    "center"
+   ],
+   "Beirut": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}
