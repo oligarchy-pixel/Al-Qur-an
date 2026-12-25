@@ -1,0 +1,556 @@
+{
+ "n": 179,
+ "slug": "ep179-syamsuddin-al-fanari",
+ "epLabel": "MUSIM 18 · EPISOD 179",
+ "epTitle": "Episod 179",
+ "seriesSub": "Musim kelapan belas · cahaya dari Timur",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Syamsuddin al-Fanari",
+  "sub": "rahimahullah · Syaikh al-Islam pertama Uthmaniyyah",
+  "medal": "الفناري",
+  "bioAr": "محمد بن حمزة الفناري"
+ },
+ "fullname": "Syams ad-Din Muhammad bin Hamzah bin Muhammad al-Fanari ar-Rumi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Hamzah"
+  ],
+  [
+   "Lahir",
+   "751 H · Anatolia"
+  ],
+  [
+   "Wafat",
+   "834 H · Bursa"
+  ],
+  [
+   "Jawatan",
+   "Syaikh al-Islam"
+  ],
+  [
+   "Guru",
+   "Akmal ad-Din al-Babarti"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Ulama pertama",
+   "yang memegang jawatan",
+   "Syaikh al-Islam Uthmaniyyah."
+  ],
+  "globe": [
+   39.6,
+   35.2
+  ],
+  "points": [
+   [
+    29.6,
+    40.25
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    29.6,
+    40.25
+   ],
+   "label": "Anatolia barat · tempat lahir",
+   "hl": "792"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · menuntut ilmu",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    29.06,
+    40.18
+   ],
+   "label": "Bursa · qadhi dan mufti",
+   "hl": "792"
+  },
+  "d": {
+   "ll": [
+    29.06,
+    40.18
+   ],
+   "label": "Bursa · 834 H",
+   "hl": "792"
+  }
+ },
+ "cams": [
+  [
+   0,
+   39.6,
+   35.2,
+   330
+  ],
+  [
+   12.2,
+   34.6,
+   37.73,
+   330
+  ],
+  [
+   13.6,
+   29.6,
+   40.7,
+   330
+  ],
+  [
+   14.8,
+   29.6,
+   40.7,
+   5600
+  ],
+  [
+   41.4,
+   29.6,
+   40.7,
+   5700
+  ],
+  [
+   42.4,
+   30.42,
+   35.14,
+   1215
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   30.15,
+   35.11,
+   1212
+  ],
+  [
+   61.8,
+   29.06,
+   40.63,
+   5600
+  ],
+  [
+   94,
+   29.06,
+   40.63,
+   6000
+  ],
+  [
+   120,
+   29.06,
+   40.63,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ANATOLIA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Anatolia barat, 751 H"
+    ],
+    [
+     25.5,
+     "Belajar dengan ulama negerinya"
+    ],
+    [
+     29.5,
+     "Berguru dengan 'Ala' ad-Din al-Aswad"
+    ],
+    [
+     34,
+     "Mendalami fiqh, usul dan kalam"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT DI KAHERAH",
+   "items": [
+    [
+     43.6,
+     "Merantau ke Kaherah"
+    ],
+    [
+     46.5,
+     "Berguru dengan Akmal ad-Din al-Babarti"
+    ],
+    [
+     51,
+     "Pulang ke Anatolia dengan ilmu yang luas"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SYAIKH AL-ISLAM",
+   "items": [
+    [
+     61.8,
+     "Dilantik qadhi Bursa"
+    ],
+    [
+     64.8,
+     "Menjadi rujukan sultan dan rakyat"
+    ],
+    [
+     70,
+     "★ Ulama pertama bergelar Syaikh al-Islam"
+    ],
+    [
+     76,
+     "Mengajar di madrasah-madrasah Bursa"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "Fushul al-Bada'i' dalam usul fiqh"
+    ],
+    [
+     84.2,
+     "Mishbah al-Uns dalam tasawuf"
+    ],
+    [
+     89.5,
+     "'Ain al-A'yan, tafsir Surah al-Fatihah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Menunaikan haji pada usia tua"
+    ],
+    [
+     98.5,
+     "Wafat di Bursa, 834 H"
+    ],
+    [
+     102.5,
+     "★ Zuriatnya menjadi keluarga ulama terkenal"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SYAIKH AL-ISLAM",
+   "ar": "شَيْخُ الْإِسْلَامِ",
+   "tr": "\"Jawatan ulama tertinggi kerajaan Uthmaniyyah bermula dengan beliau, rujukan sultan dalam urusan agama.\"",
+   "src": "Sejarah institusi ulama Uthmaniyyah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "فصول|البدائع",
+     "Fushul al-Bada'i'",
+     "Usul fiqh",
+     0
+    ],
+    [
+     "مصباح|الأنس",
+     "Mishbah al-Uns",
+     "Tasawuf",
+     1
+    ],
+    [
+     "عين|الأعيان",
+     "'Ain al-A'yan",
+     "Tafsir al-Fatihah",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 83,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "751 – 834 H"
+  }
+ ],
+ "timeline": {
+  "start": 751,
+  "end": 834,
+  "unit": "H",
+  "markers": [
+   [
+    751,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    834,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   751,
+   834
+  ],
+  "keys": [
+   [
+    0,
+    751
+   ],
+   [
+    21,
+    751
+   ],
+   [
+    34,
+    770
+   ],
+   [
+    43.6,
+    780
+   ],
+   [
+    61.8,
+    800
+   ],
+   [
+    80.5,
+    820
+   ],
+   [
+    94.5,
+    834
+   ],
+   [
+    120,
+    834
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama pewaris nabi"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ"
+  ],
+  "tr": [
+   "\"Hendaklah ada di antara kamu",
+   "segolongan yang menyeru",
+   "kepada kebaikan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Ali 'Imran, ayat 104",
+  "next": {
+   "label": "EPISOD 180",
+   "lines": [
+    "Pengarang",
+    "Kanz al-'Ummal,",
+    "dari Burhanpur"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nUlama pertama yang memegang jawatan Syaikh al-Islam Uthmaniyyah."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kelapan belas, episod seratus tujuh puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Syamsuddin al-Fanari**, rahimahullah — syaikh al-Islam pertama Uthmaniyyah."
+  ],
+  [
+   "Anak anatolia",
+   "0:21–0:42",
+   "Beliau lahir di Anatolia barat pada tahun tujuh ratus lima puluh satu Hijrah. Beliau belajar dengan ulama negerinya, berguru dengan 'Ala' ad-Din al-Aswad, dan mendalami fiqh, usul serta kalam."
+  ],
+  [
+   "Menuntut di kaherah",
+   "0:42–0:56",
+   "Beliau merantau ke Kaherah dan berguru dengan Akmal ad-Din al-Babarti, lalu pulang ke Anatolia dengan ilmu yang luas."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama pewaris nabi."
+  ],
+  [
+   "Syaikh al-islam",
+   "1:00–1:20",
+   "Beliau dilantik qadhi Bursa dan menjadi rujukan sultan serta rakyat. Beliau ialah ulama pertama yang bergelar Syaikh al-Islam dalam kerajaan Uthmaniyyah, dan mengajar di madrasah-madrasah Bursa."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Beliau mengarang Fushul al-Bada'i' dalam usul fiqh, Mishbah al-Uns dalam tasawuf, dan 'Ain al-A'yan, tafsir Surah al-Fatihah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Pada usia tua beliau menunaikan haji, dan wafat di Bursa pada tahun lapan ratus tiga puluh empat Hijrah. Zuriatnya menjadi keluarga ulama yang terkenal dalam kerajaan Uthmaniyyah."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"* / /\nEpisod seterusnya: pengarang Kanz al-'Ummal, dari Burhanpur."
+  ]
+ ],
+ "pron": "**al-Fanari** (al-Fa-na-ri), **Bursa** (Bur-sa), **al-Babarti** (al-Ba-bar-ti).",
+ "notes": [
+  "Syams ad-Din Muhammad bin Hamzah al-Fanari (Molla Fenari); lahir 751 H; wafat 834 H di Bursa — Taşköprüzade, *asy-Syaqa'iq an-Nu'maniyyah*; as-Suyuti, *Bughyat al-Wu'ah*.",
+  "Tempat lahir tepatnya diperselisihkan; disebut Anatolia barat.",
+  "Berguru dengan Akmal ad-Din al-Babarti di Kaherah.",
+  "Ulama pertama yang memegang gelaran Syaikh al-Islam dalam kerajaan Uthmaniyyah.",
+  "Karya: Fushul al-Bada'i' fi Ushul asy-Syara'i', Mishbah al-Uns, 'Ain al-A'yan.",
+  "Ayat Ali 'Imran 104."
+ ],
+ "refs": "Taşköprüzade, *asy-Syaqa'iq an-Nu'maniyyah*; as-Sakhawi, *adh-Dhau' al-Lami'*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nUlama Anatolia yang berguru di Kaherah, lalu menjadi qadhi Bursa dan ulama pertama yang bergelar Syaikh al-Islam dalam kerajaan Uthmaniyyah.\n\nInilah Imam Syamsuddin al-Fanari rahimahullah.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 18 · Episod 179\nIkuti untuk episod seterusnya.\n\n#alfanari #mollafenari #syaikhulislam #uthmaniyyah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Syaikh al-Islam Pertama Kerajaan Uthmaniyyah: Imam Syamsuddin al-Fanari rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di bumi Anatolia lahirlah Muhammad bin Hamzah, lalu menuntutlah ia hingga ke negeri Mesir.\n\nSyahdan kembalilah ia menjadi qadhi di Bursa, tempat rujukan raja dan rakyat.\n\nHatta dialah ulama pertama yang bergelar Syaikh al-Islam, dan zuriatnya menjadi keluarga ulama yang masyhur.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 18 · Episod 179\n#alfanari #hikayatulama #mengenalulama #uthmaniyyah #bursa"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 179",
+  "ar": "محمد بن حمزة الفناري",
+  "t1": "Imam ",
+  "t2": "Syamsuddin al-Fanari",
+  "tag": "Syaikh al-Islam pertama",
+  "years": "751 – 834 H",
+  "doa": "rahimahullah",
+  "cam": [
+   30.15,
+   34.81,
+   1416
+  ],
+  "hl": [
+   "792",
+   "818"
+  ],
+  "pts": {
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Bursa": [
+    29.06,
+    40.18
+   ]
+  },
+  "route": [
+   "Kaherah",
+   "Bursa"
+  ],
+  "star": "Bursa",
+  "off": {
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Bursa": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
