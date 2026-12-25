@@ -1,0 +1,543 @@
+{
+ "n": 187,
+ "slug": "ep187-tajuddin-as-subki",
+ "epLabel": "MUSIM 19 · EPISOD 187",
+ "epTitle": "Episod 187",
+ "seriesSub": "Musim kesembilan belas · pelita Syam dan Mesir",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Tajuddin as-Subki",
+  "sub": "rahimahullah · Pengarang Thabaqat asy-Syafi'iyyah",
+  "medal": "تاج الدين",
+  "bioAr": "عبد الوهاب بن علي السبكي"
+ },
+ "fullname": "Taj ad-Din Abu Nashr 'Abd al-Wahhab bin 'Ali bin 'Abd al-Kafi as-Subki",
+ "bio": [
+  [
+   "Nama",
+   "'Abd al-Wahhab bin 'Ali"
+  ],
+  [
+   "Lahir",
+   "727 H · Kaherah"
+  ],
+  [
+   "Wafat",
+   "771 H · Damsyik"
+  ],
+  [
+   "Mazhab",
+   "Syafi'i"
+  ],
+  [
+   "Guru",
+   "Adz-Dzahabi, al-Mizzi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Wafat usia empat puluh empat,",
+   "meninggalkan kitab",
+   "yang dikaji enam abad."
+  ],
+  "globe": [
+   41.2,
+   25.0
+  ],
+  "points": [
+   [
+    31.24,
+    30.04
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · berguru",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · Qadhi al-Qudhat",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · 771 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   25.0,
+   330
+  ],
+  [
+   12.2,
+   36.22,
+   27.52,
+   330
+  ],
+  [
+   13.6,
+   31.24,
+   30.49,
+   330
+  ],
+  [
+   14.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   41.4,
+   31.24,
+   30.49,
+   5700
+  ],
+  [
+   42.4,
+   33.77,
+   31.77,
+   1845
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   61.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   94,
+   36.29,
+   33.96,
+   6000
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KAHERAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kaherah, 727 H"
+    ],
+    [
+     25.5,
+     "Anak Taqiyuddin as-Subki"
+    ],
+    [
+     29.5,
+     "Dididik ayahnya sejak kecil"
+    ],
+    [
+     34,
+     "Mendengar hadith di Kaherah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DI DAMSYIK",
+   "items": [
+    [
+     43.6,
+     "Mengikut ayahnya ke Damsyik, 739 H"
+    ],
+    [
+     46.5,
+     "Berguru dengan adz-Dzahabi dan al-Mizzi"
+    ],
+    [
+     51,
+     "Mengajar dan berfatwa pada usia muda"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI AL-QUDHAT",
+   "items": [
+    [
+     61.8,
+     "Dilantik Qadhi al-Qudhat Damsyik"
+    ],
+    [
+     64.8,
+     "Diuji dengan fitnah dan dipenjara seketika"
+    ],
+    [
+     70,
+     "★ Menyusun Thabaqat asy-Syafi'iyyah al-Kubra"
+    ],
+    [
+     76,
+     "Riwayat ulama mazhab Syafi'i"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "Jam' al-Jawami' dalam usul fiqh"
+    ],
+    [
+     84.2,
+     "Al-Asybah wa an-Nazha'ir"
+    ],
+    [
+     89.5,
+     "Mu'id an-Ni'am wa Mubid an-Niqam"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Damsyik kerana taun, 771 H"
+    ],
+    [
+     98.5,
+     "Usianya empat puluh empat tahun"
+    ],
+    [
+     102.5,
+     "★ Jam' al-Jawami' masih diajar di madrasah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "JAM' AL-JAWAMI'",
+   "ar": "جَمْعُ الْجَوَامِعِ",
+   "tr": "\"Matan usul fiqh yang ringkas dan padat, disyarah dan dihafal penuntut ilmu zaman-berzaman.\"",
+   "src": "Kitab Jam' al-Jawami'"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "طبقات|الشافعية",
+     "Thabaqat asy-Syafi'iyyah",
+     "Riwayat ulama",
+     0
+    ],
+    [
+     "جمع|الجوامع",
+     "Jam' al-Jawami'",
+     "Usul fiqh",
+     1
+    ],
+    [
+     "معيد|النعم",
+     "Mu'id an-Ni'am",
+     "Akhlak dan adab",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 44,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "727 – 771 H"
+  }
+ ],
+ "timeline": {
+  "start": 727,
+  "end": 771,
+  "unit": "H",
+  "markers": [
+   [
+    727,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    771,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   727,
+   739,
+   771
+  ],
+  "keys": [
+   [
+    0,
+    727
+   ],
+   [
+    21,
+    727
+   ],
+   [
+    34,
+    739
+   ],
+   [
+    43.6,
+    750
+   ],
+   [
+    61.8,
+    760
+   ],
+   [
+    80.5,
+    765
+   ],
+   [
+    94.5,
+    771
+   ],
+   [
+    120,
+    771
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu usul fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Adakah sama",
+   "orang yang mengetahui",
+   "dengan orang yang tidak mengetahui?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah az-Zumar, ayat 9",
+  "next": {
+   "label": "EPISOD 188",
+   "lines": [
+    "Lahir di atas kapal,",
+    "Qadhi al-Qudhat",
+    "Mesir"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nWafat usia empat puluh empat, meninggalkan kitab yang dikaji enam abad."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kesembilan belas, episod seratus lapan puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Tajuddin as-Subki**, rahimahullah — pengarang Thabaqat asy-Syafi'iyyah."
+  ],
+  [
+   "Anak kaherah",
+   "0:21–0:42",
+   "Beliau lahir di Kaherah pada tahun tujuh ratus dua puluh tujuh Hijrah, anak kepada Taqiyuddin as-Subki. Ayahnya mendidiknya sejak kecil, dan beliau mendengar hadith di Kaherah."
+  ],
+  [
+   "Di damsyik",
+   "0:42–0:56",
+   "Pada tahun tujuh ratus tiga puluh sembilan Hijrah beliau mengikut ayahnya ke Damsyik, berguru dengan adz-Dzahabi dan al-Mizzi, lalu mengajar dan berfatwa pada usia muda."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu usul fiqh."
+  ],
+  [
+   "Qadhi al-qudhat",
+   "1:00–1:20",
+   "Beliau kemudian dilantik Qadhi al-Qudhat Damsyik, dan pernah diuji dengan fitnah sehingga dipenjara seketika. Beliau menyusun Thabaqat asy-Syafi'iyyah al-Kubra, riwayat ulama mazhab Syafi'i."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Beliau juga mengarang Jam' al-Jawami' dalam usul fiqh, al-Asybah wa an-Nazha'ir, dan Mu'id an-Ni'am tentang adab setiap pekerjaan."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Damsyik kerana taun pada tahun tujuh ratus tujuh puluh satu Hijrah, ketika berusia empat puluh empat tahun. Jam' al-Jawami' masih diajar di madrasah hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"* / /\nEpisod seterusnya: lahir di atas kapal, Qadhi al-Qudhat Mesir."
+  ]
+ ],
+ "pron": "**Tajuddin** (Ta-jud-din), **Jam' al-Jawami'** (Jam' al-Ja-wa-mi'), **Thabaqat** (Tha-ba-qat).",
+ "notes": [
+  "Taj ad-Din 'Abd al-Wahhab bin 'Ali as-Subki; lahir 727 H di Kaherah; wafat Zulhijjah 771 H di Damsyik kerana taun — Ibnu Hajar, *ad-Durar al-Kaminah*; Ibnu Qadhi Syuhbah, *Thabaqat asy-Syafi'iyyah*.",
+  "Anak Taqiyuddin as-Subki (Episod 186); murid adz-Dzahabi (Episod 112) dan al-Mizzi (Episod 111).",
+  "Diuji dan dipenjara seketika ketika menjadi qadhi — ad-Durar al-Kaminah.",
+  "Ayat az-Zumar 9."
+ ],
+ "refs": "Ibnu Hajar al-'Asqalani, *ad-Durar al-Kaminah*; Ibnu Qadhi Syuhbah, *Thabaqat asy-Syafi'iyyah*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nAnak Taqiyuddin as-Subki dan murid adz-Dzahabi. Wafat pada usia empat puluh empat, meninggalkan Thabaqat asy-Syafi'iyyah al-Kubra dan Jam' al-Jawami' yang diajar hingga kini.\n\nInilah Imam Tajuddin as-Subki rahimahullah.\n\n\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 187\nIkuti untuk episod seterusnya.\n\n#tajuddinassubki #jamuljawami #thabaqat #damsyik #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Anak Qadhi yang Mengarang Jam' al-Jawami': Imam Tajuddin as-Subki rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di kota Kaherah lahirlah 'Abd al-Wahhab, putera Taqiyuddin as-Subki.\n\nSyahdan berguru ia kepada adz-Dzahabi dan al-Mizzi di Damsyik, lalu menjadi qadhi pada usia muda.\n\nHatta dikarangnya Thabaqat dan Jam' al-Jawami', dan wafatlah ia pada usia empat puluh empat tahun.\n\n\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 187\n#tajuddinassubki #hikayatulama #mengenalulama #usulfiqh #damsyik"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 187",
+  "ar": "عبد الوهاب بن علي السبكي",
+  "t1": "Imam ",
+  "t2": "Tajuddin as-Subki",
+  "tag": "Pengarang Jam' al-Jawami'",
+  "years": "727 – 771 H",
+  "doa": "rahimahullah",
+  "cam": [
+   33.77,
+   31.47,
+   2298
+  ],
+  "hl": [
+   "818",
+   "760"
+  ],
+  "pts": {
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ]
+  },
+  "route": [
+   "Kaherah",
+   "Damsyik"
+  ],
+  "star": "Damsyik",
+  "off": {
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Damsyik": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
