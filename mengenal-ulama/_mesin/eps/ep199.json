@@ -1,0 +1,500 @@
+{
+ "n": 199,
+ "slug": "ep199-syeikh-muhammad-samman",
+ "epLabel": "MUSIM 20 · EPISOD 199",
+ "epTitle": "Episod 199",
+ "seriesSub": "Musim kedua puluh · guru-guru Haramain",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Muhammad as-Samman",
+  "sub": "rahimahullah · Pengasas tarekat Sammaniyyah",
+  "medal": "السمان",
+  "bioAr": "محمد بن عبد الكريم السمان"
+ },
+ "fullname": "Muhammad bin 'Abd al-Karim as-Samman al-Madani al-Hasani",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin 'Abd al-Karim"
+  ],
+  [
+   "Lahir",
+   "±1130 H · Madinah"
+  ],
+  [
+   "Wafat",
+   "1189 H · Madinah"
+  ],
+  [
+   "Tarekat",
+   "Sammaniyyah"
+  ],
+  [
+   "Guru",
+   "Musthafa al-Bakri"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Ratibnya dibaca",
+   "di surau-surau",
+   "Nusantara."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · berguru",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · zawiyah",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 1189 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MADINAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Madinah, sekitar 1130 H"
+    ],
+    [
+     25.5,
+     "Ayahnya penjual minyak sapi"
+    ],
+    [
+     29.5,
+     "Kerana itu digelar as-Samman"
+    ],
+    [
+     34,
+     "Membesar di sisi Masjid Nabawi"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar hadith dan fiqh di Madinah"
+    ],
+    [
+     46.5,
+     "Berguru dengan Syeikh Musthafa al-Bakri"
+    ],
+    [
+     51,
+     "Menerima tarekat Khalwatiyyah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "TAREKAT SAMMANIYYAH",
+   "items": [
+    [
+     61.8,
+     "Membina zawiyah di Madinah"
+    ],
+    [
+     64.8,
+     "Menghimpun zikir dan ratib"
+    ],
+    [
+     70,
+     "★ Murid datang dari Palembang dan Banjar"
+    ],
+    [
+     76,
+     "Al-Palimbani antara muridnya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "RATIB SAMMAN",
+   "items": [
+    [
+     80.5,
+     "Zikir berjemaah selepas solat"
+    ],
+    [
+     84.2,
+     "Dibaca di Aceh, Palembang dan Banjar"
+    ],
+    [
+     89.5,
+     "Mengarang risalah tentang zikir"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Madinah, 1189 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di al-Baqi'"
+    ],
+    [
+     102.5,
+     "★ Tarekatnya tersebar hingga Sudan dan Nusantara"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "RATIB SAMMAN",
+   "ar": "رَاتِبُ السَّمَّانِ",
+   "tr": "\"Himpunan zikir berjemaah yang dibaca di surau-surau Palembang, Banjar dan Aceh.\"",
+   "src": "Tradisi tarekat Sammaniyyah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الفتوحات|الإلهية",
+     "Al-Futuhat al-Ilahiyyah",
+     "Tasawuf",
+     0
+    ],
+    [
+     "راتب|السمان",
+     "Ratib Samman",
+     "Zikir",
+     1
+    ]
+   ]
+  }
+ ],
+ "timeline": {
+  "start": 1130,
+  "end": 1189,
+  "unit": "H",
+  "markers": [
+   [
+    1130,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    1189,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1130,
+   1189
+  ],
+  "keys": [
+   [
+    0,
+    1130
+   ],
+   [
+    21,
+    1130
+   ],
+   [
+    34,
+    1145
+   ],
+   [
+    43.6,
+    1160
+   ],
+   [
+    61.8,
+    1170
+   ],
+   [
+    80.5,
+    1180
+   ],
+   [
+    94.5,
+    1189
+   ],
+   [
+    120,
+    1189
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "majlis zikir"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ"
+  ],
+  "tr": [
+   "\"Ingatlah,",
+   "dengan mengingati Allah",
+   "hati menjadi tenteram.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah ar-Ra'd, ayat 28",
+  "next": {
+   "label": "EPISOD 200",
+   "lines": [
+    "Mufti Makkah,",
+    "guru Syeikh Nawawi",
+    "al-Bantani"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nRatibnya dibaca di surau-surau Nusantara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh, episod seratus sembilan puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Muhammad as-Samman**, rahimahullah — pengasas tarekat Sammaniyyah."
+  ],
+  [
+   "Anak madinah",
+   "0:21–0:42",
+   "Beliau lahir di Madinah sekitar tahun seribu seratus tiga puluh Hijrah. Ayahnya penjual minyak sapi, kerana itu beliau digelar as-Samman. Beliau membesar di sisi Masjid Nabawi."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar hadith dan fiqh di Madinah, dan berguru dengan Syeikh Musthafa al-Bakri yang memberinya tarekat Khalwatiyyah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta majlis zikir."
+  ],
+  [
+   "Tarekat sammaniyyah",
+   "1:00–1:20",
+   "Beliau membina zawiyah di Madinah, menghimpun zikir dan ratib, sehingga lahir tarekat Sammaniyyah. Murid-muridnya datang dari Palembang dan Banjar, antaranya Syeikh 'Abdul Samad al-Palimbani."
+  ],
+  [
+   "Ratib samman",
+   "1:20–1:34",
+   "Ratib Samman, zikir berjemaah selepas solat, dibaca di Aceh, Palembang dan Banjar. Beliau juga mengarang risalah-risalah tentang zikir."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Madinah pada tahun seribu seratus lapan puluh sembilan Hijrah dan dikebumikan di al-Baqi'. Tarekatnya tersebar hingga ke Sudan dan Nusantara."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"* / /\nEpisod seterusnya: mufti Makkah, guru Syeikh Nawawi al-Bantani."
+  ]
+ ],
+ "pron": "**as-Samman** (as-Sam-man), **Sammaniyyah** (Sam-ma-niy-yah), **ratib** (ra-tib).",
+ "notes": [
+  "Muhammad bin 'Abd al-Karim as-Samman; lahir di Madinah sekitar 1130 H (ada yang menyebut 1132 H); wafat 1189 H di Madinah — al-Muradi, *Silk ad-Durar*.",
+  "Murid Musthafa al-Bakri; guru Syeikh 'Abdul Samad al-Palimbani (Episod 55) — Azyumardi Azra.",
+  "Ayat ar-Ra'd 28."
+ ],
+ "refs": "Al-Muradi, *Silk ad-Durar*; Azyumardi Azra, *Jaringan Ulama Timur Tengah dan Kepulauan Nusantara*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nUlama Madinah, anak penjual minyak sapi, yang mengasaskan tarekat Sammaniyyah. Ratib Samman dibaca di surau-surau Palembang, Banjar dan Aceh.\n\nInilah Syeikh Muhammad as-Samman rahimahullah.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 199\nIkuti untuk episod seterusnya.\n\n#syeikhsamman #sammaniyyah #ratibsamman #madinah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Syeikh Madinah yang Ratibnya Dibaca di Nusantara: Syeikh Muhammad as-Samman",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di Kota Madinah lahirlah Muhammad bin 'Abd al-Karim, anak penjual minyak sapi, lalu digelar as-Samman.\n\nSyahdan berguru ia kepada Syeikh Musthafa al-Bakri, lalu membina zawiyah zikir di Madinah.\n\nHatta datanglah murid dari Palembang dan Banjar, dan ratibnya dibaca orang di surau-surau Nusantara.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 199\n#syeikhsamman #hikayatulama #mengenalulama #madinah #nusantara"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 199",
+  "ar": "محمد بن عبد الكريم السمان",
+  "t1": "Syeikh ",
+  "t2": "Muhammad as-Samman",
+  "tag": "Pengasas Sammaniyyah",
+  "years": "±1130 – 1189 H",
+  "doa": "rahimahullah",
+  "cam": [
+   39.61,
+   24.47,
+   2200
+  ],
+  "hl": [
+   "682"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
