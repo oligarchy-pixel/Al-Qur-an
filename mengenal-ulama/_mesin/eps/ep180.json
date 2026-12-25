@@ -1,0 +1,559 @@
+{
+ "n": 180,
+ "slug": "ep180-ali-al-muttaqi-al-hindi",
+ "epLabel": "MUSIM 18 · EPISOD 180",
+ "epTitle": "Episod 180",
+ "seriesSub": "Musim kelapan belas · cahaya dari Timur",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Ali al-Muttaqi al-Hindi",
+  "sub": "rahimahullah · Pengarang Kanz al-'Ummal",
+  "medal": "المتقي",
+  "bioAr": "علي بن حسام الدين المتقي الهندي"
+ },
+ "fullname": "'Ala' ad-Din 'Ali bin Husam ad-Din bin 'Abd al-Malik al-Muttaqi al-Hindi al-Burhanpuri",
+ "bio": [
+  [
+   "Nama",
+   "'Ali bin Husam ad-Din"
+  ],
+  [
+   "Lahir",
+   "885 H · Burhanpur"
+  ],
+  [
+   "Wafat",
+   "975 H · Makkah"
+  ],
+  [
+   "Bidang",
+   "Hadith, tasawuf"
+  ],
+  [
+   "Karya",
+   "Kanz al-'Ummal"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Puluhan ribu hadith",
+   "disusun semula",
+   "dalam Kanz al-'Ummal."
+  ],
+  "globe": [
+   86.2,
+   16.3
+  ],
+  "points": [
+   [
+    76.23,
+    21.31
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    76.23,
+    21.31
+   ],
+   "label": "Burhanpur · tempat lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    71.47,
+    30.2
+   ],
+   "label": "Multan · berguru",
+   "hl": "586"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · menetap",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · 975 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   86.2,
+   16.3,
+   330
+  ],
+  [
+   12.2,
+   81.22,
+   18.8,
+   330
+  ],
+  [
+   13.6,
+   76.23,
+   21.76,
+   330
+  ],
+  [
+   14.8,
+   76.23,
+   21.76,
+   5600
+  ],
+  [
+   41.4,
+   76.23,
+   21.76,
+   5700
+  ],
+  [
+   42.4,
+   73.85,
+   25.75,
+   1241
+  ],
+  [
+   43.6,
+   71.47,
+   30.65,
+   5500
+  ],
+  [
+   59.4,
+   71.47,
+   30.65,
+   5600
+  ],
+  [
+   60.2,
+   55.65,
+   25.81,
+   430
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   120,
+   39.83,
+   21.87,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BURHANPUR",
+   "items": [
+    [
+     21.5,
+     "Lahir di Burhanpur, India, 885 H"
+    ],
+    [
+     25.5,
+     "Ayahnya wafat ketika beliau masih kecil"
+    ],
+    [
+     29.5,
+     "Menempuh jalan zuhud sejak muda"
+    ],
+    [
+     34,
+     "Berguru dengan ulama tasawuf India"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERGURU DI MULTAN",
+   "items": [
+    [
+     43.6,
+     "Merantau ke Multan"
+    ],
+    [
+     46.5,
+     "Berguru dengan Syeikh Husamuddin al-Muttaqi"
+    ],
+    [
+     51,
+     "Mendalami tasawuf dan hadith"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUJAWIR MAKKAH",
+   "items": [
+    [
+     61.8,
+     "Berhijrah ke Makkah"
+    ],
+    [
+     64.8,
+     "Berguru dengan Ibnu Hajar al-Haitami"
+    ],
+    [
+     70,
+     "★ Menyusun Kanz al-'Ummal"
+    ],
+    [
+     76,
+     "Hadith Jam' al-Jawami' disusun mengikut bab"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KANZ AL-'UMMAL",
+   "items": [
+    [
+     80.5,
+     "Puluhan ribu hadith dalam satu kitab"
+    ],
+    [
+     84.2,
+     "Memudahkan pencarian hadith mengikut tajuk"
+    ],
+    [
+     89.5,
+     "Juga mengarang dalam tasawuf dan akhlak"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Makkah, 975 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di Makkah"
+    ],
+    [
+     102.5,
+     "★ Murid-muridnya menyebarkan hadith ke India"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KANZ AL-'UMMAL",
+   "ar": "كَنْزُ الْعُمَّالِ فِي سُنَنِ|الْأَقْوَالِ وَالْأَفْعَالِ",
+   "tr": "\"Perbendaharaan para pengamal — hadith-hadith Jam' al-Jawami' as-Suyuti disusun semula mengikut bab fiqh.\"",
+   "src": "Kitab Kanz al-'Ummal"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "كنز|العمال",
+     "Kanz al-'Ummal",
+     "Himpunan hadith",
+     0
+    ],
+    [
+     "منتخب|كنز العمال",
+     "Muntakhab Kanz al-'Ummal",
+     "Ringkasannya",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 90,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "885 – 975 H"
+  }
+ ],
+ "timeline": {
+  "start": 885,
+  "end": 975,
+  "unit": "H",
+  "markers": [
+   [
+    885,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    975,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   885,
+   975
+  ],
+  "keys": [
+   [
+    0,
+    885
+   ],
+   [
+    21,
+    885
+   ],
+   [
+    34,
+    900
+   ],
+   [
+    43.6,
+    930
+   ],
+   [
+    61.8,
+    945
+   ],
+   [
+    80.5,
+    960
+   ],
+   [
+    94.5,
+    975
+   ],
+   [
+    120,
+    975
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "hadith Nabi ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ"
+  ],
+  "tr": [
+   "\"Sesungguhnya pada diri Rasulullah",
+   "ada teladan yang baik",
+   "bagi kamu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Ahzab, ayat 21",
+  "next": {
+   "label": "EPISOD 181",
+   "lines": [
+    "Syaikh al-Islam",
+    "zaman Sultan Sulaiman,",
+    "Abu as-Su'ud"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nPuluhan ribu hadith disusun semula dalam Kanz al-'Ummal."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kelapan belas, episod seratus lapan puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Ali al-Muttaqi al-Hindi**, rahimahullah — pengarang Kanz al-'Ummal."
+  ],
+  [
+   "Anak burhanpur",
+   "0:21–0:42",
+   "Beliau lahir di Burhanpur, India, pada tahun lapan ratus lapan puluh lima Hijrah. Ayahnya wafat ketika beliau masih kecil. Sejak muda beliau menempuh jalan zuhud dan berguru dengan ulama tasawuf India."
+  ],
+  [
+   "Berguru di multan",
+   "0:42–0:56",
+   "Beliau merantau ke Multan, berguru dengan Syeikh Husamuddin al-Muttaqi, dan mendalami tasawuf serta hadith."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta hadith Nabi ﷺ."
+  ],
+  [
+   "Mujawir makkah",
+   "1:00–1:20",
+   "Beliau berhijrah ke Makkah dan berguru dengan Ibnu Hajar al-Haitami. Di sana beliau menyusun Kanz al-'Ummal, menyusun semula hadith-hadith Jam' al-Jawami' as-Suyuti mengikut bab."
+  ],
+  [
+   "Kanz al-'ummal",
+   "1:20–1:34",
+   "Kanz al-'Ummal menghimpun puluhan ribu hadith dalam satu kitab dan memudahkan pencarian mengikut tajuk. Beliau juga mengarang dalam tasawuf dan akhlak."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Makkah pada tahun sembilan ratus tujuh puluh lima Hijrah dan dikebumikan di sana. Murid-muridnya menyebarkan ilmu hadith ke India."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"* / /\nEpisod seterusnya: syaikh al-Islam zaman Sultan Sulaiman, Abu as-Su'ud."
+  ]
+ ],
+ "pron": "**al-Muttaqi** (al-Mut-ta-qi), **Kanz al-'Ummal** (Kanz al-'Um-mal), **Burhanpur** (Bur-han-pur).",
+ "notes": [
+  "'Ala' ad-Din 'Ali al-Muttaqi al-Hindi; lahir 885 H di Burhanpur; wafat 975 H di Makkah — 'Abd al-Haqq ad-Dihlawi, *Akhbar al-Akhyar*; al-'Aidarus, *an-Nur as-Safir*.",
+  "Berguru dengan Syeikh Husamuddin al-Muttaqi di Multan, dan dengan Ibnu Hajar al-Haitami (Episod 153) di Makkah.",
+  "Kanz al-'Ummal menyusun semula hadith-hadith Jam' al-Jawami' karya as-Suyuti mengikut bab.",
+  "Ayat al-Ahzab 21."
+ ],
+ "refs": "'Abd al-Haqq ad-Dihlawi, *Akhbar al-Akhyar*; al-'Aidarus, *an-Nur as-Safir 'an Akhbar al-Qarn al-'Asyir*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUlama Burhanpur yang berhijrah ke Makkah dan berguru dengan Ibnu Hajar al-Haitami. Beliau menyusun Kanz al-'Ummal, puluhan ribu hadith yang disusun mengikut bab.\n\nInilah Syeikh 'Ali al-Muttaqi al-Hindi rahimahullah.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 18 · Episod 180\nIkuti untuk episod seterusnya.\n\n#alimuttaqi #kanzulummal #hadith #india #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ulama Burhanpur Penyusun Perbendaharaan Hadith: Syeikh 'Ali al-Muttaqi al-Hindi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Burhanpur lahirlah 'Ali bin Husam ad-Din, yatim semenjak kecil, lalu menempuh jalan zuhud.\n\nSyahdan berguru ia di Multan, kemudian berhijrah ke Makkah dan menadah ilmu daripada Ibnu Hajar al-Haitami.\n\nHatta disusunnya Kanz al-'Ummal, perbendaharaan hadith yang memudahkan sekalian penuntut.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 18 · Episod 180\n#alimuttaqi #hikayatulama #mengenalulama #hindi #hadith"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 180",
+  "ar": "علي بن حسام الدين المتقي الهندي",
+  "t1": "Syeikh ",
+  "t2": "'Ali al-Muttaqi al-Hindi",
+  "tag": "Pengarang Kanz al-'Ummal",
+  "years": "885 – 975 H",
+  "doa": "rahimahullah",
+  "cam": [
+   58.03,
+   25.45,
+   675
+  ],
+  "hl": [
+   "356",
+   "586",
+   "682"
+  ],
+  "pts": {
+   "Burhanpur": [
+    76.23,
+    21.31
+   ],
+   "Multan": [
+    71.47,
+    30.2
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Burhanpur",
+   "Multan",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Burhanpur": [
+    0,
+    -24,
+    "center"
+   ],
+   "Multan": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
