@@ -1,0 +1,541 @@
+{
+ "n": 197,
+ "slug": "ep197-abu-al-hasan-as-sindi",
+ "epLabel": "MUSIM 20 · EPISOD 197",
+ "epTitle": "Episod 197",
+ "seriesSub": "Musim kedua puluh · guru-guru Haramain",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Abu al-Hasan as-Sindi",
+  "sub": "rahimahullah · Muhaddith Madinah",
+  "medal": "السندي",
+  "bioAr": "محمد بن عبد الهادي السندي"
+ },
+ "fullname": "Nur ad-Din Abu al-Hasan Muhammad bin 'Abd al-Hadi as-Sindi at-Tatawi al-Madani",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin 'Abd al-Hadi"
+  ],
+  [
+   "Asal",
+   "Thatta, Sind"
+  ],
+  [
+   "Wafat",
+   "1138 H · Madinah"
+  ],
+  [
+   "Mazhab",
+   "Hanafi"
+  ],
+  [
+   "Bidang",
+   "Hadith"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Dari lembah Sind,",
+   "menulis hasyiah",
+   "atas kitab-kitab hadith."
+  ],
+  "globe": [
+   77.9,
+   19.8
+  ],
+  "points": [
+   [
+    67.92,
+    24.75
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    67.92,
+    24.75
+   ],
+   "label": "Thatta, Sind · tempat asal",
+   "hl": "586"
+  },
+  "b": {
+   "ll": [
+    67.92,
+    24.75
+   ],
+   "label": "Sind · menuntut ilmu",
+   "hl": "586"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · mengajar",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 1138 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   77.9,
+   19.8,
+   330
+  ],
+  [
+   12.2,
+   72.91,
+   22.27,
+   330
+  ],
+  [
+   13.6,
+   67.92,
+   25.2,
+   330
+  ],
+  [
+   14.8,
+   67.92,
+   25.2,
+   5600
+  ],
+  [
+   41.4,
+   67.92,
+   25.2,
+   5700
+  ],
+  [
+   43.6,
+   67.92,
+   25.2,
+   5500
+  ],
+  [
+   59.4,
+   67.92,
+   25.2,
+   5600
+  ],
+  [
+   60.2,
+   53.77,
+   24.61,
+   494
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SIND",
+   "items": [
+    [
+     21.5,
+     "Berasal dari Thatta, lembah Sind"
+    ],
+    [
+     25.5,
+     "Tahun lahirnya tidak dipastikan"
+    ],
+    [
+     29.5,
+     "Belajar dengan ulama Sind"
+    ],
+    [
+     34,
+     "Mendalami fiqh Hanafi dan bahasa"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERHIJRAH",
+   "items": [
+    [
+     43.6,
+     "Berhijrah ke Madinah"
+    ],
+    [
+     46.5,
+     "Berguru dengan Ibrahim al-Kurani"
+    ],
+    [
+     51,
+     "Menetap di Kota Nabi ﷺ"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUHADDITH MADINAH",
+   "items": [
+    [
+     61.8,
+     "Mengajar hadith di Masjid Nabawi"
+    ],
+    [
+     64.8,
+     "Dikenali sebagai Abu al-Hasan as-Sindi al-Kabir"
+    ],
+    [
+     70,
+     "★ Hasyiah atas kitab-kitab hadith utama"
+    ],
+    [
+     76,
+     "Al-Bukhari, Musnad Ahmad dan Sunan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "Hasyiah Sunan an-Nasa'i"
+    ],
+    [
+     84.2,
+     "Hasyiah Sunan Ibnu Majah"
+    ],
+    [
+     89.5,
+     "Hasyiah Fath al-Qadir"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Madinah, 1138 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di al-Baqi'"
+    ],
+    [
+     102.5,
+     "★ Hasyiahnya dicetak bersama kitab hadith"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "HASYIAH AS-SINDI",
+   "ar": "حَاشِيَةُ السِّنْدِيِّ",
+   "tr": "\"Catatan ringkas yang menjelaskan lafaz dan makna hadith, dicetak di tepi kitab-kitab Sunan.\"",
+   "src": "Hasyiah as-Sindi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حاشية|البخاري",
+     "Hasyiah al-Bukhari",
+     "Hadith",
+     0
+    ],
+    [
+     "حاشية|النسائي",
+     "Hasyiah an-Nasa'i",
+     "Hadith",
+     1
+    ],
+    [
+     "حاشية|المسند",
+     "Hasyiah al-Musnad",
+     "Hadith",
+     2
+    ]
+   ]
+  }
+ ],
+ "timeline": {
+  "start": 1080,
+  "end": 1138,
+  "unit": "H",
+  "markers": [
+   [
+    1080,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    1138,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1080,
+   1138
+  ],
+  "keys": [
+   [
+    0,
+    1080
+   ],
+   [
+    21,
+    1080
+   ],
+   [
+    34,
+    1095
+   ],
+   [
+    43.6,
+    1110
+   ],
+   [
+    61.8,
+    1120
+   ],
+   [
+    80.5,
+    1130
+   ],
+   [
+    94.5,
+    1138
+   ],
+   [
+    120,
+    1138
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "hadith Nabi ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا"
+  ],
+  "tr": [
+   "\"Apa yang dibawa Rasul kepadamu,",
+   "ambillah; dan apa yang dilarangnya,",
+   "tinggalkanlah.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hasyr, ayat 7",
+  "next": {
+   "label": "EPISOD 198",
+   "lines": [
+    "Mufti Madinah,",
+    "guru Syeikh Arsyad",
+    "al-Banjari"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nDari lembah Sind, menulis hasyiah atas kitab-kitab hadith."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh, episod seratus sembilan puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Abu al-Hasan as-Sindi**, rahimahullah — muhaddith Madinah."
+  ],
+  [
+   "Anak sind",
+   "0:21–0:42",
+   "Beliau berasal dari Thatta di lembah Sind, dan tahun lahirnya tidak dipastikan. Beliau belajar dengan ulama Sind, mendalami fiqh Hanafi dan bahasa Arab."
+  ],
+  [
+   "Berhijrah",
+   "0:42–0:56",
+   "Beliau berhijrah ke Madinah, berguru dengan Syeikh Ibrahim al-Kurani, dan menetap di Kota Nabi ﷺ."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta hadith Nabi ﷺ."
+  ],
+  [
+   "Muhaddith madinah",
+   "1:00–1:20",
+   "Beliau mengajar hadith di Masjid Nabawi, dan dikenali sebagai Abu al-Hasan as-Sindi al-Kabir. Beliau menulis hasyiah atas kitab-kitab hadith utama: Sahih al-Bukhari, Musnad Ahmad dan kitab-kitab Sunan."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Hasyiah Sunan an-Nasa'i dan Sunan Ibnu Majah karyanya dicetak bersama kitab itu. Beliau juga menulis hasyiah atas Fath al-Qadir dalam fiqh Hanafi."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Madinah pada tahun seribu seratus tiga puluh lapan Hijrah dan dikebumikan di al-Baqi'. Hasyiahnya masih dicetak bersama kitab-kitab hadith."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"* / /\nEpisod seterusnya: mufti Madinah, guru Syeikh Arsyad al-Banjari."
+  ]
+ ],
+ "pron": "**as-Sindi** (as-Sin-di), **Thatta** (That-ta), **hasyiah** (ha-syi-ah).",
+ "notes": [
+  "Abu al-Hasan Muhammad bin 'Abd al-Hadi as-Sindi al-Kabir; berasal dari Thatta, Sind; wafat Syawal 1138 H di Madinah — al-Muradi, *Silk ad-Durar*; 'Abd al-Hayy al-Hasani, *Nuzhat al-Khawathir*.",
+  "Tahun lahir tidak dipastikan; garis masa memakai anggaran.",
+  "Murid Ibrahim al-Kurani (Episod 195). Bukan Muhammad Hayat as-Sindi (wafat 1163 H).",
+  "Ayat al-Hasyr 7."
+ ],
+ "refs": "Al-Muradi, *Silk ad-Durar*; 'Abd al-Hayy al-Hasani, *Nuzhat al-Khawathir*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUlama dari lembah Sind yang berhijrah ke Madinah dan mengajar di Masjid Nabawi. Hasyiahnya atas kitab-kitab Sunan masih dicetak bersama kitab hadith hingga kini.\n\nInilah Syeikh Abu al-Hasan as-Sindi rahimahullah.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 197\nIkuti untuk episod seterusnya.\n\n#abulhasanassindi #madinah #hasyiah #hadith #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Muhaddith dari Lembah Sind: Syeikh Abu al-Hasan as-Sindi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Thatta di lembah Sind lahirlah Muhammad bin 'Abd al-Hadi, menuntut ilmu daripada ulama negerinya.\n\nSyahdan berhijrahlah ia ke Madinah dan berguru kepada Ibrahim al-Kurani.\n\nHatta ditulisnya hasyiah atas kitab-kitab hadith, dicetak orang di tepi kitab Sunan hingga kini.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 197\n#abulhasanassindi #hikayatulama #mengenalulama #madinah #hadith"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 197",
+  "ar": "محمد بن عبد الهادي السندي",
+  "t1": "Syeikh ",
+  "t2": "Abu al-Hasan as-Sindi",
+  "tag": "Muhaddith Madinah",
+  "years": "wafat 1138 H",
+  "doa": "rahimahullah",
+  "cam": [
+   53.77,
+   24.31,
+   826
+  ],
+  "hl": [
+   "586",
+   "682"
+  ],
+  "pts": {
+   "Thatta": [
+    67.92,
+    24.75
+   ],
+   "Sind": [
+    67.92,
+    24.75
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Thatta",
+   "Sind",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Thatta": [
+    16,
+    8,
+    "left"
+   ],
+   "Sind": [
+    16,
+    8,
+    "left"
+   ],
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
