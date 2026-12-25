@@ -1,0 +1,585 @@
+{
+ "n": 168,
+ "slug": "ep168-abu-bakr-ibnu-al-arabi",
+ "epLabel": "MUSIM 17 · EPISOD 168",
+ "epTitle": "Episod 168",
+ "seriesSub": "Musim ketujuh belas · bintang Andalus dan Maghrib",
+ "name": {
+  "t1": "Qadhi ",
+  "t2": "Abu Bakr Ibnu al-'Arabi",
+  "sub": "rahimahullah · Pengarang Ahkam al-Qur'an",
+  "medal": "ابن العربي",
+  "bioAr": "أبو بكر محمد بن عبد الله ابن العربي"
+ },
+ "fullname": "Al-Qadhi Abu Bakr Muhammad bin 'Abdullah bin Muhammad Ibnu al-'Arabi al-Ma'afiri al-Isybili",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin 'Abdullah"
+  ],
+  [
+   "Lahir",
+   "468 H · Seville"
+  ],
+  [
+   "Wafat",
+   "543 H · dekat Fes"
+  ],
+  [
+   "Mazhab",
+   "Maliki"
+  ],
+  [
+   "Guru",
+   "Imam al-Ghazali"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Berguru dengan al-Ghazali di Baghdad,",
+   "pulang menjadi qadhi Seville,",
+   "pengarang Ahkam al-Qur'an."
+  ],
+  "globe": [
+   4.0,
+   32.4
+  ],
+  "points": [
+   [
+    -5.99,
+    37.39
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -5.99,
+    37.39
+   ],
+   "label": "Seville · tempat lahir",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · berguru",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    -5.99,
+    37.39
+   ],
+   "label": "Seville · qadhi",
+   "hl": "724"
+  },
+  "d": {
+   "ll": [
+    -5.0,
+    34.03
+   ],
+   "label": "Fes · 543 H",
+   "hl": "504"
+  }
+ },
+ "cams": [
+  [
+   0,
+   4.0,
+   32.4,
+   330
+  ],
+  [
+   12.2,
+   -1.0,
+   34.89,
+   330
+  ],
+  [
+   13.6,
+   -5.99,
+   37.84,
+   330
+  ],
+  [
+   14.8,
+   -5.99,
+   37.84,
+   5600
+  ],
+  [
+   41.4,
+   -5.99,
+   37.84,
+   5700
+  ],
+  [
+   42.4,
+   19.18,
+   35.35,
+   380
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   60.2,
+   19.18,
+   35.35,
+   380
+  ],
+  [
+   61.8,
+   -5.99,
+   37.84,
+   5600
+  ],
+  [
+   94,
+   -5.99,
+   37.84,
+   6000
+  ],
+  [
+   94.8,
+   -5.5,
+   35.71,
+   2725
+  ],
+  [
+   95.6,
+   -5.0,
+   34.48,
+   5400
+  ],
+  [
+   120,
+   -5.0,
+   34.48,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SEVILLE",
+   "items": [
+    [
+     21.5,
+     "Lahir di Seville, 468 H"
+    ],
+    [
+     25.5,
+     "Anak seorang pembesar yang alim"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an dan belajar sejak kecil"
+    ],
+    [
+     34,
+     "Berangkat ke timur bersama ayahnya, 485 H"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "PERJALANAN KE TIMUR",
+   "items": [
+    [
+     43.6,
+     "Singgah di Mesir dan Baitulmaqdis"
+    ],
+    [
+     46.5,
+     "Berguru dengan Imam al-Ghazali di Baghdad"
+    ],
+    [
+     51,
+     "Menunaikan haji dan belajar di Makkah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI SEVILLE",
+   "items": [
+    [
+     61.8,
+     "Pulang ke Andalus dengan ilmu yang luas"
+    ],
+    [
+     64.8,
+     "Dilantik Qadhi Seville, tegas menegakkan hukum"
+    ],
+    [
+     70,
+     "★ Ahkam al-Qur'an: tafsir ayat-ayat hukum"
+    ],
+    [
+     76,
+     "Membina tembok kota Seville dengan hartanya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA BESAR",
+   "items": [
+    [
+     80.5,
+     "'Aridhat al-Ahwadzi, syarah Sunan at-Tirmidzi"
+    ],
+    [
+     84.2,
+     "Al-'Awashim min al-Qawashim"
+    ],
+    [
+     89.5,
+     "Al-Qabas, syarah al-Muwaththa'"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat dalam perjalanan berhampiran Fes, 543 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di Fes"
+    ],
+    [
+     102.5,
+     "★ Ahkam al-Qur'an dirujuk ahli tafsir hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AHKAM AL-QUR'AN",
+   "ar": "أَحْكَامُ الْقُرْآنِ",
+   "tr": "\"Tafsir ayat-ayat hukum yang menghimpunkan bahasa, hadith dan fiqh, rujukan mufassir sesudahnya.\"",
+   "src": "Kitab Ahkam al-Qur'an"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أحكام|القرآن",
+     "Ahkam al-Qur'an",
+     "Tafsir ayat hukum",
+     0
+    ],
+    [
+     "عارضة|الأحوذي",
+     "'Aridhat al-Ahwadzi",
+     "Syarah at-Tirmidzi",
+     1
+    ],
+    [
+     "العواصم|من القواصم",
+     "Al-'Awashim",
+     "Membela para sahabat",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 75,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "468 – 543 H"
+  }
+ ],
+ "timeline": {
+  "start": 468,
+  "end": 543,
+  "unit": "H",
+  "markers": [
+   [
+    468,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    543,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   468,
+   485,
+   543
+  ],
+  "keys": [
+   [
+    0,
+    468
+   ],
+   [
+    21,
+    468
+   ],
+   [
+    34,
+    485
+   ],
+   [
+    43.6,
+    490
+   ],
+   [
+    61.8,
+    500
+   ],
+   [
+    80.5,
+    528
+   ],
+   [
+    94.5,
+    543
+   ],
+   [
+    120,
+    543
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu tafsir"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ"
+  ],
+  "tr": [
+   "\"Bacalah",
+   "dengan nama Tuhanmu",
+   "yang menciptakan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-'Alaq, ayat 1",
+  "next": {
+   "label": "EPISOD 169",
+   "lines": [
+    "Khatib Granada,",
+    "pengarang at-Tashil,",
+    "syahid di Tarifa"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nBerguru dengan al-Ghazali di Baghdad, pulang menjadi qadhi Seville, pengarang Ahkam al-Qur'an."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketujuh belas, episod seratus enam puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Qadhi Abu Bakr Ibnu al-'Arabi**, rahimahullah — pengarang Ahkam al-Qur'an."
+  ],
+  [
+   "Anak seville",
+   "0:21–0:42",
+   "Beliau lahir di Seville pada tahun empat ratus enam puluh lapan Hijrah, anak seorang pembesar yang alim. Beliau menghafal al-Qur'an sejak kecil, lalu pada tahun empat ratus lapan puluh lima Hijrah berangkat ke timur bersama ayahnya."
+  ],
+  [
+   "Perjalanan ke timur",
+   "0:42–0:56",
+   "Mereka singgah di Mesir dan Baitulmaqdis. Di Baghdad beliau berguru dengan Imam al-Ghazali, lalu menunaikan haji dan belajar di Makkah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu tafsir."
+  ],
+  [
+   "Qadhi seville",
+   "1:00–1:20",
+   "Beliau pulang ke Andalus dengan ilmu yang luas dan dilantik Qadhi Seville, tegas menegakkan hukum, malah membina tembok kota dengan hartanya. Karya agungnya, Ahkam al-Qur'an, mentafsirkan ayat-ayat hukum."
+  ],
+  [
+   "Karya-karya besar",
+   "1:20–1:34",
+   "Beliau juga mengarang 'Aridhat al-Ahwadzi, syarah Sunan at-Tirmidzi, al-'Awashim min al-Qawashim yang membela para sahabat, dan al-Qabas, syarah al-Muwaththa'."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat dalam perjalanan berhampiran Fes pada tahun lima ratus empat puluh tiga Hijrah dan dikebumikan di Fes. Ahkam al-Qur'an dirujuk ahli tafsir hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Bacalah dengan nama Tuhanmu yang menciptakan.\"* / /\nEpisod seterusnya: khatib Granada, pengarang at-Tashil, syahid di Tarifa."
+  ]
+ ],
+ "pron": "**Ibnu al-'Arabi** (Ib-nul-'A-ra-bi), **al-Ahwadzi** (al-Ah-wa-dzi), **al-'Awashim** (al-'A-wa-shim).",
+ "notes": [
+  "Al-Qadhi Abu Bakr Muhammad bin 'Abdullah Ibnu al-'Arabi al-Ma'afiri; lahir 468 H di Seville; wafat 543 H berhampiran Fes dan dikebumikan di Fes — adz-Dzahabi, *Siyar*; Ibnu Khallikan, *Wafayat*.",
+  "Bukan Muhyiddin Ibnu 'Arabi ahli tasawuf (wafat 638 H).",
+  "Berangkat ke timur bersama ayahnya pada 485 H; berguru dengan Imam al-Ghazali (Episod 8) di Baghdad.",
+  "Qadhi Seville; membina sebahagian tembok kota dengan hartanya.",
+  "Ayat al-'Alaq 1."
+ ],
+ "refs": "Adz-Dzahabi, *Siyar A'lam an-Nubala'*; Ibnu Khallikan, *Wafayat al-A'yan*; al-Maqqari, *Nafh ath-Thib*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nQadhi Seville yang berguru dengan Imam al-Ghazali di Baghdad. Beliau mengarang Ahkam al-Qur'an, 'Aridhat al-Ahwadzi dan al-'Awashim min al-Qawashim. (Bukan Ibnu 'Arabi ahli tasawuf.)\n\nInilah Qadhi Abu Bakr Ibnu al-'Arabi rahimahullah.\n\n\"Bacalah dengan nama Tuhanmu yang menciptakan.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 168\nIkuti untuk episod seterusnya.\n\n#ibnualarabi #ahkamalquran #seville #andalus #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Qadhi Seville Murid Imam al-Ghazali: Abu Bakr Ibnu al-'Arabi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Seville lahirlah Abu Bakr Muhammad, anak seorang pembesar yang alim.\n\nSyahdan berangkatlah ia bersama ayahandanya ke negeri timur, lalu berguru kepada Imam al-Ghazali di Baghdad.\n\nHatta kembalilah ia menjadi qadhi negerinya, dan dikarangnya Ahkam al-Qur'an yang dirujuk sekalian ahli tafsir.\n\n\"Bacalah dengan nama Tuhanmu yang menciptakan.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 168\n#ibnualarabi #hikayatulama #mengenalulama #andalus #tafsir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 168",
+  "ar": "أبو بكر محمد بن عبد الله ابن العربي",
+  "t1": "Qadhi ",
+  "t2": "Abu Bakr Ibnu al-'Arabi",
+  "tag": "Pengarang Ahkam al-Qur'an",
+  "years": "468 – 543 H",
+  "doa": "rahimahullah",
+  "cam": [
+   19.18,
+   35.05,
+   514
+  ],
+  "hl": [
+   "724",
+   "368",
+   "504"
+  ],
+  "pts": {
+   "Seville": [
+    -5.99,
+    37.39
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Fes": [
+    -5.0,
+    34.03
+   ]
+  },
+  "route": [
+   "Seville",
+   "Baghdad",
+   "Fes"
+  ],
+  "star": "Fes",
+  "off": {
+   "Seville": [
+    -14,
+    8,
+    "right"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Fes": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
