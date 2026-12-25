@@ -1,0 +1,546 @@
+{
+ "n": 200,
+ "slug": "ep200-sayyid-ahmad-zaini-dahlan",
+ "epLabel": "MUSIM 20 · EPISOD 200",
+ "epTitle": "Episod 200",
+ "seriesSub": "Musim kedua puluh · guru-guru Haramain",
+ "name": {
+  "t1": "Sayyid ",
+  "t2": "Ahmad Zaini Dahlan",
+  "sub": "rahimahullah · Mufti Syafi'i Makkah",
+  "medal": "زيني دحلان",
+  "bioAr": "أحمد بن زيني دحلان"
+ },
+ "fullname": "As-Sayyid Ahmad bin Zaini Dahlan al-Hasani al-Makki asy-Syafi'i",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Zaini Dahlan"
+  ],
+  [
+   "Lahir",
+   "1232 H · Makkah"
+  ],
+  [
+   "Wafat",
+   "1304 H · Madinah"
+  ],
+  [
+   "Jawatan",
+   "Mufti Syafi'i"
+  ],
+  [
+   "Gelaran",
+   "Syaikh al-'Ulama'"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Halaqahnya di Masjidil Haram",
+   "melahirkan ulama",
+   "Nusantara."
+  ],
+  "globe": [
+   49.8,
+   16.4
+  ],
+  "points": [
+   [
+    39.83,
+    21.42
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Masjidil Haram · belajar",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · mufti",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 1304 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.8,
+   16.4,
+   330
+  ],
+  [
+   12.2,
+   44.81,
+   18.91,
+   330
+  ],
+  [
+   13.6,
+   39.83,
+   21.87,
+   330
+  ],
+  [
+   14.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   41.4,
+   39.83,
+   21.87,
+   5700
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   95.6,
+   39.61,
+   24.92,
+   5400
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MAKKAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Makkah, 1232 H"
+    ],
+    [
+     25.5,
+     "Daripada keturunan Hasani"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an dan matan ilmu"
+    ],
+    [
+     34,
+     "Belajar di Masjidil Haram"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Berguru dengan Syeikh 'Utsman ad-Dimyathi"
+    ],
+    [
+     46.5,
+     "Mendalami fiqh, hadith dan sejarah"
+    ],
+    [
+     51,
+     "Diberi izin mengajar di Masjidil Haram"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUFTI MAKKAH",
+   "items": [
+    [
+     61.8,
+     "Dilantik mufti Syafi'i Makkah"
+    ],
+    [
+     64.8,
+     "Digelar Syaikh al-'Ulama' di Tanah Haram"
+    ],
+    [
+     70,
+     "★ Guru Syeikh Nawawi al-Bantani"
+    ],
+    [
+     76,
+     "Juga guru Syeikh Ahmad al-Fathani"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "Al-Futuhat al-Islamiyyah, sejarah"
+    ],
+    [
+     84.2,
+     "Tarikh ad-Duwal al-Islamiyyah"
+    ],
+    [
+     89.5,
+     "Syarah ringkas al-Ajurrumiyyah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Berpindah ke Madinah"
+    ],
+    [
+     98.5,
+     "Wafat di Madinah, 1304 H"
+    ],
+    [
+     102.5,
+     "★ Murid-muridnya menyebarkan ilmu ke Nusantara"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SYAIKH AL-'ULAMA'",
+   "ar": "شَيْخُ الْعُلَمَاءِ بِالْبَلَدِ الْحَرَامِ",
+   "tr": "\"Gelaran bagi ketua ulama di Makkah, yang mengatur halaqah pengajian di Masjidil Haram.\"",
+   "src": "Sejarah ulama Makkah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الفتوحات|الإسلامية",
+     "Al-Futuhat al-Islamiyyah",
+     "Sejarah",
+     0
+    ],
+    [
+     "تاريخ|الدول الإسلامية",
+     "Tarikh ad-Duwal",
+     "Sejarah",
+     1
+    ],
+    [
+     "شرح|الآجرومية",
+     "Syarah al-Ajurrumiyyah",
+     "Nahu",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 72,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1232 – 1304 H"
+  }
+ ],
+ "timeline": {
+  "start": 1232,
+  "end": 1304,
+  "unit": "H",
+  "markers": [
+   [
+    1232,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1304,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1232,
+   1304
+  ],
+  "keys": [
+   [
+    0,
+    1232
+   ],
+   [
+    21,
+    1232
+   ],
+   [
+    34,
+    1245
+   ],
+   [
+    43.6,
+    1260
+   ],
+   [
+    61.8,
+    1280
+   ],
+   [
+    80.5,
+    1300
+   ],
+   [
+    94.5,
+    1304
+   ],
+   [
+    120,
+    1304
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Haramain"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ"
+  ],
+  "tr": [
+   "\"Hendaklah ada di antara kamu",
+   "segolongan yang menyeru",
+   "kepada kebaikan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Ali 'Imran, ayat 104",
+  "next": {
+   "label": "EPISOD 201",
+   "lines": [
+    "Pengarang",
+    "I'anat ath-Thalibin,",
+    "kitab pondok"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nHalaqahnya di Masjidil Haram melahirkan ulama Nusantara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh, episod dua ratus. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Sayyid Ahmad Zaini Dahlan**, rahimahullah — mufti Syafi'i Makkah."
+  ],
+  [
+   "Anak makkah",
+   "0:21–0:42",
+   "Beliau lahir di Makkah pada tahun seribu dua ratus tiga puluh dua Hijrah, daripada keturunan Hasani. Beliau menghafal al-Qur'an dan matan-matan ilmu, dan belajar di Masjidil Haram."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau berguru dengan Syeikh 'Utsman ad-Dimyathi, mendalami fiqh, hadith dan sejarah, lalu diberi izin mengajar di Masjidil Haram."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Haramain."
+  ],
+  [
+   "Mufti makkah",
+   "1:00–1:20",
+   "Beliau dilantik mufti Syafi'i Makkah dan digelar Syaikh al-'Ulama' di Tanah Haram. Antara muridnya ialah Syeikh Nawawi al-Bantani dan Syeikh Ahmad al-Fathani."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Beliau mengarang al-Futuhat al-Islamiyyah dan Tarikh ad-Duwal al-Islamiyyah dalam sejarah, serta syarah ringkas al-Ajurrumiyyah yang dibaca pelajar pondok."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau berpindah ke Madinah dan wafat di sana pada tahun seribu tiga ratus empat Hijrah. Murid-muridnya menyebarkan ilmu ke seluruh Nusantara."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"* / /\nEpisod seterusnya: pengarang I'anat ath-Thalibin, kitab pondok."
+  ]
+ ],
+ "pron": "**Zaini Dahlan** (Zai-ni Dah-lan), **al-Ajurrumiyyah** (al-A-jur-ru-miy-yah), **ad-Dimyathi** (ad-Dim-ya-thi).",
+ "notes": [
+  "As-Sayyid Ahmad bin Zaini Dahlan; lahir 1232 H di Makkah; wafat Muharam 1304 H di Madinah — 'Abdullah Mirdad Abu al-Khair, *al-Mukhtashar min Kitab Nasyr an-Naur wa az-Zahr*.",
+  "Murid Syeikh 'Utsman ad-Dimyathi; guru Syeikh Nawawi al-Bantani (Episod 12) dan Syeikh Ahmad al-Fathani (Episod 53).",
+  "Ayat Ali 'Imran 104."
+ ],
+ "refs": "'Abdullah Mirdad Abu al-Khair, *Nasyr an-Naur wa az-Zahr*; az-Zirikli, *al-A'lam*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nMufti Syafi'i Makkah dan Syaikh al-'Ulama' di Tanah Haram. Halaqahnya di Masjidil Haram melahirkan ulama Nusantara seperti Syeikh Nawawi al-Bantani dan Syeikh Ahmad al-Fathani.\n\nInilah Sayyid Ahmad Zaini Dahlan rahimahullah.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 200\nIkuti untuk episod seterusnya.\n\n#zainidahlan #muftimakkah #nawawialbantani #ulamaharamain #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Mufti Makkah Guru Ulama Nusantara: Sayyid Ahmad Zaini Dahlan rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di Kota Makkah lahirlah Ahmad bin Zaini Dahlan, daripada zuriat Hasani.\n\nSyahdan dilantiklah ia mufti mazhab Syafi'i dan ketua sekalian ulama di Tanah Haram.\n\nHatta berguru kepadanya Syeikh Nawawi dari Banten dan Syeikh Ahmad dari Patani, lalu tersebarlah ilmunya ke negeri-negeri Melayu.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 200\n#zainidahlan #hikayatulama #mengenalulama #makkah #nusantara"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 200",
+  "ar": "أحمد بن زيني دحلان",
+  "t1": "Sayyid ",
+  "t2": "Ahmad Zaini Dahlan",
+  "tag": "Mufti Syafi'i Makkah",
+  "years": "1232 – 1304 H",
+  "doa": "rahimahullah",
+  "cam": [
+   39.72,
+   22.64,
+   6969
+  ],
+  "hl": [
+   "682"
+  ],
+  "pts": {
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Makkah",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
