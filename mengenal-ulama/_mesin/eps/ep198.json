@@ -1,0 +1,536 @@
+{
+ "n": 198,
+ "slug": "ep198-muhammad-bin-sulaiman-al-kurdi",
+ "epLabel": "MUSIM 20 · EPISOD 198",
+ "epTitle": "Episod 198",
+ "seriesSub": "Musim kedua puluh · guru-guru Haramain",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Muhammad Sulaiman al-Kurdi",
+  "sub": "rahimahullah · Mufti Syafi'i Madinah",
+  "medal": "الكردي",
+  "bioAr": "محمد بن سليمان الكردي",
+  "hsize": 40
+ },
+ "fullname": "Muhammad bin Sulaiman al-Kurdi ad-Dimasyqi al-Madani asy-Syafi'i",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Sulaiman"
+  ],
+  [
+   "Lahir",
+   "1127 H · Damsyik"
+  ],
+  [
+   "Wafat",
+   "1194 H · Madinah"
+  ],
+  [
+   "Jawatan",
+   "Mufti Syafi'i"
+  ],
+  [
+   "Murid",
+   "Arsyad al-Banjari"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Mufti Madinah,",
+   "guru Syeikh Arsyad",
+   "al-Banjari."
+  ],
+  "globe": [
+   46.3,
+   28.5
+  ],
+  "points": [
+   [
+    36.29,
+    33.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · dibesarkan",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · mufti",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 1194 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.3,
+   28.5,
+   330
+  ],
+  [
+   12.2,
+   41.3,
+   31.0,
+   330
+  ],
+  [
+   13.6,
+   36.29,
+   33.96,
+   330
+  ],
+  [
+   14.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   41.4,
+   36.29,
+   33.96,
+   5700
+  ],
+  [
+   42.4,
+   37.95,
+   28.99,
+   1289
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DAMSYIK",
+   "items": [
+    [
+     21.5,
+     "Lahir di Damsyik, 1127 H"
+    ],
+    [
+     25.5,
+     "Keluarganya berasal dari Kurdistan"
+    ],
+    [
+     29.5,
+     "Dibawa ke Madinah ketika kecil"
+    ],
+    [
+     34,
+     "Membesar di Kota Nabi ﷺ"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT DI MADINAH",
+   "items": [
+    [
+     43.6,
+     "Belajar dengan ulama Madinah"
+    ],
+    [
+     46.5,
+     "Mendalami fiqh mazhab Syafi'i"
+    ],
+    [
+     51,
+     "Menjadi rujukan pada usia muda"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUFTI MADINAH",
+   "items": [
+    [
+     61.8,
+     "Dilantik mufti Syafi'i Madinah"
+    ],
+    [
+     64.8,
+     "Mengajar di Masjid Nabawi"
+    ],
+    [
+     70,
+     "★ Guru Syeikh Arsyad al-Banjari"
+    ],
+    [
+     76,
+     "Juga guru Syeikh 'Abdul Samad al-Palimbani"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-HAWASYI AL-MADANIYYAH",
+   "items": [
+    [
+     80.5,
+     "Hasyiah atas Syarah Bafadhl"
+    ],
+    [
+     84.2,
+     "Al-Hawasyi al-Madaniyyah"
+    ],
+    [
+     89.5,
+     "Fatwa dan risalah fiqh"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Madinah, 1194 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di al-Baqi'"
+    ],
+    [
+     102.5,
+     "★ Fiqhnya diajar di Tanah Banjar"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-HAWASYI AL-MADANIYYAH",
+   "ar": "الْحَوَاشِي الْمَدَنِيَّةُ",
+   "tr": "\"Hasyiah atas syarah Ibnu Hajar terhadap Muqaddimah Bafadhl, dirujuk dalam fiqh Syafi'i.\"",
+   "src": "Kitab al-Hawasyi al-Madaniyyah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الحواشي|المدنية",
+     "Al-Hawasyi al-Madaniyyah",
+     "Fiqh Syafi'i",
+     0
+    ],
+    [
+     "فتاوى|الكردي",
+     "Fatawa al-Kurdi",
+     "Fatwa",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 67,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1127 – 1194 H"
+  }
+ ],
+ "timeline": {
+  "start": 1127,
+  "end": 1194,
+  "unit": "H",
+  "markers": [
+   [
+    1127,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1194,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1127,
+   1194
+  ],
+  "keys": [
+   [
+    0,
+    1127
+   ],
+   [
+    21,
+    1127
+   ],
+   [
+    34,
+    1140
+   ],
+   [
+    43.6,
+    1155
+   ],
+   [
+    61.8,
+    1170
+   ],
+   [
+    80.5,
+    1185
+   ],
+   [
+    94.5,
+    1194
+   ],
+   [
+    120,
+    1194
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ"
+  ],
+  "tr": [
+   "\"Mengapa tidak pergi",
+   "dari setiap golongan beberapa orang",
+   "untuk mendalami ilmu agama?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah at-Taubah, ayat 122",
+  "next": {
+   "label": "EPISOD 199",
+   "lines": [
+    "Ratibnya dibaca",
+    "di surau",
+    "Nusantara"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nMufti Madinah, guru Syeikh Arsyad al-Banjari."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh, episod seratus sembilan puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Muhammad Sulaiman al-Kurdi**, rahimahullah — mufti Syafi'i Madinah."
+  ],
+  [
+   "Anak damsyik",
+   "0:21–0:42",
+   "Beliau lahir di Damsyik pada tahun seribu seratus dua puluh tujuh Hijrah, daripada keluarga yang berasal dari Kurdistan. Ketika kecil beliau dibawa ke Madinah dan membesar di Kota Nabi ﷺ."
+  ],
+  [
+   "Menuntut di madinah",
+   "0:42–0:56",
+   "Beliau belajar dengan ulama Madinah, mendalami fiqh mazhab Syafi'i, dan menjadi rujukan pada usia muda."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Mufti madinah",
+   "1:00–1:20",
+   "Beliau dilantik mufti Syafi'i Madinah dan mengajar di Masjid Nabawi. Antara muridnya ialah Syeikh Arsyad al-Banjari dan Syeikh 'Abdul Samad al-Palimbani."
+  ],
+  [
+   "Al-hawasyi al-madaniyyah",
+   "1:20–1:34",
+   "Beliau mengarang al-Hawasyi al-Madaniyyah, hasyiah atas syarah Muqaddimah Bafadhl, serta fatwa dan risalah fiqh."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Madinah pada tahun seribu seratus sembilan puluh empat Hijrah dan dikebumikan di al-Baqi'. Melalui murid-muridnya, fiqhnya diajar hingga ke Tanah Banjar."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"* / /\nEpisod seterusnya: ratibnya dibaca di surau Nusantara."
+  ]
+ ],
+ "pron": "**al-Kurdi** (al-Kur-di), **al-Hawasyi** (al-Ha-wa-syi), **Bafadhl** (Ba-fadhl).",
+ "notes": [
+  "Muhammad bin Sulaiman al-Kurdi; lahir 1127 H di Damsyik; wafat 1194 H di Madinah — al-Muradi, *Silk ad-Durar*.",
+  "Guru Syeikh Arsyad al-Banjari (Episod 13) dan Syeikh 'Abdul Samad al-Palimbani (Episod 55) — Azyumardi Azra.",
+  "Ayat at-Taubah 122."
+ ],
+ "refs": "Al-Muradi, *Silk ad-Durar*; Azyumardi Azra, *Jaringan Ulama Timur Tengah dan Kepulauan Nusantara*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nMufti Syafi'i Madinah yang lahir di Damsyik. Murid-muridnya termasuk Syeikh Arsyad al-Banjari dan Syeikh 'Abdul Samad al-Palimbani, yang membawa fiqhnya ke Nusantara.\n\nInilah Syeikh Muhammad Sulaiman al-Kurdi rahimahullah.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 198\nIkuti untuk episod seterusnya.\n\n#muhammadsulaimanalkurdi #madinah #arsyadalbanjari #syafii #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Mufti Madinah Guru Syeikh Arsyad al-Banjari: Syeikh Muhammad bin Sulaiman al-Kurdi",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di kota Damsyik lahirlah Muhammad bin Sulaiman, lalu dibawa ke Madinah semenjak kecil.\n\nSyahdan dilantiklah ia mufti mazhab Syafi'i di Kota Nabi ﷺ.\n\nHatta berguru kepadanya Syeikh Arsyad dari Banjar, dan sampailah ilmunya ke Tanah Banjar.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 198\n#alkurdi #hikayatulama #mengenalulama #madinah #banjar"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 198",
+  "ar": "محمد بن سليمان الكردي",
+  "t1": "Syeikh ",
+  "t2": "Muhammad Sulaiman al-Kurdi",
+  "tag": "Mufti Syafi'i Madinah",
+  "years": "1127 – 1194 H",
+  "doa": "rahimahullah",
+  "cam": [
+   37.95,
+   28.69,
+   1518
+  ],
+  "hl": [
+   "760",
+   "682"
+  ],
+  "pts": {
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Damsyik",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Damsyik": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
