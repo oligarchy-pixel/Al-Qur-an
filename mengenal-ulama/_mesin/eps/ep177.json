@@ -1,0 +1,597 @@
+{
+ "n": 177,
+ "slug": "ep177-saduddin-at-taftazani",
+ "epLabel": "MUSIM 18 · EPISOD 177",
+ "epTitle": "Episod 177",
+ "seriesSub": "Musim kelapan belas · cahaya dari Timur",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Sa'duddin at-Taftazani",
+  "sub": "rahimahullah · Imam ilmu kalam dan balaghah",
+  "medal": "التفتازاني",
+  "bioAr": "مسعود بن عمر التفتازاني",
+  "hsize": 40
+ },
+ "fullname": "Sa'd ad-Din Mas'ud bin 'Umar bin 'Abdullah at-Taftazani",
+ "bio": [
+  [
+   "Nama",
+   "Mas'ud bin 'Umar"
+  ],
+  [
+   "Lahir",
+   "722 H · Taftazan"
+  ],
+  [
+   "Wafat",
+   "792 H · Samarkand"
+  ],
+  [
+   "Bidang",
+   "Kalam, balaghah, usul"
+  ],
+  [
+   "Guru",
+   "'Adhud ad-Din al-Iji"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Karyanya diajar",
+   "di madrasah Turki dan Parsi",
+   "hingga Tanah Melayu."
+  ],
+  "globe": [
+   68.1,
+   32.9
+  ],
+  "points": [
+   [
+    58.1,
+    37.9
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    58.1,
+    37.9
+   ],
+   "label": "Taftazan, Khurasan · tempat lahir",
+   "hl": "795"
+  },
+  "b": {
+   "ll": [
+    62.2,
+    34.35
+   ],
+   "label": "Herat · mengajar",
+   "hl": "004"
+  },
+  "c": {
+   "ll": [
+    66.96,
+    39.65
+   ],
+   "label": "Samarkand · majlis Timur",
+   "hl": "860"
+  },
+  "d": {
+   "ll": [
+    61.16,
+    36.53
+   ],
+   "label": "Sarakhs · dimakamkan",
+   "hl": "364"
+  }
+ },
+ "cams": [
+  [
+   0,
+   68.1,
+   32.9,
+   330
+  ],
+  [
+   12.2,
+   63.1,
+   35.4,
+   330
+  ],
+  [
+   13.6,
+   58.1,
+   38.35,
+   330
+  ],
+  [
+   14.8,
+   58.1,
+   38.35,
+   5600
+  ],
+  [
+   41.4,
+   58.1,
+   38.35,
+   5700
+  ],
+  [
+   42.4,
+   60.15,
+   36.12,
+   2020
+  ],
+  [
+   43.6,
+   62.2,
+   34.8,
+   5500
+  ],
+  [
+   59.4,
+   62.2,
+   34.8,
+   5600
+  ],
+  [
+   60.2,
+   64.58,
+   37.0,
+   1644
+  ],
+  [
+   61.8,
+   66.96,
+   40.1,
+   5600
+  ],
+  [
+   94,
+   66.96,
+   40.1,
+   6000
+  ],
+  [
+   94.8,
+   64.06,
+   38.09,
+   1747
+  ],
+  [
+   95.6,
+   61.16,
+   36.98,
+   5400
+  ],
+  [
+   120,
+   61.16,
+   36.98,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KHURASAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Taftazan, Khurasan, 722 H"
+    ],
+    [
+     25.5,
+     "Belajar dengan tekun sejak muda"
+    ],
+    [
+     29.5,
+     "Berguru dengan 'Adhud ad-Din al-Iji"
+    ],
+    [
+     34,
+     "Mengarang syarah at-Tashrif pada usia enam belas"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "PENGARANG MUDA",
+   "items": [
+    [
+     43.6,
+     "Mengajar di Herat dan kota-kota Khurasan"
+    ],
+    [
+     46.5,
+     "Menyiapkan al-Muthawwal dalam ilmu balaghah"
+    ],
+    [
+     51,
+     "Karyanya tersebar ke seluruh negeri"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DI MAJLIS TIMUR",
+   "items": [
+    [
+     61.8,
+     "Dijemput Timur Lenk ke Samarkand"
+    ],
+    [
+     64.8,
+     "Mengajar dan berfatwa di Samarkand"
+    ],
+    [
+     70,
+     "★ Syarh al-'Aqa'id an-Nasafiyyah"
+    ],
+    [
+     76,
+     "Berdebat dengan as-Sayyid asy-Syarif al-Jurjani"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA BESAR",
+   "items": [
+    [
+     80.5,
+     "At-Talwih dalam usul fiqh"
+    ],
+    [
+     84.2,
+     "Syarh al-Maqashid dalam ilmu kalam"
+    ],
+    [
+     89.5,
+     "Mukhtashar al-Ma'ani dalam balaghah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Samarkand, 792 H"
+    ],
+    [
+     98.5,
+     "Jenazahnya dimakamkan di Sarakhs"
+    ],
+    [
+     102.5,
+     "★ Karyanya diajar di madrasah hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SYARH AL-'AQA'ID",
+   "ar": "شَرْحُ الْعَقَائِدِ النَّسَفِيَّةِ",
+   "tr": "\"Syarah atas matan akidah Najmuddin an-Nasafi — kitab kalam yang diajar di madrasah dari Turki hingga Nusantara.\"",
+   "src": "Kitab Syarh al-'Aqa'id"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "المطول",
+     "Al-Muthawwal",
+     "Balaghah",
+     0
+    ],
+    [
+     "التلويح",
+     "At-Talwih",
+     "Usul fiqh",
+     1
+    ],
+    [
+     "شرح|المقاصد",
+     "Syarh al-Maqashid",
+     "Ilmu kalam",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 70,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "722 – 792 H"
+  }
+ ],
+ "timeline": {
+  "start": 722,
+  "end": 792,
+  "unit": "H",
+  "markers": [
+   [
+    722,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    792,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   722,
+   738,
+   792
+  ],
+  "keys": [
+   [
+    0,
+    722
+   ],
+   [
+    21,
+    722
+   ],
+   [
+    34,
+    738
+   ],
+   [
+    43.6,
+    748
+   ],
+   [
+    61.8,
+    768
+   ],
+   [
+    80.5,
+    780
+   ],
+   [
+    94.5,
+    792
+   ],
+   [
+    120,
+    792
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu yang mendalam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ"
+  ],
+  "tr": [
+   "\"Allah meninggikan",
+   "orang beriman dan orang berilmu",
+   "beberapa darjat.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Mujadilah, ayat 11",
+  "next": {
+   "label": "EPISOD 178",
+   "lines": [
+    "Pengarang at-Ta'rifat,",
+    "lawan debat",
+    "at-Taftazani"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nKaryanya diajar di madrasah Turki dan Parsi hingga Tanah Melayu."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kelapan belas, episod seratus tujuh puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Sa'duddin at-Taftazani**, rahimahullah — imam ilmu kalam dan balaghah."
+  ],
+  [
+   "Anak khurasan",
+   "0:21–0:42",
+   "Beliau lahir di Taftazan, Khurasan, pada tahun tujuh ratus dua puluh dua Hijrah. Beliau belajar dengan tekun, berguru dengan 'Adhud ad-Din al-Iji, dan pada usia enam belas tahun telah mengarang syarah kitab at-Tashrif."
+  ],
+  [
+   "Pengarang muda",
+   "0:42–0:56",
+   "Beliau mengajar di Herat dan kota-kota Khurasan, menyiapkan al-Muthawwal dalam ilmu balaghah, dan karyanya tersebar ke seluruh negeri."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu yang mendalam."
+  ],
+  [
+   "Di majlis timur",
+   "1:00–1:20",
+   "Timur Lenk menjemputnya ke Samarkand, dan di sana beliau mengajar serta berfatwa. Beliau mengarang Syarh al-'Aqa'id an-Nasafiyyah, dan berdebat dengan as-Sayyid asy-Syarif al-Jurjani."
+  ],
+  [
+   "Karya-karya besar",
+   "1:20–1:34",
+   "Beliau juga mengarang at-Talwih dalam usul fiqh, Syarh al-Maqashid dalam ilmu kalam, dan Mukhtashar al-Ma'ani dalam balaghah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Samarkand pada tahun tujuh ratus sembilan puluh dua Hijrah, dan jenazahnya dibawa ke Sarakhs untuk dimakamkan. Karyanya diajar di madrasah hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"* / /\nEpisod seterusnya: pengarang at-Ta'rifat, lawan debat at-Taftazani."
+  ]
+ ],
+ "pron": "**at-Taftazani** (at-Taf-ta-za-ni), **al-Muthawwal** (al-Mu-thaw-wal), **Sarakhs** (Sa-rakhs).",
+ "notes": [
+  "Sa'd ad-Din Mas'ud bin 'Umar at-Taftazani; lahir Safar 722 H di Taftazan, Khurasan; wafat 792 H di Samarkand, dimakamkan di Sarakhs — Ibnu Hajar, *ad-Durar al-Kaminah*; as-Suyuti, *Bughyat al-Wu'ah*.",
+  "Syarah at-Tashrif al-'Izzi dikarang pada 738 H, ketika berusia enam belas tahun.",
+  "Munazarah dengan as-Sayyid asy-Syarif al-Jurjani di majlis Timur di Samarkand.",
+  "Karya: al-Muthawwal, Mukhtashar al-Ma'ani, at-Talwih, Syarh al-Maqashid, Syarh al-'Aqa'id an-Nasafiyyah.",
+  "Ayat al-Mujadilah 11."
+ ],
+ "refs": "Ibnu Hajar al-'Asqalani, *ad-Durar al-Kaminah*; as-Suyuti, *Bughyat al-Wu'ah*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nImam ilmu kalam, balaghah dan usul dari Khurasan. Syarh al-'Aqa'id an-Nasafiyyah dan Mukhtashar al-Ma'ani karyanya masih diajar di madrasah dari Turki hingga Nusantara.\n\nInilah Imam Sa'duddin at-Taftazani rahimahullah.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 18 · Episod 177\nIkuti untuk episod seterusnya.\n\n#attaftazani #syarhalaqaid #balaghah #khurasan #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Kalam dan Balaghah dari Khurasan: Imam Sa'duddin at-Taftazani rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Taftazan lahirlah Mas'ud bin 'Umar, lalu berguru kepada 'Adhud ad-Din al-Iji dengan penuh tekun.\n\nSyahdan dijemput Timur ke Samarkand, mengajar dan berhujah di majlis raja.\n\nHatta dikarangnya Syarh al-'Aqa'id dan al-Muthawwal, diajar di madrasah dari Rum hingga ke Tanah Melayu.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 18 · Episod 177\n#attaftazani #hikayatulama #mengenalulama #kalam #balaghah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 177",
+  "ar": "مسعود بن عمر التفتازاني",
+  "t1": "Imam ",
+  "t2": "Sa'duddin at-Taftazani",
+  "tag": "Imam kalam dan balaghah",
+  "years": "722 – 792 H",
+  "doa": "rahimahullah",
+  "cam": [
+   62.53,
+   36.7,
+   1779
+  ],
+  "hl": [
+   "795",
+   "004",
+   "860",
+   "364"
+  ],
+  "pts": {
+   "Taftazan": [
+    58.1,
+    37.9
+   ],
+   "Herat": [
+    62.2,
+    34.35
+   ],
+   "Samarkand": [
+    66.96,
+    39.65
+   ],
+   "Sarakhs": [
+    61.16,
+    36.53
+   ]
+  },
+  "route": [
+   "Taftazan",
+   "Herat",
+   "Samarkand",
+   "Sarakhs"
+  ],
+  "star": "Sarakhs",
+  "off": {
+   "Taftazan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Herat": [
+    0,
+    30,
+    "center"
+   ],
+   "Samarkand": [
+    0,
+    -24,
+    "center"
+   ],
+   "Sarakhs": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
