@@ -1,0 +1,594 @@
+{
+ "n": 175,
+ "slug": "ep175-az-zamakhsyari",
+ "epLabel": "MUSIM 18 · EPISOD 175",
+ "epTitle": "Episod 175",
+ "seriesSub": "Musim kelapan belas · cahaya dari Timur",
+ "name": {
+  "t1": "Imam ",
+  "t2": "az-Zamakhsyari",
+  "sub": "rahimahullah · Jarullah, pengarang al-Kasysyaf",
+  "medal": "الزمخشري",
+  "bioAr": "محمود بن عمر الزمخشري"
+ },
+ "fullname": "Abu al-Qasim Mahmud bin 'Umar bin Muhammad az-Zamakhsyari al-Khwarizmi",
+ "bio": [
+  [
+   "Nama",
+   "Mahmud bin 'Umar"
+  ],
+  [
+   "Lahir",
+   "467 H · Zamakhsyar"
+  ],
+  [
+   "Wafat",
+   "538 H · Jurjaniyyah"
+  ],
+  [
+   "Gelaran",
+   "Jarullah"
+  ],
+  [
+   "Karya",
+   "Al-Kasysyaf"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Kehilangan sebelah kaki,",
+   "menetap lama di Makkah,",
+   "tokoh besar bahasa Arab."
+  ],
+  "globe": [
+   69.6,
+   37.2
+  ],
+  "points": [
+   [
+    59.6,
+    42.2
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    59.6,
+    42.2
+   ],
+   "label": "Zamakhsyar, Khwarizm · tempat lahir",
+   "hl": "795"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · menuntut ilmu",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · Jarullah",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    59.15,
+    42.33
+   ],
+   "label": "Jurjaniyyah · 538 H",
+   "hl": "795"
+  }
+ },
+ "cams": [
+  [
+   0,
+   69.6,
+   37.2,
+   330
+  ],
+  [
+   12.2,
+   64.6,
+   39.7,
+   330
+  ],
+  [
+   13.6,
+   59.6,
+   42.65,
+   330
+  ],
+  [
+   14.8,
+   59.6,
+   42.65,
+   5600
+  ],
+  [
+   41.4,
+   59.6,
+   42.65,
+   5700
+  ],
+  [
+   42.4,
+   51.98,
+   37.76,
+   763
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   60.2,
+   42.09,
+   27.37,
+   1018
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   49.49,
+   31.88,
+   492
+  ],
+  [
+   95.6,
+   59.15,
+   42.78,
+   5400
+  ],
+  [
+   120,
+   59.15,
+   42.78,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KHWARIZM",
+   "items": [
+    [
+     21.5,
+     "Lahir di Zamakhsyar, Khwarizm, 467 H"
+    ],
+    [
+     25.5,
+     "Kehilangan sebelah kaki kerana salji"
+    ],
+    [
+     29.5,
+     "Belajar bahasa dan sastera Arab"
+    ],
+    [
+     34,
+     "Merantau ke Bukhara dan Khurasan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MERANTAU MENUNTUT",
+   "items": [
+    [
+     43.6,
+     "Belajar di Baghdad dengan ulama bahasa"
+    ],
+    [
+     46.5,
+     "Mahir nahu, balaghah dan syair"
+    ],
+    [
+     51,
+     "Menjadi rujukan bahasa Arab di zamannya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "JARULLAH DI MAKKAH",
+   "items": [
+    [
+     61.8,
+     "Menetap bertahun-tahun di Makkah"
+    ],
+    [
+     64.8,
+     "Digelar Jarullah, jiran Allah"
+    ],
+    [
+     70,
+     "★ Menyiapkan tafsir al-Kasysyaf di Makkah"
+    ],
+    [
+     76,
+     "Tafsir yang menyerlahkan balaghah al-Qur'an"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA BAHASA",
+   "items": [
+    [
+     80.5,
+     "Asas al-Balaghah, kamus bahasa"
+    ],
+    [
+     84.2,
+     "Al-Mufashshal dalam ilmu nahu"
+    ],
+    [
+     89.5,
+     "Ulama mengambil balaghahnya, menolak iktizalnya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Pulang ke Khwarizm"
+    ],
+    [
+     98.5,
+     "Wafat di Jurjaniyyah, malam 'Arafah 538 H"
+    ],
+    [
+     102.5,
+     "★ Al-Kasysyaf rujukan balaghah al-Qur'an"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "JARULLAH",
+   "ar": "جَارُ اللَّهِ",
+   "tr": "\"Digelar Jarullah, jiran Allah, kerana lama menetap di sisi Baitullah di Makkah.\"",
+   "src": "Ibnu Khallikan, Wafayat al-A'yan"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الكشاف",
+     "Al-Kasysyaf",
+     "Tafsir balaghah",
+     0
+    ],
+    [
+     "أساس|البلاغة",
+     "Asas al-Balaghah",
+     "Kamus bahasa",
+     1
+    ],
+    [
+     "المفصل",
+     "Al-Mufashshal",
+     "Ilmu nahu",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 71,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "467 – 538 H"
+  }
+ ],
+ "timeline": {
+  "start": 467,
+  "end": 538,
+  "unit": "H",
+  "markers": [
+   [
+    467,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    538,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   467,
+   526,
+   538
+  ],
+  "keys": [
+   [
+    0,
+    467
+   ],
+   [
+    21,
+    467
+   ],
+   [
+    34,
+    485
+   ],
+   [
+    43.6,
+    500
+   ],
+   [
+    61.8,
+    526
+   ],
+   [
+    80.5,
+    532
+   ],
+   [
+    94.5,
+    538
+   ],
+   [
+    120,
+    538
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "bahasa al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kami menurunkannya",
+   "sebagai al-Qur'an berbahasa Arab",
+   "agar kamu memahaminya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Yusuf, ayat 2",
+  "next": {
+   "label": "EPISOD 176",
+   "lines": [
+    "Pengarang al-Hidayah,",
+    "faqih dari",
+    "Farghanah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nKehilangan sebelah kaki, menetap lama di Makkah, tokoh besar bahasa Arab."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kelapan belas, episod seratus tujuh puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam az-Zamakhsyari**, rahimahullah — jarullah, pengarang al-Kasysyaf."
+  ],
+  [
+   "Anak khwarizm",
+   "0:21–0:42",
+   "Beliau lahir di Zamakhsyar, Khwarizm, pada tahun empat ratus enam puluh tujuh Hijrah. Dalam satu perjalanan beliau kehilangan sebelah kaki kerana salji. Beliau belajar bahasa dan sastera Arab, lalu merantau ke Bukhara dan Khurasan."
+  ],
+  [
+   "Merantau menuntut",
+   "0:42–0:56",
+   "Di Baghdad beliau berguru dengan ulama bahasa, mahir nahu, balaghah dan syair, sehingga menjadi rujukan bahasa Arab di zamannya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta bahasa al-Qur'an."
+  ],
+  [
+   "Jarullah di makkah",
+   "1:00–1:20",
+   "Beliau menetap bertahun-tahun di Makkah sehingga digelar Jarullah, jiran Allah. Di sana beliau menyiapkan al-Kasysyaf, tafsir yang menyerlahkan keindahan balaghah al-Qur'an."
+  ],
+  [
+   "Karya bahasa",
+   "1:20–1:34",
+   "Beliau juga mengarang Asas al-Balaghah dan al-Mufashshal. Ulama Ahli Sunnah mengambil faedah balaghahnya, dan menolak fahaman Muktazilah dalam tafsirnya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau pulang ke Khwarizm dan wafat di Jurjaniyyah pada malam 'Arafah tahun lima ratus tiga puluh lapan Hijrah. Al-Kasysyaf kekal menjadi rujukan balaghah al-Qur'an."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"* / /\nEpisod seterusnya: pengarang al-Hidayah, faqih dari Farghanah."
+  ]
+ ],
+ "pron": "**az-Zamakhsyari** (az-Za-makh-sya-ri), **al-Kasysyaf** (al-Kasy-syaf), **Jarullah** (Ja-rul-lah).",
+ "notes": [
+  "Abu al-Qasim Mahmud bin 'Umar az-Zamakhsyari; lahir 27 Rejab 467 H di Zamakhsyar, Khwarizm; wafat malam 'Arafah 538 H di Jurjaniyyah — Ibnu Khallikan, *Wafayat al-A'yan*.",
+  "Kehilangan sebelah kaki kerana salji — Ibnu Khallikan.",
+  "Al-Kasysyaf disiapkan di Makkah. Beliau bermazhab Muktazilah dalam akidah; ulama Ahli Sunnah seperti Ibnu al-Munayyir menulis catatan yang menjelaskan iktizalnya.",
+  "Ayat Yusuf 2."
+ ],
+ "refs": "Ibnu Khallikan, *Wafayat al-A'yan*; adz-Dzahabi, *Siyar A'lam an-Nubala'*; Ibnu al-Munayyir, *al-Intishaf*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nTokoh besar bahasa Arab dari Khwarizm yang digelar Jarullah kerana lama menetap di Makkah. Tafsirnya al-Kasysyaf menjadi rujukan balaghah al-Qur'an; ulama mengambil faedah bahasanya dan berwaspada dengan iktizalnya.\n\nInilah Imam az-Zamakhsyari rahimahullah.\n\n\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"\n\nMengenal Ulama Dunia · Musim 18 · Episod 175\nIkuti untuk episod seterusnya.\n\n#azzamakhsyari #alkasysyaf #balaghah #khwarizm #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Jarullah dari Khwarizm, Tokoh Bahasa al-Qur'an: Imam az-Zamakhsyari",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Khwarizm lahirlah Mahmud bin 'Umar, yang kehilangan sebelah kakinya dalam perjalanan bersalji.\n\nSyahdan menuntutlah ia ilmu bahasa hingga ke Baghdad, lalu menetap di sisi Baitullah dan digelar Jarullah.\n\nHatta dikarangnya al-Kasysyaf, menyerlahkan keindahan bahasa al-Qur'an, dan diambil ulama faedahnya dengan berhati-hati.\n\n\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"\n\nMengenal Ulama Dunia · Musim 18 · Episod 175\n#azzamakhsyari #hikayatulama #mengenalulama #balaghah #tafsir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 175",
+  "ar": "محمود بن عمر الزمخشري",
+  "t1": "Imam ",
+  "t2": "az-Zamakhsyari",
+  "tag": "Jarullah",
+  "years": "467 – 538 H",
+  "doa": "rahimahullah",
+  "cam": [
+   49.72,
+   31.57,
+   852
+  ],
+  "hl": [
+   "795",
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Zamakhsyar": [
+    59.6,
+    42.2
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Jurjaniyyah": [
+    59.15,
+    42.33
+   ]
+  },
+  "route": [
+   "Zamakhsyar",
+   "Baghdad",
+   "Makkah",
+   "Jurjaniyyah"
+  ],
+  "star": "Jurjaniyyah",
+  "off": {
+   "Zamakhsyar": [
+    16,
+    8,
+    "left"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Jurjaniyyah": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}
