@@ -1,0 +1,569 @@
+{
+ "n": 190,
+ "slug": "ep190-imam-as-sakhawi",
+ "epLabel": "MUSIM 19 · EPISOD 190",
+ "epTitle": "Episod 190",
+ "seriesSub": "Musim kesembilan belas · pelita Syam dan Mesir",
+ "name": {
+  "t1": "Imam ",
+  "t2": "as-Sakhawi",
+  "sub": "rahimahullah · Murid Ibnu Hajar al-'Asqalani",
+  "medal": "السخاوي",
+  "bioAr": "محمد بن عبد الرحمن السخاوي"
+ },
+ "fullname": "Syams ad-Din Abu al-Khair Muhammad bin 'Abd ar-Rahman bin Muhammad as-Sakhawi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin 'Abd ar-Rahman"
+  ],
+  [
+   "Lahir",
+   "831 H · Kaherah"
+  ],
+  [
+   "Wafat",
+   "902 H · Madinah"
+  ],
+  [
+   "Bidang",
+   "Hadith, sejarah"
+  ],
+  [
+   "Guru",
+   "Ibnu Hajar"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Mendampingi Ibnu Hajar",
+   "bertahun-tahun, lalu",
+   "wafat di Kota Nabi ﷺ."
+  ],
+  "globe": [
+   41.2,
+   25.0
+  ],
+  "points": [
+   [
+    31.24,
+    30.04
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · berguru",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · mengajar",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 902 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   25.0,
+   330
+  ],
+  [
+   12.2,
+   36.22,
+   27.52,
+   330
+  ],
+  [
+   13.6,
+   31.24,
+   30.49,
+   330
+  ],
+  [
+   14.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   41.4,
+   31.24,
+   30.49,
+   5700
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   35.53,
+   25.73,
+   1058
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   95.6,
+   39.61,
+   24.92,
+   5400
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KAHERAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kaherah, 831 H"
+    ],
+    [
+     25.5,
+     "Keluarganya berasal dari Sakha, Mesir"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an dan matan-matan ilmu"
+    ],
+    [
+     34,
+     "Tekun belajar sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID IBNU HAJAR",
+   "items": [
+    [
+     43.6,
+     "Mendampingi Ibnu Hajar al-'Asqalani"
+    ],
+    [
+     46.5,
+     "Belajar hadith dan rijal bertahun-tahun"
+    ],
+    [
+     51,
+     "Menjadi murid yang paling rapat"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "ULAMA HADITH",
+   "items": [
+    [
+     61.8,
+     "Mengajar di Kaherah, Makkah dan Madinah"
+    ],
+    [
+     64.8,
+     "Berulang kali mujawir di Tanah Suci"
+    ],
+    [
+     70,
+     "★ Al-Maqashid al-Hasanah tentang hadith masyhur"
+    ],
+    [
+     76,
+     "Fath al-Mughith, syarah Alfiyah al-'Iraqi"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SEJARAWAN",
+   "items": [
+    [
+     80.5,
+     "Adh-Dhau' al-Lami', riwayat tokoh abad ke-9"
+    ],
+    [
+     84.2,
+     "Al-Jawahir wa ad-Durar, riwayat Ibnu Hajar"
+    ],
+    [
+     89.5,
+     "Al-Qaul al-Badi' tentang selawat"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Madinah, 902 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di al-Baqi'"
+    ],
+    [
+     102.5,
+     "★ Karyanya rujukan hadith dan sejarah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-MAQASHID AL-HASANAH",
+   "ar": "الْمَقَاصِدُ الْحَسَنَةُ",
+   "tr": "\"Kitab yang menerangkan darjat hadith-hadith yang masyhur di lidah orang ramai.\"",
+   "src": "Kitab al-Maqashid al-Hasanah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "المقاصد|الحسنة",
+     "Al-Maqashid al-Hasanah",
+     "Hadith masyhur",
+     0
+    ],
+    [
+     "الضوء|اللامع",
+     "Adh-Dhau' al-Lami'",
+     "Sejarah tokoh",
+     1
+    ],
+    [
+     "القول|البديع",
+     "Al-Qaul al-Badi'",
+     "Selawat",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 71,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "831 – 902 H"
+  }
+ ],
+ "timeline": {
+  "start": 831,
+  "end": 902,
+  "unit": "H",
+  "markers": [
+   [
+    831,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    902,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   831,
+   902
+  ],
+  "keys": [
+   [
+    0,
+    831
+   ],
+   [
+    21,
+    831
+   ],
+   [
+    34,
+    845
+   ],
+   [
+    43.6,
+    852
+   ],
+   [
+    61.8,
+    870
+   ],
+   [
+    80.5,
+    890
+   ],
+   [
+    94.5,
+    902
+   ],
+   [
+    120,
+    902
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "hadith Nabi ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ"
+  ],
+  "tr": [
+   "\"Sesungguhnya pada diri Rasulullah",
+   "ada teladan yang baik",
+   "bagi kamu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Ahzab, ayat 21",
+  "next": {
+   "label": "EPISOD 191",
+   "lines": [
+    "Pemuda miskin al-Azhar,",
+    "menjadi",
+    "Syaikhul Islam"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nMendampingi Ibnu Hajar bertahun-tahun, lalu wafat di Kota Nabi ﷺ."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kesembilan belas, episod seratus sembilan puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam as-Sakhawi**, rahimahullah — murid Ibnu Hajar al-'Asqalani."
+  ],
+  [
+   "Anak kaherah",
+   "0:21–0:42",
+   "Beliau lahir di Kaherah pada tahun lapan ratus tiga puluh satu Hijrah, daripada keluarga yang berasal dari Sakha, Mesir. Beliau menghafal al-Qur'an dan matan-matan ilmu, dan tekun belajar sejak kecil."
+  ],
+  [
+   "Murid ibnu hajar",
+   "0:42–0:56",
+   "Beliau mendampingi Ibnu Hajar al-'Asqalani bertahun-tahun, mempelajari hadith dan ilmu rijal, sehingga menjadi muridnya yang paling rapat."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta hadith Nabi ﷺ."
+  ],
+  [
+   "Ulama hadith",
+   "1:00–1:20",
+   "Beliau mengajar di Kaherah, Makkah dan Madinah, dan berulang kali bermukim di Tanah Suci. Beliau mengarang al-Maqashid al-Hasanah tentang darjat hadith-hadith masyhur, dan Fath al-Mughith syarah Alfiyah al-'Iraqi."
+  ],
+  [
+   "Sejarawan",
+   "1:20–1:34",
+   "Sebagai sejarawan beliau mengarang adh-Dhau' al-Lami' tentang tokoh abad kesembilan, al-Jawahir wa ad-Durar tentang gurunya Ibnu Hajar, dan al-Qaul al-Badi' tentang keutamaan selawat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Madinah pada tahun sembilan ratus dua Hijrah dan dikebumikan di al-Baqi'. Karyanya kekal menjadi rujukan hadith dan sejarah."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"* / /\nEpisod seterusnya: pemuda miskin al-Azhar, menjadi Syaikhul Islam."
+  ]
+ ],
+ "pron": "**as-Sakhawi** (as-Sa-kha-wi), **al-Maqashid** (al-Ma-qa-shid), **adh-Dhau' al-Lami'** (adh-Dhau' al-La-mi').",
+ "notes": [
+  "Syams ad-Din Muhammad bin 'Abd ar-Rahman as-Sakhawi; lahir Rabiulawal 831 H di Kaherah; wafat Syaaban 902 H di Madinah, dikebumikan di al-Baqi' — riwayat dirinya dalam *adh-Dhau' al-Lami'*; asy-Syaukani, *al-Badr ath-Thali'*.",
+  "Murid rapat Ibnu Hajar al-'Asqalani (Episod 9).",
+  "Ayat al-Ahzab 21."
+ ],
+ "refs": "As-Sakhawi, *adh-Dhau' al-Lami'* (riwayat diri); asy-Syaukani, *al-Badr ath-Thali'*; Ibnu al-'Imad, *Syadzarat adz-Dzahab*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nMurid paling rapat Ibnu Hajar al-'Asqalani. Pengarang al-Maqashid al-Hasanah, adh-Dhau' al-Lami' dan al-Qaul al-Badi' tentang selawat. Wafat dan dikebumikan di al-Baqi', Madinah.\n\nInilah Imam as-Sakhawi rahimahullah.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 190\nIkuti untuk episod seterusnya.\n\n#assakhawi #almaqashidalhasanah #ibnuhajar #hadith #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Murid Ibnu Hajar yang Wafat di Kota Nabi: Imam as-Sakhawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di kota Kaherah lahirlah Muhammad bin 'Abd ar-Rahman, yang tekun menuntut ilmu semenjak kecil.\n\nSyahdan didampinginya Ibnu Hajar al-'Asqalani bertahun-tahun, menadah ilmu hadith dan rijal.\n\nHatta dikarangnya kitab tentang hadith dan selawat, lalu wafatlah ia di Madinah dan disemadikan di al-Baqi'.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 190\n#assakhawi #hikayatulama #mengenalulama #hadith #madinah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 190",
+  "ar": "محمد بن عبد الرحمن السخاوي",
+  "t1": "Imam ",
+  "t2": "as-Sakhawi",
+  "tag": "Murid Ibnu Hajar",
+  "years": "831 – 902 H",
+  "doa": "rahimahullah",
+  "cam": [
+   35.53,
+   25.43,
+   1562
+  ],
+  "hl": [
+   "818",
+   "682"
+  ],
+  "pts": {
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Kaherah",
+   "Makkah",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
