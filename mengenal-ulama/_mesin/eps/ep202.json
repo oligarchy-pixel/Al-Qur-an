@@ -1,0 +1,570 @@
+{
+ "n": 202,
+ "slug": "ep202-syeikh-umar-hamdan-al-mahrasi",
+ "epLabel": "MUSIM 20 · EPISOD 202",
+ "epTitle": "Episod 202",
+ "seriesSub": "Musim kedua puluh · guru-guru Haramain",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Umar Hamdan al-Mahrasi",
+  "sub": "rahimahullah · Muhaddith al-Haramain",
+  "medal": "عمر حمدان",
+  "bioAr": "عمر حمدان المحرسي",
+  "hsize": 40
+ },
+ "fullname": "Syeikh 'Umar bin Hamdan al-Mahrasi at-Tunisi al-Madani al-Maliki",
+ "bio": [
+  [
+   "Nama",
+   "'Umar bin Hamdan"
+  ],
+  [
+   "Lahir",
+   "1291 H · Mahras, Tunisia"
+  ],
+  [
+   "Wafat",
+   "1368 H · Madinah"
+  ],
+  [
+   "Mazhab",
+   "Maliki"
+  ],
+  [
+   "Gelaran",
+   "Muhaddith al-Haramain"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Dari pantai Tunisia,",
+   "mengajar hadith",
+   "di dua Tanah Haram."
+  ],
+  "globe": [
+   20.5,
+   29.5
+  ],
+  "points": [
+   [
+    10.5,
+    34.53
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    10.5,
+    34.53
+   ],
+   "label": "Mahras, Tunisia · tempat lahir",
+   "hl": "788"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · dibesarkan",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · mengajar",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 1368 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   20.5,
+   29.5,
+   330
+  ],
+  [
+   12.2,
+   15.5,
+   32.02,
+   330
+  ],
+  [
+   13.6,
+   10.5,
+   34.98,
+   330
+  ],
+  [
+   14.8,
+   10.5,
+   34.98,
+   5600
+  ],
+  [
+   41.4,
+   10.5,
+   34.98,
+   5700
+  ],
+  [
+   42.4,
+   25.05,
+   29.5,
+   457
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   95.6,
+   39.61,
+   24.92,
+   5400
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK TUNISIA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Mahras, Tunisia, 1291 H"
+    ],
+    [
+     25.5,
+     "Berhijrah ke Madinah bersama ayahnya"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an di Madinah"
+    ],
+    [
+     34,
+     "Belajar dengan ulama Masjid Nabawi"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Mendalami hadith dan fiqh Maliki"
+    ],
+    [
+     46.5,
+     "Mengumpul sanad daripada ramai guru"
+    ],
+    [
+     51,
+     "Diberi izin mengajar di Masjid Nabawi"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUHADDITH AL-HARAMAIN",
+   "items": [
+    [
+     61.8,
+     "Mengajar di Masjid Nabawi dan Masjidil Haram"
+    ],
+    [
+     64.8,
+     "Digelar Muhaddith al-Haramain"
+    ],
+    [
+     70,
+     "★ Pelajar Jawi ramai di majlisnya"
+    ],
+    [
+     76,
+     "Syeikh Yasin al-Fadani antara muridnya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PENJAGA SANAD",
+   "items": [
+    [
+     80.5,
+     "Meriwayatkan kitab-kitab hadith dengan sanad"
+    ],
+    [
+     84.2,
+     "Murid-muridnya mencatat sanadnya"
+    ],
+    [
+     89.5,
+     "Hidup sederhana dan zuhud"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Madinah, 1368 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di al-Baqi'"
+    ],
+    [
+     102.5,
+     "★ Sanadnya bersambung hingga ke Nusantara"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MUHADDITH AL-HARAMAIN",
+   "ar": "مُحَدِّثُ الْحَرَمَيْنِ",
+   "tr": "\"Gelaran bagi ulama yang mengajar hadith di Masjidil Haram dan Masjid Nabawi.\"",
+   "src": "Gelaran dalam kitab-kitab sanad"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "KITAB TENTANG SANADNYA",
+   "books": [
+    [
+     "إتحاف|الإخوان",
+     "Ithaf al-Ikhwan",
+     "Sanad (oleh murid)",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 77,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1291 – 1368 H"
+  }
+ ],
+ "timeline": {
+  "start": 1291,
+  "end": 1368,
+  "unit": "H",
+  "markers": [
+   [
+    1291,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1368,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1291,
+   1368
+  ],
+  "keys": [
+   [
+    0,
+    1291
+   ],
+   [
+    21,
+    1291
+   ],
+   [
+    34,
+    1305
+   ],
+   [
+    43.6,
+    1320
+   ],
+   [
+    61.8,
+    1340
+   ],
+   [
+    80.5,
+    1360
+   ],
+   [
+    94.5,
+    1368
+   ],
+   [
+    120,
+    1368
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "hadith Nabi ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kamilah yang menurunkan",
+   "az-Zikr, dan Kamilah",
+   "yang memeliharanya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hijr, ayat 9",
+  "next": {
+   "label": "EPISOD 203",
+   "lines": [
+    "Guru Masjidil Haram",
+    "lebih empat",
+    "puluh tahun"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nDari pantai Tunisia, mengajar hadith di dua Tanah Haram."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh, episod dua ratus dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Umar Hamdan al-Mahrasi**, rahimahullah — muhaddith al-Haramain."
+  ],
+  [
+   "Anak tunisia",
+   "0:21–0:42",
+   "Beliau lahir di Mahras, Tunisia, pada tahun seribu dua ratus sembilan puluh satu Hijrah. Beliau berhijrah ke Madinah bersama ayahnya, menghafal al-Qur'an di sana, dan belajar dengan ulama Masjid Nabawi."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau mendalami hadith dan fiqh Maliki, mengumpul sanad daripada ramai guru, dan diberi izin mengajar di Masjid Nabawi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta hadith Nabi ﷺ."
+  ],
+  [
+   "Muhaddith al-haramain",
+   "1:00–1:20",
+   "Beliau mengajar di Masjid Nabawi dan Masjidil Haram sehingga digelar Muhaddith al-Haramain. Ramai pelajar Jawi menghadiri majlisnya, antaranya Syeikh Yasin al-Fadani."
+  ],
+  [
+   "Penjaga sanad",
+   "1:20–1:34",
+   "Beliau meriwayatkan kitab-kitab hadith dengan sanad, dan murid-muridnya mencatat sanad itu dalam kitab. Beliau hidup sederhana dan zuhud."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Madinah pada tahun seribu tiga ratus enam puluh lapan Hijrah dan dikebumikan di al-Baqi'. Sanadnya bersambung hingga ke Nusantara."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"* / /\nEpisod seterusnya: guru Masjidil Haram lebih empat puluh tahun."
+  ]
+ ],
+ "pron": "**al-Mahrasi** (al-Mah-ra-si), **Mahras** (Mah-ras), **al-Haramain** (al-Ha-ra-main).",
+ "notes": [
+  "Syeikh 'Umar bin Hamdan al-Mahrasi; lahir 1291 H di Mahras, Tunisia; wafat 1368 H di Madinah — Muhammad Yasin al-Fadani, *Ithaf al-Ikhwan bi Ikhtishar Mathmah al-Wijdan fi Asanid asy-Syaikh 'Umar Hamdan*.",
+  "Guru Syeikh Yasin al-Fadani (Episod 122).",
+  "Ayat al-Hijr 9."
+ ],
+ "refs": "Muhammad Yasin al-Fadani, *Ithaf al-Ikhwan*; az-Zirikli, *al-A'lam*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUlama dari Mahras, Tunisia, yang membesar di Madinah dan mengajar hadith di dua Tanah Haram. Guru Syeikh Yasin al-Fadani, dan sanadnya bersambung ke Nusantara.\n\nInilah Syeikh 'Umar Hamdan al-Mahrasi rahimahullah.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 202\nIkuti untuk episod seterusnya.\n\n#umarhamdan #muhaddithalharamain #madinah #sanad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Muhaddith Dua Tanah Haram dari Tunisia: Syeikh 'Umar Hamdan al-Mahrasi",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Mahras di Tunisia lahirlah 'Umar bin Hamdan, lalu berhijrah ke Madinah bersama ayahandanya.\n\nSyahdan mengajarlah ia hadith di Masjid Nabawi dan Masjidil Haram, hingga digelar Muhaddith al-Haramain.\n\nHatta berguru kepadanya Syeikh Yasin al-Fadani, dan sanadnya bersambung hingga ke negeri-negeri Melayu.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 202\n#umarhamdan #hikayatulama #mengenalulama #haramain #sanad"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 202",
+  "ar": "عمر حمدان المحرسي",
+  "t1": "Syeikh ",
+  "t2": "'Umar Hamdan al-Mahrasi",
+  "tag": "Muhaddith al-Haramain",
+  "years": "1291 – 1368 H",
+  "doa": "rahimahullah",
+  "cam": [
+   25.16,
+   27.68,
+   803
+  ],
+  "hl": [
+   "788",
+   "682"
+  ],
+  "pts": {
+   "Mahras": [
+    10.5,
+    34.53
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Mahras",
+   "Madinah",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Mahras": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
