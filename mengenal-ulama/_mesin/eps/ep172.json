@@ -1,0 +1,557 @@
+{
+ "n": 172,
+ "slug": "ep172-ahmad-al-maqqari",
+ "epLabel": "MUSIM 17 · EPISOD 172",
+ "epTitle": "Episod 172",
+ "seriesSub": "Musim ketujuh belas · bintang Andalus dan Maghrib",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ahmad al-Maqqari",
+  "sub": "rahimahullah · Pengarang Nafh ath-Thib",
+  "medal": "المقري",
+  "bioAr": "أحمد بن محمد المقري التلمساني"
+ },
+ "fullname": "Syihab ad-Din Abu al-'Abbas Ahmad bin Muhammad al-Maqqari at-Tilimsani",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "± 986 H · Tilimsan"
+  ],
+  [
+   "Wafat",
+   "1041 H · Kaherah"
+  ],
+  [
+   "Jawatan",
+   "Mufti dan khatib Fes"
+  ],
+  [
+   "Karya",
+   "Nafh ath-Thib"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Sejarawan Andalus",
+   "yang menulis dari timur",
+   "tentang tanah yang hilang."
+  ],
+  "globe": [
+   8.7,
+   29.9
+  ],
+  "points": [
+   [
+    -1.32,
+    34.88
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -1.32,
+    34.88
+   ],
+   "label": "Tilimsan · tempat lahir",
+   "hl": "012"
+  },
+  "b": {
+   "ll": [
+    -5.0,
+    34.03
+   ],
+   "label": "Fes · mufti dan khatib",
+   "hl": "504"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · menetap",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 1041 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   8.7,
+   29.9,
+   330
+  ],
+  [
+   12.2,
+   3.69,
+   32.39,
+   330
+  ],
+  [
+   13.6,
+   -1.32,
+   35.33,
+   330
+  ],
+  [
+   14.8,
+   -1.32,
+   35.33,
+   5600
+  ],
+  [
+   41.4,
+   -1.32,
+   35.33,
+   5700
+  ],
+  [
+   42.4,
+   -3.16,
+   34.45,
+   2596
+  ],
+  [
+   43.6,
+   -5.0,
+   34.48,
+   5500
+  ],
+  [
+   59.4,
+   -5.0,
+   34.48,
+   5600
+  ],
+  [
+   60.2,
+   13.12,
+   32.03,
+   390
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK TILIMSAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Tilimsan sekitar 986 H"
+    ],
+    [
+     25.5,
+     "Daripada keluarga ulama Maqqarah"
+    ],
+    [
+     29.5,
+     "Berguru dengan bapa saudaranya, mufti Tilimsan"
+    ],
+    [
+     34,
+     "Menghafal al-Qur'an dan hadith"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MUFTI FES",
+   "items": [
+    [
+     43.6,
+     "Berpindah ke Fes untuk menuntut dan mengajar"
+    ],
+    [
+     46.5,
+     "Dilantik imam, khatib dan mufti di al-Qarawiyyin"
+    ],
+    [
+     51,
+     "Menulis Azhar ar-Riyadh tentang al-Qadhi 'Iyadh"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KE TIMUR",
+   "items": [
+    [
+     61.8,
+     "Meninggalkan Fes ke timur, 1027 H"
+    ],
+    [
+     64.8,
+     "Menunaikan haji dan menetap di Kaherah"
+    ],
+    [
+     70,
+     "★ Diminta ulama Damsyik menulis sejarah Andalus"
+    ],
+    [
+     76,
+     "Disambut ulama Syam dengan penuh hormat"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "NAFH ATH-THIB",
+   "items": [
+    [
+     80.5,
+     "Riwayat Andalus dan Lisan ad-Din Ibnu al-Khatib"
+    ],
+    [
+     84.2,
+     "Khazanah sastera dan sejarah Andalus"
+    ],
+    [
+     89.5,
+     "Fath al-Muta'al tentang kasut Nabi ﷺ"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah, 1041 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di Kaherah"
+    ],
+    [
+     102.5,
+     "★ Nafh ath-Thib sumber utama sejarah Andalus"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "NAFH ATH-THIB",
+   "ar": "نَفْحُ الطِّيبِ مِنْ غُصْنِ|الْأَنْدَلُسِ الرَّطِيبِ",
+   "tr": "\"Harum wangian dari dahan Andalus yang segar — kitab yang menghimpun sejarah dan sastera Andalus.\"",
+   "src": "Judul kitab al-Maqqari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "نفح|الطيب",
+     "Nafh ath-Thib",
+     "Sejarah Andalus",
+     0
+    ],
+    [
+     "أزهار|الرياض",
+     "Azhar ar-Riyadh",
+     "Riwayat al-Qadhi 'Iyadh",
+     1
+    ],
+    [
+     "فتح|المتعال",
+     "Fath al-Muta'al",
+     "Madah kasut Nabi",
+     2
+    ]
+   ]
+  }
+ ],
+ "timeline": {
+  "start": 986,
+  "end": 1041,
+  "unit": "H",
+  "markers": [
+   [
+    986,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    1041,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   986,
+   1027,
+   1037,
+   1041
+  ],
+  "keys": [
+   [
+    0,
+    986
+   ],
+   [
+    21,
+    986
+   ],
+   [
+    34,
+    1000
+   ],
+   [
+    43.6,
+    1013
+   ],
+   [
+    61.8,
+    1027
+   ],
+   [
+    80.5,
+    1037
+   ],
+   [
+    94.5,
+    1041
+   ],
+   [
+    120,
+    1041
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "sejarah umat"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ن ۚ وَالْقَلَمِ وَمَا يَسْطُرُونَ"
+  ],
+  "tr": [
+   "\"Nun.",
+   "Demi pena",
+   "dan apa yang mereka tulis.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Qalam, ayat 1",
+  "next": {
+   "label": "EPISOD 173",
+   "lines": [
+    "Ulama Tetouan,",
+    "pengarang",
+    "al-Bahr al-Madid"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nSejarawan Andalus yang menulis dari timur tentang tanah yang hilang."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketujuh belas, episod seratus tujuh puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ahmad al-Maqqari**, rahimahullah — pengarang Nafh ath-Thib."
+  ],
+  [
+   "Anak tilimsan",
+   "0:21–0:42",
+   "Beliau lahir di Tilimsan sekitar tahun sembilan ratus lapan puluh enam Hijrah, daripada keluarga ulama Maqqarah. Beliau berguru dengan bapa saudaranya, mufti Tilimsan, serta menghafal al-Qur'an dan hadith."
+  ],
+  [
+   "Mufti fes",
+   "0:42–0:56",
+   "Beliau berpindah ke Fes dan dilantik imam, khatib dan mufti di al-Qarawiyyin. Di sana beliau menulis Azhar ar-Riyadh tentang riwayat al-Qadhi 'Iyadh."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta sejarah umat."
+  ],
+  [
+   "Ke timur",
+   "1:00–1:20",
+   "Pada tahun seribu dua puluh tujuh Hijrah beliau meninggalkan Fes, menunaikan haji dan menetap di Kaherah. Ketika berkunjung ke Damsyik, ulama Syam menyambutnya dengan hormat dan memintanya menulis sejarah Andalus."
+  ],
+  [
+   "Nafh ath-thib",
+   "1:20–1:34",
+   "Lahirlah Nafh ath-Thib, khazanah sejarah dan sastera Andalus serta riwayat Lisan ad-Din Ibnu al-Khatib. Beliau juga mengarang Fath al-Muta'al tentang kasut Nabi ﷺ."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah pada tahun seribu empat puluh satu Hijrah. Nafh ath-Thib kekal menjadi sumber utama sejarah Andalus."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Nun. Demi pena dan apa yang mereka tulis.\"* / /\nEpisod seterusnya: ulama Tetouan, pengarang al-Bahr al-Madid."
+  ]
+ ],
+ "pron": "**al-Maqqari** (al-Maq-qa-ri), **Nafh ath-Thib** (Naf-hut-Thib), **Tilimsan** (Ti-lim-san).",
+ "notes": [
+  "Syihab ad-Din Ahmad bin Muhammad al-Maqqari; lahir di Tilimsan (tahun lahir diperselisihkan, sekitar 986 H); wafat Jamadilakhir 1041 H di Kaherah — al-Muhibbi, *Khulashat al-Atsar*.",
+  "Imam, khatib dan mufti di al-Qarawiyyin, Fes.",
+  "Meninggalkan Fes ke timur pada 1027 H; berkunjung ke Damsyik pada 1037 H.",
+  "Karya: Nafh ath-Thib min Ghushn al-Andalus ar-Rathib, Azhar ar-Riyadh fi Akhbar 'Iyadh, Fath al-Muta'al fi Madh an-Ni'al.",
+  "Ayat al-Qalam 1."
+ ],
+ "refs": "Al-Muhibbi, *Khulashat al-Atsar*; mukadimah *Nafh ath-Thib*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nMufti Fes yang berhijrah ke Kaherah, lalu atas permintaan ulama Damsyik menulis Nafh ath-Thib, sumber utama sejarah dan sastera Andalus.\n\nInilah Imam Ahmad al-Maqqari rahimahullah.\n\n\"Nun. Demi pena dan apa yang mereka tulis.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 172\nIkuti untuk episod seterusnya.\n\n#almaqqari #nafhaththib #andalus #tilimsan #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Sejarawan Andalus dari Tilimsan: Imam Ahmad al-Maqqari rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Tilimsan lahirlah Ahmad bin Muhammad, daripada keluarga ulama Maqqarah.\n\nSyahdan menjadi mufti dan khatiblah ia di Fes, kemudian berangkat ke timur dan menetap di Kaherah.\n\nHatta atas permintaan ulama Damsyik dikarangnya Nafh ath-Thib, mengenang negeri Andalus yang telah hilang.\n\n\"Nun. Demi pena dan apa yang mereka tulis.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 172\n#almaqqari #hikayatulama #mengenalulama #andalus #sejarah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 172",
+  "ar": "أحمد بن محمد المقري التلمساني",
+  "t1": "Imam ",
+  "t2": "Ahmad al-Maqqari",
+  "tag": "Pengarang Nafh ath-Thib",
+  "years": "± 986 – 1041 H",
+  "doa": "rahimahullah",
+  "cam": [
+   13.12,
+   32.16,
+   678
+  ],
+  "hl": [
+   "012",
+   "504",
+   "818"
+  ],
+  "pts": {
+   "Tilimsan": [
+    -1.32,
+    34.88
+   ],
+   "Fes": [
+    -5.0,
+    34.03
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Tilimsan",
+   "Fes",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Tilimsan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Fes": [
+    0,
+    30,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
