@@ -1,0 +1,512 @@
+{
+ "n": 201,
+ "slug": "ep201-sayyid-bakri-syatha",
+ "epLabel": "MUSIM 20 · EPISOD 201",
+ "epTitle": "Episod 201",
+ "seriesSub": "Musim kedua puluh · guru-guru Haramain",
+ "name": {
+  "t1": "Sayyid ",
+  "t2": "Bakri Syatha",
+  "sub": "rahimahullah · Pengarang I'anat ath-Thalibin",
+  "medal": "البكري",
+  "bioAr": "أبو بكر بن محمد شطا الدمياطي"
+ },
+ "fullname": "As-Sayyid Abu Bakr bin Muhammad Syatha ad-Dimyathi al-Makki asy-Syafi'i",
+ "bio": [
+  [
+   "Nama",
+   "Abu Bakr bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "1266 H · Makkah"
+  ],
+  [
+   "Wafat",
+   "1310 H · Makkah"
+  ],
+  [
+   "Mazhab",
+   "Syafi'i"
+  ],
+  [
+   "Guru",
+   "Zaini Dahlan"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Hasyiahnya atas Fath al-Mu'in",
+   "dikaji di pondok-pondok",
+   "Nusantara."
+  ],
+  "globe": [
+   49.8,
+   16.4
+  ],
+  "points": [
+   [
+    39.83,
+    21.42
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Masjidil Haram · berguru",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · mengajar",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · 1310 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.8,
+   16.4,
+   330
+  ],
+  [
+   12.2,
+   44.81,
+   18.91,
+   330
+  ],
+  [
+   13.6,
+   39.83,
+   21.87,
+   330
+  ],
+  [
+   14.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   41.4,
+   39.83,
+   21.87,
+   5700
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   120,
+   39.83,
+   21.87,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MAKKAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Makkah, 1266 H"
+    ],
+    [
+     25.5,
+     "Keluarganya berasal dari Dimyath, Mesir"
+    ],
+    [
+     29.5,
+     "Yatim ketika masih kecil"
+    ],
+    [
+     34,
+     "Menghafal al-Qur'an dan matan fiqh"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID ZAINI DAHLAN",
+   "items": [
+    [
+     43.6,
+     "Berguru dengan Sayyid Ahmad Zaini Dahlan"
+    ],
+    [
+     46.5,
+     "Mendalami fiqh mazhab Syafi'i"
+    ],
+    [
+     51,
+     "Diberi izin mengajar di Masjidil Haram"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU MASJIDIL HARAM",
+   "items": [
+    [
+     61.8,
+     "Mengajar fiqh di Masjidil Haram"
+    ],
+    [
+     64.8,
+     "Pelajar Jawi ramai di halaqahnya"
+    ],
+    [
+     70,
+     "★ I'anat ath-Thalibin, hasyiah Fath al-Mu'in"
+    ],
+    [
+     76,
+     "Empat jilid yang dikaji di pondok"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "Kifayat al-Atqiya' dalam tasawuf"
+    ],
+    [
+     84.2,
+     "Ad-Durar al-Bahiyyah"
+    ],
+    [
+     89.5,
+     "Risalah dalam fiqh dan adab"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Makkah, 1310 H"
+    ],
+    [
+     98.5,
+     "Usianya empat puluh empat tahun"
+    ],
+    [
+     102.5,
+     "★ I'anah menjadi kitab pondok Nusantara"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "I'ANAT ATH-THALIBIN",
+   "ar": "إِعَانَةُ الطَّالِبِينَ",
+   "tr": "\"Hasyiah atas Fath al-Mu'in karya Syeikh Zainuddin al-Malibari, menjadi kitab kajian di pondok-pondok Nusantara.\"",
+   "src": "Kitab I'anat ath-Thalibin"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "إعانة|الطالبين",
+     "I'anat ath-Thalibin",
+     "Fiqh Syafi'i",
+     0
+    ],
+    [
+     "كفاية|الأتقياء",
+     "Kifayat al-Atqiya'",
+     "Tasawuf",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 44,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1266 – 1310 H"
+  }
+ ],
+ "timeline": {
+  "start": 1266,
+  "end": 1310,
+  "unit": "H",
+  "markers": [
+   [
+    1266,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1310,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1266,
+   1310
+  ],
+  "keys": [
+   [
+    0,
+    1266
+   ],
+   [
+    21,
+    1266
+   ],
+   [
+    34,
+    1280
+   ],
+   [
+    43.6,
+    1290
+   ],
+   [
+    61.8,
+    1300
+   ],
+   [
+    80.5,
+    1305
+   ],
+   [
+    94.5,
+    1310
+   ],
+   [
+    120,
+    1310
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَقُل رَّبِّ زِدْنِي عِلْمًا"
+  ],
+  "tr": [
+   "\"Dan katakanlah:",
+   "Wahai Tuhanku,",
+   "tambahkanlah ilmuku.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Taha, ayat 114",
+  "next": {
+   "label": "EPISOD 202",
+   "lines": [
+    "Dari Tunisia,",
+    "Muhaddith",
+    "al-Haramain"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nHasyiahnya atas Fath al-Mu'in dikaji di pondok-pondok Nusantara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh, episod dua ratus satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Sayyid Bakri Syatha**, rahimahullah — pengarang I'anat ath-Thalibin."
+  ],
+  [
+   "Anak makkah",
+   "0:21–0:42",
+   "Beliau lahir di Makkah pada tahun seribu dua ratus enam puluh enam Hijrah, daripada keluarga yang berasal dari Dimyath, Mesir. Beliau yatim ketika kecil, lalu menghafal al-Qur'an dan matan fiqh."
+  ],
+  [
+   "Murid zaini dahlan",
+   "0:42–0:56",
+   "Beliau berguru dengan Sayyid Ahmad Zaini Dahlan, mendalami fiqh mazhab Syafi'i, dan diberi izin mengajar di Masjidil Haram."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Guru masjidil haram",
+   "1:00–1:20",
+   "Beliau mengajar fiqh di Masjidil Haram, dan ramai pelajar Jawi menghadiri halaqahnya. Beliau mengarang I'anat ath-Thalibin, hasyiah empat jilid atas Fath al-Mu'in, yang dikaji di pondok-pondok."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Beliau juga mengarang Kifayat al-Atqiya' dalam tasawuf, ad-Durar al-Bahiyyah, dan risalah-risalah dalam fiqh dan adab."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Makkah pada tahun seribu tiga ratus sepuluh Hijrah, dalam usia empat puluh empat tahun. I'anat ath-Thalibin menjadi kitab pondok di seluruh Nusantara."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"* / /\nEpisod seterusnya: dari Tunisia, Muhaddith al-Haramain."
+  ]
+ ],
+ "pron": "**Bakri Syatha** (Bak-ri Sya-tha), **I'anat ath-Thalibin** (I-'a-nat ath-Tha-li-bin), **Fath al-Mu'in** (Fat-hul Mu-'in).",
+ "notes": [
+  "As-Sayyid Abu Bakr bin Muhammad Syatha ad-Dimyathi; lahir 1266 H di Makkah; wafat Zulhijjah 1310 H di Makkah — 'Abdullah Mirdad Abu al-Khair, *Nasyr an-Naur wa az-Zahr*; az-Zirikli, *al-A'lam*.",
+  "Murid Sayyid Ahmad Zaini Dahlan (Episod 200).",
+  "I'anat ath-Thalibin: hasyiah atas Fath al-Mu'in karya Syeikh Zainuddin al-Malibari (Episod 54).",
+  "Ayat Taha 114."
+ ],
+ "refs": "'Abdullah Mirdad Abu al-Khair, *Nasyr an-Naur wa az-Zahr*; az-Zirikli, *al-A'lam*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nUlama Makkah, murid Sayyid Ahmad Zaini Dahlan. Hasyiahnya I'anat ath-Thalibin atas Fath al-Mu'in menjadi kitab kajian di pondok-pondok Nusantara.\n\nInilah Sayyid Bakri Syatha rahimahullah.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 201\nIkuti untuk episod seterusnya.\n\n#bakrisyatha #ianatuththalibin #fathulmuin #makkah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengarang Kitab Pondok dari Makkah: Sayyid Bakri Syatha rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Kota Makkah lahirlah Abu Bakr bin Muhammad Syatha, yatim semenjak kecil.\n\nSyahdan berguru ia kepada Sayyid Ahmad Zaini Dahlan, lalu mengajar di Masjidil Haram dan ramai murid Jawi di halaqahnya.\n\nHatta dikarangnya I'anat ath-Thalibin, menjadi kitab yang dikaji di pondok-pondok negeri Melayu.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 201\n#bakrisyatha #hikayatulama #mengenalulama #makkah #pondok"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 201",
+  "ar": "أبو بكر بن محمد شطا الدمياطي",
+  "t1": "Sayyid ",
+  "t2": "Bakri Syatha",
+  "tag": "Pengarang I'anat ath-Thalibin",
+  "years": "1266 – 1310 H",
+  "doa": "rahimahullah",
+  "cam": [
+   39.83,
+   21.42,
+   2200
+  ],
+  "hl": [
+   "682"
+  ],
+  "pts": {
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
