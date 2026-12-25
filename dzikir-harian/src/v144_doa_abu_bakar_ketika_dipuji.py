@@ -96,7 +96,7 @@ def frame(t):
             paste(c, text_img("semakin merunduk", "serif", 72, ACC, weight=700), W / 2, 400, a)
     dark_panel(c, window(t, *T_FAD, 0.7, 0.6), (50, 170, W - 50, 1780), (248, 244, 236), 250)
     card_text(c, t, *T_FAD, "Abu Bakar ash-Shiddiq radhiyallahu ‘anhu apabila dipuji, beliau berdoa: “Allaahumma laa tu-aakhidznii bimaa yaquuluun, waghfir lii maa laa ya‘lamuun, waj‘alnii khairam mimmaa yazhunnuun.”",
-              "AL-ADAB AL-MUFRAD NO. 761 · AL-BAIHAQI, SYU‘ABUL IMAN", INK, ACC, y=920, size=46, label="ATSAR")
+              "AL-ADAB AL-MUFRAD NO. 761 · AL-BAIHAQI, SYU‘ABUL IMAN", INK, ACC, y=920, size=46, label="ATSAR", says="")
     card_outro(c, t, *T_OUT, INK, ACC, dy=-260)
     watermark(c, col=INK)
     return c
