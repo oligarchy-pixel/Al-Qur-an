@@ -1,0 +1,589 @@
+{
+ "n": 205,
+ "slug": "ep205-imam-al-fairuzabadi",
+ "epLabel": "MUSIM 21 · EPISOD 205",
+ "epTitle": "Episod 205",
+ "seriesSub": "Musim kedua puluh satu · cahaya Yaman dan Hadhramaut",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Fairuzabadi",
+  "sub": "rahimahullah · Pengarang al-Qamus al-Muhith",
+  "medal": "الفيروزآبادي",
+  "bioAr": "محمد بن يعقوب الفيروزآبادي"
+ },
+ "fullname": "Majd ad-Din Abu Thahir Muhammad bin Ya'qub bin Muhammad al-Fairuzabadi asy-Syirazi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Ya'qub"
+  ],
+  [
+   "Lahir",
+   "729 H · Kazarun"
+  ],
+  [
+   "Wafat",
+   "817 H · Zabid"
+  ],
+  [
+   "Jawatan",
+   "Qadhi Yaman"
+  ],
+  [
+   "Karya",
+   "Al-Qamus"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Kamus bahasa Arabnya",
+   "begitu masyhur sehingga",
+   "'qamus' bererti kamus."
+  ],
+  "globe": [
+   61.6,
+   24.6
+  ],
+  "points": [
+   [
+    51.65,
+    29.62
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    51.65,
+    29.62
+   ],
+   "label": "Kazarun · tempat lahir",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · menuntut ilmu",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · bermukim",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    43.32,
+    14.2
+   ],
+   "label": "Zabid · 817 H",
+   "hl": "887"
+  }
+ },
+ "cams": [
+  [
+   0,
+   61.6,
+   24.6,
+   330
+  ],
+  [
+   12.2,
+   56.62,
+   27.11,
+   330
+  ],
+  [
+   13.6,
+   51.65,
+   30.07,
+   330
+  ],
+  [
+   14.8,
+   51.65,
+   30.07,
+   5600
+  ],
+  [
+   41.4,
+   51.65,
+   30.07,
+   5700
+  ],
+  [
+   42.4,
+   43.97,
+   31.56,
+   840
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   60.2,
+   38.06,
+   27.46,
+   1027
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   41.58,
+   17.81,
+   1497
+  ],
+  [
+   95.6,
+   43.32,
+   14.65,
+   5400
+  ],
+  [
+   120,
+   43.32,
+   14.65,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KAZARUN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kazarun, dekat Syiraz, 729 H"
+    ],
+    [
+     25.5,
+     "Menghafal al-Qur'an pada usia tujuh"
+    ],
+    [
+     29.5,
+     "Belajar bahasa di Syiraz"
+    ],
+    [
+     34,
+     "Merantau menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "PENGEMBARA ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar di Baghdad dan Damsyik"
+    ],
+    [
+     46.5,
+     "Singgah di Kaherah dan Rum"
+    ],
+    [
+     51,
+     "Bermukim lama di Makkah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI YAMAN",
+   "items": [
+    [
+     61.8,
+     "Dijemput Sultan al-Asyraf ke Zabid"
+    ],
+    [
+     64.8,
+     "Dilantik Qadhi al-Qudhat Yaman"
+    ],
+    [
+     70,
+     "★ Menyusun al-Qamus al-Muhith"
+    ],
+    [
+     76,
+     "Kamus bahasa Arab yang ringkas dan luas"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "Basha'ir Dzawi at-Tamyiz, tafsir kalimah"
+    ],
+    [
+     84.2,
+     "Kitab tentang kosa kata al-Qur'an"
+    ],
+    [
+     89.5,
+     "Dikunjungi pelajar dari pelbagai negeri"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Zabid, 817 H"
+    ],
+    [
+     98.5,
+     "Usianya hampir sembilan puluh"
+    ],
+    [
+     102.5,
+     "★ 'Qamus' kini bermakna kamus"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-QAMUS AL-MUHITH",
+   "ar": "الْقَامُوسُ الْمُحِيطُ",
+   "tr": "\"Kamus bahasa Arab yang begitu masyhur sehingga namanya menjadi perkataan bagi kamus.\"",
+   "src": "Kitab al-Qamus al-Muhith"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "القاموس|المحيط",
+     "Al-Qamus al-Muhith",
+     "Kamus Arab",
+     0
+    ],
+    [
+     "بصائر|ذوي التمييز",
+     "Basha'ir Dzawi at-Tamyiz",
+     "Kosa kata al-Qur'an",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 88,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "729 – 817 H"
+  }
+ ],
+ "timeline": {
+  "start": 729,
+  "end": 817,
+  "unit": "H",
+  "markers": [
+   [
+    729,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    817,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   729,
+   736,
+   817
+  ],
+  "keys": [
+   [
+    0,
+    729
+   ],
+   [
+    21,
+    729
+   ],
+   [
+    34,
+    736
+   ],
+   [
+    43.6,
+    750
+   ],
+   [
+    61.8,
+    770
+   ],
+   [
+    80.5,
+    800
+   ],
+   [
+    94.5,
+    817
+   ],
+   [
+    120,
+    817
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "bahasa al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kami menurunkannya",
+   "sebagai al-Qur'an berbahasa Arab",
+   "agar kamu memahaminya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Yusuf, ayat 2",
+  "next": {
+   "label": "EPISOD 206",
+   "lines": [
+    "Dari India ke Kaherah,",
+    "pengarang",
+    "Taj al-'Arus"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nKamus bahasa Arabnya begitu masyhur sehingga 'qamus' bererti kamus."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh satu, episod dua ratus lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Fairuzabadi**, rahimahullah — pengarang al-Qamus al-Muhith."
+  ],
+  [
+   "Anak kazarun",
+   "0:21–0:42",
+   "Beliau lahir di Kazarun, dekat Syiraz, pada tahun tujuh ratus dua puluh sembilan Hijrah. Beliau menghafal al-Qur'an pada usia tujuh tahun, belajar bahasa di Syiraz, lalu merantau menuntut ilmu."
+  ],
+  [
+   "Pengembara ilmu",
+   "0:42–0:56",
+   "Beliau belajar di Baghdad dan Damsyik, singgah di Kaherah dan negeri Rum, kemudian bermukim lama di Makkah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta bahasa al-Qur'an."
+  ],
+  [
+   "Qadhi yaman",
+   "1:00–1:20",
+   "Sultan al-Asyraf menjemputnya ke Zabid dan melantiknya Qadhi al-Qudhat Yaman. Di sana beliau menyusun al-Qamus al-Muhith, kamus bahasa Arab yang ringkas tetapi luas."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Beliau juga mengarang Basha'ir Dzawi at-Tamyiz tentang kosa kata al-Qur'an, dan dikunjungi pelajar dari pelbagai negeri."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Zabid pada tahun lapan ratus tujuh belas Hijrah, dalam usia hampir sembilan puluh tahun. Kitabnya begitu masyhur sehingga 'qamus' kini bermakna kamus."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"* / /\nEpisod seterusnya: dari India ke Kaherah, pengarang Taj al-'Arus."
+  ]
+ ],
+ "pron": "**al-Fairuzabadi** (al-Fai-ru-za-ba-di), **Kazarun** (Ka-za-run), **al-Qamus** (al-Qa-mus).",
+ "notes": [
+  "Majd ad-Din Muhammad bin Ya'qub al-Fairuzabadi; lahir 729 H di Kazarun; wafat Syawal 817 H di Zabid — as-Sakhawi, *adh-Dhau' al-Lami'*; as-Suyuti, *Bughyat al-Wu'ah*.",
+  "Qadhi al-Qudhat Yaman di zaman Sultan al-Asyraf Isma'il ar-Rasuli.",
+  "Kata 'kamus' dalam bahasa Melayu berasal daripada nama kitab ini.",
+  "Ayat Yusuf 2."
+ ],
+ "refs": "As-Sakhawi, *adh-Dhau' al-Lami'*; as-Suyuti, *Bughyat al-Wu'ah*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama Parsi yang mengembara ke Baghdad, Damsyik dan Makkah, lalu menjadi Qadhi al-Qudhat Yaman di Zabid. Kitabnya al-Qamus al-Muhith begitu masyhur sehingga 'kamus' berasal daripada namanya.\n\nInilah Imam al-Fairuzabadi rahimahullah.\n\n\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 205\nIkuti untuk episod seterusnya.\n\n#alfairuzabadi #alqamusalmuhith #zabid #bahasaarab #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengarang Kamus yang Namanya Menjadi Kata: Imam al-Fairuzabadi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Kazarun lahirlah Muhammad bin Ya'qub, menghafal al-Qur'an pada umur tujuh tahun.\n\nSyahdan mengembaralah ia ke Baghdad, Damsyik dan Makkah, lalu dijemput raja menjadi qadhi di negeri Yaman.\n\nHatta disusunnya al-Qamus al-Muhith, hingga namanya menjadi kata 'kamus' dalam bahasa kita.\n\n\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 205\n#alfairuzabadi #hikayatulama #mengenalulama #yaman #bahasa"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 205",
+  "ar": "محمد بن يعقوب الفيروزآبادي",
+  "t1": "Imam ",
+  "t2": "al-Fairuzabadi",
+  "tag": "Pengarang al-Qamus",
+  "years": "729 – 817 H",
+  "doa": "rahimahullah",
+  "cam": [
+   43.97,
+   23.55,
+   906
+  ],
+  "hl": [
+   "364",
+   "760",
+   "682",
+   "887"
+  ],
+  "pts": {
+   "Kazarun": [
+    51.65,
+    29.62
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Zabid": [
+    43.32,
+    14.2
+   ]
+  },
+  "route": [
+   "Kazarun",
+   "Damsyik",
+   "Makkah",
+   "Zabid"
+  ],
+  "star": "Zabid",
+  "off": {
+   "Kazarun": [
+    0,
+    -24,
+    "center"
+   ],
+   "Damsyik": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Zabid": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
