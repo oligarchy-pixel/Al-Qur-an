@@ -1,0 +1,521 @@
+{
+ "n": 193,
+ "slug": "ep193-imam-ibnu-abidin",
+ "epLabel": "MUSIM 19 · EPISOD 193",
+ "epTitle": "Episod 193",
+ "seriesSub": "Musim kesembilan belas · pelita Syam dan Mesir",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu 'Abidin",
+  "sub": "rahimahullah · Pengarang Radd al-Muhtar",
+  "medal": "ابن عابدين",
+  "bioAr": "محمد أمين بن عمر عابدين"
+ },
+ "fullname": "Muhammad Amin bin 'Umar bin 'Abd al-'Aziz 'Abidin ad-Dimasyqi al-Hanafi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad Amin"
+  ],
+  [
+   "Lahir",
+   "1198 H · Damsyik"
+  ],
+  [
+   "Wafat",
+   "1252 H · Damsyik"
+  ],
+  [
+   "Mazhab",
+   "Hanafi"
+  ],
+  [
+   "Karya",
+   "Radd al-Muhtar"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Membaca al-Qur'an di kedai ayahnya,",
+   "lalu menjadi rujukan",
+   "mazhab Hanafi."
+  ],
+  "globe": [
+   46.3,
+   28.5
+  ],
+  "points": [
+   [
+    36.29,
+    33.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · kedai ayahnya",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · mengajar",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · 1252 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.3,
+   28.5,
+   330
+  ],
+  [
+   12.2,
+   41.3,
+   31.0,
+   330
+  ],
+  [
+   13.6,
+   36.29,
+   33.96,
+   330
+  ],
+  [
+   14.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   41.4,
+   36.29,
+   33.96,
+   5700
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   61.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   94,
+   36.29,
+   33.96,
+   6000
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DAMSYIK",
+   "items": [
+    [
+     21.5,
+     "Lahir di Damsyik, 1198 H"
+    ],
+    [
+     25.5,
+     "Ayahnya seorang pedagang"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an ketika kecil"
+    ],
+    [
+     34,
+     "Membaca al-Qur'an di kedai ayahnya"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar dengan Syeikh Sa'id al-Hamawi"
+    ],
+    [
+     46.5,
+     "Berguru dengan Syeikh Syakir al-'Aqqad"
+    ],
+    [
+     51,
+     "Berpindah daripada mazhab Syafi'i kepada Hanafi"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "FAQIH DAMSYIK",
+   "items": [
+    [
+     61.8,
+     "Mengajar dan berfatwa di Damsyik"
+    ],
+    [
+     64.8,
+     "Menjadi rujukan fatwa mazhab Hanafi"
+    ],
+    [
+     70,
+     "★ Radd al-Muhtar 'ala ad-Durr al-Mukhtar"
+    ],
+    [
+     76,
+     "Dikenali sebagai Hasyiah Ibnu 'Abidin"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "Al-'Uqud ad-Durriyyah, fatwa"
+    ],
+    [
+     84.2,
+     "Majmu' Rasa'il Ibnu 'Abidin"
+    ],
+    [
+     89.5,
+     "Hasyiah atas kitab usul dan tafsir"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Damsyik, 1252 H"
+    ],
+    [
+     98.5,
+     "Hasyiahnya disempurnakan anaknya"
+    ],
+    [
+     102.5,
+     "★ Rujukan utama fatwa Hanafi hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "RADD AL-MUHTAR",
+   "ar": "رَدُّ الْمُحْتَارِ|عَلَى الدُّرِّ الْمُخْتَارِ",
+   "tr": "\"Hasyiah atas ad-Durr al-Mukhtar — rujukan utama fatwa mazhab Hanafi pada zaman akhir.\"",
+   "src": "Kitab Radd al-Muhtar"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "رد|المحتار",
+     "Radd al-Muhtar",
+     "Fiqh Hanafi",
+     0
+    ],
+    [
+     "العقود|الدرية",
+     "Al-'Uqud ad-Durriyyah",
+     "Fatwa",
+     1
+    ],
+    [
+     "مجموع|الرسائل",
+     "Majmu' ar-Rasa'il",
+     "Risalah",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 54,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1198 – 1252 H"
+  }
+ ],
+ "timeline": {
+  "start": 1198,
+  "end": 1252,
+  "unit": "H",
+  "markers": [
+   [
+    1198,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1252,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1198,
+   1252
+  ],
+  "keys": [
+   [
+    0,
+    1198
+   ],
+   [
+    21,
+    1198
+   ],
+   [
+    34,
+    1210
+   ],
+   [
+    43.6,
+    1220
+   ],
+   [
+    61.8,
+    1235
+   ],
+   [
+    80.5,
+    1245
+   ],
+   [
+    94.5,
+    1252
+   ],
+   [
+    120,
+    1252
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَن يُؤْتَ الْحِكْمَةَ فَقَدْ أُوتِيَ خَيْرًا كَثِيرًا"
+  ],
+  "tr": [
+   "\"Sesiapa yang diberi hikmah,",
+   "sungguh dia telah diberi",
+   "kebaikan yang banyak.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Baqarah, ayat 269",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 19",
+   "lines": [
+    "Sepuluh ulama,",
+    "dari Beirut",
+    "hingga Damsyik"
+   ],
+   "q": false,
+   "cta": "Musim 20: Guru-guru Haramain. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nMembaca al-Qur'an di kedai ayahnya, lalu menjadi rujukan mazhab Hanafi."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kesembilan belas, episod seratus sembilan puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu 'Abidin**, rahimahullah — pengarang Radd al-Muhtar."
+  ],
+  [
+   "Anak damsyik",
+   "0:21–0:42",
+   "Beliau lahir di Damsyik pada tahun seribu seratus sembilan puluh lapan Hijrah. Ayahnya seorang pedagang. Ketika kecil beliau menghafal al-Qur'an dan membacanya di kedai ayahnya."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar dengan Syeikh Sa'id al-Hamawi dan Syeikh Syakir al-'Aqqad, lalu berpindah daripada mazhab Syafi'i kepada mazhab Hanafi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Faqih damsyik",
+   "1:00–1:20",
+   "Beliau mengajar dan berfatwa di Damsyik sehingga menjadi rujukan fatwa mazhab Hanafi. Beliau mengarang Radd al-Muhtar 'ala ad-Durr al-Mukhtar, yang dikenali sebagai Hasyiah Ibnu 'Abidin."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Beliau juga mengarang al-'Uqud ad-Durriyyah dalam fatwa, himpunan risalah, dan hasyiah atas kitab usul dan tafsir."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Damsyik pada tahun seribu dua ratus lima puluh dua Hijrah, dan hasyiahnya disempurnakan oleh anaknya. Radd al-Muhtar menjadi rujukan utama fatwa Hanafi hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 19: sepuluh ulama, dari Beirut hingga Damsyik. Musim 20: Guru-guru Haramain."
+  ]
+ ],
+ "pron": "**Ibnu 'Abidin** (Ib-nu 'A-bi-din), **Radd al-Muhtar** (Rad-dul Muh-tar), **ad-Durr al-Mukhtar** (ad-Dur-rul Mukh-tar).",
+ "notes": [
+  "Muhammad Amin bin 'Umar 'Abidin; lahir 1198 H di Damsyik; wafat 21 Rabiulakhir 1252 H di Damsyik — 'Abd ar-Razzaq al-Baithar, *Hilyat al-Basyar*; az-Zirikli, *al-A'lam*.",
+  "Kisah membaca al-Qur'an di kedai ayahnya dan berpindah ke mazhab Hanafi — Hilyat al-Basyar.",
+  "Radd al-Muhtar disempurnakan oleh anaknya 'Ala' ad-Din dalam Qurrat 'Uyun al-Akhyar.",
+  "Ayat al-Baqarah 269."
+ ],
+ "refs": "'Abd ar-Razzaq al-Baithar, *Hilyat al-Basyar*; az-Zirikli, *al-A'lam*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nFaqih Damsyik yang dahulu membaca al-Qur'an di kedai ayahnya. Hasyiahnya, Radd al-Muhtar, menjadi rujukan utama fatwa mazhab Hanafi hingga kini.\n\nInilah Imam Ibnu 'Abidin rahimahullah.\n\n\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 193 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#ibnuabidin #raddulmuhtar #damsyik #hanafi #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Anak Pedagang Damsyik yang Menjadi Rujukan Fatwa: Imam Ibnu 'Abidin rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di kota Damsyik lahirlah Muhammad Amin, anak seorang pedagang, yang membaca al-Qur'an di kedai ayahandanya.\n\nSyahdan berguru ia kepada ulama Damsyik dan berpindah kepada mazhab Hanafi.\n\nHatta dikarangnya Radd al-Muhtar, menjadi rujukan fatwa mazhab itu hingga ke hari ini.\n\nMaka tamatlah Musim 19. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 19 · Episod 193\n#ibnuabidin #hikayatulama #mengenalulama #hanafi #damsyik"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 193",
+  "ar": "محمد أمين بن عمر عابدين",
+  "t1": "Imam ",
+  "t2": "Ibnu 'Abidin",
+  "tag": "Pengarang Radd al-Muhtar",
+  "years": "1198 – 1252 H",
+  "doa": "rahimahullah",
+  "cam": [
+   36.29,
+   33.51,
+   2200
+  ],
+  "hl": [
+   "760"
+  ],
+  "pts": {
+   "Damsyik": [
+    36.29,
+    33.51
+   ]
+  },
+  "route": [
+   "Damsyik"
+  ],
+  "star": "Damsyik",
+  "off": {
+   "Damsyik": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
