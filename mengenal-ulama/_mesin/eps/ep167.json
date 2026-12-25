@@ -1,0 +1,550 @@
+{
+ "n": 167,
+ "slug": "ep167-ibnu-rusyd-al-jadd",
+ "epLabel": "MUSIM 17 · EPISOD 167",
+ "epTitle": "Episod 167",
+ "seriesSub": "Musim ketujuh belas · bintang Andalus dan Maghrib",
+ "name": {
+  "t1": "Qadhi ",
+  "t2": "Ibnu Rusyd al-Jadd",
+  "sub": "rahimahullah · Qadhi al-Jama'ah Cordoba",
+  "medal": "ابن رشد",
+  "bioAr": "محمد بن أحمد بن رشد"
+ },
+ "fullname": "Abu al-Walid Muhammad bin Ahmad bin Ahmad bin Rusyd al-Qurthubi (al-Jadd)",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Ahmad"
+  ],
+  [
+   "Lahir",
+   "450 H · Cordoba"
+  ],
+  [
+   "Wafat",
+   "520 H · Cordoba"
+  ],
+  [
+   "Jawatan",
+   "Qadhi al-Jama'ah"
+  ],
+  [
+   "Cucu",
+   "Ibnu Rusyd (Episod 27)"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Datuk kepada Ibnu Rusyd,",
+   "faqih besar Cordoba,",
+   "pengarang al-Bayan wa at-Tahsil."
+  ],
+  "globe": [
+   5.2,
+   32.9
+  ],
+  "points": [
+   [
+    -4.78,
+    37.88
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · tempat lahir",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Masjid Jamek Cordoba · mengajar",
+   "hl": "724"
+  },
+  "c": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · Qadhi al-Jama'ah",
+   "hl": "724"
+  },
+  "d": {
+   "ll": [
+    -7.99,
+    31.63
+   ],
+   "label": "Marrakesh · 520 H",
+   "hl": "504"
+  }
+ },
+ "cams": [
+  [
+   0,
+   5.2,
+   32.9,
+   330
+  ],
+  [
+   12.2,
+   0.21,
+   35.39,
+   330
+  ],
+  [
+   13.6,
+   -4.78,
+   38.33,
+   330
+  ],
+  [
+   14.8,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   41.4,
+   -4.78,
+   38.33,
+   5700
+  ],
+  [
+   43.6,
+   -4.78,
+   38.33,
+   5500
+  ],
+  [
+   59.4,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   61.8,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   94,
+   -4.78,
+   38.33,
+   6000
+  ],
+  [
+   94.8,
+   -6.38,
+   34.76,
+   1661
+  ],
+  [
+   95.6,
+   -7.99,
+   32.08,
+   5400
+  ],
+  [
+   120,
+   -7.99,
+   32.08,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK CORDOBA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Cordoba, 450 H"
+    ],
+    [
+     25.5,
+     "Belajar al-Qur'an dan fiqh sejak kecil"
+    ],
+    [
+     29.5,
+     "Berguru dengan ulama Cordoba"
+    ],
+    [
+     34,
+     "Mendalami mazhab Imam Malik"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "FAQIH CORDOBA",
+   "items": [
+    [
+     43.6,
+     "Mengajar di Masjid Jamek Cordoba"
+    ],
+    [
+     46.5,
+     "Menjadi rujukan fatwa penduduk Andalus"
+    ],
+    [
+     51,
+     "Antara muridnya, al-Qadhi 'Iyadh"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI AL-JAMA'AH",
+   "items": [
+    [
+     61.8,
+     "Dilantik Qadhi al-Jama'ah Cordoba, 511 H"
+    ],
+    [
+     64.8,
+     "Menjaga keadilan pada zaman al-Murabithun"
+    ],
+    [
+     70,
+     "★ Al-Bayan wa at-Tahsil: syarah al-'Utbiyyah"
+    ],
+    [
+     76,
+     "Meletak jawatan selepas beberapa tahun"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA BESAR",
+   "items": [
+    [
+     80.5,
+     "Al-Muqaddimat al-Mumahhidat"
+    ],
+    [
+     84.2,
+     "Fatwa-fatwanya dihimpunkan oleh muridnya"
+    ],
+    [
+     89.5,
+     "Kitab-kitabnya rujukan mazhab Maliki"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Ke Marrakesh menghadap Amir 'Ali bin Yusuf, 520 H"
+    ],
+    [
+     98.5,
+     "Pulang dan wafat di Cordoba tahun itu jua"
+    ],
+    [
+     102.5,
+     "★ Cucunya, Ibnu Rusyd, lahir pada tahun yang sama"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-BAYAN WA AT-TAHSIL",
+   "ar": "الْبَيَانُ وَالتَّحْصِيلُ",
+   "tr": "\"Syarah yang menghuraikan masalah-masalah al-'Utbiyyah, himpunan riwayat mazhab Maliki.\"",
+   "src": "Kitab al-Bayan wa at-Tahsil"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "البيان|والتحصيل",
+     "Al-Bayan wa at-Tahsil",
+     "Syarah al-'Utbiyyah",
+     0
+    ],
+    [
+     "المقدمات|الممهدات",
+     "Al-Muqaddimat",
+     "Pengantar fiqh",
+     1
+    ],
+    [
+     "فتاوى|ابن رشد",
+     "Fatawa Ibnu Rusyd",
+     "Himpunan fatwa",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 70,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "450 – 520 H"
+  }
+ ],
+ "timeline": {
+  "start": 450,
+  "end": 520,
+  "unit": "H",
+  "markers": [
+   [
+    450,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    520,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   450,
+   511,
+   520
+  ],
+  "keys": [
+   [
+    0,
+    450
+   ],
+   [
+    21,
+    450
+   ],
+   [
+    34,
+    470
+   ],
+   [
+    43.6,
+    490
+   ],
+   [
+    61.8,
+    511
+   ],
+   [
+    80.5,
+    515
+   ],
+   [
+    94.5,
+    520
+   ],
+   [
+    120,
+    520
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "keadilan"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ"
+  ],
+  "tr": [
+   "\"Apabila kamu menghukum",
+   "di antara manusia, hendaklah",
+   "kamu menghukum dengan adil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nisa', ayat 58",
+  "next": {
+   "label": "EPISOD 168",
+   "lines": [
+    "Murid al-Ghazali",
+    "dari Seville,",
+    "pengarang Ahkam al-Qur'an"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nDatuk kepada Ibnu Rusyd, faqih besar Cordoba, pengarang al-Bayan wa at-Tahsil."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketujuh belas, episod seratus enam puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Qadhi Ibnu Rusyd al-Jadd**, rahimahullah — qadhi al-Jama'ah Cordoba."
+  ],
+  [
+   "Anak cordoba",
+   "0:21–0:42",
+   "Beliau lahir di Cordoba pada tahun empat ratus lima puluh Hijrah. Sejak kecil beliau belajar al-Qur'an dan fiqh, berguru dengan ulama Cordoba, dan mendalami mazhab Imam Malik."
+  ],
+  [
+   "Faqih cordoba",
+   "0:42–0:56",
+   "Beliau mengajar di Masjid Jamek Cordoba dan menjadi rujukan fatwa penduduk Andalus. Antara muridnya ialah al-Qadhi 'Iyadh."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta keadilan."
+  ],
+  [
+   "Qadhi al-jama'ah",
+   "1:00–1:20",
+   "Pada tahun lima ratus sebelas Hijrah beliau dilantik Qadhi al-Jama'ah Cordoba dan menjaga keadilan pada zaman al-Murabithun. Beliau mengarang al-Bayan wa at-Tahsil, syarah al-'Utbiyyah, lalu meletak jawatan selepas beberapa tahun."
+  ],
+  [
+   "Karya besar",
+   "1:20–1:34",
+   "Beliau juga mengarang al-Muqaddimat al-Mumahhidat, dan fatwa-fatwanya dihimpunkan oleh muridnya. Kitab-kitabnya menjadi rujukan mazhab Maliki."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Pada tahun lima ratus dua puluh Hijrah beliau ke Marrakesh menghadap Amir 'Ali bin Yusuf, lalu pulang dan wafat di Cordoba pada tahun itu jua. Pada tahun yang sama lahirlah cucunya, Ibnu Rusyd yang masyhur."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"* / /\nEpisod seterusnya: murid al-Ghazali dari Seville, pengarang Ahkam al-Qur'an."
+  ]
+ ],
+ "pron": "**Ibnu Rusyd** (Ib-nu Rusyd), **al-Jadd** (al-Jadd, bermaksud datuk), **al-'Utbiyyah** (al-'Ut-biy-yah).",
+ "notes": [
+  "Abu al-Walid Muhammad bin Ahmad bin Rusyd (al-Jadd, 'si datuk'); lahir Syawal 450 H, wafat Zulkaedah 520 H di Cordoba — al-Qadhi 'Iyadh, *al-Ghunyah*; adz-Dzahabi, *Siyar*.",
+  "Qadhi al-Jama'ah Cordoba dari 511 H hingga meletak jawatan pada 515 H.",
+  "Ke Marrakesh menghadap Amir 'Ali bin Yusuf bin Tasyfin pada 520 H.",
+  "Cucunya, Abu al-Walid Ibnu Rusyd (Episod 27), lahir pada 520 H.",
+  "Ayat an-Nisa' 58."
+ ],
+ "refs": "Al-Qadhi 'Iyadh, *al-Ghunyah*; adz-Dzahabi, *Siyar A'lam an-Nubala'*; Ibnu Farhun, *ad-Dibaj al-Mudzahhab*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nDatuk kepada Ibnu Rusyd ahli falsafah: seorang faqih besar Cordoba dan Qadhi al-Jama'ahnya. Beliau mengarang al-Bayan wa at-Tahsil dan al-Muqaddimat, rujukan mazhab Maliki.\n\nInilah Qadhi Ibnu Rusyd al-Jadd rahimahullah.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 167\nIkuti untuk episod seterusnya.\n\n#ibnurusyd #ibnurusydaljadd #cordoba #maliki #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Qadhi Cordoba, Datuk kepada Ibnu Rusyd: Abu al-Walid Ibnu Rusyd al-Jadd rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Cordoba lahirlah Muhammad bin Ahmad bin Rusyd, lalu diselaminya mazhab Imam Malik hingga menjadi tempat rujukan.\n\nSyahdan dilantiklah ia menjadi Qadhi al-Jama'ah, menghukum dengan adil, dan dikarangnya kitab al-Bayan wa at-Tahsil.\n\nHatta pada tahun wafatnya, lahirlah cucundanya yang kelak masyhur di seluruh dunia dengan nama Ibnu Rusyd jua.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 167\n#ibnurusyd #hikayatulama #mengenalulama #andalus #cordoba"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 167",
+  "ar": "محمد بن أحمد بن رشد",
+  "t1": "Qadhi ",
+  "t2": "Ibnu Rusyd al-Jadd",
+  "tag": "Qadhi al-Jama'ah Cordoba",
+  "years": "450 – 520 H",
+  "doa": "rahimahullah",
+  "cam": [
+   -6.38,
+   34.46,
+   1860
+  ],
+  "hl": [
+   "724",
+   "504"
+  ],
+  "pts": {
+   "Cordoba": [
+    -4.78,
+    37.88
+   ],
+   "Marrakesh": [
+    -7.99,
+    31.63
+   ]
+  },
+  "route": [
+   "Cordoba",
+   "Marrakesh"
+  ],
+  "star": "Marrakesh",
+  "off": {
+   "Cordoba": [
+    0,
+    -24,
+    "center"
+   ],
+   "Marrakesh": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
