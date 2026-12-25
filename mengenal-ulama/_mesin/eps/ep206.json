@@ -1,0 +1,561 @@
+{
+ "n": 206,
+ "slug": "ep206-murtadha-az-zabidi",
+ "epLabel": "MUSIM 21 · EPISOD 206",
+ "epTitle": "Episod 206",
+ "seriesSub": "Musim kedua puluh satu · cahaya Yaman dan Hadhramaut",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Murtadha az-Zabidi",
+  "sub": "rahimahullah · Pengarang Taj al-'Arus",
+  "medal": "الزبيدي",
+  "bioAr": "محمد مرتضى الزبيدي"
+ },
+ "fullname": "Abu al-Faidh Muhammad bin Muhammad bin 'Abd ar-Razzaq al-Husaini, Murtadha az-Zabidi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad Murtadha"
+  ],
+  [
+   "Lahir",
+   "1145 H · Bilgram"
+  ],
+  [
+   "Wafat",
+   "1205 H · Kaherah"
+  ],
+  [
+   "Bidang",
+   "Bahasa, hadith"
+  ],
+  [
+   "Karya",
+   "Taj al-'Arus"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Dari India ke Yaman,",
+   "lalu Kaherah: syarah kamus",
+   "yang paling luas."
+  ],
+  "globe": [
+   90.0,
+   22.2
+  ],
+  "points": [
+   [
+    80.03,
+    27.17
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    80.03,
+    27.17
+   ],
+   "label": "Bilgram, India · tempat lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    43.32,
+    14.2
+   ],
+   "label": "Zabid · menuntut ilmu",
+   "hl": "887"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · menetap",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 1205 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   90.0,
+   22.2,
+   330
+  ],
+  [
+   12.2,
+   85.02,
+   24.69,
+   330
+  ],
+  [
+   13.6,
+   80.03,
+   27.62,
+   330
+  ],
+  [
+   14.8,
+   80.03,
+   27.62,
+   5600
+  ],
+  [
+   41.4,
+   80.03,
+   27.62,
+   5700
+  ],
+  [
+   42.4,
+   61.67,
+   20.69,
+   380
+  ],
+  [
+   43.6,
+   43.32,
+   14.65,
+   5500
+  ],
+  [
+   59.4,
+   43.32,
+   14.65,
+   5600
+  ],
+  [
+   60.2,
+   37.28,
+   22.12,
+   684
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BILGRAM",
+   "items": [
+    [
+     21.5,
+     "Lahir di Bilgram, India, 1145 H"
+    ],
+    [
+     25.5,
+     "Daripada keturunan Husaini"
+    ],
+    [
+     29.5,
+     "Belajar dengan ulama India"
+    ],
+    [
+     34,
+     "Berguru dengan Syah Waliyullah ad-Dihlawi"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DI ZABID",
+   "items": [
+    [
+     43.6,
+     "Merantau ke Yaman"
+    ],
+    [
+     46.5,
+     "Belajar lama di Zabid, maka digelar az-Zabidi"
+    ],
+    [
+     51,
+     "Menunaikan haji dan belajar di Hijaz"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DI KAHERAH",
+   "items": [
+    [
+     61.8,
+     "Menetap di Kaherah, 1167 H"
+    ],
+    [
+     64.8,
+     "Majlis hadithnya dihadiri pembesar"
+    ],
+    [
+     70,
+     "★ Taj al-'Arus, syarah al-Qamus"
+    ],
+    [
+     76,
+     "Kamus Arab yang paling luas"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "Ithaf as-Sadah al-Muttaqin, syarah Ihya'"
+    ],
+    [
+     84.2,
+     "Risalah dalam hadith dan sanad"
+    ],
+    [
+     89.5,
+     "Murid datang dari Maghrib hingga Hindi"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah kerana taun, 1205 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di Kaherah"
+    ],
+    [
+     102.5,
+     "★ Taj al-'Arus rujukan bahasa hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "TAJ AL-'ARUS",
+   "ar": "تَاجُ الْعَرُوسِ|مِنْ جَوَاهِرِ الْقَامُوسِ",
+   "tr": "\"Syarah al-Qamus al-Muhith — kamus bahasa Arab yang paling luas, disiapkan dalam empat belas tahun.\"",
+   "src": "Kitab Taj al-'Arus"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "تاج|العروس",
+     "Taj al-'Arus",
+     "Kamus Arab",
+     0
+    ],
+    [
+     "إتحاف|السادة المتقين",
+     "Ithaf as-Sadah al-Muttaqin",
+     "Syarah Ihya'",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 60,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1145 – 1205 H"
+  }
+ ],
+ "timeline": {
+  "start": 1145,
+  "end": 1205,
+  "unit": "H",
+  "markers": [
+   [
+    1145,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1205,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1145,
+   1167,
+   1181,
+   1205
+  ],
+  "keys": [
+   [
+    0,
+    1145
+   ],
+   [
+    21,
+    1145
+   ],
+   [
+    34,
+    1160
+   ],
+   [
+    43.6,
+    1167
+   ],
+   [
+    61.8,
+    1181
+   ],
+   [
+    80.5,
+    1195
+   ],
+   [
+    94.5,
+    1205
+   ],
+   [
+    120,
+    1205
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "bahasa al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ"
+  ],
+  "tr": [
+   "\"Bacalah",
+   "dengan nama Tuhanmu",
+   "yang menciptakan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-'Alaq, ayat 1",
+  "next": {
+   "label": "EPISOD 207",
+   "lines": [
+    "Mufti Hadhramaut,",
+    "pengarang",
+    "Bughyat al-Mustarsyidin"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nDari India ke Yaman, lalu Kaherah: syarah kamus yang paling luas."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh satu, episod dua ratus enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Murtadha az-Zabidi**, rahimahullah — pengarang Taj al-'Arus."
+  ],
+  [
+   "Anak bilgram",
+   "0:21–0:42",
+   "Beliau lahir di Bilgram, India, pada tahun seribu seratus empat puluh lima Hijrah, daripada keturunan Husaini. Beliau belajar dengan ulama India, dan berguru dengan Syah Waliyullah ad-Dihlawi."
+  ],
+  [
+   "Di zabid",
+   "0:42–0:56",
+   "Beliau merantau ke Yaman dan belajar lama di Zabid, sehingga digelar az-Zabidi. Beliau juga menunaikan haji dan belajar di Hijaz."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta bahasa al-Qur'an."
+  ],
+  [
+   "Di kaherah",
+   "1:00–1:20",
+   "Pada tahun seribu seratus enam puluh tujuh Hijrah beliau menetap di Kaherah, dan majlis hadithnya dihadiri para pembesar. Beliau menyusun Taj al-'Arus, syarah al-Qamus al-Muhith, kamus bahasa Arab yang paling luas."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Beliau juga mengarang Ithaf as-Sadah al-Muttaqin, syarah Ihya' 'Ulum ad-Din, dan murid-muridnya datang dari Maghrib hingga ke Hindi."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah kerana taun pada tahun seribu dua ratus lima Hijrah. Taj al-'Arus kekal menjadi rujukan bahasa Arab hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Bacalah dengan nama Tuhanmu yang menciptakan.\"* / /\nEpisod seterusnya: mufti Hadhramaut, pengarang Bughyat al-Mustarsyidin."
+  ]
+ ],
+ "pron": "**az-Zabidi** (az-Za-bi-di), **Bilgram** (Bil-gram), **Taj al-'Arus** (Taj al-'A-rus).",
+ "notes": [
+  "Muhammad Murtadha az-Zabidi; lahir 1145 H di Bilgram, India; wafat Syaaban 1205 H di Kaherah kerana taun — al-Jabarti, *'Aja'ib al-Atsar*.",
+  "Murid Syah Waliyullah ad-Dihlawi (Episod 10); menetap di Kaherah sejak 1167 H.",
+  "Taj al-'Arus disiapkan pada 1181 H selepas kira-kira empat belas tahun — al-Jabarti.",
+  "Ayat al-'Alaq 1."
+ ],
+ "refs": "Al-Jabarti, *'Aja'ib al-Atsar fi at-Tarajim wa al-Akhbar*; al-Kattani, *Fihris al-Faharis*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama dari Bilgram, India, yang belajar di Zabid, Yaman, lalu menetap di Kaherah. Taj al-'Arus karyanya ialah kamus Arab yang paling luas, dan Ithaf as-Sadah syarah Ihya' al-Ghazali.\n\nInilah Imam Murtadha az-Zabidi rahimahullah.\n\n\"Bacalah dengan nama Tuhanmu yang menciptakan.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 206\nIkuti untuk episod seterusnya.\n\n#murtadhaazzabidi #tajularus #kaherah #bahasaarab #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ulama Hindi yang Mensyarah Kamus: Imam Murtadha az-Zabidi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Bilgram di benua Hindi lahirlah Muhammad Murtadha, berguru kepada Syah Waliyullah ad-Dihlawi.\n\nSyahdan merantaulah ia ke Zabid di Yaman, lalu menetap di Kaherah.\n\nHatta disusunnya Taj al-'Arus, kamus bahasa Arab yang terluas, dan disyarahnya Ihya' Imam al-Ghazali.\n\n\"Bacalah dengan nama Tuhanmu yang menciptakan.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 206\n#murtadhaazzabidi #hikayatulama #mengenalulama #kaherah #bahasa"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 206",
+  "ar": "محمد مرتضى الزبيدي",
+  "t1": "Imam ",
+  "t2": "Murtadha az-Zabidi",
+  "tag": "Pengarang Taj al-'Arus",
+  "years": "1145 – 1205 H",
+  "doa": "rahimahullah",
+  "cam": [
+   55.63,
+   21.82,
+   528
+  ],
+  "hl": [
+   "356",
+   "887",
+   "818"
+  ],
+  "pts": {
+   "Bilgram": [
+    80.03,
+    27.17
+   ],
+   "Zabid": [
+    43.32,
+    14.2
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Bilgram",
+   "Zabid",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Bilgram": [
+    0,
+    -24,
+    "center"
+   ],
+   "Zabid": [
+    0,
+    30,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
