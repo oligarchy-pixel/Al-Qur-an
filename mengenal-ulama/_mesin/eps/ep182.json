@@ -1,0 +1,556 @@
+{
+ "n": 182,
+ "slug": "ep182-abdul-haq-ad-dihlawi",
+ "epLabel": "MUSIM 18 · EPISOD 182",
+ "epTitle": "Episod 182",
+ "seriesSub": "Musim kelapan belas · cahaya dari Timur",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Abd al-Haqq ad-Dihlawi",
+  "sub": "rahimahullah · Muhaddith India",
+  "medal": "الدهلوي",
+  "bioAr": "عبد الحق المحدث الدهلوي"
+ },
+ "fullname": "Syeikh 'Abd al-Haqq bin Saif ad-Din al-Muhaddith ad-Dihlawi al-Bukhari",
+ "bio": [
+  [
+   "Nama",
+   "'Abd al-Haqq"
+  ],
+  [
+   "Lahir",
+   "958 H · Delhi"
+  ],
+  [
+   "Wafat",
+   "1052 H · Delhi"
+  ],
+  [
+   "Bidang",
+   "Hadith"
+  ],
+  [
+   "Guru",
+   "'Abd al-Wahhab al-Muttaqi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Membawa pulang ilmu hadith",
+   "dari Makkah ke Delhi,",
+   "dan menghidupkannya di India."
+  ],
+  "globe": [
+   87.2,
+   23.6
+  ],
+  "points": [
+   [
+    77.21,
+    28.63
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    77.21,
+    28.63
+   ],
+   "label": "Delhi · tempat lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · berguru",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    77.21,
+    28.63
+   ],
+   "label": "Delhi · mengajar hadith",
+   "hl": "356"
+  },
+  "d": {
+   "ll": [
+    77.21,
+    28.63
+   ],
+   "label": "Delhi · 1052 H",
+   "hl": "356"
+  }
+ },
+ "cams": [
+  [
+   0,
+   87.2,
+   23.6,
+   330
+  ],
+  [
+   12.2,
+   82.2,
+   26.12,
+   330
+  ],
+  [
+   13.6,
+   77.21,
+   29.08,
+   330
+  ],
+  [
+   14.8,
+   77.21,
+   29.08,
+   5600
+  ],
+  [
+   41.4,
+   77.21,
+   29.08,
+   5700
+  ],
+  [
+   42.4,
+   58.52,
+   25.02,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   58.52,
+   25.02,
+   380
+  ],
+  [
+   61.8,
+   77.21,
+   29.08,
+   5600
+  ],
+  [
+   94,
+   77.21,
+   29.08,
+   6000
+  ],
+  [
+   120,
+   77.21,
+   29.08,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DELHI",
+   "items": [
+    [
+     21.5,
+     "Lahir di Delhi, Muharam 958 H"
+    ],
+    [
+     25.5,
+     "Dididik ayahnya, Syeikh Saif ad-Din"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an dan belajar bahasa Arab"
+    ],
+    [
+     34,
+     "Menguasai ilmu-ilmu asas sejak remaja"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE HIJAZ",
+   "items": [
+    [
+     43.6,
+     "Berangkat ke Hijaz, 996 H"
+    ],
+    [
+     46.5,
+     "Berguru dengan Syeikh 'Abd al-Wahhab al-Muttaqi"
+    ],
+    [
+     51,
+     "Mendalami hadith di Makkah dan Madinah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MENGHIDUPKAN HADITH",
+   "items": [
+    [
+     61.8,
+     "Pulang ke Delhi, 1000 H"
+    ],
+    [
+     64.8,
+     "Membuka pengajian hadith di Delhi"
+    ],
+    [
+     70,
+     "★ Asy'i''at al-Lama'at, syarah Misykat dalam Parsi"
+    ],
+    [
+     76,
+     "Murid-muridnya menyebarkan hadith di India"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "Lama'at at-Tanqih, syarah Misykat dalam Arab"
+    ],
+    [
+     84.2,
+     "Madarij an-Nubuwwah, sirah Nabi ﷺ"
+    ],
+    [
+     89.5,
+     "Akhbar al-Akhyar, riwayat wali-wali India"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Delhi, 1052 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di Delhi"
+    ],
+    [
+     102.5,
+     "★ Dikenang sebagai pembuka ilmu hadith di India"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "ASY'I''AT AL-LAMA'AT",
+   "ar": "أَشِعَّةُ اللَّمَعَاتِ",
+   "tr": "\"Syarah Misykat al-Mashabih dalam bahasa Parsi, membuka pintu hadith kepada umat di India.\"",
+   "src": "Kitab Asy'i''at al-Lama'at"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أشعة|اللمعات",
+     "Asy'i''at al-Lama'at",
+     "Syarah Misykat (Parsi)",
+     0
+    ],
+    [
+     "لمعات|التنقيح",
+     "Lama'at at-Tanqih",
+     "Syarah Misykat (Arab)",
+     1
+    ],
+    [
+     "مدارج|النبوة",
+     "Madarij an-Nubuwwah",
+     "Sirah Nabi",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 94,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "958 – 1052 H"
+  }
+ ],
+ "timeline": {
+  "start": 958,
+  "end": 1052,
+  "unit": "H",
+  "markers": [
+   [
+    958,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1052,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   958,
+   996,
+   1000,
+   1052
+  ],
+  "keys": [
+   [
+    0,
+    958
+   ],
+   [
+    21,
+    958
+   ],
+   [
+    34,
+    975
+   ],
+   [
+    43.6,
+    996
+   ],
+   [
+    61.8,
+    1000
+   ],
+   [
+    80.5,
+    1020
+   ],
+   [
+    94.5,
+    1052
+   ],
+   [
+    120,
+    1052
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "hadith Nabi ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا"
+  ],
+  "tr": [
+   "\"Apa yang dibawa Rasul kepadamu,",
+   "ambillah; dan apa yang dilarangnya,",
+   "tinggalkanlah.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hasyr, ayat 7",
+  "next": {
+   "label": "EPISOD 183",
+   "lines": [
+    "Mujaddid Alf Tsani,",
+    "dipenjara",
+    "di Gwalior"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nMembawa pulang ilmu hadith dari Makkah ke Delhi, dan menghidupkannya di India."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kelapan belas, episod seratus lapan puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Abd al-Haqq ad-Dihlawi**, rahimahullah — muhaddith India."
+  ],
+  [
+   "Anak delhi",
+   "0:21–0:42",
+   "Beliau lahir di Delhi pada bulan Muharam tahun sembilan ratus lima puluh lapan Hijrah. Beliau dididik ayahnya, Syeikh Saif ad-Din, menghafal al-Qur'an, belajar bahasa Arab, dan menguasai ilmu-ilmu asas sejak remaja."
+  ],
+  [
+   "Ke hijaz",
+   "0:42–0:56",
+   "Pada tahun sembilan ratus sembilan puluh enam Hijrah beliau berangkat ke Hijaz, berguru dengan Syeikh 'Abd al-Wahhab al-Muttaqi, dan mendalami hadith di Makkah dan Madinah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta hadith Nabi ﷺ."
+  ],
+  [
+   "Menghidupkan hadith",
+   "1:00–1:20",
+   "Pada tahun seribu Hijrah beliau pulang ke Delhi dan membuka pengajian hadith. Beliau mengarang Asy'i''at al-Lama'at, syarah Misykat al-Mashabih dalam bahasa Parsi, dan murid-muridnya menyebarkan hadith di seluruh India."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Beliau juga mengarang Lama'at at-Tanqih dalam bahasa Arab, Madarij an-Nubuwwah tentang sirah Nabi ﷺ, dan Akhbar al-Akhyar tentang riwayat wali-wali India."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Delhi pada tahun seribu lima puluh dua Hijrah dan dikebumikan di sana. Beliau dikenang sebagai pembuka ilmu hadith di India."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"* / /\nEpisod seterusnya: mujaddid Alf Tsani, dipenjara di Gwalior."
+  ]
+ ],
+ "pron": "**ad-Dihlawi** (ad-Dih-la-wi), **Misykat** (Misy-kat), **al-Lama'at** (al-La-ma-'at).",
+ "notes": [
+  "Syeikh 'Abd al-Haqq al-Muhaddith ad-Dihlawi; lahir Muharam 958 H di Delhi; wafat 1052 H di Delhi — 'Abd al-Hayy al-Hasani, *Nuzhat al-Khawathir*.",
+  "Di Hijaz 996–1000 H; berguru dengan Syeikh 'Abd al-Wahhab al-Muttaqi, murid Syeikh 'Ali al-Muttaqi (Episod 180).",
+  "Karya: Asy'i''at al-Lama'at (Parsi), Lama'at at-Tanqih (Arab), Madarij an-Nubuwwah, Akhbar al-Akhyar.",
+  "Ayat al-Hasyr 7."
+ ],
+ "refs": "'Abd al-Hayy al-Hasani, *Nuzhat al-Khawathir*; mukadimah *Akhbar al-Akhyar*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nMuhaddith Delhi yang berguru di Makkah, lalu pulang menghidupkan ilmu hadith di India. Syarah Misykat karyanya dalam bahasa Parsi dan Arab dikaji hingga kini.\n\nInilah Syeikh 'Abd al-Haqq ad-Dihlawi rahimahullah.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"\n\nMengenal Ulama Dunia · Musim 18 · Episod 182\nIkuti untuk episod seterusnya.\n\n#abdulhaqdihlawi #muhaddith #delhi #hadith #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Muhaddith Delhi yang Membawa Pulang Ilmu Hadith: Syeikh 'Abd al-Haqq ad-Dihlawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di kota Delhi lahirlah 'Abd al-Haqq, dididik ayahandanya dengan ilmu dan adab.\n\nSyahdan berangkatlah ia ke Hijaz menadah hadith daripada Syeikh 'Abd al-Wahhab al-Muttaqi.\n\nHatta kembalilah ia ke Delhi membuka pengajian, dan dikarangnya syarah Misykat yang dibaca umat di negeri Hindi.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"\n\nMengenal Ulama Dunia · Musim 18 · Episod 182\n#abdulhaqdihlawi #hikayatulama #mengenalulama #hindi #hadith"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 182",
+  "ar": "عبد الحق المحدث الدهلوي",
+  "t1": "Syeikh ",
+  "t2": "'Abd al-Haqq ad-Dihlawi",
+  "tag": "Muhaddith India",
+  "years": "958 – 1052 H",
+  "doa": "rahimahullah",
+  "cam": [
+   58.52,
+   24.72,
+   661
+  ],
+  "hl": [
+   "356",
+   "682"
+  ],
+  "pts": {
+   "Delhi": [
+    77.21,
+    28.63
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Delhi",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Delhi": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
