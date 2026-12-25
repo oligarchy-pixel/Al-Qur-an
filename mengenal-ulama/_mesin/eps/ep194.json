@@ -1,0 +1,541 @@
+{
+ "n": 194,
+ "slug": "ep194-syeikh-ahmad-al-qusyasyi",
+ "epLabel": "MUSIM 20 · EPISOD 194",
+ "epTitle": "Episod 194",
+ "seriesSub": "Musim kedua puluh · guru-guru Haramain",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ahmad al-Qusyasyi",
+  "sub": "rahimahullah · Guru Syeikh Abdurrauf as-Singkili",
+  "medal": "القشاشي",
+  "bioAr": "أحمد بن محمد القشاشي"
+ },
+ "fullname": "Shafiy ad-Din Ahmad bin Muhammad bin Yunus ad-Dajani al-Qusyasyi al-Madani",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "991 H · Madinah"
+  ],
+  [
+   "Wafat",
+   "1071 H · Madinah"
+  ],
+  [
+   "Tarekat",
+   "Syattariyyah"
+  ],
+  [
+   "Murid",
+   "As-Singkili"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Gurunya ulama Aceh,",
+   "yang membawa tarekat",
+   "ke Tanah Melayu."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    43.32,
+    14.2
+   ],
+   "label": "Yaman · merantau",
+   "hl": "887"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · mengajar",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 1071 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   42.4,
+   41.47,
+   19.34,
+   1161
+  ],
+  [
+   43.6,
+   43.32,
+   14.65,
+   5500
+  ],
+  [
+   59.4,
+   43.32,
+   14.65,
+   5600
+  ],
+  [
+   60.2,
+   41.47,
+   19.34,
+   1161
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MADINAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Madinah, 991 H"
+    ],
+    [
+     25.5,
+     "Keluarganya berasal dari Palestin"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an di Kota Nabi ﷺ"
+    ],
+    [
+     34,
+     "Belajar dengan ulama Madinah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MERANTAU KE YAMAN",
+   "items": [
+    [
+     43.6,
+     "Mengikut ayahnya ke Yaman"
+    ],
+    [
+     46.5,
+     "Berguru dengan ulama Yaman"
+    ],
+    [
+     51,
+     "Pulang ke Madinah menyambung pengajian"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU DI MADINAH",
+   "items": [
+    [
+     61.8,
+     "Berguru dengan Ahmad asy-Syinnawi"
+    ],
+    [
+     64.8,
+     "Menjadi syeikh tarekat Syattariyyah"
+    ],
+    [
+     70,
+     "★ Guru Syeikh Abdurrauf as-Singkili dari Aceh"
+    ],
+    [
+     76,
+     "Murid datang dari Hindi hingga Jawi"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "As-Simth al-Majid tentang tarekat"
+    ],
+    [
+     84.2,
+     "Risalah-risalah dalam tasawuf"
+    ],
+    [
+     89.5,
+     "Mengajar hadith dan fiqh"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Madinah, 1071 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di al-Baqi'"
+    ],
+    [
+     102.5,
+     "★ Silsilahnya sampai ke Nusantara"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "GURU ULAMA JAWI",
+   "ar": "أُسْتَاذُ عُلَمَاءِ الْجَاوِي",
+   "tr": "\"Di majlisnya di Madinah, Syeikh Abdurrauf as-Singkili belajar bertahun-tahun sebelum pulang ke Aceh.\"",
+   "src": "Sejarah jaringan ulama Haramain"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "KARYA BELIAU",
+   "books": [
+    [
+     "السمط|المجيد",
+     "As-Simth al-Majid",
+     "Tasawuf",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 80,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "991 – 1071 H"
+  }
+ ],
+ "timeline": {
+  "start": 991,
+  "end": 1071,
+  "unit": "H",
+  "markers": [
+   [
+    991,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1071,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   991,
+   1071
+  ],
+  "keys": [
+   [
+    0,
+    991
+   ],
+   [
+    21,
+    991
+   ],
+   [
+    34,
+    1005
+   ],
+   [
+    43.6,
+    1020
+   ],
+   [
+    61.8,
+    1040
+   ],
+   [
+    80.5,
+    1060
+   ],
+   [
+    94.5,
+    1071
+   ],
+   [
+    120,
+    1071
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Haramain"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ"
+  ],
+  "tr": [
+   "\"Serulah ke jalan Tuhanmu",
+   "dengan hikmah",
+   "dan nasihat yang baik.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 125",
+  "next": {
+   "label": "EPISOD 195",
+   "lines": [
+    "Dari Kurdistan,",
+    "guru ulama Jawi",
+    "di Madinah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nGurunya ulama Aceh, yang membawa tarekat ke Tanah Melayu."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh — Guru-guru Haramain — episod seratus sembilan puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ahmad al-Qusyasyi**, rahimahullah — guru Syeikh Abdurrauf as-Singkili."
+  ],
+  [
+   "Anak madinah",
+   "0:21–0:42",
+   "Beliau lahir di Madinah pada tahun sembilan ratus sembilan puluh satu Hijrah, daripada keluarga yang berasal dari Palestin. Beliau menghafal al-Qur'an di Kota Nabi ﷺ dan belajar dengan ulama Madinah."
+  ],
+  [
+   "Merantau ke yaman",
+   "0:42–0:56",
+   "Beliau mengikut ayahnya ke Yaman, berguru dengan ulama di sana, lalu pulang ke Madinah menyambung pengajian."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Haramain."
+  ],
+  [
+   "Guru di madinah",
+   "1:00–1:20",
+   "Beliau berguru dengan Syeikh Ahmad asy-Syinnawi dan menjadi syeikh tarekat Syattariyyah. Antara muridnya ialah Syeikh Abdurrauf as-Singkili dari Aceh, dan muridnya datang dari Hindi hingga ke negeri Jawi."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Beliau mengarang as-Simth al-Majid dan risalah-risalah dalam tasawuf, serta mengajar hadith dan fiqh."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Madinah pada tahun seribu tujuh puluh satu Hijrah dan dikebumikan di al-Baqi'. Melalui murid-muridnya, silsilahnya sampai ke Nusantara."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"* / /\nEpisod seterusnya: dari Kurdistan, guru ulama Jawi di Madinah."
+  ]
+ ],
+ "pron": "**al-Qusyasyi** (al-Qu-sya-syi), **Syattariyyah** (Syat-ta-riy-yah), **as-Simth** (as-Simth).",
+ "notes": [
+  "Shafiy ad-Din Ahmad bin Muhammad al-Qusyasyi; lahir 991 H di Madinah; wafat 1071 H di Madinah — al-Muhibbi, *Khulashat al-Atsar*.",
+  "Guru Syeikh 'Abdurrauf as-Singkili (Episod 31) — Azyumardi Azra, *Jaringan Ulama Timur Tengah dan Kepulauan Nusantara*.",
+  "Ayat an-Nahl 125."
+ ],
+ "refs": "Al-Muhibbi, *Khulashat al-Atsar*; Azyumardi Azra, *Jaringan Ulama Timur Tengah dan Kepulauan Nusantara*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUlama Madinah dan syeikh tarekat Syattariyyah. Di majlisnya Syeikh Abdurrauf as-Singkili belajar bertahun-tahun sebelum pulang ke Aceh.\n\nInilah Syeikh Ahmad al-Qusyasyi rahimahullah.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 194\nIkuti untuk episod seterusnya.\n\n#alqusyasyi #madinah #assingkili #ulamaharamain #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Guru Madinah bagi Ulama Aceh: Syeikh Ahmad al-Qusyasyi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di Kota Madinah lahirlah Ahmad bin Muhammad, menghafal al-Qur'an di sisi masjid Nabi ﷺ.\n\nSyahdan merantaulah ia ke Yaman, lalu kembali mengajar di Madinah.\n\nHatta datanglah Abdurrauf dari Aceh berguru kepadanya, dan sampailah ilmunya ke negeri-negeri di bawah angin.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 20 · Episod 194\n#alqusyasyi #hikayatulama #mengenalulama #madinah #nusantara"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 194",
+  "ar": "أحمد بن محمد القشاشي",
+  "t1": "Syeikh ",
+  "t2": "Ahmad al-Qusyasyi",
+  "tag": "Guru ulama Jawi",
+  "years": "991 – 1071 H",
+  "doa": "rahimahullah",
+  "cam": [
+   41.47,
+   19.04,
+   1405
+  ],
+  "hl": [
+   "682",
+   "887"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Yaman": [
+    43.32,
+    14.2
+   ]
+  },
+  "route": [
+   "Madinah",
+   "Yaman"
+  ],
+  "star": "Yaman",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Yaman": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
