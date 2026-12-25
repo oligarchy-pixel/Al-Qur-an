@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 183: Syeikh Ahmad Sirhindi rahimahullah
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±207
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±213
 
 ## Cara merakam
 
@@ -44,7 +44,7 @@
 
 ### 10. Penutup — 1:47–2:00
 > Allah berfirman: *"Siapakah yang lebih baik perkataannya daripada orang yang menyeru kepada Allah?"* Semoga Allah merahmati mereka semua. / /
-> Tamat Musim 18: sepuluh ulama, dari Samarkand hingga Sirhind. / /
+> Tamat Musim 18: sepuluh ulama, dari Samarkand hingga Sirhind. Musim 19: Pelita Syam dan Mesir. / /
 
 ---
 
