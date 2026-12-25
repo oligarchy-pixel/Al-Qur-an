@@ -1,0 +1,565 @@
+{
+ "n": 176,
+ "slug": "ep176-burhanuddin-al-marghinani",
+ "epLabel": "MUSIM 18 · EPISOD 176",
+ "epTitle": "Episod 176",
+ "seriesSub": "Musim kelapan belas · cahaya dari Timur",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Burhanuddin al-Marghinani",
+  "sub": "rahimahullah · Pengarang al-Hidayah",
+  "medal": "المرغيناني",
+  "bioAr": "علي بن أبي بكر المرغيناني",
+  "hsize": 40
+ },
+ "fullname": "Burhan ad-Din Abu al-Hasan 'Ali bin Abi Bakr bin 'Abd al-Jalil al-Farghani al-Marghinani",
+ "bio": [
+  [
+   "Nama",
+   "'Ali bin Abi Bakr"
+  ],
+  [
+   "Lahir",
+   "511 H · Risytan, Farghanah"
+  ],
+  [
+   "Wafat",
+   "593 H · Samarkand"
+  ],
+  [
+   "Mazhab",
+   "Hanafi"
+  ],
+  [
+   "Karya",
+   "Al-Hidayah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Tiga belas tahun mengarang",
+   "sambil berpuasa,",
+   "lahirlah kitab al-Hidayah."
+  ],
+  "globe": [
+   81.3,
+   35.4
+  ],
+  "points": [
+   [
+    71.28,
+    40.36
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    71.28,
+    40.36
+   ],
+   "label": "Risytan, Farghanah · tempat lahir",
+   "hl": "860"
+  },
+  "b": {
+   "ll": [
+    64.42,
+    39.77
+   ],
+   "label": "Bukhara · menuntut ilmu",
+   "hl": "860"
+  },
+  "c": {
+   "ll": [
+    66.96,
+    39.65
+   ],
+   "label": "Samarkand · mengajar",
+   "hl": "860"
+  },
+  "d": {
+   "ll": [
+    66.96,
+    39.65
+   ],
+   "label": "Samarkand · 593 H",
+   "hl": "860"
+  }
+ },
+ "cams": [
+  [
+   0,
+   81.3,
+   35.4,
+   330
+  ],
+  [
+   12.2,
+   76.29,
+   37.88,
+   330
+  ],
+  [
+   13.6,
+   71.28,
+   40.81,
+   330
+  ],
+  [
+   14.8,
+   71.28,
+   40.81,
+   5600
+  ],
+  [
+   41.4,
+   71.28,
+   40.81,
+   5700
+  ],
+  [
+   42.4,
+   67.85,
+   40.06,
+   1688
+  ],
+  [
+   43.6,
+   64.42,
+   40.22,
+   5500
+  ],
+  [
+   59.4,
+   64.42,
+   40.22,
+   5600
+  ],
+  [
+   60.2,
+   65.69,
+   39.71,
+   3301
+  ],
+  [
+   61.8,
+   66.96,
+   40.1,
+   5600
+  ],
+  [
+   94,
+   66.96,
+   40.1,
+   6000
+  ],
+  [
+   120,
+   66.96,
+   40.1,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK FARGHANAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Risytan, dekat Marghinan, 511 H"
+    ],
+    [
+     25.5,
+     "Daripada keturunan Abu Bakr ash-Shiddiq"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an dan belajar fiqh Hanafi"
+    ],
+    [
+     34,
+     "Berguru dengan ulama Farghanah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Merantau ke Bukhara dan Samarkand"
+    ],
+    [
+     46.5,
+     "Berguru dengan Najmuddin 'Umar an-Nasafi"
+    ],
+    [
+     51,
+     "Menunaikan haji dan berguru di Hijaz"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AL-HIDAYAH",
+   "items": [
+    [
+     61.8,
+     "Mengarang matan Bidayat al-Mubtadi"
+    ],
+    [
+     64.8,
+     "Mensyarahkannya dalam al-Hidayah"
+    ],
+    [
+     70,
+     "★ Tiga belas tahun mengarang sambil berpuasa"
+    ],
+    [
+     76,
+     "Al-Hidayah menjadi rujukan mazhab Hanafi"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KITAB YANG TERSEBAR",
+   "items": [
+    [
+     80.5,
+     "Disyarah ulama: al-'Inayah, Fath al-Qadir"
+    ],
+    [
+     84.2,
+     "Dikaji dari Turki hingga India"
+    ],
+    [
+     89.5,
+     "Diterjemah ke bahasa Parsi dan Inggeris"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Samarkand, 593 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di Samarkand"
+    ],
+    [
+     102.5,
+     "★ Al-Hidayah masih diajar di madrasah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-HIDAYAH",
+   "ar": "الْهِدَايَةُ شَرْحُ بِدَايَةِ الْمُبْتَدِي",
+   "tr": "\"Syarah atas matan beliau sendiri, Bidayat al-Mubtadi — kitab teras fiqh Hanafi.\"",
+   "src": "Kitab al-Hidayah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الهداية",
+     "Al-Hidayah",
+     "Fiqh Hanafi",
+     0
+    ],
+    [
+     "بداية|المبتدي",
+     "Bidayat al-Mubtadi",
+     "Matan fiqh",
+     1
+    ],
+    [
+     "مختارات|النوازل",
+     "Mukhtarat an-Nawazil",
+     "Fatwa",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 82,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "511 – 593 H"
+  }
+ ],
+ "timeline": {
+  "start": 511,
+  "end": 593,
+  "unit": "H",
+  "markers": [
+   [
+    511,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    593,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   511,
+   593
+  ],
+  "keys": [
+   [
+    0,
+    511
+   ],
+   [
+    21,
+    511
+   ],
+   [
+    34,
+    530
+   ],
+   [
+    43.6,
+    540
+   ],
+   [
+    61.8,
+    560
+   ],
+   [
+    80.5,
+    575
+   ],
+   [
+    94.5,
+    593
+   ],
+   [
+    120,
+    593
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَن يُؤْتَ الْحِكْمَةَ فَقَدْ أُوتِيَ خَيْرًا كَثِيرًا"
+  ],
+  "tr": [
+   "\"Sesiapa yang diberi hikmah,",
+   "sungguh dia telah diberi",
+   "kebaikan yang banyak.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Baqarah, ayat 269",
+  "next": {
+   "label": "EPISOD 177",
+   "lines": [
+    "Imam kalam",
+    "dan balaghah",
+    "dari Khurasan"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nTiga belas tahun mengarang sambil berpuasa, lahirlah kitab al-Hidayah."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kelapan belas, episod seratus tujuh puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Burhanuddin al-Marghinani**, rahimahullah — pengarang al-Hidayah."
+  ],
+  [
+   "Anak farghanah",
+   "0:21–0:42",
+   "Beliau lahir di Risytan, dekat Marghinan di lembah Farghanah, pada tahun lima ratus sebelas Hijrah, daripada keturunan Abu Bakr ash-Shiddiq. Beliau menghafal al-Qur'an, belajar fiqh Hanafi, dan berguru dengan ulama Farghanah."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau merantau ke Bukhara dan Samarkand, berguru dengan Najmuddin 'Umar an-Nasafi, dan menunaikan haji serta berguru di Hijaz."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Al-hidayah",
+   "1:00–1:20",
+   "Beliau mengarang matan Bidayat al-Mubtadi, lalu mensyarahkannya dalam al-Hidayah. Diriwayatkan, tiga belas tahun beliau mengarangnya sambil berpuasa. Al-Hidayah menjadi rujukan utama mazhab Hanafi."
+  ],
+  [
+   "Kitab yang tersebar",
+   "1:20–1:34",
+   "Al-Hidayah disyarah ramai ulama, antaranya al-'Inayah dan Fath al-Qadir, dikaji dari Turki hingga India, dan diterjemah ke bahasa Parsi serta Inggeris."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Samarkand pada tahun lima ratus sembilan puluh tiga Hijrah. Al-Hidayah masih diajar di madrasah hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"* / /\nEpisod seterusnya: imam kalam dan balaghah dari Khurasan."
+  ]
+ ],
+ "pron": "**al-Marghinani** (al-Mar-ghi-na-ni), **Farghanah** (Far-gha-nah), **al-Hidayah** (al-Hi-da-yah).",
+ "notes": [
+  "Burhan ad-Din 'Ali bin Abi Bakr al-Marghinani; lahir 8 Rejab 511 H di Risytan (Farghanah); wafat Zulhijjah 593 H di Samarkand — Ibnu Abi al-Wafa', *al-Jawahir al-Mudhiyyah*; al-Laknawi, *al-Fawa'id al-Bahiyyah*.",
+  "Murid Najmuddin 'Umar an-Nasafi (Episod 174).",
+  "Riwayat mengarang al-Hidayah selama tiga belas tahun sambil berpuasa — al-Laknawi.",
+  "Syarah: al-'Inayah (al-Babarti), Fath al-Qadir (Ibnu al-Humam). Terjemahan Inggeris oleh Charles Hamilton (1791) daripada versi Parsi.",
+  "Ayat al-Baqarah 269."
+ ],
+ "refs": "Al-Laknawi, *al-Fawa'id al-Bahiyyah fi Tarajim al-Hanafiyyah*; Ibnu Abi al-Wafa', *al-Jawahir al-Mudhiyyah*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nFaqih dari lembah Farghanah, murid Najmuddin an-Nasafi, yang mengarang al-Hidayah — diriwayatkan tiga belas tahun sambil berpuasa. Kitab teras mazhab Hanafi dari Turki hingga India.\n\nInilah Imam Burhanuddin al-Marghinani rahimahullah.\n\n\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"\n\nMengenal Ulama Dunia · Musim 18 · Episod 176\nIkuti untuk episod seterusnya.\n\n#almarghinani #alhidayah #farghanah #hanafi #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Faqih Farghanah yang Mengarang Sambil Berpuasa: Imam Burhanuddin al-Marghinani rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di lembah Farghanah lahirlah 'Ali bin Abi Bakr, daripada zuriat Abu Bakr ash-Shiddiq.\n\nSyahdan menuntutlah ia di Bukhara dan Samarkand, berguru kepada Najmuddin an-Nasafi.\n\nHatta dikarangnya al-Hidayah tiga belas tahun lamanya sambil berpuasa, lalu tersebarlah kitab itu dari Rum hingga ke Hindi.\n\n\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"\n\nMengenal Ulama Dunia · Musim 18 · Episod 176\n#almarghinani #hikayatulama #mengenalulama #hanafi #samarkand"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 176",
+  "ar": "علي بن أبي بكر المرغيناني",
+  "t1": "Imam ",
+  "t2": "Burhanuddin al-Marghinani",
+  "tag": "Pengarang al-Hidayah",
+  "years": "511 – 593 H",
+  "doa": "rahimahullah",
+  "cam": [
+   67.85,
+   39.7,
+   2018
+  ],
+  "hl": [
+   "860"
+  ],
+  "pts": {
+   "Farghanah": [
+    71.28,
+    40.36
+   ],
+   "Bukhara": [
+    64.42,
+    39.77
+   ],
+   "Samarkand": [
+    66.96,
+    39.65
+   ]
+  },
+  "route": [
+   "Farghanah",
+   "Bukhara",
+   "Samarkand"
+  ],
+  "star": "Samarkand",
+  "off": {
+   "Farghanah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Bukhara": [
+    0,
+    30,
+    "center"
+   ],
+   "Samarkand": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
