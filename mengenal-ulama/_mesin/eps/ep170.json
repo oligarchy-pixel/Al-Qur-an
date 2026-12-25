@@ -1,0 +1,565 @@
+{
+ "n": 170,
+ "slug": "ep170-imam-al-wansyarisi",
+ "epLabel": "MUSIM 17 · EPISOD 170",
+ "epTitle": "Episod 170",
+ "seriesSub": "Musim ketujuh belas · bintang Andalus dan Maghrib",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Wansyarisi",
+  "sub": "rahimahullah · Penghimpun al-Mi'yar",
+  "medal": "الونشريسي",
+  "bioAr": "أحمد بن يحيى الونشريسي"
+ },
+ "fullname": "Abu al-'Abbas Ahmad bin Yahya bin Muhammad al-Wansyarisi at-Tilimsani al-Fasi",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Yahya"
+  ],
+  [
+   "Lahir",
+   "834 H · Wansyaris"
+  ],
+  [
+   "Wafat",
+   "914 H · Fes"
+  ],
+  [
+   "Mazhab",
+   "Maliki"
+  ],
+  [
+   "Karya",
+   "Al-Mi'yar al-Mu'rib"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Rumahnya dirampas,",
+   "beliau lari ke Fes,",
+   "lalu menghimpun ribuan fatwa."
+  ],
+  "globe": [
+   11.8,
+   30.9
+  ],
+  "points": [
+   [
+    1.85,
+    35.88
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    1.85,
+    35.88
+   ],
+   "label": "Wansyaris · tempat lahir",
+   "hl": "012"
+  },
+  "b": {
+   "ll": [
+    -1.32,
+    34.88
+   ],
+   "label": "Tilimsan · menuntut ilmu",
+   "hl": "012"
+  },
+  "c": {
+   "ll": [
+    -5.0,
+    34.03
+   ],
+   "label": "Fes · mengajar",
+   "hl": "504"
+  },
+  "d": {
+   "ll": [
+    -5.0,
+    34.03
+   ],
+   "label": "Fes · 914 H",
+   "hl": "504"
+  }
+ },
+ "cams": [
+  [
+   0,
+   11.8,
+   30.9,
+   330
+  ],
+  [
+   12.2,
+   6.83,
+   33.39,
+   330
+  ],
+  [
+   13.6,
+   1.85,
+   36.33,
+   330
+  ],
+  [
+   14.8,
+   1.85,
+   36.33,
+   5600
+  ],
+  [
+   41.4,
+   1.85,
+   36.33,
+   5700
+  ],
+  [
+   42.4,
+   0.27,
+   35.38,
+   2817
+  ],
+  [
+   43.6,
+   -1.32,
+   35.33,
+   5500
+  ],
+  [
+   59.4,
+   -1.32,
+   35.33,
+   5600
+  ],
+  [
+   60.2,
+   -3.16,
+   34.45,
+   2596
+  ],
+  [
+   61.8,
+   -5.0,
+   34.48,
+   5600
+  ],
+  [
+   94,
+   -5.0,
+   34.48,
+   6000
+  ],
+  [
+   120,
+   -5.0,
+   34.48,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK WANSYARIS",
+   "items": [
+    [
+     21.5,
+     "Lahir di pergunungan Wansyaris, 834 H"
+    ],
+    [
+     25.5,
+     "Dibawa keluarganya ke Tilimsan ketika kecil"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an dan matan-matan ilmu"
+    ],
+    [
+     34,
+     "Berguru dengan ulama besar Tilimsan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "ULAMA TILIMSAN",
+   "items": [
+    [
+     43.6,
+     "Mengajar dan berfatwa di Tilimsan"
+    ],
+    [
+     46.5,
+     "Tegas menegur kezaliman"
+    ],
+    [
+     51,
+     "Rumahnya dirampas atas perintah sultan, 874 H"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "BERHIJRAH KE FES",
+   "items": [
+    [
+     61.8,
+     "Lari ke Fes dan menetap di sana"
+    ],
+    [
+     64.8,
+     "Mengajar fiqh Maliki di Fes"
+    ],
+    [
+     70,
+     "★ Menghimpun al-Mi'yar al-Mu'rib"
+    ],
+    [
+     76,
+     "Ribuan fatwa ulama Maghribi dan Andalus"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "WARISAN FATWA",
+   "items": [
+    [
+     80.5,
+     "Al-Mi'yar menjadi khazanah fiqh dan sejarah"
+    ],
+    [
+     84.2,
+     "Idhah al-Masalik dalam kaedah fiqh"
+    ],
+    [
+     89.5,
+     "Kitab al-Wilayat tentang jawatan agama"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Fes, 914 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di Fes"
+    ],
+    [
+     102.5,
+     "★ Al-Mi'yar dirujuk ahli fiqh dan sejarawan"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-MI'YAR AL-MU'RIB",
+   "ar": "الْمِعْيَارُ الْمُعْرِبُ",
+   "tr": "\"Himpunan fatwa ulama Ifriqiyah, Andalus dan Maghribi — khazanah fiqh dan sejarah umat.\"",
+   "src": "Kitab al-Mi'yar al-Mu'rib"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "المعيار|المعرب",
+     "Al-Mi'yar al-Mu'rib",
+     "Himpunan fatwa",
+     0
+    ],
+    [
+     "إيضاح|المسالك",
+     "Idhah al-Masalik",
+     "Kaedah fiqh",
+     1
+    ],
+    [
+     "كتاب|الولايات",
+     "Kitab al-Wilayat",
+     "Jawatan agama",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 80,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "834 – 914 H"
+  }
+ ],
+ "timeline": {
+  "start": 834,
+  "end": 914,
+  "unit": "H",
+  "markers": [
+   [
+    834,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    914,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   834,
+   874,
+   914
+  ],
+  "keys": [
+   [
+    0,
+    834
+   ],
+   [
+    21,
+    834
+   ],
+   [
+    34,
+    850
+   ],
+   [
+    43.6,
+    860
+   ],
+   [
+    61.8,
+    874
+   ],
+   [
+    80.5,
+    890
+   ],
+   [
+    94.5,
+    914
+   ],
+   [
+    120,
+    914
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama yang teguh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ"
+  ],
+  "tr": [
+   "\"Sesungguhnya yang takut kepada Allah",
+   "di antara hamba-hamba-Nya",
+   "hanyalah para ulama.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Fathir, ayat 28",
+  "next": {
+   "label": "EPISOD 171",
+   "lines": [
+    "Matan syair",
+    "dari Fes:",
+    "al-Mursyid al-Mu'in"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nRumahnya dirampas, beliau lari ke Fes, lalu menghimpun ribuan fatwa."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketujuh belas, episod seratus tujuh puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Wansyarisi**, rahimahullah — penghimpun al-Mi'yar."
+  ],
+  [
+   "Anak wansyaris",
+   "0:21–0:42",
+   "Beliau lahir di pergunungan Wansyaris pada tahun lapan ratus tiga puluh empat Hijrah, lalu dibawa keluarganya ke Tilimsan ketika kecil. Di sana beliau menghafal al-Qur'an dan matan-matan ilmu, serta berguru dengan ulama besar Tilimsan."
+  ],
+  [
+   "Ulama tilimsan",
+   "0:42–0:56",
+   "Beliau mengajar dan berfatwa di Tilimsan, tegas menegur kezaliman, sehingga rumahnya dirampas atas perintah sultan pada tahun lapan ratus tujuh puluh empat Hijrah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama yang teguh."
+  ],
+  [
+   "Berhijrah ke fes",
+   "1:00–1:20",
+   "Beliau lari ke Fes dan menetap di sana, mengajar fiqh Maliki. Di Fes beliau menghimpun al-Mi'yar al-Mu'rib, ribuan fatwa ulama Ifriqiyah, Andalus dan Maghribi."
+  ],
+  [
+   "Warisan fatwa",
+   "1:20–1:34",
+   "Al-Mi'yar menjadi khazanah fiqh dan sejarah. Beliau juga mengarang Idhah al-Masalik dalam kaedah fiqh, dan Kitab al-Wilayat tentang jawatan-jawatan agama."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Fes pada tahun sembilan ratus empat belas Hijrah dan dikebumikan di sana. Al-Mi'yar terus dirujuk ahli fiqh dan sejarawan hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama.\"* / /\nEpisod seterusnya: matan syair dari Fes: al-Mursyid al-Mu'in."
+  ]
+ ],
+ "pron": "**al-Wansyarisi** (al-Wan-sya-ri-si), **Tilimsan** (Ti-lim-san), **al-Mi'yar** (al-Mi'-yar).",
+ "notes": [
+  "Abu al-'Abbas Ahmad bin Yahya al-Wansyarisi; lahir sekitar 834 H di pergunungan Wansyaris (Algeria); wafat 914 H di Fes — Ahmad Baba at-Tinbukti, *Nail al-Ibtihaj*.",
+  "Rumahnya dirampas dan beliau lari ke Fes pada 874 H.",
+  "Al-Mi'yar al-Mu'rib wa al-Jami' al-Mughrib 'an Fatawa Ahl Ifriqiyah wa al-Andalus wa al-Maghrib.",
+  "Ayat Fathir 28."
+ ],
+ "refs": "Ahmad Baba at-Tinbukti, *Nail al-Ibtihaj bi Tathriz ad-Dibaj*; mukadimah *al-Mi'yar al-Mu'rib*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nUlama Tilimsan yang rumahnya dirampas kerana ketegasannya, lalu berhijrah ke Fes. Di sana beliau menghimpun al-Mi'yar al-Mu'rib, ribuan fatwa ulama Maghribi dan Andalus.\n\nInilah Imam al-Wansyarisi rahimahullah.\n\n\"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 170\nIkuti untuk episod seterusnya.\n\n#alwansyarisi #almiyar #fes #maliki #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ulama Tilimsan yang Menghimpun Ribuan Fatwa: Imam al-Wansyarisi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di pergunungan Wansyaris lahirlah Ahmad bin Yahya, lalu dibesarkan di negeri Tilimsan.\n\nSyahdan kerana teguhnya ia menegur, dirampaslah rumahnya, maka berhijrahlah ia ke negeri Fes.\n\nHatta dihimpunnya al-Mi'yar, ribuan fatwa ulama Maghribi dan Andalus, menjadi khazanah bagi sekalian yang kemudian.\n\n\"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama.\"\n\nMengenal Ulama Dunia · Musim 17 · Episod 170\n#alwansyarisi #hikayatulama #mengenalulama #maghribi #fes"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 170",
+  "ar": "أحمد بن يحيى الونشريسي",
+  "t1": "Imam ",
+  "t2": "al-Wansyarisi",
+  "tag": "Penghimpun al-Mi'yar",
+  "years": "834 – 914 H",
+  "doa": "rahimahullah",
+  "cam": [
+   -1.57,
+   34.66,
+   2020
+  ],
+  "hl": [
+   "012",
+   "504"
+  ],
+  "pts": {
+   "Wansyaris": [
+    1.85,
+    35.88
+   ],
+   "Tilimsan": [
+    -1.32,
+    34.88
+   ],
+   "Fes": [
+    -5.0,
+    34.03
+   ]
+  },
+  "route": [
+   "Wansyaris",
+   "Tilimsan",
+   "Fes"
+  ],
+  "star": "Fes",
+  "off": {
+   "Wansyaris": [
+    0,
+    -24,
+    "center"
+   ],
+   "Tilimsan": [
+    0,
+    30,
+    "center"
+   ],
+   "Fes": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
