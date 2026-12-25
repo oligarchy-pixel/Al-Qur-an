@@ -1,0 +1,542 @@
+{
+ "n": 191,
+ "slug": "ep191-zakariyya-al-anshari",
+ "epLabel": "MUSIM 19 · EPISOD 191",
+ "epTitle": "Episod 191",
+ "seriesSub": "Musim kesembilan belas · pelita Syam dan Mesir",
+ "name": {
+  "t1": "Syaikhul Islam ",
+  "t2": "Zakariyya al-Anshari",
+  "sub": "rahimahullah · Qadhi al-Qudhat Mesir",
+  "medal": "الأنصاري",
+  "bioAr": "زكريا بن محمد الأنصاري",
+  "hsize": 40
+ },
+ "fullname": "Zain ad-Din Abu Yahya Zakariyya bin Muhammad bin Ahmad al-Anshari as-Sunaiki",
+ "bio": [
+  [
+   "Nama",
+   "Zakariyya bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "±824 H · Sunaikah"
+  ],
+  [
+   "Wafat",
+   "926 H · Kaherah"
+  ],
+  [
+   "Mazhab",
+   "Syafi'i"
+  ],
+  [
+   "Gelaran",
+   "Syaikhul Islam"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Daripada pemuda miskin",
+   "di al-Azhar, menjadi",
+   "Syaikhul Islam Mesir."
+  ],
+  "globe": [
+   41.6,
+   25.8
+  ],
+  "points": [
+   [
+    31.6,
+    30.75
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.6,
+    30.75
+   ],
+   "label": "Sunaikah · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Al-Azhar · menuntut ilmu",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · Qadhi al-Qudhat",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 926 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.6,
+   25.8,
+   330
+  ],
+  [
+   12.2,
+   36.6,
+   28.27,
+   330
+  ],
+  [
+   13.6,
+   31.6,
+   31.2,
+   330
+  ],
+  [
+   14.8,
+   31.6,
+   31.2,
+   5600
+  ],
+  [
+   41.4,
+   31.6,
+   31.2,
+   5700
+  ],
+  [
+   42.4,
+   31.42,
+   30.39,
+   4800
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SUNAIKAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Sunaikah, Mesir, sekitar 824 H"
+    ],
+    [
+     25.5,
+     "Yatim dan hidup dalam kemiskinan"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an di kampungnya"
+    ],
+    [
+     34,
+     "Berangkat ke Kaherah menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DI AL-AZHAR",
+   "items": [
+    [
+     43.6,
+     "Belajar di al-Azhar dalam serba kekurangan"
+    ],
+    [
+     46.5,
+     "Berguru dengan Ibnu Hajar dan al-Qayati"
+    ],
+    [
+     51,
+     "Diberi izin mengajar dan berfatwa"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI AL-QUDHAT",
+   "items": [
+    [
+     61.8,
+     "Dilantik Qadhi al-Qudhat oleh Sultan Qaitbay"
+    ],
+    [
+     64.8,
+     "Memegang jawatan kira-kira dua puluh tahun"
+    ],
+    [
+     70,
+     "★ Digelar Syaikhul Islam"
+    ],
+    [
+     76,
+     "Berani menasihati sultan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "Fath al-Wahhab dalam fiqh"
+    ],
+    [
+     84.2,
+     "Asna al-Mathalib syarah ar-Raudh"
+    ],
+    [
+     89.5,
+     "Ghayat al-Wushul dalam usul fiqh"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Buta pada hari tuanya"
+    ],
+    [
+     98.5,
+     "Wafat di Kaherah, 926 H, usia sekitar seratus"
+    ],
+    [
+     102.5,
+     "★ Guru Ibnu Hajar al-Haitami dan ar-Ramli"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SYAIKHUL ISLAM",
+   "ar": "شَيْخُ الْإِسْلَامِ",
+   "tr": "\"Gelaran yang diberikan kepadanya di Mesir kerana kedudukan ilmunya dalam mazhab Syafi'i.\"",
+   "src": "Kitab-kitab tarajum"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "فتح|الوهاب",
+     "Fath al-Wahhab",
+     "Fiqh Syafi'i",
+     0
+    ],
+    [
+     "أسنى|المطالب",
+     "Asna al-Mathalib",
+     "Fiqh Syafi'i",
+     1
+    ],
+    [
+     "غاية|الوصول",
+     "Ghayat al-Wushul",
+     "Usul fiqh",
+     2
+    ]
+   ]
+  }
+ ],
+ "timeline": {
+  "start": 824,
+  "end": 926,
+  "unit": "H",
+  "markers": [
+   [
+    824,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    926,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   824,
+   886,
+   926
+  ],
+  "keys": [
+   [
+    0,
+    824
+   ],
+   [
+    21,
+    824
+   ],
+   [
+    34,
+    840
+   ],
+   [
+    43.6,
+    850
+   ],
+   [
+    61.8,
+    886
+   ],
+   [
+    80.5,
+    910
+   ],
+   [
+    94.5,
+    926
+   ],
+   [
+    120,
+    926
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَقُل رَّبِّ زِدْنِي عِلْمًا"
+  ],
+  "tr": [
+   "\"Dan katakanlah:",
+   "Wahai Tuhanku,",
+   "tambahkanlah ilmuku.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Taha, ayat 114",
+  "next": {
+   "label": "EPISOD 192",
+   "lines": [
+    "Pengarang",
+    "al-Mawahib,",
+    "sirah Nabi ﷺ"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nDaripada pemuda miskin di al-Azhar, menjadi Syaikhul Islam Mesir."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kesembilan belas, episod seratus sembilan puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syaikhul Islam Zakariyya al-Anshari**, rahimahullah — qadhi al-Qudhat Mesir."
+  ],
+  [
+   "Anak sunaikah",
+   "0:21–0:42",
+   "Beliau lahir di Sunaikah, Mesir, sekitar tahun lapan ratus dua puluh empat Hijrah. Beliau yatim dan hidup miskin, menghafal al-Qur'an di kampungnya, lalu berangkat ke Kaherah menuntut ilmu."
+  ],
+  [
+   "Di al-azhar",
+   "0:42–0:56",
+   "Beliau belajar di al-Azhar dalam serba kekurangan, berguru dengan Ibnu Hajar al-'Asqalani dan ulama lain, sehingga diberi izin mengajar dan berfatwa."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Qadhi al-qudhat",
+   "1:00–1:20",
+   "Sultan Qaitbay melantiknya Qadhi al-Qudhat, dan beliau memegang jawatan itu kira-kira dua puluh tahun. Beliau digelar Syaikhul Islam, dan berani menasihati sultan."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Beliau mengarang Fath al-Wahhab dalam fiqh, Asna al-Mathalib syarah ar-Raudh, dan Ghayat al-Wushul dalam usul fiqh."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Pada hari tuanya beliau buta, dan wafat di Kaherah pada tahun sembilan ratus dua puluh enam Hijrah, dalam usia sekitar seratus tahun. Murid-muridnya termasuk Ibnu Hajar al-Haitami dan Syihabuddin ar-Ramli."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"* / /\nEpisod seterusnya: pengarang al-Mawahib, sirah Nabi ﷺ."
+  ]
+ ],
+ "pron": "**Zakariyya** (Za-ka-riy-ya), **Sunaikah** (Su-nai-kah), **Fath al-Wahhab** (Fat-hul Wah-hab).",
+ "notes": [
+  "Zakariyya bin Muhammad al-Anshari; lahir di Sunaikah, Syarqiyyah, Mesir — tahun lahirnya disebut 823, 824 atau 826 H; wafat Zulhijjah 926 H di Kaherah — al-Ghazzi, *al-Kawakib as-Sa'irah*; Ibnu al-'Imad, *Syadzarat adz-Dzahab*.",
+  "Qadhi al-Qudhat di zaman Sultan Qaitbay, kira-kira dua puluh tahun.",
+  "Guru Ibnu Hajar al-Haitami (Episod 153).",
+  "Ayat Taha 114."
+ ],
+ "refs": "Al-Ghazzi, *al-Kawakib as-Sa'irah*; as-Sakhawi, *adh-Dhau' al-Lami'*.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nPemuda yatim dan miskin dari Sunaikah yang belajar di al-Azhar, lalu menjadi Qadhi al-Qudhat dan Syaikhul Islam Mesir. Fath al-Wahhab karyanya diajar di pondok Nusantara.\n\nInilah Syaikhul Islam Zakariyya al-Anshari rahimahullah.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 191\nIkuti untuk episod seterusnya.\n\n#zakariyyaalanshari #syaikhulislam #fathulwahhab #alazhar #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pemuda Miskin al-Azhar yang Menjadi Syaikhul Islam: Zakariyya al-Anshari rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di desa Sunaikah lahirlah Zakariyya bin Muhammad, yatim lagi miskin.\n\nSyahdan menuntutlah ia di al-Azhar dalam serba kekurangan, hingga dilantik menjadi Qadhi al-Qudhat.\n\nHatta digelar ia Syaikhul Islam, dan kitab Fath al-Wahhab karangannya dibaca hingga ke pondok-pondok di Nusantara.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 191\n#zakariyyaalanshari #hikayatulama #mengenalulama #syafii #alazhar"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 191",
+  "ar": "زكريا بن محمد الأنصاري",
+  "t1": "Syaikhul Islam ",
+  "t2": "Zakariyya al-Anshari",
+  "tag": "Syaikhul Islam",
+  "years": "±824 – 926 H",
+  "doa": "rahimahullah",
+  "cam": [
+   31.42,
+   30.09,
+   12000
+  ],
+  "hl": [
+   "818"
+  ],
+  "pts": {
+   "Sunaikah": [
+    31.6,
+    30.75
+   ],
+   "Al-Azhar": [
+    31.24,
+    30.04
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Sunaikah",
+   "Al-Azhar",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Sunaikah": [
+    16,
+    8,
+    "left"
+   ],
+   "Al-Azhar": [
+    -14,
+    8,
+    "right"
+   ],
+   "Kaherah": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}
