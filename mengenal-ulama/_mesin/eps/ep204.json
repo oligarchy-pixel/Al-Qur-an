@@ -1,0 +1,541 @@
+{
+ "n": 204,
+ "slug": "ep204-imam-asy-syaukani",
+ "epLabel": "MUSIM 21 · EPISOD 204",
+ "epTitle": "Episod 204",
+ "seriesSub": "Musim kedua puluh satu · cahaya Yaman dan Hadhramaut",
+ "name": {
+  "t1": "Imam ",
+  "t2": "asy-Syaukani",
+  "sub": "rahimahullah · Pengarang Nail al-Authar",
+  "medal": "الشوكاني",
+  "bioAr": "محمد بن علي الشوكاني"
+ },
+ "fullname": "Muhammad bin 'Ali bin Muhammad bin 'Abdullah asy-Syaukani ash-Shan'ani",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin 'Ali"
+  ],
+  [
+   "Lahir",
+   "1173 H · Syaukan"
+  ],
+  [
+   "Wafat",
+   "1250 H · Shan'a"
+  ],
+  [
+   "Jawatan",
+   "Qadhi Shan'a"
+  ],
+  [
+   "Karya",
+   "Nail al-Authar"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Menjadi qadhi Shan'a",
+   "empat puluh tahun",
+   "hingga akhir hayatnya."
+  ],
+  "globe": [
+   54.1,
+   10.6
+  ],
+  "points": [
+   [
+    44.1,
+    15.6
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.1,
+    15.6
+   ],
+   "label": "Hijrat Syaukan · tempat lahir",
+   "hl": "887"
+  },
+  "b": {
+   "ll": [
+    44.21,
+    15.35
+   ],
+   "label": "Shan'a · menuntut ilmu",
+   "hl": "887"
+  },
+  "c": {
+   "ll": [
+    44.21,
+    15.35
+   ],
+   "label": "Shan'a · qadhi",
+   "hl": "887"
+  },
+  "d": {
+   "ll": [
+    44.21,
+    15.35
+   ],
+   "label": "Shan'a · 1250 H",
+   "hl": "887"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.1,
+   10.6,
+   330
+  ],
+  [
+   12.2,
+   49.1,
+   13.1,
+   330
+  ],
+  [
+   13.6,
+   44.1,
+   16.05,
+   330
+  ],
+  [
+   14.8,
+   44.1,
+   16.05,
+   5600
+  ],
+  [
+   41.4,
+   44.1,
+   16.05,
+   5700
+  ],
+  [
+   42.4,
+   44.16,
+   15.47,
+   4800
+  ],
+  [
+   43.6,
+   44.21,
+   15.8,
+   5500
+  ],
+  [
+   59.4,
+   44.21,
+   15.8,
+   5600
+  ],
+  [
+   61.8,
+   44.21,
+   15.8,
+   5600
+  ],
+  [
+   94,
+   44.21,
+   15.8,
+   6000
+  ],
+  [
+   120,
+   44.21,
+   15.8,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SYAUKAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Hijrat Syaukan, Yaman, 1173 H"
+    ],
+    [
+     25.5,
+     "Ayahnya seorang qadhi"
+    ],
+    [
+     29.5,
+     "Dibesarkan di Shan'a"
+    ],
+    [
+     34,
+     "Menghafal al-Qur'an dan matan-matan ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Berguru dengan ulama Shan'a"
+    ],
+    [
+     46.5,
+     "Membaca ratusan kitab dalam pelbagai ilmu"
+    ],
+    [
+     51,
+     "Mula mengajar dan berfatwa pada usia muda"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI SHAN'A",
+   "items": [
+    [
+     61.8,
+     "Dilantik qadhi besar Shan'a, 1209 H"
+    ],
+    [
+     64.8,
+     "Memegang jawatan hingga wafat"
+    ],
+    [
+     70,
+     "★ Nail al-Authar, syarah Muntaqa al-Akhbar"
+    ],
+    [
+     76,
+     "Menyeru kembali kepada dalil"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "Fath al-Qadir dalam tafsir"
+    ],
+    [
+     84.2,
+     "Irsyad al-Fuhul dalam usul fiqh"
+    ],
+    [
+     89.5,
+     "Al-Badr ath-Thali', riwayat tokoh"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Shan'a, 1250 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di Shan'a"
+    ],
+    [
+     102.5,
+     "★ Nail al-Authar dikaji di seluruh dunia"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "NAIL AL-AUTHAR",
+   "ar": "نَيْلُ الْأَوْطَارِ",
+   "tr": "\"Syarah Muntaqa al-Akhbar, menghimpun hadith hukum dan pendapat ulama dalam setiap masalah.\"",
+   "src": "Kitab Nail al-Authar"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "نيل|الأوطار",
+     "Nail al-Authar",
+     "Hadith hukum",
+     0
+    ],
+    [
+     "فتح|القدير",
+     "Fath al-Qadir",
+     "Tafsir",
+     1
+    ],
+    [
+     "إرشاد|الفحول",
+     "Irsyad al-Fuhul",
+     "Usul fiqh",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 77,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1173 – 1250 H"
+  }
+ ],
+ "timeline": {
+  "start": 1173,
+  "end": 1250,
+  "unit": "H",
+  "markers": [
+   [
+    1173,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1250,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1173,
+   1209,
+   1250
+  ],
+  "keys": [
+   [
+    0,
+    1173
+   ],
+   [
+    21,
+    1173
+   ],
+   [
+    34,
+    1190
+   ],
+   [
+    43.6,
+    1209
+   ],
+   [
+    61.8,
+    1225
+   ],
+   [
+    80.5,
+    1240
+   ],
+   [
+    94.5,
+    1250
+   ],
+   [
+    120,
+    1250
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu hadith"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ"
+  ],
+  "tr": [
+   "\"Apabila kamu menghukum",
+   "di antara manusia, hendaklah",
+   "kamu menghukum dengan adil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nisa', ayat 58",
+  "next": {
+   "label": "EPISOD 205",
+   "lines": [
+    "Pengarang",
+    "al-Qamus,",
+    "qadhi Yaman"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nMenjadi qadhi Shan'a empat puluh tahun hingga akhir hayatnya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh satu — Cahaya Yaman dan Hadhramaut — episod dua ratus empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam asy-Syaukani**, rahimahullah — pengarang Nail al-Authar."
+  ],
+  [
+   "Anak syaukan",
+   "0:21–0:42",
+   "Beliau lahir di Hijrat Syaukan, Yaman, pada tahun seribu seratus tujuh puluh tiga Hijrah. Ayahnya seorang qadhi. Beliau dibesarkan di Shan'a, menghafal al-Qur'an dan matan-matan ilmu."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau berguru dengan ulama Shan'a, membaca ratusan kitab dalam pelbagai ilmu, dan mula mengajar serta berfatwa pada usia muda."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu hadith."
+  ],
+  [
+   "Qadhi shan'a",
+   "1:00–1:20",
+   "Pada tahun seribu dua ratus sembilan Hijrah beliau dilantik qadhi besar Shan'a dan memegang jawatan itu hingga wafat. Beliau mengarang Nail al-Authar, syarah Muntaqa al-Akhbar, dan menyeru agar kembali kepada dalil."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Beliau juga mengarang Fath al-Qadir dalam tafsir, Irsyad al-Fuhul dalam usul fiqh, dan al-Badr ath-Thali' tentang riwayat tokoh."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Shan'a pada tahun seribu dua ratus lima puluh Hijrah. Nail al-Authar dikaji di seluruh dunia Islam hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"* / /\nEpisod seterusnya: pengarang al-Qamus, qadhi Yaman."
+  ]
+ ],
+ "pron": "**asy-Syaukani** (asy-Syau-ka-ni), **Shan'a** (Shan-'a), **Nail al-Authar** (Nai-lul Au-thar).",
+ "notes": [
+  "Muhammad bin 'Ali asy-Syaukani; lahir 28 Zulkaedah 1173 H di Hijrat Syaukan; wafat Jamadilakhir 1250 H di Shan'a — riwayat dirinya dalam *al-Badr ath-Thali'*.",
+  "Qadhi besar Shan'a sejak 1209 H hingga wafat.",
+  "Ayat an-Nisa' 58."
+ ],
+ "refs": "Asy-Syaukani, *al-Badr ath-Thali'* (riwayat diri); az-Zirikli, *al-A'lam*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama Yaman yang menjadi qadhi besar Shan'a hingga akhir hayatnya. Nail al-Authar, Fath al-Qadir dan Irsyad al-Fuhul karyanya dikaji di seluruh dunia Islam.\n\nInilah Imam asy-Syaukani rahimahullah.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 204\nIkuti untuk episod seterusnya.\n\n#asysyaukani #nailulauthar #yaman #shana #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Qadhi Shan'a Pengarang Nail al-Authar: Imam asy-Syaukani rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Hijrat Syaukan di negeri Yaman lahirlah Muhammad bin 'Ali, anak seorang qadhi.\n\nSyahdan menuntutlah ia di Shan'a, membaca ratusan kitab, lalu dilantik qadhi besar negeri itu.\n\nHatta dikarangnya Nail al-Authar dan Fath al-Qadir, dikaji orang di serata negeri.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 204\n#asysyaukani #hikayatulama #mengenalulama #yaman #hadith"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 204",
+  "ar": "محمد بن علي الشوكاني",
+  "t1": "Imam ",
+  "t2": "asy-Syaukani",
+  "tag": "Qadhi Shan'a",
+  "years": "1173 – 1250 H",
+  "doa": "rahimahullah",
+  "cam": [
+   44.16,
+   15.17,
+   12000
+  ],
+  "hl": [
+   "887"
+  ],
+  "pts": {
+   "Syaukan": [
+    44.1,
+    15.6
+   ],
+   "Shan'a": [
+    44.21,
+    15.35
+   ]
+  },
+  "route": [
+   "Syaukan",
+   "Shan'a"
+  ],
+  "star": "Shan'a",
+  "off": {
+   "Syaukan": [
+    -14,
+    8,
+    "right"
+   ],
+   "Shan'a": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
