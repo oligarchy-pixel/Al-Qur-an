@@ -1,0 +1,584 @@
+{
+ "n": 185,
+ "slug": "ep185-imam-ibnu-asakir",
+ "epLabel": "MUSIM 19 · EPISOD 185",
+ "epTitle": "Episod 185",
+ "seriesSub": "Musim kesembilan belas · pelita Syam dan Mesir",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu 'Asakir",
+  "sub": "rahimahullah · Hafiz Syam, pengarang Tarikh Dimasyq",
+  "medal": "ابن عساكر",
+  "bioAr": "علي بن الحسن بن عساكر"
+ },
+ "fullname": "Abu al-Qasim 'Ali bin al-Hasan bin Hibatullah bin 'Asakir ad-Dimasyqi",
+ "bio": [
+  [
+   "Nama",
+   "'Ali bin al-Hasan"
+  ],
+  [
+   "Lahir",
+   "499 H · Damsyik"
+  ],
+  [
+   "Wafat",
+   "571 H · Damsyik"
+  ],
+  [
+   "Gelaran",
+   "Hafiz Syam"
+  ],
+  [
+   "Karya",
+   "Tarikh Dimasyq"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Sejarah sebuah kota",
+   "ditulis dalam",
+   "lapan puluh jilid."
+  ],
+  "globe": [
+   46.3,
+   28.5
+  ],
+  "points": [
+   [
+    36.29,
+    33.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · menuntut ilmu",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · Khurasan",
+   "hl": "364"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · 571 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.3,
+   28.5,
+   330
+  ],
+  [
+   12.2,
+   41.3,
+   31.0,
+   330
+  ],
+  [
+   13.6,
+   36.29,
+   33.96,
+   330
+  ],
+  [
+   14.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   41.4,
+   36.29,
+   33.96,
+   5700
+  ],
+  [
+   42.4,
+   40.33,
+   33.41,
+   1489
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   60.2,
+   51.58,
+   34.76,
+   896
+  ],
+  [
+   61.8,
+   58.8,
+   36.66,
+   5600
+  ],
+  [
+   94,
+   58.8,
+   36.66,
+   6000
+  ],
+  [
+   94.8,
+   47.55,
+   34.86,
+   607
+  ],
+  [
+   95.6,
+   36.29,
+   33.96,
+   5400
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DAMSYIK",
+   "items": [
+    [
+     21.5,
+     "Lahir di Damsyik, 499 H"
+    ],
+    [
+     25.5,
+     "Daripada keluarga ulama"
+    ],
+    [
+     29.5,
+     "Mendengar hadith sejak usia enam tahun"
+    ],
+    [
+     34,
+     "Dibimbing ayah dan abangnya"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MERANTAU JAUH",
+   "items": [
+    [
+     43.6,
+     "Belajar di Baghdad dan Hijaz"
+    ],
+    [
+     46.5,
+     "Merantau ke Khurasan: Naisabur, Isfahan, Marw"
+    ],
+    [
+     51,
+     "Berguru dengan lebih seribu guru"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HAFIZ SYAM",
+   "items": [
+    [
+     61.8,
+     "Pulang dan mengajar di Damsyik"
+    ],
+    [
+     64.8,
+     "Nuruddin Zanki membina Dar al-Hadith untuknya"
+    ],
+    [
+     70,
+     "★ Menyusun Tarikh Madinat Dimasyq"
+    ],
+    [
+     76,
+     "Riwayat tokoh yang pernah singgah di Damsyik"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYA",
+   "items": [
+    [
+     80.5,
+     "Tabyin Kadzib al-Muftari, membela al-Asy'ari"
+    ],
+    [
+     84.2,
+     "Mu'jam asy-Syuyukh"
+    ],
+    [
+     89.5,
+     "Al-Arba'un dalam hadith"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Damsyik, 571 H"
+    ],
+    [
+     98.5,
+     "Solahuddin al-Ayyubi menghadiri jenazahnya"
+    ],
+    [
+     102.5,
+     "★ Tarikh Dimasyq rujukan sejarah hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "TARIKH DIMASYQ",
+   "ar": "تَارِيخُ مَدِينَةِ دِمَشْقَ",
+   "tr": "\"Himpunan riwayat hidup ribuan tokoh yang lahir, tinggal atau singgah di kota Damsyik.\"",
+   "src": "Kitab Tarikh Madinat Dimasyq"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "تاريخ|دمشق",
+     "Tarikh Dimasyq",
+     "Sejarah tokoh",
+     0
+    ],
+    [
+     "تبيين|كذب المفتري",
+     "Tabyin Kadzib al-Muftari",
+     "Membela al-Asy'ari",
+     1
+    ],
+    [
+     "معجم|الشيوخ",
+     "Mu'jam asy-Syuyukh",
+     "Senarai guru",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 72,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "499 – 571 H"
+  }
+ ],
+ "timeline": {
+  "start": 499,
+  "end": 571,
+  "unit": "H",
+  "markers": [
+   [
+    499,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    571,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   499,
+   571
+  ],
+  "keys": [
+   [
+    0,
+    499
+   ],
+   [
+    21,
+    499
+   ],
+   [
+    34,
+    505
+   ],
+   [
+    43.6,
+    520
+   ],
+   [
+    61.8,
+    540
+   ],
+   [
+    80.5,
+    560
+   ],
+   [
+    94.5,
+    571
+   ],
+   [
+    120,
+    571
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu sejarah Islam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Maka bertanyalah",
+   "kepada ahli ilmu",
+   "jika kamu tidak mengetahui.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 43",
+  "next": {
+   "label": "EPISOD 186",
+   "lines": [
+    "Qadhi Damsyik,",
+    "penyambung",
+    "al-Majmu'"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nSejarah sebuah kota ditulis dalam lapan puluh jilid."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kesembilan belas, episod seratus lapan puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu 'Asakir**, rahimahullah — hafiz Syam, pengarang Tarikh Dimasyq."
+  ],
+  [
+   "Anak damsyik",
+   "0:21–0:42",
+   "Beliau lahir di Damsyik pada tahun empat ratus sembilan puluh sembilan Hijrah, daripada keluarga ulama. Sejak usia enam tahun beliau dibawa mendengar hadith, dibimbing oleh ayah dan abangnya."
+  ],
+  [
+   "Merantau jauh",
+   "0:42–0:56",
+   "Beliau merantau ke Baghdad dan Hijaz, kemudian ke Khurasan: Naisabur, Isfahan dan Marw. Guru-gurunya melebihi seribu orang."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu sejarah Islam."
+  ],
+  [
+   "Hafiz syam",
+   "1:00–1:20",
+   "Beliau pulang mengajar di Damsyik, dan Sultan Nuruddin Zanki membina Dar al-Hadith untuknya. Beliau menyusun Tarikh Madinat Dimasyq, riwayat tokoh-tokoh yang pernah tinggal atau singgah di Damsyik."
+  ],
+  [
+   "Karya-karya",
+   "1:20–1:34",
+   "Beliau juga mengarang Tabyin Kadzib al-Muftari yang membela Imam Abu al-Hasan al-Asy'ari, Mu'jam asy-Syuyukh, dan al-Arba'un."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Damsyik pada tahun lima ratus tujuh puluh satu Hijrah, dan Sultan Solahuddin al-Ayyubi menghadiri jenazahnya. Tarikh Dimasyq kekal menjadi rujukan sejarah hingga kini."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"* / /\nEpisod seterusnya: qadhi Damsyik, penyambung al-Majmu'."
+  ]
+ ],
+ "pron": "**Ibnu 'Asakir** (Ib-nu 'A-sa-kir), **Dimasyq** (Di-masyq), **Tabyin** (Tab-yin).",
+ "notes": [
+  "Abu al-Qasim 'Ali bin al-Hasan Ibnu 'Asakir; lahir Muharam 499 H di Damsyik; wafat Rejab 571 H di Damsyik — Tajuddin as-Subki, *Thabaqat asy-Syafi'iyyah al-Kubra*; adz-Dzahabi, *Siyar* 20/554.",
+  "Guru-gurunya lebih seribu lelaki dan lebih lapan puluh wanita — as-Subki.",
+  "Dar al-Hadith an-Nuriyyah dibina oleh Nuruddin Zanki untuknya.",
+  "Solahuddin al-Ayyubi menghadiri jenazahnya — Siyar.",
+  "Ayat an-Nahl 43."
+ ],
+ "refs": "Tajuddin as-Subki, *Thabaqat asy-Syafi'iyyah al-Kubra*; adz-Dzahabi, *Siyar A'lam an-Nubala'*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nHafiz Syam yang berguru dengan lebih seribu guru, lalu menyusun Tarikh Madinat Dimasyq — riwayat ribuan tokoh yang pernah singgah di Damsyik.\n\nInilah Imam Ibnu 'Asakir rahimahullah.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 185\nIkuti untuk episod seterusnya.\n\n#ibnuasakir #tarikhdimasyq #damsyik #hadith #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Hafiz Damsyik yang Menulis Sejarah Kotanya: Imam Ibnu 'Asakir rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di kota Damsyik lahirlah 'Ali bin al-Hasan, dibawa mendengar hadith semenjak umurnya enam tahun.\n\nSyahdan merantaulah ia ke Baghdad dan Khurasan, menadah ilmu daripada lebih seribu guru.\n\nHatta dikarangnya Tarikh Dimasyq, dan Sultan Solahuddin sendiri menghadiri jenazahnya.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 19 · Episod 185\n#ibnuasakir #hikayatulama #mengenalulama #syam #damsyik"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 185",
+  "ar": "علي بن الحسن بن عساكر",
+  "t1": "Imam ",
+  "t2": "Ibnu 'Asakir",
+  "tag": "Hafiz Syam",
+  "years": "499 – 571 H",
+  "doa": "rahimahullah",
+  "cam": [
+   47.55,
+   34.46,
+   983
+  ],
+  "hl": [
+   "760",
+   "368",
+   "364"
+  ],
+  "pts": {
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Naisabur": [
+    58.8,
+    36.21
+   ]
+  },
+  "route": [
+   "Damsyik",
+   "Baghdad",
+   "Naisabur"
+  ],
+  "star": "Naisabur",
+  "off": {
+   "Damsyik": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Naisabur": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
