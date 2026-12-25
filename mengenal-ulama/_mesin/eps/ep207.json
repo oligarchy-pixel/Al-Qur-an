@@ -1,0 +1,512 @@
+{
+ "n": 207,
+ "slug": "ep207-sayyid-abdurrahman-al-masyhur",
+ "epLabel": "MUSIM 21 · EPISOD 207",
+ "epTitle": "Episod 207",
+ "seriesSub": "Musim kedua puluh satu · cahaya Yaman dan Hadhramaut",
+ "name": {
+  "t1": "Sayyid ",
+  "t2": "'Abd ar-Rahman al-Masyhur",
+  "sub": "rahimahullah · Pengarang Bughyat al-Mustarsyidin",
+  "medal": "المشهور",
+  "bioAr": "عبد الرحمن بن محمد المشهور",
+  "hsize": 40
+ },
+ "fullname": "As-Sayyid 'Abd ar-Rahman bin Muhammad bin Husain al-Masyhur Ba'alawi at-Tarimi",
+ "bio": [
+  [
+   "Nama",
+   "'Abd ar-Rahman bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "1250 H · Tarim"
+  ],
+  [
+   "Wafat",
+   "1320 H · Tarim"
+  ],
+  [
+   "Jawatan",
+   "Mufti Hadhramaut"
+  ],
+  [
+   "Mazhab",
+   "Syafi'i"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Fatwanya dihimpun",
+   "dan dirujuk",
+   "di pondok Nusantara."
+  ],
+  "globe": [
+   59.0,
+   11.1
+  ],
+  "points": [
+   [
+    48.99,
+    16.05
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · tempat lahir",
+   "hl": "887"
+  },
+  "b": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · menuntut ilmu",
+   "hl": "887"
+  },
+  "c": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · mufti",
+   "hl": "887"
+  },
+  "d": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · 1320 H",
+   "hl": "887"
+  }
+ },
+ "cams": [
+  [
+   0,
+   59.0,
+   11.1,
+   330
+  ],
+  [
+   12.2,
+   54.0,
+   13.57,
+   330
+  ],
+  [
+   13.6,
+   48.99,
+   16.5,
+   330
+  ],
+  [
+   14.8,
+   48.99,
+   16.5,
+   5600
+  ],
+  [
+   41.4,
+   48.99,
+   16.5,
+   5700
+  ],
+  [
+   43.6,
+   48.99,
+   16.5,
+   5500
+  ],
+  [
+   59.4,
+   48.99,
+   16.5,
+   5600
+  ],
+  [
+   61.8,
+   48.99,
+   16.5,
+   5600
+  ],
+  [
+   94,
+   48.99,
+   16.5,
+   6000
+  ],
+  [
+   120,
+   48.99,
+   16.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK TARIM",
+   "items": [
+    [
+     21.5,
+     "Lahir di Tarim, Hadhramaut, 1250 H"
+    ],
+    [
+     25.5,
+     "Daripada keluarga Ba'alawi"
+    ],
+    [
+     29.5,
+     "Menghafal al-Qur'an di Tarim"
+    ],
+    [
+     34,
+     "Belajar di ribath dan masjid Tarim"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Berguru dengan ulama Tarim"
+    ],
+    [
+     46.5,
+     "Mendalami fiqh mazhab Syafi'i"
+    ],
+    [
+     51,
+     "Menghimpun fatwa ulama Hadhramaut"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUFTI HADHRAMAUT",
+   "items": [
+    [
+     61.8,
+     "Menjadi rujukan fatwa di Hadhramaut"
+    ],
+    [
+     64.8,
+     "Soalan datang dari negeri jauh"
+    ],
+    [
+     70,
+     "★ Bughyat al-Mustarsyidin, himpunan fatwa"
+    ],
+    [
+     76,
+     "Dirujuk ulama Nusantara"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "ILMU NASAB",
+   "items": [
+    [
+     80.5,
+     "Syams azh-Zhahirah, nasab keluarga Ba'alawi"
+    ],
+    [
+     84.2,
+     "Dirujuk dalam ilmu salasilah"
+    ],
+    [
+     89.5,
+     "Juga menulis tentang sejarah Hadhramaut"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Tarim, 1320 H"
+    ],
+    [
+     98.5,
+     "Dikebumikan di Zanbal"
+    ],
+    [
+     102.5,
+     "★ Bughyah dibaca di pondok Nusantara"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "BUGHYAT AL-MUSTARSYIDIN",
+   "ar": "بُغْيَةُ الْمُسْتَرْشِدِينَ",
+   "tr": "\"Himpunan fatwa ulama Hadhramaut mutaakhkhirin, dirujuk dalam bahtsul masa'il di Nusantara.\"",
+   "src": "Kitab Bughyat al-Mustarsyidin"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "بغية|المسترشدين",
+     "Bughyat al-Mustarsyidin",
+     "Himpunan fatwa",
+     0
+    ],
+    [
+     "شمس|الظهيرة",
+     "Syams azh-Zhahirah",
+     "Ilmu nasab",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 98.4,
+   "b": 103,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 70,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1250 – 1320 H"
+  }
+ ],
+ "timeline": {
+  "start": 1250,
+  "end": 1320,
+  "unit": "H",
+  "markers": [
+   [
+    1250,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1320,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1250,
+   1320
+  ],
+  "keys": [
+   [
+    0,
+    1250
+   ],
+   [
+    21,
+    1250
+   ],
+   [
+    34,
+    1265
+   ],
+   [
+    43.6,
+    1280
+   ],
+   [
+    61.8,
+    1300
+   ],
+   [
+    80.5,
+    1310
+   ],
+   [
+    94.5,
+    1320
+   ],
+   [
+    120,
+    1320
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ"
+  ],
+  "tr": [
+   "\"Mengapa tidak pergi",
+   "dari setiap golongan beberapa orang",
+   "untuk mendalami ilmu agama?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah at-Taubah, ayat 122",
+  "next": {
+   "label": "EPISOD 208",
+   "lines": [
+    "Pengarang",
+    "maulid",
+    "Simthud Durar"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nFatwanya dihimpun dan dirujuk di pondok Nusantara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh satu, episod dua ratus tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Sayyid 'Abd ar-Rahman al-Masyhur**, rahimahullah — pengarang Bughyat al-Mustarsyidin."
+  ],
+  [
+   "Anak tarim",
+   "0:21–0:42",
+   "Beliau lahir di Tarim, Hadhramaut, pada tahun seribu dua ratus lima puluh Hijrah, daripada keluarga Ba'alawi. Beliau menghafal al-Qur'an dan belajar di ribath dan masjid-masjid Tarim."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau berguru dengan ulama Tarim, mendalami fiqh mazhab Syafi'i, dan menghimpun fatwa-fatwa ulama Hadhramaut."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Mufti hadhramaut",
+   "1:00–1:20",
+   "Beliau menjadi rujukan fatwa di Hadhramaut, dan soalan datang kepadanya dari negeri-negeri jauh. Beliau menyusun Bughyat al-Mustarsyidin, himpunan fatwa yang dirujuk ulama Nusantara."
+  ],
+  [
+   "Ilmu nasab",
+   "1:20–1:34",
+   "Beliau juga mengarang Syams azh-Zhahirah tentang nasab keluarga Ba'alawi, dan menulis tentang sejarah Hadhramaut."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Tarim pada tahun seribu tiga ratus dua puluh Hijrah dan dikebumikan di Zanbal. Bughyat al-Mustarsyidin masih dibaca di pondok-pondok Nusantara."
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"* / /\nEpisod seterusnya: pengarang maulid Simthud Durar."
+  ]
+ ],
+ "pron": "**al-Masyhur** (al-Masy-hur), **Bughyat al-Mustarsyidin** (Bugh-yat al-Mus-tar-syi-din), **Zanbal** (Zan-bal).",
+ "notes": [
+  "As-Sayyid 'Abd ar-Rahman bin Muhammad al-Masyhur; lahir 1250 H di Tarim; wafat 1320 H di Tarim — mukadimah *Bughyat al-Mustarsyidin*; az-Zirikli, *al-A'lam*.",
+  "Bughyat al-Mustarsyidin menghimpun dan meringkaskan fatwa beberapa ulama Hadhramaut.",
+  "Ayat at-Taubah 122."
+ ],
+ "refs": "Mukadimah *Bughyat al-Mustarsyidin*; az-Zirikli, *al-A'lam*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nMufti Hadhramaut dari Tarim. Himpunan fatwanya, Bughyat al-Mustarsyidin, dirujuk dalam bahtsul masa'il di Nusantara, dan Syams azh-Zhahirah karyanya kitab rujukan nasab.\n\nInilah Sayyid 'Abd ar-Rahman al-Masyhur rahimahullah.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 207\nIkuti untuk episod seterusnya.\n\n#abdurrahmanalmasyhur #bughyatulmustarsyidin #tarim #hadhramaut #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Mufti Tarim Penghimpun Fatwa: Sayyid 'Abd ar-Rahman al-Masyhur rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Tarim di Hadhramaut lahirlah 'Abd ar-Rahman bin Muhammad, daripada keluarga Ba'alawi.\n\nSyahdan menjadilah ia tempat orang bertanya fatwa, hingga datang soalan dari negeri-negeri jauh.\n\nHatta dihimpunnya Bughyat al-Mustarsyidin, kitab fatwa yang dirujuk di pondok-pondok negeri Melayu.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 207\n#almasyhur #hikayatulama #mengenalulama #hadhramaut #fatwa"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 207",
+  "ar": "عبد الرحمن بن محمد المشهور",
+  "t1": "Sayyid ",
+  "t2": "'Abd ar-Rahman al-Masyhur",
+  "tag": "Mufti Hadhramaut",
+  "years": "1250 – 1320 H",
+  "doa": "rahimahullah",
+  "cam": [
+   48.99,
+   16.05,
+   2200
+  ],
+  "hl": [
+   "887"
+  ],
+  "pts": {
+   "Tarim": [
+    48.99,
+    16.05
+   ]
+  },
+  "route": [
+   "Tarim"
+  ],
+  "star": "Tarim",
+  "off": {
+   "Tarim": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
