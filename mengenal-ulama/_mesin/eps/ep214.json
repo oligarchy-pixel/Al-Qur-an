@@ -1,0 +1,657 @@
+{
+ "v": 2,
+ "n": 214,
+ "slug": "ep214-imam-al-maghili",
+ "epLabel": "MUSIM 22 · EPISOD 214",
+ "epTitle": "Episod 214",
+ "seriesSub": "Musim kedua puluh dua · cahaya Afrika",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Maghili",
+  "sub": "rahimahullah · Penasihat raja-raja Sahara",
+  "medal": "المغيلي",
+  "bioAr": "محمد بن عبد الكريم المغيلي"
+ },
+ "fullname": "Muhammad bin 'Abd al-Karim bin Muhammad al-Maghili at-Tilimsani",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin 'Abd al-Karim"
+  ],
+  [
+   "Lahir",
+   "±831 H · Tlemcen"
+  ],
+  [
+   "Wafat",
+   "909 H · Touat"
+  ],
+  [
+   "Mazhab",
+   "Maliki"
+  ],
+  [
+   "Karya",
+   "Taj ad-Din"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Ulama Tlemcen ini",
+   "menulis nasihat",
+   "untuk raja Kano dan Gao."
+  ],
+  "globe": [
+   8.7,
+   29.9
+  ],
+  "points": [
+   [
+    -1.32,
+    34.88
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -1.32,
+    34.88
+   ],
+   "label": "Tlemcen · tempat lahir",
+   "hl": "012"
+  },
+  "b": {
+   "ll": [
+    -0.29,
+    27.87
+   ],
+   "label": "Touat · berdakwah",
+   "hl": "012"
+  },
+  "c": {
+   "ll": [
+    8.52,
+    12.0
+   ],
+   "label": "Kano · menasihati raja",
+   "hl": "566"
+  },
+  "d": {
+   "ll": [
+    -0.29,
+    27.87
+   ],
+   "label": "Touat · 909 H",
+   "hl": "012"
+  }
+ },
+ "cams": [
+  [
+   0,
+   8.7,
+   29.9,
+   330
+  ],
+  [
+   12.2,
+   3.69,
+   32.39,
+   330
+  ],
+  [
+   13.6,
+   -1.32,
+   35.33,
+   330
+  ],
+  [
+   14.8,
+   -1.32,
+   35.33,
+   5600
+  ],
+  [
+   41.4,
+   -1.32,
+   35.33,
+   5700
+  ],
+  [
+   42.4,
+   -0.81,
+   31.38,
+   1651
+  ],
+  [
+   43.6,
+   -0.29,
+   28.32,
+   5500
+  ],
+  [
+   59.4,
+   -0.29,
+   28.32,
+   5600
+  ],
+  [
+   60.2,
+   4.12,
+   19.94,
+   744
+  ],
+  [
+   61.8,
+   8.52,
+   12.45,
+   5600
+  ],
+  [
+   94,
+   8.52,
+   12.45,
+   6000
+  ],
+  [
+   94.8,
+   4.12,
+   19.94,
+   744
+  ],
+  [
+   95.6,
+   -0.29,
+   28.32,
+   5400
+  ],
+  [
+   120,
+   -0.29,
+   28.32,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK TLEMCEN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Tlemcen, Maghrib Tengah"
+    ],
+    [
+     25.7,
+     "Tarikh lahirnya sekitar 831 H"
+    ],
+    [
+     29.9,
+     "Belajar al-Qur'an dan fiqh Maliki"
+    ],
+    [
+     34.2,
+     "Berguru dengan ulama Tlemcen dan Bejaia"
+    ],
+    [
+     38.4,
+     "Antara gurunya 'Abdurrahman ats-Tsa'alibi"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE SAHARA",
+   "items": [
+    [
+     43.6,
+     "Berpindah ke oasis Touat"
+    ],
+    [
+     48.2,
+     "Mengajar dan berdakwah di Sahara"
+    ],
+    [
+     52.8,
+     "Tegas menegakkan hukum syarak"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KANO DAN GAO",
+   "items": [
+    [
+     61.8,
+     "Menyeberangi Sahara ke Kano"
+    ],
+    [
+     65.5,
+     "Menasihati Sultan Muhammad Rumfa"
+    ],
+    [
+     69.1,
+     "★ Menulis Taj ad-Din untuk raja Kano"
+    ],
+    [
+     72.8,
+     "Menjawab soalan Askia Muhammad di Gao"
+    ],
+    [
+     76.4,
+     "Jawapannya dikenali Ajwibat al-Maghili"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "WARISAN DI AFRIKA BARAT",
+   "items": [
+    [
+     80.5,
+     "Nasihatnya dibaca raja-raja Hausa"
+    ],
+    [
+     85.5,
+     "Menjadi rujukan pemerintahan Islam"
+    ],
+    [
+     90.4,
+     "Dipetik oleh Usman dan Fodio kemudiannya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Pulang ke Touat"
+    ],
+    [
+     97.4,
+     "Wafat di Touat, 909 H"
+    ],
+    [
+     100.3,
+     "Makamnya di Zawiyat Kunta, Touat"
+    ],
+    [
+     103.2,
+     "★ Ilmunya merentas Sahara"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "857 H",
+     "Konstantinopel dibuka Sultan Muhammad al-Fatih"
+    ],
+    [
+     "897 H",
+     "Granada, kerajaan Islam terakhir Andalus, jatuh"
+    ],
+    [
+     "898 H",
+     "Askia Muhammad memerintah Songhai di Gao"
+    ],
+    [
+     "909 H",
+     "Al-Maghili wafat di Touat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Abdurrahman ats-Tsa'alibi|ulama Algiers"
+   ],
+   "murid": [
+    "Askia Muhammad|raja Songhai bertanya",
+    "Muhammad Rumfa|raja Kano"
+   ],
+   "la": "GURU",
+   "lb": "YANG MENERIMA NASIHATNYA"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Nasihat al-Maghili kepada Raja Kano, Taj ad-Din, ialah antara kitab tentang pemerintahan Islam yang terawal ditulis untuk Afrika Barat."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "TAJ AD-DIN",
+   "ar": "تَاجُ الدِّينِ فِيمَا يَجِبُ عَلَى الْمُلُوكِ",
+   "tr": "\"Mahkota agama: apa yang wajib atas raja-raja — nasihat kepada Sultan Kano.\"",
+   "src": "Risalah al-Maghili"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "تاج|الدين",
+     "Taj ad-Din",
+     "Nasihat raja",
+     0
+    ],
+    [
+     "أجوبة|المغيلي",
+     "Ajwibah",
+     "Jawapan kepada Askia",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ulama menasihati pemimpin dengan berani",
+    "Ilmu sampai jauh melalui musafir",
+    "Keadilan ialah asas pemerintahan"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 831,
+  "end": 909,
+  "unit": "H",
+  "markers": [
+   [
+    831,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    909,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   831,
+   909
+  ],
+  "keys": [
+   [
+    0,
+    831
+   ],
+   [
+    21,
+    831
+   ],
+   [
+    34,
+    850
+   ],
+   [
+    43.6,
+    870
+   ],
+   [
+    61.8,
+    895
+   ],
+   [
+    80.5,
+    900
+   ],
+   [
+    94.5,
+    909
+   ],
+   [
+    120,
+    909
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Afrika"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ"
+  ],
+  "tr": [
+   "\"Apabila kamu menghukum",
+   "di antara manusia, hendaklah",
+   "kamu menghukum dengan adil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nisa', ayat 58",
+  "next": {
+   "label": "EPISOD 215",
+   "lines": [
+    "Ulama Timbuktu",
+    "yang dirampas",
+    "1,600 kitabnya"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nUlama Tlemcen ini menulis nasihat untuk raja Kano dan Gao."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh dua — Cahaya Afrika — episod dua ratus empat belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Maghili**, rahimahullah — penasihat raja-raja Sahara."
+  ],
+  [
+   "Anak tlemcen",
+   "0:21–0:42",
+   "Beliau lahir di Tlemcen, Maghrib Tengah, sekitar tahun lapan ratus tiga puluh satu Hijrah. Beliau belajar al-Qur'an dan fiqh Maliki, dan berguru antaranya dengan 'Abdurrahman ats-Tsa'alibi."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "857 H: Konstantinopel dibuka Sultan Muhammad al-Fatih. 897 H: Granada, kerajaan Islam terakhir Andalus, jatuh. 898 H: Askia Muhammad memerintah Songhai di Gao. 909 H: Al-Maghili wafat di Touat."
+  ],
+  [
+   "Ke sahara",
+   "0:42–0:56",
+   "Beliau berpindah ke oasis Touat, mengajar dan berdakwah di Sahara, dan tegas menegakkan hukum syarak."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Guru: 'Abdurrahman ats-Tsa'alibi. Yang menerima nasihatnya: Askia Muhammad, Muhammad Rumfa."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Afrika."
+  ],
+  [
+   "Kano dan gao",
+   "1:00–1:20",
+   "Beliau menyeberangi Sahara ke Kano dan menasihati Sultan Muhammad Rumfa, lalu menulis Taj ad-Din. Di Gao beliau menjawab soalan Askia Muhammad; jawapannya dikenali sebagai Ajwibat al-Maghili."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Nasihat al-Maghili kepada Raja Kano, Taj ad-Din, ialah antara kitab tentang pemerintahan Islam yang terawal ditulis untuk Afrika Barat."
+  ],
+  [
+   "Warisan di afrika barat",
+   "1:20–1:34",
+   "Nasihatnya dibaca raja-raja Hausa dan menjadi rujukan pemerintahan Islam, dipetik kemudiannya oleh Usman dan Fodio."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau pulang ke Touat dan wafat di sana pada tahun sembilan ratus sembilan Hijrah. Ilmunya merentas Sahara."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Ulama menasihati pemimpin dengan berani 2. Ilmu sampai jauh melalui musafir 3. Keadilan ialah asas pemerintahan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"* / /\nEpisod seterusnya: ulama Timbuktu yang dirampas 1,600 kitabnya."
+  ]
+ ],
+ "pron": "**al-Maghili** (al-Ma-ghi-li), **Tlemcen** (Til-im-san), **Touat** (Tu-wat), **Askia** (As-ki-a).",
+ "notes": [
+  "Muhammad bin 'Abd al-Karim al-Maghili; lahir di Tlemcen sekitar 831 H (anggaran, tidak pasti); wafat 909 H di Touat.",
+  "*Taj ad-Din fima Yajibu 'ala al-Muluk* untuk Sultan Muhammad Rumfa dari Kano; *Ajwibah* kepada Askia Muhammad dari Songhai.",
+  "Ayat an-Nisa' 58."
+ ],
+ "refs": "Ahmad Baba, *Nail al-Ibtihaj*; J. Hunwick, *Sharia in Songhay: The Replies of al-Maghili to the Questions of Askia al-Hajj Muhammad*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama Tlemcen yang menyeberangi Sahara lalu menasihati Raja Kano dan Raja Songhai di Gao. Nasihatnya menjadi rujukan pemerintahan Islam di Afrika Barat.\n\nInilah Imam al-Maghili rahimahullah.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 214\nIkuti untuk episod seterusnya.\n\n#almaghili #tlemcen #kano #afrikabarat #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Tlemcen yang Menasihati Raja-raja Sahara: Imam al-Maghili rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Tlemcen lahirlah Muhammad bin 'Abd al-Karim, alim ia dalam fiqh Maliki.\n\nSyahdan menyeberanglah ia padang Sahara ke negeri Kano dan Gao, menasihati raja-raja di sana.\n\nHatta dikarangnya Taj ad-Din, mahkota agama bagi segala raja.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 214\n#almaghili #hikayatulama #mengenalulama #afrika #sahara"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 214",
+  "ar": "محمد بن عبد الكريم المغيلي",
+  "t1": "Imam ",
+  "t2": "al-Maghili",
+  "tag": "Penasihat raja",
+  "years": "±831 – 909 H",
+  "doa": "rahimahullah",
+  "cam": [
+   3.6,
+   23.14,
+   794
+  ],
+  "hl": [
+   "012",
+   "566"
+  ],
+  "pts": {
+   "Tlemcen": [
+    -1.32,
+    34.88
+   ],
+   "Touat": [
+    -0.29,
+    27.87
+   ],
+   "Kano": [
+    8.52,
+    12.0
+   ]
+  },
+  "route": [
+   "Tlemcen",
+   "Touat",
+   "Kano"
+  ],
+  "star": "Kano",
+  "off": {
+   "Tlemcen": [
+    0,
+    -24,
+    "center"
+   ],
+   "Touat": [
+    0,
+    30,
+    "center"
+   ],
+   "Kano": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
