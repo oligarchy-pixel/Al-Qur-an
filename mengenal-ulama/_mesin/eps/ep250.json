@@ -1,0 +1,660 @@
+{
+ "v": 2,
+ "n": 250,
+ "slug": "ep250-syeikh-jamaluddin-al-ghumuqi",
+ "epLabel": "MUSIM 25 · EPISOD 250",
+ "epTitle": "Episod 250",
+ "seriesSub": "Musim kedua puluh lima · mutiara Asia Tengah dan Volga",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Jamaluddin al-Ghumuqi",
+  "sub": "rahimahullah · Guru Imam Syamil",
+  "medal": "الغموقي",
+  "bioAr": "جمال الدين الغموقي",
+  "hsize": 40
+ },
+ "fullname": "Jamaluddin bin Ahmad al-Husaini al-Ghazi-Ghumuqi",
+ "bio": [
+  [
+   "Nama",
+   "Jamaluddin bin Ahmad"
+  ],
+  [
+   "Lahir",
+   "1203 H · Ghazi-Ghumuq"
+  ],
+  [
+   "Wafat",
+   "1283 H · Istanbul"
+  ],
+  [
+   "Negeri",
+   "Daghestan"
+  ],
+  [
+   "Murid",
+   "Imam Syamil"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Guru dan bapa mertua",
+   "Imam Syamil",
+   "dari Daghestan."
+  ],
+  "globe": [
+   57.1,
+   37.2
+  ],
+  "points": [
+   [
+    47.11,
+    42.22
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.11,
+    42.22
+   ],
+   "label": "Ghazi-Ghumuq · tempat lahir",
+   "hl": "643"
+  },
+  "b": {
+   "ll": [
+    47.9,
+    41.6
+   ],
+   "label": "Yaragh · berguru",
+   "hl": "643"
+  },
+  "c": {
+   "ll": [
+    46.6,
+    42.6
+   ],
+   "label": "Daghestan · mendidik Syamil",
+   "hl": "643"
+  },
+  "d": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · 1283 H",
+   "hl": "792"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.1,
+   37.2,
+   330
+  ],
+  [
+   12.2,
+   52.11,
+   39.71,
+   330
+  ],
+  [
+   13.6,
+   47.11,
+   42.67,
+   330
+  ],
+  [
+   14.8,
+   47.11,
+   42.67,
+   5600
+  ],
+  [
+   41.4,
+   47.11,
+   42.67,
+   5700
+  ],
+  [
+   42.4,
+   47.5,
+   41.91,
+   4800
+  ],
+  [
+   43.6,
+   47.9,
+   42.05,
+   5500
+  ],
+  [
+   59.4,
+   47.9,
+   42.05,
+   5600
+  ],
+  [
+   60.2,
+   47.25,
+   42.1,
+   4120
+  ],
+  [
+   61.8,
+   46.6,
+   43.05,
+   5600
+  ],
+  [
+   94,
+   46.6,
+   43.05,
+   6000
+  ],
+  [
+   94.8,
+   37.79,
+   41.8,
+   761
+  ],
+  [
+   95.6,
+   28.98,
+   41.46,
+   5400
+  ],
+  [
+   120,
+   28.98,
+   41.46,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK GHAZI-GHUMUQ",
+   "items": [
+    [
+     21.5,
+     "Lahir di Ghazi-Ghumuq, Daghestan, 1203 H"
+    ],
+    [
+     27.1,
+     "Keturunan Sayyidina Husain"
+    ],
+    [
+     32.8,
+     "Belajar bahasa Arab dan fiqh"
+    ],
+    [
+     38.4,
+     "Menjadi setiausaha Khan Ghazi-Ghumuq"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERGURU",
+   "items": [
+    [
+     43.6,
+     "Meninggalkan jawatan di istana"
+    ],
+    [
+     48.2,
+     "Berguru dengan Syeikh Muhammad al-Yaraghi"
+    ],
+    [
+     52.8,
+     "Masuk Tarekat Naqsyabandiyah Khalidiyah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU IMAM SYAMIL",
+   "items": [
+    [
+     61.8,
+     "★ Mendidik Imam Syamil dalam adab dan zikir"
+    ],
+    [
+     66.7,
+     "Puterinya, Zaidat, menjadi isteri Syamil"
+    ],
+    [
+     71.5,
+     "Menasihati Syamil selama perjuangannya"
+    ],
+    [
+     76.4,
+     "Menekankan syariat dalam kehidupan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYANYA",
+   "items": [
+    [
+     80.5,
+     "★ Al-Adab al-Mardhiyyah"
+    ],
+    [
+     85.5,
+     "Tentang adab murid dan tarekat"
+    ],
+    [
+     90.4,
+     "Ditulis dalam bahasa Arab"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Selepas Syamil menyerah, 1276 H"
+    ],
+    [
+     98.8,
+     "Berhijrah ke negeri 'Uthmaniyyah"
+    ],
+    [
+     103.2,
+     "Wafat di Istanbul, 1283 H"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1203 H",
+     "Jamaluddin lahir di Ghazi-Ghumuq",
+     1
+    ],
+    [
+     "1250 H",
+     "Imam Syamil memimpin Daghestan"
+    ],
+    [
+     "1276 H",
+     "Imam Syamil menyerah di Gunib"
+    ],
+    [
+     "1283 H",
+     "Syeikh Jamaluddin wafat di Istanbul",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Muhammad al-Yaraghi|syeikhnya"
+   ],
+   "murid": [
+    "Imam Syamil|murid dan menantunya",
+    "Ulama Daghestan|murid-muridnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh Jamaluddin ialah guru Imam Syamil (Ep56), dan puterinya Zaidat menjadi isteri Imam Syamil."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-ADAB AL-MARDHIYYAH",
+   "ar": "الْآدَابُ الْمَرْضِيَّةُ",
+   "tr": "\"Adab-adab yang diredhai bagi murid dalam jalan menuju Allah.\"",
+   "src": "Kitab Syeikh Jamaluddin al-Ghumuqi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الآداب|المرضية",
+     "Al-Adab al-Mardhiyyah",
+     "Adab tarekat",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 80,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1203 – 1283 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Pemimpin yang baik memerlukan guru",
+    "Adab didahulukan sebelum perjuangan",
+    "Hijrah demi menjaga agama"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1203,
+  "end": 1283,
+  "unit": "H",
+  "markers": [
+   [
+    1203,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1283,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1203,
+   1276,
+   1283
+  ],
+  "keys": [
+   [
+    0,
+    1203
+   ],
+   [
+    21,
+    1203
+   ],
+   [
+    34,
+    1220
+   ],
+   [
+    43.6,
+    1240
+   ],
+   [
+    61.8,
+    1250
+   ],
+   [
+    80.5,
+    1276
+   ],
+   [
+    94.5,
+    1283
+   ],
+   [
+    120,
+    1283
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Kaukasus"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "مِنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللَّهَ عَلَيْهِ"
+  ],
+  "tr": [
+   "\"Di antara orang mukmin",
+   "ada lelaki yang menepati",
+   "janji mereka kepada Allah.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Ahzab, ayat 23",
+  "next": {
+   "label": "EPISOD 251",
+   "lines": [
+    "Imam Kazan",
+    "dan sejarawan Volga"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nGuru dan bapa mertua Imam Syamil dari Daghestan."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lima, episod dua ratus lima puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Jamaluddin al-Ghumuqi**, rahimahullah — guru Imam Syamil."
+  ],
+  [
+   "Anak ghazi-ghumuq",
+   "0:21–0:42",
+   "Beliau lahir di Ghazi-Ghumuq, Daghestan, pada tahun seribu dua ratus tiga Hijrah, keturunan Sayyidina Husain. Beliau belajar bahasa Arab dan fiqh, lalu menjadi setiausaha Khan Ghazi-Ghumuq."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1203 H: Jamaluddin lahir di Ghazi-Ghumuq. 1250 H: Imam Syamil memimpin Daghestan. 1276 H: Imam Syamil menyerah di Gunib. 1283 H: Syeikh Jamaluddin wafat di Istanbul."
+  ],
+  [
+   "Berguru",
+   "0:42–0:56",
+   "Beliau meninggalkan jawatan di istana, berguru dengan Syeikh Muhammad al-Yaraghi, dan masuk Tarekat Naqsyabandiyah Khalidiyah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Muhammad al-Yaraghi. Antara murid beliau: Imam Syamil, Ulama Daghestan."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Kaukasus."
+  ],
+  [
+   "Guru imam syamil",
+   "1:00–1:20",
+   "Beliau mendidik Imam Syamil dalam adab dan zikir. Puterinya, Zaidat, menjadi isteri Syamil, dan beliau menasihati Syamil sepanjang perjuangannya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh Jamaluddin ialah guru Imam Syamil (Ep56), dan puterinya Zaidat menjadi isteri Imam Syamil."
+  ],
+  [
+   "Karyanya",
+   "1:20–1:34",
+   "Beliau mengarang al-Adab al-Mardhiyyah tentang adab murid dan tarekat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Selepas Syamil menyerah, beliau berhijrah ke negeri 'Uthmaniyyah dan wafat di Istanbul pada tahun seribu dua ratus lapan puluh tiga Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Pemimpin yang baik memerlukan guru 2. Adab didahulukan sebelum perjuangan 3. Hijrah demi menjaga agama"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"* / /\nEpisod seterusnya: imam Kazan dan sejarawan Volga."
+  ]
+ ],
+ "pron": "**al-Ghumuqi** (al-Ghu-mu-qi), **Daghestan** (Da-ghes-tan), **al-Yaraghi** (al-Ya-ra-ghi).",
+ "notes": [
+  "Jamaluddin al-Ghazi-Ghumuqi; lahir 1203 H (1788 M) di Ghazi-Ghumuq (Kazikumukh), Daghestan; wafat 1283 H (1866 M) di Istanbul.",
+  "Guru Imam Syamil ad-Daghistani (Ep56).",
+  "Ayat al-Ahzab 23."
+ ],
+ "refs": "Muhammad Tahir al-Qarakhi, *Bariqat as-Suyuf al-Daghistaniyyah*; Anna Zelkina, *In Quest for God and Freedom*.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nUlama Daghestan, murid Syeikh Muhammad al-Yaraghi, yang menjadi guru dan bapa mertua Imam Syamil. Beliau wafat di Istanbul selepas berhijrah.\n\nInilah Syeikh Jamaluddin al-Ghumuqi rahimahullah.\n\n\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 250\nIkuti untuk episod seterusnya.\n\n#jamaluddinalghumuqi #imamsyamil #daghestan #kaukasus #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Guru dan Bapa Mertua Imam Syamil dari Daghestan: Syeikh Jamaluddin al-Ghumuqi rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Ghazi-Ghumuq lahirlah Jamaluddin, menjadi jurutulis khan negerinya.\n\nSyahdan ditinggalkannya istana lalu berguru ia dengan Syeikh al-Yaraghi, hingga dididiknya Imam Syamil.\n\nHatta tatkala perjuangan berakhir, berhijrahlah ia ke Istanbul dan wafat di sana.\n\n\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 250\n#alghumuqi #hikayatulama #mengenalulama #daghestan #kaukasus"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 250",
+  "ar": "جمال الدين الغموقي",
+  "t1": "Syeikh ",
+  "t2": "Jamaluddin al-Ghumuqi",
+  "tag": "Guru Imam Syamil",
+  "years": "1203 – 1283 H",
+  "doa": "rahimahullah",
+  "cam": [
+   40,
+   43,
+   1500
+  ],
+  "hl": [
+   "643",
+   "792"
+  ],
+  "pts": {
+   "Ghazi-Ghumuq": [
+    47.11,
+    42.22
+   ],
+   "Yaragh": [
+    47.9,
+    41.6
+   ],
+   "Daghestan": [
+    46.6,
+    42.6
+   ],
+   "Istanbul": [
+    28.98,
+    41.01
+   ]
+  },
+  "route": [
+   "Ghazi-Ghumuq",
+   "Yaragh",
+   "Daghestan",
+   "Istanbul"
+  ],
+  "star": "Istanbul",
+  "off": {
+   "Ghazi-Ghumuq": [
+    -14,
+    8,
+    "right"
+   ],
+   "Yaragh": [
+    16,
+    8,
+    "left"
+   ],
+   "Daghestan": [
+    -14,
+    8,
+    "right"
+   ],
+   "Istanbul": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
