@@ -1,6 +1,6 @@
 # Arsip Mengenal Ulama Dunia
 
-Siri video pendek (9:16) tentang 233 ulama dari 30 negara asal, dalam dua puluh tiga musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
+Siri video pendek (9:16) tentang 258 ulama dari 34 negara asal, dalam dua puluh enam musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
 
 Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas kini, kemas kini juga arsip ini.
 
@@ -243,19 +243,45 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 | 231 | 23 | Syeikh Muhammad Zakariyya al-Kandahlawi | India (Kandhla) → Arab Saudi (Madinah) | 1315–1402 H | 2:00 | Belum | [`ep231-syeikh-muhammad-zakariyya-al-kandahlawi`](ep231-syeikh-muhammad-zakariyya-al-kandahlawi/) |
 | 232 | 23 | Syeikh Muhammad Yusuf al-Kandahlawi | India (Kandhla) → Pakistan (Lahore) | 1335–1384 H | 2:00 | Belum | [`ep232-syeikh-muhammad-yusuf-al-kandahlawi`](ep232-syeikh-muhammad-yusuf-al-kandahlawi/) |
 | 233 | 23 | Syeikh Abul Hasan 'Ali an-Nadwi | India (Rae Bareli) | 1332–1420 H | 2:00 | Belum | [`ep233-syeikh-abul-hasan-ali-an-nadwi`](ep233-syeikh-abul-hasan-ali-an-nadwi/) |
+| 234 | 24 | Syeikh Aq Syamsuddin | Syria (Damsyik) → Turki (Göynük) | 792–863 H | 2:00 | Belum | [`ep234-syeikh-aq-syamsuddin`](ep234-syeikh-aq-syamsuddin/) |
+| 235 | 24 | Syeikh Ahmad al-Kurani | Irak (Syahrazur) → Turki (Istanbul) | 813–893 H | 2:00 | Belum | [`ep235-syeikh-ahmad-al-kurani`](ep235-syeikh-ahmad-al-kurani/) |
+| 236 | 24 | Mulla Khusraw | Turki (Edirne, Istanbul) | ±810–885 H | 2:00 | Belum | [`ep236-mulla-khusraw`](ep236-mulla-khusraw/) |
+| 237 | 24 | Syaikhul Islam Ibnu Kamal Pasya | Turki (Tokat, Istanbul) | 873–940 H | 2:00 | Belum | [`ep237-ibnu-kamal-pasya`](ep237-ibnu-kamal-pasya/) |
+| 238 | 24 | Imam Thasy Kubri Zadah | Turki (Bursa, Istanbul) | 901–968 H | 2:00 | Belum | [`ep238-thasy-kubri-zadah`](ep238-thasy-kubri-zadah/) |
+| 239 | 24 | Syeikh Ibrahim al-Halabi | Syria (Halab) → Turki (Istanbul) | ±866–956 H | 2:00 | Belum | [`ep239-syeikh-ibrahim-al-halabi`](ep239-syeikh-ibrahim-al-halabi/) |
+| 240 | 24 | Syeikh Hasan Kafi al-Aqhisari | Bosnia (Prusac) | 951–1025 H | 2:00 | Belum | [`ep240-syeikh-hasan-kafi-al-aqhisari`](ep240-syeikh-hasan-kafi-al-aqhisari/) |
+| 241 | 24 | Syeikh Isma'il Haqqi al-Bursawi | Bulgaria (Aytos) → Turki (Bursa) | 1063–1137 H | 2:00 | Belum | [`ep241-syeikh-ismail-haqqi-al-bursawi`](ep241-syeikh-ismail-haqqi-al-bursawi/) |
+| 242 | 24 | Ahmad Jaudat Pasya | Bulgaria (Lovech) → Turki (Istanbul) | 1238–1312 H | 2:00 | Belum | [`ep242-ahmad-jaudat-pasya`](ep242-ahmad-jaudat-pasya/) |
+| 243 | 24 | Syeikh Muhammad Zahid al-Kautsari | Turki (Düzce, Istanbul) → Mesir (Kaherah) | 1296–1371 H | 2:00 | Belum | [`ep243-syeikh-muhammad-zahid-al-kautsari`](ep243-syeikh-muhammad-zahid-al-kautsari/) |
+| 244 | 25 | Imam Abu al-Mu'in an-Nasafi | Uzbekistan (Nasaf) | ±438–508 H | 2:00 | Belum | [`ep244-imam-abu-al-muin-an-nasafi`](ep244-imam-abu-al-muin-an-nasafi/) |
+| 245 | 25 | Syeikh Ahmad Yasawi | Kazakhstan (Sayram, Turkistan) | ±480–562 H | 2:00 | Belum | [`ep245-syeikh-ahmad-yasawi`](ep245-syeikh-ahmad-yasawi/) |
+| 246 | 25 | Syeikh Baha'uddin Naqsyaband | Uzbekistan (Bukhara) | 718–791 H | 2:00 | Belum | [`ep246-syeikh-bahauddin-naqsyaband`](ep246-syeikh-bahauddin-naqsyaband/) |
+| 247 | 25 | Khwajah 'Ubaidullah Ahrar | Uzbekistan (Tasykent, Samarqand) | 806–895 H | 2:00 | Belum | [`ep247-khwajah-ubaidullah-ahrar`](ep247-khwajah-ubaidullah-ahrar/) |
+| 248 | 25 | Mulla 'Abd ar-Rahman Jami | Iran (Jam) → Afghanistan (Herat) | 817–898 H | 2:00 | Belum | [`ep248-mulla-abd-ar-rahman-jami`](ep248-mulla-abd-ar-rahman-jami/) |
+| 249 | 25 | Syeikh 'Abd an-Nashir al-Qursawi | Rusia (Kazan) → Turki (Istanbul) | 1190–1227 H | 2:00 | Belum | [`ep249-syeikh-abd-an-nashir-al-qursawi`](ep249-syeikh-abd-an-nashir-al-qursawi/) |
+| 250 | 25 | Syeikh Jamaluddin al-Ghumuqi | Rusia (Daghestan) → Turki (Istanbul) | 1203–1283 H | 2:00 | Belum | [`ep250-syeikh-jamaluddin-al-ghumuqi`](ep250-syeikh-jamaluddin-al-ghumuqi/) |
+| 251 | 25 | Syeikh Syihabuddin al-Marjani | Rusia (Kazan) | 1233–1306 H | 2:00 | Belum | [`ep251-syeikh-syihabuddin-al-marjani`](ep251-syeikh-syihabuddin-al-marjani/) |
+| 252 | 25 | Syeikh Ridha'uddin Fakhruddin | Rusia (Kichuchat, Ufa) | 1275–1355 H | 2:00 | Belum | [`ep252-syeikh-ridhauddin-fakhruddin`](ep252-syeikh-ridhauddin-fakhruddin/) |
+| 253 | 25 | Mufti Ziyauddin Babakhanov | Uzbekistan (Tasykent) | 1326–1402 H | 2:00 | Belum | [`ep253-mufti-ziyauddin-babakhanov`](ep253-mufti-ziyauddin-babakhanov/) |
+| 254 | 26 | Syeikh Wang Daiyu | China (Nanjing, Beijing) | ±992–1081 H | 2:00 | Belum | [`ep254-syeikh-wang-daiyu`](ep254-syeikh-wang-daiyu/) |
+| 255 | 26 | Syeikh Ma Zhu | China (Yunnan) | 1050–1123 H | 2:00 | Belum | [`ep255-syeikh-ma-zhu`](ep255-syeikh-ma-zhu/) |
+| 256 | 26 | Syeikh Liu Zhi | China (Nanjing) | ±1070–1152 H | 2:00 | Belum | [`ep256-syeikh-liu-zhi`](ep256-syeikh-liu-zhi/) |
+| 257 | 26 | Syeikh Ma Dexin | China (Dali, Kunming) | 1209–1291 H | 2:00 | Belum | [`ep257-syeikh-ma-dexin`](ep257-syeikh-ma-dexin/) |
+| 258 | 26 | Syeikh Ma Jian | China (Yunnan, Beijing) | 1324–1398 H | 2:00 | Belum | [`ep258-syeikh-ma-jian`](ep258-syeikh-ma-jian/) |
 
-**Ringkasan:** 233 ulama · 30 negara asal · rentang 570 M hingga 2021 M · jumlah ±467 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
+**Ringkasan:** 258 ulama · 34 negara asal · rentang 570 M hingga 2021 M · jumlah ±517 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
 
 ## Mengikut wilayah
 
 - **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48), Sayyidatina Aisyah (Ep 64), Ummu ad-Darda' as-Sughra (Ep 65), Sayyidah Nafisah (Ep 66), Syuhdah al-Katibah (Ep 70), Zainab binti al-Kamal (Ep 71), Imam 'Ashim al-Kufi (Ep 74), Imam Nafi' al-Madani (Ep 75), Imam al-Khalil al-Farahidi (Ep 76), Imam Ibnu Mujahid (Ep 78), Imam Ibnu al-Jazari (Ep 82), Syeikh Mahmud Khalil al-Husari (Ep 83), Sayyidina Mu'adz bin Jabal (Ep 84), Sayyidina 'Abdullah bin Mas'ud (Ep 85), Sayyidina Zaid bin Tsabit (Ep 86), Sayyidina Abu ad-Darda' (Ep 88), Sayyidina Abu Musa al-Asy'ari (Ep 89), Sayyidina Abu Hurairah (Ep 90), Sayyidina 'Abdullah bin 'Umar (Ep 91), Sayyidina Anas bin Malik (Ep 92), Sayyidina 'Abdullah bin 'Abbas (Ep 93), Imam Sa'id bin al-Musayyib (Ep 94), Imam 'Ali Zainal 'Abidin (Ep 95), Imam 'Atha' bin Abi Rabah (Ep 96), Imam Mujahid bin Jabr (Ep 97), Imam Thawus bin Kaisan (Ep 98), Imam Sa'id bin Jubair (Ep 99), Imam Muhammad bin Sirin (Ep 100), Imam 'Amir asy-Sya'bi (Ep 101), Imam Ibnu Syihab az-Zuhri (Ep 102), Khalifah 'Umar bin 'Abdul 'Aziz (Ep 103), Imam ad-Daraqutni (Ep 107), Al-Khathib al-Baghdadi (Ep 109), Imam Ibnu ash-Shalah (Ep 110), Imam al-Mizzi (Ep 111), Imam adz-Dzahabi (Ep 112), Imam Ibnu Rajab al-Hanbali (Ep 113), Syeikh Ma'ruf al-Karkhi (Ep 126), Imam al-Harith al-Muhasibi (Ep 128), Imam al-Junaid al-Baghdadi (Ep 129), Imam Abu Thalib al-Makki (Ep 130), Imam Ibnu 'Athaillah as-Sakandari (Ep 133), Imam Qatadah bin Di'amah (Ep 134), Imam Ibnu al-Jauzi (Ep 138), Imam al-Alusi (Ep 142), Syeikh Muhammad 'Ali ash-Shabuni (Ep 143), Imam Abu Yusuf (Ep 144), Imam Muhammad bin al-Hasan asy-Syaibani (Ep 145), Imam al-Muzani (Ep 147), Imam al-Mawardi (Ep 148), Imam al-Qarafi (Ep 152), Imam Ibnu Hajar al-Haitami (Ep 153), Imam al-Auza'i (Ep 184), Imam Ibnu 'Asakir (Ep 185), Imam Taqiyuddin as-Subki (Ep 186), Imam Tajuddin as-Subki (Ep 187), Imam Ibnu Daqiq al-'Id (Ep 188), Imam as-Sakhawi (Ep 190), Syaikhul Islam Zakariyya al-Anshari (Ep 191), Imam al-Qasthallani (Ep 192), Imam Ibnu 'Abidin (Ep 193), Syeikh Ahmad al-Qusyasyi (Ep 194), Syeikh Ibrahim al-Kurani (Ep 195), Imam Ibnu 'Allan (Ep 196), Syeikh Muhammad Sulaiman al-Kurdi (Ep 198), Syeikh Muhammad as-Samman (Ep 199), Sayyid Ahmad Zaini Dahlan (Ep 200), Sayyid Bakri Syatha (Ep 201), Sayyid 'Alawi bin 'Abbas al-Maliki (Ep 203), Imam asy-Syaukani (Ep 204), Sayyid 'Abd ar-Rahman al-Masyhur (Ep 207), Habib 'Ali bin Muhammad al-Habsyi (Ep 208), Syeikh Salim bin Sumair (Ep 209), Al-Faqih al-Muqaddam (Ep 210), Imam 'Abdullah al-'Aidarus (Ep 211), Habib 'Abdullah bin Husain bin Thahir (Ep 212), Imam Ahmad bin 'Isa al-Muhajir (Ep 213)
-- **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37), Imam 'Abdullah bin al-Mubarak (Ep 47), Imam al-Haramain al-Juwaini (Ep 49), Imam Fakhruddin ar-Razi (Ep 50), Karimah al-Marwaziyyah (Ep 68), Fatimah as-Samarqandiyyah (Ep 69), Imam Sibawaih (Ep 77), Sayyidina Salman al-Farisi (Ep 87), Imam ad-Darimi (Ep 104), Imam Ibnu Khuzaimah (Ep 105), Imam Ibnu Hibban (Ep 106), Imam al-Hakim an-Naisaburi (Ep 108), Imam Ibrahim bin Adham (Ep 124), Imam Fudhail bin 'Iyadh (Ep 125), Imam Bisyr al-Hafi (Ep 127), Imam al-Qusyairi (Ep 131), Imam al-Wahidi (Ep 135), Imam al-Baghawi (Ep 136), Qadhi al-Baidhawi (Ep 139), Imam Abu al-Barakat an-Nasafi (Ep 140), Imam Abu Ishaq asy-Syirazi (Ep 149), Imam al-Kasani (Ep 150), Imam ar-Rafi'i (Ep 151), Imam Najmuddin Umar an-Nasafi (Ep 174), Imam az-Zamakhsyari (Ep 175), Imam Burhanuddin al-Marghinani (Ep 176), Imam Sa'duddin at-Taftazani (Ep 177), As-Sayyid asy-Syarif al-Jurjani (Ep 178), Imam al-Fairuzabadi (Ep 205)
+- **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37), Imam 'Abdullah bin al-Mubarak (Ep 47), Imam al-Haramain al-Juwaini (Ep 49), Imam Fakhruddin ar-Razi (Ep 50), Karimah al-Marwaziyyah (Ep 68), Fatimah as-Samarqandiyyah (Ep 69), Imam Sibawaih (Ep 77), Sayyidina Salman al-Farisi (Ep 87), Imam ad-Darimi (Ep 104), Imam Ibnu Khuzaimah (Ep 105), Imam Ibnu Hibban (Ep 106), Imam al-Hakim an-Naisaburi (Ep 108), Imam Ibrahim bin Adham (Ep 124), Imam Fudhail bin 'Iyadh (Ep 125), Imam Bisyr al-Hafi (Ep 127), Imam al-Qusyairi (Ep 131), Imam al-Wahidi (Ep 135), Imam al-Baghawi (Ep 136), Qadhi al-Baidhawi (Ep 139), Imam Abu al-Barakat an-Nasafi (Ep 140), Imam Abu Ishaq asy-Syirazi (Ep 149), Imam al-Kasani (Ep 150), Imam ar-Rafi'i (Ep 151), Imam Najmuddin Umar an-Nasafi (Ep 174), Imam az-Zamakhsyari (Ep 175), Imam Burhanuddin al-Marghinani (Ep 176), Imam Sa'duddin at-Taftazani (Ep 177), As-Sayyid asy-Syarif al-Jurjani (Ep 178), Imam al-Fairuzabadi (Ep 205), Imam Abu al-Mu'in an-Nasafi (Ep 244), Syeikh Ahmad Yasawi (Ep 245), Syeikh Baha'uddin Naqsyaband (Ep 246), Khwajah 'Ubaidullah Ahrar (Ep 247), Mulla 'Abd ar-Rahman Jami (Ep 248), Mufti Ziyauddin Babakhanov (Ep 253)
 - **Asia Selatan:** Syah Waliyullah ad-Dihlawi (Ep 10), Syeikh Zainuddin al-Malibari (Ep 54), Syeikh Nuruddin ar-Raniri (Ep 114), Syeikh 'Ali al-Muttaqi al-Hindi (Ep 180), Syeikh 'Abd al-Haqq ad-Dihlawi (Ep 182), Syeikh Ahmad Sirhindi (Ep 183), Syeikh Abu al-Hasan as-Sindi (Ep 197), Imam Murtadha az-Zabidi (Ep 206), Syeikh Rahmatullah al-Kairanawi (Ep 224), Imam 'Abd al-Hayy al-Laknawi (Ep 225), Syeikh Muhammad Qasim an-Nanautawi (Ep 226), Syeikh Rasyid Ahmad al-Gangohi (Ep 227), Syeikh Khalil Ahmad as-Saharanpuri (Ep 228), Syeikh Anwar Syah al-Kasymiri (Ep 229), Syeikh Asyraf 'Ali at-Thanawi (Ep 230), Syeikh Muhammad Zakariyya al-Kandahlawi (Ep 231), Syeikh Muhammad Yusuf al-Kandahlawi (Ep 232), Syeikh Abul Hasan 'Ali an-Nadwi (Ep 233)
 - **Afrika:** Syeikh Usman dan Fodio (Ep 11), Syeikh Muhammad al-Amin asy-Syinqiti (Ep 29), Nana Asma'u (Ep 72), Imam al-Maghili (Ep 214), Syeikh Ahmad Baba at-Timbukti (Ep 215), Syeikh Sidi al-Mukhtar al-Kunti (Ep 216), Syeikh 'Abdullah bin Fodio (Ep 217), Sultan Muhammad Bello (Ep 218), Al-Hajj 'Umar al-Futi (Ep 219), Syeikh Ahmadu Bamba (Ep 220), Syeikh Ibrahim Niasse (Ep 221), Habib Saleh Jamal al-Lail (Ep 222), Syeikh 'Abdullah Saleh al-Farsy (Ep 223)
 - **Andalus & Maghribi:** Imam al-Qurthubi (Ep 16), Al-Qadhi 'Iyadh (Ep 18), Ibnu Rusyd (Ep 27), Ibnu Khaldun (Ep 28), Imam Ibnu 'Abdil Barr (Ep 38), Syeikh Ahmad Zarruq (Ep 41), Imam asy-Syathibi (Ep 51), Ibnu Bathuthah (Ep 52), Amir 'Abdul Qadir al-Jazairi (Ep 57), Syeikh Umar al-Mukhtar (Ep 59), Syeikh 'Abdul Hamid bin Badis (Ep 62), Syeikh Muhammad ath-Thahir ibnu 'Asyur (Ep 63), Fatimah al-Fihriyyah (Ep 67), Imam Abu 'Amr ad-Dani (Ep 79), Imam al-Qasim asy-Syathibi (Ep 80), Imam Ibnu Malik (Ep 81), Imam Abu al-Hasan asy-Syadzili (Ep 132), Imam Ibnu 'Athiyyah al-Andalusi (Ep 137), Imam Abu Hayyan al-Andalusi (Ep 141), Imam Sahnun (Ep 146), Imam Ibnu Abi Zaid al-Qairawani (Ep 164), Imam Ibnu Hazm al-Andalusi (Ep 165), Imam Abu al-Walid al-Baji (Ep 166), Qadhi Ibnu Rusyd al-Jadd (Ep 167), Qadhi Abu Bakr Ibnu al-'Arabi (Ep 168), Imam Ibnu Juzayy al-Kalbi (Ep 169), Imam al-Wansyarisi (Ep 170), Imam Ibnu 'Asyir (Ep 171), Imam Ahmad al-Maqqari (Ep 172), Syeikh Ibnu 'Ajibah (Ep 173), Syeikh 'Umar Hamdan al-Mahrasi (Ep 202)
-- **Anatolia:** Badiuzzaman Said Nursi (Ep 20), Imam al-Birgivi (Ep 42), Imam Syamsuddin al-Fanari (Ep 179), Syeikh Abu as-Su'ud al-'Imadi (Ep 181), Imam Badruddin al-'Aini (Ep 189)
+- **Anatolia:** Badiuzzaman Said Nursi (Ep 20), Imam al-Birgivi (Ep 42), Imam Syamsuddin al-Fanari (Ep 179), Syeikh Abu as-Su'ud al-'Imadi (Ep 181), Imam Badruddin al-'Aini (Ep 189), Syeikh Aq Syamsuddin (Ep 234), Syeikh Ahmad al-Kurani (Ep 235), Mulla Khusraw (Ep 236), Syaikhul Islam Ibnu Kamal Pasya (Ep 237), Imam Thasy Kubri Zadah (Ep 238), Syeikh Ibrahim al-Halabi (Ep 239), Syeikh Hasan Kafi al-Aqhisari (Ep 240), Syeikh Isma'il Haqqi al-Bursawi (Ep 241), Ahmad Jaudat Pasya (Ep 242), Syeikh Muhammad Zahid al-Kautsari (Ep 243)
 - **Nusantara:** Syeikh Yusuf al-Makassari (Ep 03), Syeikh Nawawi al-Bantani (Ep 12), Syeikh Arsyad al-Banjari (Ep 13), Tok Kenali (Ep 21), KH Hasyim Asy'ari (Ep 22), Buya Hamka (Ep 23), Syeikh 'Abdurrauf as-Singkili (Ep 31), Syeikh Daud al-Fathani (Ep 32), Syeikh Ahmad Khatib al-Minangkabawi (Ep 33), Syeikh Mahfuz at-Tarmasi (Ep 43), Syeikh Ahmad al-Fathani (Ep 53), Syeikh 'Abdul Samad al-Palimbani (Ep 55), Raja Ali Haji (Ep 58), Haji 'Abdul Rahman Limbong (Ep 60), KH Ahmad Dahlan (Ep 61), Rahmah El Yunusiyyah (Ep 73), Tok Pulau Manis (Ep 115), Syeikh Muhammad Nafis al-Banjari (Ep 116), Syaikhona Kholil Bangkalan (Ep 117), Tok Ku Paloh (Ep 118), Syeikh Tahir Jalaluddin (Ep 119), Syeikh Ihsan Jampes (Ep 120), Syeikh Abdullah Fahim (Ep 121), Syeikh Yasin al-Fadani (Ep 122), Syeikh Idris al-Marbawi (Ep 123), Syeikh Abdul Wahab Rokan (Ep 154), Kiai Saleh Darat (Ep 155), Syeikh Muhammad Jamil Jambek (Ep 156), Syeikh Sulaiman ar-Rasuli (Ep 157), Sayyid Alwi bin Tahir al-Haddad (Ep 158), Kiai Ahmad Rifa'i Kalisalak (Ep 159), Syeikh Abdurrahman Shiddiq al-Banjari (Ep 160), Haji Abdul Karim Amrullah (Ep 161), Syeikh Abdul Qadir al-Mandili (Ep 162), KH Bisri Mustofa (Ep 163)
-- **Kaukasus:** Imam Syamil ad-Daghistani (Ep 56)
+- **Kaukasus:** Imam Syamil ad-Daghistani (Ep 56), Syeikh 'Abd an-Nashir al-Qursawi (Ep 249), Syeikh Jamaluddin al-Ghumuqi (Ep 250), Syeikh Syihabuddin al-Marjani (Ep 251), Syeikh Ridha'uddin Fakhruddin (Ep 252)
+- **Asia Timur:** Syeikh Wang Daiyu (Ep 254), Syeikh Ma Zhu (Ep 255), Syeikh Liu Zhi (Ep 256), Syeikh Ma Dexin (Ep 257), Syeikh Ma Jian (Ep 258)
 
 ---
 
@@ -12172,5 +12198,1386 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 - Ayat Ali 'Imran 104.
 
 **Rujukan:** An-Nadwi, Fi Masirat al-Hayah (riwayat diri); Muhammad al-Hasani, Abu al-Hasan 'Ali an-Nadwi.
+
+---
+
+## Episod 234: Syeikh Aq Syamsuddin
+
+**Hikayat Guru yang Membesarkan Penakluk Kota Konstantinopel: Syeikh Aq Syamsuddin rahimahullah**
+
+*Guru al-Fatih* · Syria (Damsyik) → Turki (Göynük) · 792–863 H · Musim 24
+
+**Fail:** [`ep234-syeikh-aq-syamsuddin.mp4`](ep234-syeikh-aq-syamsuddin/ep234-syeikh-aq-syamsuddin.mp4) · [`NASKAH.md`](ep234-syeikh-aq-syamsuddin/NASKAH.md) · [`cover-cerah-hd.png`](ep234-syeikh-aq-syamsuddin/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad bin Hamzah ad-Dimasyqi ar-Rumi, Aq Syamsuddin |
+| Nama | Muhammad bin Hamzah |
+| Lahir | 792 H · Damsyik |
+| Wafat | 863 H · Göynük |
+| Gelaran | Aq Syamsuddin |
+| Murid | Sultan al-Fatih |
+
+**Karya:** Maddat al-Hayat · Ar-Risalah an-Nuriyyah · Hall al-Musykilat
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Guru yang membesarkan penakluk Konstantinopel.
+
+**Biodata.** Inilah Syeikh Aq Syamsuddin, rahimahullah — guru Sultan Muhammad al-Fatih.
+
+**Anak damsyik.** Beliau lahir di Damsyik pada tahun tujuh ratus sembilan puluh dua Hijrah, lalu dibawa ayahnya ke Anatolia ketika kecil. Beliau menghafal al-Qur'an pada usia tujuh tahun, belajar di Amasya dan Osmancik, dan mengajar di madrasah ketika masih muda.
+
+**Dunia pada zamannya.** 792 H: Aq Syamsuddin lahir di Damsyik. 804 H: Pertempuran Ankara: Bayazid ditawan Timur. 857 H: Konstantinopel dibuka Sultan Muhammad al-Fatih. 863 H: Syeikh Aq Syamsuddin wafat.
+
+**Mencari guru.** Beliau meninggalkan madrasah untuk mendidik jiwa, berguru dengan Haji Bayram Wali di Ankara, lalu menjadi penggantinya.
+
+**Salasilah ilmu.** Antara guru beliau: Haji Bayram Wali. Antara murid beliau: Sultan Muhammad al-Fatih, Hamdullah Hamdi.
+
+**Guru sang putera.** Beliau mendidik Putera Muhammad sejak kecil dan menanam cita-cita membuka Konstantinopel. Beliau hadir ketika kota itu dibuka pada tahun lapan ratus lima puluh tujuh Hijrah, dan menemui makam Abu Ayyub al-Anshari.
+
+**Tahukah tuan-tuan?.** Dalam kitab Maddat al-Hayat, Aq Syamsuddin menulis bahawa penyakit berjangkit merebak melalui benih-benih halus yang tidak kelihatan oleh mata.
+
+**Ilmu dan perubatan.** Beliau turut mendalami ilmu perubatan dan mengarang Maddat al-Hayat, yang menyentuh tentang penyakit berjangkit.
+
+**Akhir hayat.** Beliau menolak jawatan di istana dan pulang ke Göynük, lalu wafat di sana pada tahun lapan ratus enam puluh tiga Hijrah. Makamnya diziarahi hingga kini.
+
+**Ibrah untuk kita.** 1. Guru yang baik membentuk cita-cita murid 2. Ilmu agama dan ilmu dunia saling melengkapi 3. Kemuliaan tidak memerlukan jawatan
+
+**Penutup.** Allah berfirman: "Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami." Episod seterusnya: mufti Istanbul yang merotan putera sultan.
+
+### Catatan data
+
+- Muhammad bin Hamzah, Aq Syamsuddin (Akşemseddin); lahir 792 H (1390 M) di Damsyik; wafat 863 H (1459 M) di Göynük.
+- Konstantinopel dibuka 20 Jumada al-Ula 857 H (29 Mei 1453 M).
+- Kisah memimpin Jumaat pertama di Aya Sofya ialah riwayat yang masyhur; tulisan tentang benih penyakit sering disebut daripada Maddat al-Hayat.
+- Ayat al-'Ankabut 69.
+
+**Rujukan:** Thasy Kubri Zadah, asy-Syaqa'iq an-Nu'maniyyah; kajian Ali İhsan Yurd tentang Akşemseddin.
+
+---
+
+## Episod 235: Syeikh Ahmad al-Kurani
+
+**Hikayat Mufti Istanbul yang Merotan Putera Sultan: Syeikh Ahmad al-Kurani rahimahullah**
+
+*Mufti Istanbul* · Irak (Syahrazur) → Turki (Istanbul) · 813–893 H · Musim 24
+
+**Fail:** [`ep235-syeikh-ahmad-al-kurani.mp4`](ep235-syeikh-ahmad-al-kurani/ep235-syeikh-ahmad-al-kurani.mp4) · [`NASKAH.md`](ep235-syeikh-ahmad-al-kurani/NASKAH.md) · [`cover-cerah-hd.png`](ep235-syeikh-ahmad-al-kurani/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Syihabuddin Ahmad bin Isma'il bin 'Utsman al-Kurani (Molla Gürani) |
+| Nama | Ahmad bin Isma'il |
+| Lahir | 813 H · Syahrazur |
+| Wafat | 893 H · Istanbul |
+| Jawatan | Mufti Istanbul |
+| Karya | Ghayat al-Amani |
+
+**Karya:** Ghayat al-Amani · Al-Kautsar al-Jari · Ad-Durar al-Lawami'
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma faqqihna fid-din. Guru yang berani merotan putera seorang sultan.
+
+**Biodata.** Inilah Syeikh Ahmad al-Kurani, rahimahullah — mufti Istanbul, guru al-Fatih.
+
+**Anak syahrazur.** Beliau lahir di Syahrazur pada tahun lapan ratus tiga belas Hijrah. Beliau menghafal al-Qur'an, belajar qiraat, lalu mengembara ke Baghdad, Damsyik dan Baitulmaqdis sebelum masuk ke Kaherah.
+
+**Dunia pada zamannya.** 813 H: Ahmad al-Kurani lahir di Syahrazur. 852 H: Ibnu Hajar al-'Asqalani wafat di Kaherah. 857 H: Konstantinopel dibuka. 893 H: Syeikh al-Kurani wafat di Istanbul.
+
+**Kaherah.** Di Kaherah beliau berguru hadith dengan Ibnu Hajar al-'Asqalani, dikenali fasih dan tegas, lalu berhijrah ke negeri 'Uthmaniyyah.
+
+**Salasilah ilmu.** Antara guru beliau: Ibnu Hajar al-'Asqalani. Antara murid beliau: Sultan Muhammad al-Fatih, Ulama Istanbul.
+
+**Guru sang putera.** Sultan Murad II melantiknya mendidik puteranya dan memberinya rotan. Diriwayatkan beliau merotan putera yang ingkar itu, dan putera itulah yang kemudian menjadi Sultan Muhammad al-Fatih.
+
+**Tahukah tuan-tuan?.** Diriwayatkan Sultan Murad II memberinya rotan untuk mendidik putera yang degil. Beliau merotan putera itu, dan putera itulah yang kemudian membuka Konstantinopel.
+
+**Mufti istanbul.** Beliau dilantik Mufti Istanbul. Beliau memanggil sultan dengan namanya dan tidak tunduk kepada raja.
+
+**Akhir hayat.** Beliau mengarang tafsir dan syarah Bukhari, lalu wafat di Istanbul pada tahun lapan ratus sembilan puluh tiga Hijrah.
+
+**Ibrah untuk kita.** 1. Ketegasan guru ialah tanda kasih 2. Ulama tidak tunduk kerana takut kepada raja 3. Ilmu dicari walau ke negeri yang jauh
+
+**Penutup.** Allah berfirman: "Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil." Episod seterusnya: abu Hanifah zamannya.
+
+### Catatan data
+
+- Syihabuddin Ahmad bin Isma'il al-Kurani (Molla Gürani); lahir 813 H (1410 M) di Syahrazur; wafat 893 H (1488 M) di Istanbul.
+- Berguru dengan Ibnu Hajar al-'Asqalani (Ep09).
+- Kisah rotan diriwayatkan dalam asy-Syaqa'iq an-Nu'maniyyah.
+- Ayat an-Nisa' 58.
+
+**Rujukan:** Thasy Kubri Zadah, asy-Syaqa'iq an-Nu'maniyyah; as-Sakhawi, adh-Dhau' al-Lami'.
+
+---
+
+## Episod 236: Mulla Khusraw
+
+**Hikayat Qadhi yang Digelar Abu Hanifah Zamannya: Mulla Khusraw rahimahullah**
+
+*Syaikhul Islam* · Turki (Edirne, Istanbul) · ±810–885 H · Musim 24
+
+**Fail:** [`ep236-mulla-khusraw.mp4`](ep236-mulla-khusraw/ep236-mulla-khusraw.mp4) · [`NASKAH.md`](ep236-mulla-khusraw/NASKAH.md) · [`cover-cerah-hd.png`](ep236-mulla-khusraw/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad bin Faramurz bin 'Ali, Mulla Khusraw |
+| Nama | Muhammad bin Faramurz |
+| Lahir | Tidak tercatat |
+| Wafat | 885 H · Istanbul |
+| Jawatan | Syaikhul Islam |
+| Karya | Durar al-Hukkam |
+
+**Karya:** Durar al-Hukkam · Mirqat al-Wushul · Mir'at al-Ushul
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma faqqihna fid-din. Sultan menggelarnya Abu Hanifah pada zamannya.
+
+**Biodata.** Inilah Mulla Khusraw, rahimahullah — abu Hanifah zamannya.
+
+**Asal usul.** Tahun lahirnya tidak tercatat dengan pasti. Ayahnya memeluk Islam, dan beliau belajar di madrasah Anatolia, berguru dengan Burhanuddin Haidar al-Harawi.
+
+**Dunia pada zamannya.** 857 H: Konstantinopel dibuka. 865 H: Masjid Fatih mula dibina di Istanbul. 883 H: Ghurar al-Ahkam siap dikarang. 885 H: Mulla Khusraw wafat di Istanbul.
+
+**Qadhi dan guru.** Beliau mengajar di madrasah Bursa, dilantik Qadhi Edirne, lalu menjadi Qadhi 'Askar tentera.
+
+**Salasilah ilmu.** Antara guru beliau: Burhanuddin Haidar. Antara murid beliau: Ulama 'Uthmaniyyah, Para qadhi.
+
+**Zaman al-fatih.** Selepas pembukaan Konstantinopel beliau dilantik Qadhi Istanbul, lalu menjadi Syaikhul Islam. Sultan al-Fatih menggelarnya Abu Hanifah zamannya.
+
+**Tahukah tuan-tuan?.** Mulla Khusraw dikatakan menyalin banyak kitab dengan tulisan tangannya sendiri, walaupun beliau sibuk sebagai Syaikhul Islam dan qadhi.
+
+**Tulisan tangannya.** Beliau mengarang Ghurar al-Ahkam dan syarahnya Durar al-Hukkam, serta Mirqat al-Wushul dalam usul fiqh. Beliau juga menyalin kitab dengan tulisan tangannya sendiri.
+
+**Akhir hayat.** Beliau wafat di Istanbul pada tahun lapan ratus lapan puluh lima Hijrah dan dikebumikan di Bursa. Durar al-Hukkam menjadi rujukan para qadhi.
+
+**Ibrah untuk kita.** 1. Keadilan qadhi lahir daripada ilmu 2. Kesibukan bukan alasan berhenti menulis 3. Hormati ulama sebagaimana sultan menghormatinya
+
+**Penutup.** Allah berfirman: "Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil." Episod seterusnya: askar yang meninggalkan pedang demi ilmu.
+
+### Catatan data
+
+- Muhammad bin Faramurz, Mulla Khusraw (Molla Hüsrev); tahun lahir tidak tercatat (anggaran ±810 H); wafat 885 H (1480 M) di Istanbul, dikebumikan di Bursa.
+- Ghurar al-Ahkam dan syarahnya Durar al-Hukkam siap sekitar 883 H.
+- Gelaran 'Abu Hanifah zamannya' daripada Sultan Muhammad al-Fatih disebut dalam asy-Syaqa'iq an-Nu'maniyyah.
+- Ayat an-Nisa' 58.
+
+**Rujukan:** Thasy Kubri Zadah, asy-Syaqa'iq an-Nu'maniyyah; al-Laknawi, al-Fawa'id al-Bahiyyah.
+
+---
+
+## Episod 237: Syaikhul Islam Ibnu Kamal Pasya
+
+**Hikayat Askar yang Meninggalkan Pedang lalu Menjadi Syaikhul Islam: Ibnu Kamal Pasya rahimahullah**
+
+*Mufti ats-Tsaqalain* · Turki (Tokat, Istanbul) · 873–940 H · Musim 24
+
+**Fail:** [`ep237-ibnu-kamal-pasya.mp4`](ep237-ibnu-kamal-pasya/ep237-ibnu-kamal-pasya.mp4) · [`NASKAH.md`](ep237-ibnu-kamal-pasya/NASKAH.md) · [`cover-cerah-hd.png`](ep237-ibnu-kamal-pasya/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Syamsuddin Ahmad bin Sulaiman bin Kamal Pasya (Kemalpaşazade) |
+| Nama | Ahmad bin Sulaiman |
+| Lahir | 873 H · Tokat |
+| Wafat | 940 H · Istanbul |
+| Jawatan | Syaikhul Islam |
+| Karya | Lebih 200 risalah |
+
+**Karya:** Tafsir Ibnu Kamal · Al-Idhah wa al-Ishlah · Tawarikh Al 'Utsman
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Seorang askar meninggalkan pedang demi pena.
+
+**Biodata.** Inilah Syaikhul Islam Ibnu Kamal Pasya, rahimahullah — mufti ats-Tsaqalain.
+
+**Anak tokat.** Beliau lahir di Tokat pada tahun lapan ratus tujuh puluh tiga Hijrah. Datuknya seorang pembesar 'Uthmaniyyah, dan beliau mula hidup sebagai askar berkuda dalam kempen Sultan Bayazid II.
+
+**Dunia pada zamannya.** 873 H: Ibnu Kamal lahir di Tokat. 923 H: Sultan Salim memasuki Kaherah. 926 H: Sultan Sulaiman al-Qanuni menaiki takhta. 940 H: Syaikhul Islam Ibnu Kamal wafat.
+
+**Dari pedang ke pena.** Diriwayatkan beliau melihat seorang ulama didudukkan lebih tinggi daripada panglima. Beliau pun meninggalkan ketenteraan, berguru dengan Mulla Luthfi, dan belajar dengan tekun hingga cemerlang.
+
+**Salasilah ilmu.** Antara guru beliau: Mulla Luthfi, Mu'ayyad Zadah. Antara murid beliau: Ulama 'Uthmaniyyah, Pembaca risalahnya.
+
+**Guru dan qadhi.** Beliau mengajar di madrasah Edirne, dilantik Qadhi Edirne, lalu menjadi Qadhi 'Askar dan mengiringi Sultan Salim ke Kaherah.
+
+**Tahukah tuan-tuan?.** Diriwayatkan Ibnu Kamal melihat seorang ulama didudukkan lebih tinggi daripada seorang panglima di majlis wazir. Sejak itu beliau meninggalkan ketenteraan untuk menuntut ilmu.
+
+**Syaikhul islam.** Pada tahun sembilan ratus tiga puluh dua Hijrah beliau dilantik Syaikhul Islam pada zaman Sultan Sulaiman al-Qanuni, digelar Mufti ats-Tsaqalain, dan meninggalkan lebih dua ratus karya.
+
+**Akhir hayat.** Beliau wafat di Istanbul pada tahun sembilan ratus empat puluh Hijrah. Karyanya meliputi tafsir, fiqh dan sejarah.
+
+**Ibrah untuk kita.** 1. Tidak terlambat untuk mula menuntut ilmu 2. Ilmu mengangkat darjat lebih tinggi daripada pangkat 3. Manfaatkan setiap kepandaian untuk agama
+
+**Penutup.** Allah berfirman: "Allah meninggikan orang beriman dan orang berilmu beberapa darjat." Episod seterusnya: alim buta yang mencatat sejarah ulama.
+
+### Catatan data
+
+- Syamsuddin Ahmad bin Sulaiman, Ibnu Kamal Pasya (Kemalpaşazade); lahir 873 H (1469 M); wafat 940 H (1534 M) di Istanbul. Tempat lahirnya disebut Tokat atau Edirne.
+- Syaikhul Islam 932–940 H.
+- Kisah ulama didudukkan lebih tinggi daripada panglima disebut dalam asy-Syaqa'iq an-Nu'maniyyah.
+- Ayat al-Mujadilah 11.
+
+**Rujukan:** Thasy Kubri Zadah, asy-Syaqa'iq an-Nu'maniyyah; Ibnu al-'Imad, Syadzarat adz-Dzahab.
+
+---
+
+## Episod 238: Imam Thasy Kubri Zadah
+
+**Hikayat Alim Buta yang Mencatat Riwayat Ulama Bumi Rum: Imam Thasy Kubri Zadah rahimahullah**
+
+*Pengarang Miftah as-Sa'adah* · Turki (Bursa, Istanbul) · 901–968 H · Musim 24
+
+**Fail:** [`ep238-thasy-kubri-zadah.mp4`](ep238-thasy-kubri-zadah/ep238-thasy-kubri-zadah.mp4) · [`NASKAH.md`](ep238-thasy-kubri-zadah/NASKAH.md) · [`cover-cerah-hd.png`](ep238-thasy-kubri-zadah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | 'Ishamuddin Abu al-Khair Ahmad bin Mushthafa, Thasy Kubri Zadah |
+| Nama | Ahmad bin Mushthafa |
+| Lahir | 901 H · Bursa |
+| Wafat | 968 H · Istanbul |
+| Jawatan | Qadhi Istanbul |
+| Karya | Miftah as-Sa'adah |
+
+**Karya:** Miftah as-Sa'adah · Asy-Syaqa'iq an-Nu'maniyyah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Selepas buta, beliau masih mengarang kitab.
+
+**Biodata.** Inilah Imam Thasy Kubri Zadah, rahimahullah — pengarang Miftah as-Sa'adah.
+
+**Anak bursa.** Beliau lahir di Bursa pada tahun sembilan ratus satu Hijrah. Ayahnya, Mushthafa, seorang guru. Beliau belajar dengan ayahnya di Ankara, lalu melanjutkan pengajian di Istanbul.
+
+**Dunia pada zamannya.** 901 H: Thasy Kubri Zadah lahir di Bursa. 926 H: Sultan Sulaiman al-Qanuni menaiki takhta. 965 H: Masjid Sulaimaniyah siap dibina. 968 H: Imam Thasy Kubri Zadah wafat.
+
+**Guru madrasah.** Beliau mengajar di banyak madrasah, termasuk Shahn-i Saman di Istanbul, dan dikenali menguasai banyak ilmu.
+
+**Salasilah ilmu.** Antara guru beliau: Mushthafa, Ibnu Kamal Pasya. Antara murid beliau: Kamaluddin Muhammad, Pengkaji sejarah ilmu.
+
+**Qadhi.** Beliau dilantik Qadhi Bursa, lalu Qadhi Istanbul pada tahun sembilan ratus lima puluh lapan Hijrah. Kemudian matanya rosak hingga beliau kehilangan penglihatan.
+
+**Tahukah tuan-tuan?.** Thasy Kubri Zadah kehilangan penglihatan pada 961 H. Selepas itu beliau mendiktekan asy-Syaqa'iq an-Nu'maniyyah, riwayat ratusan ulama 'Uthmaniyyah.
+
+**Dua kitab besar.** Beliau mengarang Miftah as-Sa'adah, ensiklopedia ratusan ilmu, dan mendiktekan asy-Syaqa'iq an-Nu'maniyyah selepas buta. Puteranya menterjemahnya ke bahasa Turki.
+
+**Akhir hayat.** Beliau wafat di Istanbul pada tahun sembilan ratus enam puluh lapan Hijrah. Kitabnya menjadi rujukan sejarah ilmu.
+
+**Ibrah untuk kita.** 1. Ujian sakit bukan penghalang menyumbang 2. Catatlah jasa ulama supaya tidak dilupakan 3. Ilmu yang luas bermula dengan rumah yang berilmu
+
+**Penutup.** Allah berfirman: "Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku." Episod seterusnya: imam Masjid Fatih, pengarang Multaqa al-Abhur.
+
+### Catatan data
+
+- 'Ishamuddin Ahmad bin Mushthafa, Thasy Kubri Zadah (Taşköprüzade); lahir 901 H (1495 M) di Bursa; wafat 968 H (1561 M) di Istanbul.
+- Kehilangan penglihatan 961 H; asy-Syaqa'iq an-Nu'maniyyah siap 965 H.
+- Puteranya Kamaluddin Muhammad menterjemah Miftah as-Sa'adah sebagai Maudhu'at al-'Ulum.
+- Ayat Thaha 114.
+
+**Rujukan:** Thasy Kubri Zadah, asy-Syaqa'iq an-Nu'maniyyah (riwayat diri di akhir kitab); Haji Khalifah, Kasyf azh-Zhunun.
+
+---
+
+## Episod 239: Syeikh Ibrahim al-Halabi
+
+**Hikayat Imam Masjid Fatih Penghimpun Empat Lautan Fiqh: Syeikh Ibrahim al-Halabi rahimahullah**
+
+*Pengarang Multaqa* · Syria (Halab) → Turki (Istanbul) · ±866–956 H · Musim 24
+
+**Fail:** [`ep239-syeikh-ibrahim-al-halabi.mp4`](ep239-syeikh-ibrahim-al-halabi/ep239-syeikh-ibrahim-al-halabi.mp4) · [`NASKAH.md`](ep239-syeikh-ibrahim-al-halabi/NASKAH.md) · [`cover-cerah-hd.png`](ep239-syeikh-ibrahim-al-halabi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ibrahim bin Muhammad bin Ibrahim al-Halabi |
+| Nama | Ibrahim bin Muhammad |
+| Lahir | ±866 H · Halab |
+| Wafat | 956 H · Istanbul |
+| Jawatan | Imam Masjid Fatih |
+| Karya | Multaqa al-Abhur |
+
+**Karya:** Multaqa al-Abhur · Ghunyat al-Mutamalli
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma faqqihna fid-din. Kitabnya menjadi pegangan madrasah empat ratus tahun.
+
+**Biodata.** Inilah Syeikh Ibrahim al-Halabi, rahimahullah — pengarang Multaqa al-Abhur.
+
+**Anak halab.** Beliau lahir di Halab sekitar tahun lapan ratus enam puluh enam Hijrah. Beliau belajar dengan ulama Halab dan mendalami qiraat serta fiqh Hanafi.
+
+**Dunia pada zamannya.** ±866 H: Ibrahim al-Halabi lahir di Halab. 923 H: Multaqa al-Abhur siap; Sultan Salim memasuki Kaherah. 926 H: Sultan Sulaiman al-Qanuni menaiki takhta. 956 H: Syeikh Ibrahim al-Halabi wafat.
+
+**Menuntut di kaherah.** Beliau berangkat ke Kaherah dan belajar dengan ulama al-Azhar dalam hadith, tafsir dan qiraat.
+
+**Salasilah ilmu.** Antara guru beliau: Ulama Halab, Ulama Kaherah. Antara murid beliau: Pelajar Dar al-Qurra', Madrasah 'Uthmaniyyah.
+
+**Istanbul.** Beliau berhijrah ke Istanbul, menjadi imam dan khatib Masjid Fatih, dan mengajar di Dar al-Qurra'. Hidupnya sederhana dan zuhud.
+
+**Tahukah tuan-tuan?.** Multaqa al-Abhur menghimpun masalah daripada empat kitab fiqh Hanafi, dan menjadi kitab teks utama di madrasah 'Uthmaniyyah selama beberapa abad.
+
+**Kitab-kitabnya.** Beliau mengarang Multaqa al-Abhur yang siap pada tahun sembilan ratus dua puluh tiga Hijrah, menghimpun empat kitab fiqh Hanafi. Beliau juga mengarang Ghunyat al-Mutamalli, syarah Munyat al-Mushalli.
+
+**Akhir hayat.** Beliau wafat di Istanbul pada tahun sembilan ratus lima puluh enam Hijrah, dalam usia lebih sembilan puluh tahun.
+
+**Ibrah untuk kita.** 1. Ringkasan yang baik memudahkan penuntut 2. Zuhud walau tinggal di kota besar 3. Berkat umur pada amal dan ilmu
+
+**Penutup.** Allah berfirman: "Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?" Episod seterusnya: ulama Bosnia yang menasihati sultan.
+
+### Catatan data
+
+- Ibrahim bin Muhammad al-Halabi; lahir sekitar 866 H (anggaran) di Halab; wafat 956 H (1549 M) di Istanbul.
+- Multaqa al-Abhur siap 923 H, menghimpun al-Quduri, al-Mukhtar, al-Kanz dan al-Wiqayah.
+- Ayat at-Taubah 122.
+
+**Rujukan:** Ibnu al-Hanbali, Durr al-Habab; Thasy Kubri Zadah, asy-Syaqa'iq an-Nu'maniyyah.
+
+---
+
+## Episod 240: Syeikh Hasan Kafi al-Aqhisari
+
+**Hikayat Qadhi Negeri Bosnia yang Menasihati Sultan: Syeikh Hasan Kafi al-Aqhisari rahimahullah**
+
+*Ulama Bosnia* · Bosnia (Prusac) · 951–1025 H · Musim 24
+
+**Fail:** [`ep240-syeikh-hasan-kafi-al-aqhisari.mp4`](ep240-syeikh-hasan-kafi-al-aqhisari/ep240-syeikh-hasan-kafi-al-aqhisari.mp4) · [`NASKAH.md`](ep240-syeikh-hasan-kafi-al-aqhisari/NASKAH.md) · [`cover-cerah-hd.png`](ep240-syeikh-hasan-kafi-al-aqhisari/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Hasan Kafi bin Thurkhan bin Dawud al-Aqhisari al-Busnawi |
+| Nama | Hasan Kafi bin Thurkhan |
+| Lahir | 951 H · Prusac |
+| Wafat | 1025 H · Prusac |
+| Negeri | Bosnia |
+| Karya | Ushul al-Hikam |
+
+**Karya:** Ushul al-Hikam · Raudhat al-Jannat · Nur al-Yaqin
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Ulama Bosnia yang menulis nasihat untuk menjaga negara.
+
+**Biodata.** Inilah Syeikh Hasan Kafi al-Aqhisari, rahimahullah — ulama Bosnia.
+
+**Anak bosnia.** Beliau lahir di Prusac, Bosnia, pada tahun sembilan ratus lima puluh satu Hijrah. Beliau belajar di kampungnya, lalu berangkat ke Istanbul dan belajar dengan ulama di sana selama bertahun-tahun.
+
+**Dunia pada zamannya.** 951 H: Hasan Kafi lahir di Prusac. 974 H: Sultan Sulaiman wafat di Szigetvár. 1005 H: Ushul al-Hikam dikarang. 1025 H: Syeikh Hasan Kafi wafat.
+
+**Qadhi aqhisar.** Beliau pulang ke Bosnia, dilantik Qadhi Aqhisar, lalu mengajar dan mengarang.
+
+**Salasilah ilmu.** Antara guru beliau: Ulama Istanbul. Antara murid beliau: Pelajar Prusac, Pemerintah 'Uthmaniyyah.
+
+**Nasihat untuk negara.** Beliau menyertai kempen Eğri bersama Sultan Muhammad III, dan mengarang Ushul al-Hikam yang menasihati pemerintah tentang keadilan dan musyawarah.
+
+**Tahukah tuan-tuan?.** Dalam Ushul al-Hikam, Hasan Kafi menyebut empat asas kekuatan negara: keadilan, musyawarah, ketenteraan yang teratur, dan pemerintahan oleh orang yang layak.
+
+**Akidah.** Dalam akidah beliau mengarang Raudhat al-Jannat dan Nur al-Yaqin, serta mengasaskan masjid dan madrasah di Prusac.
+
+**Akhir hayat.** Beliau wafat di Prusac pada tahun seribu dua puluh lima Hijrah, dan dikenang sebagai ulama besar Bosnia.
+
+**Ibrah untuk kita.** 1. Ulama berperanan menasihati pemerintah 2. Keadilan dan musyawarah asas kekuatan 3. Ilmu dibawa pulang untuk kampung halaman
+
+**Penutup.** Allah berfirman: "Dan urusan mereka diputuskan dengan musyawarah sesama mereka." Episod seterusnya: pengarang Tafsir Ruh al-Bayan.
+
+### Catatan data
+
+- Hasan Kafi al-Aqhisari (Hasan Kafija Pruščak); lahir 951 H (1544 M) di Prusac, Bosnia; wafat 1025 H (1616 M) di Prusac.
+- Ushul al-Hikam fi Nizham al-'Alam dikarang 1005 H (1596 M).
+- Ayat asy-Syura 38.
+
+**Rujukan:** Kajian Mehmed Handžić tentang ulama Bosnia; Hasan Kafi, mukadimah Ushul al-Hikam.
+
+---
+
+## Episod 241: Syeikh Isma'il Haqqi al-Bursawi
+
+**Hikayat Pendakwah Balkan Pengarang Tafsir Ruh al-Bayan: Syeikh Isma'il Haqqi al-Bursawi rahimahullah**
+
+*Pengarang Ruh al-Bayan* · Bulgaria (Aytos) → Turki (Bursa) · 1063–1137 H · Musim 24
+
+**Fail:** [`ep241-syeikh-ismail-haqqi-al-bursawi.mp4`](ep241-syeikh-ismail-haqqi-al-bursawi/ep241-syeikh-ismail-haqqi-al-bursawi.mp4) · [`NASKAH.md`](ep241-syeikh-ismail-haqqi-al-bursawi/NASKAH.md) · [`cover-cerah-hd.png`](ep241-syeikh-ismail-haqqi-al-bursawi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Isma'il Haqqi bin Mushthafa al-Istanbuli al-Bursawi |
+| Nama | Isma'il Haqqi |
+| Lahir | 1063 H · Aytos |
+| Wafat | 1137 H · Bursa |
+| Tarekat | Jalwatiyah |
+| Karya | Ruh al-Bayan |
+
+**Karya:** Ruh al-Bayan · Kitab an-Najah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanallahi wa bihamdih. Tafsirnya Ruh al-Bayan dibaca hingga kini.
+
+**Biodata.** Inilah Syeikh Isma'il Haqqi al-Bursawi, rahimahullah — pengarang Tafsir Ruh al-Bayan.
+
+**Anak aytos.** Beliau lahir di Aytos, Bulgaria, pada tahun seribu enam puluh tiga Hijrah. Beliau belajar di Edirne dan mendalami bahasa Arab serta Parsi.
+
+**Dunia pada zamannya.** 1063 H: Isma'il Haqqi lahir di Aytos. 1094 H: Kepungan Vienna. 1117 H: Tafsir Ruh al-Bayan siap. 1137 H: Syeikh Isma'il Haqqi wafat di Bursa.
+
+**Murid syeikh 'utsman.** Beliau berguru dengan Syeikh 'Utsman Fadhli di Istanbul, masuk tarekat Jalwatiyah, lalu dihantar berdakwah ke Skopje dan berceramah di masjid-masjid Balkan.
+
+**Salasilah ilmu.** Antara guru beliau: 'Utsman Fadhli. Antara murid beliau: Pendengar ceramahnya, Pembaca Ruh al-Bayan.
+
+**Bursa.** Beliau menetap di Bursa dan berceramah di Masjid Agung. Daripada ceramah itu lahirlah Tafsir Ruh al-Bayan, yang siap pada tahun seribu seratus tujuh belas Hijrah.
+
+**Tahukah tuan-tuan?.** Tafsir Ruh al-Bayan menghimpun makna, nasihat dan syair tasawuf. Bahan asalnya ialah ceramah yang disampaikan Isma'il Haqqi di Masjid Agung Bursa.
+
+**Karya-karyanya.** Beliau meninggalkan lebih seratus karya dalam bahasa Arab dan Turki, dan menunaikan haji ke Makkah.
+
+**Akhir hayat.** Beliau wafat di Bursa pada tahun seribu seratus tiga puluh tujuh Hijrah. Ruh al-Bayan dibaca di seluruh dunia Islam.
+
+**Ibrah untuk kita.** 1. Ceramah yang ikhlas boleh menjadi kitab 2. Ilmu dan zikir berjalan seiring 3. Dakwah sampai ke setiap pelosok negeri
+
+**Penutup.** Allah berfirman: "Ingatlah, dengan mengingati Allah hati menjadi tenteram." Episod seterusnya: ketua penyusun Majallah al-Ahkam.
+
+### Catatan data
+
+- Isma'il Haqqi al-Bursawi; lahir 1063 H (1653 M) di Aytos, Bulgaria; wafat 1137 H (1725 M) di Bursa.
+- Ruh al-Bayan siap 1117 H.
+- Ayat ar-Ra'd 28.
+
+**Rujukan:** Isma'il Haqqi, catatan di akhir Ruh al-Bayan; Bursalı Mehmed Tahir, 'Osmanlı Müellifleri.
+
+---
+
+## Episod 242: Ahmad Jaudat Pasya
+
+**Hikayat Alim Negeri Lovech Penyusun Majallah al-Ahkam: Ahmad Jaudat Pasya rahimahullah**
+
+*Penyusun Majallah* · Bulgaria (Lovech) → Turki (Istanbul) · 1238–1312 H · Musim 24
+
+**Fail:** [`ep242-ahmad-jaudat-pasya.mp4`](ep242-ahmad-jaudat-pasya/ep242-ahmad-jaudat-pasya.mp4) · [`NASKAH.md`](ep242-ahmad-jaudat-pasya/NASKAH.md) · [`cover-cerah-hd.png`](ep242-ahmad-jaudat-pasya/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ahmad Jaudat bin Isma'il Agha al-Lofchawi (Ahmet Cevdet Paşa) |
+| Nama | Ahmad Jaudat |
+| Lahir | 1238 H · Lovech |
+| Wafat | 1312 H · Istanbul |
+| Jawatan | Menteri Keadilan |
+| Karya | Majallah al-Ahkam |
+
+**Karya:** Majallah al-Ahkam · Tarikh-i Jaudat · Qishash-i Anbiya'
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma faqqihna fid-din. Undang-undang Islam 1851 perkara, dipakai di banyak negeri.
+
+**Biodata.** Inilah Ahmad Jaudat Pasya, rahimahullah — ketua penyusun Majallah al-Ahkam.
+
+**Anak lovech.** Beliau lahir di Lovech, Bulgaria, pada tahun seribu dua ratus tiga puluh lapan Hijrah. Beliau belajar al-Qur'an dan bahasa Arab di kampungnya, lalu berangkat ke Istanbul dan belajar di madrasah di sana.
+
+**Dunia pada zamannya.** 1238 H: Ahmad Jaudat lahir di Lovech. 1255 H: Tanzimat diisytiharkan. 1293 H: Majallah al-Ahkam siap disusun. 1312 H: Ahmad Jaudat Pasya wafat.
+
+**Ulama dan sejarawan.** Beliau menguasai fiqh, bahasa dan sejarah, dilantik sejarawan rasmi negara, dan mengarang Tarikh-i Jaudat dua belas jilid.
+
+**Salasilah ilmu.** Guru: Ulama Istanbul. Selepasnya: Ahli jawatankuasa Majallah, Fatimah 'Aliyah.
+
+**Majallah al-ahkam.** Beliau mengetuai jawatankuasa ulama yang menyusun Majallah al-Ahkam al-'Adliyyah, yang siap pada tahun seribu dua ratus sembilan puluh tiga Hijrah, dengan 1851 perkara undang-undang berdasarkan fiqh Hanafi.
+
+**Tahukah tuan-tuan?.** Majallah al-Ahkam al-'Adliyyah mengandungi 1851 perkara undang-undang muamalat berdasarkan fiqh Hanafi, dan dipakai di beberapa negeri hingga abad ke-20.
+
+**Negarawan.** Beliau menjadi Menteri Keadilan dan Pendidikan, serta mengarang Qishash-i Anbiya'.
+
+**Akhir hayat.** Beliau wafat di Istanbul pada tahun seribu tiga ratus dua belas Hijrah dan dikebumikan di perkarangan Masjid Fatih.
+
+**Ibrah untuk kita.** 1. Fiqh boleh disusun untuk keperluan zaman 2. Kerja ilmu besar dilakukan berjamaah 3. Ilmu sejarah menjaga ingatan umat
+
+**Penutup.** Allah berfirman: "Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil." Episod seterusnya: wakil Masyikhah yang berhijrah ke Kaherah.
+
+### Catatan data
+
+- Ahmad Jaudat Pasya (Ahmet Cevdet Paşa); lahir 1238 H (1822 M) di Lovech (Lofça), Bulgaria; wafat 1312 H (1895 M) di Istanbul.
+- Majallah al-Ahkam al-'Adliyyah disusun 1285–1293 H (1869–1876 M), 1851 perkara.
+- Ayat an-Nisa' 58.
+
+**Rujukan:** Fatimah 'Aliyah, Ahmad Jaudat Pasya wa Zamanuhu; Ebül'ulâ Mardin, Medenî Hukuk Cephesinden Ahmet Cevdet Paşa.
+
+---
+
+## Episod 243: Syeikh Muhammad Zahid al-Kautsari
+
+**Hikayat Wakil Masyikhah yang Berhijrah Membawa Ilmu ke Kaherah: Syeikh Muhammad Zahid al-Kautsari rahimahullah**
+
+*Wakil Masyikhah* · Turki (Düzce, Istanbul) → Mesir (Kaherah) · 1296–1371 H · Musim 24
+
+**Fail:** [`ep243-syeikh-muhammad-zahid-al-kautsari.mp4`](ep243-syeikh-muhammad-zahid-al-kautsari/ep243-syeikh-muhammad-zahid-al-kautsari.mp4) · [`NASKAH.md`](ep243-syeikh-muhammad-zahid-al-kautsari/NASKAH.md) · [`cover-cerah-hd.png`](ep243-syeikh-muhammad-zahid-al-kautsari/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad Zahid bin al-Hasan bin 'Ali al-Kautsari |
+| Nama | Muhammad Zahid |
+| Lahir | 1296 H · Düzce |
+| Wafat | 1371 H · Kaherah |
+| Jawatan | Wakil Masyikhah |
+| Karya | Maqalat al-Kautsari |
+
+**Karya:** Maqalat al-Kautsari · Husn at-Taqadhi · Ta'nib al-Khathib
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Beliau meninggalkan tanah air demi menyelamatkan ilmunya.
+
+**Biodata.** Inilah Syeikh Muhammad Zahid al-Kautsari, rahimahullah — wakil Masyikhah Islam.
+
+**Anak düzce.** Beliau lahir dekat Düzce pada tahun seribu dua ratus sembilan puluh enam Hijrah, dari keluarga yang berasal dari Kaukasus. Beliau berangkat ke Istanbul dan belajar di Masjid Fatih.
+
+**Dunia pada zamannya.** 1296 H: Muhammad Zahid lahir dekat Düzce. 1341 H: Beliau berhijrah meninggalkan Istanbul. 1342 H: Khilafah 'Uthmaniyyah dibubarkan. 1371 H: Syeikh al-Kautsari wafat di Kaherah.
+
+**Guru masjid fatih.** Beliau menamatkan pengajian lalu mengajar di Masjid Fatih dan madrasah tinggi, kemudian dilantik Wakil Masyikhah Islam.
+
+**Salasilah ilmu.** Antara guru beliau: Ulama Masjid Fatih. Antara murid beliau: 'Abd al-Fattah Abu Ghuddah, Ahmad Khairi.
+
+**Hijrah.** Kerana tekanan terhadap pengajian agama, beliau meninggalkan Istanbul pada tahun seribu tiga ratus empat puluh satu Hijrah, berhijrah ke Kaherah dan Damsyik, lalu kembali ke Kaherah.
+
+**Tahukah tuan-tuan?.** Syeikh al-Kautsari menyunting dan menerbitkan banyak manuskrip lama di Kaherah. Mukadimah dan catatannya kemudian dihimpun dalam Maqalat al-Kautsari.
+
+**Penyelamat manuskrip.** Beliau menyunting dan menerbitkan banyak kitab lama. Mukadimah dan makalahnya dihimpun dalam Maqalat al-Kautsari.
+
+**Akhir hayat.** Beliau wafat di Kaherah pada tahun seribu tiga ratus tujuh puluh satu Hijrah dan dikebumikan berhampiran makam Imam asy-Syafi'i.
+
+**Ibrah untuk kita.** 1. Selamatkan ilmu walau terpaksa berhijrah 2. Manuskrip lama ialah warisan umat 3. Teguh mempertahankan pengajian agama
+
+**Penutup.** Allah berfirman: "Sesiapa berhijrah di jalan Allah, nescaya dia mendapati di bumi tempat yang luas dan rezeki." Semoga Allah merahmati mereka semua. Tamat Musim 24: sepuluh ulama, dari Anatolia hingga Balkan. Musim 25: Mutiara Asia Tengah dan Volga.
+
+### Catatan data
+
+- Muhammad Zahid al-Kautsari; lahir 1296 H (1879 M) dekat Düzce; wafat 1371 H (1952 M) di Kaherah.
+- Wakil Masyikhah Islam (timbalan Syaikhul Islam) di Istanbul; berhijrah 1341 H (1922 M).
+- Ayat an-Nisa' 100.
+
+**Rujukan:** Ahmad Khairi, al-Imam al-Kautsari; 'Abd al-Fattah Abu Ghuddah, mukadimah Maqalat al-Kautsari.
+
+---
+
+## Episod 244: Imam Abu al-Mu'in an-Nasafi
+
+**Hikayat Imam Akidah dari Negeri Nasaf: Imam Abu al-Mu'in an-Nasafi rahimahullah**
+
+*Imam akidah* · Uzbekistan (Nasaf) · ±438–508 H · Musim 25
+
+**Fail:** [`ep244-imam-abu-al-muin-an-nasafi.mp4`](ep244-imam-abu-al-muin-an-nasafi/ep244-imam-abu-al-muin-an-nasafi.mp4) · [`NASKAH.md`](ep244-imam-abu-al-muin-an-nasafi/NASKAH.md) · [`cover-cerah-hd.png`](ep244-imam-abu-al-muin-an-nasafi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu al-Mu'in Maimun bin Muhammad bin Mu'tamad an-Nasafi al-Makhuli |
+| Nama | Maimun bin Muhammad |
+| Lahir | ±438 H · Nasaf |
+| Wafat | 508 H |
+| Mazhab | Hanafi, Maturidi |
+| Karya | Tabshirat al-Adillah |
+
+**Karya:** Tabshirat al-Adillah · At-Tamhid · Bahr al-Kalam
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Kitabnya rujukan terbesar akidah Maturidiyah selepas Imam al-Maturidi.
+
+**Biodata.** Inilah Imam Abu al-Mu'in an-Nasafi, rahimahullah — imam akidah Maturidiyah.
+
+**Anak nasaf.** Beliau lahir di Nasaf sekitar tahun empat ratus tiga puluh lapan Hijrah; tahun lahirnya tidak tercatat dengan pasti. Beliau belajar dengan ayahnya, dari keluarga ulama Makhul an-Nasafi.
+
+**Dunia pada zamannya.** 333 H: Imam Abu Manshur al-Maturidi wafat. ±438 H: Abu al-Mu'in lahir di Nasaf. 505 H: Imam al-Ghazali wafat di Thus. 508 H: Imam Abu al-Mu'in wafat.
+
+**Mazhab al-maturidi.** Beliau mewarisi ilmu akidah Imam al-Maturidi, belajar dengan ulama Bukhara dan Samarqand, serta menguasai fiqh Hanafi dan ilmu kalam.
+
+**Salasilah ilmu.** Antara guru beliau: Muhammad bin Mu'tamad, Ulama Bukhara. Antara murid beliau: Najmuddin 'Umar an-Nasafi, 'Ala'uddin as-Samarqandi.
+
+**Tabshirat al-adillah.** Beliau mengarang Tabshirat al-Adillah, kitab akidah Maturidiyah yang paling luas, serta at-Tamhid dan Bahr al-Kalam.
+
+**Tahukah tuan-tuan?.** Tabshirat al-Adillah dianggap kitab akidah Maturidiyah yang paling luas selepas Kitab at-Tauhid karya Imam al-Maturidi sendiri.
+
+**Guru para imam.** Najmuddin 'Umar an-Nasafi dan 'Ala'uddin as-Samarqandi berguru dengannya, lalu menyebarkan akidah ini ke seluruh Asia Tengah.
+
+**Akhir hayat.** Beliau wafat pada tahun lima ratus lapan Hijrah, zaman pemerintahan Saljuq. Kitabnya menjadi rujukan ulama Maturidiyah.
+
+**Ibrah untuk kita.** 1. Akidah yang kukuh perlu hujah yang jelas 2. Murid yang baik meneruskan ilmu guru 3. Ilmu warisan keluarga perlu dijaga
+
+**Penutup.** Allah berfirman: "Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui." Episod seterusnya: pendakwah padang Turkistan.
+
+### Catatan data
+
+- Abu al-Mu'in Maimun bin Muhammad an-Nasafi; tahun lahir tidak pasti (anggaran ±438 H; ada yang menyebut 418 H); wafat 508 H (1114 M).
+- Muridnya Najmuddin 'Umar an-Nasafi (Ep174).
+- Ayat Yusuf 76.
+
+**Rujukan:** 'Abd al-Qadir al-Qurasyi, al-Jawahir al-Mudhiyyah; al-Laknawi, al-Fawa'id al-Bahiyyah.
+
+---
+
+## Episod 245: Syeikh Ahmad Yasawi
+
+**Hikayat Pendakwah Padang Turkistan yang Bersyair dalam Bahasa Kaumnya: Syeikh Ahmad Yasawi rahimahullah**
+
+*Pendakwah Turkistan* · Kazakhstan (Sayram, Turkistan) · ±480–562 H · Musim 25
+
+**Fail:** [`ep245-syeikh-ahmad-yasawi.mp4`](ep245-syeikh-ahmad-yasawi/ep245-syeikh-ahmad-yasawi.mp4) · [`NASKAH.md`](ep245-syeikh-ahmad-yasawi/NASKAH.md) · [`cover-cerah-hd.png`](ep245-syeikh-ahmad-yasawi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Khoja Ahmad bin Ibrahim al-Yasawi |
+| Nama | Ahmad bin Ibrahim |
+| Lahir | ±480 H · Sayram |
+| Wafat | 562 H · Yasi |
+| Negeri | Turkistan |
+| Karya | Diwan-i Hikmat |
+
+**Karya:** Diwan-i Hikmat
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad. Beliau berdakwah dengan syair dalam bahasa Turki.
+
+**Biodata.** Inilah Syeikh Ahmad Yasawi, rahimahullah — pendakwah padang Turkistan.
+
+**Anak sayram.** Beliau lahir di Sayram, Turkistan; tahun lahirnya tidak tercatat. Ayahnya, Syeikh Ibrahim, wafat ketika beliau kecil, lalu beliau berpindah ke Yasi bersama kakaknya.
+
+**Dunia pada zamannya.** ±480 H: Ahmad Yasawi lahir di Sayram. 535 H: Syeikh Yusuf al-Hamadani wafat. 562 H: Syeikh Ahmad Yasawi wafat di Yasi. 799 H: Timur memerintahkan pembinaan makamnya.
+
+**Bukhara.** Beliau berangkat ke Bukhara, berguru dengan Syeikh Yusuf al-Hamadani, dan menjadi antara khalifahnya.
+
+**Salasilah ilmu.** Antara guru beliau: Arslan Baba, Yusuf al-Hamadani. Antara murid beliau: Hakim Ata, Pengikut Yasawiyah.
+
+**Pulang ke yasi.** Beliau pulang berdakwah di Yasi, menyampaikan ajaran dalam syair bahasa Turki. Syairnya dihimpun dalam Diwan-i Hikmat, dan dakwahnya sampai kepada kaum nomad.
+
+**Tahukah tuan-tuan?.** Makam Ahmad Yasawi di bandar Turkistan dibina atas perintah Timur pada akhir abad ke-8 Hijrah, dan kini disenaraikan sebagai Tapak Warisan Dunia UNESCO.
+
+**Usia enam puluh tiga.** Diriwayatkan pada usia enam puluh tiga tahun, mengikut usia Rasulullah ﷺ, beliau beruzlah beribadah di bilik bawah tanah.
+
+**Akhir hayat.** Beliau wafat di Yasi pada tahun lima ratus enam puluh dua Hijrah. Timur kemudian membina makam besar untuknya, kini Tapak Warisan Dunia UNESCO.
+
+**Ibrah untuk kita.** 1. Sampaikan agama dalam bahasa kaum sendiri 2. Syair yang baik boleh menjadi dakwah 3. Teladani Rasulullah ﷺ dalam setiap hal
+
+**Penutup.** Allah berfirman: "Siapakah yang lebih baik perkataannya daripada orang yang menyeru kepada Allah?" Episod seterusnya: tangan bekerja, hati bersama Allah.
+
+### Catatan data
+
+- Khoja Ahmad Yasawi; tahun lahir tidak pasti (anggaran ±480 H); wafat 562 H (1166 M) di Yasi, kini bandar Turkistan, Kazakhstan.
+- Makamnya dibina atas perintah Timur mulai 799 H (1389 M); Tapak Warisan Dunia UNESCO sejak 2003.
+- Kisah Arslan Baba dan bilik bawah tanah ialah riwayat tradisi.
+- Ayat Fussilat 33.
+
+**Rujukan:** Fuad Köprülü, Türk Edebiyatında İlk Mutasavvıflar; laman UNESCO, Mausoleum of Khoja Ahmed Yasawi.
+
+---
+
+## Episod 246: Syeikh Baha'uddin Naqsyaband
+
+**Hikayat Imam Bukhara yang Mengajar Tangan Bekerja dan Hati Berzikir: Syeikh Baha'uddin Naqsyaband rahimahullah**
+
+*Imam Naqsyabandiyah* · Uzbekistan (Bukhara) · 718–791 H · Musim 25
+
+**Fail:** [`ep246-syeikh-bahauddin-naqsyaband.mp4`](ep246-syeikh-bahauddin-naqsyaband/ep246-syeikh-bahauddin-naqsyaband.mp4) · [`NASKAH.md`](ep246-syeikh-bahauddin-naqsyaband/NASKAH.md) · [`cover-cerah-hd.png`](ep246-syeikh-bahauddin-naqsyaband/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad bin Muhammad Baha'uddin an-Naqsyaband al-Bukhari |
+| Nama | Muhammad bin Muhammad |
+| Lahir | 718 H · Bukhara |
+| Wafat | 791 H · Qasr-i 'Arifan |
+| Tarekat | Naqsyabandiyah |
+| Prinsip | Zikir khafi |
+
+**Karya:** Aurad Baha'iyyah · Qudsiyyah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanallahi wa bihamdih. Tangan bekerja, hati bersama Allah.
+
+**Biodata.** Inilah Syeikh Baha'uddin Naqsyaband, rahimahullah — imam Tarekat Naqsyabandiyah.
+
+**Anak bukhara.** Beliau lahir di Qasr-i Hinduwan dekat Bukhara pada tahun tujuh ratus lapan belas Hijrah. Baba Muhammad as-Sammasi mendoakannya, lalu beliau diserahkan kepada Sayyid Amir Kulal dan berkhidmat kepadanya bertahun-tahun.
+
+**Dunia pada zamannya.** 718 H: Baha'uddin lahir dekat Bukhara. 736 H: Timur lahir dekat Kesh. 771 H: Timur berkuasa di Samarqand. 791 H: Syeikh Baha'uddin wafat.
+
+**Didikan guru.** Beliau belajar adab dan zikir dengan Amir Kulal, serta dididik bekerja dan berkhidmat kepada orang ramai.
+
+**Salasilah ilmu.** Antara guru beliau: Baba as-Sammasi, Sayyid Amir Kulal. Antara murid beliau: 'Ala'uddin al-'Aththar, Muhammad Parsa.
+
+**Zikir khafi.** Beliau memilih zikir dalam hati dan prinsip sunyi di tengah orang ramai. Beliau menunaikan haji ke Makkah, mengikuti sunnah dan meninggalkan bid'ah.
+
+**Tahukah tuan-tuan?.** Antara prinsip yang dinisbahkan kepadanya ialah 'dast ba kar, dil ba yar': tangan bekerja, hati bersama Allah. Beliau mengajar muridnya bekerja dan tidak meminta-minta.
+
+**Tangan dan hati.** Antara prinsip yang dinisbahkan kepadanya: tangan bekerja, hati bersama Allah. Beliau melarang meminta-minta. Antara muridnya 'Ala'uddin al-'Aththar dan Muhammad Parsa.
+
+**Akhir hayat.** Beliau wafat di Qasr-i 'Arifan pada tahun tujuh ratus sembilan puluh satu Hijrah. Namanya menjadi nama Tarekat Naqsyabandiyah.
+
+**Ibrah untuk kita.** 1. Bekerja tidak menghalang hati berzikir 2. Khidmat kepada orang ramai mendidik jiwa 3. Ikutilah sunnah dalam beribadah
+
+**Penutup.** Allah berfirman: "Ingatlah, dengan mengingati Allah hati menjadi tenteram." Episod seterusnya: kaya untuk membela rakyat.
+
+### Catatan data
+
+- Muhammad Baha'uddin Naqsyaband; lahir Muharram 718 H (1318 M); wafat Rabi' al-Awwal 791 H (1389 M) di Qasr-i 'Arifan dekat Bukhara.
+- Kata-katanya dihimpun Muhammad Parsa dalam Qudsiyyah.
+- Ayat ar-Ra'd 28.
+
+**Rujukan:** Muhammad Parsa, Qudsiyyah; Jami, Nafahat al-Uns.
+
+---
+
+## Episod 247: Khwajah 'Ubaidullah Ahrar
+
+**Hikayat Syeikh Kaya yang Membela Rakyat Samarqand: Khwajah 'Ubaidullah Ahrar rahimahullah**
+
+*Pembela rakyat* · Uzbekistan (Tasykent, Samarqand) · 806–895 H · Musim 25
+
+**Fail:** [`ep247-khwajah-ubaidullah-ahrar.mp4`](ep247-khwajah-ubaidullah-ahrar/ep247-khwajah-ubaidullah-ahrar.mp4) · [`NASKAH.md`](ep247-khwajah-ubaidullah-ahrar/NASKAH.md) · [`cover-cerah-hd.png`](ep247-khwajah-ubaidullah-ahrar/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Nashiruddin 'Ubaidullah bin Mahmud asy-Syasyi, Khwajah Ahrar |
+| Nama | 'Ubaidullah bin Mahmud |
+| Lahir | 806 H · Bagistan |
+| Wafat | 895 H · Samarqand |
+| Tarekat | Naqsyabandiyah |
+| Gelaran | Khwajah Ahrar |
+
+**Karya:** Risalah Walidiyyah · Faqarat
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Raditu billahi rabba. Hartanya yang banyak digunakan untuk membela rakyat.
+
+**Biodata.** Inilah Khwajah 'Ubaidullah Ahrar, rahimahullah — pembela rakyat Samarqand.
+
+**Anak tasykent.** Beliau lahir di Bagistan, Tasykent, pada tahun lapan ratus enam Hijrah. Beliau belajar di Samarqand, namun lebih tertarik kepada pendidikan jiwa.
+
+**Dunia pada zamannya.** 806 H: 'Ubaidullah lahir di Tasykent. 853 H: Ulugh Beg wafat. 855 H: Abu Sa'id Mirza menguasai Samarqand. 895 H: Khwajah Ahrar wafat.
+
+**Herat.** Beliau berangkat ke Herat dan berguru dengan Ya'qub Charkhi, murid Syeikh Baha'uddin Naqsyaband.
+
+**Salasilah ilmu.** Guru: Ya'qub Charkhi. Murid dan sahabat: Muhammad Qadhi, Mulla Jami.
+
+**Petani yang kaya.** Beliau pulang ke Tasykent dan bertani, lalu diberkati harta dan ladang yang luas. Hartanya digunakan untuk fakir miskin dan menanggung para pelajar.
+
+**Tahukah tuan-tuan?.** Khwajah Ahrar dikatakan memujuk pemerintah Samarqand memansuhkan cukai tamgha yang membebankan peniaga dan rakyat.
+
+**Pembela rakyat.** Beliau menasihati pemerintah Timuriyah, dan dikatakan memujuk mereka memansuhkan cukai yang membebankan rakyat. Beliau juga mendamaikan raja yang berperang.
+
+**Akhir hayat.** Beliau wafat dekat Samarqand pada tahun lapan ratus sembilan puluh lima Hijrah dan dikebumikan di Samarqand.
+
+**Ibrah untuk kita.** 1. Harta ialah amanah untuk menolong orang 2. Ulama berperanan membela rakyat 3. Kaya dan zuhud boleh berhimpun
+
+**Penutup.** Allah berfirman: "Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak." Episod seterusnya: pengarang Syarah Mulla Jami.
+
+### Catatan data
+
+- Nashiruddin 'Ubaidullah Ahrar; lahir Ramadan 806 H (1404 M) di Bagistan, Tasykent; wafat Rabi' al-Awwal 895 H (1490 M) di Kamangaran, dekat Samarqand.
+- Kisah pemansuhan cukai tamgha disebut dalam Rasyahat 'Ain al-Hayat.
+- Ayat al-Baqarah 269.
+
+**Rujukan:** Fakhruddin 'Ali Shafi, Rasyahat 'Ain al-Hayat; Jo-Ann Gross & Asom Urunbaev, The Letters of Khwaja 'Ubayd Allah Ahrar.
+
+---
+
+## Episod 248: Mulla 'Abd ar-Rahman Jami
+
+**Hikayat Alim Herat yang Mengarang Kitab Nahu untuk Puteranya: Mulla 'Abd ar-Rahman Jami rahimahullah**
+
+*Pengarang Syarah Jami* · Iran (Jam) → Afghanistan (Herat) · 817–898 H · Musim 25
+
+**Fail:** [`ep248-mulla-abd-ar-rahman-jami.mp4`](ep248-mulla-abd-ar-rahman-jami/ep248-mulla-abd-ar-rahman-jami.mp4) · [`NASKAH.md`](ep248-mulla-abd-ar-rahman-jami/NASKAH.md) · [`cover-cerah-hd.png`](ep248-mulla-abd-ar-rahman-jami/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Nuruddin 'Abd ar-Rahman bin Ahmad al-Jami |
+| Nama | 'Abd ar-Rahman bin Ahmad |
+| Lahir | 817 H · Jam |
+| Wafat | 898 H · Herat |
+| Bidang | Nahu, tasawuf, syair |
+| Karya | Al-Fawa'id adh-Dhiya'iyyah |
+
+**Karya:** Al-Fawa'id adh-Dhiya'iyyah · Nafahat al-Uns · Haft Aurang
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Syarah nahunya dikenali dengan namanya: Syarah Mulla Jami.
+
+**Biodata.** Inilah Mulla 'Abd ar-Rahman Jami, rahimahullah — pengarang Syarah Mulla Jami.
+
+**Anak jam.** Beliau lahir di Kharjird, Jam, pada tahun lapan ratus tujuh belas Hijrah, lalu berpindah ke Herat bersama ayahnya. Beliau belajar di Madrasah Nizhamiyah Herat dan melanjutkan pengajian di Samarqand.
+
+**Dunia pada zamannya.** 817 H: 'Abd ar-Rahman Jami lahir di Jam. 853 H: Ulugh Beg wafat. 875 H: Sultan Husain Baiqara berkuasa di Herat. 898 H: Mulla Jami wafat di Herat.
+
+**Pendidikan jiwa.** Beliau berguru dengan Sa'duddin Kasyghari, masuk Tarekat Naqsyabandiyah, dan mengagumi Khwajah 'Ubaidullah Ahrar.
+
+**Salasilah ilmu.** Antara guru beliau: Sa'duddin Kasyghari, Qadhi Zadah ar-Rumi. Antara murid beliau: Dhiya'uddin, 'Ali Syir Nawa'i.
+
+**Herat.** Di Herat beliau dihormati Sultan Husain Baiqara dan bersahabat dengan 'Ali Syir Nawa'i. Beliau menunaikan haji pada tahun lapan ratus tujuh puluh tujuh Hijrah, singgah di Baghdad dan Damsyik.
+
+**Tahukah tuan-tuan?.** Al-Fawa'id adh-Dhiya'iyyah dikarang Jami untuk puteranya, Dhiya'uddin. Di madrasah, kitab itu lebih dikenali sebagai Syarah Mulla Jami.
+
+**Karya-karyanya.** Beliau mengarang al-Fawa'id adh-Dhiya'iyyah, syarah Kafiyah untuk puteranya Dhiya'uddin, serta Nafahat al-Uns dan Haft Aurang.
+
+**Akhir hayat.** Beliau wafat di Herat pada tahun lapan ratus sembilan puluh lapan Hijrah. Syarah Mulla Jami dikaji di madrasah hingga kini.
+
+**Ibrah untuk kita.** 1. Ilmu ditulis untuk mendidik anak sendiri 2. Pena boleh menjadi alat dakwah yang indah 3. Bahasa Arab kunci memahami agama
+
+**Penutup.** Allah berfirman: "Nun. Demi pena dan apa yang mereka tulis." Episod seterusnya: ulama Kazan yang wafat dalam perjalanan haji.
+
+### Catatan data
+
+- Nuruddin 'Abd ar-Rahman Jami; lahir 23 Sya'ban 817 H (1414 M) di Kharjird, Jam; wafat 18 Muharram 898 H (1492 M) di Herat.
+- Al-Fawa'id adh-Dhiya'iyyah siap 897 H; Nafahat al-Uns 883 H.
+- Ayat al-Qalam 1.
+
+**Rujukan:** 'Abd al-Ghafur Lari, Takmilah Hasyiyah Nafahat; 'Ali Syir Nawa'i, Khamsat al-Mutahayyirin.
+
+---
+
+## Episod 249: Syeikh 'Abd an-Nashir al-Qursawi
+
+**Hikayat Alim Negeri Kazan yang Wafat dalam Perjalanan ke Tanah Suci: Syeikh 'Abd an-Nashir al-Qursawi rahimahullah**
+
+*Ulama Kazan* · Rusia (Kazan) → Turki (Istanbul) · 1190–1227 H · Musim 25
+
+**Fail:** [`ep249-syeikh-abd-an-nashir-al-qursawi.mp4`](ep249-syeikh-abd-an-nashir-al-qursawi/ep249-syeikh-abd-an-nashir-al-qursawi.mp4) · [`NASKAH.md`](ep249-syeikh-abd-an-nashir-al-qursawi/NASKAH.md) · [`cover-cerah-hd.png`](ep249-syeikh-abd-an-nashir-al-qursawi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu an-Nashr 'Abd an-Nashir bin Ibrahim al-Qursawi al-Bulghari |
+| Nama | 'Abd an-Nashir bin Ibrahim |
+| Lahir | 1190 H · Qursa |
+| Wafat | 1227 H · Istanbul |
+| Negeri | Kazan, Volga |
+| Karya | Al-Irsyad lil-'Ibad |
+
+**Karya:** Al-Irsyad lil-'Ibad · Lawa'ih al-Ghuyub
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Astaghfirullahal-'azim. Wafat di Istanbul, dalam perjalanan menunaikan haji.
+
+**Biodata.** Inilah Syeikh 'Abd an-Nashir al-Qursawi, rahimahullah — ulama Kazan.
+
+**Anak qursa.** Beliau lahir di Qursa, dekat Kazan, pada tahun seribu seratus sembilan puluh Hijrah. Beliau belajar di madrasah kampungnya, lalu berangkat ke Bukhara menuntut ilmu.
+
+**Dunia pada zamannya.** 1190 H: 'Abd an-Nashir lahir di Qursa. 1202 H: Majlis Agama Islam Orenburg diasaskan di Ufa. 1227 H: Syeikh al-Qursawi wafat di Istanbul. 1233 H: Syihabuddin al-Marjani lahir.
+
+**Bukhara.** Di Bukhara beliau mengajak kembali kepada al-Qur'an dan sunnah. Pendapatnya ditentang keras, hingga beliau terpaksa pulang ke kampungnya.
+
+**Salasilah ilmu.** Guru: Ulama Bukhara. Penerusnya: Pelajar Volga, Syihabuddin al-Marjani.
+
+**Guru qursa.** Beliau mengajar di Qursa. Murid datang dari serata Volga, dan beliau menggalakkan berfikir dengan dalil.
+
+**Tahukah tuan-tuan?.** Syeikh al-Qursawi wafat di Istanbul dalam perjalanan menunaikan haji pada 1227 H, dan dikebumikan di Üsküdar, jauh dari kampung halamannya di Volga.
+
+**Karyanya.** Beliau mengarang al-Irsyad lil-'Ibad, dan pemikirannya dibahas ulama Kazan selepasnya.
+
+**Akhir hayat.** Beliau berangkat menunaikan haji, namun wafat di Istanbul pada tahun seribu dua ratus dua puluh tujuh Hijrah dan dikebumikan di Üsküdar.
+
+**Ibrah untuk kita.** 1. Berpeganglah pada al-Qur'an dan sunnah 2. Teguh walau pendapat ditentang 3. Niat haji tetap dicatat walau wafat di jalan
+
+**Penutup.** Allah berfirman: "Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?" Episod seterusnya: guru dan bapa mertua Imam Syamil.
+
+### Catatan data
+
+- Abu an-Nashr 'Abd an-Nashir al-Qursawi; lahir 1190 H (1776 M) di Qursa, dekat Kazan; wafat 1227 H (1812 M) di Istanbul, dikebumikan di Üsküdar.
+- Ayat az-Zumar 9.
+
+**Rujukan:** Syihabuddin al-Marjani, Mustafad al-Akhbar; Michael Kemper, Sufis und Gelehrte in Tatarien und Baschkirien.
+
+---
+
+## Episod 250: Syeikh Jamaluddin al-Ghumuqi
+
+**Hikayat Guru dan Bapa Mertua Imam Syamil dari Daghestan: Syeikh Jamaluddin al-Ghumuqi rahimahullah**
+
+*Guru Imam Syamil* · Rusia (Daghestan) → Turki (Istanbul) · 1203–1283 H · Musim 25
+
+**Fail:** [`ep250-syeikh-jamaluddin-al-ghumuqi.mp4`](ep250-syeikh-jamaluddin-al-ghumuqi/ep250-syeikh-jamaluddin-al-ghumuqi.mp4) · [`NASKAH.md`](ep250-syeikh-jamaluddin-al-ghumuqi/NASKAH.md) · [`cover-cerah-hd.png`](ep250-syeikh-jamaluddin-al-ghumuqi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Jamaluddin bin Ahmad al-Husaini al-Ghazi-Ghumuqi |
+| Nama | Jamaluddin bin Ahmad |
+| Lahir | 1203 H · Ghazi-Ghumuq |
+| Wafat | 1283 H · Istanbul |
+| Negeri | Daghestan |
+| Murid | Imam Syamil |
+
+**Karya:** Al-Adab al-Mardhiyyah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: La hawla wa la quwwata illa billah. Guru dan bapa mertua Imam Syamil dari Daghestan.
+
+**Biodata.** Inilah Syeikh Jamaluddin al-Ghumuqi, rahimahullah — guru Imam Syamil.
+
+**Anak ghazi-ghumuq.** Beliau lahir di Ghazi-Ghumuq, Daghestan, pada tahun seribu dua ratus tiga Hijrah, keturunan Sayyidina Husain. Beliau belajar bahasa Arab dan fiqh, lalu menjadi setiausaha Khan Ghazi-Ghumuq.
+
+**Dunia pada zamannya.** 1203 H: Jamaluddin lahir di Ghazi-Ghumuq. 1250 H: Imam Syamil memimpin Daghestan. 1276 H: Imam Syamil menyerah di Gunib. 1283 H: Syeikh Jamaluddin wafat di Istanbul.
+
+**Berguru.** Beliau meninggalkan jawatan di istana, berguru dengan Syeikh Muhammad al-Yaraghi, dan masuk Tarekat Naqsyabandiyah Khalidiyah.
+
+**Salasilah ilmu.** Antara guru beliau: Muhammad al-Yaraghi. Antara murid beliau: Imam Syamil, Ulama Daghestan.
+
+**Guru imam syamil.** Beliau mendidik Imam Syamil dalam adab dan zikir. Puterinya, Zaidat, menjadi isteri Syamil, dan beliau menasihati Syamil sepanjang perjuangannya.
+
+**Tahukah tuan-tuan?.** Syeikh Jamaluddin ialah guru Imam Syamil (Ep56), dan puterinya Zaidat menjadi isteri Imam Syamil.
+
+**Karyanya.** Beliau mengarang al-Adab al-Mardhiyyah tentang adab murid dan tarekat.
+
+**Akhir hayat.** Selepas Syamil menyerah, beliau berhijrah ke negeri 'Uthmaniyyah dan wafat di Istanbul pada tahun seribu dua ratus lapan puluh tiga Hijrah.
+
+**Ibrah untuk kita.** 1. Pemimpin yang baik memerlukan guru 2. Adab didahulukan sebelum perjuangan 3. Hijrah demi menjaga agama
+
+**Penutup.** Allah berfirman: "Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah." Episod seterusnya: imam Kazan dan sejarawan Volga.
+
+### Catatan data
+
+- Jamaluddin al-Ghazi-Ghumuqi; lahir 1203 H (1788 M) di Ghazi-Ghumuq (Kazikumukh), Daghestan; wafat 1283 H (1866 M) di Istanbul.
+- Guru Imam Syamil ad-Daghistani (Ep56).
+- Ayat al-Ahzab 23.
+
+**Rujukan:** Muhammad Tahir al-Qarakhi, Bariqat as-Suyuf al-Daghistaniyyah; Anna Zelkina, In Quest for God and Freedom.
+
+---
+
+## Episod 251: Syeikh Syihabuddin al-Marjani
+
+**Hikayat Imam Kazan Penulis Sejarah Ulama Negeri Volga: Syeikh Syihabuddin al-Marjani rahimahullah**
+
+*Imam Kazan* · Rusia (Kazan) · 1233–1306 H · Musim 25
+
+**Fail:** [`ep251-syeikh-syihabuddin-al-marjani.mp4`](ep251-syeikh-syihabuddin-al-marjani/ep251-syeikh-syihabuddin-al-marjani.mp4) · [`NASKAH.md`](ep251-syeikh-syihabuddin-al-marjani/NASKAH.md) · [`cover-cerah-hd.png`](ep251-syeikh-syihabuddin-al-marjani/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Syihabuddin Harun bin Baha'uddin al-Marjani al-Qazani |
+| Nama | Harun bin Baha'uddin |
+| Lahir | 1233 H · Yabinchi |
+| Wafat | 1306 H · Kazan |
+| Jawatan | Imam Masjid Kazan |
+| Karya | Wafiyyat al-Aslaf |
+
+**Karya:** Wafiyyat al-Aslaf · Mustafad al-Akhbar · Nazhurat al-Haqq
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Bagaimana solat Isyak apabila senja hampir tidak hilang?
+
+**Biodata.** Inilah Syeikh Syihabuddin al-Marjani, rahimahullah — ulama dan sejarawan Kazan.
+
+**Anak kazan.** Beliau lahir di Yabinchi, dekat Kazan, pada tahun seribu dua ratus tiga puluh tiga Hijrah. Beliau belajar dengan ayahnya, lalu berangkat ke Bukhara.
+
+**Dunia pada zamannya.** 1233 H: Syihabuddin lahir dekat Kazan. 1265 H: Pulang ke Kazan dan menjadi imam. 1297 H: Menunaikan haji ke Makkah. 1306 H: Syeikh al-Marjani wafat.
+
+**Bukhara dan samarqand.** Beliau belajar di Bukhara dan Samarqand lebih sebelas tahun, dan banyak membaca kitab di perpustakaan Bukhara.
+
+**Salasilah ilmu.** Guru: Baha'uddin, Ulama Bukhara. Penerusnya: Pelajar Kazan, Ridha'uddin Fakhruddin.
+
+**Imam kazan.** Beliau pulang ke Kazan pada tahun seribu dua ratus enam puluh lima Hijrah, menjadi imam dan khatib masjid pertama Kazan yang kini dikenali Masjid Marjani, dan mengajar di madrasahnya.
+
+**Tahukah tuan-tuan?.** Di Kazan, senja musim panas hampir tidak hilang. Al-Marjani menulis Nazhurat al-Haqq untuk menjelaskan kewajipan solat Isyak walau syafaq tidak hilang.
+
+**Sejarawan.** Beliau mengarang Wafiyyat al-Aslaf tentang riwayat ulama, Mustafad al-Akhbar tentang sejarah Kazan, dan Nazhurat al-Haqq tentang solat Isyak di musim panas. Beliau menunaikan haji pada tahun seribu dua ratus sembilan puluh tujuh Hijrah.
+
+**Akhir hayat.** Beliau wafat di Kazan pada tahun seribu tiga ratus enam Hijrah, dan dikenang sebagai bapa sejarah ulama Volga.
+
+**Ibrah untuk kita.** 1. Fiqh menjawab keadaan setiap negeri 2. Catatlah sejarah ulama tempatan 3. Ilmu dibawa pulang untuk membangun kampung
+
+**Penutup.** Allah berfirman: "Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui." Episod seterusnya: mufti Ufa pada zaman sukar.
+
+### Catatan data
+
+- Syihabuddin Harun al-Marjani; lahir 1233 H (1818 M) di Yabinchi, dekat Kazan; wafat 1306 H (1889 M) di Kazan.
+- Belajar di Bukhara dan Samarqand 1254–1265 H.
+- Ayat an-Nahl 43.
+
+**Rujukan:** Ridha'uddin Fakhruddin, Atsar; Michael Kemper, Sufis und Gelehrte in Tatarien und Baschkirien.
+
+---
+
+## Episod 252: Syeikh Ridha'uddin Fakhruddin
+
+**Hikayat Mufti Ufa Pencatat Riwayat Ulama Volga dan Ural: Syeikh Ridha'uddin Fakhruddin rahimahullah**
+
+*Mufti Ufa* · Rusia (Kichuchat, Ufa) · 1275–1355 H · Musim 25
+
+**Fail:** [`ep252-syeikh-ridhauddin-fakhruddin.mp4`](ep252-syeikh-ridhauddin-fakhruddin/ep252-syeikh-ridhauddin-fakhruddin.mp4) · [`NASKAH.md`](ep252-syeikh-ridhauddin-fakhruddin/NASKAH.md) · [`cover-cerah-hd.png`](ep252-syeikh-ridhauddin-fakhruddin/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ridha'uddin bin Fakhruddin bin Saifuddin |
+| Nama | Ridha'uddin bin Fakhruddin |
+| Lahir | 1275 H · Kichuchat |
+| Wafat | 1355 H · Ufa |
+| Jawatan | Mufti |
+| Karya | Atsar |
+
+**Karya:** Atsar · Masyahir an-Nisa'
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Menjadi mufti pada zaman agama ditekan.
+
+**Biodata.** Inilah Syeikh Ridha'uddin Fakhruddin, rahimahullah — mufti Ufa.
+
+**Anak kichuchat.** Beliau lahir di Kichuchat, Volga, pada tahun seribu dua ratus tujuh puluh lima Hijrah. Ayahnya seorang imam. Beliau belajar di madrasah Chistopol dan banyak membaca kitab sendiri.
+
+**Dunia pada zamannya.** 1275 H: Ridha'uddin lahir di Kichuchat. 1306 H: Syihabuddin al-Marjani wafat. 1341 H: Ridha'uddin dilantik Mufti di Ufa. 1355 H: Syeikh Ridha'uddin wafat.
+
+**Qadhi orenburg.** Beliau dilantik qadhi Majlis Agama Islam pada tahun seribu tiga ratus lapan Hijrah, bertugas di Ufa, dan mengkaji arkib ulama Volga.
+
+**Salasilah ilmu.** Antara guru beliau: Fakhruddin, Ulama Chistopol. Antara murid beliau: Pembaca Syura, Pengkaji sejarah.
+
+**Majalah syura.** Beliau menjadi ketua pengarang majalah Syura di Orenburg, dan mengarang Atsar tentang riwayat ulama Volga dan Ural, serta Masyahir an-Nisa' tentang wanita terkenal.
+
+**Tahukah tuan-tuan?.** Ridha'uddin Fakhruddin mengarang Atsar, himpunan riwayat ratusan ulama Volga dan Ural, banyaknya disusun daripada naskhah dan arkib yang dikumpulnya sendiri.
+
+**Mufti ufa.** Beliau dilantik Mufti pada tahun seribu tiga ratus empat puluh satu Hijrah, memimpin umat pada zaman Soviet dan mempertahankan masjid serta madrasah.
+
+**Akhir hayat.** Beliau wafat di Ufa pada tahun seribu tiga ratus lima puluh lima Hijrah. Atsar menjadi rujukan sejarah ulama Volga.
+
+**Ibrah untuk kita.** 1. Tabah memimpin umat pada zaman sukar 2. Majalah dan tulisan boleh menyebar ilmu 3. Kenang jasa ulama di negeri sendiri
+
+**Penutup.** Allah berfirman: "Bacalah dengan nama Tuhanmu yang menciptakan." Episod seterusnya: mufti Asia Tengah pada zaman sukar.
+
+### Catatan data
+
+- Ridha'uddin Fakhruddin (Rizaeddin Fäkhreddin); lahir 1275 H (1859 M) di Kichuchat; wafat 1355 H (1936 M) di Ufa.
+- Ketua pengarang majalah Syura, Orenburg (1908–1917 M); Mufti 1341–1355 H.
+- Ayat al-'Alaq 1.
+
+**Rujukan:** Ridha'uddin Fakhruddin, Atsar; Ahmet Kanlıdere, Reform within Islam.
+
+---
+
+## Episod 253: Mufti Ziyauddin Babakhanov
+
+**Hikayat Mufti Tasykent yang Menjaga Ilmu pada Zaman Masjid Ditutup: Mufti Ziyauddin Babakhanov rahimahullah**
+
+*Mufti Asia Tengah* · Uzbekistan (Tasykent) · 1326–1402 H · Musim 25
+
+**Fail:** [`ep253-mufti-ziyauddin-babakhanov.mp4`](ep253-mufti-ziyauddin-babakhanov/ep253-mufti-ziyauddin-babakhanov.mp4) · [`NASKAH.md`](ep253-mufti-ziyauddin-babakhanov/NASKAH.md) · [`cover-cerah-hd.png`](ep253-mufti-ziyauddin-babakhanov/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ziyauddin bin Isyan Babakhan bin 'Abd al-Majid Khan |
+| Nama | Ziyauddin bin Babakhan |
+| Lahir | 1326 H · Tasykent |
+| Wafat | 1402 H · Tasykent |
+| Jawatan | Mufti Asia Tengah |
+| Ayah | Mufti Isyan Babakhan |
+
+**Karya:** Islam dan Muslim
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: La hawla wa la quwwata illa billah. Menjaga ilmu pada zaman masjid ditutup.
+
+**Biodata.** Inilah Mufti Ziyauddin Babakhanov, rahimahullah — mufti Asia Tengah.
+
+**Anak tasykent.** Beliau lahir di Tasykent pada tahun seribu tiga ratus dua puluh enam Hijrah. Ayahnya, Isyan Babakhan, seorang ulama, dan beliau belajar dengan ayahnya ketika pengajian agama disekat.
+
+**Dunia pada zamannya.** 1326 H: Ziyauddin lahir di Tasykent. 1362 H: Majlis Agama Islam Asia Tengah diasaskan. 1376 H: Ziyauddin dilantik Mufti Asia Tengah. 1402 H: Mufti Ziyauddin wafat.
+
+**Zaman sukar.** Masjid dan madrasah banyak ditutup. Beliau belajar dan mengajar secara terbatas, dan ayahnya kemudian menjadi Mufti pertama Asia Tengah.
+
+**Salasilah ilmu.** Antara guru beliau: Isyan Babakhan, Ulama al-Azhar. Antara murid beliau: Shamsuddin Babakhanov, Pelajar Asia Tengah.
+
+**Al-azhar.** Beliau menuntut ilmu di al-Azhar, Kaherah, lalu pulang membantu ayahnya dan mengajar generasi baharu.
+
+**Tahukah tuan-tuan?.** Tiga generasi keluarga Babakhanov menjadi mufti Asia Tengah: Isyan Babakhan, puteranya Ziyauddin, dan cucunya Shamsuddin.
+
+**Mufti asia tengah.** Pada tahun seribu tiga ratus tujuh puluh enam Hijrah beliau dilantik Mufti Asia Tengah menggantikan ayahnya, menjaga madrasah yang dibenarkan dibuka, dan menerbitkan al-Qur'an serta kitab di Tasykent.
+
+**Akhir hayat.** Beliau wafat di Tasykent pada tahun seribu empat ratus dua Hijrah. Tiga generasi keluarganya menjadi mufti, dan ilmu terus hidup di Asia Tengah.
+
+**Ibrah untuk kita.** 1. Jaga ilmu walau pada zaman sukar 2. Keluarga berilmu mewariskan amanah 3. Teguh menjaga masjid dan madrasah
+
+**Penutup.** Allah berfirman: "Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?" Semoga Allah merahmati mereka semua. Tamat Musim 25: sepuluh ulama, dari Nasaf hingga Tasykent. Musim 26: Cahaya dari Negeri China.
+
+### Catatan data
+
+- Ziyauddin Babakhanov; lahir 1326 H (1908 M) di Tasykent; wafat 1402 H (1982 M) di Tasykent.
+- Mufti Majlis Agama Islam Asia Tengah dan Kazakhstan 1376–1402 H (1957–1982 M), menggantikan ayahnya Isyan Babakhan; digantikan puteranya Shamsuddin.
+- Ayat at-Taubah 122.
+
+**Rujukan:** Eren Tasar, Soviet and Muslim: The Institutionalization of Islam in Central Asia; Bakhtiyar Babadzhanov, kajian tentang keluarga Babakhanov.
+
+---
+
+## Episod 254: Syeikh Wang Daiyu
+
+**Hikayat Alim Negeri Nanjing yang Menulis Tauhid dalam Bahasa Cina: Syeikh Wang Daiyu rahimahullah**
+
+*Perintis Han Kitab* · China (Nanjing, Beijing) · ±992–1081 H · Musim 26
+
+**Fail:** [`ep254-syeikh-wang-daiyu.mp4`](ep254-syeikh-wang-daiyu/ep254-syeikh-wang-daiyu.mp4) · [`NASKAH.md`](ep254-syeikh-wang-daiyu/NASKAH.md) · [`cover-cerah-hd.png`](ep254-syeikh-wang-daiyu/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Wang Daiyu (王岱舆), digelar Zhenhui Laoren |
+| Nama | Wang Daiyu |
+| Lahir | ±992 H · Nanjing |
+| Wafat | ±1081 H |
+| Negeri | China |
+| Karya | Zhengjiao Zhenquan |
+
+**Karya:** Zhengjiao Zhenquan · Qingzhen Daxue · Xizhen Zhengda
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Orang pertama menjelaskan Islam dalam bahasa Cina.
+
+**Biodata.** Inilah Syeikh Wang Daiyu, rahimahullah — perintis kitab Islam berbahasa Cina.
+
+**Anak nanjing.** Beliau lahir di Nanjing sekitar tahun sembilan ratus sembilan puluh dua Hijrah; tahun lahirnya tidak tercatat dengan pasti. Nenek moyangnya ahli falak dari Tanah Arab yang berkhidmat di balai falak istana Ming.
+
+**Dunia pada zamannya.** ±992 H: Wang Daiyu lahir di Nanjing. 1052 H: Zhengjiao Zhenquan terbit. 1053 H: Dinasti Ming runtuh; Qing menguasai Beijing. ±1081 H: Syeikh Wang Daiyu wafat.
+
+**Dua ilmu.** Beliau belajar bahasa Arab dan Parsi sejak kecil, lalu mendalami kitab Konfusius pada usia dewasa, serta membaca kitab agama-agama lain.
+
+**Warisan han kitab.** Sebelumnya: Hu Dengzhou. Mengikut jalannya: Ma Zhu, Liu Zhi.
+
+**Zhengjiao zhenquan.** Beliau mengarang Zhengjiao Zhenquan pada tahun seribu lima puluh dua Hijrah, menjelaskan tauhid dalam bahasa Cina dengan istilah yang difahami cendekiawan.
+
+**Tahukah tuan-tuan?.** Wang Daiyu antara orang pertama yang menulis kitab akidah Islam dalam bahasa Cina, menggunakan istilah yang difahami cendekiawan Konfusius pada zamannya.
+
+**Kitab-kitab lain.** Beliau juga mengarang Qingzhen Daxue dan Xizhen Zhengda, dan dikenali sebagai perintis aliran Han Kitab.
+
+**Akhir hayat.** Selepas Dinasti Ming runtuh beliau berpindah ke Beijing, lalu wafat sekitar tahun seribu lapan puluh satu Hijrah. Jalannya diikuti Ma Zhu dan Liu Zhi.
+
+**Ibrah untuk kita.** 1. Sampaikan agama dalam bahasa yang difahami 2. Kuasai ilmu agama dan ilmu masyarakat 3. Kitab yang baik membuka jalan bagi generasi selepasnya
+
+**Penutup.** Allah berfirman: "Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa." Episod seterusnya: keturunan gabenor Yunnan, pengarang Pedoman Islam.
+
+### Catatan data
+
+- Wang Daiyu; tahun lahir dan wafat tidak pasti (anggaran ±1584–1670 M, ±992–1081 H).
+- Zhengjiao Zhenquan terbit 1642 M (1052 H).
+- Hu Dengzhou (wafat 1597 M) perintis pendidikan masjid di China, sebelum zaman Wang Daiyu.
+- Ayat al-Hujurat 13.
+
+**Rujukan:** Sachiko Murata, Chinese Gleams of Sufi Light; Kristian Petersen, Interpreting Islam in China.
+
+---
+
+## Episod 255: Syeikh Ma Zhu
+
+**Hikayat Zuriat Gabenor Yunnan Pengarang Pedoman Islam: Syeikh Ma Zhu rahimahullah**
+
+*Pengarang Pedoman Islam* · China (Yunnan) · 1050–1123 H · Musim 26
+
+**Fail:** [`ep255-syeikh-ma-zhu.mp4`](ep255-syeikh-ma-zhu/ep255-syeikh-ma-zhu.mp4) · [`NASKAH.md`](ep255-syeikh-ma-zhu/NASKAH.md) · [`cover-cerah-hd.png`](ep255-syeikh-ma-zhu/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ma Zhu (馬注), digelar Wenbing |
+| Nama | Ma Zhu |
+| Lahir | 1050 H · Baoshan |
+| Wafat | 1123 H · Yunnan |
+| Negeri | China |
+| Karya | Qingzhen Zhinan |
+
+**Karya:** Qingzhen Zhinan
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad. Keturunan gabenor Yunnan yang menulis pedoman Islam.
+
+**Biodata.** Inilah Syeikh Ma Zhu, rahimahullah — pengarang Qingzhen Zhinan.
+
+**Anak yunnan.** Beliau lahir di Baoshan, Yunnan, pada tahun seribu lima puluh Hijrah, keturunan Sayyid Ajall Syamsuddin, gabenor Yunnan zaman Yuan. Beliau belajar kitab Konfusius sejak kecil.
+
+**Dunia pada zamannya.** 1050 H: Ma Zhu lahir di Baoshan. 1053 H: Dinasti Ming runtuh di Beijing. 1072 H: Istana Ming selatan berakhir di Yunnan. 1123 H: Syeikh Ma Zhu wafat.
+
+**Istana ming selatan.** Ketika muda beliau berkhidmat di istana Ming selatan. Apabila istana itu runtuh, beliau kembali menuntut ilmu agama.
+
+**Warisan han kitab.** Sebelumnya: Wang Daiyu, Ulama Yunnan. Selepasnya: Muslim Yunnan, Ulama Han Kitab.
+
+**Qingzhen zhinan.** Beliau belajar bahasa Arab dan kitab Islam, lalu mengarang Qingzhen Zhinan, Pedoman Islam, sepuluh jilid dalam bahasa Cina tentang akidah, ibadah dan akhlak.
+
+**Tahukah tuan-tuan?.** Ma Zhu ialah keturunan Sayyid Ajall Syamsuddin 'Umar, gabenor Yunnan pada zaman Dinasti Yuan yang membina masjid dan sekolah di wilayah itu.
+
+**Ke beijing.** Beliau berangkat ke Beijing membawa kitabnya, berdakwah dan berdialog dengan cendekiawan, serta mengembara ke banyak wilayah China.
+
+**Akhir hayat.** Beliau pulang ke Yunnan dan wafat di sana pada tahun seribu seratus dua puluh tiga Hijrah. Qingzhen Zhinan dibaca Muslim China.
+
+**Ibrah untuk kita.** 1. Kenali asal usul untuk menguatkan jati diri 2. Ujian zaman membawa kembali kepada agama 3. Kitab panduan memudahkan umat beramal
+
+**Penutup.** Allah berfirman: "Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik." Episod seterusnya: pengarang sirah Nabi dalam bahasa Cina.
+
+### Catatan data
+
+- Ma Zhu; lahir 1640 M (1050 H) di Baoshan, Yunnan; wafat 1711 M (1123 H).
+- Keturunan Sayyid Ajall Syamsuddin 'Umar (wafat 1279 M), gabenor Yunnan zaman Yuan.
+- Ayat an-Nahl 125.
+
+**Rujukan:** Kristian Petersen, Interpreting Islam in China; Zvi Ben-Dor Benite, The Dao of Muhammad.
+
+---
+
+## Episod 256: Syeikh Liu Zhi
+
+**Hikayat Alim Nanjing yang Menulis Sirah Nabi dalam Bahasa Cina: Syeikh Liu Zhi rahimahullah**
+
+*Pengarang sirah Nabi* · China (Nanjing) · ±1070–1152 H · Musim 26
+
+**Fail:** [`ep256-syeikh-liu-zhi.mp4`](ep256-syeikh-liu-zhi/ep256-syeikh-liu-zhi.mp4) · [`NASKAH.md`](ep256-syeikh-liu-zhi/NASKAH.md) · [`cover-cerah-hd.png`](ep256-syeikh-liu-zhi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Liu Zhi (劉智), digelar Jielian |
+| Nama | Liu Zhi |
+| Lahir | ±1070 H · Nanjing |
+| Wafat | ±1152 H · Nanjing |
+| Negeri | China |
+| Karya | Tianfang Zhisheng Shilu |
+
+**Karya:** Tianfang Xingli · Tianfang Dianli · Tianfang Zhisheng Shilu
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad. Sirah Rasulullah ﷺ ditulis dalam bahasa Cina.
+
+**Biodata.** Inilah Syeikh Liu Zhi, rahimahullah — pengarang sirah Nabi berbahasa Cina.
+
+**Anak nanjing.** Beliau lahir di Nanjing sekitar tahun seribu tujuh puluh Hijrah; tahun lahirnya tidak tercatat dengan pasti. Ayahnya, Liu Sanjie, seorang alim, dan beliau dididik ayahnya sejak kecil.
+
+**Dunia pada zamannya.** ±1070 H: Liu Zhi lahir di Nanjing. 1116 H: Tianfang Xingli siap. 1136 H: Tianfang Zhisheng Shilu siap. ±1152 H: Syeikh Liu Zhi wafat.
+
+**Belajar bertahun-tahun.** Beliau bertahun-tahun membaca kitab Konfusius, kitab Arab dan Parsi, serta kitab agama-agama lain, barulah mula mengarang.
+
+**Warisan han kitab.** Guru dan perintis: Liu Sanjie, Wang Daiyu. Selepasnya: Muslim China, Pengkaji Han Kitab.
+
+**Tiga kitab besar.** Beliau mengarang Tianfang Xingli tentang falsafah tauhid, Tianfang Dianli tentang hukum dan ibadah, serta Tianfang Zhisheng Shilu, sirah Nabi ﷺ dalam bahasa Cina.
+
+**Tahukah tuan-tuan?.** Liu Zhi menyebut beliau menghabiskan bertahun-tahun membaca kitab Konfusius, kitab Arab dan Parsi, serta kitab agama-agama lain sebelum mula mengarang.
+
+**Mengembara.** Beliau mengembara mencari kitab dan bertemu ulama di banyak wilayah, merujuk ratusan kitab.
+
+**Akhir hayat.** Beliau wafat di Nanjing sekitar tahun seribu seratus lima puluh dua Hijrah. Kitabnya dibaca Muslim China hingga kini.
+
+**Ibrah untuk kita.** 1. Persiapan ilmu yang lama menghasilkan kitab yang kukuh 2. Kenalkan Rasulullah ﷺ kepada setiap bangsa 3. Warisan ayah diteruskan oleh anak
+
+**Penutup.** Allah berfirman: "Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu." Episod seterusnya: haji dari Yunnan.
+
+### Catatan data
+
+- Liu Zhi; tahun lahir dan wafat tidak pasti (anggaran ±1660–1739 M, ±1070–1152 H), di Nanjing.
+- Tianfang Xingli siap 1704 M; Tianfang Zhisheng Shilu siap 1724 M.
+- Ayat al-Ahzab 21.
+
+**Rujukan:** Sachiko Murata, William Chittick & Tu Weiming, The Sage Learning of Liu Zhi; Zvi Ben-Dor Benite, The Dao of Muhammad.
+
+---
+
+## Episod 257: Syeikh Ma Dexin
+
+**Hikayat Haji dari Negeri Yunnan yang Mencatat Perjalanannya: Syeikh Ma Dexin rahimahullah**
+
+*Haji dari Yunnan* · China (Dali, Kunming) · 1209–1291 H · Musim 26
+
+**Fail:** [`ep257-syeikh-ma-dexin.mp4`](ep257-syeikh-ma-dexin/ep257-syeikh-ma-dexin.mp4) · [`NASKAH.md`](ep257-syeikh-ma-dexin/NASKAH.md) · [`cover-cerah-hd.png`](ep257-syeikh-ma-dexin/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ma Dexin (馬德新), Yusuf Ma Fuchu |
+| Nama | Yusuf Ma Dexin |
+| Lahir | 1209 H · Dali |
+| Wafat | 1291 H · Kunming |
+| Negeri | China |
+| Karya | Chaojin Tuji |
+
+**Karya:** Chaojin Tuji · Baoming Zhenjing Zhijie
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: La hawla wa la quwwata illa billah. Lapan tahun perjalanannya menunaikan haji.
+
+**Biodata.** Inilah Syeikh Ma Dexin, rahimahullah — haji dari Yunnan.
+
+**Anak dali.** Beliau lahir di Dali, Yunnan, pada tahun seribu dua ratus sembilan Hijrah. Beliau belajar bahasa Arab dan kitab Islam, lalu mengajar di masjid-masjid Yunnan.
+
+**Dunia pada zamannya.** 1209 H: Ma Dexin lahir di Dali. 1257 H: Berangkat menunaikan haji. 1272 H: Kebangkitan Muslim Yunnan bermula. 1291 H: Syeikh Ma Dexin wafat di Kunming.
+
+**Perjalanan haji.** Pada tahun seribu dua ratus lima puluh tujuh Hijrah beliau berangkat ke Makkah melalui Burma dan jalan laut. Selepas haji, beliau menuntut ilmu di Kaherah dan Istanbul.
+
+**Salasilah ilmu.** Antara guru beliau: Ulama Yunnan, Ulama Kaherah. Antara murid beliau: Ma Lianyuan, Pelajar Yunnan.
+
+**Pulang ke yunnan.** Beliau pulang selepas kira-kira lapan tahun, mencatat perjalanannya dalam Chaojin Tuji, mengajar ramai murid, dan mengarang lebih tiga puluh kitab.
+
+**Tahukah tuan-tuan?.** Ma Dexin mencatat perjalanan hajinya dalam Chaojin Tuji, antara catatan perjalanan haji terawal yang ditulis oleh Muslim China.
+
+**Menterjemah al-qur'an.** Beliau mula menterjemah makna al-Qur'an ke bahasa Cina, antara usaha terjemahan terawal.
+
+**Akhir hayat.** Ketika Yunnan dilanda perang, beliau wafat di Kunming pada tahun seribu dua ratus sembilan puluh satu Hijrah.
+
+**Ibrah untuk kita.** 1. Perjalanan haji juga perjalanan ilmu 2. Catatlah pengalaman untuk generasi akan datang 3. Bawa pulang ilmu untuk kampung halaman
+
+**Penutup.** Allah berfirman: "Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam." Episod seterusnya: penterjemah al-Qur'an ke bahasa Cina.
+
+### Catatan data
+
+- Yusuf Ma Dexin (Ma Fuchu); lahir 1794 M (1209 H) di Dali, Yunnan; wafat 1874 M (1291 H) di Kunming.
+- Perjalanan haji 1841–1849 M.
+- Ayat al-Anbiya' 107.
+
+**Rujukan:** Kristian Petersen, Interpreting Islam in China; David G. Atwill, The Chinese Sultanate.
+
+---
+
+## Episod 258: Syeikh Ma Jian
+
+**Hikayat Penterjemah Kalam Allah ke Bahasa Cina: Syeikh Ma Jian rahimahullah**
+
+*Penterjemah al-Qur'an* · China (Yunnan, Beijing) · 1324–1398 H · Musim 26
+
+**Fail:** [`ep258-syeikh-ma-jian.mp4`](ep258-syeikh-ma-jian/ep258-syeikh-ma-jian.mp4) · [`NASKAH.md`](ep258-syeikh-ma-jian/NASKAH.md) · [`cover-cerah-hd.png`](ep258-syeikh-ma-jian/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad Makin Ma Jian (馬堅) |
+| Nama | Muhammad Makin Ma Jian |
+| Lahir | 1324 H · Shadian |
+| Wafat | 1398 H · Beijing |
+| Pengajian | Al-Azhar |
+| Karya | Terjemahan al-Qur'an |
+
+**Karya:** Terjemahan al-Qur'an · Terjemahan Lunyu
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Al-Qur'an diterjemahnya ke bahasa Cina, Konfusius ke bahasa Arab.
+
+**Biodata.** Inilah Syeikh Ma Jian, rahimahullah — penterjemah al-Qur'an ke bahasa Cina.
+
+**Anak shadian.** Beliau lahir di Shadian, Yunnan, pada tahun seribu tiga ratus dua puluh empat Hijrah. Beliau belajar di masjid kampungnya, lalu melanjutkan ke maktab perguruan Islam.
+
+**Dunia pada zamannya.** 1324 H: Ma Jian lahir di Shadian. 1350 H: Berangkat ke al-Azhar. 1365 H: Mula mengajar di Universiti Peking. 1398 H: Syeikh Ma Jian wafat di Beijing.
+
+**Al-azhar.** Pada tahun seribu tiga ratus lima puluh Hijrah beliau dihantar ke al-Azhar. Di sana beliau belajar bahasa Arab dan ilmu Islam, serta menterjemah kitab Konfusius ke bahasa Arab.
+
+**Salasilah ilmu.** Antara guru beliau: Ulama Yunnan, Ulama al-Azhar. Antara murid beliau: Pelajar bahasa Arab, Pembaca terjemahannya.
+
+**Universiti peking.** Beliau pulang ke China dan mengajar bahasa Arab di Universiti Peking, mengasaskan pengajian bahasa Arab di sana, dan menterjemah kitab sejarah dari Arab ke Cina.
+
+**Tahukah tuan-tuan?.** Terjemahan lengkap al-Qur'an oleh Ma Jian terbit pada 1401 H (1981 M), tiga tahun selepas beliau wafat. Beliau juga menterjemah kitab Konfusius ke bahasa Arab.
+
+**Terjemahan al-qur'an.** Beliau menterjemah makna al-Qur'an ke bahasa Cina dengan bahasa yang jelas dan indah.
+
+**Akhir hayat.** Beliau wafat di Beijing pada tahun seribu tiga ratus sembilan puluh lapan Hijrah. Terjemahan lengkapnya terbit tiga tahun kemudian, dan dibaca Muslim China hingga kini.
+
+**Ibrah untuk kita.** 1. Terjemahan membuka pintu al-Qur'an kepada sesuatu bangsa 2. Ilmu bahasa ialah jambatan antara umat 3. Amal ilmu terus mengalir selepas wafat
+
+**Penutup.** Allah berfirman: "Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya." Episod seterusnya: seorang lagi pelita dari negeri China.
+
+### Catatan data
+
+- Muhammad Makin Ma Jian; lahir 1906 M (1324 H) di Shadian, Yunnan; wafat 1978 M (1398 H) di Beijing.
+- Di al-Azhar 1931–1939 M; terjemahan Lunyu (Analects) ke bahasa Arab terbit di Kaherah 1935 M; terjemahan lengkap al-Qur'an terbit 1981 M.
+- Ayat Yusuf 2.
+
+**Rujukan:** Kajian tentang Ma Jian dalam Journal of Qur'anic Studies; Ma Jian, mukadimah terjemahan al-Qur'an (1981).
 
 ---

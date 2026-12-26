@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 233. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 258. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -241,6 +241,31 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 231 | Hikayat Syaikh al-Hadith Pengarang Kelebihan Amal yang Bersemadi di Baqi': Syeikh Muhammad Zakariyya al-Kandahlawi rahimahullah |
 | 232 | Hikayat Penghimpun Kisah Para Sahabat yang Wafat di Lahore: Syeikh Muhammad Yusuf al-Kandahlawi rahimahullah |
 | 233 | Hikayat Pemikir Lucknow yang Wafat Sambil Membaca Yasin: Syeikh Abul Hasan 'Ali an-Nadwi rahimahullah |
+| 234 | Hikayat Guru yang Membesarkan Penakluk Kota Konstantinopel: Syeikh Aq Syamsuddin rahimahullah |
+| 235 | Hikayat Mufti Istanbul yang Merotan Putera Sultan: Syeikh Ahmad al-Kurani rahimahullah |
+| 236 | Hikayat Qadhi yang Digelar Abu Hanifah Zamannya: Mulla Khusraw rahimahullah |
+| 237 | Hikayat Askar yang Meninggalkan Pedang lalu Menjadi Syaikhul Islam: Ibnu Kamal Pasya rahimahullah |
+| 238 | Hikayat Alim Buta yang Mencatat Riwayat Ulama Bumi Rum: Imam Thasy Kubri Zadah rahimahullah |
+| 239 | Hikayat Imam Masjid Fatih Penghimpun Empat Lautan Fiqh: Syeikh Ibrahim al-Halabi rahimahullah |
+| 240 | Hikayat Qadhi Negeri Bosnia yang Menasihati Sultan: Syeikh Hasan Kafi al-Aqhisari rahimahullah |
+| 241 | Hikayat Pendakwah Balkan Pengarang Tafsir Ruh al-Bayan: Syeikh Isma'il Haqqi al-Bursawi rahimahullah |
+| 242 | Hikayat Alim Negeri Lovech Penyusun Majallah al-Ahkam: Ahmad Jaudat Pasya rahimahullah |
+| 243 | Hikayat Wakil Masyikhah yang Berhijrah Membawa Ilmu ke Kaherah: Syeikh Muhammad Zahid al-Kautsari rahimahullah |
+| 244 | Hikayat Imam Akidah dari Negeri Nasaf: Imam Abu al-Mu'in an-Nasafi rahimahullah |
+| 245 | Hikayat Pendakwah Padang Turkistan yang Bersyair dalam Bahasa Kaumnya: Syeikh Ahmad Yasawi rahimahullah |
+| 246 | Hikayat Imam Bukhara yang Mengajar Tangan Bekerja dan Hati Berzikir: Syeikh Baha'uddin Naqsyaband rahimahullah |
+| 247 | Hikayat Syeikh Kaya yang Membela Rakyat Samarqand: Khwajah 'Ubaidullah Ahrar rahimahullah |
+| 248 | Hikayat Alim Herat yang Mengarang Kitab Nahu untuk Puteranya: Mulla 'Abd ar-Rahman Jami rahimahullah |
+| 249 | Hikayat Alim Negeri Kazan yang Wafat dalam Perjalanan ke Tanah Suci: Syeikh 'Abd an-Nashir al-Qursawi rahimahullah |
+| 250 | Hikayat Guru dan Bapa Mertua Imam Syamil dari Daghestan: Syeikh Jamaluddin al-Ghumuqi rahimahullah |
+| 251 | Hikayat Imam Kazan Penulis Sejarah Ulama Negeri Volga: Syeikh Syihabuddin al-Marjani rahimahullah |
+| 252 | Hikayat Mufti Ufa Pencatat Riwayat Ulama Volga dan Ural: Syeikh Ridha'uddin Fakhruddin rahimahullah |
+| 253 | Hikayat Mufti Tasykent yang Menjaga Ilmu pada Zaman Masjid Ditutup: Mufti Ziyauddin Babakhanov rahimahullah |
+| 254 | Hikayat Alim Negeri Nanjing yang Menulis Tauhid dalam Bahasa Cina: Syeikh Wang Daiyu rahimahullah |
+| 255 | Hikayat Zuriat Gabenor Yunnan Pengarang Pedoman Islam: Syeikh Ma Zhu rahimahullah |
+| 256 | Hikayat Alim Nanjing yang Menulis Sirah Nabi dalam Bahasa Cina: Syeikh Liu Zhi rahimahullah |
+| 257 | Hikayat Haji dari Negeri Yunnan yang Mencatat Perjalanannya: Syeikh Ma Dexin rahimahullah |
+| 258 | Hikayat Penterjemah Kalam Allah ke Bahasa Cina: Syeikh Ma Jian rahimahullah |
 
 ---
 
@@ -5151,4 +5176,529 @@ Maka tamatlah Musim 23. Semoga Allah merahmati mereka semua.
 
 Mengenal Ulama Dunia · Musim 23 · Episod 233
 #annadwi #hikayatulama #mengenalulama #lucknow #india
+```
+
+## Episod 234: Syeikh Aq Syamsuddin
+
+**Judul:** Hikayat Guru yang Membesarkan Penakluk Kota Konstantinopel: Syeikh Aq Syamsuddin rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Damsyik lahirlah Muhammad bin Hamzah, lalu dibawa ayahnya ke bumi Rum.
+
+Syahdan dididiknya Putera Muhammad sejak kecil, ditanamnya cita-cita membuka kota Konstantinopel.
+
+Hatta tatkala kota itu dibuka, hadirlah ia, lalu ditemuinya makam Abu Ayyub al-Anshari.
+
+"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami."
+
+Mengenal Ulama Dunia · Musim 24 · Episod 234
+#aqsyamsuddin #hikayatulama #mengenalulama #alfatih #turki
+```
+
+## Episod 235: Syeikh Ahmad al-Kurani
+
+**Judul:** Hikayat Mufti Istanbul yang Merotan Putera Sultan: Syeikh Ahmad al-Kurani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Syahrazur lahirlah Ahmad bin Isma'il, lalu menuntut ia hingga ke Kaherah berguru dengan Ibnu Hajar.
+
+Syahdan diserahkan kepadanya putera Sultan Murad bersama sebatang rotan, maka dirotannya putera yang ingkar itu.
+
+Hatta putera itulah yang membuka Konstantinopel, dan gurunya menjadi Mufti Istanbul.
+
+"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil."
+
+Mengenal Ulama Dunia · Musim 24 · Episod 235
+#alkurani #hikayatulama #mengenalulama #istanbul #alfatih
+```
+
+## Episod 236: Mulla Khusraw
+
+**Judul:** Hikayat Qadhi yang Digelar Abu Hanifah Zamannya: Mulla Khusraw rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula Muhammad anak Faramurz menuntut ilmu di bumi Rum hingga menjadi qadhi di Edirne.
+
+Syahdan setelah Konstantinopel dibuka, diangkatlah ia menjadi Syaikhul Islam, digelar sultan Abu Hanifah zamannya.
+
+Hatta dikarangnya Durar al-Hukkam, menjadi pegangan para qadhi berzaman lamanya.
+
+"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil."
+
+Mengenal Ulama Dunia · Musim 24 · Episod 236
+#mullakhusraw #hikayatulama #mengenalulama #istanbul #fiqh
+```
+
+## Episod 237: Syaikhul Islam Ibnu Kamal Pasya
+
+**Judul:** Hikayat Askar yang Meninggalkan Pedang lalu Menjadi Syaikhul Islam: Ibnu Kamal Pasya rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Tokat lahirlah Ahmad cucu Kamal Pasya, mula hidupnya sebagai askar berkuda.
+
+Syahdan dilihatnya seorang alim didudukkan lebih tinggi daripada panglima, maka ditinggalkannya pedang lalu diambilnya pena.
+
+Hatta menjadilah ia Syaikhul Islam pada zaman Sultan Sulaiman, meninggalkan dua ratus karangan.
+
+"Allah meninggikan orang beriman dan orang berilmu beberapa darjat."
+
+Mengenal Ulama Dunia · Musim 24 · Episod 237
+#ibnukamal #hikayatulama #mengenalulama #turki #syaikhulislam
+```
+
+## Episod 238: Imam Thasy Kubri Zadah
+
+**Judul:** Hikayat Alim Buta yang Mencatat Riwayat Ulama Bumi Rum: Imam Thasy Kubri Zadah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Bursa lahirlah Ahmad anak Mushthafa, dalam rumah yang penuh ilmu.
+
+Syahdan menjadi qadhi ia di Istanbul, hingga diuji Allah dengan hilang penglihatannya.
+
+Hatta dalam butanya didiktekannya riwayat ulama bumi Rum, kekal dibaca hingga kini.
+
+"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku."
+
+Mengenal Ulama Dunia · Musim 24 · Episod 238
+#thasykubrizadah #hikayatulama #mengenalulama #bursa #turki
+```
+
+## Episod 239: Syeikh Ibrahim al-Halabi
+
+**Judul:** Hikayat Imam Masjid Fatih Penghimpun Empat Lautan Fiqh: Syeikh Ibrahim al-Halabi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Halab lahirlah Ibrahim anak Muhammad, lalu menuntut ia hingga ke Kaherah.
+
+Syahdan berhijrahlah ia ke Istanbul, menjadi imam di Masjid Fatih, hidupnya zuhud lagi sederhana.
+
+Hatta dikarangnya Multaqa al-Abhur, menghimpun empat kitab fiqh dalam satu kitab.
+
+"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?"
+
+Mengenal Ulama Dunia · Musim 24 · Episod 239
+#alhalabi #hikayatulama #mengenalulama #istanbul #fiqh
+```
+
+## Episod 240: Syeikh Hasan Kafi al-Aqhisari
+
+**Judul:** Hikayat Qadhi Negeri Bosnia yang Menasihati Sultan: Syeikh Hasan Kafi al-Aqhisari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Prusac di bumi Bosnia lahirlah Hasan Kafi, lalu menuntut ia ke Istanbul.
+
+Syahdan pulanglah ia menjadi qadhi, lalu dikarangnya Ushul al-Hikam menasihati raja tentang adil dan musyawarah.
+
+Hatta didirikannya masjid dan madrasah di kampungnya, dikenang orang Bosnia hingga kini.
+
+"Dan urusan mereka diputuskan dengan musyawarah sesama mereka."
+
+Mengenal Ulama Dunia · Musim 24 · Episod 240
+#hasankafi #hikayatulama #mengenalulama #bosnia #balkan
+```
+
+## Episod 241: Syeikh Isma'il Haqqi al-Bursawi
+
+**Judul:** Hikayat Pendakwah Balkan Pengarang Tafsir Ruh al-Bayan: Syeikh Isma'il Haqqi al-Bursawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di negeri Aytos lahirlah Isma'il Haqqi, lalu menuntut ia di Edirne dan Istanbul.
+
+Syahdan berdakwahlah ia di bumi Balkan, lalu menetap di Bursa berceramah di masjid agungnya.
+
+Hatta daripada ceramahnya lahirlah Tafsir Ruh al-Bayan, dibaca orang di serata dunia.
+
+"Ingatlah, dengan mengingati Allah hati menjadi tenteram."
+
+Mengenal Ulama Dunia · Musim 24 · Episod 241
+#bursawi #hikayatulama #mengenalulama #ruhalbayan #bursa
+```
+
+## Episod 242: Ahmad Jaudat Pasya
+
+**Judul:** Hikayat Alim Negeri Lovech Penyusun Majallah al-Ahkam: Ahmad Jaudat Pasya rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Lovech di bumi Bulgaria lahirlah Ahmad Jaudat, lalu menuntut ia ke Istanbul.
+
+Syahdan dikarangnya sejarah negeri dua belas jilid, lalu dihimpunkannya para ulama menyusun undang-undang.
+
+Hatta siaplah Majallah al-Ahkam seribu lapan ratus lima puluh satu perkara, dipakai di banyak negeri.
+
+"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil."
+
+Mengenal Ulama Dunia · Musim 24 · Episod 242
+#jaudatpasya #hikayatulama #mengenalulama #majallah #bulgaria
+```
+
+## Episod 243: Syeikh Muhammad Zahid al-Kautsari
+
+**Judul:** Hikayat Wakil Masyikhah yang Berhijrah Membawa Ilmu ke Kaherah: Syeikh Muhammad Zahid al-Kautsari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula dekat negeri Düzce lahirlah Muhammad Zahid, lalu menuntut ia di Masjid Fatih di Istanbul.
+
+Syahdan tatkala pengajian agama ditekan, berhijrahlah ia meninggalkan tanah airnya ke Kaherah.
+
+Hatta di sana diterbitkannya kitab-kitab lama, diselamatkannya warisan ulama daripada hilang.
+
+Maka tamatlah Musim 24. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 24 · Episod 243
+#alkautsari #hikayatulama #mengenalulama #kaherah #istanbul
+```
+
+## Episod 244: Imam Abu al-Mu'in an-Nasafi
+
+**Judul:** Hikayat Imam Akidah dari Negeri Nasaf: Imam Abu al-Mu'in an-Nasafi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Nasaf lahirlah Maimun anak Muhammad, dalam keluarga ulama.
+
+Syahdan diwarisinya ilmu akidah Imam al-Maturidi, lalu dikarangnya Tabshirat al-Adillah.
+
+Hatta muridnya Najmuddin an-Nasafi menyebarkan ilmu itu ke serata Asia Tengah.
+
+"Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui."
+
+Mengenal Ulama Dunia · Musim 25 · Episod 244
+#annasafi #hikayatulama #mengenalulama #akidah #nasaf
+```
+
+## Episod 245: Syeikh Ahmad Yasawi
+
+**Judul:** Hikayat Pendakwah Padang Turkistan yang Bersyair dalam Bahasa Kaumnya: Syeikh Ahmad Yasawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Sayram lahirlah Ahmad anak Ibrahim, yatim ia semasa kecilnya.
+
+Syahdan menuntutlah ia di Bukhara, lalu pulang ke Yasi berdakwah dengan syair dalam bahasa Turki.
+
+Hatta makamnya dibina besar oleh Timur, diziarahi orang hingga kini.
+
+"Siapakah yang lebih baik perkataannya daripada orang yang menyeru kepada Allah?"
+
+Mengenal Ulama Dunia · Musim 25 · Episod 245
+#ahmadyasawi #hikayatulama #mengenalulama #turkistan #asiatengah
+```
+
+## Episod 246: Syeikh Baha'uddin Naqsyaband
+
+**Judul:** Hikayat Imam Bukhara yang Mengajar Tangan Bekerja dan Hati Berzikir: Syeikh Baha'uddin Naqsyaband rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula dekat negeri Bukhara lahirlah Muhammad Baha'uddin, didoakan oleh Baba as-Sammasi.
+
+Syahdan berkhidmatlah ia kepada Sayyid Amir Kulal bertahun-tahun, belajar adab dan zikir dalam hati.
+
+Hatta diajarnya murid-muridnya: tangan bekerja, hati bersama Allah.
+
+"Ingatlah, dengan mengingati Allah hati menjadi tenteram."
+
+Mengenal Ulama Dunia · Musim 25 · Episod 246
+#naqsyaband #hikayatulama #mengenalulama #bukhara #zikir
+```
+
+## Episod 247: Khwajah 'Ubaidullah Ahrar
+
+**Judul:** Hikayat Syeikh Kaya yang Membela Rakyat Samarqand: Khwajah 'Ubaidullah Ahrar rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di negeri Tasykent lahirlah 'Ubaidullah, lalu berguru ia dengan Ya'qub Charkhi di Herat.
+
+Syahdan diberkati Allah ia dengan ladang dan harta, maka dibelanjakannya untuk fakir dan para penuntut.
+
+Hatta dinasihatinya raja-raja Samarqand supaya meringankan beban rakyat.
+
+"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak."
+
+Mengenal Ulama Dunia · Musim 25 · Episod 247
+#ahrar #hikayatulama #mengenalulama #samarqand #asiatengah
+```
+
+## Episod 248: Mulla 'Abd ar-Rahman Jami
+
+**Judul:** Hikayat Alim Herat yang Mengarang Kitab Nahu untuk Puteranya: Mulla 'Abd ar-Rahman Jami rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Jam lahirlah 'Abd ar-Rahman, lalu menuntut ia di Herat dan Samarqand.
+
+Syahdan dihormati ia oleh Sultan Husain, dan berhajilah ia ke Makkah singgah di Baghdad dan Damsyik.
+
+Hatta dikarangnya kitab nahu untuk puteranya, dikenali orang sebagai Syarah Mulla Jami.
+
+"Nun. Demi pena dan apa yang mereka tulis."
+
+Mengenal Ulama Dunia · Musim 25 · Episod 248
+#mullajami #hikayatulama #mengenalulama #herat #nahu
+```
+
+## Episod 249: Syeikh 'Abd an-Nashir al-Qursawi
+
+**Judul:** Hikayat Alim Negeri Kazan yang Wafat dalam Perjalanan ke Tanah Suci: Syeikh 'Abd an-Nashir al-Qursawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di negeri Qursa dekat Kazan lahirlah 'Abd an-Nashir, lalu menuntut ia ke Bukhara.
+
+Syahdan diajaknya orang kembali kepada al-Qur'an dan sunnah, walau ditentang keras.
+
+Hatta berangkatlah ia menunaikan haji, lalu wafat di Istanbul dalam perjalanan.
+
+"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?"
+
+Mengenal Ulama Dunia · Musim 25 · Episod 249
+#alqursawi #hikayatulama #mengenalulama #kazan #volga
+```
+
+## Episod 250: Syeikh Jamaluddin al-Ghumuqi
+
+**Judul:** Hikayat Guru dan Bapa Mertua Imam Syamil dari Daghestan: Syeikh Jamaluddin al-Ghumuqi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Ghazi-Ghumuq lahirlah Jamaluddin, menjadi jurutulis khan negerinya.
+
+Syahdan ditinggalkannya istana lalu berguru ia dengan Syeikh al-Yaraghi, hingga dididiknya Imam Syamil.
+
+Hatta tatkala perjuangan berakhir, berhijrahlah ia ke Istanbul dan wafat di sana.
+
+"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah."
+
+Mengenal Ulama Dunia · Musim 25 · Episod 250
+#alghumuqi #hikayatulama #mengenalulama #daghestan #kaukasus
+```
+
+## Episod 251: Syeikh Syihabuddin al-Marjani
+
+**Judul:** Hikayat Imam Kazan Penulis Sejarah Ulama Negeri Volga: Syeikh Syihabuddin al-Marjani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula dekat negeri Kazan lahirlah Syihabuddin, lalu menuntut ia sebelas tahun di Bukhara dan Samarqand.
+
+Syahdan pulanglah ia menjadi imam masjid Kazan, dan dijawabnya soal solat Isyak di musim panas.
+
+Hatta dicatatnya riwayat ulama negeri Volga supaya tidak dilupakan.
+
+"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui."
+
+Mengenal Ulama Dunia · Musim 25 · Episod 251
+#almarjani #hikayatulama #mengenalulama #kazan #volga
+```
+
+## Episod 252: Syeikh Ridha'uddin Fakhruddin
+
+**Judul:** Hikayat Mufti Ufa Pencatat Riwayat Ulama Volga dan Ural: Syeikh Ridha'uddin Fakhruddin rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Kichuchat lahirlah Ridha'uddin anak seorang imam, rajin ia membaca kitab.
+
+Syahdan dikarangnya Atsar mencatat riwayat ulama Volga dan Ural, serta majalah Syura dibaca orang.
+
+Hatta menjadi Mufti ia di Ufa, memimpin umat pada zaman yang sukar.
+
+"Bacalah dengan nama Tuhanmu yang menciptakan."
+
+Mengenal Ulama Dunia · Musim 25 · Episod 252
+#ridhauddin #hikayatulama #mengenalulama #ufa #volga
+```
+
+## Episod 253: Mufti Ziyauddin Babakhanov
+
+**Judul:** Hikayat Mufti Tasykent yang Menjaga Ilmu pada Zaman Masjid Ditutup: Mufti Ziyauddin Babakhanov rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Tasykent lahirlah Ziyauddin anak Isyan Babakhan, pada zaman pengajian agama disekat.
+
+Syahdan menuntutlah ia ke al-Azhar, lalu pulang membantu ayahandanya menjaga ilmu.
+
+Hatta menjadi Mufti Asia Tengah ia, dijaganya madrasah dan dicetaknya al-Qur'an di Tasykent.
+
+Maka tamatlah Musim 25. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 25 · Episod 253
+#babakhanov #hikayatulama #mengenalulama #tasykent #asiatengah
+```
+
+## Episod 254: Syeikh Wang Daiyu
+
+**Judul:** Hikayat Alim Negeri Nanjing yang Menulis Tauhid dalam Bahasa Cina: Syeikh Wang Daiyu rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Nanjing lahirlah Wang Daiyu, zuriat ahli falak dari Tanah Arab.
+
+Syahdan dipelajarinya bahasa Arab dan kitab Konfusius, lalu dikarangnya kitab tauhid dalam bahasa Cina.
+
+Hatta jalannya diikuti ulama selepasnya, hingga lahirlah khazanah Han Kitab.
+
+"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa."
+
+Mengenal Ulama Dunia · Musim 26 · Episod 254
+#wangdaiyu #hikayatulama #mengenalulama #china #nanjing
+```
+
+## Episod 255: Syeikh Ma Zhu
+
+**Judul:** Hikayat Zuriat Gabenor Yunnan Pengarang Pedoman Islam: Syeikh Ma Zhu rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Baoshan di Yunnan lahirlah Ma Zhu, zuriat Sayyid Ajall Syamsuddin.
+
+Syahdan setelah istana Ming runtuh, kembalilah ia menuntut ilmu agama.
+
+Hatta dikarangnya Qingzhen Zhinan sepuluh jilid, dibawanya hingga ke Beijing.
+
+"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik."
+
+Mengenal Ulama Dunia · Musim 26 · Episod 255
+#mazhu #hikayatulama #mengenalulama #yunnan #china
+```
+
+## Episod 256: Syeikh Liu Zhi
+
+**Judul:** Hikayat Alim Nanjing yang Menulis Sirah Nabi dalam Bahasa Cina: Syeikh Liu Zhi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Nanjing lahirlah Liu Zhi, dididik ayahandanya yang alim.
+
+Syahdan bertahun-tahun dibacanya kitab Arab, Parsi dan Cina sebelum memegang pena.
+
+Hatta dikarangnya sirah Nabi ﷺ dalam bahasa Cina, dibaca orang hingga kini.
+
+"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu."
+
+Mengenal Ulama Dunia · Musim 26 · Episod 256
+#liuzhi #hikayatulama #mengenalulama #nanjing #china
+```
+
+## Episod 257: Syeikh Ma Dexin
+
+**Judul:** Hikayat Haji dari Negeri Yunnan yang Mencatat Perjalanannya: Syeikh Ma Dexin rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Dali di Yunnan lahirlah Yusuf Ma Dexin, mengajar ia di masjid-masjid negerinya.
+
+Syahdan berangkatlah ia ke Makkah melalui Burma dan lautan, lalu menuntut ilmu di Kaherah dan Istanbul.
+
+Hatta pulanglah ia membawa ilmu, dan dicatatnya perjalanan hajinya untuk anak cucu.
+
+"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam."
+
+Mengenal Ulama Dunia · Musim 26 · Episod 257
+#madexin #hikayatulama #mengenalulama #yunnan #haji
+```
+
+## Episod 258: Syeikh Ma Jian
+
+**Judul:** Hikayat Penterjemah Kalam Allah ke Bahasa Cina: Syeikh Ma Jian rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Shadian di Yunnan lahirlah Ma Jian, lalu menuntut ia hingga ke al-Azhar.
+
+Syahdan diterjemahnya kitab Konfusius ke bahasa Arab, lalu pulang mengajar bahasa Arab di Peking.
+
+Hatta diterjemahnya makna al-Qur'an ke bahasa Cina, dibaca orang setelah wafatnya.
+
+"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya."
+
+Mengenal Ulama Dunia · Musim 26 · Episod 258
+#majian #hikayatulama #mengenalulama #china #alquran
 ```
