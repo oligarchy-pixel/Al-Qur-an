@@ -1,0 +1,685 @@
+{
+ "v": 2,
+ "n": 235,
+ "slug": "ep235-syeikh-ahmad-al-kurani",
+ "epLabel": "MUSIM 24 · EPISOD 235",
+ "epTitle": "Episod 235",
+ "seriesSub": "Musim kedua puluh empat · pelita Anatolia dan Balkan",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ahmad al-Kurani",
+  "sub": "rahimahullah · Mufti Istanbul, guru al-Fatih",
+  "medal": "الكوراني",
+  "bioAr": "أحمد بن إسماعيل الكوراني"
+ },
+ "fullname": "Syihabuddin Ahmad bin Isma'il bin 'Utsman al-Kurani (Molla Gürani)",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Isma'il"
+  ],
+  [
+   "Lahir",
+   "813 H · Syahrazur"
+  ],
+  [
+   "Wafat",
+   "893 H · Istanbul"
+  ],
+  [
+   "Jawatan",
+   "Mufti Istanbul"
+  ],
+  [
+   "Karya",
+   "Ghayat al-Amani"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Guru yang berani",
+   "merotan putera",
+   "seorang sultan."
+  ],
+  "globe": [
+   55.9,
+   30.3
+  ],
+  "points": [
+   [
+    45.9,
+    35.3
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    45.9,
+    35.3
+   ],
+   "label": "Syahrazur · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · berguru dengan Ibnu Hajar",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    29.06,
+    40.19
+   ],
+   "label": "Bursa · mendidik putera",
+   "hl": "792"
+  },
+  "d": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · 893 H",
+   "hl": "792"
+  }
+ },
+ "cams": [
+  [
+   0,
+   55.9,
+   30.3,
+   330
+  ],
+  [
+   12.2,
+   50.9,
+   32.8,
+   330
+  ],
+  [
+   13.6,
+   45.9,
+   35.75,
+   330
+  ],
+  [
+   14.8,
+   45.9,
+   35.75,
+   5600
+  ],
+  [
+   41.4,
+   45.9,
+   35.75,
+   5700
+  ],
+  [
+   42.4,
+   38.57,
+   32.67,
+   853
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   30.15,
+   35.11,
+   1211
+  ],
+  [
+   61.8,
+   29.06,
+   40.64,
+   5600
+  ],
+  [
+   94,
+   29.06,
+   40.64,
+   6000
+  ],
+  [
+   94.8,
+   29.02,
+   40.6,
+   4800
+  ],
+  [
+   95.6,
+   28.98,
+   41.46,
+   5400
+  ],
+  [
+   120,
+   28.98,
+   41.46,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SYAHRAZUR",
+   "items": [
+    [
+     21.5,
+     "Lahir di Syahrazur, 813 H"
+    ],
+    [
+     25.7,
+     "Menghafal al-Qur'an dan belajar qiraat"
+    ],
+    [
+     29.9,
+     "Mengembara ke Baghdad dan Damsyik"
+    ],
+    [
+     34.2,
+     "Belajar di Baitulmaqdis"
+    ],
+    [
+     38.4,
+     "Masuk ke Kaherah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KAHERAH",
+   "items": [
+    [
+     43.6,
+     "Berguru hadith dengan Ibnu Hajar al-'Asqalani"
+    ],
+    [
+     48.2,
+     "Dikenali fasih dan tegas"
+    ],
+    [
+     52.8,
+     "Berhijrah ke negeri 'Uthmaniyyah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU SANG PUTERA",
+   "items": [
+    [
+     61.8,
+     "Sultan Murad II melantiknya mendidik puteranya"
+    ],
+    [
+     65.5,
+     "Diberi rotan untuk mendidik"
+    ],
+    [
+     69.1,
+     "★ Diriwayatkan merotan putera yang ingkar"
+    ],
+    [
+     72.8,
+     "Putera itu kemudian menjadi al-Fatih"
+    ],
+    [
+     76.4,
+     "Diangkat menjadi qadhi"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MUFTI ISTANBUL",
+   "items": [
+    [
+     80.5,
+     "Dilantik Mufti Istanbul"
+    ],
+    [
+     85.5,
+     "Memanggil sultan dengan namanya"
+    ],
+    [
+     90.4,
+     "Menolak sujud dan tunduk kepada raja"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Mengarang tafsir dan syarah Bukhari"
+    ],
+    [
+     97.4,
+     "Wafat di Istanbul, 893 H"
+    ],
+    [
+     100.3,
+     "Dikebumikan di Istanbul"
+    ],
+    [
+     103.2,
+     "★ Al-Kautsar al-Jari dikaji ahli hadith"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "813 H",
+     "Ahmad al-Kurani lahir di Syahrazur",
+     1
+    ],
+    [
+     "852 H",
+     "Ibnu Hajar al-'Asqalani wafat di Kaherah"
+    ],
+    [
+     "857 H",
+     "Konstantinopel dibuka"
+    ],
+    [
+     "893 H",
+     "Syeikh al-Kurani wafat di Istanbul",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu Hajar al-'Asqalani|hadith di Kaherah"
+   ],
+   "murid": [
+    "Sultan Muhammad al-Fatih|muridnya sejak kecil",
+    "Ulama Istanbul|generasi seterusnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Diriwayatkan Sultan Murad II memberinya rotan untuk mendidik putera yang degil. Beliau merotan putera itu, dan putera itulah yang kemudian membuka Konstantinopel."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "GHAYAT AL-AMANI",
+   "ar": "غَايَةُ الْأَمَانِي فِي تَفْسِيرِ الْكَلَامِ الرَّبَّانِي",
+   "tr": "\"Puncak cita-cita dalam mentafsir kalam Tuhan.\"",
+   "src": "Tafsir Syeikh Ahmad al-Kurani"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "غاية|الأماني",
+     "Ghayat al-Amani",
+     "Tafsir",
+     0
+    ],
+    [
+     "الكوثر|الجاري",
+     "Al-Kautsar al-Jari",
+     "Syarah Bukhari",
+     1
+    ],
+    [
+     "الدرر|اللوامع",
+     "Ad-Durar al-Lawami'",
+     "Usul fiqh",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 80,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "813 – 893 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ketegasan guru ialah tanda kasih",
+    "Ulama tidak tunduk kerana takut kepada raja",
+    "Ilmu dicari walau ke negeri yang jauh"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 813,
+  "end": 893,
+  "unit": "H",
+  "markers": [
+   [
+    813,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    893,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   813,
+   857,
+   893
+  ],
+  "keys": [
+   [
+    0,
+    813
+   ],
+   [
+    21,
+    813
+   ],
+   [
+    34,
+    830
+   ],
+   [
+    43.6,
+    845
+   ],
+   [
+    61.8,
+    860
+   ],
+   [
+    80.5,
+    880
+   ],
+   [
+    94.5,
+    893
+   ],
+   [
+    120,
+    893
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "guru yang tegas"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ"
+  ],
+  "tr": [
+   "\"Apabila kamu menghukum",
+   "di antara manusia, hendaklah",
+   "kamu menghukum dengan adil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nisa', ayat 58",
+  "next": {
+   "label": "EPISOD 236",
+   "lines": [
+    "Abu Hanifah",
+    "zamannya"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nGuru yang berani merotan putera seorang sultan."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh empat, episod dua ratus tiga puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ahmad al-Kurani**, rahimahullah — mufti Istanbul, guru al-Fatih."
+  ],
+  [
+   "Anak syahrazur",
+   "0:21–0:42",
+   "Beliau lahir di Syahrazur pada tahun lapan ratus tiga belas Hijrah. Beliau menghafal al-Qur'an, belajar qiraat, lalu mengembara ke Baghdad, Damsyik dan Baitulmaqdis sebelum masuk ke Kaherah."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "813 H: Ahmad al-Kurani lahir di Syahrazur. 852 H: Ibnu Hajar al-'Asqalani wafat di Kaherah. 857 H: Konstantinopel dibuka. 893 H: Syeikh al-Kurani wafat di Istanbul."
+  ],
+  [
+   "Kaherah",
+   "0:42–0:56",
+   "Di Kaherah beliau berguru hadith dengan Ibnu Hajar al-'Asqalani, dikenali fasih dan tegas, lalu berhijrah ke negeri 'Uthmaniyyah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu Hajar al-'Asqalani. Antara murid beliau: Sultan Muhammad al-Fatih, Ulama Istanbul."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta guru yang tegas."
+  ],
+  [
+   "Guru sang putera",
+   "1:00–1:20",
+   "Sultan Murad II melantiknya mendidik puteranya dan memberinya rotan. Diriwayatkan beliau merotan putera yang ingkar itu, dan putera itulah yang kemudian menjadi Sultan Muhammad al-Fatih."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Diriwayatkan Sultan Murad II memberinya rotan untuk mendidik putera yang degil. Beliau merotan putera itu, dan putera itulah yang kemudian membuka Konstantinopel."
+  ],
+  [
+   "Mufti istanbul",
+   "1:20–1:34",
+   "Beliau dilantik Mufti Istanbul. Beliau memanggil sultan dengan namanya dan tidak tunduk kepada raja."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau mengarang tafsir dan syarah Bukhari, lalu wafat di Istanbul pada tahun lapan ratus sembilan puluh tiga Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ketegasan guru ialah tanda kasih 2. Ulama tidak tunduk kerana takut kepada raja 3. Ilmu dicari walau ke negeri yang jauh"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"* / /\nEpisod seterusnya: abu Hanifah zamannya."
+  ]
+ ],
+ "pron": "**al-Kurani** (al-Ku-ra-ni), **Syahrazur** (Syah-ra-zur), **Ghayat al-Amani** (Gha-yat al-A-ma-ni).",
+ "notes": [
+  "Syihabuddin Ahmad bin Isma'il al-Kurani (Molla Gürani); lahir 813 H (1410 M) di Syahrazur; wafat 893 H (1488 M) di Istanbul.",
+  "Berguru dengan Ibnu Hajar al-'Asqalani (Ep09).",
+  "Kisah rotan diriwayatkan dalam *asy-Syaqa'iq an-Nu'maniyyah*.",
+  "Ayat an-Nisa' 58."
+ ],
+ "refs": "Thasy Kubri Zadah, *asy-Syaqa'iq an-Nu'maniyyah*; as-Sakhawi, *adh-Dhau' al-Lami'*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nUlama dari Syahrazur, murid Ibnu Hajar, yang dilantik mendidik putera Sultan Murad II. Diriwayatkan beliau merotan putera itu, yang kemudian menjadi Sultan Muhammad al-Fatih.\n\nInilah Syeikh Ahmad al-Kurani rahimahullah.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 235\nIkuti untuk episod seterusnya.\n\n#mollagurani #ahmadalkurani #alfatih #istanbul #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Mufti Istanbul yang Merotan Putera Sultan: Syeikh Ahmad al-Kurani rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Syahrazur lahirlah Ahmad bin Isma'il, lalu menuntut ia hingga ke Kaherah berguru dengan Ibnu Hajar.\n\nSyahdan diserahkan kepadanya putera Sultan Murad bersama sebatang rotan, maka dirotannya putera yang ingkar itu.\n\nHatta putera itulah yang membuka Konstantinopel, dan gurunya menjadi Mufti Istanbul.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 235\n#alkurani #hikayatulama #mengenalulama #istanbul #alfatih"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 235",
+  "ar": "أحمد بن إسماعيل الكوراني",
+  "t1": "Syeikh ",
+  "t2": "Ahmad al-Kurani",
+  "tag": "Mufti Istanbul",
+  "years": "813 – 893 H",
+  "doa": "rahimahullah",
+  "cam": [
+   37.44,
+   35.23,
+   1203
+  ],
+  "hl": [
+   "368",
+   "818",
+   "792"
+  ],
+  "pts": {
+   "Syahrazur": [
+    45.9,
+    35.3
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Bursa": [
+    29.06,
+    40.19
+   ],
+   "Istanbul": [
+    28.98,
+    41.01
+   ]
+  },
+  "route": [
+   "Syahrazur",
+   "Kaherah",
+   "Bursa",
+   "Istanbul"
+  ],
+  "star": "Istanbul",
+  "off": {
+   "Syahrazur": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ],
+   "Bursa": [
+    16,
+    8,
+    "left"
+   ],
+   "Istanbul": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}
