@@ -1,0 +1,639 @@
+{
+ "v": 2,
+ "n": 209,
+ "slug": "ep209-syeikh-salim-bin-sumair",
+ "epLabel": "MUSIM 21 · EPISOD 209",
+ "epTitle": "Episod 209",
+ "seriesSub": "Musim kedua puluh satu · cahaya Yaman dan Hadhramaut",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Salim bin Sumair",
+  "sub": "rahimahullah · Pengarang Safinah an-Najah",
+  "medal": "ابن سمير",
+  "bioAr": "سالم بن عبد الله بن سمير"
+ },
+ "fullname": "Salim bin 'Abdullah bin Sa'd bin Sumair al-Hadhrami asy-Syafi'i",
+ "bio": [
+  [
+   "Nama",
+   "Salim bin 'Abdullah"
+  ],
+  [
+   "Asal",
+   "Dzi Asbah · Hadhramaut"
+  ],
+  [
+   "Wafat",
+   "1271 H · Betawi"
+  ],
+  [
+   "Mazhab",
+   "Syafi'i"
+  ],
+  [
+   "Karya",
+   "Safinah an-Najah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Kitab kecilnya",
+   "dibaca anak-anak pondok",
+   "di seluruh Nusantara."
+  ],
+  "globe": [
+   58.9,
+   11.0
+  ],
+  "points": [
+   [
+    48.92,
+    15.98
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    48.92,
+    15.98
+   ],
+   "label": "Dzi Asbah, Hadhramaut · asal",
+   "hl": "887"
+  },
+  "b": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · menuntut ilmu",
+   "hl": "887"
+  },
+  "c": {
+   "ll": [
+    106.85,
+    -6.13
+   ],
+   "label": "Betawi · mengajar",
+   "hl": "360"
+  },
+  "d": {
+   "ll": [
+    106.85,
+    -6.13
+   ],
+   "label": "Betawi · 1271 H",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   58.9,
+   11.0,
+   330
+  ],
+  [
+   12.2,
+   53.91,
+   13.49,
+   330
+  ],
+  [
+   13.6,
+   48.92,
+   16.43,
+   330
+  ],
+  [
+   14.8,
+   48.92,
+   16.43,
+   5600
+  ],
+  [
+   41.4,
+   48.92,
+   16.43,
+   5700
+  ],
+  [
+   42.4,
+   48.95,
+   16.02,
+   4800
+  ],
+  [
+   43.6,
+   48.99,
+   16.5,
+   5500
+  ],
+  [
+   59.4,
+   48.99,
+   16.5,
+   5600
+  ],
+  [
+   60.2,
+   77.92,
+   4.96,
+   380
+  ],
+  [
+   61.8,
+   106.85,
+   -5.68,
+   5600
+  ],
+  [
+   94,
+   106.85,
+   -5.68,
+   6000
+  ],
+  [
+   120,
+   106.85,
+   -5.68,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK HADHRAMAUT",
+   "items": [
+    [
+     21.5,
+     "Berasal dari Dzi Asbah, Hadhramaut"
+    ],
+    [
+     25.7,
+     "Tahun lahirnya tidak tercatat"
+    ],
+    [
+     29.9,
+     "Belajar al-Qur'an dengan ayahnya"
+    ],
+    [
+     34.2,
+     "Menuntut fiqh dengan ulama Hadhramaut"
+    ],
+    [
+     38.4,
+     "Menghafal matan-matan fiqh Syafi'i"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "ULAMA PERANTAU",
+   "items": [
+    [
+     43.6,
+     "Dikenali alim dalam fiqh dan tasawuf"
+    ],
+    [
+     46.7,
+     "Dikatakan arif dalam urusan ketenteraan"
+    ],
+    [
+     49.7,
+     "Belayar meninggalkan Hadhramaut"
+    ],
+    [
+     52.8,
+     "Tiba di Kepulauan Melayu"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DI BETAWI",
+   "items": [
+    [
+     61.8,
+     "Menetap di Betawi"
+    ],
+    [
+     65.5,
+     "Mengajar dan berdakwah"
+    ],
+    [
+     69.1,
+     "★ Menyusun Safinah an-Najah"
+    ],
+    [
+     72.8,
+     "Asas iman, taharah dan solat"
+    ],
+    [
+     76.4,
+     "Ditulis ringkas untuk pemula"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "BAHTERA MERENTAS ZAMAN",
+   "items": [
+    [
+     80.5,
+     "Dihafal di pondok dan madrasah"
+    ],
+    [
+     83.8,
+     "Disyarah Nawawi al-Bantani: Kasyifat as-Saja"
+    ],
+    [
+     87.1,
+     "Diterjemah ke Melayu, Jawa dan Sunda"
+    ],
+    [
+     90.4,
+     "Dikaji di Yaman hingga Nusantara"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Betawi, 1271 H"
+    ],
+    [
+     97.4,
+     "Dikebumikan di Betawi"
+    ],
+    [
+     100.3,
+     "Safinahnya terus dicetak dan disyarah"
+    ],
+    [
+     103.2,
+     "★ 'Bahtera keselamatan' masih dibaca"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1214 H",
+     "Syarikat VOC dibubarkan; Betawi di bawah Belanda"
+    ],
+    [
+     "1230 H",
+     "Nawawi al-Bantani lahir di Banten"
+    ],
+    [
+     "1240 H",
+     "Perang Jawa dipimpin Pangeran Diponegoro"
+    ],
+    [
+     "1271 H",
+     "Syeikh Salim wafat di Betawi",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "WARISAN SAFINAH",
+   "guru": [
+    "Syeikh 'Abdullah bin Sa'd|ayahnya"
+   ],
+   "murid": [
+    "Nawawi al-Bantani|Kasyifat as-Saja",
+    "Ahmad asy-Syathiri|Nail ar-Raja'"
+   ],
+   "la": "GURU PERTAMA",
+   "lb": "SYARAH SAFINAH"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Safinah an-Najah bermaksud 'Bahtera Keselamatan'. Walaupun hanya beberapa helai, ia memuatkan asas iman, taharah dan solat bagi seorang pemula."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SAFINAH AN-NAJAH",
+   "ar": "سَفِينَةُ النَّجَاةِ",
+   "tr": "\"Bahtera keselamatan: ringkasan asas agama dalam mazhab Syafi'i untuk pemula.\"",
+   "src": "Kitab Safinah an-Najah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "SAFINAH DAN SYARAHNYA",
+   "books": [
+    [
+     "سفينة|النجاة",
+     "Safinah an-Najah",
+     "Fiqh asas",
+     0
+    ],
+    [
+     "كاشفة|السجا",
+     "Kasyifat as-Saja",
+     "Syarah al-Bantani",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Kitab kecil yang ikhlas boleh hidup berabad-abad",
+    "Mulakan belajar agama dengan asas yang kukuh",
+    "Ilmu boleh dibawa merentas lautan"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 1200,
+  "end": 1271,
+  "unit": "H",
+  "markers": [
+   [
+    1200,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    1271,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1200,
+   1271
+  ],
+  "keys": [
+   [
+    0,
+    1200
+   ],
+   [
+    21,
+    1200
+   ],
+   [
+    34,
+    1215
+   ],
+   [
+    43.6,
+    1225
+   ],
+   [
+    61.8,
+    1245
+   ],
+   [
+    80.5,
+    1260
+   ],
+   [
+    94.5,
+    1271
+   ],
+   [
+    120,
+    1271
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan pernah",
+  "mengaji Safinah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَاتَّقُوا اللَّهَ ۖ وَيُعَلِّمُكُمُ اللَّهُ"
+  ],
+  "tr": [
+   "\"Dan bertakwalah kepada Allah;",
+   "Allah mengajarkan",
+   "kepada kamu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Baqarah, ayat 282",
+  "next": {
+   "label": "EPISOD 210",
+   "lines": [
+    "Ulama Tarim",
+    "yang mematahkan",
+    "pedangnya"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nKitab kecilnya dibaca anak-anak pondok di seluruh Nusantara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh satu, episod dua ratus sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Salim bin Sumair**, rahimahullah — pengarang Safinah an-Najah."
+  ],
+  [
+   "Anak hadhramaut",
+   "0:21–0:42",
+   "Beliau berasal dari Dzi Asbah, Hadhramaut; tahun lahirnya tidak tercatat. Beliau belajar al-Qur'an dengan ayahnya, kemudian menuntut fiqh dengan ulama Hadhramaut dan menghafal matan-matan fiqh Syafi'i."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1214 H: Syarikat VOC dibubarkan; Betawi di bawah Belanda. 1230 H: Nawawi al-Bantani lahir di Banten. 1240 H: Perang Jawa dipimpin Pangeran Diponegoro. 1271 H: Syeikh Salim wafat di Betawi."
+  ],
+  [
+   "Ulama perantau",
+   "0:42–0:56",
+   "Beliau dikenali alim dalam fiqh dan tasawuf, dan dikatakan arif dalam urusan ketenteraan. Beliau kemudian belayar meninggalkan Hadhramaut menuju Kepulauan Melayu."
+  ],
+  [
+   "Warisan safinah",
+   "0:46–0:55",
+   "Guru pertama: Syeikh 'Abdullah bin Sa'd. Syarah safinah: Nawawi al-Bantani, Ahmad asy-Syathiri."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan pernah mengaji Safinah."
+  ],
+  [
+   "Di betawi",
+   "1:00–1:20",
+   "Beliau menetap di Betawi, mengajar dan berdakwah. Di sanalah beliau menyusun Safinah an-Najah, ringkasan asas iman, taharah dan solat yang ditulis untuk pemula."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Safinah an-Najah bermaksud 'Bahtera Keselamatan'. Walaupun hanya beberapa helai, ia memuatkan asas iman, taharah dan solat bagi seorang pemula."
+  ],
+  [
+   "Bahtera merentas zaman",
+   "1:20–1:34",
+   "Safinah dihafal di pondok dan madrasah. Nawawi al-Bantani mensyarahnya dalam Kasyifat as-Saja, dan ia diterjemah ke bahasa Melayu, Jawa dan Sunda."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Betawi pada tahun seribu dua ratus tujuh puluh satu Hijrah. 'Bahtera keselamatan' itu masih dibaca hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Kitab kecil yang ikhlas boleh hidup berabad-abad 2. Mulakan belajar agama dengan asas yang kukuh 3. Ilmu boleh dibawa merentas lautan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan bertakwalah kepada Allah; Allah mengajarkan kepada kamu.\"* / /\nEpisod seterusnya: ulama Tarim yang mematahkan pedangnya."
+  ]
+ ],
+ "pron": "**Sumair** (Su-mair), **Safinah an-Najah** (Sa-fi-nah an-Na-jah), **Dzi Asbah** (Dzi As-bah).",
+ "notes": [
+  "Salim bin 'Abdullah bin Sa'd bin Sumair al-Hadhrami; berasal dari Dzi Asbah, Hadhramaut; wafat 1271 H (1855 M) di Betawi.",
+  "Tahun lahir tidak diketahui; garis masa dalam video bermula pada anggaran ±1200 H sahaja.",
+  "Syarah Safinah: *Kasyifat as-Saja* (Nawawi al-Bantani) dan *Nail ar-Raja'* (Ahmad bin 'Umar asy-Syathiri).",
+  "Ayat al-Baqarah 282."
+ ],
+ "refs": "Mukadimah *Kasyifat as-Saja* (Nawawi al-Bantani); *Nail ar-Raja'* (asy-Syathiri); kajian sejarah ulama Hadhrami di Nusantara.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nUlama Hadhramaut yang belayar ke Kepulauan Melayu dan wafat di Betawi. Kitab kecilnya, Safinah an-Najah, masih dihafal di pondok dan madrasah seluruh Nusantara.\n\nInilah Syeikh Salim bin Sumair rahimahullah.\n\n\"Dan bertakwalah kepada Allah; Allah mengajarkan kepada kamu.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 209\nIkuti untuk episod seterusnya.\n\n#safinahannajah #salimbinsumair #betawi #hadhramaut #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengarang Bahtera Keselamatan yang Wafat di Betawi: Syeikh Salim bin Sumair rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula datanglah dari Dzi Asbah di tanah Hadhramaut seorang alim bernama Salim bin 'Abdullah, arif ia dalam fiqh dan tasawuf.\n\nSyahdan belayarlah ia ke Kepulauan Melayu lalu menetap di Betawi, mengajar dan berdakwah kepada anak negeri.\n\nHatta dikarangnya Safinah an-Najah, kitab kecil yang dihafal anak-anak pondok hingga ke hari ini.\n\n\"Dan bertakwalah kepada Allah; Allah mengajarkan kepada kamu.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 209\n#safinahannajah #hikayatulama #mengenalulama #betawi #fiqh"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 209",
+  "ar": "سالم بن عبد الله بن سمير",
+  "t1": "Syeikh ",
+  "t2": "Salim bin Sumair",
+  "tag": "Pengarang Safinah",
+  "years": "wafat 1271 H",
+  "doa": "rahimahullah",
+  "cam": [
+   77.88,
+   4.63,
+   455
+  ],
+  "hl": [
+   "887",
+   "360"
+  ],
+  "pts": {
+   "Hadhramaut": [
+    48.92,
+    15.98
+   ],
+   "Betawi": [
+    106.85,
+    -6.13
+   ]
+  },
+  "route": [
+   "Hadhramaut",
+   "Betawi"
+  ],
+  "star": "Betawi",
+  "off": {
+   "Hadhramaut": [
+    0,
+    -24,
+    "center"
+   ],
+   "Betawi": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
