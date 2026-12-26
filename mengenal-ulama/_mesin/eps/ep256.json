@@ -1,0 +1,594 @@
+{
+ "v": 2,
+ "n": 256,
+ "slug": "ep256-syeikh-liu-zhi",
+ "epLabel": "MUSIM 26 · EPISOD 256",
+ "epTitle": "Episod 256",
+ "seriesSub": "Musim kedua puluh enam · cahaya dari Negeri China",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Liu Zhi",
+  "sub": "rahimahullah · Pengarang sirah Nabi berbahasa Cina",
+  "medal": "ليو تشي",
+  "bioAr": "ليو تشي"
+ },
+ "fullname": "Liu Zhi (劉智), digelar Jielian",
+ "bio": [
+  [
+   "Nama",
+   "Liu Zhi"
+  ],
+  [
+   "Lahir",
+   "±1070 H · Nanjing"
+  ],
+  [
+   "Wafat",
+   "±1152 H · Nanjing"
+  ],
+  [
+   "Negeri",
+   "China"
+  ],
+  [
+   "Karya",
+   "Tianfang Zhisheng Shilu"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Sirah Rasulullah ﷺ",
+   "ditulis",
+   "dalam bahasa Cina."
+  ],
+  "globe": [
+   128.8,
+   27.1
+  ],
+  "points": [
+   [
+    118.8,
+    32.06
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    118.8,
+    32.06
+   ],
+   "label": "Nanjing · tempat lahir",
+   "hl": "156"
+  },
+  "b": {
+   "ll": [
+    118.8,
+    32.06
+   ],
+   "label": "Nanjing · menuntut ilmu",
+   "hl": "156"
+  },
+  "c": {
+   "ll": [
+    118.8,
+    32.06
+   ],
+   "label": "Nanjing · mengarang",
+   "hl": "156"
+  },
+  "d": {
+   "ll": [
+    118.8,
+    32.06
+   ],
+   "label": "Nanjing · akhir hayat",
+   "hl": "156"
+  }
+ },
+ "cams": [
+  [
+   0,
+   128.8,
+   27.1,
+   330
+  ],
+  [
+   12.2,
+   123.8,
+   29.58,
+   330
+  ],
+  [
+   13.6,
+   118.8,
+   32.51,
+   330
+  ],
+  [
+   14.8,
+   118.8,
+   32.51,
+   5600
+  ],
+  [
+   41.4,
+   118.8,
+   32.51,
+   5700
+  ],
+  [
+   43.6,
+   118.8,
+   32.51,
+   5500
+  ],
+  [
+   59.4,
+   118.8,
+   32.51,
+   5600
+  ],
+  [
+   61.8,
+   118.8,
+   32.51,
+   5600
+  ],
+  [
+   94,
+   118.8,
+   32.51,
+   6000
+  ],
+  [
+   120,
+   118.8,
+   32.51,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK NANJING",
+   "items": [
+    [
+     21.5,
+     "Lahir di Nanjing, sekitar 1070 H"
+    ],
+    [
+     27.1,
+     "Tahun lahirnya tidak tercatat dengan pasti"
+    ],
+    [
+     32.8,
+     "Ayahnya, Liu Sanjie, seorang alim"
+    ],
+    [
+     38.4,
+     "Dididik ayahnya sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BELAJAR BERTAHUN-TAHUN",
+   "items": [
+    [
+     43.6,
+     "Bertahun-tahun membaca kitab Konfusius"
+    ],
+    [
+     46.7,
+     "Bertahun-tahun mendalami kitab Arab dan Parsi"
+    ],
+    [
+     49.7,
+     "Membaca juga kitab agama-agama lain"
+    ],
+    [
+     52.8,
+     "Barulah mula mengarang"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "TIGA KITAB BESAR",
+   "items": [
+    [
+     61.8,
+     "★ Tianfang Xingli: falsafah tauhid"
+    ],
+    [
+     66.7,
+     "Tianfang Dianli: hukum dan ibadah"
+    ],
+    [
+     71.5,
+     "★ Tianfang Zhisheng Shilu: sirah Nabi ﷺ"
+    ],
+    [
+     76.4,
+     "Menterjemah dan menyusun daripada kitab Arab dan Parsi"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MENGEMBARA",
+   "items": [
+    [
+     80.5,
+     "Mengembara mencari kitab"
+    ],
+    [
+     85.5,
+     "Bertemu ulama di banyak wilayah"
+    ],
+    [
+     90.4,
+     "Ratusan kitab dirujuknya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Nanjing, sekitar 1152 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di Nanjing"
+    ],
+    [
+     103.2,
+     "Kitabnya dibaca Muslim China hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±1070 H",
+     "Liu Zhi lahir di Nanjing",
+     1
+    ],
+    [
+     "1116 H",
+     "Tianfang Xingli siap"
+    ],
+    [
+     "1136 H",
+     "Tianfang Zhisheng Shilu siap",
+     1
+    ],
+    [
+     "±1152 H",
+     "Syeikh Liu Zhi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "WARISAN HAN KITAB",
+   "guru": [
+    "Liu Sanjie|ayahnya",
+    "Wang Daiyu|perintis sebelumnya"
+   ],
+   "murid": [
+    "Muslim China|pembaca kitabnya",
+    "Pengkaji Han Kitab|hingga kini"
+   ],
+   "la": "GURU DAN PERINTIS",
+   "lb": "SELEPASNYA"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Liu Zhi menyebut beliau menghabiskan bertahun-tahun membaca kitab Konfusius, kitab Arab dan Parsi, serta kitab agama-agama lain sebelum mula mengarang."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "TIANFANG ZHISHENG SHILU",
+   "ar": "天方至聖實錄",
+   "tr": "\"Catatan benar tentang Nabi yang termulia dari Tanah Arab.\"",
+   "src": "Sirah Nabi ﷺ karya Liu Zhi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "天方|性理",
+     "Tianfang Xingli",
+     "Falsafah tauhid",
+     0
+    ],
+    [
+     "天方|典禮",
+     "Tianfang Dianli",
+     "Hukum dan ibadah",
+     1
+    ],
+    [
+     "天方至聖|實錄",
+     "Tianfang Zhisheng Shilu",
+     "Sirah Nabi",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Persiapan ilmu yang lama menghasilkan kitab yang kukuh",
+    "Kenalkan Rasulullah ﷺ kepada setiap bangsa",
+    "Warisan ayah diteruskan oleh anak"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 1070,
+  "end": 1152,
+  "unit": "H",
+  "markers": [
+   [
+    1070,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    1152,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1070,
+   1116,
+   1136,
+   1152
+  ],
+  "keys": [
+   [
+    0,
+    1070
+   ],
+   [
+    21,
+    1070
+   ],
+   [
+    34,
+    1090
+   ],
+   [
+    43.6,
+    1105
+   ],
+   [
+    61.8,
+    1116
+   ],
+   [
+    80.5,
+    1136
+   ],
+   [
+    94.5,
+    1152
+   ],
+   [
+    120,
+    1152
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "Rasulullah ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ"
+  ],
+  "tr": [
+   "\"Sesungguhnya pada diri Rasulullah",
+   "ada teladan yang baik",
+   "bagi kamu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Ahzab, ayat 21",
+  "next": {
+   "label": "EPISOD 257",
+   "lines": [
+    "Haji dari Yunnan"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nSirah Rasulullah ﷺ ditulis dalam bahasa Cina."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh enam, episod dua ratus lima puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Liu Zhi**, rahimahullah — pengarang sirah Nabi berbahasa Cina."
+  ],
+  [
+   "Anak nanjing",
+   "0:21–0:42",
+   "Beliau lahir di Nanjing sekitar tahun seribu tujuh puluh Hijrah; tahun lahirnya tidak tercatat dengan pasti. Ayahnya, Liu Sanjie, seorang alim, dan beliau dididik ayahnya sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±1070 H: Liu Zhi lahir di Nanjing. 1116 H: Tianfang Xingli siap. 1136 H: Tianfang Zhisheng Shilu siap. ±1152 H: Syeikh Liu Zhi wafat."
+  ],
+  [
+   "Belajar bertahun-tahun",
+   "0:42–0:56",
+   "Beliau bertahun-tahun membaca kitab Konfusius, kitab Arab dan Parsi, serta kitab agama-agama lain, barulah mula mengarang."
+  ],
+  [
+   "Warisan han kitab",
+   "0:46–0:55",
+   "Guru dan perintis: Liu Sanjie, Wang Daiyu. Selepasnya: Muslim China, Pengkaji Han Kitab."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta Rasulullah ﷺ."
+  ],
+  [
+   "Tiga kitab besar",
+   "1:00–1:20",
+   "Beliau mengarang Tianfang Xingli tentang falsafah tauhid, Tianfang Dianli tentang hukum dan ibadah, serta Tianfang Zhisheng Shilu, sirah Nabi ﷺ dalam bahasa Cina."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Liu Zhi menyebut beliau menghabiskan bertahun-tahun membaca kitab Konfusius, kitab Arab dan Parsi, serta kitab agama-agama lain sebelum mula mengarang."
+  ],
+  [
+   "Mengembara",
+   "1:20–1:34",
+   "Beliau mengembara mencari kitab dan bertemu ulama di banyak wilayah, merujuk ratusan kitab."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Nanjing sekitar tahun seribu seratus lima puluh dua Hijrah. Kitabnya dibaca Muslim China hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Persiapan ilmu yang lama menghasilkan kitab yang kukuh 2. Kenalkan Rasulullah ﷺ kepada setiap bangsa 3. Warisan ayah diteruskan oleh anak"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"* / /\nEpisod seterusnya: haji dari Yunnan."
+  ]
+ ],
+ "pron": "**Liu Zhi** (Liu Ji), **Tianfang** (Tian-fang), **Zhisheng Shilu** (Ji-sheng Syi-lu).",
+ "notes": [
+  "Liu Zhi; tahun lahir dan wafat tidak pasti (anggaran ±1660–1739 M, ±1070–1152 H), di Nanjing.",
+  "*Tianfang Xingli* siap 1704 M; *Tianfang Zhisheng Shilu* siap 1724 M.",
+  "Ayat al-Ahzab 21."
+ ],
+ "refs": "Sachiko Murata, William Chittick & Tu Weiming, *The Sage Learning of Liu Zhi*; Zvi Ben-Dor Benite, *The Dao of Muhammad*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUlama Nanjing yang bertahun-tahun mengkaji kitab Arab, Parsi dan Cina, lalu menulis sirah Nabi ﷺ serta kitab tauhid dan ibadah dalam bahasa Cina.\n\nInilah Syeikh Liu Zhi rahimahullah.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 256\nIkuti untuk episod seterusnya.\n\n#liuzhi #sirahnabi #nanjing #islamchina #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Nanjing yang Menulis Sirah Nabi dalam Bahasa Cina: Syeikh Liu Zhi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Nanjing lahirlah Liu Zhi, dididik ayahandanya yang alim.\n\nSyahdan bertahun-tahun dibacanya kitab Arab, Parsi dan Cina sebelum memegang pena.\n\nHatta dikarangnya sirah Nabi ﷺ dalam bahasa Cina, dibaca orang hingga kini.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 256\n#liuzhi #hikayatulama #mengenalulama #nanjing #china"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 256",
+  "ar": "ليو تشي",
+  "t1": "Syeikh ",
+  "t2": "Liu Zhi",
+  "tag": "Pengarang sirah Nabi",
+  "years": "±1070 – 1152 H",
+  "doa": "rahimahullah",
+  "cam": [
+   112,
+   33,
+   900
+  ],
+  "hl": [
+   "156"
+  ],
+  "pts": {
+   "Nanjing": [
+    118.8,
+    32.06
+   ]
+  },
+  "route": [
+   "Nanjing"
+  ],
+  "star": "Nanjing",
+  "off": {
+   "Nanjing": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
