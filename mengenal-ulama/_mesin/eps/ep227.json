@@ -1,0 +1,646 @@
+{
+ "v": 2,
+ "n": 227,
+ "slug": "ep227-syeikh-rasyid-ahmad-al-gangohi",
+ "epLabel": "MUSIM 23 · EPISOD 227",
+ "epTitle": "Episod 227",
+ "seriesSub": "Musim kedua puluh tiga · pelita Benua Hindi",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Rasyid Ahmad al-Gangohi",
+  "sub": "rahimahullah · Muhaddith Gangoh",
+  "medal": "الكنكوهي",
+  "bioAr": "رشيد أحمد الكنكوهي",
+  "hsize": 40
+ },
+ "fullname": "Rasyid Ahmad bin Hidayat Ahmad al-Anshari al-Gangohi",
+ "bio": [
+  [
+   "Nama",
+   "Rasyid Ahmad"
+  ],
+  [
+   "Lahir",
+   "1244 H · Gangoh"
+  ],
+  [
+   "Wafat",
+   "1323 H · Gangoh"
+  ],
+  [
+   "Bidang",
+   "Hadith dan fiqh"
+  ],
+  [
+   "Karya",
+   "Fatawa Rasyidiyyah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Beliau mengajar",
+   "Kutub Sittah",
+   "dalam satu tahun."
+  ],
+  "globe": [
+   87.3,
+   24.8
+  ],
+  "points": [
+   [
+    77.26,
+    29.78
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    77.26,
+    29.78
+   ],
+   "label": "Gangoh · tempat lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    77.21,
+    28.65
+   ],
+   "label": "Delhi · menuntut ilmu",
+   "hl": "356"
+  },
+  "c": {
+   "ll": [
+    77.26,
+    29.78
+   ],
+   "label": "Gangoh · mengajar hadith",
+   "hl": "356"
+  },
+  "d": {
+   "ll": [
+    77.26,
+    29.78
+   ],
+   "label": "Gangoh · 1323 H",
+   "hl": "356"
+  }
+ },
+ "cams": [
+  [
+   0,
+   87.3,
+   24.8,
+   330
+  ],
+  [
+   12.2,
+   82.28,
+   27.29,
+   330
+  ],
+  [
+   13.6,
+   77.26,
+   30.23,
+   330
+  ],
+  [
+   14.8,
+   77.26,
+   30.23,
+   5600
+  ],
+  [
+   41.4,
+   77.26,
+   30.23,
+   5700
+  ],
+  [
+   42.4,
+   77.23,
+   29.21,
+   4790
+  ],
+  [
+   43.6,
+   77.21,
+   29.1,
+   5500
+  ],
+  [
+   59.4,
+   77.21,
+   29.1,
+   5600
+  ],
+  [
+   60.2,
+   77.23,
+   29.21,
+   4790
+  ],
+  [
+   61.8,
+   77.26,
+   30.23,
+   5600
+  ],
+  [
+   94,
+   77.26,
+   30.23,
+   6000
+  ],
+  [
+   120,
+   77.26,
+   30.23,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK GANGOH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Gangoh, India, 1244 H"
+    ],
+    [
+     25.7,
+     "Ayahnya wafat ketika beliau kecil"
+    ],
+    [
+     29.9,
+     "Dibesarkan ibu dan datuknya"
+    ],
+    [
+     34.2,
+     "Menghafal al-Qur'an dan belajar Parsi"
+    ],
+    [
+     38.4,
+     "Berangkat ke Delhi menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DELHI",
+   "items": [
+    [
+     43.6,
+     "Belajar bersama Qasim an-Nanautawi"
+    ],
+    [
+     48.2,
+     "Berguru dengan Mamluk 'Ali"
+    ],
+    [
+     52.8,
+     "Hadith dengan Syah 'Abd al-Ghani"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUHADDITH GANGOH",
+   "items": [
+    [
+     61.8,
+     "Pulang dan mengajar di Gangoh"
+    ],
+    [
+     65.5,
+     "★ Mengajar Kutub Sittah setiap tahun"
+    ],
+    [
+     69.1,
+     "Murid datang dari seluruh India"
+    ],
+    [
+     72.8,
+     "Pengajian Tirmidzinya dicatat murid"
+    ],
+    [
+     76.4,
+     "Menjadi penaung Darul 'Ulum Deoband"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "FATWA DAN PENGAJIAN",
+   "items": [
+    [
+     80.5,
+     "Fatawa Rasyidiyyah dihimpun"
+    ],
+    [
+     85.5,
+     "Al-Kaukab ad-Durri: catatan pengajian Tirmidzi"
+    ],
+    [
+     90.4,
+     "Lami' ad-Darari: catatan pengajian Bukhari"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Buta matanya pada usia tua"
+    ],
+    [
+     97.4,
+     "Wafat di Gangoh, 1323 H"
+    ],
+    [
+     100.3,
+     "Dikebumikan di Gangoh"
+    ],
+    [
+     103.2,
+     "★ Muridnya menjadi guru hadith India"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1244 H",
+     "Rasyid Ahmad lahir di Gangoh",
+     1
+    ],
+    [
+     "1283 H",
+     "Darul 'Ulum Deoband diasaskan"
+    ],
+    [
+     "1297 H",
+     "Qasim an-Nanautawi wafat"
+    ],
+    [
+     "1323 H",
+     "Syeikh Rasyid Ahmad wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Mamluk 'Ali|gurunya di Delhi",
+    "Syah 'Abd al-Ghani|hadith"
+   ],
+   "murid": [
+    "Khalil Ahmad|as-Saharanpuri",
+    "Yahya al-Kandahlawi|pencatat pengajian"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh Rasyid Ahmad dikatakan mengajar keenam-enam kitab Kutub Sittah setiap tahun, dan pengajian Tirmidzinya dicatat murid lalu dicetak sebagai al-Kaukab ad-Durri."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-KAUKAB AD-DURRI",
+   "ar": "الْكَوْكَبُ الدُّرِّيُّ",
+   "tr": "\"Bintang yang bercahaya: catatan pengajian Jami' at-Tirmidzi oleh Syeikh Rasyid Ahmad.\"",
+   "src": "Kitab al-Kaukab ad-Durri"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الكوكب|الدري",
+     "Al-Kaukab ad-Durri",
+     "Syarah Tirmidzi",
+     0
+    ],
+    [
+     "لامع|الدراري",
+     "Lami' ad-Darari",
+     "Syarah Bukhari",
+     1
+    ],
+    [
+     "فتاوى|رشيدية",
+     "Fatawa Rasyidiyyah",
+     "Fatwa",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 79,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1244 – 1323 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Guru yang istiqamah melahirkan ramai guru",
+    "Catatlah pengajian guru supaya kekal",
+    "Sabar ketika diuji kehilangan penglihatan"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1244,
+  "end": 1323,
+  "unit": "H",
+  "markers": [
+   [
+    1244,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1323,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1244,
+   1323
+  ],
+  "keys": [
+   [
+    0,
+    1244
+   ],
+   [
+    21,
+    1244
+   ],
+   [
+    34,
+    1258
+   ],
+   [
+    43.6,
+    1265
+   ],
+   [
+    61.8,
+    1280
+   ],
+   [
+    80.5,
+    1300
+   ],
+   [
+    94.5,
+    1323
+   ],
+   [
+    120,
+    1323
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu hadith"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا"
+  ],
+  "tr": [
+   "\"Apa yang dibawa Rasul kepadamu,",
+   "ambillah; dan apa yang dilarangnya,",
+   "tinggalkanlah.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hasyr, ayat 7",
+  "next": {
+   "label": "EPISOD 228",
+   "lines": [
+    "Pengarang",
+    "Badzl al-Majhud,",
+    "wafat di Madinah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nBeliau mengajar Kutub Sittah dalam satu tahun."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tiga, episod dua ratus dua puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Rasyid Ahmad al-Gangohi**, rahimahullah — muhaddith Gangoh."
+  ],
+  [
+   "Anak gangoh",
+   "0:21–0:42",
+   "Beliau lahir di Gangoh, India, pada tahun seribu dua ratus empat puluh empat Hijrah. Ayahnya wafat ketika beliau kecil, lalu beliau dibesarkan ibu dan datuknya. Beliau menghafal al-Qur'an, belajar Parsi, lalu ke Delhi menuntut ilmu."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1244 H: Rasyid Ahmad lahir di Gangoh. 1283 H: Darul 'Ulum Deoband diasaskan. 1297 H: Qasim an-Nanautawi wafat. 1323 H: Syeikh Rasyid Ahmad wafat."
+  ],
+  [
+   "Delhi",
+   "0:42–0:56",
+   "Di Delhi beliau belajar bersama Qasim an-Nanautawi, berguru dengan Mamluk 'Ali, dan mengambil hadith daripada Syah 'Abd al-Ghani."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Mamluk 'Ali, Syah 'Abd al-Ghani. Antara murid beliau: Khalil Ahmad, Yahya al-Kandahlawi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu hadith."
+  ],
+  [
+   "Muhaddith gangoh",
+   "1:00–1:20",
+   "Beliau pulang dan mengajar di Gangoh, mengajar Kutub Sittah setiap tahun. Murid datang dari seluruh India, dan beliau menjadi penaung Darul 'Ulum Deoband."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh Rasyid Ahmad dikatakan mengajar keenam-enam kitab Kutub Sittah setiap tahun, dan pengajian Tirmidzinya dicatat murid lalu dicetak sebagai al-Kaukab ad-Durri."
+  ],
+  [
+   "Fatwa dan pengajian",
+   "1:20–1:34",
+   "Fatwanya dihimpun dalam Fatawa Rasyidiyyah. Pengajian Tirmidzinya dicatat dalam al-Kaukab ad-Durri dan pengajian Bukharinya dalam Lami' ad-Darari."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Pada usia tua matanya buta. Beliau wafat di Gangoh pada tahun seribu tiga ratus dua puluh tiga Hijrah. Muridnya menjadi guru hadith di seluruh India."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Guru yang istiqamah melahirkan ramai guru 2. Catatlah pengajian guru supaya kekal 3. Sabar ketika diuji kehilangan penglihatan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"* / /\nEpisod seterusnya: pengarang Badzl al-Majhud, wafat di Madinah."
+  ]
+ ],
+ "pron": "**al-Gangohi** (al-Gan-go-hi), **Kutub Sittah** (Ku-tub Sit-tah), **ad-Durri** (ad-Dur-ri).",
+ "notes": [
+  "Rasyid Ahmad al-Gangohi; lahir 1244 H (1829 M) di Gangoh; wafat 1323 H (1905 M) di Gangoh.",
+  "*Al-Kaukab ad-Durri* dan *Lami' ad-Darari* dicatat oleh muridnya Muhammad Yahya al-Kandahlawi.",
+  "Ayat al-Hasyr 7."
+ ],
+ "refs": "'Asyiq Ilahi al-Mirathi, *Tadzkirat ar-Rasyid*; 'Abd al-Hayy al-Hasani, *Nuzhat al-Khawathir*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nMuhaddith Gangoh yang mengajar Kutub Sittah setiap tahun dan menjadi penaung Darul 'Ulum Deoband. Catatan pengajiannya dicetak sebagai al-Kaukab ad-Durri.\n\nInilah Syeikh Rasyid Ahmad al-Gangohi rahimahullah.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 227\nIkuti untuk episod seterusnya.\n\n#gangohi #gangoh #deoband #hadith #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Muhaddith Gangoh yang Mengajar Kitab Enam Setiap Tahun: Syeikh Rasyid Ahmad al-Gangohi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Gangoh lahirlah Rasyid Ahmad, yatim ia semasa kecilnya.\n\nSyahdan menuntutlah ia di Delhi bersama Qasim an-Nanautawi, lalu pulang mengajar hadith di kampungnya.\n\nHatta diajarnya kitab enam setiap tahun, hingga muridnya menjadi guru di serata benua Hindi.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 227\n#gangohi #hikayatulama #mengenalulama #india #hadith"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 227",
+  "ar": "رشيد أحمد الكنكوهي",
+  "t1": "Syeikh ",
+  "t2": "Rasyid Ahmad al-Gangohi",
+  "tag": "Muhaddith Gangoh",
+  "years": "1244 – 1323 H",
+  "doa": "rahimahullah",
+  "cam": [
+   77.23,
+   28.91,
+   12000
+  ],
+  "hl": [
+   "356"
+  ],
+  "pts": {
+   "Gangoh": [
+    77.26,
+    29.78
+   ],
+   "Delhi": [
+    77.21,
+    28.65
+   ]
+  },
+  "route": [
+   "Gangoh",
+   "Delhi"
+  ],
+  "star": "Delhi",
+  "off": {
+   "Gangoh": [
+    16,
+    8,
+    "left"
+   ],
+   "Delhi": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}
