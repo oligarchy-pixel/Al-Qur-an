@@ -1,0 +1,662 @@
+{
+ "v": 2,
+ "n": 238,
+ "slug": "ep238-thasy-kubri-zadah",
+ "epLabel": "MUSIM 24 · EPISOD 238",
+ "epTitle": "Episod 238",
+ "seriesSub": "Musim kedua puluh empat · pelita Anatolia dan Balkan",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Thasy Kubri Zadah",
+  "sub": "rahimahullah · Pengarang Miftah as-Sa'adah",
+  "medal": "طاشكبري زاده",
+  "bioAr": "أحمد بن مصطفى طاشكبري زاده"
+ },
+ "fullname": "'Ishamuddin Abu al-Khair Ahmad bin Mushthafa, Thasy Kubri Zadah",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Mushthafa"
+  ],
+  [
+   "Lahir",
+   "901 H · Bursa"
+  ],
+  [
+   "Wafat",
+   "968 H · Istanbul"
+  ],
+  [
+   "Jawatan",
+   "Qadhi Istanbul"
+  ],
+  [
+   "Karya",
+   "Miftah as-Sa'adah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Selepas buta,",
+   "beliau masih",
+   "mengarang kitab."
+  ],
+  "globe": [
+   39.1,
+   35.2
+  ],
+  "points": [
+   [
+    29.06,
+    40.19
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    29.06,
+    40.19
+   ],
+   "label": "Bursa · tempat lahir",
+   "hl": "792"
+  },
+  "b": {
+   "ll": [
+    32.86,
+    39.93
+   ],
+   "label": "Ankara · menuntut ilmu",
+   "hl": "792"
+  },
+  "c": {
+   "ll": [
+    29.06,
+    40.19
+   ],
+   "label": "Bursa · qadhi",
+   "hl": "792"
+  },
+  "d": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · 968 H",
+   "hl": "792"
+  }
+ },
+ "cams": [
+  [
+   0,
+   39.1,
+   35.2,
+   330
+  ],
+  [
+   12.2,
+   34.08,
+   37.7,
+   330
+  ],
+  [
+   13.6,
+   29.06,
+   40.64,
+   330
+  ],
+  [
+   14.8,
+   29.06,
+   40.64,
+   5600
+  ],
+  [
+   41.4,
+   29.06,
+   40.64,
+   5700
+  ],
+  [
+   42.4,
+   30.96,
+   40.06,
+   2582
+  ],
+  [
+   43.6,
+   32.86,
+   40.38,
+   5500
+  ],
+  [
+   59.4,
+   32.86,
+   40.38,
+   5600
+  ],
+  [
+   60.2,
+   30.96,
+   40.06,
+   2582
+  ],
+  [
+   61.8,
+   29.06,
+   40.64,
+   5600
+  ],
+  [
+   94,
+   29.06,
+   40.64,
+   6000
+  ],
+  [
+   94.8,
+   29.02,
+   40.6,
+   4800
+  ],
+  [
+   95.6,
+   28.98,
+   41.46,
+   5400
+  ],
+  [
+   120,
+   28.98,
+   41.46,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BURSA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Bursa, 901 H"
+    ],
+    [
+     27.1,
+     "Ayahnya, Mushthafa, seorang guru"
+    ],
+    [
+     32.8,
+     "Belajar dengan ayahnya di Ankara"
+    ],
+    [
+     38.4,
+     "Melanjutkan pengajian di Istanbul"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "GURU MADRASAH",
+   "items": [
+    [
+     43.6,
+     "Mengajar di banyak madrasah"
+    ],
+    [
+     48.2,
+     "Termasuk madrasah Shahn-i Saman di Istanbul"
+    ],
+    [
+     52.8,
+     "Dikenali menguasai banyak ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI",
+   "items": [
+    [
+     61.8,
+     "Dilantik Qadhi Bursa"
+    ],
+    [
+     66.7,
+     "★ Dilantik Qadhi Istanbul, 958 H"
+    ],
+    [
+     71.5,
+     "Matanya mula rosak"
+    ],
+    [
+     76.4,
+     "Kehilangan penglihatan, 961 H"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DUA KITAB BESAR",
+   "items": [
+    [
+     80.5,
+     "★ Miftah as-Sa'adah: ensiklopedia ratusan ilmu"
+    ],
+    [
+     83.8,
+     "Asy-Syaqa'iq an-Nu'maniyyah: riwayat ulama 'Uthmaniyyah"
+    ],
+    [
+     87.1,
+     "Asy-Syaqa'iq didiktekan selepas beliau buta"
+    ],
+    [
+     90.4,
+     "Diterjemah puteranya ke bahasa Turki"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Istanbul, 968 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di Istanbul"
+    ],
+    [
+     103.2,
+     "Kitabnya menjadi rujukan sejarah ilmu"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "901 H",
+     "Thasy Kubri Zadah lahir di Bursa",
+     1
+    ],
+    [
+     "926 H",
+     "Sultan Sulaiman al-Qanuni menaiki takhta"
+    ],
+    [
+     "965 H",
+     "Masjid Sulaimaniyah siap dibina"
+    ],
+    [
+     "968 H",
+     "Imam Thasy Kubri Zadah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Mushthafa|ayahnya",
+    "Ibnu Kamal Pasya|gurunya"
+   ],
+   "murid": [
+    "Kamaluddin Muhammad|puteranya, penterjemah",
+    "Pengkaji sejarah ilmu|hingga kini"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Thasy Kubri Zadah kehilangan penglihatan pada 961 H. Selepas itu beliau mendiktekan asy-Syaqa'iq an-Nu'maniyyah, riwayat ratusan ulama 'Uthmaniyyah."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MIFTAH AS-SA'ADAH",
+   "ar": "مِفْتَاحُ السَّعَادَةِ وَمِصْبَاحُ السِّيَادَةِ",
+   "tr": "\"Kunci kebahagiaan dan pelita kemuliaan dalam pembahagian ilmu.\"",
+   "src": "Kitab Thasy Kubri Zadah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مفتاح|السعادة",
+     "Miftah as-Sa'adah",
+     "Ensiklopedia ilmu",
+     0
+    ],
+    [
+     "الشقائق|النعمانية",
+     "Asy-Syaqa'iq an-Nu'maniyyah",
+     "Riwayat ulama",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 67,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "901 – 968 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ujian sakit bukan penghalang menyumbang",
+    "Catatlah jasa ulama supaya tidak dilupakan",
+    "Ilmu yang luas bermula dengan rumah yang berilmu"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 901,
+  "end": 968,
+  "unit": "H",
+  "markers": [
+   [
+    901,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    968,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   901,
+   958,
+   961,
+   968
+  ],
+  "keys": [
+   [
+    0,
+    901
+   ],
+   [
+    21,
+    901
+   ],
+   [
+    34,
+    915
+   ],
+   [
+    43.6,
+    930
+   ],
+   [
+    61.8,
+    958
+   ],
+   [
+    80.5,
+    961
+   ],
+   [
+    94.5,
+    968
+   ],
+   [
+    120,
+    968
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَقُل رَّبِّ زِدْنِي عِلْمًا"
+  ],
+  "tr": [
+   "\"Dan katakanlah:",
+   "Wahai Tuhanku,",
+   "tambahkanlah ilmuku.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Taha, ayat 114",
+  "next": {
+   "label": "EPISOD 239",
+   "lines": [
+    "Imam Masjid Fatih,",
+    "pengarang",
+    "Multaqa al-Abhur"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nSelepas buta, beliau masih mengarang kitab."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh empat, episod dua ratus tiga puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Thasy Kubri Zadah**, rahimahullah — pengarang Miftah as-Sa'adah."
+  ],
+  [
+   "Anak bursa",
+   "0:21–0:42",
+   "Beliau lahir di Bursa pada tahun sembilan ratus satu Hijrah. Ayahnya, Mushthafa, seorang guru. Beliau belajar dengan ayahnya di Ankara, lalu melanjutkan pengajian di Istanbul."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "901 H: Thasy Kubri Zadah lahir di Bursa. 926 H: Sultan Sulaiman al-Qanuni menaiki takhta. 965 H: Masjid Sulaimaniyah siap dibina. 968 H: Imam Thasy Kubri Zadah wafat."
+  ],
+  [
+   "Guru madrasah",
+   "0:42–0:56",
+   "Beliau mengajar di banyak madrasah, termasuk Shahn-i Saman di Istanbul, dan dikenali menguasai banyak ilmu."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Mushthafa, Ibnu Kamal Pasya. Antara murid beliau: Kamaluddin Muhammad, Pengkaji sejarah ilmu."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu."
+  ],
+  [
+   "Qadhi",
+   "1:00–1:20",
+   "Beliau dilantik Qadhi Bursa, lalu Qadhi Istanbul pada tahun sembilan ratus lima puluh lapan Hijrah. Kemudian matanya rosak hingga beliau kehilangan penglihatan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Thasy Kubri Zadah kehilangan penglihatan pada 961 H. Selepas itu beliau mendiktekan asy-Syaqa'iq an-Nu'maniyyah, riwayat ratusan ulama 'Uthmaniyyah."
+  ],
+  [
+   "Dua kitab besar",
+   "1:20–1:34",
+   "Beliau mengarang Miftah as-Sa'adah, ensiklopedia ratusan ilmu, dan mendiktekan asy-Syaqa'iq an-Nu'maniyyah selepas buta. Puteranya menterjemahnya ke bahasa Turki."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Istanbul pada tahun sembilan ratus enam puluh lapan Hijrah. Kitabnya menjadi rujukan sejarah ilmu."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ujian sakit bukan penghalang menyumbang 2. Catatlah jasa ulama supaya tidak dilupakan 3. Ilmu yang luas bermula dengan rumah yang berilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"* / /\nEpisod seterusnya: imam Masjid Fatih, pengarang Multaqa al-Abhur."
+  ]
+ ],
+ "pron": "**Thasy Kubri Zadah** (Thasy Kub-ri Za-dah), **Miftah as-Sa'adah** (Mif-tah as-Sa-'a-dah), **Syaqa'iq** (Sya-qa-'iq).",
+ "notes": [
+  "'Ishamuddin Ahmad bin Mushthafa, Thasy Kubri Zadah (Taşköprüzade); lahir 901 H (1495 M) di Bursa; wafat 968 H (1561 M) di Istanbul.",
+  "Kehilangan penglihatan 961 H; *asy-Syaqa'iq an-Nu'maniyyah* siap 965 H.",
+  "Puteranya Kamaluddin Muhammad menterjemah *Miftah as-Sa'adah* sebagai *Maudhu'at al-'Ulum*.",
+  "Ayat Thaha 114."
+ ],
+ "refs": "Thasy Kubri Zadah, *asy-Syaqa'iq an-Nu'maniyyah* (riwayat diri di akhir kitab); Haji Khalifah, *Kasyf azh-Zhunun*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nQadhi Istanbul dan pengarang Miftah as-Sa'adah, ensiklopedia ratusan ilmu. Selepas buta, beliau mendiktekan asy-Syaqa'iq an-Nu'maniyyah tentang ulama 'Uthmaniyyah.\n\nInilah Imam Thasy Kubri Zadah rahimahullah.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 238\nIkuti untuk episod seterusnya.\n\n#thasykubrizadah #miftahassaadah #bursa #turki #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Buta yang Mencatat Riwayat Ulama Bumi Rum: Imam Thasy Kubri Zadah rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Bursa lahirlah Ahmad anak Mushthafa, dalam rumah yang penuh ilmu.\n\nSyahdan menjadi qadhi ia di Istanbul, hingga diuji Allah dengan hilang penglihatannya.\n\nHatta dalam butanya didiktekannya riwayat ulama bumi Rum, kekal dibaca hingga kini.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 238\n#thasykubrizadah #hikayatulama #mengenalulama #bursa #turki"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 238",
+  "ar": "أحمد بن مصطفى طاشكبري زاده",
+  "t1": "Imam ",
+  "t2": "Thasy Kubri Zadah",
+  "tag": "Pengarang Miftah as-Sa'adah",
+  "years": "901 – 968 H",
+  "doa": "rahimahullah",
+  "cam": [
+   30.6,
+   40.3,
+   3800
+  ],
+  "hl": [
+   "792"
+  ],
+  "pts": {
+   "Bursa": [
+    29.06,
+    40.19
+   ],
+   "Ankara": [
+    32.86,
+    39.93
+   ],
+   "Istanbul": [
+    28.98,
+    41.01
+   ]
+  },
+  "route": [
+   "Bursa",
+   "Ankara",
+   "Istanbul"
+  ],
+  "star": "Istanbul",
+  "off": {
+   "Bursa": [
+    16,
+    8,
+    "left"
+   ],
+   "Ankara": [
+    0,
+    30,
+    "center"
+   ],
+   "Istanbul": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}
