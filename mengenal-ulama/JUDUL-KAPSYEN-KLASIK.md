@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 208. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 233. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -216,6 +216,31 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 206 | Hikayat Ulama Hindi yang Mensyarah Kamus: Imam Murtadha az-Zabidi rahimahullah |
 | 207 | Hikayat Mufti Tarim Penghimpun Fatwa: Sayyid 'Abd ar-Rahman al-Masyhur rahimahullah |
 | 208 | Hikayat Pengarang Untaian Mutiara Maulid: Habib 'Ali bin Muhammad al-Habsyi rahimahullah |
+| 209 | Hikayat Pengarang Bahtera Keselamatan yang Wafat di Betawi: Syeikh Salim bin Sumair rahimahullah |
+| 210 | Hikayat Faqih Tarim yang Mematahkan Pedangnya: Al-Faqih al-Muqaddam rahimahullah |
+| 211 | Hikayat Anak Yatim yang Menjadi Penghulu Ulama Tarim: Imam 'Abdullah al-'Aidarus rahimahullah |
+| 212 | Hikayat Pengarang Tangga Taufiq dari Negeri al-Masilah: Habib 'Abdullah bin Husain bin Thahir rahimahullah |
+| 213 | Hikayat al-Muhajir yang Meninggalkan Basrah Menuju Hadhramaut: Imam Ahmad bin 'Isa rahimahullah |
+| 214 | Hikayat Alim Tlemcen yang Menasihati Raja-raja Sahara: Imam al-Maghili rahimahullah |
+| 215 | Hikayat Alim Timbuktu yang Dirampas Kitabnya dan Dibuang ke Marrakesh: Syeikh Ahmad Baba rahimahullah |
+| 216 | Hikayat Pendamai Kabilah di Padang Sahara: Syeikh Sidi al-Mukhtar al-Kunti rahimahullah |
+| 217 | Hikayat Mufassir Tanah Hausa, Adinda Usman dan Fodio: Syeikh 'Abdullah bin Fodio rahimahullah |
+| 218 | Hikayat Sultan yang Lebih Banyak Mengarang Kitab daripada Surat Perintah: Sultan Muhammad Bello rahimahullah |
+| 219 | Hikayat Alim Futa Toro yang Mengembara ke Makkah dan Sokoto: Al-Hajj 'Umar al-Futi rahimahullah |
+| 220 | Hikayat Alim Senegal yang Dibuang ke Gabon dan Membalas dengan Syair: Syeikh Ahmadu Bamba rahimahullah |
+| 221 | Hikayat Alim Kaolack yang Muridnya Berjuta di Afrika: Syeikh Ibrahim Niasse rahimahullah |
+| 222 | Hikayat Alim Komoro yang Mendirikan Masjid Riyadha di Pulau Lamu: Habib Saleh Jamal al-Lail rahimahullah |
+| 223 | Hikayat Alim Zanzibar yang Membawa Makna al-Qur'an ke Lidah Swahili: Syeikh 'Abdullah Saleh al-Farsy rahimahullah |
+| 224 | Hikayat Alim Kairana Pengasas Madrasah Saulatiyah di Tanah Suci: Syeikh Rahmatullah al-Kairanawi rahimahullah |
+| 225 | Hikayat Muhaddith Lucknow yang Pendek Umurnya tetapi Panjang Ilmunya: Imam 'Abd al-Hayy al-Laknawi rahimahullah |
+| 226 | Hikayat Alim yang Mendirikan Madrasah di Bawah Pohon Delima: Syeikh Muhammad Qasim an-Nanautawi rahimahullah |
+| 227 | Hikayat Muhaddith Gangoh yang Mengajar Kitab Enam Setiap Tahun: Syeikh Rasyid Ahmad al-Gangohi rahimahullah |
+| 228 | Hikayat Pensyarah Abu Dawud yang Menamatkan Kitabnya di Madinah: Syeikh Khalil Ahmad as-Saharanpuri rahimahullah |
+| 229 | Hikayat Muhaddith Kasymir yang Kuat Hafalannya: Syeikh Anwar Syah al-Kasymiri rahimahullah |
+| 230 | Hikayat Doktor Umat Pengarang Perhiasan Syurga: Syeikh Asyraf 'Ali at-Thanawi rahimahullah |
+| 231 | Hikayat Syaikh al-Hadith Pengarang Kelebihan Amal yang Bersemadi di Baqi': Syeikh Muhammad Zakariyya al-Kandahlawi rahimahullah |
+| 232 | Hikayat Penghimpun Kisah Para Sahabat yang Wafat di Lahore: Syeikh Muhammad Yusuf al-Kandahlawi rahimahullah |
+| 233 | Hikayat Pemikir Lucknow yang Wafat Sambil Membaca Yasin: Syeikh Abul Hasan 'Ali an-Nadwi rahimahullah |
 
 ---
 
@@ -4601,4 +4626,529 @@ Hatta dikarangnya Simthud Durar, untaian mutiara kisah Nabi ﷺ, dibaca orang di
 
 Mengenal Ulama Dunia · Musim 21 · Episod 208
 #habibalialhabsyi #hikayatulama #mengenalulama #maulid #hadhramaut
+```
+
+## Episod 209: Syeikh Salim bin Sumair
+
+**Judul:** Hikayat Pengarang Bahtera Keselamatan yang Wafat di Betawi: Syeikh Salim bin Sumair rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula datanglah dari Dzi Asbah di tanah Hadhramaut seorang alim bernama Salim bin 'Abdullah, arif ia dalam fiqh dan tasawuf.
+
+Syahdan belayarlah ia ke Kepulauan Melayu lalu menetap di Betawi, mengajar dan berdakwah kepada anak negeri.
+
+Hatta dikarangnya Safinah an-Najah, kitab kecil yang dihafal anak-anak pondok hingga ke hari ini.
+
+"Dan bertakwalah kepada Allah; Allah mengajarkan kepada kamu."
+
+Mengenal Ulama Dunia · Musim 21 · Episod 209
+#safinahannajah #hikayatulama #mengenalulama #betawi #fiqh
+```
+
+## Episod 210: Al-Faqih al-Muqaddam
+
+**Judul:** Hikayat Faqih Tarim yang Mematahkan Pedangnya: Al-Faqih al-Muqaddam rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di negeri Tarim lahirlah Muhammad bin 'Ali, cucu al-Muhajir, faqih yang luas ilmunya.
+
+Syahdan tatkala negeri berbalah, dipatahkannya pedangnya, dipilihnya jalan ilmu dan budi pekerti.
+
+Hatta anak cucunya membawa jalan itu ke Hindi, Afrika dan tanah Melayu.
+
+"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik."
+
+Mengenal Ulama Dunia · Musim 21 · Episod 210
+#alfaqihalmuqaddam #hikayatulama #mengenalulama #tarim #hadhramaut
+```
+
+## Episod 211: Imam 'Abdullah al-'Aidarus
+
+**Judul:** Hikayat Anak Yatim yang Menjadi Penghulu Ulama Tarim: Imam 'Abdullah al-'Aidarus rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Tarim lahirlah 'Abdullah anak Abu Bakr as-Sakran, yatim ia pada masa kecilnya.
+
+Syahdan dididik akan dia oleh bapa saudaranya 'Umar al-Muhdhar hingga alimlah ia dan masyhur pemurahnya.
+
+Hatta anak cucunya dinamai al-'Aidarus, tersebar ke Aden, Hindi dan tanah Melayu.
+
+"Ingatlah, dengan mengingati Allah hati menjadi tenteram."
+
+Mengenal Ulama Dunia · Musim 21 · Episod 211
+#alaidarus #hikayatulama #mengenalulama #tarim #hadhramaut
+```
+
+## Episod 212: Habib 'Abdullah bin Husain bin Thahir
+
+**Judul:** Hikayat Pengarang Tangga Taufiq dari Negeri al-Masilah: Habib 'Abdullah bin Husain bin Thahir rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Tarim lahirlah 'Abdullah anak Husain, menuntut ilmu bersama kekandanya Thahir.
+
+Syahdan berpindahlah ia ke al-Masilah, didirikannya masjid dan diajarnya orang kampung.
+
+Hatta dikarangnya Sullam at-Taufiq, tangga yang didaki anak-anak pondok di tanah Jawa dan Melayu.
+
+"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?"
+
+Mengenal Ulama Dunia · Musim 21 · Episod 212
+#sullamattaufiq #hikayatulama #mengenalulama #tarim #fiqh
+```
+
+## Episod 213: Imam Ahmad bin 'Isa al-Muhajir
+
+**Judul:** Hikayat al-Muhajir yang Meninggalkan Basrah Menuju Hadhramaut: Imam Ahmad bin 'Isa rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Basrah tinggallah Ahmad anak 'Isa, zuriat Imam Ja'far ash-Shadiq, hidup ia dalam kesenangan.
+
+Syahdan tatkala negeri itu dilanda fitnah, berhijrahlah ia bersama ahlinya ke Madinah, Makkah dan Hadhramaut.
+
+Hatta daripada zuriatnya lahir para ulama Tarim yang membawa cahaya ke tanah Melayu.
+
+Maka tamatlah Musim 21. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 21 · Episod 213
+#almuhajir #hikayatulama #mengenalulama #hadhramaut #hijrah
+```
+
+## Episod 214: Imam al-Maghili
+
+**Judul:** Hikayat Alim Tlemcen yang Menasihati Raja-raja Sahara: Imam al-Maghili rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Tlemcen lahirlah Muhammad bin 'Abd al-Karim, alim ia dalam fiqh Maliki.
+
+Syahdan menyeberanglah ia padang Sahara ke negeri Kano dan Gao, menasihati raja-raja di sana.
+
+Hatta dikarangnya Taj ad-Din, mahkota agama bagi segala raja.
+
+"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil."
+
+Mengenal Ulama Dunia · Musim 22 · Episod 214
+#almaghili #hikayatulama #mengenalulama #afrika #sahara
+```
+
+## Episod 215: Syeikh Ahmad Baba at-Timbukti
+
+**Judul:** Hikayat Alim Timbuktu yang Dirampas Kitabnya dan Dibuang ke Marrakesh: Syeikh Ahmad Baba rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Araouane lahirlah Ahmad Baba, lalu dibesarkan di Timbuktu, kota segala kitab.
+
+Syahdan datanglah tentera Maghribi, dirampas kitabnya dan dibawa ia ke Marrakesh sebagai tawanan.
+
+Hatta di negeri asing itu pun ia mengajar, hingga ulama Maghribi berguru kepadanya.
+
+"Nun. Demi pena dan apa yang mereka tulis."
+
+Mengenal Ulama Dunia · Musim 22 · Episod 215
+#ahmadbaba #hikayatulama #mengenalulama #timbuktu #afrika
+```
+
+## Episod 216: Syeikh Sidi al-Mukhtar al-Kunti
+
+**Judul:** Hikayat Pendamai Kabilah di Padang Sahara: Syeikh Sidi al-Mukhtar al-Kunti rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di padang Azawad lahirlah al-Mukhtar dari kabilah Kunta, yatim ia semasa kecil.
+
+Syahdan didirikannya zawiyah di tengah padang pasir, datanglah penuntut dari merata Sahara.
+
+Hatta kabilah yang bertelagah pun datang kepadanya, didamaikannya dengan hikmah.
+
+"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa."
+
+Mengenal Ulama Dunia · Musim 22 · Episod 216
+#alkunti #hikayatulama #mengenalulama #sahara #afrika
+```
+
+## Episod 217: Syeikh 'Abdullah bin Fodio
+
+**Judul:** Hikayat Mufassir Tanah Hausa, Adinda Usman dan Fodio: Syeikh 'Abdullah bin Fodio rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Degel lahirlah 'Abdullah, adinda Usman dan Fodio, menuntut ilmu ia kepada kekandanya.
+
+Syahdan menjadilah ia penasihat dan panglima tatkala berdiri Kesultanan Sokoto.
+
+Hatta dikarangnya Dhiya' at-Ta'wil, cahaya tafsir dari tanah Hausa.
+
+"Bacalah dengan nama Tuhanmu yang menciptakan."
+
+Mengenal Ulama Dunia · Musim 22 · Episod 217
+#abdullahbinfodio #hikayatulama #mengenalulama #sokoto #afrika
+```
+
+## Episod 218: Sultan Muhammad Bello
+
+**Judul:** Hikayat Sultan yang Lebih Banyak Mengarang Kitab daripada Surat Perintah: Sultan Muhammad Bello rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Degel lahirlah Muhammad Bello, putera Usman dan Fodio.
+
+Syahdan dibinanya kota Sokoto, lalu menjadi sultan menggantikan ayahandanya.
+
+Hatta dikarangnya Infaq al-Maisur, hikayat negeri Takrur yang dibaca hingga kini.
+
+"Dan urusan mereka diputuskan dengan musyawarah sesama mereka."
+
+Mengenal Ulama Dunia · Musim 22 · Episod 218
+#muhammadbello #hikayatulama #mengenalulama #sokoto #afrika
+```
+
+## Episod 219: Al-Hajj 'Umar al-Futi
+
+**Judul:** Hikayat Alim Futa Toro yang Mengembara ke Makkah dan Sokoto: Al-Hajj 'Umar al-Futi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di Halwar di negeri Futa Toro lahirlah 'Umar anak Sa'id, guru al-Qur'an.
+
+Syahdan berangkatlah ia menunaikan haji, berguru di Makkah, lalu bermukim di Sokoto bersama Sultan Bello.
+
+Hatta dikarangnya Rimah Hizb ar-Rahim, dibaca orang di Afrika Barat hingga kini.
+
+"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami."
+
+Mengenal Ulama Dunia · Musim 22 · Episod 219
+#alhajjumar #hikayatulama #mengenalulama #senegal #afrika
+```
+
+## Episod 220: Syeikh Ahmadu Bamba
+
+**Judul:** Hikayat Alim Senegal yang Dibuang ke Gabon dan Membalas dengan Syair: Syeikh Ahmadu Bamba rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di negeri Mbacké lahirlah Ahmad anak Muhammad, alim ia dan gemar beribadah.
+
+Syahdan dibuang akan dia oleh Perancis ke negeri Gabon bertahun-tahun lamanya.
+
+Hatta dibalasnya dengan sabar dan syair, hingga kota Touba diziarahi orang yang tiada terbilang.
+
+"Antara tanda kekuasaan-Nya: langit, bumi, dan perbezaan bahasa serta warna kulitmu."
+
+Mengenal Ulama Dunia · Musim 22 · Episod 220
+#ahmadubamba #hikayatulama #mengenalulama #senegal #afrika
+```
+
+## Episod 221: Syeikh Ibrahim Niasse
+
+**Judul:** Hikayat Alim Kaolack yang Muridnya Berjuta di Afrika: Syeikh Ibrahim Niasse rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di Taiba di negeri Senegal lahirlah Ibrahim anak 'Abdullah, pandai ia bersyair dalam bahasa Arab.
+
+Syahdan didirikannya Madinah Baye di Kaolack, lalu bertemulah ia dengan Amir Kano di Makkah.
+
+Hatta murid-muridnya tersebar ke Nigeria, Ghana dan Niger, mengajar al-Qur'an di merata kampung.
+
+"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa."
+
+Mengenal Ulama Dunia · Musim 22 · Episod 221
+#ibrahimniasse #hikayatulama #mengenalulama #senegal #afrika
+```
+
+## Episod 222: Habib Saleh Jamal al-Lail
+
+**Judul:** Hikayat Alim Komoro yang Mendirikan Masjid Riyadha di Pulau Lamu: Habib Saleh Jamal al-Lail rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di Pulau Komoro lahirlah Shalih anak 'Alawi, zuriat Ba'alawi dari Hadhramaut.
+
+Syahdan belayarlah ia ke Pulau Lamu, diajarnya orang miskin dan hamba yang dimerdekakan.
+
+Hatta didirikannya Masjid Riyadha, tempat maulid dibaca orang beribu-ribu setiap tahun.
+
+"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam."
+
+Mengenal Ulama Dunia · Musim 22 · Episod 222
+#habibsaleh #hikayatulama #mengenalulama #lamu #afrika
+```
+
+## Episod 223: Syeikh 'Abdullah Saleh al-Farsy
+
+**Judul:** Hikayat Alim Zanzibar yang Membawa Makna al-Qur'an ke Lidah Swahili: Syeikh 'Abdullah Saleh al-Farsy rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Pulau Zanzibar lahirlah 'Abdullah anak Shalih, menghafal al-Qur'an semasa kecilnya.
+
+Syahdan menjadilah ia qadhi di Zanzibar, lalu Ketua Qadhi di negeri Kenya.
+
+Hatta diterjemahnya makna al-Qur'an ke bahasa Swahili, dibaca berjuta orang hingga kini.
+
+Maka tamatlah Musim 22. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 22 · Episod 223
+#alfarsy #hikayatulama #mengenalulama #zanzibar #afrika
+```
+
+## Episod 224: Syeikh Rahmatullah al-Kairanawi
+
+**Judul:** Hikayat Alim Kairana Pengasas Madrasah Saulatiyah di Tanah Suci: Syeikh Rahmatullah al-Kairanawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Kairana di benua Hindi lahirlah Rahmatullah, zuriat Sayyidina 'Utsman.
+
+Syahdan dipertahankannya akidah dalam perdebatan di Agra, lalu berhijrahlah ia ke Makkah.
+
+Hatta didirikannya Madrasah Saulatiyah, tempat anak-anak Jawi menuntut ilmu di Tanah Suci.
+
+"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik."
+
+Mengenal Ulama Dunia · Musim 23 · Episod 224
+#alkairanawi #hikayatulama #mengenalulama #makkah #india
+```
+
+## Episod 225: Imam 'Abd al-Hayy al-Laknawi
+
+**Judul:** Hikayat Muhaddith Lucknow yang Pendek Umurnya tetapi Panjang Ilmunya: Imam 'Abd al-Hayy al-Laknawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Banda lahirlah 'Abd al-Hayy dari keluarga Farangi Mahal, tamat pengajiannya pada umur tujuh belas.
+
+Syahdan menunaikan haji ia, lalu berguru dengan Sayyid Ahmad Zaini Dahlan di Makkah.
+
+Hatta wafatlah ia pada umur tiga puluh sembilan, meninggalkan lebih seratus kitab.
+
+"Allah meninggikan orang beriman dan orang berilmu beberapa darjat."
+
+Mengenal Ulama Dunia · Musim 23 · Episod 225
+#allaknawi #hikayatulama #mengenalulama #lucknow #hadith
+```
+
+## Episod 226: Syeikh Muhammad Qasim an-Nanautawi
+
+**Judul:** Hikayat Alim yang Mendirikan Madrasah di Bawah Pohon Delima: Syeikh Muhammad Qasim an-Nanautawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Nanauta lahirlah Muhammad Qasim, cerdas ia sejak kecil.
+
+Syahdan selepas negeri Hindi dilanda huru-hara, didirikannya madrasah di Deoband di bawah sepohon delima.
+
+Hatta madrasah itu melahirkan ulama beribu-ribu di serata dunia.
+
+"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?"
+
+Mengenal Ulama Dunia · Musim 23 · Episod 226
+#nanautawi #hikayatulama #mengenalulama #deoband #india
+```
+
+## Episod 227: Syeikh Rasyid Ahmad al-Gangohi
+
+**Judul:** Hikayat Muhaddith Gangoh yang Mengajar Kitab Enam Setiap Tahun: Syeikh Rasyid Ahmad al-Gangohi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Gangoh lahirlah Rasyid Ahmad, yatim ia semasa kecilnya.
+
+Syahdan menuntutlah ia di Delhi bersama Qasim an-Nanautawi, lalu pulang mengajar hadith di kampungnya.
+
+Hatta diajarnya kitab enam setiap tahun, hingga muridnya menjadi guru di serata benua Hindi.
+
+"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah."
+
+Mengenal Ulama Dunia · Musim 23 · Episod 227
+#gangohi #hikayatulama #mengenalulama #india #hadith
+```
+
+## Episod 228: Syeikh Khalil Ahmad as-Saharanpuri
+
+**Judul:** Hikayat Pensyarah Abu Dawud yang Menamatkan Kitabnya di Madinah: Syeikh Khalil Ahmad as-Saharanpuri rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Nanauta lahirlah Khalil Ahmad, zuriat Abu Ayyub al-Anshari.
+
+Syahdan menjadi mudirlah ia di Saharanpur, mensyarah Sunan Abu Dawud bertahun-tahun lamanya.
+
+Hatta ditamatkannya kitab itu di Madinah, lalu wafat dan bersemadi di Baqi'.
+
+"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman."
+
+Mengenal Ulama Dunia · Musim 23 · Episod 228
+#saharanpuri #hikayatulama #mengenalulama #madinah #hadith
+```
+
+## Episod 229: Syeikh Anwar Syah al-Kasymiri
+
+**Judul:** Hikayat Muhaddith Kasymir yang Kuat Hafalannya: Syeikh Anwar Syah al-Kasymiri rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di lembah Lolab di negeri Kasymir lahirlah Anwar Syah, anak seorang alim.
+
+Syahdan merantaulah ia ke Deoband, berguru dengan Syaikh al-Hind hingga menjadi guru hadith di sana.
+
+Hatta pengajian Bukharinya dihimpun dalam Faidh al-Bari, dibaca orang hingga kini.
+
+"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku."
+
+Mengenal Ulama Dunia · Musim 23 · Episod 229
+#alkasymiri #hikayatulama #mengenalulama #deoband #hadith
+```
+
+## Episod 230: Syeikh Asyraf 'Ali at-Thanawi
+
+**Judul:** Hikayat Doktor Umat Pengarang Perhiasan Syurga: Syeikh Asyraf 'Ali at-Thanawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di negeri Thana Bhawan lahirlah Asyraf 'Ali, yatim piatu ia daripada bondanya.
+
+Syahdan menuntutlah ia di Deoband, lalu mengajar di Kanpur empat belas tahun lamanya.
+
+Hatta dikarangnya Bahisyti Zewar, perhiasan syurga bagi kaum perempuan.
+
+"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui."
+
+Mengenal Ulama Dunia · Musim 23 · Episod 230
+#thanawi #hikayatulama #mengenalulama #india #fiqh
+```
+
+## Episod 231: Syeikh Muhammad Zakariyya al-Kandahlawi
+
+**Judul:** Hikayat Syaikh al-Hadith Pengarang Kelebihan Amal yang Bersemadi di Baqi': Syeikh Muhammad Zakariyya al-Kandahlawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Kandhla lahirlah Muhammad Zakariyya, anak seorang alim hadith.
+
+Syahdan berkhidmatlah ia kepada gurunya Khalil Ahmad, lalu menjadi guru hadith di Saharanpur.
+
+Hatta dikarangnya Fadha'il A'mal, dibaca orang di masjid-masjid hingga ke tanah Melayu.
+
+"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah."
+
+Mengenal Ulama Dunia · Musim 23 · Episod 231
+#kandahlawi #hikayatulama #mengenalulama #madinah #hadith
+```
+
+## Episod 232: Syeikh Muhammad Yusuf al-Kandahlawi
+
+**Judul:** Hikayat Penghimpun Kisah Para Sahabat yang Wafat di Lahore: Syeikh Muhammad Yusuf al-Kandahlawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di negeri Kandhla lahirlah Muhammad Yusuf, putera Syeikh Muhammad Ilyas.
+
+Syahdan berjalanlah ia ke banyak negeri berdakwah, sambil menghimpun kisah para sahabat.
+
+Hatta disusunnya Hayat ash-Shahabah tiga jilid, dibaca orang di seluruh dunia.
+
+"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah."
+
+Mengenal Ulama Dunia · Musim 23 · Episod 232
+#muhammadyusuf #hikayatulama #mengenalulama #sahabat #india
+```
+
+## Episod 233: Syeikh Abul Hasan 'Ali an-Nadwi
+
+**Judul:** Hikayat Pemikir Lucknow yang Wafat Sambil Membaca Yasin: Syeikh Abul Hasan 'Ali an-Nadwi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Takia Kalan di negeri Rae Bareli lahirlah 'Ali anak 'Abd al-Hayy, yatim ia pada umur sembilan tahun.
+
+Syahdan menuntutlah ia di Nadwatul 'Ulama, lalu dikarangnya kitab yang mengejutkan dunia: Apakah kerugian dunia dengan mundurnya umat Islam?
+
+Hatta wafatlah ia pada hari Jumaat dalam bulan Ramadan, sedang membaca Surah Yasin.
+
+Maka tamatlah Musim 23. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 23 · Episod 233
+#annadwi #hikayatulama #mengenalulama #lucknow #india
 ```

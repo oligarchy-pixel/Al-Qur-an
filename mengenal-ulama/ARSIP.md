@@ -1,6 +1,6 @@
 # Arsip Mengenal Ulama Dunia
 
-Siri video pendek (9:16) tentang 208 ulama dari 26 negara asal, dalam dua puluh satu musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
+Siri video pendek (9:16) tentang 233 ulama dari 30 negara asal, dalam dua puluh tiga musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
 
 Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas kini, kemas kini juga arsip ini.
 
@@ -218,15 +218,40 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 | 206 | 21 | Imam Murtadha az-Zabidi | India (Bilgram) → Mesir (Kaherah) | 1145–1205 H | 2:00 | Belum | [`ep206-murtadha-az-zabidi`](ep206-murtadha-az-zabidi/) |
 | 207 | 21 | Sayyid 'Abd ar-Rahman al-Masyhur | Yaman (Tarim) | 1250–1320 H | 2:00 | Belum | [`ep207-sayyid-abdurrahman-al-masyhur`](ep207-sayyid-abdurrahman-al-masyhur/) |
 | 208 | 21 | Habib 'Ali bin Muhammad al-Habsyi | Yaman (Qasam, Seiwun) | 1259–1333 H | 2:00 | Belum | [`ep208-habib-ali-al-habsyi`](ep208-habib-ali-al-habsyi/) |
+| 209 | 21 | Syeikh Salim bin Sumair | Yaman (Dzi Asbah) → Indonesia (Betawi) | wafat 1271 H | 2:00 | Belum | [`ep209-syeikh-salim-bin-sumair`](ep209-syeikh-salim-bin-sumair/) |
+| 210 | 21 | Al-Faqih al-Muqaddam | Yaman (Tarim) | 574–653 H | 2:00 | Belum | [`ep210-al-faqih-al-muqaddam`](ep210-al-faqih-al-muqaddam/) |
+| 211 | 21 | Imam 'Abdullah al-'Aidarus | Yaman (Tarim) | 811–865 H | 2:00 | Belum | [`ep211-imam-abdullah-al-aidarus`](ep211-imam-abdullah-al-aidarus/) |
+| 212 | 21 | Habib 'Abdullah bin Husain bin Thahir | Yaman (Tarim, al-Masilah) | 1191–1272 H | 2:00 | Belum | [`ep212-habib-abdullah-bin-husain-bin-thahir`](ep212-habib-abdullah-bin-husain-bin-thahir/) |
+| 213 | 21 | Imam Ahmad bin 'Isa al-Muhajir | Irak (Basrah) → Yaman (Husaisah) | ±260–345 H | 2:00 | Belum | [`ep213-imam-ahmad-bin-isa-al-muhajir`](ep213-imam-ahmad-bin-isa-al-muhajir/) |
+| 214 | 22 | Imam al-Maghili | Algeria (Tlemcen, Touat) | ±831–909 H | 2:00 | Belum | [`ep214-imam-al-maghili`](ep214-imam-al-maghili/) |
+| 215 | 22 | Syeikh Ahmad Baba at-Timbukti | Mali (Araouane, Timbuktu) | 963–1036 H | 2:00 | Belum | [`ep215-ahmad-baba-at-timbukti`](ep215-ahmad-baba-at-timbukti/) |
+| 216 | 22 | Syeikh Sidi al-Mukhtar al-Kunti | Mali (Azawad) | 1142–1226 H | 2:00 | Belum | [`ep216-sidi-al-mukhtar-al-kunti`](ep216-sidi-al-mukhtar-al-kunti/) |
+| 217 | 22 | Syeikh 'Abdullah bin Fodio | Nigeria (Degel, Gwandu) | 1180–1245 H | 2:00 | Belum | [`ep217-abdullah-bin-fodio`](ep217-abdullah-bin-fodio/) |
+| 218 | 22 | Sultan Muhammad Bello | Nigeria (Degel, Wurno) | 1195–1253 H | 2:00 | Belum | [`ep218-sultan-muhammad-bello`](ep218-sultan-muhammad-bello/) |
+| 219 | 22 | Al-Hajj 'Umar al-Futi | Senegal (Halwar) → Mali (Bandiagara) | ±1211–1280 H | 2:00 | Belum | [`ep219-al-hajj-umar-al-futi`](ep219-al-hajj-umar-al-futi/) |
+| 220 | 22 | Syeikh Ahmadu Bamba | Senegal (Mbacké, Touba) | 1270–1346 H | 2:00 | Belum | [`ep220-syeikh-ahmadu-bamba`](ep220-syeikh-ahmadu-bamba/) |
+| 221 | 22 | Syeikh Ibrahim Niasse | Senegal (Taiba, Kaolack) | 1318–1395 H | 2:00 | Belum | [`ep221-syeikh-ibrahim-niasse`](ep221-syeikh-ibrahim-niasse/) |
+| 222 | 22 | Habib Saleh Jamal al-Lail | Komoro → Kenya (Lamu) | ±1270–1354 H | 2:00 | Belum | [`ep222-habib-saleh-lamu`](ep222-habib-saleh-lamu/) |
+| 223 | 22 | Syeikh 'Abdullah Saleh al-Farsy | Tanzania (Zanzibar) → Oman (Muscat) | 1330–1402 H | 2:00 | Belum | [`ep223-syeikh-abdullah-saleh-al-farsy`](ep223-syeikh-abdullah-saleh-al-farsy/) |
+| 224 | 23 | Syeikh Rahmatullah al-Kairanawi | India (Kairana) → Arab Saudi (Makkah) | 1233–1308 H | 2:00 | Belum | [`ep224-syeikh-rahmatullah-al-kairanawi`](ep224-syeikh-rahmatullah-al-kairanawi/) |
+| 225 | 23 | Imam 'Abd al-Hayy al-Laknawi | India (Banda, Lucknow) | 1264–1304 H | 2:00 | Belum | [`ep225-imam-abd-al-hayy-al-laknawi`](ep225-imam-abd-al-hayy-al-laknawi/) |
+| 226 | 23 | Syeikh Muhammad Qasim an-Nanautawi | India (Nanauta, Deoband) | 1248–1297 H | 2:00 | Belum | [`ep226-syeikh-muhammad-qasim-an-nanautawi`](ep226-syeikh-muhammad-qasim-an-nanautawi/) |
+| 227 | 23 | Syeikh Rasyid Ahmad al-Gangohi | India (Gangoh) | 1244–1323 H | 2:00 | Belum | [`ep227-syeikh-rasyid-ahmad-al-gangohi`](ep227-syeikh-rasyid-ahmad-al-gangohi/) |
+| 228 | 23 | Syeikh Khalil Ahmad as-Saharanpuri | India (Nanauta) → Arab Saudi (Madinah) | 1269–1346 H | 2:00 | Belum | [`ep228-syeikh-khalil-ahmad-as-saharanpuri`](ep228-syeikh-khalil-ahmad-as-saharanpuri/) |
+| 229 | 23 | Syeikh Anwar Syah al-Kasymiri | India (Kasymir, Deoband) | 1292–1352 H | 2:00 | Belum | [`ep229-syeikh-anwar-syah-al-kasymiri`](ep229-syeikh-anwar-syah-al-kasymiri/) |
+| 230 | 23 | Syeikh Asyraf 'Ali at-Thanawi | India (Thana Bhawan) | 1280–1362 H | 2:00 | Belum | [`ep230-syeikh-asyraf-ali-at-thanawi`](ep230-syeikh-asyraf-ali-at-thanawi/) |
+| 231 | 23 | Syeikh Muhammad Zakariyya al-Kandahlawi | India (Kandhla) → Arab Saudi (Madinah) | 1315–1402 H | 2:00 | Belum | [`ep231-syeikh-muhammad-zakariyya-al-kandahlawi`](ep231-syeikh-muhammad-zakariyya-al-kandahlawi/) |
+| 232 | 23 | Syeikh Muhammad Yusuf al-Kandahlawi | India (Kandhla) → Pakistan (Lahore) | 1335–1384 H | 2:00 | Belum | [`ep232-syeikh-muhammad-yusuf-al-kandahlawi`](ep232-syeikh-muhammad-yusuf-al-kandahlawi/) |
+| 233 | 23 | Syeikh Abul Hasan 'Ali an-Nadwi | India (Rae Bareli) | 1332–1420 H | 2:00 | Belum | [`ep233-syeikh-abul-hasan-ali-an-nadwi`](ep233-syeikh-abul-hasan-ali-an-nadwi/) |
 
-**Ringkasan:** 208 ulama · 26 negara asal · rentang 570 M hingga 2021 M · jumlah ±417 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
+**Ringkasan:** 233 ulama · 30 negara asal · rentang 570 M hingga 2021 M · jumlah ±467 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
 
 ## Mengikut wilayah
 
-- **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48), Sayyidatina Aisyah (Ep 64), Ummu ad-Darda' as-Sughra (Ep 65), Sayyidah Nafisah (Ep 66), Syuhdah al-Katibah (Ep 70), Zainab binti al-Kamal (Ep 71), Imam 'Ashim al-Kufi (Ep 74), Imam Nafi' al-Madani (Ep 75), Imam al-Khalil al-Farahidi (Ep 76), Imam Ibnu Mujahid (Ep 78), Imam Ibnu al-Jazari (Ep 82), Syeikh Mahmud Khalil al-Husari (Ep 83), Sayyidina Mu'adz bin Jabal (Ep 84), Sayyidina 'Abdullah bin Mas'ud (Ep 85), Sayyidina Zaid bin Tsabit (Ep 86), Sayyidina Abu ad-Darda' (Ep 88), Sayyidina Abu Musa al-Asy'ari (Ep 89), Sayyidina Abu Hurairah (Ep 90), Sayyidina 'Abdullah bin 'Umar (Ep 91), Sayyidina Anas bin Malik (Ep 92), Sayyidina 'Abdullah bin 'Abbas (Ep 93), Imam Sa'id bin al-Musayyib (Ep 94), Imam 'Ali Zainal 'Abidin (Ep 95), Imam 'Atha' bin Abi Rabah (Ep 96), Imam Mujahid bin Jabr (Ep 97), Imam Thawus bin Kaisan (Ep 98), Imam Sa'id bin Jubair (Ep 99), Imam Muhammad bin Sirin (Ep 100), Imam 'Amir asy-Sya'bi (Ep 101), Imam Ibnu Syihab az-Zuhri (Ep 102), Khalifah 'Umar bin 'Abdul 'Aziz (Ep 103), Imam ad-Daraqutni (Ep 107), Al-Khathib al-Baghdadi (Ep 109), Imam Ibnu ash-Shalah (Ep 110), Imam al-Mizzi (Ep 111), Imam adz-Dzahabi (Ep 112), Imam Ibnu Rajab al-Hanbali (Ep 113), Syeikh Ma'ruf al-Karkhi (Ep 126), Imam al-Harith al-Muhasibi (Ep 128), Imam al-Junaid al-Baghdadi (Ep 129), Imam Abu Thalib al-Makki (Ep 130), Imam Ibnu 'Athaillah as-Sakandari (Ep 133), Imam Qatadah bin Di'amah (Ep 134), Imam Ibnu al-Jauzi (Ep 138), Imam al-Alusi (Ep 142), Syeikh Muhammad 'Ali ash-Shabuni (Ep 143), Imam Abu Yusuf (Ep 144), Imam Muhammad bin al-Hasan asy-Syaibani (Ep 145), Imam al-Muzani (Ep 147), Imam al-Mawardi (Ep 148), Imam al-Qarafi (Ep 152), Imam Ibnu Hajar al-Haitami (Ep 153), Imam al-Auza'i (Ep 184), Imam Ibnu 'Asakir (Ep 185), Imam Taqiyuddin as-Subki (Ep 186), Imam Tajuddin as-Subki (Ep 187), Imam Ibnu Daqiq al-'Id (Ep 188), Imam as-Sakhawi (Ep 190), Syaikhul Islam Zakariyya al-Anshari (Ep 191), Imam al-Qasthallani (Ep 192), Imam Ibnu 'Abidin (Ep 193), Syeikh Ahmad al-Qusyasyi (Ep 194), Syeikh Ibrahim al-Kurani (Ep 195), Imam Ibnu 'Allan (Ep 196), Syeikh Muhammad Sulaiman al-Kurdi (Ep 198), Syeikh Muhammad as-Samman (Ep 199), Sayyid Ahmad Zaini Dahlan (Ep 200), Sayyid Bakri Syatha (Ep 201), Sayyid 'Alawi bin 'Abbas al-Maliki (Ep 203), Imam asy-Syaukani (Ep 204), Sayyid 'Abd ar-Rahman al-Masyhur (Ep 207), Habib 'Ali bin Muhammad al-Habsyi (Ep 208)
+- **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48), Sayyidatina Aisyah (Ep 64), Ummu ad-Darda' as-Sughra (Ep 65), Sayyidah Nafisah (Ep 66), Syuhdah al-Katibah (Ep 70), Zainab binti al-Kamal (Ep 71), Imam 'Ashim al-Kufi (Ep 74), Imam Nafi' al-Madani (Ep 75), Imam al-Khalil al-Farahidi (Ep 76), Imam Ibnu Mujahid (Ep 78), Imam Ibnu al-Jazari (Ep 82), Syeikh Mahmud Khalil al-Husari (Ep 83), Sayyidina Mu'adz bin Jabal (Ep 84), Sayyidina 'Abdullah bin Mas'ud (Ep 85), Sayyidina Zaid bin Tsabit (Ep 86), Sayyidina Abu ad-Darda' (Ep 88), Sayyidina Abu Musa al-Asy'ari (Ep 89), Sayyidina Abu Hurairah (Ep 90), Sayyidina 'Abdullah bin 'Umar (Ep 91), Sayyidina Anas bin Malik (Ep 92), Sayyidina 'Abdullah bin 'Abbas (Ep 93), Imam Sa'id bin al-Musayyib (Ep 94), Imam 'Ali Zainal 'Abidin (Ep 95), Imam 'Atha' bin Abi Rabah (Ep 96), Imam Mujahid bin Jabr (Ep 97), Imam Thawus bin Kaisan (Ep 98), Imam Sa'id bin Jubair (Ep 99), Imam Muhammad bin Sirin (Ep 100), Imam 'Amir asy-Sya'bi (Ep 101), Imam Ibnu Syihab az-Zuhri (Ep 102), Khalifah 'Umar bin 'Abdul 'Aziz (Ep 103), Imam ad-Daraqutni (Ep 107), Al-Khathib al-Baghdadi (Ep 109), Imam Ibnu ash-Shalah (Ep 110), Imam al-Mizzi (Ep 111), Imam adz-Dzahabi (Ep 112), Imam Ibnu Rajab al-Hanbali (Ep 113), Syeikh Ma'ruf al-Karkhi (Ep 126), Imam al-Harith al-Muhasibi (Ep 128), Imam al-Junaid al-Baghdadi (Ep 129), Imam Abu Thalib al-Makki (Ep 130), Imam Ibnu 'Athaillah as-Sakandari (Ep 133), Imam Qatadah bin Di'amah (Ep 134), Imam Ibnu al-Jauzi (Ep 138), Imam al-Alusi (Ep 142), Syeikh Muhammad 'Ali ash-Shabuni (Ep 143), Imam Abu Yusuf (Ep 144), Imam Muhammad bin al-Hasan asy-Syaibani (Ep 145), Imam al-Muzani (Ep 147), Imam al-Mawardi (Ep 148), Imam al-Qarafi (Ep 152), Imam Ibnu Hajar al-Haitami (Ep 153), Imam al-Auza'i (Ep 184), Imam Ibnu 'Asakir (Ep 185), Imam Taqiyuddin as-Subki (Ep 186), Imam Tajuddin as-Subki (Ep 187), Imam Ibnu Daqiq al-'Id (Ep 188), Imam as-Sakhawi (Ep 190), Syaikhul Islam Zakariyya al-Anshari (Ep 191), Imam al-Qasthallani (Ep 192), Imam Ibnu 'Abidin (Ep 193), Syeikh Ahmad al-Qusyasyi (Ep 194), Syeikh Ibrahim al-Kurani (Ep 195), Imam Ibnu 'Allan (Ep 196), Syeikh Muhammad Sulaiman al-Kurdi (Ep 198), Syeikh Muhammad as-Samman (Ep 199), Sayyid Ahmad Zaini Dahlan (Ep 200), Sayyid Bakri Syatha (Ep 201), Sayyid 'Alawi bin 'Abbas al-Maliki (Ep 203), Imam asy-Syaukani (Ep 204), Sayyid 'Abd ar-Rahman al-Masyhur (Ep 207), Habib 'Ali bin Muhammad al-Habsyi (Ep 208), Syeikh Salim bin Sumair (Ep 209), Al-Faqih al-Muqaddam (Ep 210), Imam 'Abdullah al-'Aidarus (Ep 211), Habib 'Abdullah bin Husain bin Thahir (Ep 212), Imam Ahmad bin 'Isa al-Muhajir (Ep 213)
 - **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37), Imam 'Abdullah bin al-Mubarak (Ep 47), Imam al-Haramain al-Juwaini (Ep 49), Imam Fakhruddin ar-Razi (Ep 50), Karimah al-Marwaziyyah (Ep 68), Fatimah as-Samarqandiyyah (Ep 69), Imam Sibawaih (Ep 77), Sayyidina Salman al-Farisi (Ep 87), Imam ad-Darimi (Ep 104), Imam Ibnu Khuzaimah (Ep 105), Imam Ibnu Hibban (Ep 106), Imam al-Hakim an-Naisaburi (Ep 108), Imam Ibrahim bin Adham (Ep 124), Imam Fudhail bin 'Iyadh (Ep 125), Imam Bisyr al-Hafi (Ep 127), Imam al-Qusyairi (Ep 131), Imam al-Wahidi (Ep 135), Imam al-Baghawi (Ep 136), Qadhi al-Baidhawi (Ep 139), Imam Abu al-Barakat an-Nasafi (Ep 140), Imam Abu Ishaq asy-Syirazi (Ep 149), Imam al-Kasani (Ep 150), Imam ar-Rafi'i (Ep 151), Imam Najmuddin Umar an-Nasafi (Ep 174), Imam az-Zamakhsyari (Ep 175), Imam Burhanuddin al-Marghinani (Ep 176), Imam Sa'duddin at-Taftazani (Ep 177), As-Sayyid asy-Syarif al-Jurjani (Ep 178), Imam al-Fairuzabadi (Ep 205)
-- **Asia Selatan:** Syah Waliyullah ad-Dihlawi (Ep 10), Syeikh Zainuddin al-Malibari (Ep 54), Syeikh Nuruddin ar-Raniri (Ep 114), Syeikh 'Ali al-Muttaqi al-Hindi (Ep 180), Syeikh 'Abd al-Haqq ad-Dihlawi (Ep 182), Syeikh Ahmad Sirhindi (Ep 183), Syeikh Abu al-Hasan as-Sindi (Ep 197), Imam Murtadha az-Zabidi (Ep 206)
-- **Afrika:** Syeikh Usman dan Fodio (Ep 11), Syeikh Muhammad al-Amin asy-Syinqiti (Ep 29), Nana Asma'u (Ep 72)
+- **Asia Selatan:** Syah Waliyullah ad-Dihlawi (Ep 10), Syeikh Zainuddin al-Malibari (Ep 54), Syeikh Nuruddin ar-Raniri (Ep 114), Syeikh 'Ali al-Muttaqi al-Hindi (Ep 180), Syeikh 'Abd al-Haqq ad-Dihlawi (Ep 182), Syeikh Ahmad Sirhindi (Ep 183), Syeikh Abu al-Hasan as-Sindi (Ep 197), Imam Murtadha az-Zabidi (Ep 206), Syeikh Rahmatullah al-Kairanawi (Ep 224), Imam 'Abd al-Hayy al-Laknawi (Ep 225), Syeikh Muhammad Qasim an-Nanautawi (Ep 226), Syeikh Rasyid Ahmad al-Gangohi (Ep 227), Syeikh Khalil Ahmad as-Saharanpuri (Ep 228), Syeikh Anwar Syah al-Kasymiri (Ep 229), Syeikh Asyraf 'Ali at-Thanawi (Ep 230), Syeikh Muhammad Zakariyya al-Kandahlawi (Ep 231), Syeikh Muhammad Yusuf al-Kandahlawi (Ep 232), Syeikh Abul Hasan 'Ali an-Nadwi (Ep 233)
+- **Afrika:** Syeikh Usman dan Fodio (Ep 11), Syeikh Muhammad al-Amin asy-Syinqiti (Ep 29), Nana Asma'u (Ep 72), Imam al-Maghili (Ep 214), Syeikh Ahmad Baba at-Timbukti (Ep 215), Syeikh Sidi al-Mukhtar al-Kunti (Ep 216), Syeikh 'Abdullah bin Fodio (Ep 217), Sultan Muhammad Bello (Ep 218), Al-Hajj 'Umar al-Futi (Ep 219), Syeikh Ahmadu Bamba (Ep 220), Syeikh Ibrahim Niasse (Ep 221), Habib Saleh Jamal al-Lail (Ep 222), Syeikh 'Abdullah Saleh al-Farsy (Ep 223)
 - **Andalus & Maghribi:** Imam al-Qurthubi (Ep 16), Al-Qadhi 'Iyadh (Ep 18), Ibnu Rusyd (Ep 27), Ibnu Khaldun (Ep 28), Imam Ibnu 'Abdil Barr (Ep 38), Syeikh Ahmad Zarruq (Ep 41), Imam asy-Syathibi (Ep 51), Ibnu Bathuthah (Ep 52), Amir 'Abdul Qadir al-Jazairi (Ep 57), Syeikh Umar al-Mukhtar (Ep 59), Syeikh 'Abdul Hamid bin Badis (Ep 62), Syeikh Muhammad ath-Thahir ibnu 'Asyur (Ep 63), Fatimah al-Fihriyyah (Ep 67), Imam Abu 'Amr ad-Dani (Ep 79), Imam al-Qasim asy-Syathibi (Ep 80), Imam Ibnu Malik (Ep 81), Imam Abu al-Hasan asy-Syadzili (Ep 132), Imam Ibnu 'Athiyyah al-Andalusi (Ep 137), Imam Abu Hayyan al-Andalusi (Ep 141), Imam Sahnun (Ep 146), Imam Ibnu Abi Zaid al-Qairawani (Ep 164), Imam Ibnu Hazm al-Andalusi (Ep 165), Imam Abu al-Walid al-Baji (Ep 166), Qadhi Ibnu Rusyd al-Jadd (Ep 167), Qadhi Abu Bakr Ibnu al-'Arabi (Ep 168), Imam Ibnu Juzayy al-Kalbi (Ep 169), Imam al-Wansyarisi (Ep 170), Imam Ibnu 'Asyir (Ep 171), Imam Ahmad al-Maqqari (Ep 172), Syeikh Ibnu 'Ajibah (Ep 173), Syeikh 'Umar Hamdan al-Mahrasi (Ep 202)
 - **Anatolia:** Badiuzzaman Said Nursi (Ep 20), Imam al-Birgivi (Ep 42), Imam Syamsuddin al-Fanari (Ep 179), Syeikh Abu as-Su'ud al-'Imadi (Ep 181), Imam Badruddin al-'Aini (Ep 189)
 - **Nusantara:** Syeikh Yusuf al-Makassari (Ep 03), Syeikh Nawawi al-Bantani (Ep 12), Syeikh Arsyad al-Banjari (Ep 13), Tok Kenali (Ep 21), KH Hasyim Asy'ari (Ep 22), Buya Hamka (Ep 23), Syeikh 'Abdurrauf as-Singkili (Ep 31), Syeikh Daud al-Fathani (Ep 32), Syeikh Ahmad Khatib al-Minangkabawi (Ep 33), Syeikh Mahfuz at-Tarmasi (Ep 43), Syeikh Ahmad al-Fathani (Ep 53), Syeikh 'Abdul Samad al-Palimbani (Ep 55), Raja Ali Haji (Ep 58), Haji 'Abdul Rahman Limbong (Ep 60), KH Ahmad Dahlan (Ep 61), Rahmah El Yunusiyyah (Ep 73), Tok Pulau Manis (Ep 115), Syeikh Muhammad Nafis al-Banjari (Ep 116), Syaikhona Kholil Bangkalan (Ep 117), Tok Ku Paloh (Ep 118), Syeikh Tahir Jalaluddin (Ep 119), Syeikh Ihsan Jampes (Ep 120), Syeikh Abdullah Fahim (Ep 121), Syeikh Yasin al-Fadani (Ep 122), Syeikh Idris al-Marbawi (Ep 123), Syeikh Abdul Wahab Rokan (Ep 154), Kiai Saleh Darat (Ep 155), Syeikh Muhammad Jamil Jambek (Ep 156), Syeikh Sulaiman ar-Rasuli (Ep 157), Sayyid Alwi bin Tahir al-Haddad (Ep 158), Kiai Ahmad Rifa'i Kalisalak (Ep 159), Syeikh Abdurrahman Shiddiq al-Banjari (Ep 160), Haji Abdul Karim Amrullah (Ep 161), Syeikh Abdul Qadir al-Mandili (Ep 162), KH Bisri Mustofa (Ep 163)
@@ -10774,5 +10799,1378 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 - Ayat al-Ahzab 21.
 
 **Rujukan:** Mukadimah cetakan Simthud Durar; 'Abdullah bin Thaha al-Haddar, 'Uqud al-Almas.
+
+---
+
+## Episod 209: Syeikh Salim bin Sumair
+
+**Hikayat Pengarang Bahtera Keselamatan yang Wafat di Betawi: Syeikh Salim bin Sumair rahimahullah**
+
+*Pengarang Safinah* · Yaman (Dzi Asbah) → Indonesia (Betawi) · wafat 1271 H · Musim 21
+
+**Fail:** [`ep209-syeikh-salim-bin-sumair.mp4`](ep209-syeikh-salim-bin-sumair/ep209-syeikh-salim-bin-sumair.mp4) · [`NASKAH.md`](ep209-syeikh-salim-bin-sumair/NASKAH.md) · [`cover-cerah-hd.png`](ep209-syeikh-salim-bin-sumair/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Salim bin 'Abdullah bin Sa'd bin Sumair al-Hadhrami asy-Syafi'i |
+| Nama | Salim bin 'Abdullah |
+| Asal | Dzi Asbah · Hadhramaut |
+| Wafat | 1271 H · Betawi |
+| Mazhab | Syafi'i |
+| Karya | Safinah an-Najah |
+
+**Karya:** Safinah an-Najah · Kasyifat as-Saja
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma faqqihna fid-din. Kitab kecilnya dibaca anak-anak pondok di seluruh Nusantara.
+
+**Biodata.** Inilah Syeikh Salim bin Sumair, rahimahullah — pengarang Safinah an-Najah.
+
+**Anak hadhramaut.** Beliau berasal dari Dzi Asbah, Hadhramaut; tahun lahirnya tidak tercatat. Beliau belajar al-Qur'an dengan ayahnya, kemudian menuntut fiqh dengan ulama Hadhramaut dan menghafal matan-matan fiqh Syafi'i.
+
+**Dunia pada zamannya.** 1214 H: Syarikat VOC dibubarkan; Betawi di bawah Belanda. 1230 H: Nawawi al-Bantani lahir di Banten. 1240 H: Perang Jawa dipimpin Pangeran Diponegoro. 1271 H: Syeikh Salim wafat di Betawi.
+
+**Ulama perantau.** Beliau dikenali alim dalam fiqh dan tasawuf, dan dikatakan arif dalam urusan ketenteraan. Beliau kemudian belayar meninggalkan Hadhramaut menuju Kepulauan Melayu.
+
+**Warisan safinah.** Guru pertama: Syeikh 'Abdullah bin Sa'd. Syarah safinah: Nawawi al-Bantani, Ahmad asy-Syathiri.
+
+**Di betawi.** Beliau menetap di Betawi, mengajar dan berdakwah. Di sanalah beliau menyusun Safinah an-Najah, ringkasan asas iman, taharah dan solat yang ditulis untuk pemula.
+
+**Tahukah tuan-tuan?.** Safinah an-Najah bermaksud 'Bahtera Keselamatan'. Walaupun hanya beberapa helai, ia memuatkan asas iman, taharah dan solat bagi seorang pemula.
+
+**Bahtera merentas zaman.** Safinah dihafal di pondok dan madrasah. Nawawi al-Bantani mensyarahnya dalam Kasyifat as-Saja, dan ia diterjemah ke bahasa Melayu, Jawa dan Sunda.
+
+**Akhir hayat.** Beliau wafat di Betawi pada tahun seribu dua ratus tujuh puluh satu Hijrah. 'Bahtera keselamatan' itu masih dibaca hingga kini.
+
+**Ibrah untuk kita.** 1. Kitab kecil yang ikhlas boleh hidup berabad-abad 2. Mulakan belajar agama dengan asas yang kukuh 3. Ilmu boleh dibawa merentas lautan
+
+**Penutup.** Allah berfirman: "Dan bertakwalah kepada Allah; Allah mengajarkan kepada kamu." Episod seterusnya: ulama Tarim yang mematahkan pedangnya.
+
+### Catatan data
+
+- Salim bin 'Abdullah bin Sa'd bin Sumair al-Hadhrami; berasal dari Dzi Asbah, Hadhramaut; wafat 1271 H (1855 M) di Betawi.
+- Tahun lahir tidak diketahui; garis masa dalam video bermula pada anggaran ±1200 H sahaja.
+- Syarah Safinah: Kasyifat as-Saja (Nawawi al-Bantani) dan Nail ar-Raja' (Ahmad bin 'Umar asy-Syathiri).
+- Ayat al-Baqarah 282.
+
+**Rujukan:** Mukadimah Kasyifat as-Saja (Nawawi al-Bantani); Nail ar-Raja' (asy-Syathiri); kajian sejarah ulama Hadhrami di Nusantara.
+
+---
+
+## Episod 210: Al-Faqih al-Muqaddam
+
+**Hikayat Faqih Tarim yang Mematahkan Pedangnya: Al-Faqih al-Muqaddam rahimahullah**
+
+*Al-Ustadz al-A'zham* · Yaman (Tarim) · 574–653 H · Musim 21
+
+**Fail:** [`ep210-al-faqih-al-muqaddam.mp4`](ep210-al-faqih-al-muqaddam/ep210-al-faqih-al-muqaddam.mp4) · [`NASKAH.md`](ep210-al-faqih-al-muqaddam/NASKAH.md) · [`cover-cerah-hd.png`](ep210-al-faqih-al-muqaddam/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Al-Imam Muhammad bin 'Ali bin Muhammad Shahib Mirbath Ba'alawi, al-Faqih al-Muqaddam |
+| Nama | Muhammad bin 'Ali |
+| Lahir | 574 H · Tarim |
+| Wafat | 653 H · Tarim |
+| Gelaran | Al-Ustadz al-A'zham |
+| Mazhab | Syafi'i |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummanfa'na bima 'allamtana. Beliau mematahkan pedangnya, memilih jalan ilmu dan kedamaian.
+
+**Biodata.** Inilah Al-Faqih al-Muqaddam, rahimahullah — al-Ustadz al-A'zham, Tarim.
+
+**Anak tarim.** Beliau lahir di Tarim, Hadhramaut, pada tahun lima ratus tujuh puluh empat Hijrah, keturunan Imam Ahmad bin 'Isa al-Muhajir. Beliau menghafal al-Qur'an sejak kecil dan belajar fiqh Syafi'i, antaranya dengan Syeikh 'Ali Bamarwan.
+
+**Dunia pada zamannya.** 583 H: Salahuddin al-Ayyubi membebaskan Baitulmaqdis. 606 H: Fakhruddin ar-Razi wafat di Herat. 653 H: Al-Faqih al-Muqaddam wafat di Tarim. 656 H: Baghdad jatuh ke tangan Mongol.
+
+**Faqih tarim.** Beliau menguasai fiqh, hadith dan usul sehingga digelar al-Faqih. Jalan tasawuf diterimanya daripada murid Abu Madyan, dan beliau menjadi rujukan ulama Hadhramaut.
+
+**Salasilah ilmu.** Antara guru beliau: Syeikh 'Ali Bamarwan, 'Abdullah ash-Shalih. Antara murid beliau: Syeikh 'Alawi, Syeikh 'Ali.
+
+**Pedang yang dipatahkan.** Ketika Hadhramaut dilanda perbalahan, beliau mematahkan pedangnya dan memilih jalan ilmu dan akhlak. Kaum Ba'alawi meninggalkan senjata, dan Tarim tumbuh menjadi kota ilmu.
+
+**Tahukah tuan-tuan?.** Gelaran 'al-Muqaddam' bermaksud yang didahulukan. Beliau dianggap perintis jalan ilmu dan tasawuf kaum Ba'alawi di Tarim.
+
+**Thariqah 'alawiyyah.** Asas Thariqah 'Alawiyyah yang dirintisnya ialah ilmu, amal, warak dan akhlak. Ia diwarisi anak cucu Ba'alawi dan dibawa ke India, Afrika dan Nusantara.
+
+**Akhir hayat.** Beliau wafat di Tarim pada tahun enam ratus lima puluh tiga Hijrah dan dikebumikan di Zanbal. Beliau digelar al-Ustadz al-A'zham.
+
+**Ibrah untuk kita.** 1. Kekuatan sebenar ialah ilmu dan akhlak 2. Damai lebih utama daripada perbalahan 3. Warisan yang baik hidup pada anak cucu
+
+**Penutup.** Allah berfirman: "Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik." Episod seterusnya: anak yatim yang menjadi pemimpin ulama Tarim.
+
+### Catatan data
+
+- Muhammad bin 'Ali Ba'alawi, al-Faqih al-Muqaddam; lahir 574 H; wafat 653 H di Tarim — al-Masyra' ar-Rawi (asy-Syilli).
+- Kisah mematahkan pedang masyhur dalam riwayat Ba'alawi sebagai lambang memilih jalan damai.
+- Ayat an-Nahl 125.
+
+**Rujukan:** Asy-Syilli, al-Masyra' ar-Rawi fi Manaqib as-Sadah al-Kiram Al Abi 'Alawi; 'Alawi bin Thahir al-Haddad, 'Uqud al-Almas.
+
+---
+
+## Episod 211: Imam 'Abdullah al-'Aidarus
+
+**Hikayat Anak Yatim yang Menjadi Penghulu Ulama Tarim: Imam 'Abdullah al-'Aidarus rahimahullah**
+
+*Al-'Aidarus al-Akbar* · Yaman (Tarim) · 811–865 H · Musim 21
+
+**Fail:** [`ep211-imam-abdullah-al-aidarus.mp4`](ep211-imam-abdullah-al-aidarus/ep211-imam-abdullah-al-aidarus.mp4) · [`NASKAH.md`](ep211-imam-abdullah-al-aidarus/NASKAH.md) · [`cover-cerah-hd.png`](ep211-imam-abdullah-al-aidarus/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | 'Abdullah bin Abi Bakr as-Sakran bin 'Abdurrahman as-Saqqaf Ba'alawi, al-'Aidarus |
+| Nama | 'Abdullah bin Abi Bakr |
+| Lahir | 811 H · Tarim |
+| Wafat | 865 H |
+| Gelaran | Al-'Aidarus |
+| Karya | Al-Kibrit al-Ahmar |
+
+**Karya:** Al-Kibrit al-Ahmar
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad. Anak yatim ini menjadi pemimpin ulama Tarim.
+
+**Biodata.** Inilah Imam 'Abdullah al-'Aidarus, rahimahullah — al-'Aidarus al-Akbar.
+
+**Cucu as-saqqaf.** Beliau lahir di Tarim pada tahun lapan ratus sebelas Hijrah. Ayahnya Abu Bakr as-Sakran dan datuknya 'Abdurrahman as-Saqqaf. Ayahnya wafat ketika beliau kecil, lalu beliau dididik bapa saudaranya, 'Umar al-Muhdhar.
+
+**Dunia pada zamannya.** 833 H: Bapa saudaranya, 'Umar al-Muhdhar, wafat. 842 H: Ibnu Hajar menyiapkan Fath al-Bari. 857 H: Konstantinopel dibuka Sultan Muhammad al-Fatih. 865 H: Al-'Aidarus wafat.
+
+**Menuntut ilmu.** Beliau belajar fiqh, hadith dan tasawuf, banyak menelaah Ihya' 'Ulumiddin karya al-Ghazali, serta tekun beribadah.
+
+**Salasilah ilmu.** Antara guru beliau: 'Umar al-Muhdhar. Antara murid beliau: Abu Bakr al-'Adani.
+
+**Al-'aidarus.** Selepas al-Muhdhar wafat, beliau memimpin ulama Tarim dan digelar al-'Aidarus. Beliau mengarang al-Kibrit al-Ahmar, dan terkenal amat pemurah: menjamu tetamu dan membantu fakir.
+
+**Tahukah tuan-tuan?.** Ayahnya wafat ketika beliau berusia sekitar sepuluh tahun. Anak yatim itu dididik bapa saudaranya hingga menjadi pemimpin ulama Tarim.
+
+**Keluarga al-'aidarus.** Keturunannya dikenali sebagai keluarga al-'Aidarus. Puteranya Abu Bakr al-'Adani masyhur di Aden, dan anak cucunya sampai ke India dan Nusantara.
+
+**Akhir hayat.** Beliau wafat pada tahun lapan ratus enam puluh lima Hijrah dan dikebumikan di Zanbal, Tarim. Namanya kekal sebagai nama keluarga.
+
+**Ibrah untuk kita.** 1. Anak yatim boleh menjadi pemimpin ilmu 2. Pemurah ialah tanda hati yang zuhud 3. Didikan keluarga membentuk generasi
+
+**Penutup.** Allah berfirman: "Ingatlah, dengan mengingati Allah hati menjadi tenteram." Episod seterusnya: pengarang Sullam at-Taufiq, 'tangga taufiq'.
+
+### Catatan data
+
+- 'Abdullah bin Abi Bakr as-Sakran al-'Aidarus; lahir 811 H di Tarim; wafat 865 H; dikebumikan di Tarim — al-Masyra' ar-Rawi; an-Nur as-Safir ('Abd al-Qadir al-'Aidarus).
+- Tempat wafatnya disebut dalam perjalanan; video hanya menyebut dikebumikan di Tarim.
+- Ayat ar-Ra'd 28.
+
+**Rujukan:** 'Abd al-Qadir al-'Aidarus, an-Nur as-Safir; asy-Syilli, al-Masyra' ar-Rawi.
+
+---
+
+## Episod 212: Habib 'Abdullah bin Husain bin Thahir
+
+**Hikayat Pengarang Tangga Taufiq dari Negeri al-Masilah: Habib 'Abdullah bin Husain bin Thahir rahimahullah**
+
+*Pengarang Sullam* · Yaman (Tarim, al-Masilah) · 1191–1272 H · Musim 21
+
+**Fail:** [`ep212-habib-abdullah-bin-husain-bin-thahir.mp4`](ep212-habib-abdullah-bin-husain-bin-thahir/ep212-habib-abdullah-bin-husain-bin-thahir.mp4) · [`NASKAH.md`](ep212-habib-abdullah-bin-husain-bin-thahir/NASKAH.md) · [`cover-cerah-hd.png`](ep212-habib-abdullah-bin-husain-bin-thahir/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Al-Habib 'Abdullah bin Husain bin Thahir Ba'alawi |
+| Nama | 'Abdullah bin Husain |
+| Lahir | 1191 H · Tarim |
+| Wafat | 1272 H · Al-Masilah |
+| Karya | Sullam at-Taufiq |
+| Saudara | Habib Thahir bin Husain |
+
+**Karya:** Sullam at-Taufiq · Mirqat Su'ud
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma faqqihna fid-din. Sullam at-Taufiq, 'tangga taufiq', dihafal di pondok Nusantara.
+
+**Biodata.** Inilah Habib 'Abdullah bin Husain bin Thahir, rahimahullah — pengarang Sullam at-Taufiq.
+
+**Anak tarim.** Beliau lahir di Tarim pada tahun seribu seratus sembilan puluh satu Hijrah dan membesar bersama abangnya, Thahir. Beliau menghafal al-Qur'an dan matan fiqh, berguru dengan ulama Tarim dan tekun beribadah sejak muda.
+
+**Dunia pada zamannya.** 1230 H: Nawawi al-Bantani lahir di Banten. 1232 H: Ahmad Zaini Dahlan lahir di Makkah. 1252 H: Ibnu 'Abidin wafat di Damsyik. 1272 H: Habib 'Abdullah wafat di al-Masilah.
+
+**Dua bersaudara.** Beliau belajar bersama abangnya, Habib Thahir. Kedua-duanya dikenali alim dan warak, dan berdakwah ke kampung-kampung Hadhramaut.
+
+**Warisan sullam.** Belajar bersama: Habib Thahir bin Husain. Syarah sullam: Nawawi al-Bantani.
+
+**Al-masilah.** Beliau kemudian berpindah ke al-Masilah, dekat Tarim, membina masjid dan tempat mengajar. Di sana beliau mengarang Sullam at-Taufiq: akidah, fiqh dan penyucian hati dalam bahasa yang ringkas.
+
+**Tahukah tuan-tuan?.** Sullam at-Taufiq bermula dengan akidah, kemudian fiqh, dan diakhiri dengan maksiat hati, lidah, mata dan anggota lain yang perlu dijauhi.
+
+**Tangga taufiq.** Nawawi al-Bantani mensyarahnya dalam Mirqat Su'ud at-Tashdiq. Sullam dihafal di pondok Jawa dan Madura, dan dikaji di Yaman, Afrika Timur dan Nusantara.
+
+**Akhir hayat.** Beliau wafat di al-Masilah pada tahun seribu dua ratus tujuh puluh dua Hijrah, dalam usia lapan puluh satu tahun. Sullamnya terus dibaca hingga kini.
+
+**Ibrah untuk kita.** 1. Ilmu fardu ain wajib bagi setiap orang 2. Jagalah hati, lidah dan mata daripada maksiat 3. Kitab yang ikhlas dibaca merentas benua
+
+**Penutup.** Allah berfirman: "Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?" Episod seterusnya: datuk ulama Ba'alawi yang berhijrah dari Basrah.
+
+### Catatan data
+
+- Al-Habib 'Abdullah bin Husain bin Thahir Ba'alawi; lahir 1191 H di Tarim; wafat 1272 H di al-Masilah.
+- Syarah Sullam: Mirqat Su'ud at-Tashdiq (Nawawi al-Bantani).
+- Ayat az-Zumar 9.
+
+**Rujukan:** Mukadimah Mirqat Su'ud at-Tashdiq (Nawawi al-Bantani); 'Abdullah bin Thahir, riwayat keluarga Bin Thahir.
+
+---
+
+## Episod 213: Imam Ahmad bin 'Isa al-Muhajir
+
+**Hikayat al-Muhajir yang Meninggalkan Basrah Menuju Hadhramaut: Imam Ahmad bin 'Isa rahimahullah**
+
+*Al-Muhajir ilallah* · Irak (Basrah) → Yaman (Husaisah) · ±260–345 H · Musim 21
+
+**Fail:** [`ep213-imam-ahmad-bin-isa-al-muhajir.mp4`](ep213-imam-ahmad-bin-isa-al-muhajir/ep213-imam-ahmad-bin-isa-al-muhajir.mp4) · [`NASKAH.md`](ep213-imam-ahmad-bin-isa-al-muhajir/NASKAH.md) · [`cover-cerah-hd.png`](ep213-imam-ahmad-bin-isa-al-muhajir/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Al-Imam Ahmad bin 'Isa bin Muhammad bin 'Ali al-'Uraidhi, al-Muhajir ilallah |
+| Nama | Ahmad bin 'Isa |
+| Lahir | ±260 H · Basrah |
+| Hijrah | 317 H |
+| Wafat | 345 H · Husaisah |
+| Gelaran | Al-Muhajir ilallah |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: La hawla wa la quwwata illa billah. Beliau meninggalkan Basrah demi menjaga agama keluarganya.
+
+**Biodata.** Inilah Imam Ahmad bin 'Isa al-Muhajir, rahimahullah — datuk ulama Ba'alawi.
+
+**Anak basrah.** Beliau lahir di Basrah sekitar tahun dua ratus enam puluh Hijrah, keturunan Imam Ja'far ash-Shadiq. Beliau dibesarkan dalam keluarga ilmu dan hidup senang, tetapi Basrah dilanda fitnah dan huru-hara.
+
+**Dunia pada zamannya.** 256 H: Imam al-Bukhari wafat. 310 H: Imam ath-Thabari wafat di Baghdad. 317 H: Al-Muhajir berhijrah; Qaramitah menyerang Makkah. 345 H: Al-Muhajir wafat di Husaisah.
+
+**Hijrah 317 h.** Pada tahun tiga ratus tujuh belas Hijrah beliau meninggalkan Basrah bersama keluarga, singgah di Madinah dan menunaikan haji di Makkah.
+
+**Salasilah nasab.** Nenek moyang: Ja'far ash-Shadiq, 'Ali al-'Uraidhi. Anak cucu: 'Ubaidillah, 'Alawi.
+
+**Ke hadhramaut.** Beliau kemudian ke Hadhramaut, menetap di al-Hajrain lalu di Husaisah. Beliau menyebarkan mazhab Ahli Sunnah, membeli tanah, berkebun, dan disegani penduduk.
+
+**Tahukah tuan-tuan?.** Pada tahun hijrahnya, 317 H, kaum Qaramitah menyerang Makkah dan membawa lari Hajar Aswad. Ia hanya dikembalikan lebih dua puluh tahun kemudian.
+
+**Benih ba'alawi.** Cucunya, 'Alawi, menjadi asal nama Ba'alawi. Daripada keturunannya lahir al-Faqih al-Muqaddam, dan anak cucunya tersebar ke India, Afrika dan Nusantara.
+
+**Akhir hayat.** Beliau wafat di Husaisah pada tahun tiga ratus empat puluh lima Hijrah. Beliau digelar al-Muhajir ilallah, orang yang berhijrah kepada Allah.
+
+**Ibrah untuk kita.** 1. Berhijrah demi menjaga agama keluarga 2. Pengorbanan seorang datuk menjadi berkat generasi 3. Ilmu dan akhlak lebih kekal daripada harta
+
+**Penutup.** Allah berfirman: "Sesiapa berhijrah di jalan Allah, nescaya dia mendapati di bumi tempat yang luas dan rezeki." Semoga Allah merahmati mereka semua. Tamat Musim 21: sepuluh ulama, dari Shan'a hingga Tarim. Musim 22: Cahaya Afrika.
+
+### Catatan data
+
+- Ahmad bin 'Isa al-Muhajir; lahir di Basrah sekitar 260 H (tidak pasti); berhijrah 317 H; wafat 345 H di Husaisah, Hadhramaut — al-Masyra' ar-Rawi.
+- Hajar Aswad dibawa lari Qaramitah pada 317 H dan dikembalikan pada 339 H.
+- Ayat an-Nisa' 100.
+
+**Rujukan:** Asy-Syilli, al-Masyra' ar-Rawi; 'Alawi bin Thahir al-Haddad, 'Uqud al-Almas; ath-Thabari dan Ibnu Katsir tentang peristiwa 317 H.
+
+---
+
+## Episod 214: Imam al-Maghili
+
+**Hikayat Alim Tlemcen yang Menasihati Raja-raja Sahara: Imam al-Maghili rahimahullah**
+
+*Penasihat raja* · Algeria (Tlemcen, Touat) · ±831–909 H · Musim 22
+
+**Fail:** [`ep214-imam-al-maghili.mp4`](ep214-imam-al-maghili/ep214-imam-al-maghili.mp4) · [`NASKAH.md`](ep214-imam-al-maghili/NASKAH.md) · [`cover-cerah-hd.png`](ep214-imam-al-maghili/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad bin 'Abd al-Karim bin Muhammad al-Maghili at-Tilimsani |
+| Nama | Muhammad bin 'Abd al-Karim |
+| Lahir | ±831 H · Tlemcen |
+| Wafat | 909 H · Touat |
+| Mazhab | Maliki |
+| Karya | Taj ad-Din |
+
+**Karya:** Taj ad-Din · Ajwibah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Ulama Tlemcen ini menulis nasihat untuk raja Kano dan Gao.
+
+**Biodata.** Inilah Imam al-Maghili, rahimahullah — penasihat raja-raja Sahara.
+
+**Anak tlemcen.** Beliau lahir di Tlemcen, Maghrib Tengah, sekitar tahun lapan ratus tiga puluh satu Hijrah. Beliau belajar al-Qur'an dan fiqh Maliki, dan berguru antaranya dengan 'Abdurrahman ats-Tsa'alibi.
+
+**Dunia pada zamannya.** 857 H: Konstantinopel dibuka Sultan Muhammad al-Fatih. 897 H: Granada, kerajaan Islam terakhir Andalus, jatuh. 898 H: Askia Muhammad memerintah Songhai di Gao. 909 H: Al-Maghili wafat di Touat.
+
+**Ke sahara.** Beliau berpindah ke oasis Touat, mengajar dan berdakwah di Sahara, dan tegas menegakkan hukum syarak.
+
+**Salasilah ilmu.** Guru: 'Abdurrahman ats-Tsa'alibi. Yang menerima nasihatnya: Askia Muhammad, Muhammad Rumfa.
+
+**Kano dan gao.** Beliau menyeberangi Sahara ke Kano dan menasihati Sultan Muhammad Rumfa, lalu menulis Taj ad-Din. Di Gao beliau menjawab soalan Askia Muhammad; jawapannya dikenali sebagai Ajwibat al-Maghili.
+
+**Tahukah tuan-tuan?.** Nasihat al-Maghili kepada Raja Kano, Taj ad-Din, ialah antara kitab tentang pemerintahan Islam yang terawal ditulis untuk Afrika Barat.
+
+**Warisan di afrika barat.** Nasihatnya dibaca raja-raja Hausa dan menjadi rujukan pemerintahan Islam, dipetik kemudiannya oleh Usman dan Fodio.
+
+**Akhir hayat.** Beliau pulang ke Touat dan wafat di sana pada tahun sembilan ratus sembilan Hijrah. Ilmunya merentas Sahara.
+
+**Ibrah untuk kita.** 1. Ulama menasihati pemimpin dengan berani 2. Ilmu sampai jauh melalui musafir 3. Keadilan ialah asas pemerintahan
+
+**Penutup.** Allah berfirman: "Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil." Episod seterusnya: ulama Timbuktu yang dirampas 1,600 kitabnya.
+
+### Catatan data
+
+- Muhammad bin 'Abd al-Karim al-Maghili; lahir di Tlemcen sekitar 831 H (anggaran, tidak pasti); wafat 909 H di Touat.
+- Taj ad-Din fima Yajibu 'ala al-Muluk untuk Sultan Muhammad Rumfa dari Kano; Ajwibah kepada Askia Muhammad dari Songhai.
+- Ayat an-Nisa' 58.
+
+**Rujukan:** Ahmad Baba, Nail al-Ibtihaj; J. Hunwick, Sharia in Songhay: The Replies of al-Maghili to the Questions of Askia al-Hajj Muhammad.
+
+---
+
+## Episod 215: Syeikh Ahmad Baba at-Timbukti
+
+**Hikayat Alim Timbuktu yang Dirampas Kitabnya dan Dibuang ke Marrakesh: Syeikh Ahmad Baba rahimahullah**
+
+*Ulama Timbuktu* · Mali (Araouane, Timbuktu) · 963–1036 H · Musim 22
+
+**Fail:** [`ep215-ahmad-baba-at-timbukti.mp4`](ep215-ahmad-baba-at-timbukti/ep215-ahmad-baba-at-timbukti.mp4) · [`NASKAH.md`](ep215-ahmad-baba-at-timbukti/NASKAH.md) · [`cover-cerah-hd.png`](ep215-ahmad-baba-at-timbukti/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu al-'Abbas Ahmad bin Ahmad bin Ahmad bin 'Umar Aqit at-Timbukti, Ahmad Baba |
+| Nama | Ahmad bin Ahmad |
+| Lahir | 963 H · Araouane |
+| Wafat | 1036 H · Timbuktu |
+| Mazhab | Maliki |
+| Karya | Nail al-Ibtihaj |
+
+**Karya:** Nail al-Ibtihaj · Mi'raj ash-Shu'ud · Kifayat al-Muhtaj
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Dirampas 1,600 kitabnya, dibuang ke Marrakesh, namun ilmunya tetap bersinar.
+
+**Biodata.** Inilah Syeikh Ahmad Baba at-Timbukti, rahimahullah — ulama besar Timbuktu.
+
+**Anak araouane.** Beliau lahir di Araouane, utara Timbuktu, pada tahun sembilan ratus enam puluh tiga Hijrah, dari keluarga ulama Aqit. Beliau dibesarkan di Timbuktu, kota kitab dan ilmu, dan belajar dengan ayah serta bapa saudaranya.
+
+**Dunia pada zamannya.** 963 H: Ahmad Baba lahir; Songhai di puncak kekuatan. 974 H: Sultan Sulaiman al-Qanuni wafat. 999 H: Maghribi menewaskan Songhai di Tondibi. 1036 H: Ahmad Baba wafat di Timbuktu.
+
+**Murid baghayogho.** Beliau berguru dengan Muhammad Baghayogho, membaca kitab fiqh, hadith dan nahu, dan memiliki perpustakaan besar.
+
+**Salasilah ilmu.** Antara guru beliau: Muhammad Baghayogho, Ahmad bin 'Umar. Antara murid beliau: Ulama Fez dan Marrakesh, Penuntut Timbuktu.
+
+**Dibuang ke marrakesh.** Pada tahun sembilan ratus sembilan puluh sembilan Hijrah tentera Maghribi menawan Timbuktu. Beliau ditangkap, kitab-kitabnya dirampas, dan beliau dibawa ke Marrakesh. Di sana beliau tetap mengajar, dan ulama Maghribi berguru dengannya.
+
+**Tahukah tuan-tuan?.** Ahmad Baba berkata, antara yang dirampas daripadanya ialah 1,600 buah kitab, dan dialah yang paling sedikit kitabnya dalam keluarganya.
+
+**Nail al-ibtihaj.** Beliau menyusun Nail al-Ibtihaj, riwayat ulama Maliki, dan menulis Mi'raj ash-Shu'ud, dengan lebih empat puluh karya.
+
+**Akhir hayat.** Beliau kemudian dibebaskan, pulang ke Timbuktu, dan wafat di sana pada tahun seribu tiga puluh enam Hijrah. Pusat manuskrip di Timbuktu kini dinamai sempena beliau.
+
+**Ibrah untuk kita.** 1. Perpustakaan boleh dirampas, ilmu tidak 2. Teruskan mengajar walau dalam ujian 3. Afrika mempunyai warisan ilmu yang agung
+
+**Penutup.** Allah berfirman: "Nun. Demi pena dan apa yang mereka tulis." Episod seterusnya: pendamai kabilah-kabilah Sahara.
+
+### Catatan data
+
+- Ahmad Baba at-Timbukti; lahir 963 H di Araouane; wafat 1036 H di Timbuktu — riwayat diri dalam Nail al-Ibtihaj dan Kifayat al-Muhtaj.
+- Ditawan selepas penaklukan Maghribi (1591 M), dibawa ke Marrakesh 1002 H, kembali 1016 H.
+- Kisah 1,600 kitab daripada kata-kata beliau sendiri seperti dinukil al-Maqqari.
+- Ayat al-Qalam 1.
+
+**Rujukan:** Ahmad Baba, Nail al-Ibtihaj; al-Maqqari, Nafh ath-Thib; as-Sa'di, Tarikh as-Sudan.
+
+---
+
+## Episod 216: Syeikh Sidi al-Mukhtar al-Kunti
+
+**Hikayat Pendamai Kabilah di Padang Sahara: Syeikh Sidi al-Mukhtar al-Kunti rahimahullah**
+
+*Pendamai Sahara* · Mali (Azawad) · 1142–1226 H · Musim 22
+
+**Fail:** [`ep216-sidi-al-mukhtar-al-kunti.mp4`](ep216-sidi-al-mukhtar-al-kunti/ep216-sidi-al-mukhtar-al-kunti.mp4) · [`NASKAH.md`](ep216-sidi-al-mukhtar-al-kunti/NASKAH.md) · [`cover-cerah-hd.png`](ep216-sidi-al-mukhtar-al-kunti/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Sidi al-Mukhtar bin Ahmad bin Abi Bakr al-Kunti al-Wafi |
+| Nama | Al-Mukhtar bin Ahmad |
+| Lahir | 1142 H · Azawad |
+| Wafat | 1226 H · Azawad |
+| Mazhab | Maliki |
+| Kabilah | Kunta |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanallahi wa bihamdih. Kabilah-kabilah Sahara datang kepadanya untuk berdamai.
+
+**Biodata.** Inilah Syeikh Sidi al-Mukhtar al-Kunti, rahimahullah — pendamai kabilah Sahara.
+
+**Anak sahara.** Beliau lahir di Azawad, utara Timbuktu, pada tahun seribu seratus empat puluh dua Hijrah, dari kabilah Kunta yang terkenal berilmu. Ayahnya wafat ketika beliau kecil. Beliau belajar al-Qur'an dan fiqh Maliki, lalu mengembara mencari guru.
+
+**Dunia pada zamannya.** 1142 H: Al-Mukhtar lahir di Azawad. 1168 H: Usman dan Fodio lahir di Gobir. 1206 H: Murtadha az-Zabidi wafat di Kaherah. 1226 H: Al-Mukhtar al-Kunti wafat.
+
+**Mencari guru.** Beliau berguru dengan Syeikh 'Ali bin an-Najib, menerima Thariqah Qadiriyyah, dan menghafal banyak matan ilmu.
+
+**Salasilah ilmu.** Guru: 'Ali bin an-Najib. Zuriat penerus: Sidi Muhammad, Ahmad al-Bakka'i.
+
+**Zawiyah azawad.** Beliau membina zawiyah di Azawad, dan pelajar datang dari merata Sahara. Beliau mendamaikan kabilah yang bertelagah, mengarang kitab fiqh, tasawuf dan adab, dan kafilah dagang meminta perlindungannya.
+
+**Tahukah tuan-tuan?.** Di Sahara, kafilah dagang yang melalui padang pasir sering meminta perlindungan dan doa daripada zawiyah keluarga Kunta.
+
+**Thariqah qadiriyyah.** Beliau menghidupkan Thariqah Qadiriyyah di Sahara; ajarannya sampai ke Senegal dan Nigeria.
+
+**Akhir hayat.** Beliau wafat di Azawad pada tahun seribu dua ratus dua puluh enam Hijrah. Puteranya Sidi Muhammad menggantikannya, dan cucunya Ahmad al-Bakka'i masyhur di Timbuktu.
+
+**Ibrah untuk kita.** 1. Ulama boleh menjadi pendamai masyarakat 2. Padang pasir pun boleh menjadi taman ilmu 3. Didik generasi penerus sebelum pergi
+
+**Penutup.** Allah berfirman: "Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa." Episod seterusnya: adik dan murid Usman dan Fodio.
+
+### Catatan data
+
+- Sidi al-Mukhtar al-Kunti; lahir 1142 H (1729 M) di Azawad; wafat 1226 H (1811 M).
+- Gurunya dalam Qadiriyyah: Syeikh 'Ali bin an-Najib.
+- Petikan 'ash-shulhu khair' daripada Surah an-Nisa' 128, sebagai prinsip, bukan kata-kata beliau.
+- Ayat al-Hujurat 13.
+
+**Rujukan:** Sidi Muhammad al-Kunti, at-Thara'if wa at-Tala'id; A. Batran, The Qadiriyya Brotherhood in West Africa.
+
+---
+
+## Episod 217: Syeikh 'Abdullah bin Fodio
+
+**Hikayat Mufassir Tanah Hausa, Adinda Usman dan Fodio: Syeikh 'Abdullah bin Fodio rahimahullah**
+
+*Mufassir Sokoto* · Nigeria (Degel, Gwandu) · 1180–1245 H · Musim 22
+
+**Fail:** [`ep217-abdullah-bin-fodio.mp4`](ep217-abdullah-bin-fodio/ep217-abdullah-bin-fodio.mp4) · [`NASKAH.md`](ep217-abdullah-bin-fodio/NASKAH.md) · [`cover-cerah-hd.png`](ep217-abdullah-bin-fodio/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | 'Abdullah bin Muhammad Fodio bin 'Utsman al-Fulani |
+| Nama | 'Abdullah bin Muhammad |
+| Lahir | 1180 H · Degel |
+| Wafat | 1245 H · Gwandu |
+| Abang | Usman dan Fodio |
+| Karya | Dhiya' at-Ta'wil |
+
+**Karya:** Dhiya' at-Ta'wil · Dhiya' al-Hukkam · Tazyin al-Waraqat
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Adik dan murid Usman dan Fodio, mufassir dari Sokoto.
+
+**Biodata.** Inilah Syeikh 'Abdullah bin Fodio, rahimahullah — mufassir Sokoto.
+
+**Anak degel.** Beliau lahir di Degel, Gobir, pada tahun seribu seratus lapan puluh Hijrah, adik kepada Usman dan Fodio, dari keluarga Fulani yang berilmu. Beliau belajar al-Qur'an dengan ayahnya, dan abangnya menjadi guru utamanya.
+
+**Dunia pada zamannya.** 1168 H: Usman dan Fodio lahir. 1218 H: Gerakan islah Usman dan Fodio bermula. 1224 H: Kota Sokoto diasaskan. 1245 H: 'Abdullah wafat di Gwandu.
+
+**Murid abangnya.** Beliau membaca tafsir, hadith dan nahu, mahir bahasa Arab dan syair, serta turut berdakwah bersama abangnya.
+
+**Salasilah ilmu.** Antara guru beliau: Usman dan Fodio, Muhammad Fodio. Antara murid beliau: Muhammad Bello, Ulama Gwandu.
+
+**Sokoto.** Apabila gerakan islah bermula di Gobir, beliau menjadi panglima dan penasihat. Beliau mengarang tafsir Dhiya' at-Ta'wil dan menulis tentang adab pemerintah, lalu Kesultanan Sokoto berdiri.
+
+**Tahukah tuan-tuan?.** Tafsir Dhiya' at-Ta'wil karya 'Abdullah bin Fodio ialah antara tafsir al-Qur'an lengkap yang terawal ditulis di Afrika Barat.
+
+**Amir gwandu.** Beliau memimpin wilayah barat dari Gwandu, sambil terus mengajar dan mengarang puluhan karya dalam bahasa Arab.
+
+**Akhir hayat.** Beliau wafat di Gwandu pada tahun seribu dua ratus empat puluh lima Hijrah. Tafsirnya antara yang terawal di Afrika Barat.
+
+**Ibrah untuk kita.** 1. Adik-beradik boleh saling menguatkan dalam ilmu 2. Pemimpin perlu terus belajar dan mengajar 3. Al-Qur'an ditafsir oleh ulama setiap bangsa
+
+**Penutup.** Allah berfirman: "Bacalah dengan nama Tuhanmu yang menciptakan." Episod seterusnya: sultan Sokoto yang mengarang berpuluh kitab.
+
+### Catatan data
+
+- 'Abdullah bin Fodio; lahir 1180 H (1766 M) di Degel; wafat 1245 H (1829 M) di Gwandu.
+- Karya: Dhiya' at-Ta'wil, Dhiya' al-Hukkam, Tazyin al-Waraqat.
+- Ayat al-'Alaq 1.
+
+**Rujukan:** 'Abdullah bin Fodio, Tazyin al-Waraqat (riwayat diri); M. Hiskett, The Sword of Truth; J. Hunwick, Arabic Literature of Africa jilid 2.
+
+---
+
+## Episod 218: Sultan Muhammad Bello
+
+**Hikayat Sultan yang Lebih Banyak Mengarang Kitab daripada Surat Perintah: Sultan Muhammad Bello rahimahullah**
+
+*Sultan Sokoto* · Nigeria (Degel, Wurno) · 1195–1253 H · Musim 22
+
+**Fail:** [`ep218-sultan-muhammad-bello.mp4`](ep218-sultan-muhammad-bello/ep218-sultan-muhammad-bello.mp4) · [`NASKAH.md`](ep218-sultan-muhammad-bello/NASKAH.md) · [`cover-cerah-hd.png`](ep218-sultan-muhammad-bello/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad Bello bin 'Utsman bin Fodio |
+| Nama | Muhammad Bello |
+| Lahir | 1195 H · Degel |
+| Wafat | 1253 H · Wurno |
+| Jawatan | Sultan Sokoto |
+| Karya | Infaq al-Maisur |
+
+**Karya:** Infaq al-Maisur · Al-Ghaits al-Wabl
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma faqqihna fid-din. Sultan yang menulis lebih banyak kitab daripada surat perintah.
+
+**Biodata.** Inilah Sultan Muhammad Bello, rahimahullah — sultan ulama Sokoto.
+
+**Putera usman dan fodio.** Beliau lahir di Degel pada tahun seribu seratus sembilan puluh lima Hijrah, putera Usman dan Fodio. Beliau belajar dengan ayah dan bapa saudaranya, menghafal al-Qur'an dan hadith, dan membesar dalam suasana dakwah.
+
+**Dunia pada zamannya.** 1195 H: Muhammad Bello lahir di Degel. 1224 H: Kota Sokoto diasaskan. 1232 H: Usman dan Fodio wafat; Bello menjadi Sultan. 1253 H: Sultan Bello wafat di Wurno.
+
+**Membina sokoto.** Beliau menyertai gerakan islah ayahnya, membina kota Sokoto pada tahun seribu dua ratus dua puluh empat Hijrah, dan menjadi pentadbir yang cekap.
+
+**Salasilah ilmu.** Antara guru beliau: Usman dan Fodio, 'Abdullah bin Fodio. Antara murid beliau: Al-Hajj 'Umar al-Futi, Ulama Sokoto.
+
+**Sultan sokoto.** Selepas ayahnya wafat, beliau dilantik Sultan Sokoto. Beliau membina masjid, sekolah dan pasar, dan mengarang Infaq al-Maisur, sejarah Afrika Barat dalam bahasa Arab.
+
+**Tahukah tuan-tuan?.** Muhammad Bello menulis berpuluh-puluh kitab, termasuk tentang perubatan. Saudara perempuannya, Nana Asma'u, juga seorang ulama dan penyair.
+
+**Sultan yang mengarang.** Beliau menulis puluhan karya dalam sejarah, fiqh dan perubatan, termasuk tentang adab memerintah. Saudara perempuannya, Nana Asma'u, juga seorang ulama.
+
+**Akhir hayat.** Beliau wafat di Wurno pada tahun seribu dua ratus lima puluh tiga Hijrah, selepas memerintah dua puluh satu tahun.
+
+**Ibrah untuk kita.** 1. Pemimpin yang baik ialah pemimpin yang berilmu 2. Bina kota dengan masjid dan sekolah 3. Catatlah sejarah supaya generasi belajar
+
+**Penutup.** Allah berfirman: "Dan urusan mereka diputuskan dengan musyawarah sesama mereka." Episod seterusnya: dari Futa Toro ke Makkah dan Sokoto.
+
+### Catatan data
+
+- Muhammad Bello; lahir 1195 H (1781 M) di Degel; Sultan Sokoto 1232–1253 H (1817–1837 M); wafat di Wurno.
+- Karya: Infaq al-Maisur, al-Ghaits al-Wabl fi Sirat al-Imam al-'Adl.
+- Nana Asma'u (Ep72) ialah saudara perempuannya.
+- Ayat asy-Syura 38.
+
+**Rujukan:** Muhammad Bello, Infaq al-Maisur; M. Last, The Sokoto Caliphate; J. Hunwick, Arabic Literature of Africa jilid 2.
+
+---
+
+## Episod 219: Al-Hajj 'Umar al-Futi
+
+**Hikayat Alim Futa Toro yang Mengembara ke Makkah dan Sokoto: Al-Hajj 'Umar al-Futi rahimahullah**
+
+*Alim pengembara* · Senegal (Halwar) → Mali (Bandiagara) · ±1211–1280 H · Musim 22
+
+**Fail:** [`ep219-al-hajj-umar-al-futi.mp4`](ep219-al-hajj-umar-al-futi/ep219-al-hajj-umar-al-futi.mp4) · [`NASKAH.md`](ep219-al-hajj-umar-al-futi/NASKAH.md) · [`cover-cerah-hd.png`](ep219-al-hajj-umar-al-futi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Al-Hajj 'Umar bin Sa'id al-Futi Tall |
+| Nama | 'Umar bin Sa'id |
+| Lahir | ±1211 H · Halwar |
+| Wafat | 1280 H · Bandiagara |
+| Asal | Futa Toro |
+| Karya | Rimah Hizb ar-Rahim |
+
+**Karya:** Rimah · Suyuf as-Sa'id
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: La hawla wa la quwwata illa billah. Dari Futa Toro ke Makkah, lalu ke Sokoto, seorang alim pengembara.
+
+**Biodata.** Inilah Al-Hajj 'Umar al-Futi, rahimahullah — pengarang Rimah Hizb ar-Rahim.
+
+**Anak futa toro.** Beliau lahir di Halwar, Futa Toro, sekitar tahun seribu dua ratus sebelas Hijrah. Ayahnya, Sa'id, seorang guru al-Qur'an. Beliau menghafal al-Qur'an sejak kecil, belajar fiqh Maliki dan bahasa Arab, lalu mengembara mencari guru.
+
+**Dunia pada zamannya.** 1232 H: Usman dan Fodio wafat di Sokoto. 1253 H: Sultan Muhammad Bello wafat. 1260 H: Rimah Hizb ar-Rahim siap dikarang. 1280 H: Al-Hajj 'Umar wafat di Bandiagara.
+
+**Haji dan makkah.** Sekitar tahun seribu dua ratus empat puluh tiga Hijrah beliau berangkat haji, bermukim di Makkah dan Madinah, berguru dengan Muhammad al-Ghali, dan pulang dengan gelaran al-Hajj.
+
+**Salasilah ilmu.** Antara guru beliau: Muhammad al-Ghali, Sa'id Tall. Antara murid beliau: Ahmadu bin 'Umar, Ulama Futa.
+
+**Di sokoto.** Beliau singgah lama di Sokoto, dihormati Sultan Muhammad Bello dan berkahwin dengan puterinya. Beliau mengarang Rimah Hizb ar-Rahim dan mengajar di Futa Jallon.
+
+**Tahukah tuan-tuan?.** Dalam perjalanan pulang dari haji, al-Hajj 'Umar bermukim beberapa tahun di Sokoto dan berkahwin dengan puteri Sultan Muhammad Bello.
+
+**Gerakan di sudan barat.** Beliau kemudian memimpin gerakan dari Dinguiraye, menguasai Segou dan Hamdullahi, dan pemerintahannya meluas di Sudan Barat.
+
+**Akhir hayat.** Beliau wafat di tebing Bandiagara pada tahun seribu dua ratus lapan puluh Hijrah, ketika dikepung, dan hilang dalam gua. Kitab Rimah masih dibaca di Afrika Barat.
+
+**Ibrah untuk kita.** 1. Ibadah haji boleh menjadi perjalanan ilmu 2. Menuntut ilmu memerlukan pengembaraan 3. Sejarah tokoh perlu dibaca dengan adil
+
+**Penutup.** Allah berfirman: "Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami." Episod seterusnya: ulama Senegal yang dibuang ke Gabon.
+
+### Catatan data
+
+- Al-Hajj 'Umar bin Sa'id al-Futi Tall; lahir sekitar 1211 H (1796/97 M) di Halwar; wafat 1280 H (1864 M) dekat Bandiagara.
+- Haji sekitar 1828–1830 M; gurunya di Makkah Muhammad al-Ghali.
+- Peperangannya di Sudan Barat diperselisihkan oleh sejarawan; video hanya menyebut faktanya secara ringkas.
+- Ayat al-'Ankabut 69.
+
+**Rujukan:** Al-Hajj 'Umar, Rimah Hizb ar-Rahim; D. Robinson, The Holy War of Umar Tal; J. Hunwick, Arabic Literature of Africa jilid 4.
+
+---
+
+## Episod 220: Syeikh Ahmadu Bamba
+
+**Hikayat Alim Senegal yang Dibuang ke Gabon dan Membalas dengan Syair: Syeikh Ahmadu Bamba rahimahullah**
+
+*Pengasas Touba* · Senegal (Mbacké, Touba) · 1270–1346 H · Musim 22
+
+**Fail:** [`ep220-syeikh-ahmadu-bamba.mp4`](ep220-syeikh-ahmadu-bamba/ep220-syeikh-ahmadu-bamba.mp4) · [`NASKAH.md`](ep220-syeikh-ahmadu-bamba/NASKAH.md) · [`cover-cerah-hd.png`](ep220-syeikh-ahmadu-bamba/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ahmad bin Muhammad bin Habibullah al-Mbakki, Ahmadu Bamba |
+| Nama | Ahmad bin Muhammad |
+| Lahir | 1270 H · Mbacké |
+| Wafat | 1346 H · Diourbel |
+| Kota | Pengasas Touba |
+| Karya | Masalik al-Jinan |
+
+**Karya:** Masalik al-Jinan · Mawahib al-Quddus
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Raditu billahi rabba. Dibuang bertahun-tahun oleh penjajah, beliau membalas dengan syair dan doa.
+
+**Biodata.** Inilah Syeikh Ahmadu Bamba, rahimahullah — ulama dan penyair Senegal.
+
+**Anak mbacké.** Beliau lahir di Mbacké, Senegal, pada tahun seribu dua ratus tujuh puluh Hijrah. Ayahnya, Momar Anta Saly, seorang qadhi. Beliau menghafal al-Qur'an sejak kecil, belajar fiqh, nahu dan tasawuf, dan gemar menyendiri untuk beribadah.
+
+**Dunia pada zamannya.** 1270 H: Ahmadu Bamba lahir. 1304 H: Kota Touba diasaskan. 1313 H: Dibuang ke Gabon oleh Perancis. 1346 H: Syeikh Ahmadu Bamba wafat.
+
+**Mengasaskan touba.** Beliau mengajar murid yang ramai dan mengasaskan kota Touba pada tahun seribu tiga ratus empat Hijrah, menyeru kepada ilmu, kerja dan ibadah.
+
+**Salasilah ilmu.** Antara guru beliau: Momar Anta Saly, Ulama Mauritania. Antara murid beliau: Ibrahima Fall, Mamadou Moustapha.
+
+**Dibuang ke gabon.** Penjajah Perancis bimbang akan pengaruhnya, lalu membuangnya ke Gabon. Di pembuangan beliau menulis ribuan bait syair dan tetap menolak kekerasan; kemudian beliau dibuang lagi ke Mauritania.
+
+**Tahukah tuan-tuan?.** Semasa di pembuangan, Syeikh Ahmadu Bamba dikatakan menulis ribuan bait syair memuji Allah dan Rasul-Nya, tanpa menyeru kepada kekerasan.
+
+**Masalik al-jinan.** Masalik al-Jinan ialah syair tasawufnya, dan qasidahnya memuji Rasulullah ﷺ. Murid-muridnya membina masjid besar Touba.
+
+**Akhir hayat.** Beliau wafat di Diourbel pada tahun seribu tiga ratus empat puluh enam Hijrah dan dikebumikan di Touba. Syairnya masih dilagukan di Senegal.
+
+**Ibrah untuk kita.** 1. Balaslah kezaliman dengan sabar dan doa 2. Kerja dan ibadah sama-sama mulia 3. Seni syair boleh menjadi jalan dakwah
+
+**Penutup.** Allah berfirman: "Antara tanda kekuasaan-Nya: langit, bumi, dan perbezaan bahasa serta warna kulitmu." Episod seterusnya: ulama Kaolack yang muridnya berjuta di Afrika.
+
+### Catatan data
+
+- Ahmadu Bamba; lahir 1270 H (1853 M) di Mbacké; dibuang ke Gabon 1895–1902 M dan ke Mauritania 1903–1907 M; wafat 1346 H (1927 M) di Diourbel; dimakamkan di Touba.
+- 'Ribuan bait syair' ialah anggaran yang biasa disebut dalam riwayat beliau.
+- Ayat ar-Rum 22.
+
+**Rujukan:** C. A. Babou, Fighting the Greater Jihad; J. Hunwick, Arabic Literature of Africa jilid 4.
+
+---
+
+## Episod 221: Syeikh Ibrahim Niasse
+
+**Hikayat Alim Kaolack yang Muridnya Berjuta di Afrika: Syeikh Ibrahim Niasse rahimahullah**
+
+*Ulama Kaolack* · Senegal (Taiba, Kaolack) · 1318–1395 H · Musim 22
+
+**Fail:** [`ep221-syeikh-ibrahim-niasse.mp4`](ep221-syeikh-ibrahim-niasse/ep221-syeikh-ibrahim-niasse.mp4) · [`NASKAH.md`](ep221-syeikh-ibrahim-niasse/NASKAH.md) · [`cover-cerah-hd.png`](ep221-syeikh-ibrahim-niasse/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ibrahim bin 'Abdullah Niasse al-Kawlakhi |
+| Nama | Ibrahim bin 'Abdullah |
+| Lahir | 1318 H · Taiba |
+| Wafat | 1395 H · London |
+| Makam | Kaolack |
+| Karya | Kasyif al-Ilbas |
+
+**Karya:** Kasyif al-Ilbas · Diwan
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad. Jutaan orang di Afrika Barat menuntut ilmu melalui murid-muridnya.
+
+**Biodata.** Inilah Syeikh Ibrahim Niasse, rahimahullah — ulama Kaolack, Senegal.
+
+**Anak taiba.** Beliau lahir di Taiba Niassène, Senegal, pada tahun seribu tiga ratus lapan belas Hijrah. Ayahnya, al-Hajj 'Abdullah Niasse, seorang ulama. Beliau menghafal al-Qur'an sejak kecil, belajar fiqh, nahu dan sastera Arab, dan mahir bersyair.
+
+**Dunia pada zamannya.** 1318 H: Ibrahim Niasse lahir. 1346 H: Ahmadu Bamba wafat. 1379 H: Senegal merdeka daripada Perancis. 1395 H: Syeikh Ibrahim Niasse wafat.
+
+**Madinah baye.** Beliau mengasaskan Madinah Baye di Kaolack, mengajar al-Qur'an dan ilmu agama, dan murid datang dari pelbagai negeri.
+
+**Salasilah ilmu.** Antara guru beliau: Al-Hajj 'Abdullah Niasse. Antara murid beliau: Amir 'Abdullahi Bayero, Ulama Ghana dan Niger.
+
+**Ke kano dan dunia.** Pada tahun seribu tiga ratus lima puluh enam Hijrah beliau bertemu Amir Kano di Makkah, lalu ramai ulama Nigeria berguru dengannya. Beliau mengarang Kasyif al-Ilbas dan pernah mengimami solat di al-Azhar.
+
+**Tahukah tuan-tuan?.** Pertemuan Syeikh Ibrahim Niasse dengan Amir Kano di Makkah pada 1356 H membuka jalan dakwahnya ke Nigeria, tempat muridnya paling ramai.
+
+**Murid merentas benua.** Murid-muridnya tersebar di Nigeria, Ghana dan Niger, membina sekolah al-Qur'an di merata kampung.
+
+**Akhir hayat.** Beliau wafat di London pada tahun seribu tiga ratus sembilan puluh lima Hijrah, dan jenazahnya dibawa pulang ke Madinah Baye, Kaolack.
+
+**Ibrah untuk kita.** 1. Satu pertemuan boleh membuka dakwah ke seluruh negeri 2. Ajarlah al-Qur'an hingga ke kampung-kampung 3. Ilmu menyatukan pelbagai bangsa
+
+**Penutup.** Allah berfirman: "Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa." Episod seterusnya: ulama Komoro yang membina Masjid Riyadha di Lamu.
+
+### Catatan data
+
+- Ibrahim Niasse; lahir 1318 H (1900 M) di Taiba Niassène; wafat 1395 H (1975 M) di London; dimakamkan di Madinah Baye, Kaolack.
+- Bertemu Amir 'Abdullahi Bayero dari Kano di Makkah pada 1937 M.
+- Ayat al-Hujurat 13.
+
+**Rujukan:** R. Seesemann, The Divine Flood: Ibrahim Niasse and the Roots of a Twentieth-Century Sufi Revival; J. Hunwick, Arabic Literature of Africa jilid 4.
+
+---
+
+## Episod 222: Habib Saleh Jamal al-Lail
+
+**Hikayat Alim Komoro yang Mendirikan Masjid Riyadha di Pulau Lamu: Habib Saleh Jamal al-Lail rahimahullah**
+
+*Ulama Lamu* · Komoro → Kenya (Lamu) · ±1270–1354 H · Musim 22
+
+**Fail:** [`ep222-habib-saleh-lamu.mp4`](ep222-habib-saleh-lamu/ep222-habib-saleh-lamu.mp4) · [`NASKAH.md`](ep222-habib-saleh-lamu/NASKAH.md) · [`cover-cerah-hd.png`](ep222-habib-saleh-lamu/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Al-Habib Shalih bin 'Alawi bin 'Abdullah Jamal al-Lail, Habib Swaleh |
+| Nama | Shalih bin 'Alawi |
+| Lahir | ±1270 H · Komoro |
+| Wafat | 1354 H · Lamu |
+| Masjid | Riyadha, Lamu |
+| Dikenali | Habib Swaleh |
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad. Masjid Riyadha di Lamu menjadi pusat ilmu Afrika Timur.
+
+**Biodata.** Inilah Habib Saleh Jamal al-Lail, rahimahullah — ulama Lamu, Kenya.
+
+**Anak komoro.** Beliau lahir di Pulau Komoro sekitar tahun seribu dua ratus tujuh puluh Hijrah, keturunan Ba'alawi dari Hadhramaut. Beliau belajar al-Qur'an dengan keluarganya dan ulama Komoro, lalu belayar ke Afrika Timur.
+
+**Dunia pada zamannya.** 1278 H: Kesultanan Zanzibar berpisah daripada Oman. 1313 H: Pesisir Kenya menjadi naungan British. 1354 H: Habib Saleh wafat di Lamu.
+
+**Ke lamu.** Beliau tiba di Pulau Lamu, Kenya, mengajar al-Qur'an kepada orang miskin dan menerima murid tanpa mengira darjat.
+
+**Salasilah ilmu.** Antara guru beliau: Ulama Komoro, Ulama Ba'alawi. Antara murid beliau: Habib Ahmad Badawi, Ulama pesisir Swahili.
+
+**Masjid riyadha.** Beliau membina Masjid Riyadha, yang menjadi pusat pengajian Afrika Timur, dan menghidupkan majlis Maulid Lamu. Pelajar datang dari Kenya, Tanzania dan Uganda.
+
+**Tahukah tuan-tuan?.** Habib Saleh dikenali kerana mengajar golongan miskin dan hamba yang dimerdekakan, yang sebelumnya jarang diberi peluang belajar.
+
+**Maulid lamu.** Maulid tahunan Lamu menghimpun ribuan orang, dengan qasidah dalam bahasa Arab dan Swahili, dan diteruskan anak cucunya hingga kini.
+
+**Akhir hayat.** Beliau wafat di Lamu pada tahun seribu tiga ratus lima puluh empat Hijrah dan dimakamkan berhampiran Masjid Riyadha.
+
+**Ibrah untuk kita.** 1. Ilmu hak semua orang, kaya atau miskin 2. Masjid ialah pusat ilmu dan masyarakat 3. Cinta Rasulullah ﷺ menyatukan umat
+
+**Penutup.** Allah berfirman: "Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam." Episod seterusnya: penterjemah al-Qur'an ke bahasa Swahili.
+
+### Catatan data
+
+- Habib Shalih bin 'Alawi Jamal al-Lail (Habib Swaleh); lahir di Komoro sekitar 1853 M (±1270 H); wafat 1935 M (1354 H) di Lamu.
+- Masjid Riyadha diasaskan sekitar 1900 M (±1319 H).
+- Ayat al-Anbiya' 107.
+
+**Rujukan:** 'Abdullah Saleh al-Farsy, Baadhi ya Wanavyuoni wa Kishafi wa Mashariki ya Afrika; A. H. el-Zein, The Sacred Meadows.
+
+---
+
+## Episod 223: Syeikh 'Abdullah Saleh al-Farsy
+
+**Hikayat Alim Zanzibar yang Membawa Makna al-Qur'an ke Lidah Swahili: Syeikh 'Abdullah Saleh al-Farsy rahimahullah**
+
+*Penterjemah al-Qur'an* · Tanzania (Zanzibar) → Oman (Muscat) · 1330–1402 H · Musim 22
+
+**Fail:** [`ep223-syeikh-abdullah-saleh-al-farsy.mp4`](ep223-syeikh-abdullah-saleh-al-farsy/ep223-syeikh-abdullah-saleh-al-farsy.mp4) · [`NASKAH.md`](ep223-syeikh-abdullah-saleh-al-farsy/NASKAH.md) · [`cover-cerah-hd.png`](ep223-syeikh-abdullah-saleh-al-farsy/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | 'Abdullah bin Shalih bin Muhammad al-Farsy |
+| Nama | 'Abdullah bin Shalih |
+| Lahir | 1330 H · Zanzibar |
+| Wafat | 1402 H · Muscat |
+| Jawatan | Ketua Qadhi Kenya |
+| Karya | Qurani Takatifu |
+
+**Karya:** Qurani Takatifu · Baadhi ya Wanavyuoni
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Jutaan orang Afrika Timur membaca makna al-Qur'an melalui terjemahannya.
+
+**Biodata.** Inilah Syeikh 'Abdullah Saleh al-Farsy, rahimahullah — penterjemah al-Qur'an ke bahasa Swahili.
+
+**Anak zanzibar.** Beliau lahir di Zanzibar pada tahun seribu tiga ratus tiga puluh Hijrah. Beliau menghafal al-Qur'an sejak kecil, berguru dengan ulama Zanzibar antaranya Syeikh 'Abdullah Bakathir, dan belajar juga di sekolah moden.
+
+**Dunia pada zamannya.** 1330 H: 'Abdullah Saleh al-Farsy lahir. 1380 H: Tanganyika merdeka; Zanzibar menyusul. 1388 H: Qurani Takatifu diterbitkan. 1402 H: Syeikh al-Farsy wafat di Muscat.
+
+**Guru dan qadhi.** Beliau menjadi guru dan kemudian qadhi di Zanzibar, serta menulis kitab dalam bahasa Swahili.
+
+**Salasilah ilmu.** Antara guru beliau: 'Abdullah Bakathir, Burhan Mkelle. Antara murid beliau: Ulama Kenya dan Tanzania, Pembaca Qurani Takatifu.
+
+**Qurani takatifu.** Beliau menterjemah makna al-Qur'an ke bahasa Swahili; Qurani Takatifu terbit pada tahun seribu tiga ratus lapan puluh lapan Hijrah. Beliau kemudian dilantik Ketua Qadhi Kenya di Mombasa.
+
+**Tahukah tuan-tuan?.** Bahasa Swahili dituturkan oleh lebih seratus juta orang di Afrika Timur, dan Qurani Takatifu antara terjemahan makna al-Qur'an yang paling luas dibaca dalam bahasa itu.
+
+**Sejarah ulama.** Beliau menulis riwayat ulama Syafi'i Afrika Timur, menyelamatkan sejarah pesisir Swahili, dengan lebih tiga puluh karya.
+
+**Akhir hayat.** Beliau bersara ke Oman dan wafat di Muscat pada tahun seribu empat ratus dua Hijrah. Terjemahannya masih dicetak dan dibaca.
+
+**Ibrah untuk kita.** 1. Sampaikan makna al-Qur'an dalam bahasa umat 2. Catatlah sejarah ulama tempatan 3. Ilmu dan jawatan ialah amanah
+
+**Penutup.** Allah berfirman: "Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya." Semoga Allah merahmati mereka semua. Tamat Musim 22: sepuluh ulama, dari Tlemcen hingga Zanzibar. Musim 23: Pelita Benua Hindi.
+
+### Catatan data
+
+- 'Abdullah Saleh al-Farsy; lahir 1330 H (1912 M) di Zanzibar; Ketua Qadhi Kenya 1968–1980 M; wafat 1402 H (1982 M) di Muscat.
+- Qurani Takatifu terbit 1969 M (±1388 H).
+- Ayat Yusuf 2.
+
+**Rujukan:** 'Abdullah Saleh al-Farsy, Baadhi ya Wanavyuoni wa Kishafi wa Mashariki ya Afrika; R. Loimeier, Between Social Skills and Marketable Skills.
+
+---
+
+## Episod 224: Syeikh Rahmatullah al-Kairanawi
+
+**Hikayat Alim Kairana Pengasas Madrasah Saulatiyah di Tanah Suci: Syeikh Rahmatullah al-Kairanawi rahimahullah**
+
+*Pengasas Saulatiyah* · India (Kairana) → Arab Saudi (Makkah) · 1233–1308 H · Musim 23
+
+**Fail:** [`ep224-syeikh-rahmatullah-al-kairanawi.mp4`](ep224-syeikh-rahmatullah-al-kairanawi/ep224-syeikh-rahmatullah-al-kairanawi.mp4) · [`NASKAH.md`](ep224-syeikh-rahmatullah-al-kairanawi/NASKAH.md) · [`cover-cerah-hd.png`](ep224-syeikh-rahmatullah-al-kairanawi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Rahmatullah bin Khalil ar-Rahman al-'Utsmani al-Kairanawi al-Hindi |
+| Nama | Rahmatullah bin Khalil |
+| Lahir | 1233 H · Kairana |
+| Wafat | 1308 H · Makkah |
+| Madrasah | Saulatiyah |
+| Karya | Izhar al-Haqq |
+
+**Karya:** Izhar al-Haqq · Izalat al-Auham
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Madrasah yang diasaskannya di Makkah melahirkan ramai ulama Nusantara.
+
+**Biodata.** Inilah Syeikh Rahmatullah al-Kairanawi, rahimahullah — pengasas Madrasah Saulatiyah, Makkah.
+
+**Anak kairana.** Beliau lahir di Kairana, India, pada tahun seribu dua ratus tiga puluh tiga Hijrah, keturunan Sayyidina 'Utsman bin 'Affan. Beliau menghafal al-Qur'an sejak kecil, belajar di Delhi dan Lucknow, dan mahir bahasa Arab, Parsi serta perbandingan agama.
+
+**Dunia pada zamannya.** 1233 H: Rahmatullah lahir di Kairana. 1273 H: Peristiwa 1857 M di India. 1291 H: Madrasah Saulatiyah diasaskan di Makkah. 1308 H: Syeikh Rahmatullah wafat di Makkah.
+
+**Perdebatan agra.** Ketika mubaligh Kristian giat di India, beliau berdebat dengan paderi Pfander di Agra pada tahun seribu dua ratus tujuh puluh Hijrah, dan dikenali sebagai pembela akidah.
+
+**Salasilah ilmu.** Antara guru beliau: Ulama Delhi, Ulama Lucknow. Antara murid beliau: Ulama Saulatiyah, Pelajar Jawi.
+
+**Hijrah ke makkah.** Selepas peristiwa 1857 Masihi, beliau diburu British lalu berhijrah ke Makkah. Di sana beliau mengarang Izhar al-Haqq atas jemputan Sultan 'Uthmaniyyah, dan mengasaskan Madrasah Saulatiyah pada tahun seribu dua ratus sembilan puluh satu Hijrah.
+
+**Tahukah tuan-tuan?.** Madrasah Saulatiyah di Makkah dinamai sempena Saulat an-Nisa' Begum, seorang dermawan wanita dari Calcutta yang membiayai pembinaannya.
+
+**Madrasah saulatiyah.** Madrasah itu dinamai sempena dermawan Saulat an-Nisa'. Pelajar datang dari India, Jawi dan Afrika, dan ramai ulama Nusantara belajar di sana.
+
+**Akhir hayat.** Beliau wafat di Makkah pada tahun seribu tiga ratus lapan Hijrah dan dikebumikan di Ma'la. Madrasah Saulatiyah masih berdiri hingga kini.
+
+**Ibrah untuk kita.** 1. Pertahankan akidah dengan ilmu dan hujah 2. Hijrah boleh membuka jalan dakwah baharu 3. Wakaf pendidikan memberi pahala berpanjangan
+
+**Penutup.** Allah berfirman: "Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik." Episod seterusnya: wafat sebelum empat puluh, meninggalkan lebih seratus kitab.
+
+### Catatan data
+
+- Rahmatullah al-Kairanawi; lahir 1233 H (1818 M) di Kairana; wafat 1308 H (1891 M) di Makkah.
+- Perdebatan dengan Karl Pfander di Agra pada 1854 M (1270 H).
+- Izhar al-Haqq ditulis 1280 H; Madrasah Saulatiyah diasaskan 1291 H (1874 M).
+- Ayat an-Nahl 125.
+
+**Rujukan:** 'Abd al-Hayy al-Hasani, Nuzhat al-Khawathir; M. Salim, mukadimah tahqiq Izhar al-Haqq.
+
+---
+
+## Episod 225: Imam 'Abd al-Hayy al-Laknawi
+
+**Hikayat Muhaddith Lucknow yang Pendek Umurnya tetapi Panjang Ilmunya: Imam 'Abd al-Hayy al-Laknawi rahimahullah**
+
+*Muhaddith Lucknow* · India (Banda, Lucknow) · 1264–1304 H · Musim 23
+
+**Fail:** [`ep225-imam-abd-al-hayy-al-laknawi.mp4`](ep225-imam-abd-al-hayy-al-laknawi/ep225-imam-abd-al-hayy-al-laknawi.mp4) · [`NASKAH.md`](ep225-imam-abd-al-hayy-al-laknawi/NASKAH.md) · [`cover-cerah-hd.png`](ep225-imam-abd-al-hayy-al-laknawi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu al-Hasanat Muhammad 'Abd al-Hayy bin 'Abd al-Halim al-Anshari al-Laknawi |
+| Nama | 'Abd al-Hayy bin 'Abd al-Halim |
+| Lahir | 1264 H · Banda |
+| Wafat | 1304 H · Lucknow |
+| Usia | 39 tahun |
+| Karya | Lebih 100 kitab |
+
+**Karya:** At-Ta'liq al-Mumajjad · Al-Fawa'id al-Bahiyyah · Ar-Raf' wa at-Takmil
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Wafat sebelum usia empat puluh, meninggalkan lebih seratus kitab.
+
+**Biodata.** Inilah Imam 'Abd al-Hayy al-Laknawi, rahimahullah — muhaddith Lucknow.
+
+**Anak banda.** Beliau lahir di Banda, India, pada tahun seribu dua ratus enam puluh empat Hijrah, dari keluarga Farangi Mahal yang berilmu. Beliau menghafal al-Qur'an pada usia sepuluh, belajar dengan ayahnya, dan menamatkan pengajian pada usia tujuh belas.
+
+**Dunia pada zamannya.** 1264 H: 'Abd al-Hayy lahir di Banda. 1273 H: Peristiwa 1857 M di India. 1283 H: Darul 'Ulum Deoband diasaskan. 1304 H: Imam al-Laknawi wafat di Lucknow.
+
+**Hyderabad.** Beliau mengikut ayahnya ke Hyderabad, mengajar dan mula mengarang, serta menguasai fiqh Hanafi dan hadith.
+
+**Salasilah ilmu.** Antara guru beliau: 'Abd al-Halim al-Laknawi, Ahmad Zaini Dahlan. Antara murid beliau: Ulama Lucknow, Pengkaji hadith.
+
+**Haji dan ijazah.** Beliau menunaikan haji ke Makkah dan berguru dengan Sayyid Ahmad Zaini Dahlan. Beliau mengarang at-Ta'liq al-Mumajjad, syarah Muwaththa' riwayat Imam Muhammad, lalu pulang ke Lucknow.
+
+**Tahukah tuan-tuan?.** Imam al-Laknawi wafat dalam usia tiga puluh sembilan tahun, namun meninggalkan lebih seratus karya dalam hadith, fiqh dan riwayat ulama.
+
+**Lebih seratus kitab.** Antara karyanya al-Fawa'id al-Bahiyyah tentang riwayat ulama Hanafi, dan ar-Raf' wa at-Takmil dalam ilmu jarh dan ta'dil. Beliau dikenali adil dan tidak taksub mazhab.
+
+**Akhir hayat.** Beliau wafat di Lucknow pada tahun seribu tiga ratus empat Hijrah, dalam usia tiga puluh sembilan tahun. Karyanya dikaji di seluruh dunia Islam.
+
+**Ibrah untuk kita.** 1. Usia pendek boleh penuh berkat 2. Adil terhadap pendapat mazhab lain 3. Manfaatkan masa muda untuk ilmu
+
+**Penutup.** Allah berfirman: "Allah meninggikan orang beriman dan orang berilmu beberapa darjat." Episod seterusnya: madrasah yang bermula di bawah pohon delima.
+
+### Catatan data
+
+- Abu al-Hasanat 'Abd al-Hayy al-Laknawi; lahir 1264 H (1848 M) di Banda; wafat 1304 H (1886 M) di Lucknow.
+- Berguru dengan Sayyid Ahmad Zaini Dahlan di Makkah (Ep200).
+- Ayat al-Mujadilah 11.
+
+**Rujukan:** Al-Laknawi, an-Nafi' al-Kabir (riwayat diri); 'Abd al-Hayy al-Hasani, Nuzhat al-Khawathir; 'Abd al-Fattah Abu Ghuddah, mukadimah tahqiq.
+
+---
+
+## Episod 226: Syeikh Muhammad Qasim an-Nanautawi
+
+**Hikayat Alim yang Mendirikan Madrasah di Bawah Pohon Delima: Syeikh Muhammad Qasim an-Nanautawi rahimahullah**
+
+*Pengasas Deoband* · India (Nanauta, Deoband) · 1248–1297 H · Musim 23
+
+**Fail:** [`ep226-syeikh-muhammad-qasim-an-nanautawi.mp4`](ep226-syeikh-muhammad-qasim-an-nanautawi/ep226-syeikh-muhammad-qasim-an-nanautawi.mp4) · [`NASKAH.md`](ep226-syeikh-muhammad-qasim-an-nanautawi/NASKAH.md) · [`cover-cerah-hd.png`](ep226-syeikh-muhammad-qasim-an-nanautawi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad Qasim bin Asad 'Ali an-Nanautawi |
+| Nama | Muhammad Qasim |
+| Lahir | 1248 H · Nanauta |
+| Wafat | 1297 H · Deoband |
+| Madrasah | Darul 'Ulum |
+| Karya | Hujjat al-Islam |
+
+**Karya:** Hujjat al-Islam · Taqrir-i Dilpazir
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Madrasah yang bermula di bawah pohon delima kini terkenal di seluruh dunia.
+
+**Biodata.** Inilah Syeikh Qasim an-Nanautawi, rahimahullah — pengasas Darul 'Ulum Deoband.
+
+**Anak nanauta.** Beliau lahir di Nanauta, India, pada tahun seribu dua ratus empat puluh lapan Hijrah, dari keluarga keturunan Sayyidina Abu Bakr. Beliau menghafal al-Qur'an sejak kecil, belajar di Deoband dan Saharanpur, dan dikenali cerdas sejak muda.
+
+**Dunia pada zamannya.** 1248 H: Qasim lahir di Nanauta. 1273 H: Peristiwa 1857 M di India. 1283 H: Darul 'Ulum Deoband diasaskan. 1297 H: Syeikh Qasim wafat di Deoband.
+
+**Delhi.** Di Delhi beliau belajar dengan Mamluk 'Ali dan mengambil hadith daripada Syah 'Abd al-Ghani ad-Dihlawi, lalu bekerja menyunting kitab hadith.
+
+**Salasilah ilmu.** Antara guru beliau: Mamluk 'Ali, Syah 'Abd al-Ghani. Antara murid beliau: Mahmud Hasan, Ulama Deoband.
+
+**Darul 'ulum deoband.** Selepas peristiwa 1857 Masihi, beliau mengasaskan Darul 'Ulum Deoband pada tahun seribu dua ratus lapan puluh tiga Hijrah. Ia bermula di bawah pohon delima di Masjid Chatta, dengan seorang guru dan seorang murid, dibiayai derma orang ramai.
+
+**Tahukah tuan-tuan?.** Darul 'Ulum Deoband bermula pada 1283 H di bawah pohon delima di Masjid Chatta, dengan seorang guru dan seorang murid, kedua-duanya bernama Mahmud.
+
+**Dakwah dan hujah.** Beliau berhujah dalam perbahasan agama, mengarang Hujjat al-Islam, dan mengasaskan madrasah di kota-kota lain.
+
+**Akhir hayat.** Beliau wafat di Deoband pada tahun seribu dua ratus sembilan puluh tujuh Hijrah, dalam usia empat puluh sembilan tahun. Darul 'Ulum melahirkan ribuan ulama.
+
+**Ibrah untuk kita.** 1. Usaha besar bermula dengan langkah kecil 2. Madrasah berdiri dengan derma umat 3. Ilmu ialah benteng sesuatu bangsa
+
+**Penutup.** Allah berfirman: "Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?" Episod seterusnya: muhaddith Gangoh yang mengajar Kutub Sittah.
+
+### Catatan data
+
+- Muhammad Qasim an-Nanautawi; lahir 1248 H (1832 M) di Nanauta; wafat 1297 H (1880 M) di Deoband.
+- Darul 'Ulum Deoband diasaskan 15 Muharram 1283 H (30 Mei 1866 M); guru pertama Mulla Mahmud, murid pertama Mahmud Hasan.
+- Ayat at-Taubah 122.
+
+**Rujukan:** Muhammad Ya'qub an-Nanautawi, Sawanih Qasimi; B. D. Metcalf, Islamic Revival in British India: Deoband, 1860–1900.
+
+---
+
+## Episod 227: Syeikh Rasyid Ahmad al-Gangohi
+
+**Hikayat Muhaddith Gangoh yang Mengajar Kitab Enam Setiap Tahun: Syeikh Rasyid Ahmad al-Gangohi rahimahullah**
+
+*Muhaddith Gangoh* · India (Gangoh) · 1244–1323 H · Musim 23
+
+**Fail:** [`ep227-syeikh-rasyid-ahmad-al-gangohi.mp4`](ep227-syeikh-rasyid-ahmad-al-gangohi/ep227-syeikh-rasyid-ahmad-al-gangohi.mp4) · [`NASKAH.md`](ep227-syeikh-rasyid-ahmad-al-gangohi/NASKAH.md) · [`cover-cerah-hd.png`](ep227-syeikh-rasyid-ahmad-al-gangohi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Rasyid Ahmad bin Hidayat Ahmad al-Anshari al-Gangohi |
+| Nama | Rasyid Ahmad |
+| Lahir | 1244 H · Gangoh |
+| Wafat | 1323 H · Gangoh |
+| Bidang | Hadith dan fiqh |
+| Karya | Fatawa Rasyidiyyah |
+
+**Karya:** Al-Kaukab ad-Durri · Lami' ad-Darari · Fatawa Rasyidiyyah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma faqqihna fid-din. Beliau mengajar Kutub Sittah dalam satu tahun.
+
+**Biodata.** Inilah Syeikh Rasyid Ahmad al-Gangohi, rahimahullah — muhaddith Gangoh.
+
+**Anak gangoh.** Beliau lahir di Gangoh, India, pada tahun seribu dua ratus empat puluh empat Hijrah. Ayahnya wafat ketika beliau kecil, lalu beliau dibesarkan ibu dan datuknya. Beliau menghafal al-Qur'an, belajar Parsi, lalu ke Delhi menuntut ilmu.
+
+**Dunia pada zamannya.** 1244 H: Rasyid Ahmad lahir di Gangoh. 1283 H: Darul 'Ulum Deoband diasaskan. 1297 H: Qasim an-Nanautawi wafat. 1323 H: Syeikh Rasyid Ahmad wafat.
+
+**Delhi.** Di Delhi beliau belajar bersama Qasim an-Nanautawi, berguru dengan Mamluk 'Ali, dan mengambil hadith daripada Syah 'Abd al-Ghani.
+
+**Salasilah ilmu.** Antara guru beliau: Mamluk 'Ali, Syah 'Abd al-Ghani. Antara murid beliau: Khalil Ahmad, Yahya al-Kandahlawi.
+
+**Muhaddith gangoh.** Beliau pulang dan mengajar di Gangoh, mengajar Kutub Sittah setiap tahun. Murid datang dari seluruh India, dan beliau menjadi penaung Darul 'Ulum Deoband.
+
+**Tahukah tuan-tuan?.** Syeikh Rasyid Ahmad dikatakan mengajar keenam-enam kitab Kutub Sittah setiap tahun, dan pengajian Tirmidzinya dicatat murid lalu dicetak sebagai al-Kaukab ad-Durri.
+
+**Fatwa dan pengajian.** Fatwanya dihimpun dalam Fatawa Rasyidiyyah. Pengajian Tirmidzinya dicatat dalam al-Kaukab ad-Durri dan pengajian Bukharinya dalam Lami' ad-Darari.
+
+**Akhir hayat.** Pada usia tua matanya buta. Beliau wafat di Gangoh pada tahun seribu tiga ratus dua puluh tiga Hijrah. Muridnya menjadi guru hadith di seluruh India.
+
+**Ibrah untuk kita.** 1. Guru yang istiqamah melahirkan ramai guru 2. Catatlah pengajian guru supaya kekal 3. Sabar ketika diuji kehilangan penglihatan
+
+**Penutup.** Allah berfirman: "Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah." Episod seterusnya: pengarang Badzl al-Majhud, wafat di Madinah.
+
+### Catatan data
+
+- Rasyid Ahmad al-Gangohi; lahir 1244 H (1829 M) di Gangoh; wafat 1323 H (1905 M) di Gangoh.
+- Al-Kaukab ad-Durri dan Lami' ad-Darari dicatat oleh muridnya Muhammad Yahya al-Kandahlawi.
+- Ayat al-Hasyr 7.
+
+**Rujukan:** 'Asyiq Ilahi al-Mirathi, Tadzkirat ar-Rasyid; 'Abd al-Hayy al-Hasani, Nuzhat al-Khawathir.
+
+---
+
+## Episod 228: Syeikh Khalil Ahmad as-Saharanpuri
+
+**Hikayat Pensyarah Abu Dawud yang Menamatkan Kitabnya di Madinah: Syeikh Khalil Ahmad as-Saharanpuri rahimahullah**
+
+*Pensyarah Abu Dawud* · India (Nanauta) → Arab Saudi (Madinah) · 1269–1346 H · Musim 23
+
+**Fail:** [`ep228-syeikh-khalil-ahmad-as-saharanpuri.mp4`](ep228-syeikh-khalil-ahmad-as-saharanpuri/ep228-syeikh-khalil-ahmad-as-saharanpuri.mp4) · [`NASKAH.md`](ep228-syeikh-khalil-ahmad-as-saharanpuri/NASKAH.md) · [`cover-cerah-hd.png`](ep228-syeikh-khalil-ahmad-as-saharanpuri/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Khalil Ahmad bin Majid 'Ali al-Anshari al-Ayyubi as-Saharanpuri |
+| Nama | Khalil Ahmad |
+| Lahir | 1269 H · Nanauta |
+| Wafat | 1346 H · Madinah |
+| Madrasah | Mazhahir 'Ulum |
+| Karya | Badzl al-Majhud |
+
+**Karya:** Badzl al-Majhud · Al-Muhannad
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Syarah Abu Dawudnya disiapkan di Madinah, lalu beliau wafat di sana.
+
+**Biodata.** Inilah Syeikh Khalil Ahmad as-Saharanpuri, rahimahullah — pengarang Badzl al-Majhud.
+
+**Anak nanauta.** Beliau lahir di Nanauta, India, pada tahun seribu dua ratus enam puluh sembilan Hijrah, keturunan Abu Ayyub al-Anshari. Beliau menghafal al-Qur'an, belajar bahasa Arab dan Parsi, lalu masuk Darul 'Ulum Deoband.
+
+**Dunia pada zamannya.** 1269 H: Khalil Ahmad lahir di Nanauta. 1283 H: Darul 'Ulum Deoband diasaskan. 1323 H: Gurunya, Rasyid Ahmad al-Gangohi, wafat. 1346 H: Syeikh Khalil Ahmad wafat di Madinah.
+
+**Deoband dan saharanpur.** Beliau belajar di Deoband dan Mazhahir 'Ulum, mengambil hadith daripada Syeikh Mazhhar an-Nanautawi, dan berguru serta berbaiah dengan Rasyid Ahmad al-Gangohi.
+
+**Salasilah ilmu.** Antara guru beliau: Rasyid Ahmad al-Gangohi, Mazhhar an-Nanautawi. Antara murid beliau: Muhammad Zakariyya, Muhammad Ilyas.
+
+**Mazhahir 'ulum.** Beliau menjadi mudir Mazhahir 'Ulum Saharanpur dan memulakan Badzl al-Majhud, syarah Sunan Abu Dawud, dibantu muridnya Muhammad Zakariyya.
+
+**Tahukah tuan-tuan?.** Syeikh Khalil Ahmad menyiapkan Badzl al-Majhud, syarah Sunan Abu Dawud, di Madinah pada 1345 H, dan wafat di sana setahun kemudian.
+
+**Badzl al-majhud.** Kitab itu ditulis bertahun-tahun di India dan disiapkan di Madinah pada tahun seribu tiga ratus empat puluh lima Hijrah.
+
+**Akhir hayat.** Beliau berhijrah ke Madinah dan wafat di sana pada tahun seribu tiga ratus empat puluh enam Hijrah, lalu dikebumikan di Baqi'.
+
+**Ibrah untuk kita.** 1. Sempurnakan amal walau mengambil masa bertahun 2. Bimbing murid hingga menjadi penerus 3. Pilihlah tempat yang mulia untuk akhir hayat
+
+**Penutup.** Allah berfirman: "Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman." Episod seterusnya: muhaddith Kasymir, Syaikh al-Hadith Deoband.
+
+### Catatan data
+
+- Khalil Ahmad as-Saharanpuri; lahir Safar 1269 H (1852 M) di Nanauta; wafat 1346 H (1927 M) di Madinah.
+- Badzl al-Majhud disiapkan di Madinah pada Sya'ban 1345 H.
+- Ayat al-Hasyr 10.
+
+**Rujukan:** 'Asyiq Ilahi al-Mirathi, Tadzkirat al-Khalil; Muhammad Zakariyya al-Kandahlawi, mukadimah Badzl al-Majhud.
+
+---
+
+## Episod 229: Syeikh Anwar Syah al-Kasymiri
+
+**Hikayat Muhaddith Kasymir yang Kuat Hafalannya: Syeikh Anwar Syah al-Kasymiri rahimahullah**
+
+*Muhaddith Deoband* · India (Kasymir, Deoband) · 1292–1352 H · Musim 23
+
+**Fail:** [`ep229-syeikh-anwar-syah-al-kasymiri.mp4`](ep229-syeikh-anwar-syah-al-kasymiri/ep229-syeikh-anwar-syah-al-kasymiri.mp4) · [`NASKAH.md`](ep229-syeikh-anwar-syah-al-kasymiri/NASKAH.md) · [`cover-cerah-hd.png`](ep229-syeikh-anwar-syah-al-kasymiri/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad Anwar Syah bin Mu'azzam Syah al-Kasymiri |
+| Nama | Muhammad Anwar Syah |
+| Lahir | 1292 H · Kasymir |
+| Wafat | 1352 H · Deoband |
+| Jawatan | Syaikh al-Hadith |
+| Karya | Faidh al-Bari |
+
+**Karya:** Faidh al-Bari · Al-'Arf asy-Syadzi
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Dikenali dengan hafalan yang luar biasa dan bacaan yang luas.
+
+**Biodata.** Inilah Syeikh Anwar Syah al-Kasymiri, rahimahullah — muhaddith Deoband.
+
+**Anak kasymir.** Beliau lahir di lembah Lolab, Kasymir, pada tahun seribu dua ratus sembilan puluh dua Hijrah. Ayahnya, Mu'azzam Syah, seorang alim. Beliau menghafal al-Qur'an sejak kecil, belajar bahasa Arab dan Parsi, lalu merantau ke Hazara dan Deoband.
+
+**Dunia pada zamannya.** 1292 H: Anwar Syah lahir di Kasymir. 1323 H: Rasyid Ahmad al-Gangohi wafat. 1339 H: Syaikh al-Hind Mahmud Hasan wafat. 1352 H: Syeikh Anwar Syah wafat.
+
+**Murid deoband.** Di Darul 'Ulum Deoband beliau berguru dengan Syaikh al-Hind Mahmud Hasan dan mengambil ijazah daripada Rasyid Ahmad al-Gangohi.
+
+**Salasilah ilmu.** Antara guru beliau: Mahmud Hasan, Rasyid Ahmad al-Gangohi. Antara murid beliau: Muhammad Yusuf al-Banuri, Badr 'Alam al-Mirathi.
+
+**Syaikh al-hadith.** Beliau mengajar di Delhi dan Kasymir, kemudian menjadi Syaikh al-Hadith Deoband. Pengajian Bukharinya dicatat dalam Faidh al-Bari. Beliau dikenali kuat hafalan dan luas bacaan.
+
+**Tahukah tuan-tuan?.** Faidh al-Bari ialah catatan pengajian Sahih al-Bukhari yang disampaikan Syeikh Anwar Syah, dihimpun oleh muridnya Badr 'Alam al-Mirathi.
+
+**Karya.** Pengajian Tirmidzinya dicatat dalam al-'Arf asy-Syadzi. Beliau juga mengajar di Dabhel, Gujerat, dan menulis tentang akidah dan usul.
+
+**Akhir hayat.** Beliau pulang ke Deoband dan wafat di sana pada tahun seribu tiga ratus lima puluh dua Hijrah. Faidh al-Bari dikaji hingga kini.
+
+**Ibrah untuk kita.** 1. Hafalan yang kuat lahir daripada pembacaan yang tekun 2. Guru yang hebat dinilai melalui muridnya 3. Merantau demi ilmu ialah tradisi ulama
+
+**Penutup.** Allah berfirman: "Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku." Episod seterusnya: hakim al-Ummah, pengarang Bahisyti Zewar.
+
+### Catatan data
+
+- Muhammad Anwar Syah al-Kasymiri; lahir 1292 H (1875 M) di Kasymir; wafat 1352 H (1933 M) di Deoband.
+- Faidh al-Bari dihimpun muridnya Badr 'Alam al-Mirathi; al-'Arf asy-Syadzi oleh Muhammad Chiragh.
+- Ayat Taha 114.
+
+**Rujukan:** Muhammad Yusuf al-Banuri, Nafhat al-'Anbar; 'Abd al-Hayy al-Hasani, Nuzhat al-Khawathir.
+
+---
+
+## Episod 230: Syeikh Asyraf 'Ali at-Thanawi
+
+**Hikayat Doktor Umat Pengarang Perhiasan Syurga: Syeikh Asyraf 'Ali at-Thanawi rahimahullah**
+
+*Hakim al-Ummah* · India (Thana Bhawan) · 1280–1362 H · Musim 23
+
+**Fail:** [`ep230-syeikh-asyraf-ali-at-thanawi.mp4`](ep230-syeikh-asyraf-ali-at-thanawi/ep230-syeikh-asyraf-ali-at-thanawi.mp4) · [`NASKAH.md`](ep230-syeikh-asyraf-ali-at-thanawi/NASKAH.md) · [`cover-cerah-hd.png`](ep230-syeikh-asyraf-ali-at-thanawi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad Asyraf 'Ali bin 'Abd al-Haqq al-Faruqi at-Thanawi |
+| Nama | Asyraf 'Ali |
+| Lahir | 1280 H · Thana Bhawan |
+| Wafat | 1362 H · Thana Bhawan |
+| Gelaran | Hakim al-Ummah |
+| Karya | Bahisyti Zewar |
+
+**Karya:** Bahisyti Zewar · Bayan al-Qur'an
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummanfa'na bima 'allamtana. Kitab panduannya untuk wanita menjadi hadiah perkahwinan di rumah-rumah India.
+
+**Biodata.** Inilah Syeikh Asyraf 'Ali at-Thanawi, rahimahullah — hakim al-Ummah.
+
+**Anak thana bhawan.** Beliau lahir di Thana Bhawan, India, pada tahun seribu dua ratus lapan puluh Hijrah, keturunan Sayyidina 'Umar al-Faruq. Ibunya wafat ketika beliau kecil. Beliau menghafal al-Qur'an di Meerut dan belajar bahasa Arab serta Parsi.
+
+**Dunia pada zamannya.** 1280 H: Asyraf 'Ali lahir. 1301 H: Tamat pengajian di Deoband. 1315 H: Pulang ke Thana Bhawan. 1362 H: Syeikh Asyraf 'Ali wafat.
+
+**Deoband.** Beliau belajar di Darul 'Ulum Deoband, tamat pada usia sembilan belas, dan berguru antaranya dengan Ya'qub an-Nanautawi.
+
+**Salasilah ilmu.** Antara guru beliau: Ya'qub an-Nanautawi, Haji Imdadullah. Antara murid beliau: Mufti Muhammad Syafi', Zafar Ahmad al-'Utsmani.
+
+**Kanpur dan thana bhawan.** Beliau mengajar di Kanpur selama empat belas tahun, lalu pulang membina khanqah di Thana Bhawan. Beliau mengarang Bahisyti Zewar, panduan fiqh dan adab untuk wanita, dan tafsir Bayan al-Qur'an.
+
+**Tahukah tuan-tuan?.** Bahisyti Zewar bermaksud 'perhiasan syurga'. Kitab panduan fiqh dan adab untuk wanita ini lazim dihadiahkan kepada pengantin di India dan Pakistan.
+
+**Hakim al-ummah.** Karyanya dikatakan ratusan buah. Beliau menjawab persoalan masyarakat dengan hikmah sehingga digelar Hakim al-Ummah, doktor umat.
+
+**Akhir hayat.** Beliau wafat di Thana Bhawan pada tahun seribu tiga ratus enam puluh dua Hijrah. Bahisyti Zewar masih dibaca hingga kini.
+
+**Ibrah untuk kita.** 1. Ilmu agama juga hak wanita 2. Tulislah dengan bahasa yang mudah difahami 3. Hikmah dalam menjawab persoalan umat
+
+**Penutup.** Allah berfirman: "Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui." Episod seterusnya: pengarang Fadha'il A'mal, wafat di Madinah.
+
+### Catatan data
+
+- Asyraf 'Ali at-Thanawi; lahir 1280 H (1863 M) di Thana Bhawan; tamat Deoband 1301 H; wafat 1362 H (1943 M).
+- Jumlah karyanya disebut ratusan; angka tepat berbeza antara sumber.
+- Ayat an-Nahl 43.
+
+**Rujukan:** 'Abd al-Majid Daryabadi, Hakim al-Umma; 'Abd al-Hayy al-Hasani, Nuzhat al-Khawathir.
+
+---
+
+## Episod 231: Syeikh Muhammad Zakariyya al-Kandahlawi
+
+**Hikayat Syaikh al-Hadith Pengarang Kelebihan Amal yang Bersemadi di Baqi': Syeikh Muhammad Zakariyya al-Kandahlawi rahimahullah**
+
+*Syaikh al-Hadith* · India (Kandhla) → Arab Saudi (Madinah) · 1315–1402 H · Musim 23
+
+**Fail:** [`ep231-syeikh-muhammad-zakariyya-al-kandahlawi.mp4`](ep231-syeikh-muhammad-zakariyya-al-kandahlawi/ep231-syeikh-muhammad-zakariyya-al-kandahlawi.mp4) · [`NASKAH.md`](ep231-syeikh-muhammad-zakariyya-al-kandahlawi/NASKAH.md) · [`cover-cerah-hd.png`](ep231-syeikh-muhammad-zakariyya-al-kandahlawi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad Zakariyya bin Muhammad Yahya al-Kandahlawi |
+| Nama | Muhammad Zakariyya |
+| Lahir | 1315 H · Kandhla |
+| Wafat | 1402 H · Madinah |
+| Jawatan | Syaikh al-Hadith |
+| Karya | Fadha'il A'mal |
+
+**Karya:** Aujaz al-Masalik · Fadha'il A'mal · Al-Abwab wa at-Tarajim
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad. Kitab Fadha'il A'malnya dibaca di masjid-masjid seluruh dunia.
+
+**Biodata.** Inilah Syeikh Zakariyya al-Kandahlawi, rahimahullah — pengarang Fadha'il A'mal.
+
+**Anak kandhla.** Beliau lahir di Kandhla, India, pada tahun seribu tiga ratus lima belas Hijrah. Ayahnya, Muhammad Yahya, ulama hadith. Beliau menghafal al-Qur'an sejak kecil dan dididik di Gangoh bersama ayahnya.
+
+**Dunia pada zamannya.** 1315 H: Muhammad Zakariyya lahir. 1345 H: Badzl al-Majhud siap di Madinah. 1363 H: Bapa saudaranya Muhammad Ilyas wafat. 1402 H: Syeikh Zakariyya wafat di Madinah.
+
+**Mazhahir 'ulum.** Beliau belajar di Mazhahir 'Ulum Saharanpur, berguru dengan Khalil Ahmad as-Saharanpuri, dan membantu gurunya menulis Badzl al-Majhud.
+
+**Salasilah ilmu.** Antara guru beliau: Khalil Ahmad, Muhammad Yahya. Antara murid beliau: Muhammad Yusuf, Ulama hadith.
+
+**Syaikh al-hadith.** Beliau menjadi Syaikh al-Hadith Saharanpur, mengajar Bukhari dan Abu Dawud puluhan tahun. Beliau mengarang Aujaz al-Masalik, syarah Muwaththa', dan risalah-risalah Fadha'il A'mal.
+
+**Tahukah tuan-tuan?.** Syeikh Zakariyya membantu gurunya, Khalil Ahmad as-Saharanpuri, menulis Badzl al-Majhud, dan kemudian menulis mukadimahnya sendiri yang panjang.
+
+**Fadha'il a'mal.** Fadha'il A'mal menghimpun kelebihan al-Qur'an, solat, zikir dan selawat. Ia dibaca dalam halaqah di masjid dan diterjemah ke banyak bahasa, termasuk bahasa Melayu.
+
+**Akhir hayat.** Beliau berhijrah ke Madinah dan wafat di sana pada tahun seribu empat ratus dua Hijrah, lalu dikebumikan di Baqi'.
+
+**Ibrah untuk kita.** 1. Berkhidmat kepada guru membuka pintu ilmu 2. Galakkan amal soleh dengan kelebihannya 3. Sampaikan hadith dalam bahasa umat
+
+**Penutup.** Allah berfirman: "Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah." Episod seterusnya: pengarang Hayat ash-Shahabah, kisah para sahabat.
+
+### Catatan data
+
+- Muhammad Zakariyya al-Kandahlawi; lahir 1315 H (1898 M) di Kandhla; wafat 1402 H (1982 M) di Madinah; dikebumikan di Baqi'.
+- Karya: Aujaz al-Masalik, al-Abwab wa at-Tarajim, Fadha'il A'mal.
+- Ayat al-Hasyr 7.
+
+**Rujukan:** Muhammad Zakariyya, Aap Beeti (riwayat diri); Abu al-Hasan 'Ali an-Nadwi, Hadhrat Shaikh al-Hadith.
+
+---
+
+## Episod 232: Syeikh Muhammad Yusuf al-Kandahlawi
+
+**Hikayat Penghimpun Kisah Para Sahabat yang Wafat di Lahore: Syeikh Muhammad Yusuf al-Kandahlawi rahimahullah**
+
+*Penghimpun kisah sahabat* · India (Kandhla) → Pakistan (Lahore) · 1335–1384 H · Musim 23
+
+**Fail:** [`ep232-syeikh-muhammad-yusuf-al-kandahlawi.mp4`](ep232-syeikh-muhammad-yusuf-al-kandahlawi/ep232-syeikh-muhammad-yusuf-al-kandahlawi.mp4) · [`NASKAH.md`](ep232-syeikh-muhammad-yusuf-al-kandahlawi/NASKAH.md) · [`cover-cerah-hd.png`](ep232-syeikh-muhammad-yusuf-al-kandahlawi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad Yusuf bin Muhammad Ilyas al-Kandahlawi |
+| Nama | Muhammad Yusuf |
+| Lahir | 1335 H · Kandhla |
+| Wafat | 1384 H · Lahore |
+| Makam | Nizamuddin, Delhi |
+| Karya | Hayat ash-Shahabah |
+
+**Karya:** Hayat ash-Shahabah · Amani al-Ahbar
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Raditu billahi rabba. Kisah para sahabat dihimpunnya dalam tiga jilid.
+
+**Biodata.** Inilah Syeikh Muhammad Yusuf al-Kandahlawi, rahimahullah — pengarang Hayat ash-Shahabah.
+
+**Anak kandhla.** Beliau lahir di Kandhla, India, pada tahun seribu tiga ratus tiga puluh lima Hijrah, putera Syeikh Muhammad Ilyas. Beliau menghafal al-Qur'an pada usia sepuluh, dibesarkan di Nizamuddin, Delhi, dan belajar dengan ayah serta bapa saudaranya.
+
+**Dunia pada zamannya.** 1335 H: Muhammad Yusuf lahir. 1363 H: Ayahnya Muhammad Ilyas wafat. 1366 H: Benua kecil India dipisahkan menjadi India dan Pakistan. 1384 H: Syeikh Muhammad Yusuf wafat di Lahore.
+
+**Menuntut ilmu.** Beliau belajar di Mazhahir 'Ulum Saharanpur, mendalami hadith dan sirah, dan mula mengarang syarah Ma'ani al-Atsar.
+
+**Salasilah ilmu.** Antara guru beliau: Muhammad Ilyas, Muhammad Zakariyya. Antara murid beliau: In'amul Hasan, Pendakwah.
+
+**Hayat ash-shahabah.** Pada tahun seribu tiga ratus enam puluh tiga Hijrah beliau mengambil alih dakwah ayahnya dan berjalan ke banyak negeri. Beliau menghimpun Hayat ash-Shahabah, kisah para sahabat daripada kitab-kitab hadith, dalam tiga jilid berbahasa Arab.
+
+**Tahukah tuan-tuan?.** Hayat ash-Shahabah menghimpun kisah para sahabat Nabi ﷺ daripada kitab-kitab hadith dan sirah, lengkap dengan sumbernya.
+
+**Amani al-ahbar.** Beliau juga menulis Amani al-Ahbar, syarah kitab ath-Thahawi, di celah perjalanan dakwahnya.
+
+**Akhir hayat.** Beliau wafat di Lahore pada tahun seribu tiga ratus lapan puluh empat Hijrah, dalam usia empat puluh sembilan tahun, dan jenazahnya dibawa ke Nizamuddin, Delhi.
+
+**Ibrah untuk kita.** 1. Contohi kehidupan para sahabat 2. Teruskan menulis walau sibuk berdakwah 3. Usia pendek boleh meninggalkan warisan besar
+
+**Penutup.** Allah berfirman: "Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah." Episod seterusnya: pemikir dari Lucknow, pengarang Madza Khasira al-'Alam.
+
+### Catatan data
+
+- Muhammad Yusuf al-Kandahlawi; lahir 1335 H (1917 M) di Kandhla; wafat 1384 H (1965 M) di Lahore; dimakamkan di Nizamuddin, Delhi.
+- Karya: Hayat ash-Shahabah (3 jilid), Amani al-Ahbar.
+- Ayat al-Ahzab 23.
+
+**Rujukan:** Muhammad Tsani al-Hasani, Sawanih Hadhrat Maulana Muhammad Yusuf; Abu al-Hasan 'Ali an-Nadwi, mukadimah Hayat ash-Shahabah.
+
+---
+
+## Episod 233: Syeikh Abul Hasan 'Ali an-Nadwi
+
+**Hikayat Pemikir Lucknow yang Wafat Sambil Membaca Yasin: Syeikh Abul Hasan 'Ali an-Nadwi rahimahullah**
+
+*Pemikir dan pendakwah* · India (Rae Bareli) · 1332–1420 H · Musim 23
+
+**Fail:** [`ep233-syeikh-abul-hasan-ali-an-nadwi.mp4`](ep233-syeikh-abul-hasan-ali-an-nadwi/ep233-syeikh-abul-hasan-ali-an-nadwi.mp4) · [`NASKAH.md`](ep233-syeikh-abul-hasan-ali-an-nadwi/NASKAH.md) · [`cover-cerah-hd.png`](ep233-syeikh-abul-hasan-ali-an-nadwi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Abu al-Hasan 'Ali bin 'Abd al-Hayy al-Hasani an-Nadwi |
+| Nama | 'Ali bin 'Abd al-Hayy |
+| Lahir | 1332 H · Rae Bareli |
+| Wafat | 1420 H · Rae Bareli |
+| Institusi | Nadwatul 'Ulama |
+| Karya | Madza Khasira al-'Alam |
+
+**Karya:** Madza Khasira al-'Alam · Qashash an-Nabiyyin · As-Sirah an-Nabawiyyah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Wafat pada hari Jumaat, ketika membaca Surah Yasin.
+
+**Biodata.** Inilah Syeikh Abul Hasan 'Ali an-Nadwi, rahimahullah — pemikir dan pendakwah dunia.
+
+**Anak rae bareli.** Beliau lahir di Takia Kalan, Rae Bareli, pada tahun seribu tiga ratus tiga puluh dua Hijrah. Ayahnya, 'Abd al-Hayy al-Hasani, seorang sejarawan, wafat ketika beliau berusia sembilan tahun. Beliau dididik ibu dan abangnya, dan menguasai bahasa Arab sejak muda.
+
+**Dunia pada zamannya.** 1332 H: Abul Hasan 'Ali lahir. 1369 H: Madza Khasira al-'Alam terbit di Kaherah. 1381 H: Rabithah al-'Alam al-Islami diasaskan di Makkah. 1420 H: Syeikh an-Nadwi wafat.
+
+**Nadwatul 'ulama.** Beliau belajar di Nadwatul 'Ulama, Lucknow, mengambil hadith di Deoband, lalu menjadi guru tafsir dan sastera di Nadwah.
+
+**Salasilah ilmu.** Antara guru beliau: 'Abd al-Hayy al-Hasani, Husain Ahmad al-Madani. Antara murid beliau: Ulama Nadwatul 'Ulama, Pembaca karyanya.
+
+**Suara kepada dunia.** Beliau mengarang Madza Khasira al-'Alam, 'Apakah kerugian dunia akibat kemunduran umat Islam?'. Beliau ahli pengasas Rabithah al-'Alam al-Islami, menjadi Rektor Nadwatul 'Ulama, dan berceramah di Arab, Eropah dan Amerika.
+
+**Tahukah tuan-tuan?.** Syeikh Abul Hasan 'Ali an-Nadwi wafat pada hari Jumaat, 22 Ramadan 1420 H, ketika sedang membaca Surah Yasin sebelum solat Jumaat.
+
+**Pengiktirafan.** Beliau menerima Anugerah Raja Faisal pada tahun seribu empat ratus Hijrah, mempengerusikan Pusat Pengajian Islam Oxford, dan meninggalkan ratusan karya.
+
+**Akhir hayat.** Beliau wafat di Rae Bareli pada bulan Ramadan tahun seribu empat ratus dua puluh Hijrah, pada hari Jumaat, ketika membaca Surah Yasin.
+
+**Ibrah untuk kita.** 1. Umat Islam berperanan memimpin kebaikan dunia 2. Kuasai bahasa untuk menyampaikan dakwah 3. Semoga kita dimatikan dalam keadaan beribadah
+
+**Penutup.** Allah berfirman: "Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan." Semoga Allah merahmati mereka semua. Tamat Musim 23: sepuluh ulama, dari Kairana hingga Rae Bareli. Musim 24: Pelita Anatolia dan Balkan.
+
+### Catatan data
+
+- Abu al-Hasan 'Ali al-Hasani an-Nadwi; lahir 1332 H (1913 M) di Takia Kalan, Rae Bareli; wafat 22 Ramadan 1420 H (31 Disember 1999 M).
+- Madza Khasira al-'Alam terbit 1369 H (1950 M) di Kaherah; Anugerah Raja Faisal 1400 H (1980 M).
+- Ayat Ali 'Imran 104.
+
+**Rujukan:** An-Nadwi, Fi Masirat al-Hayah (riwayat diri); Muhammad al-Hasani, Abu al-Hasan 'Ali an-Nadwi.
 
 ---
