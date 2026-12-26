@@ -1,0 +1,587 @@
+{
+ "v": 2,
+ "n": 210,
+ "slug": "ep210-al-faqih-al-muqaddam",
+ "epLabel": "MUSIM 21 · EPISOD 210",
+ "epTitle": "Episod 210",
+ "seriesSub": "Musim kedua puluh satu · cahaya Yaman dan Hadhramaut",
+ "name": {
+  "t1": "Al-Faqih ",
+  "t2": "al-Muqaddam",
+  "sub": "rahimahullah · Al-Ustadz al-A'zham, Tarim",
+  "medal": "الفقيه المقدم",
+  "bioAr": "محمد بن علي باعلوي"
+ },
+ "fullname": "Al-Imam Muhammad bin 'Ali bin Muhammad Shahib Mirbath Ba'alawi, al-Faqih al-Muqaddam",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin 'Ali"
+  ],
+  [
+   "Lahir",
+   "574 H · Tarim"
+  ],
+  [
+   "Wafat",
+   "653 H · Tarim"
+  ],
+  [
+   "Gelaran",
+   "Al-Ustadz al-A'zham"
+  ],
+  [
+   "Mazhab",
+   "Syafi'i"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Beliau mematahkan pedangnya,",
+   "memilih jalan ilmu",
+   "dan kedamaian."
+  ],
+  "globe": [
+   59.0,
+   11.1
+  ],
+  "points": [
+   [
+    48.99,
+    16.05
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · tempat lahir",
+   "hl": "887"
+  },
+  "b": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · menuntut ilmu",
+   "hl": "887"
+  },
+  "c": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · mengajar",
+   "hl": "887"
+  },
+  "d": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Zanbal, Tarim · 653 H",
+   "hl": "887"
+  }
+ },
+ "cams": [
+  [
+   0,
+   59.0,
+   11.1,
+   330
+  ],
+  [
+   12.2,
+   54.0,
+   13.57,
+   330
+  ],
+  [
+   13.6,
+   48.99,
+   16.5,
+   330
+  ],
+  [
+   14.8,
+   48.99,
+   16.5,
+   5600
+  ],
+  [
+   41.4,
+   48.99,
+   16.5,
+   5700
+  ],
+  [
+   43.6,
+   48.99,
+   16.5,
+   5500
+  ],
+  [
+   59.4,
+   48.99,
+   16.5,
+   5600
+  ],
+  [
+   61.8,
+   48.99,
+   16.5,
+   5600
+  ],
+  [
+   94,
+   48.99,
+   16.5,
+   6000
+  ],
+  [
+   120,
+   48.99,
+   16.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK TARIM",
+   "items": [
+    [
+     21.5,
+     "Lahir di Tarim, Hadhramaut, 574 H"
+    ],
+    [
+     25.7,
+     "Keturunan Imam Ahmad bin 'Isa al-Muhajir"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     34.2,
+     "Belajar fiqh mazhab Syafi'i"
+    ],
+    [
+     38.4,
+     "Antara gurunya Syeikh 'Ali Bamarwan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "FAQIH TARIM",
+   "items": [
+    [
+     43.6,
+     "Menguasai fiqh, hadith dan usul"
+    ],
+    [
+     46.7,
+     "Digelar al-Faqih kerana keluasan ilmunya"
+    ],
+    [
+     49.7,
+     "Menerima jalan tasawuf daripada murid Abu Madyan"
+    ],
+    [
+     52.8,
+     "Menjadi rujukan ulama Hadhramaut"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PEDANG YANG DIPATAHKAN",
+   "items": [
+    [
+     61.8,
+     "Hadhramaut ketika itu dilanda perbalahan"
+    ],
+    [
+     65.5,
+     "★ Beliau mematahkan pedangnya"
+    ],
+    [
+     69.1,
+     "Memilih jalan ilmu dan akhlak"
+    ],
+    [
+     72.8,
+     "Kaum Ba'alawi meninggalkan senjata"
+    ],
+    [
+     76.4,
+     "Tarim tumbuh menjadi kota ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "THARIQAH 'ALAWIYYAH",
+   "items": [
+    [
+     80.5,
+     "Asasnya: ilmu, amal, warak dan akhlak"
+    ],
+    [
+     85.5,
+     "Diwarisi anak cucu Ba'alawi"
+    ],
+    [
+     90.4,
+     "Dibawa ke India, Afrika dan Nusantara"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Tarim, 653 H"
+    ],
+    [
+     97.4,
+     "Dikebumikan di perkuburan Zanbal"
+    ],
+    [
+     100.3,
+     "Anak-anaknya meneruskan pengajian"
+    ],
+    [
+     103.2,
+     "★ Digelar al-Ustadz al-A'zham"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "583 H",
+     "Salahuddin al-Ayyubi membebaskan Baitulmaqdis"
+    ],
+    [
+     "606 H",
+     "Fakhruddin ar-Razi wafat di Herat"
+    ],
+    [
+     "653 H",
+     "Al-Faqih al-Muqaddam wafat di Tarim",
+     1
+    ],
+    [
+     "656 H",
+     "Baghdad jatuh ke tangan Mongol"
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Syeikh 'Ali Bamarwan|fiqh dan usul",
+    "'Abdullah ash-Shalih|murid Abu Madyan"
+   ],
+   "murid": [
+    "Syeikh 'Alawi|puteranya",
+    "Syeikh 'Ali|puteranya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Gelaran 'al-Muqaddam' bermaksud yang didahulukan. Beliau dianggap perintis jalan ilmu dan tasawuf kaum Ba'alawi di Tarim."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "JALAN YANG DIRINTISNYA",
+   "ar": "عِلْمٌ وَعَمَلٌ وَوَرَعٌ",
+   "tr": "\"Ilmu, amal dan warak, disertai akhlak yang mulia: jalan tanpa pedang yang diwarisi Ba'alawi.\"",
+   "src": "Ringkasan ajaran Thariqah 'Alawiyyah"
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 79,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "574 – 653 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Kekuatan sebenar ialah ilmu dan akhlak",
+    "Damai lebih utama daripada perbalahan",
+    "Warisan yang baik hidup pada anak cucu"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 574,
+  "end": 653,
+  "unit": "H",
+  "markers": [
+   [
+    574,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    653,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   574,
+   653
+  ],
+  "keys": [
+   [
+    0,
+    574
+   ],
+   [
+    21,
+    574
+   ],
+   [
+    34,
+    590
+   ],
+   [
+    43.6,
+    605
+   ],
+   [
+    61.8,
+    620
+   ],
+   [
+    80.5,
+    640
+   ],
+   [
+    94.5,
+    653
+   ],
+   [
+    120,
+    653
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Tarim"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ"
+  ],
+  "tr": [
+   "\"Serulah ke jalan Tuhanmu",
+   "dengan hikmah",
+   "dan nasihat yang baik.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 125",
+  "next": {
+   "label": "EPISOD 211",
+   "lines": [
+    "Anak yatim",
+    "yang menjadi",
+    "pemimpin ulama Tarim"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nBeliau mematahkan pedangnya, memilih jalan ilmu dan kedamaian."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh satu, episod dua ratus sepuluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Al-Faqih al-Muqaddam**, rahimahullah — al-Ustadz al-A'zham, Tarim."
+  ],
+  [
+   "Anak tarim",
+   "0:21–0:42",
+   "Beliau lahir di Tarim, Hadhramaut, pada tahun lima ratus tujuh puluh empat Hijrah, keturunan Imam Ahmad bin 'Isa al-Muhajir. Beliau menghafal al-Qur'an sejak kecil dan belajar fiqh Syafi'i, antaranya dengan Syeikh 'Ali Bamarwan."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "583 H: Salahuddin al-Ayyubi membebaskan Baitulmaqdis. 606 H: Fakhruddin ar-Razi wafat di Herat. 653 H: Al-Faqih al-Muqaddam wafat di Tarim. 656 H: Baghdad jatuh ke tangan Mongol."
+  ],
+  [
+   "Faqih tarim",
+   "0:42–0:56",
+   "Beliau menguasai fiqh, hadith dan usul sehingga digelar al-Faqih. Jalan tasawuf diterimanya daripada murid Abu Madyan, dan beliau menjadi rujukan ulama Hadhramaut."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Syeikh 'Ali Bamarwan, 'Abdullah ash-Shalih. Antara murid beliau: Syeikh 'Alawi, Syeikh 'Ali."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Tarim."
+  ],
+  [
+   "Pedang yang dipatahkan",
+   "1:00–1:20",
+   "Ketika Hadhramaut dilanda perbalahan, beliau mematahkan pedangnya dan memilih jalan ilmu dan akhlak. Kaum Ba'alawi meninggalkan senjata, dan Tarim tumbuh menjadi kota ilmu."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Gelaran 'al-Muqaddam' bermaksud yang didahulukan. Beliau dianggap perintis jalan ilmu dan tasawuf kaum Ba'alawi di Tarim."
+  ],
+  [
+   "Thariqah 'alawiyyah",
+   "1:20–1:34",
+   "Asas Thariqah 'Alawiyyah yang dirintisnya ialah ilmu, amal, warak dan akhlak. Ia diwarisi anak cucu Ba'alawi dan dibawa ke India, Afrika dan Nusantara."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Tarim pada tahun enam ratus lima puluh tiga Hijrah dan dikebumikan di Zanbal. Beliau digelar al-Ustadz al-A'zham."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Kekuatan sebenar ialah ilmu dan akhlak 2. Damai lebih utama daripada perbalahan 3. Warisan yang baik hidup pada anak cucu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"* / /\nEpisod seterusnya: anak yatim yang menjadi pemimpin ulama Tarim."
+  ]
+ ],
+ "pron": "**al-Muqaddam** (al-Mu-qad-dam), **Ba'alawi** (Ba-'a-la-wi), **Zanbal** (Zan-bal).",
+ "notes": [
+  "Muhammad bin 'Ali Ba'alawi, al-Faqih al-Muqaddam; lahir 574 H; wafat 653 H di Tarim — *al-Masyra' ar-Rawi* (asy-Syilli).",
+  "Kisah mematahkan pedang masyhur dalam riwayat Ba'alawi sebagai lambang memilih jalan damai.",
+  "Ayat an-Nahl 125."
+ ],
+ "refs": "Asy-Syilli, *al-Masyra' ar-Rawi fi Manaqib as-Sadah al-Kiram Al Abi 'Alawi*; 'Alawi bin Thahir al-Haddad, *'Uqud al-Almas*.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nUlama Tarim yang mematahkan pedangnya lalu memilih jalan ilmu dan akhlak. Daripadanya lahir Thariqah 'Alawiyyah yang dibawa anak cucunya hingga ke Nusantara.\n\nInilah Al-Faqih al-Muqaddam rahimahullah.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 210\nIkuti untuk episod seterusnya.\n\n#alfaqihalmuqaddam #tarim #baalawi #hadhramaut #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Faqih Tarim yang Mematahkan Pedangnya: Al-Faqih al-Muqaddam rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di negeri Tarim lahirlah Muhammad bin 'Ali, cucu al-Muhajir, faqih yang luas ilmunya.\n\nSyahdan tatkala negeri berbalah, dipatahkannya pedangnya, dipilihnya jalan ilmu dan budi pekerti.\n\nHatta anak cucunya membawa jalan itu ke Hindi, Afrika dan tanah Melayu.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 210\n#alfaqihalmuqaddam #hikayatulama #mengenalulama #tarim #hadhramaut"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 210",
+  "ar": "محمد بن علي باعلوي",
+  "t1": "Al-Faqih ",
+  "t2": "al-Muqaddam",
+  "tag": "Al-Ustadz al-A'zham",
+  "years": "574 – 653 H",
+  "doa": "rahimahullah",
+  "cam": [
+   48.99,
+   16.05,
+   2200
+  ],
+  "hl": [
+   "887"
+  ],
+  "pts": {
+   "Tarim": [
+    48.99,
+    16.05
+   ]
+  },
+  "route": [
+   "Tarim"
+  ],
+  "star": "Tarim",
+  "off": {
+   "Tarim": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
