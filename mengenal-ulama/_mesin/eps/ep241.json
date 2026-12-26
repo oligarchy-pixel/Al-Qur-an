@@ -1,0 +1,668 @@
+{
+ "v": 2,
+ "n": 241,
+ "slug": "ep241-syeikh-ismail-haqqi-al-bursawi",
+ "epLabel": "MUSIM 24 · EPISOD 241",
+ "epTitle": "Episod 241",
+ "seriesSub": "Musim kedua puluh empat · pelita Anatolia dan Balkan",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Isma'il Haqqi al-Bursawi",
+  "sub": "rahimahullah · Pengarang Tafsir Ruh al-Bayan",
+  "medal": "البروسوي",
+  "bioAr": "إسماعيل حقي البروسوي",
+  "hsize": 40
+ },
+ "fullname": "Isma'il Haqqi bin Mushthafa al-Istanbuli al-Bursawi",
+ "bio": [
+  [
+   "Nama",
+   "Isma'il Haqqi"
+  ],
+  [
+   "Lahir",
+   "1063 H · Aytos"
+  ],
+  [
+   "Wafat",
+   "1137 H · Bursa"
+  ],
+  [
+   "Tarekat",
+   "Jalwatiyah"
+  ],
+  [
+   "Karya",
+   "Ruh al-Bayan"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Tafsirnya",
+   "Ruh al-Bayan",
+   "dibaca hingga kini."
+  ],
+  "globe": [
+   37.2,
+   37.7
+  ],
+  "points": [
+   [
+    27.25,
+    42.7
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    27.25,
+    42.7
+   ],
+   "label": "Aytos · tempat lahir",
+   "hl": "100"
+  },
+  "b": {
+   "ll": [
+    26.56,
+    41.68
+   ],
+   "label": "Edirne · menuntut ilmu",
+   "hl": "792"
+  },
+  "c": {
+   "ll": [
+    21.43,
+    42.0
+   ],
+   "label": "Skopje · berdakwah",
+   "hl": "807"
+  },
+  "d": {
+   "ll": [
+    29.06,
+    40.19
+   ],
+   "label": "Bursa · 1137 H",
+   "hl": "792"
+  }
+ },
+ "cams": [
+  [
+   0,
+   37.2,
+   37.7,
+   330
+  ],
+  [
+   12.2,
+   32.23,
+   40.2,
+   330
+  ],
+  [
+   13.6,
+   27.25,
+   43.15,
+   330
+  ],
+  [
+   14.8,
+   27.25,
+   43.15,
+   5600
+  ],
+  [
+   41.4,
+   27.25,
+   43.15,
+   5700
+  ],
+  [
+   42.4,
+   26.91,
+   42.19,
+   4641
+  ],
+  [
+   43.6,
+   26.56,
+   42.13,
+   5500
+  ],
+  [
+   59.4,
+   26.56,
+   42.13,
+   5600
+  ],
+  [
+   60.2,
+   23.99,
+   41.84,
+   2100
+  ],
+  [
+   61.8,
+   21.43,
+   42.45,
+   5600
+  ],
+  [
+   94,
+   21.43,
+   42.45,
+   6000
+  ],
+  [
+   94.8,
+   25.24,
+   41.09,
+   1524
+  ],
+  [
+   95.6,
+   29.06,
+   40.64,
+   5400
+  ],
+  [
+   120,
+   29.06,
+   40.64,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK AYTOS",
+   "items": [
+    [
+     21.5,
+     "Lahir di Aytos, Bulgaria, 1063 H"
+    ],
+    [
+     29.9,
+     "Belajar di Edirne"
+    ],
+    [
+     38.4,
+     "Mendalami bahasa Arab dan Parsi"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID SYEIKH 'UTSMAN",
+   "items": [
+    [
+     43.6,
+     "Berguru dengan Syeikh 'Utsman Fadhli di Istanbul"
+    ],
+    [
+     46.7,
+     "Masuk tarekat Jalwatiyah"
+    ],
+    [
+     49.7,
+     "Dihantar berdakwah ke Skopje"
+    ],
+    [
+     52.8,
+     "Berceramah di masjid-masjid Balkan"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "BURSA",
+   "items": [
+    [
+     61.8,
+     "Menetap di Bursa"
+    ],
+    [
+     66.7,
+     "Berceramah di Masjid Agung Bursa"
+    ],
+    [
+     71.5,
+     "★ Mengarang Tafsir Ruh al-Bayan"
+    ],
+    [
+     76.4,
+     "Siap pada 1117 H"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA-KARYANYA",
+   "items": [
+    [
+     80.5,
+     "Lebih seratus karya"
+    ],
+    [
+     85.5,
+     "Dalam Arab dan Turki"
+    ],
+    [
+     90.4,
+     "Menunaikan haji ke Makkah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Bursa, 1137 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di Bursa"
+    ],
+    [
+     103.2,
+     "★ Ruh al-Bayan dibaca di seluruh dunia Islam"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1063 H",
+     "Isma'il Haqqi lahir di Aytos",
+     1
+    ],
+    [
+     "1094 H",
+     "Kepungan Vienna"
+    ],
+    [
+     "1117 H",
+     "Tafsir Ruh al-Bayan siap",
+     1
+    ],
+    [
+     "1137 H",
+     "Syeikh Isma'il Haqqi wafat di Bursa",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Utsman Fadhli|syeikhnya di Istanbul"
+   ],
+   "murid": [
+    "Pendengar ceramahnya|di Bursa",
+    "Pembaca Ruh al-Bayan|di seluruh dunia"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Tafsir Ruh al-Bayan menghimpun makna, nasihat dan syair tasawuf. Bahan asalnya ialah ceramah yang disampaikan Isma'il Haqqi di Masjid Agung Bursa."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "RUH AL-BAYAN",
+   "ar": "رُوحُ الْبَيَانِ فِي تَفْسِيرِ الْقُرْآنِ",
+   "tr": "\"Jiwa penjelasan dalam mentafsir al-Qur'an.\"",
+   "src": "Tafsir Isma'il Haqqi, siap 1117 H"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "روح|البيان",
+     "Ruh al-Bayan",
+     "Tafsir",
+     0
+    ],
+    [
+     "كتاب|النجاة",
+     "Kitab an-Najah",
+     "Tasawuf",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 74,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1063 – 1137 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ceramah yang ikhlas boleh menjadi kitab",
+    "Ilmu dan zikir berjalan seiring",
+    "Dakwah sampai ke setiap pelosok negeri"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1063,
+  "end": 1137,
+  "unit": "H",
+  "markers": [
+   [
+    1063,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1137,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1063,
+   1117,
+   1137
+  ],
+  "keys": [
+   [
+    0,
+    1063
+   ],
+   [
+    21,
+    1063
+   ],
+   [
+    34,
+    1080
+   ],
+   [
+    43.6,
+    1095
+   ],
+   [
+    61.8,
+    1117
+   ],
+   [
+    80.5,
+    1125
+   ],
+   [
+    94.5,
+    1137
+   ],
+   [
+    120,
+    1137
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "tafsir al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ"
+  ],
+  "tr": [
+   "\"Ingatlah,",
+   "dengan mengingati Allah",
+   "hati menjadi tenteram.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah ar-Ra'd, ayat 28",
+  "next": {
+   "label": "EPISOD 242",
+   "lines": [
+    "Ketua penyusun",
+    "Majallah al-Ahkam"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nTafsirnya Ruh al-Bayan dibaca hingga kini."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh empat, episod dua ratus empat puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Isma'il Haqqi al-Bursawi**, rahimahullah — pengarang Tafsir Ruh al-Bayan."
+  ],
+  [
+   "Anak aytos",
+   "0:21–0:42",
+   "Beliau lahir di Aytos, Bulgaria, pada tahun seribu enam puluh tiga Hijrah. Beliau belajar di Edirne dan mendalami bahasa Arab serta Parsi."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1063 H: Isma'il Haqqi lahir di Aytos. 1094 H: Kepungan Vienna. 1117 H: Tafsir Ruh al-Bayan siap. 1137 H: Syeikh Isma'il Haqqi wafat di Bursa."
+  ],
+  [
+   "Murid syeikh 'utsman",
+   "0:42–0:56",
+   "Beliau berguru dengan Syeikh 'Utsman Fadhli di Istanbul, masuk tarekat Jalwatiyah, lalu dihantar berdakwah ke Skopje dan berceramah di masjid-masjid Balkan."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Utsman Fadhli. Antara murid beliau: Pendengar ceramahnya, Pembaca Ruh al-Bayan."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta tafsir al-Qur'an."
+  ],
+  [
+   "Bursa",
+   "1:00–1:20",
+   "Beliau menetap di Bursa dan berceramah di Masjid Agung. Daripada ceramah itu lahirlah Tafsir Ruh al-Bayan, yang siap pada tahun seribu seratus tujuh belas Hijrah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Tafsir Ruh al-Bayan menghimpun makna, nasihat dan syair tasawuf. Bahan asalnya ialah ceramah yang disampaikan Isma'il Haqqi di Masjid Agung Bursa."
+  ],
+  [
+   "Karya-karyanya",
+   "1:20–1:34",
+   "Beliau meninggalkan lebih seratus karya dalam bahasa Arab dan Turki, dan menunaikan haji ke Makkah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Bursa pada tahun seribu seratus tiga puluh tujuh Hijrah. Ruh al-Bayan dibaca di seluruh dunia Islam."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ceramah yang ikhlas boleh menjadi kitab 2. Ilmu dan zikir berjalan seiring 3. Dakwah sampai ke setiap pelosok negeri"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"* / /\nEpisod seterusnya: ketua penyusun Majallah al-Ahkam."
+  ]
+ ],
+ "pron": "**al-Bursawi** (al-Bur-sa-wi), **Ruh al-Bayan** (Ruh al-Ba-yan), **Jalwatiyah** (Jal-wa-ti-yah).",
+ "notes": [
+  "Isma'il Haqqi al-Bursawi; lahir 1063 H (1653 M) di Aytos, Bulgaria; wafat 1137 H (1725 M) di Bursa.",
+  "*Ruh al-Bayan* siap 1117 H.",
+  "Ayat ar-Ra'd 28."
+ ],
+ "refs": "Isma'il Haqqi, catatan di akhir *Ruh al-Bayan*; Bursalı Mehmed Tahir, *'Osmanlı Müellifleri*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nUlama kelahiran Aytos, Bulgaria, yang berdakwah di Balkan lalu menetap di Bursa. Ceramahnya di Masjid Agung Bursa menjadi Tafsir Ruh al-Bayan.\n\nInilah Syeikh Isma'il Haqqi al-Bursawi rahimahullah.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 241\nIkuti untuk episod seterusnya.\n\n#ismailhaqqi #ruhalbayan #bursa #balkan #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pendakwah Balkan Pengarang Tafsir Ruh al-Bayan: Syeikh Isma'il Haqqi al-Bursawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di negeri Aytos lahirlah Isma'il Haqqi, lalu menuntut ia di Edirne dan Istanbul.\n\nSyahdan berdakwahlah ia di bumi Balkan, lalu menetap di Bursa berceramah di masjid agungnya.\n\nHatta daripada ceramahnya lahirlah Tafsir Ruh al-Bayan, dibaca orang di serata dunia.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 241\n#bursawi #hikayatulama #mengenalulama #ruhalbayan #bursa"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 241",
+  "ar": "إسماعيل حقي البروسوي",
+  "t1": "Syeikh ",
+  "t2": "Isma'il Haqqi al-Bursawi",
+  "tag": "Pengarang Ruh al-Bayan",
+  "years": "1063 – 1137 H",
+  "doa": "rahimahullah",
+  "cam": [
+   25.24,
+   41.15,
+   1919
+  ],
+  "hl": [
+   "100",
+   "792",
+   "807"
+  ],
+  "pts": {
+   "Aytos": [
+    27.25,
+    42.7
+   ],
+   "Edirne": [
+    26.56,
+    41.68
+   ],
+   "Skopje": [
+    21.43,
+    42.0
+   ],
+   "Bursa": [
+    29.06,
+    40.19
+   ]
+  },
+  "route": [
+   "Aytos",
+   "Edirne",
+   "Skopje",
+   "Bursa"
+  ],
+  "star": "Bursa",
+  "off": {
+   "Aytos": [
+    0,
+    -24,
+    "center"
+   ],
+   "Edirne": [
+    0,
+    30,
+    "center"
+   ],
+   "Skopje": [
+    0,
+    -24,
+    "center"
+   ],
+   "Bursa": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
