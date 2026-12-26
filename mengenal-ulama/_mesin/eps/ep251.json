@@ -1,0 +1,668 @@
+{
+ "v": 2,
+ "n": 251,
+ "slug": "ep251-syeikh-syihabuddin-al-marjani",
+ "epLabel": "MUSIM 25 · EPISOD 251",
+ "epTitle": "Episod 251",
+ "seriesSub": "Musim kedua puluh lima · mutiara Asia Tengah dan Volga",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Syihabuddin al-Marjani",
+  "sub": "rahimahullah · Ulama dan sejarawan Kazan",
+  "medal": "المرجاني",
+  "bioAr": "شهاب الدين المرجاني",
+  "hsize": 40
+ },
+ "fullname": "Syihabuddin Harun bin Baha'uddin al-Marjani al-Qazani",
+ "bio": [
+  [
+   "Nama",
+   "Harun bin Baha'uddin"
+  ],
+  [
+   "Lahir",
+   "1233 H · Yabinchi"
+  ],
+  [
+   "Wafat",
+   "1306 H · Kazan"
+  ],
+  [
+   "Jawatan",
+   "Imam Masjid Kazan"
+  ],
+  [
+   "Karya",
+   "Wafiyyat al-Aslaf"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Bagaimana solat Isyak",
+   "apabila senja",
+   "hampir tidak hilang?"
+  ],
+  "globe": [
+   59.5,
+   51.1
+  ],
+  "points": [
+   [
+    49.5,
+    56.1
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    49.5,
+    56.1
+   ],
+   "label": "Yabinchi, Kazan · tempat lahir",
+   "hl": "643"
+  },
+  "b": {
+   "ll": [
+    64.42,
+    39.77
+   ],
+   "label": "Bukhara · menuntut ilmu",
+   "hl": "860"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji 1297 H",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    49.12,
+    55.79
+   ],
+   "label": "Kazan · 1306 H",
+   "hl": "643"
+  }
+ },
+ "cams": [
+  [
+   0,
+   59.5,
+   51.1,
+   330
+  ],
+  [
+   12.2,
+   54.5,
+   53.6,
+   330
+  ],
+  [
+   13.6,
+   49.5,
+   56.55,
+   330
+  ],
+  [
+   14.8,
+   49.5,
+   56.55,
+   5600
+  ],
+  [
+   41.4,
+   49.5,
+   56.55,
+   5700
+  ],
+  [
+   42.4,
+   56.96,
+   47.94,
+   621
+  ],
+  [
+   43.6,
+   64.42,
+   40.22,
+   5500
+  ],
+  [
+   59.4,
+   64.42,
+   40.22,
+   5600
+  ],
+  [
+   60.2,
+   52.12,
+   30.6,
+   458
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   44.47,
+   38.61,
+   398
+  ],
+  [
+   95.6,
+   49.12,
+   56.24,
+   5400
+  ],
+  [
+   120,
+   49.12,
+   56.24,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KAZAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Yabinchi, dekat Kazan, 1233 H"
+    ],
+    [
+     29.9,
+     "Belajar dengan ayahnya"
+    ],
+    [
+     38.4,
+     "Berangkat ke Bukhara, 1254 H"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BUKHARA DAN SAMARQAND",
+   "items": [
+    [
+     43.6,
+     "Belajar di Bukhara dan Samarqand"
+    ],
+    [
+     48.2,
+     "Lebih sebelas tahun menuntut"
+    ],
+    [
+     52.8,
+     "Membaca kitab di perpustakaan Bukhara"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "IMAM KAZAN",
+   "items": [
+    [
+     61.8,
+     "Pulang ke Kazan, 1265 H"
+    ],
+    [
+     66.7,
+     "★ Imam dan khatib masjid pertama Kazan"
+    ],
+    [
+     71.5,
+     "Masjid itu kini dikenali Masjid Marjani"
+    ],
+    [
+     76.4,
+     "Mengajar di madrasahnya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SEJARAWAN",
+   "items": [
+    [
+     80.5,
+     "★ Wafiyyat al-Aslaf: riwayat ulama"
+    ],
+    [
+     83.8,
+     "Mustafad al-Akhbar: sejarah Kazan dan Bulghar"
+    ],
+    [
+     87.1,
+     "Nazhurat al-Haqq: solat Isyak di musim panas"
+    ],
+    [
+     90.4,
+     "Menunaikan haji, 1297 H"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kazan, 1306 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di Kazan"
+    ],
+    [
+     103.2,
+     "Dikenang sebagai bapa sejarah ulama Volga"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1233 H",
+     "Syihabuddin lahir dekat Kazan",
+     1
+    ],
+    [
+     "1265 H",
+     "Pulang ke Kazan dan menjadi imam",
+     1
+    ],
+    [
+     "1297 H",
+     "Menunaikan haji ke Makkah"
+    ],
+    [
+     "1306 H",
+     "Syeikh al-Marjani wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Baha'uddin|ayahnya",
+    "Ulama Bukhara|dan Samarqand"
+   ],
+   "murid": [
+    "Pelajar Kazan|madrasahnya",
+    "Ridha'uddin Fakhruddin|meneruskan kerjanya"
+   ],
+   "la": "GURU",
+   "lb": "PENERUSNYA"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Di Kazan, senja musim panas hampir tidak hilang. Al-Marjani menulis Nazhurat al-Haqq untuk menjelaskan kewajipan solat Isyak walau syafaq tidak hilang."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "NAZHURAT AL-HAQQ",
+   "ar": "نَاظُورَةُ الْحَقِّ",
+   "tr": "\"Tentang wajibnya solat Isyak walaupun syafaq tidak hilang.\"",
+   "src": "Kitab Syeikh al-Marjani"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "وفيات|الأسلاف",
+     "Wafiyyat al-Aslaf",
+     "Riwayat ulama",
+     0
+    ],
+    [
+     "مستفاد|الأخبار",
+     "Mustafad al-Akhbar",
+     "Sejarah Kazan",
+     1
+    ],
+    [
+     "ناظورة|الحق",
+     "Nazhurat al-Haqq",
+     "Fiqh solat",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 73,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1233 – 1306 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Fiqh menjawab keadaan setiap negeri",
+    "Catatlah sejarah ulama tempatan",
+    "Ilmu dibawa pulang untuk membangun kampung"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1233,
+  "end": 1306,
+  "unit": "H",
+  "markers": [
+   [
+    1233,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1306,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1233,
+   1265,
+   1297,
+   1306
+  ],
+  "keys": [
+   [
+    0,
+    1233
+   ],
+   [
+    21,
+    1233
+   ],
+   [
+    34,
+    1254
+   ],
+   [
+    43.6,
+    1265
+   ],
+   [
+    61.8,
+    1280
+   ],
+   [
+    80.5,
+    1297
+   ],
+   [
+    94.5,
+    1306
+   ],
+   [
+    120,
+    1306
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Volga"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Maka bertanyalah",
+   "kepada ahli ilmu",
+   "jika kamu tidak mengetahui.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 43",
+  "next": {
+   "label": "EPISOD 252",
+   "lines": [
+    "Mufti Ufa",
+    "pada zaman sukar"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nBagaimana solat Isyak apabila senja hampir tidak hilang?"
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lima, episod dua ratus lima puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Syihabuddin al-Marjani**, rahimahullah — ulama dan sejarawan Kazan."
+  ],
+  [
+   "Anak kazan",
+   "0:21–0:42",
+   "Beliau lahir di Yabinchi, dekat Kazan, pada tahun seribu dua ratus tiga puluh tiga Hijrah. Beliau belajar dengan ayahnya, lalu berangkat ke Bukhara."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1233 H: Syihabuddin lahir dekat Kazan. 1265 H: Pulang ke Kazan dan menjadi imam. 1297 H: Menunaikan haji ke Makkah. 1306 H: Syeikh al-Marjani wafat."
+  ],
+  [
+   "Bukhara dan samarqand",
+   "0:42–0:56",
+   "Beliau belajar di Bukhara dan Samarqand lebih sebelas tahun, dan banyak membaca kitab di perpustakaan Bukhara."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Guru: Baha'uddin, Ulama Bukhara. Penerusnya: Pelajar Kazan, Ridha'uddin Fakhruddin."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Volga."
+  ],
+  [
+   "Imam kazan",
+   "1:00–1:20",
+   "Beliau pulang ke Kazan pada tahun seribu dua ratus enam puluh lima Hijrah, menjadi imam dan khatib masjid pertama Kazan yang kini dikenali Masjid Marjani, dan mengajar di madrasahnya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Di Kazan, senja musim panas hampir tidak hilang. Al-Marjani menulis Nazhurat al-Haqq untuk menjelaskan kewajipan solat Isyak walau syafaq tidak hilang."
+  ],
+  [
+   "Sejarawan",
+   "1:20–1:34",
+   "Beliau mengarang Wafiyyat al-Aslaf tentang riwayat ulama, Mustafad al-Akhbar tentang sejarah Kazan, dan Nazhurat al-Haqq tentang solat Isyak di musim panas. Beliau menunaikan haji pada tahun seribu dua ratus sembilan puluh tujuh Hijrah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kazan pada tahun seribu tiga ratus enam Hijrah, dan dikenang sebagai bapa sejarah ulama Volga."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Fiqh menjawab keadaan setiap negeri 2. Catatlah sejarah ulama tempatan 3. Ilmu dibawa pulang untuk membangun kampung"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"* / /\nEpisod seterusnya: mufti Ufa pada zaman sukar."
+  ]
+ ],
+ "pron": "**al-Marjani** (al-Mar-ja-ni), **Yabinchi** (Ya-bin-chi), **Nazhurah** (Na-zhu-rah).",
+ "notes": [
+  "Syihabuddin Harun al-Marjani; lahir 1233 H (1818 M) di Yabinchi, dekat Kazan; wafat 1306 H (1889 M) di Kazan.",
+  "Belajar di Bukhara dan Samarqand 1254–1265 H.",
+  "Ayat an-Nahl 43."
+ ],
+ "refs": "Ridha'uddin Fakhruddin, *Atsar*; Michael Kemper, *Sufis und Gelehrte in Tatarien und Baschkirien*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nImam masjid pertama Kazan yang belajar sebelas tahun di Bukhara dan Samarqand. Beliau menulis sejarah ulama Volga dan kitab tentang solat Isyak di musim panas.\n\nInilah Syeikh Syihabuddin al-Marjani rahimahullah.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 251\nIkuti untuk episod seterusnya.\n\n#almarjani #kazan #tatarstan #volga #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Kazan Penulis Sejarah Ulama Negeri Volga: Syeikh Syihabuddin al-Marjani rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula dekat negeri Kazan lahirlah Syihabuddin, lalu menuntut ia sebelas tahun di Bukhara dan Samarqand.\n\nSyahdan pulanglah ia menjadi imam masjid Kazan, dan dijawabnya soal solat Isyak di musim panas.\n\nHatta dicatatnya riwayat ulama negeri Volga supaya tidak dilupakan.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 251\n#almarjani #hikayatulama #mengenalulama #kazan #volga"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 251",
+  "ar": "شهاب الدين المرجاني",
+  "t1": "Syeikh ",
+  "t2": "Syihabuddin al-Marjani",
+  "tag": "Imam Kazan",
+  "years": "1233 – 1306 H",
+  "doa": "rahimahullah",
+  "cam": [
+   55,
+   46,
+   620
+  ],
+  "hl": [
+   "643",
+   "860",
+   "682"
+  ],
+  "pts": {
+   "Kazan": [
+    49.5,
+    56.1
+   ],
+   "Bukhara": [
+    64.42,
+    39.77
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Kazan",
+   "Bukhara",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Kazan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Bukhara": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
