@@ -1,0 +1,663 @@
+{
+ "v": 2,
+ "n": 223,
+ "slug": "ep223-syeikh-abdullah-saleh-al-farsy",
+ "epLabel": "MUSIM 22 · EPISOD 223",
+ "epTitle": "Episod 223",
+ "seriesSub": "Musim kedua puluh dua · cahaya Afrika",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Abdullah Saleh al-Farsy",
+  "sub": "rahimahullah · Penterjemah al-Qur'an ke bahasa Swahili",
+  "medal": "الفارسي",
+  "bioAr": "عبد الله صالح الفارسي",
+  "hsize": 40
+ },
+ "fullname": "'Abdullah bin Shalih bin Muhammad al-Farsy",
+ "bio": [
+  [
+   "Nama",
+   "'Abdullah bin Shalih"
+  ],
+  [
+   "Lahir",
+   "1330 H · Zanzibar"
+  ],
+  [
+   "Wafat",
+   "1402 H · Muscat"
+  ],
+  [
+   "Jawatan",
+   "Ketua Qadhi Kenya"
+  ],
+  [
+   "Karya",
+   "Qurani Takatifu"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Jutaan orang Afrika Timur",
+   "membaca makna al-Qur'an",
+   "melalui terjemahannya."
+  ],
+  "globe": [
+   49.2,
+   -11.2
+  ],
+  "points": [
+   [
+    39.19,
+    -6.16
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.19,
+    -6.16
+   ],
+   "label": "Zanzibar · tempat lahir",
+   "hl": "834"
+  },
+  "b": {
+   "ll": [
+    39.19,
+    -6.16
+   ],
+   "label": "Zanzibar · guru dan qadhi",
+   "hl": "834"
+  },
+  "c": {
+   "ll": [
+    39.66,
+    -4.04
+   ],
+   "label": "Mombasa · Ketua Qadhi Kenya",
+   "hl": "404"
+  },
+  "d": {
+   "ll": [
+    58.4,
+    23.59
+   ],
+   "label": "Muscat · 1402 H",
+   "hl": "512"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.2,
+   -11.2,
+   330
+  ],
+  [
+   12.2,
+   44.2,
+   -8.68,
+   330
+  ],
+  [
+   13.6,
+   39.19,
+   -5.71,
+   330
+  ],
+  [
+   14.8,
+   39.19,
+   -5.71,
+   5600
+  ],
+  [
+   41.4,
+   39.19,
+   -5.71,
+   5700
+  ],
+  [
+   43.6,
+   39.19,
+   -5.71,
+   5500
+  ],
+  [
+   59.4,
+   39.19,
+   -5.71,
+   5600
+  ],
+  [
+   60.2,
+   39.42,
+   -5.1,
+   3595
+  ],
+  [
+   61.8,
+   39.66,
+   -3.59,
+   5600
+  ],
+  [
+   94,
+   39.66,
+   -3.59,
+   6000
+  ],
+  [
+   94.8,
+   49.03,
+   9.78,
+   423
+  ],
+  [
+   95.6,
+   58.4,
+   24.04,
+   5400
+  ],
+  [
+   120,
+   58.4,
+   24.04,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ZANZIBAR",
+   "items": [
+    [
+     21.5,
+     "Lahir di Zanzibar, 1330 H"
+    ],
+    [
+     25.7,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     29.9,
+     "Berguru dengan ulama-ulama Zanzibar"
+    ],
+    [
+     34.2,
+     "Antaranya Syeikh 'Abdullah Bakathir"
+    ],
+    [
+     38.4,
+     "Belajar juga di sekolah moden"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "GURU DAN QADHI",
+   "items": [
+    [
+     43.6,
+     "Menjadi guru di Zanzibar"
+    ],
+    [
+     48.2,
+     "Dilantik qadhi di Zanzibar"
+    ],
+    [
+     52.8,
+     "Menulis kitab dalam bahasa Swahili"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QURANI TAKATIFU",
+   "items": [
+    [
+     61.8,
+     "Menterjemah makna al-Qur'an ke Swahili"
+    ],
+    [
+     65.5,
+     "★ Qurani Takatifu terbit, 1388 H"
+    ],
+    [
+     69.1,
+     "Terjemahan Swahili yang paling luas dibaca"
+    ],
+    [
+     72.8,
+     "Dilantik Ketua Qadhi Kenya di Mombasa"
+    ],
+    [
+     76.4,
+     "Mengajar dan berceramah di masjid"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SEJARAH ULAMA",
+   "items": [
+    [
+     80.5,
+     "Menulis riwayat ulama Syafi'i Afrika Timur"
+    ],
+    [
+     85.5,
+     "Menyelamatkan sejarah pesisir Swahili"
+    ],
+    [
+     90.4,
+     "Karyanya lebih tiga puluh buah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Bersara dan berpindah ke Oman"
+    ],
+    [
+     97.4,
+     "Wafat di Muscat, 1402 H"
+    ],
+    [
+     100.3,
+     "Dikebumikan di Muscat"
+    ],
+    [
+     103.2,
+     "★ Terjemahannya masih dicetak"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1330 H",
+     "'Abdullah Saleh al-Farsy lahir",
+     1
+    ],
+    [
+     "1380 H",
+     "Tanganyika merdeka; Zanzibar menyusul"
+    ],
+    [
+     "1388 H",
+     "Qurani Takatifu diterbitkan",
+     1
+    ],
+    [
+     "1402 H",
+     "Syeikh al-Farsy wafat di Muscat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Abdullah Bakathir|ulama Zanzibar",
+    "Burhan Mkelle|ulama Zanzibar"
+   ],
+   "murid": [
+    "Ulama Kenya dan Tanzania|murid-muridnya",
+    "Pembaca Qurani Takatifu|berjuta orang"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Bahasa Swahili dituturkan oleh lebih seratus juta orang di Afrika Timur, dan Qurani Takatifu antara terjemahan makna al-Qur'an yang paling luas dibaca dalam bahasa itu."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "QURANI TAKATIFU",
+   "ar": "الْقُرْآنُ الْكَرِيمُ",
+   "tr": "\"Al-Qur'an yang Suci: terjemahan dan tafsiran makna al-Qur'an dalam bahasa Swahili.\"",
+   "src": "Qurani Takatifu, 1969 M"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "القرآن|الكريم",
+     "Qurani Takatifu",
+     "Terjemahan Swahili",
+     0
+    ],
+    [
+     "علماء|الشافعية",
+     "Baadhi ya Wanavyuoni",
+     "Riwayat ulama",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 72,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1330 – 1402 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Sampaikan makna al-Qur'an dalam bahasa umat",
+    "Catatlah sejarah ulama tempatan",
+    "Ilmu dan jawatan ialah amanah"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1330,
+  "end": 1402,
+  "unit": "H",
+  "markers": [
+   [
+    1330,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1402,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1330,
+   1388,
+   1402
+  ],
+  "keys": [
+   [
+    0,
+    1330
+   ],
+   [
+    21,
+    1330
+   ],
+   [
+    34,
+    1345
+   ],
+   [
+    43.6,
+    1360
+   ],
+   [
+    61.8,
+    1388
+   ],
+   [
+    80.5,
+    1395
+   ],
+   [
+    94.5,
+    1402
+   ],
+   [
+    120,
+    1402
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kami menurunkannya",
+   "sebagai al-Qur'an berbahasa Arab",
+   "agar kamu memahaminya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Yusuf, ayat 2",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 22",
+   "lines": [
+    "Sepuluh ulama,",
+    "dari Tlemcen hingga Zanzibar"
+   ],
+   "q": false,
+   "cta": "Musim 23: Pelita Benua Hindi. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nJutaan orang Afrika Timur membaca makna al-Qur'an melalui terjemahannya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh dua, episod dua ratus dua puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Abdullah Saleh al-Farsy**, rahimahullah — penterjemah al-Qur'an ke bahasa Swahili."
+  ],
+  [
+   "Anak zanzibar",
+   "0:21–0:42",
+   "Beliau lahir di Zanzibar pada tahun seribu tiga ratus tiga puluh Hijrah. Beliau menghafal al-Qur'an sejak kecil, berguru dengan ulama Zanzibar antaranya Syeikh 'Abdullah Bakathir, dan belajar juga di sekolah moden."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1330 H: 'Abdullah Saleh al-Farsy lahir. 1380 H: Tanganyika merdeka; Zanzibar menyusul. 1388 H: Qurani Takatifu diterbitkan. 1402 H: Syeikh al-Farsy wafat di Muscat."
+  ],
+  [
+   "Guru dan qadhi",
+   "0:42–0:56",
+   "Beliau menjadi guru dan kemudian qadhi di Zanzibar, serta menulis kitab dalam bahasa Swahili."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Abdullah Bakathir, Burhan Mkelle. Antara murid beliau: Ulama Kenya dan Tanzania, Pembaca Qurani Takatifu."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Qurani takatifu",
+   "1:00–1:20",
+   "Beliau menterjemah makna al-Qur'an ke bahasa Swahili; Qurani Takatifu terbit pada tahun seribu tiga ratus lapan puluh lapan Hijrah. Beliau kemudian dilantik Ketua Qadhi Kenya di Mombasa."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Bahasa Swahili dituturkan oleh lebih seratus juta orang di Afrika Timur, dan Qurani Takatifu antara terjemahan makna al-Qur'an yang paling luas dibaca dalam bahasa itu."
+  ],
+  [
+   "Sejarah ulama",
+   "1:20–1:34",
+   "Beliau menulis riwayat ulama Syafi'i Afrika Timur, menyelamatkan sejarah pesisir Swahili, dengan lebih tiga puluh karya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau bersara ke Oman dan wafat di Muscat pada tahun seribu empat ratus dua Hijrah. Terjemahannya masih dicetak dan dibaca."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Sampaikan makna al-Qur'an dalam bahasa umat 2. Catatlah sejarah ulama tempatan 3. Ilmu dan jawatan ialah amanah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 22: sepuluh ulama, dari Tlemcen hingga Zanzibar. Musim 23: Pelita Benua Hindi."
+  ]
+ ],
+ "pron": "**al-Farsy** (al-Far-si), **Qurani Takatifu** (Qu-ra-ni Ta-ka-ti-fu), **Mombasa** (Mom-ba-sa).",
+ "notes": [
+  "'Abdullah Saleh al-Farsy; lahir 1330 H (1912 M) di Zanzibar; Ketua Qadhi Kenya 1968–1980 M; wafat 1402 H (1982 M) di Muscat.",
+  "*Qurani Takatifu* terbit 1969 M (±1388 H).",
+  "Ayat Yusuf 2."
+ ],
+ "refs": "'Abdullah Saleh al-Farsy, *Baadhi ya Wanavyuoni wa Kishafi wa Mashariki ya Afrika*; R. Loimeier, *Between Social Skills and Marketable Skills*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama Zanzibar yang menjadi Ketua Qadhi Kenya dan menterjemah makna al-Qur'an ke bahasa Swahili. Qurani Takatifu karyanya dibaca jutaan orang Afrika Timur.\n\nInilah Syeikh 'Abdullah Saleh al-Farsy rahimahullah.\n\n\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 223 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#alfarsy #zanzibar #swahili #afrikatimur #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Zanzibar yang Membawa Makna al-Qur'an ke Lidah Swahili: Syeikh 'Abdullah Saleh al-Farsy rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Pulau Zanzibar lahirlah 'Abdullah anak Shalih, menghafal al-Qur'an semasa kecilnya.\n\nSyahdan menjadilah ia qadhi di Zanzibar, lalu Ketua Qadhi di negeri Kenya.\n\nHatta diterjemahnya makna al-Qur'an ke bahasa Swahili, dibaca berjuta orang hingga kini.\n\nMaka tamatlah Musim 22. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 22 · Episod 223\n#alfarsy #hikayatulama #mengenalulama #zanzibar #afrika"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 223",
+  "ar": "عبد الله صالح الفارسي",
+  "t1": "Syeikh ",
+  "t2": "'Abdullah Saleh al-Farsy",
+  "tag": "Penterjemah al-Qur'an",
+  "years": "1330 – 1402 H",
+  "doa": "rahimahullah",
+  "cam": [
+   48.8,
+   8.41,
+   642
+  ],
+  "hl": [
+   "834",
+   "404",
+   "512"
+  ],
+  "pts": {
+   "Zanzibar": [
+    39.19,
+    -6.16
+   ],
+   "Mombasa": [
+    39.66,
+    -4.04
+   ],
+   "Muscat": [
+    58.4,
+    23.59
+   ]
+  },
+  "route": [
+   "Zanzibar",
+   "Mombasa",
+   "Muscat"
+  ],
+  "star": "Muscat",
+  "off": {
+   "Zanzibar": [
+    -14,
+    8,
+    "right"
+   ],
+   "Mombasa": [
+    16,
+    8,
+    "left"
+   ],
+   "Muscat": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
