@@ -1,0 +1,625 @@
+{
+ "v": 2,
+ "n": 254,
+ "slug": "ep254-syeikh-wang-daiyu",
+ "epLabel": "MUSIM 26 · EPISOD 254",
+ "epTitle": "Episod 254",
+ "seriesSub": "Musim kedua puluh enam · cahaya dari Negeri China",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Wang Daiyu",
+  "sub": "rahimahullah · Perintis kitab Islam berbahasa Cina",
+  "medal": "وانغ دايو",
+  "bioAr": "وانغ داي يو"
+ },
+ "fullname": "Wang Daiyu (王岱舆), digelar Zhenhui Laoren",
+ "bio": [
+  [
+   "Nama",
+   "Wang Daiyu"
+  ],
+  [
+   "Lahir",
+   "±992 H · Nanjing"
+  ],
+  [
+   "Wafat",
+   "±1081 H"
+  ],
+  [
+   "Negeri",
+   "China"
+  ],
+  [
+   "Karya",
+   "Zhengjiao Zhenquan"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Orang pertama",
+   "menjelaskan Islam",
+   "dalam bahasa Cina."
+  ],
+  "globe": [
+   128.8,
+   27.1
+  ],
+  "points": [
+   [
+    118.8,
+    32.06
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    118.8,
+    32.06
+   ],
+   "label": "Nanjing · tempat lahir",
+   "hl": "156"
+  },
+  "b": {
+   "ll": [
+    118.8,
+    32.06
+   ],
+   "label": "Nanjing · menuntut ilmu",
+   "hl": "156"
+  },
+  "c": {
+   "ll": [
+    118.8,
+    32.06
+   ],
+   "label": "Nanjing · mengarang",
+   "hl": "156"
+  },
+  "d": {
+   "ll": [
+    116.4,
+    39.9
+   ],
+   "label": "Beijing · akhir hayat",
+   "hl": "156"
+  }
+ },
+ "cams": [
+  [
+   0,
+   128.8,
+   27.1,
+   330
+  ],
+  [
+   12.2,
+   123.8,
+   29.58,
+   330
+  ],
+  [
+   13.6,
+   118.8,
+   32.51,
+   330
+  ],
+  [
+   14.8,
+   118.8,
+   32.51,
+   5600
+  ],
+  [
+   41.4,
+   118.8,
+   32.51,
+   5700
+  ],
+  [
+   43.6,
+   118.8,
+   32.51,
+   5500
+  ],
+  [
+   59.4,
+   118.8,
+   32.51,
+   5600
+  ],
+  [
+   61.8,
+   118.8,
+   32.51,
+   5600
+  ],
+  [
+   94,
+   118.8,
+   32.51,
+   6000
+  ],
+  [
+   94.8,
+   117.6,
+   35.98,
+   1470
+  ],
+  [
+   95.6,
+   116.4,
+   40.35,
+   5400
+  ],
+  [
+   120,
+   116.4,
+   40.35,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK NANJING",
+   "items": [
+    [
+     21.5,
+     "Lahir di Nanjing, sekitar 992 H"
+    ],
+    [
+     27.1,
+     "Tahun lahirnya tidak tercatat dengan pasti"
+    ],
+    [
+     32.8,
+     "Nenek moyangnya ahli falak dari Tanah Arab"
+    ],
+    [
+     38.4,
+     "Berkhidmat di balai falak istana Ming"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DUA ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar bahasa Arab dan Parsi sejak kecil"
+    ],
+    [
+     48.2,
+     "Mula mendalami kitab Konfusius pada usia dewasa"
+    ],
+    [
+     52.8,
+     "Membaca juga kitab agama-agama lain"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "ZHENGJIAO ZHENQUAN",
+   "items": [
+    [
+     61.8,
+     "★ Mengarang Zhengjiao Zhenquan, 1052 H"
+    ],
+    [
+     66.7,
+     "'Penjelasan Sebenar Agama yang Lurus'"
+    ],
+    [
+     71.5,
+     "Menjelaskan tauhid dalam bahasa Cina"
+    ],
+    [
+     76.4,
+     "Menggunakan istilah yang difahami cendekiawan Cina"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KITAB-KITAB LAIN",
+   "items": [
+    [
+     80.5,
+     "Qingzhen Daxue: tauhid yang tiga"
+    ],
+    [
+     85.5,
+     "Xizhen Zhengda: soal jawab agama"
+    ],
+    [
+     90.4,
+     "Dikenali sebagai perintis aliran Han Kitab"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Dinasti Ming runtuh, 1053 H"
+    ],
+    [
+     97.4,
+     "Berpindah ke Beijing"
+    ],
+    [
+     100.3,
+     "Wafat sekitar 1081 H"
+    ],
+    [
+     103.2,
+     "★ Jalannya diikuti Ma Zhu dan Liu Zhi"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±992 H",
+     "Wang Daiyu lahir di Nanjing",
+     1
+    ],
+    [
+     "1052 H",
+     "Zhengjiao Zhenquan terbit",
+     1
+    ],
+    [
+     "1053 H",
+     "Dinasti Ming runtuh; Qing menguasai Beijing"
+    ],
+    [
+     "±1081 H",
+     "Syeikh Wang Daiyu wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "WARISAN HAN KITAB",
+   "guru": [
+    "Hu Dengzhou|perintis pendidikan masjid"
+   ],
+   "murid": [
+    "Ma Zhu|Yunnan",
+    "Liu Zhi|Nanjing"
+   ],
+   "la": "SEBELUMNYA",
+   "lb": "MENGIKUT JALANNYA"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Wang Daiyu antara orang pertama yang menulis kitab akidah Islam dalam bahasa Cina, menggunakan istilah yang difahami cendekiawan Konfusius pada zamannya."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "ZHENGJIAO ZHENQUAN",
+   "ar": "正教真詮",
+   "tr": "\"Penjelasan sebenar tentang agama yang lurus.\"",
+   "src": "Kitab Wang Daiyu, 1052 H (1642 M)"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "正教|真詮",
+     "Zhengjiao Zhenquan",
+     "Akidah",
+     0
+    ],
+    [
+     "清真|大學",
+     "Qingzhen Daxue",
+     "Tauhid",
+     1
+    ],
+    [
+     "希真|正答",
+     "Xizhen Zhengda",
+     "Soal jawab",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Sampaikan agama dalam bahasa yang difahami",
+    "Kuasai ilmu agama dan ilmu masyarakat",
+    "Kitab yang baik membuka jalan bagi generasi selepasnya"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 992,
+  "end": 1081,
+  "unit": "H",
+  "markers": [
+   [
+    992,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    1081,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   992,
+   1052,
+   1053,
+   1081
+  ],
+  "keys": [
+   [
+    0,
+    992
+   ],
+   [
+    21,
+    992
+   ],
+   [
+    34,
+    1010
+   ],
+   [
+    43.6,
+    1030
+   ],
+   [
+    61.8,
+    1052
+   ],
+   [
+    80.5,
+    1053
+   ],
+   [
+    94.5,
+    1081
+   ],
+   [
+    120,
+    1081
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama China"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ"
+  ],
+  "tr": [
+   "\"Sesungguhnya yang paling mulia",
+   "di antara kamu di sisi Allah",
+   "ialah yang paling bertakwa.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hujurat, ayat 13",
+  "next": {
+   "label": "EPISOD 255",
+   "lines": [
+    "Keturunan gabenor Yunnan,",
+    "pengarang",
+    "Pedoman Islam"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nOrang pertama menjelaskan Islam dalam bahasa Cina."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh enam — Cahaya dari Negeri China — episod dua ratus lima puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Wang Daiyu**, rahimahullah — perintis kitab Islam berbahasa Cina."
+  ],
+  [
+   "Anak nanjing",
+   "0:21–0:42",
+   "Beliau lahir di Nanjing sekitar tahun sembilan ratus sembilan puluh dua Hijrah; tahun lahirnya tidak tercatat dengan pasti. Nenek moyangnya ahli falak dari Tanah Arab yang berkhidmat di balai falak istana Ming."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±992 H: Wang Daiyu lahir di Nanjing. 1052 H: Zhengjiao Zhenquan terbit. 1053 H: Dinasti Ming runtuh; Qing menguasai Beijing. ±1081 H: Syeikh Wang Daiyu wafat."
+  ],
+  [
+   "Dua ilmu",
+   "0:42–0:56",
+   "Beliau belajar bahasa Arab dan Parsi sejak kecil, lalu mendalami kitab Konfusius pada usia dewasa, serta membaca kitab agama-agama lain."
+  ],
+  [
+   "Warisan han kitab",
+   "0:46–0:55",
+   "Sebelumnya: Hu Dengzhou. Mengikut jalannya: Ma Zhu, Liu Zhi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama China."
+  ],
+  [
+   "Zhengjiao zhenquan",
+   "1:00–1:20",
+   "Beliau mengarang Zhengjiao Zhenquan pada tahun seribu lima puluh dua Hijrah, menjelaskan tauhid dalam bahasa Cina dengan istilah yang difahami cendekiawan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Wang Daiyu antara orang pertama yang menulis kitab akidah Islam dalam bahasa Cina, menggunakan istilah yang difahami cendekiawan Konfusius pada zamannya."
+  ],
+  [
+   "Kitab-kitab lain",
+   "1:20–1:34",
+   "Beliau juga mengarang Qingzhen Daxue dan Xizhen Zhengda, dan dikenali sebagai perintis aliran Han Kitab."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Selepas Dinasti Ming runtuh beliau berpindah ke Beijing, lalu wafat sekitar tahun seribu lapan puluh satu Hijrah. Jalannya diikuti Ma Zhu dan Liu Zhi."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Sampaikan agama dalam bahasa yang difahami 2. Kuasai ilmu agama dan ilmu masyarakat 3. Kitab yang baik membuka jalan bagi generasi selepasnya"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"* / /\nEpisod seterusnya: keturunan gabenor Yunnan, pengarang Pedoman Islam."
+  ]
+ ],
+ "pron": "**Wang Daiyu** (Wang Dai-yu), **Zhengjiao Zhenquan** (Jeng-jiao Jen-chuan), **Han Kitab** (Han Ki-tab).",
+ "notes": [
+  "Wang Daiyu; tahun lahir dan wafat tidak pasti (anggaran ±1584–1670 M, ±992–1081 H).",
+  "*Zhengjiao Zhenquan* terbit 1642 M (1052 H).",
+  "Hu Dengzhou (wafat 1597 M) perintis pendidikan masjid di China, sebelum zaman Wang Daiyu.",
+  "Ayat al-Hujurat 13."
+ ],
+ "refs": "Sachiko Murata, *Chinese Gleams of Sufi Light*; Kristian Petersen, *Interpreting Islam in China*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama Nanjing yang antara orang pertama menulis kitab akidah Islam dalam bahasa Cina. Kitabnya Zhengjiao Zhenquan terbit pada 1052 H.\n\nInilah Syeikh Wang Daiyu rahimahullah.\n\n\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 254\nIkuti untuk episod seterusnya.\n\n#wangdaiyu #islamchina #nanjing #hankitab #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Negeri Nanjing yang Menulis Tauhid dalam Bahasa Cina: Syeikh Wang Daiyu rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Nanjing lahirlah Wang Daiyu, zuriat ahli falak dari Tanah Arab.\n\nSyahdan dipelajarinya bahasa Arab dan kitab Konfusius, lalu dikarangnya kitab tauhid dalam bahasa Cina.\n\nHatta jalannya diikuti ulama selepasnya, hingga lahirlah khazanah Han Kitab.\n\n\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 254\n#wangdaiyu #hikayatulama #mengenalulama #china #nanjing"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 254",
+  "ar": "وانغ داي يو",
+  "t1": "Syeikh ",
+  "t2": "Wang Daiyu",
+  "tag": "Perintis Han Kitab",
+  "years": "±992 – 1081 H",
+  "doa": "rahimahullah",
+  "cam": [
+   117.6,
+   35.68,
+   1649
+  ],
+  "hl": [
+   "156"
+  ],
+  "pts": {
+   "Nanjing": [
+    118.8,
+    32.06
+   ],
+   "Beijing": [
+    116.4,
+    39.9
+   ]
+  },
+  "route": [
+   "Nanjing",
+   "Beijing"
+  ],
+  "star": "Beijing",
+  "off": {
+   "Nanjing": [
+    0,
+    -24,
+    "center"
+   ],
+   "Beijing": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
