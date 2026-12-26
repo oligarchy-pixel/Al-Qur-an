@@ -1,0 +1,684 @@
+{
+ "v": 2,
+ "n": 237,
+ "slug": "ep237-ibnu-kamal-pasya",
+ "epLabel": "MUSIM 24 · EPISOD 237",
+ "epTitle": "Episod 237",
+ "seriesSub": "Musim kedua puluh empat · pelita Anatolia dan Balkan",
+ "name": {
+  "t1": "Syaikhul Islam ",
+  "t2": "Ibnu Kamal Pasya",
+  "sub": "rahimahullah · Mufti ats-Tsaqalain",
+  "medal": "ابن كمال باشا",
+  "bioAr": "أحمد بن سليمان بن كمال باشا",
+  "hsize": 40
+ },
+ "fullname": "Syamsuddin Ahmad bin Sulaiman bin Kamal Pasya (Kemalpaşazade)",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Sulaiman"
+  ],
+  [
+   "Lahir",
+   "873 H · Tokat"
+  ],
+  [
+   "Wafat",
+   "940 H · Istanbul"
+  ],
+  [
+   "Jawatan",
+   "Syaikhul Islam"
+  ],
+  [
+   "Karya",
+   "Lebih 200 risalah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Seorang askar",
+   "meninggalkan pedang",
+   "demi pena."
+  ],
+  "globe": [
+   46.5,
+   35.3
+  ],
+  "points": [
+   [
+    36.55,
+    40.31
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.55,
+    40.31
+   ],
+   "label": "Tokat · tempat lahir",
+   "hl": "792"
+  },
+  "b": {
+   "ll": [
+    26.56,
+    41.68
+   ],
+   "label": "Edirne · askar dan pelajar",
+   "hl": "792"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · bersama Sultan Salim",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · 940 H",
+   "hl": "792"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.5,
+   35.3,
+   330
+  ],
+  [
+   12.2,
+   41.52,
+   37.8,
+   330
+  ],
+  [
+   13.6,
+   36.55,
+   40.76,
+   330
+  ],
+  [
+   14.8,
+   36.55,
+   40.76,
+   5600
+  ],
+  [
+   41.4,
+   36.55,
+   40.76,
+   5700
+  ],
+  [
+   42.4,
+   31.55,
+   41.0,
+   1241
+  ],
+  [
+   43.6,
+   26.56,
+   42.13,
+   5500
+  ],
+  [
+   59.4,
+   26.56,
+   42.13,
+   5600
+  ],
+  [
+   60.2,
+   28.9,
+   35.86,
+   1031
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   94.8,
+   30.11,
+   35.52,
+   1136
+  ],
+  [
+   95.6,
+   28.98,
+   41.46,
+   5400
+  ],
+  [
+   120,
+   28.98,
+   41.46,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK TOKAT",
+   "items": [
+    [
+     21.5,
+     "Lahir di Tokat, 873 H"
+    ],
+    [
+     27.1,
+     "Datuknya seorang pembesar 'Uthmaniyyah"
+    ],
+    [
+     32.8,
+     "Mula hidup sebagai askar berkuda"
+    ],
+    [
+     38.4,
+     "Menyertai kempen tentera Sultan Bayazid II"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DARI PEDANG KE PENA",
+   "items": [
+    [
+     43.6,
+     "Melihat seorang ulama didudukkan lebih tinggi daripada panglima"
+    ],
+    [
+     46.7,
+     "★ Meninggalkan ketenteraan untuk menuntut ilmu"
+    ],
+    [
+     49.7,
+     "Berguru dengan Mulla Luthfi"
+    ],
+    [
+     52.8,
+     "Belajar dengan tekun hingga cemerlang"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU DAN QADHI",
+   "items": [
+    [
+     61.8,
+     "Mengajar di madrasah Edirne"
+    ],
+    [
+     66.7,
+     "Dilantik Qadhi Edirne"
+    ],
+    [
+     71.5,
+     "Qadhi 'Askar dalam kempen Mesir, 922 H"
+    ],
+    [
+     76.4,
+     "Mengiringi Sultan Salim ke Kaherah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SYAIKHUL ISLAM",
+   "items": [
+    [
+     80.5,
+     "★ Dilantik Syaikhul Islam, 932 H"
+    ],
+    [
+     83.8,
+     "Zaman Sultan Sulaiman al-Qanuni"
+    ],
+    [
+     87.1,
+     "Digelar Mufti ats-Tsaqalain"
+    ],
+    [
+     90.4,
+     "Lebih dua ratus karya dan risalah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Istanbul, 940 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di Edirnekapi"
+    ],
+    [
+     103.2,
+     "Karyanya meliputi tafsir, fiqh dan sejarah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "873 H",
+     "Ibnu Kamal lahir di Tokat",
+     1
+    ],
+    [
+     "923 H",
+     "Sultan Salim memasuki Kaherah"
+    ],
+    [
+     "926 H",
+     "Sultan Sulaiman al-Qanuni menaiki takhta"
+    ],
+    [
+     "940 H",
+     "Syaikhul Islam Ibnu Kamal wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Mulla Luthfi|gurunya",
+    "Mu'ayyad Zadah|ulama Istanbul"
+   ],
+   "murid": [
+    "Ulama 'Uthmaniyyah|murid-muridnya",
+    "Pembaca risalahnya|hingga kini"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Diriwayatkan Ibnu Kamal melihat seorang ulama didudukkan lebih tinggi daripada seorang panglima di majlis wazir. Sejak itu beliau meninggalkan ketenteraan untuk menuntut ilmu."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MUFTI ATS-TSAQALAIN",
+   "ar": "مُفْتِي الثَّقَلَيْنِ",
+   "tr": "\"Gelaran yang diberikan kepadanya: mufti bagi dua golongan, manusia dan jin.\"",
+   "src": "Gelaran Ibnu Kamal Pasya"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "تفسير|ابن كمال",
+     "Tafsir Ibnu Kamal",
+     "Tafsir",
+     0
+    ],
+    [
+     "الإيضاح|والإصلاح",
+     "Al-Idhah wa al-Ishlah",
+     "Fiqh Hanafi",
+     1
+    ],
+    [
+     "تواريخ|آل عثمان",
+     "Tawarikh Al 'Utsman",
+     "Sejarah",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 67,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "873 – 940 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Tidak terlambat untuk mula menuntut ilmu",
+    "Ilmu mengangkat darjat lebih tinggi daripada pangkat",
+    "Manfaatkan setiap kepandaian untuk agama"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 873,
+  "end": 940,
+  "unit": "H",
+  "markers": [
+   [
+    873,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    940,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   873,
+   922,
+   932,
+   940
+  ],
+  "keys": [
+   [
+    0,
+    873
+   ],
+   [
+    21,
+    873
+   ],
+   [
+    34,
+    895
+   ],
+   [
+    43.6,
+    905
+   ],
+   [
+    61.8,
+    922
+   ],
+   [
+    80.5,
+    932
+   ],
+   [
+    94.5,
+    940
+   ],
+   [
+    120,
+    940
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ"
+  ],
+  "tr": [
+   "\"Allah meninggikan",
+   "orang beriman dan orang berilmu",
+   "beberapa darjat.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Mujadilah, ayat 11",
+  "next": {
+   "label": "EPISOD 238",
+   "lines": [
+    "Alim buta",
+    "yang mencatat",
+    "sejarah ulama"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nSeorang askar meninggalkan pedang demi pena."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh empat, episod dua ratus tiga puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syaikhul Islam Ibnu Kamal Pasya**, rahimahullah — mufti ats-Tsaqalain."
+  ],
+  [
+   "Anak tokat",
+   "0:21–0:42",
+   "Beliau lahir di Tokat pada tahun lapan ratus tujuh puluh tiga Hijrah. Datuknya seorang pembesar 'Uthmaniyyah, dan beliau mula hidup sebagai askar berkuda dalam kempen Sultan Bayazid II."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "873 H: Ibnu Kamal lahir di Tokat. 923 H: Sultan Salim memasuki Kaherah. 926 H: Sultan Sulaiman al-Qanuni menaiki takhta. 940 H: Syaikhul Islam Ibnu Kamal wafat."
+  ],
+  [
+   "Dari pedang ke pena",
+   "0:42–0:56",
+   "Diriwayatkan beliau melihat seorang ulama didudukkan lebih tinggi daripada panglima. Beliau pun meninggalkan ketenteraan, berguru dengan Mulla Luthfi, dan belajar dengan tekun hingga cemerlang."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Mulla Luthfi, Mu'ayyad Zadah. Antara murid beliau: Ulama 'Uthmaniyyah, Pembaca risalahnya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu."
+  ],
+  [
+   "Guru dan qadhi",
+   "1:00–1:20",
+   "Beliau mengajar di madrasah Edirne, dilantik Qadhi Edirne, lalu menjadi Qadhi 'Askar dan mengiringi Sultan Salim ke Kaherah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Diriwayatkan Ibnu Kamal melihat seorang ulama didudukkan lebih tinggi daripada seorang panglima di majlis wazir. Sejak itu beliau meninggalkan ketenteraan untuk menuntut ilmu."
+  ],
+  [
+   "Syaikhul islam",
+   "1:20–1:34",
+   "Pada tahun sembilan ratus tiga puluh dua Hijrah beliau dilantik Syaikhul Islam pada zaman Sultan Sulaiman al-Qanuni, digelar Mufti ats-Tsaqalain, dan meninggalkan lebih dua ratus karya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Istanbul pada tahun sembilan ratus empat puluh Hijrah. Karyanya meliputi tafsir, fiqh dan sejarah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Tidak terlambat untuk mula menuntut ilmu 2. Ilmu mengangkat darjat lebih tinggi daripada pangkat 3. Manfaatkan setiap kepandaian untuk agama"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"* / /\nEpisod seterusnya: alim buta yang mencatat sejarah ulama."
+  ]
+ ],
+ "pron": "**Ibnu Kamal** (Ib-nu Ka-mal), **Tsaqalain** (Tsa-qa-lain), **Edirnekapi** (E-dir-ne-ka-pi).",
+ "notes": [
+  "Syamsuddin Ahmad bin Sulaiman, Ibnu Kamal Pasya (Kemalpaşazade); lahir 873 H (1469 M); wafat 940 H (1534 M) di Istanbul. Tempat lahirnya disebut Tokat atau Edirne.",
+  "Syaikhul Islam 932–940 H.",
+  "Kisah ulama didudukkan lebih tinggi daripada panglima disebut dalam *asy-Syaqa'iq an-Nu'maniyyah*.",
+  "Ayat al-Mujadilah 11."
+ ],
+ "refs": "Thasy Kubri Zadah, *asy-Syaqa'iq an-Nu'maniyyah*; Ibnu al-'Imad, *Syadzarat adz-Dzahab*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nAskar berkuda yang meninggalkan ketenteraan untuk menuntut ilmu, lalu menjadi Syaikhul Islam pada zaman Sultan Sulaiman al-Qanuni. Beliau meninggalkan lebih dua ratus karya.\n\nInilah Syaikhul Islam Ibnu Kamal Pasya rahimahullah.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 237\nIkuti untuk episod seterusnya.\n\n#ibnukamalpasya #kemalpasazade #syaikhulislam #turki #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Askar yang Meninggalkan Pedang lalu Menjadi Syaikhul Islam: Ibnu Kamal Pasya rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Tokat lahirlah Ahmad cucu Kamal Pasya, mula hidupnya sebagai askar berkuda.\n\nSyahdan dilihatnya seorang alim didudukkan lebih tinggi daripada panglima, maka ditinggalkannya pedang lalu diambilnya pena.\n\nHatta menjadilah ia Syaikhul Islam pada zaman Sultan Sulaiman, meninggalkan dua ratus karangan.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 237\n#ibnukamal #hikayatulama #mengenalulama #turki #syaikhulislam"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 237",
+  "ar": "أحمد بن سليمان بن كمال باشا",
+  "t1": "Syaikhul Islam ",
+  "t2": "Ibnu Kamal Pasya",
+  "tag": "Mufti ats-Tsaqalain",
+  "years": "873 – 940 H",
+  "doa": "rahimahullah",
+  "cam": [
+   31.55,
+   35.56,
+   1296
+  ],
+  "hl": [
+   "792",
+   "818"
+  ],
+  "pts": {
+   "Tokat": [
+    36.55,
+    40.31
+   ],
+   "Edirne": [
+    26.56,
+    41.68
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Istanbul": [
+    28.98,
+    41.01
+   ]
+  },
+  "route": [
+   "Tokat",
+   "Edirne",
+   "Kaherah",
+   "Istanbul"
+  ],
+  "star": "Istanbul",
+  "off": {
+   "Tokat": [
+    0,
+    -24,
+    "center"
+   ],
+   "Edirne": [
+    0,
+    30,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Istanbul": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
