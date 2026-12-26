@@ -1,0 +1,646 @@
+{
+ "v": 2,
+ "n": 246,
+ "slug": "ep246-syeikh-bahauddin-naqsyaband",
+ "epLabel": "MUSIM 25 · EPISOD 246",
+ "epTitle": "Episod 246",
+ "seriesSub": "Musim kedua puluh lima · mutiara Asia Tengah dan Volga",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Baha'uddin Naqsyaband",
+  "sub": "rahimahullah · Imam Tarekat Naqsyabandiyah",
+  "medal": "بهاء الدين نقشبند",
+  "bioAr": "محمد بهاء الدين نقشبند",
+  "hsize": 40
+ },
+ "fullname": "Muhammad bin Muhammad Baha'uddin an-Naqsyaband al-Bukhari",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "718 H · Bukhara"
+  ],
+  [
+   "Wafat",
+   "791 H · Qasr-i 'Arifan"
+  ],
+  [
+   "Tarekat",
+   "Naqsyabandiyah"
+  ],
+  [
+   "Prinsip",
+   "Zikir khafi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Tangan bekerja,",
+   "hati bersama",
+   "Allah."
+  ],
+  "globe": [
+   74.6,
+   34.8
+  ],
+  "points": [
+   [
+    64.57,
+    39.82
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    64.57,
+    39.82
+   ],
+   "label": "Qasr-i Hinduwan · tempat lahir",
+   "hl": "860"
+  },
+  "b": {
+   "ll": [
+    64.42,
+    39.77
+   ],
+   "label": "Bukhara · berguru",
+   "hl": "860"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    64.57,
+    39.82
+   ],
+   "label": "Qasr-i 'Arifan · 791 H",
+   "hl": "860"
+  }
+ },
+ "cams": [
+  [
+   0,
+   74.6,
+   34.8,
+   330
+  ],
+  [
+   12.2,
+   69.58,
+   37.31,
+   330
+  ],
+  [
+   13.6,
+   64.57,
+   40.27,
+   330
+  ],
+  [
+   14.8,
+   64.57,
+   40.27,
+   5600
+  ],
+  [
+   41.4,
+   64.57,
+   40.27,
+   5700
+  ],
+  [
+   42.4,
+   64.5,
+   39.8,
+   4800
+  ],
+  [
+   43.6,
+   64.42,
+   40.22,
+   5500
+  ],
+  [
+   59.4,
+   64.42,
+   40.22,
+   5600
+  ],
+  [
+   60.2,
+   52.12,
+   30.6,
+   458
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   52.2,
+   30.62,
+   456
+  ],
+  [
+   95.6,
+   64.57,
+   40.27,
+   5400
+  ],
+  [
+   120,
+   64.57,
+   40.27,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BUKHARA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Qasr-i Hinduwan, Bukhara, 718 H"
+    ],
+    [
+     27.1,
+     "Baba Muhammad as-Sammasi mendoakannya"
+    ],
+    [
+     32.8,
+     "Diserahkan kepada Sayyid Amir Kulal"
+    ],
+    [
+     38.4,
+     "Berkhidmat kepada gurunya bertahun-tahun"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DIDIKAN GURU",
+   "items": [
+    [
+     43.6,
+     "Belajar adab dan zikir dengan Amir Kulal"
+    ],
+    [
+     48.2,
+     "Bekerja dan berkhidmat kepada orang ramai"
+    ],
+    [
+     52.8,
+     "Merawat binatang dan membersihkan jalan"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "ZIKIR KHAFI",
+   "items": [
+    [
+     61.8,
+     "★ Memilih zikir dalam hati"
+    ],
+    [
+     66.7,
+     "Khalwat dar anjuman: sunyi di tengah orang ramai"
+    ],
+    [
+     71.5,
+     "Menunaikan haji ke Makkah"
+    ],
+    [
+     76.4,
+     "Mengikuti sunnah dan meninggalkan bid'ah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TANGAN DAN HATI",
+   "items": [
+    [
+     80.5,
+     "★ 'Tangan bekerja, hati bersama Allah'"
+    ],
+    [
+     85.5,
+     "Melarang meminta-minta"
+    ],
+    [
+     90.4,
+     "Muridnya 'Ala'uddin al-'Aththar dan Muhammad Parsa"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Qasr-i 'Arifan, 791 H"
+    ],
+    [
+     98.8,
+     "Makamnya berhampiran Bukhara"
+    ],
+    [
+     103.2,
+     "Namanya menjadi nama Tarekat Naqsyabandiyah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "718 H",
+     "Baha'uddin lahir dekat Bukhara",
+     1
+    ],
+    [
+     "736 H",
+     "Timur lahir dekat Kesh"
+    ],
+    [
+     "771 H",
+     "Timur berkuasa di Samarqand"
+    ],
+    [
+     "791 H",
+     "Syeikh Baha'uddin wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Baba as-Sammasi|mendoakannya",
+    "Sayyid Amir Kulal|syeikhnya"
+   ],
+   "murid": [
+    "'Ala'uddin al-'Aththar|khalifahnya",
+    "Muhammad Parsa|pengarang Fashl al-Khithab"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Antara prinsip yang dinisbahkan kepadanya ialah 'dast ba kar, dil ba yar': tangan bekerja, hati bersama Allah. Beliau mengajar muridnya bekerja dan tidak meminta-minta."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "TANGAN DAN HATI",
+   "ar": "دَسْت بَه كَار، دِل بَه يَار",
+   "tr": "\"Tangan bekerja, hati bersama Allah.\"",
+   "src": "Prinsip yang dinisbahkan kepada Syeikh Baha'uddin"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أوراد|بهائية",
+     "Aurad Baha'iyyah",
+     "Wirid",
+     0
+    ],
+    [
+     "قدسية",
+     "Qudsiyyah",
+     "Kata-katanya, dihimpun Parsa",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 73,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "718 – 791 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Bekerja tidak menghalang hati berzikir",
+    "Khidmat kepada orang ramai mendidik jiwa",
+    "Ikutilah sunnah dalam beribadah"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 718,
+  "end": 791,
+  "unit": "H",
+  "markers": [
+   [
+    718,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    791,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   718,
+   791
+  ],
+  "keys": [
+   [
+    0,
+    718
+   ],
+   [
+    21,
+    718
+   ],
+   [
+    34,
+    735
+   ],
+   [
+    43.6,
+    750
+   ],
+   [
+    61.8,
+    765
+   ],
+   [
+    80.5,
+    780
+   ],
+   [
+    94.5,
+    791
+   ],
+   [
+    120,
+    791
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "zikrullah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ"
+  ],
+  "tr": [
+   "\"Ingatlah,",
+   "dengan mengingati Allah",
+   "hati menjadi tenteram.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah ar-Ra'd, ayat 28",
+  "next": {
+   "label": "EPISOD 247",
+   "lines": [
+    "Kaya untuk",
+    "membela rakyat"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nTangan bekerja, hati bersama Allah."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lima, episod dua ratus empat puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Baha'uddin Naqsyaband**, rahimahullah — imam Tarekat Naqsyabandiyah."
+  ],
+  [
+   "Anak bukhara",
+   "0:21–0:42",
+   "Beliau lahir di Qasr-i Hinduwan dekat Bukhara pada tahun tujuh ratus lapan belas Hijrah. Baba Muhammad as-Sammasi mendoakannya, lalu beliau diserahkan kepada Sayyid Amir Kulal dan berkhidmat kepadanya bertahun-tahun."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "718 H: Baha'uddin lahir dekat Bukhara. 736 H: Timur lahir dekat Kesh. 771 H: Timur berkuasa di Samarqand. 791 H: Syeikh Baha'uddin wafat."
+  ],
+  [
+   "Didikan guru",
+   "0:42–0:56",
+   "Beliau belajar adab dan zikir dengan Amir Kulal, serta dididik bekerja dan berkhidmat kepada orang ramai."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Baba as-Sammasi, Sayyid Amir Kulal. Antara murid beliau: 'Ala'uddin al-'Aththar, Muhammad Parsa."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta zikrullah."
+  ],
+  [
+   "Zikir khafi",
+   "1:00–1:20",
+   "Beliau memilih zikir dalam hati dan prinsip sunyi di tengah orang ramai. Beliau menunaikan haji ke Makkah, mengikuti sunnah dan meninggalkan bid'ah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Antara prinsip yang dinisbahkan kepadanya ialah 'dast ba kar, dil ba yar': tangan bekerja, hati bersama Allah. Beliau mengajar muridnya bekerja dan tidak meminta-minta."
+  ],
+  [
+   "Tangan dan hati",
+   "1:20–1:34",
+   "Antara prinsip yang dinisbahkan kepadanya: tangan bekerja, hati bersama Allah. Beliau melarang meminta-minta. Antara muridnya 'Ala'uddin al-'Aththar dan Muhammad Parsa."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Qasr-i 'Arifan pada tahun tujuh ratus sembilan puluh satu Hijrah. Namanya menjadi nama Tarekat Naqsyabandiyah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Bekerja tidak menghalang hati berzikir 2. Khidmat kepada orang ramai mendidik jiwa 3. Ikutilah sunnah dalam beribadah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"* / /\nEpisod seterusnya: kaya untuk membela rakyat."
+  ]
+ ],
+ "pron": "**Naqsyaband** (Naq-sya-band), **Qasr-i 'Arifan** (Qas-ri 'A-ri-fan), **Amir Kulal** (A-mir Ku-lal).",
+ "notes": [
+  "Muhammad Baha'uddin Naqsyaband; lahir Muharram 718 H (1318 M); wafat Rabi' al-Awwal 791 H (1389 M) di Qasr-i 'Arifan dekat Bukhara.",
+  "Kata-katanya dihimpun Muhammad Parsa dalam *Qudsiyyah*.",
+  "Ayat ar-Ra'd 28."
+ ],
+ "refs": "Muhammad Parsa, *Qudsiyyah*; Jami, *Nafahat al-Uns*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nImam tarekat dari Bukhara yang mengajar zikir dalam hati dan prinsip 'tangan bekerja, hati bersama Allah'. Namanya menjadi nama Tarekat Naqsyabandiyah.\n\nInilah Syeikh Baha'uddin Naqsyaband rahimahullah.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 246\nIkuti untuk episod seterusnya.\n\n#bahauddinnaqsyaband #naqsyabandiyah #bukhara #uzbekistan #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Bukhara yang Mengajar Tangan Bekerja dan Hati Berzikir: Syeikh Baha'uddin Naqsyaband rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula dekat negeri Bukhara lahirlah Muhammad Baha'uddin, didoakan oleh Baba as-Sammasi.\n\nSyahdan berkhidmatlah ia kepada Sayyid Amir Kulal bertahun-tahun, belajar adab dan zikir dalam hati.\n\nHatta diajarnya murid-muridnya: tangan bekerja, hati bersama Allah.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 246\n#naqsyaband #hikayatulama #mengenalulama #bukhara #zikir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 246",
+  "ar": "محمد بهاء الدين نقشبند",
+  "t1": "Syeikh ",
+  "t2": "Baha'uddin Naqsyaband",
+  "tag": "Imam Naqsyabandiyah",
+  "years": "718 – 791 H",
+  "doa": "rahimahullah",
+  "cam": [
+   52.2,
+   30.32,
+   916
+  ],
+  "hl": [
+   "860",
+   "682"
+  ],
+  "pts": {
+   "Bukhara": [
+    64.57,
+    39.82
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Bukhara",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Bukhara": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
