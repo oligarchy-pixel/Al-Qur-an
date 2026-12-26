@@ -1,0 +1,644 @@
+{
+ "v": 2,
+ "n": 213,
+ "slug": "ep213-imam-ahmad-bin-isa-al-muhajir",
+ "epLabel": "MUSIM 21 · EPISOD 213",
+ "epTitle": "Episod 213",
+ "seriesSub": "Musim kedua puluh satu · cahaya Yaman dan Hadhramaut",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ahmad bin 'Isa al-Muhajir",
+  "sub": "rahimahullah · Datuk ulama Ba'alawi",
+  "medal": "المهاجر",
+  "bioAr": "أحمد بن عيسى المهاجر",
+  "hsize": 40
+ },
+ "fullname": "Al-Imam Ahmad bin 'Isa bin Muhammad bin 'Ali al-'Uraidhi, al-Muhajir ilallah",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin 'Isa"
+  ],
+  [
+   "Lahir",
+   "±260 H · Basrah"
+  ],
+  [
+   "Hijrah",
+   "317 H"
+  ],
+  [
+   "Wafat",
+   "345 H · Husaisah"
+  ],
+  [
+   "Gelaran",
+   "Al-Muhajir ilallah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Beliau meninggalkan Basrah",
+   "demi menjaga agama",
+   "keluarganya."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.78,
+    30.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.78,
+    30.51
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah dan Makkah · 317 H",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    48.45,
+    15.5
+   ],
+   "label": "Hadhramaut · menetap",
+   "hl": "887"
+  },
+  "d": {
+   "ll": [
+    48.85,
+    15.96
+   ],
+   "label": "Husaisah · 345 H",
+   "hl": "887"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.79,
+   28.01,
+   330
+  ],
+  [
+   13.6,
+   47.78,
+   30.96,
+   330
+  ],
+  [
+   14.8,
+   47.78,
+   30.96,
+   5600
+  ],
+  [
+   41.4,
+   47.78,
+   30.96,
+   5700
+  ],
+  [
+   42.4,
+   43.7,
+   27.49,
+   1233
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   44.03,
+   19.98,
+   1027
+  ],
+  [
+   61.8,
+   48.45,
+   15.95,
+   5600
+  ],
+  [
+   94,
+   48.45,
+   15.95,
+   6000
+  ],
+  [
+   94.8,
+   48.65,
+   15.73,
+   4800
+  ],
+  [
+   95.6,
+   48.85,
+   16.41,
+   5400
+  ],
+  [
+   120,
+   48.85,
+   16.41,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, sekitar 260 H"
+    ],
+    [
+     25.7,
+     "Keturunan Imam Ja'far ash-Shadiq"
+    ],
+    [
+     29.9,
+     "Dibesarkan dalam keluarga ilmu"
+    ],
+    [
+     34.2,
+     "Hidup senang dan dihormati"
+    ],
+    [
+     38.4,
+     "Basrah dilanda fitnah dan huru-hara"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "HIJRAH 317 H",
+   "items": [
+    [
+     43.6,
+     "Meninggalkan Basrah bersama keluarga"
+    ],
+    [
+     48.2,
+     "Singgah di Madinah"
+    ],
+    [
+     52.8,
+     "Menunaikan haji di Makkah, 317 H"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KE HADHRAMAUT",
+   "items": [
+    [
+     61.8,
+     "Tiba di Hadhramaut"
+    ],
+    [
+     65.5,
+     "Menetap di al-Hajrain, kemudian Husaisah"
+    ],
+    [
+     69.1,
+     "★ Menyebarkan mazhab Ahli Sunnah"
+    ],
+    [
+     72.8,
+     "Membeli tanah dan berkebun"
+    ],
+    [
+     76.4,
+     "Disegani penduduk tempatan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "BENIH BA'ALAWI",
+   "items": [
+    [
+     80.5,
+     "Cucunya 'Alawi menjadi asal nama Ba'alawi"
+    ],
+    [
+     85.5,
+     "Daripada keturunannya lahir al-Faqih al-Muqaddam"
+    ],
+    [
+     90.4,
+     "Anak cucunya tersebar ke India, Afrika dan Nusantara"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Husaisah, 345 H"
+    ],
+    [
+     97.4,
+     "Makamnya di lereng bukit Husaisah"
+    ],
+    [
+     100.3,
+     "Keturunannya menjadi ulama dan pendakwah"
+    ],
+    [
+     103.2,
+     "★ Digelar al-Muhajir ilallah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "256 H",
+     "Imam al-Bukhari wafat"
+    ],
+    [
+     "310 H",
+     "Imam ath-Thabari wafat di Baghdad"
+    ],
+    [
+     "317 H",
+     "Al-Muhajir berhijrah; Qaramitah menyerang Makkah",
+     1
+    ],
+    [
+     "345 H",
+     "Al-Muhajir wafat di Husaisah",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH NASAB",
+   "guru": [
+    "Ja'far ash-Shadiq|nenek moyangnya",
+    "'Ali al-'Uraidhi|moyangnya"
+   ],
+   "murid": [
+    "'Ubaidillah|puteranya",
+    "'Alawi|cucu, asal nama Ba'alawi"
+   ],
+   "la": "NENEK MOYANG",
+   "lb": "ANAK CUCU"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Pada tahun hijrahnya, 317 H, kaum Qaramitah menyerang Makkah dan membawa lari Hajar Aswad. Ia hanya dikembalikan lebih dua puluh tahun kemudian."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-MUHAJIR ILALLAH",
+   "ar": "الْمُهَاجِرُ إِلَى اللهِ",
+   "tr": "\"Gelaran kerana beliau meninggalkan kesenangan Basrah demi menjaga agama keluarganya.\"",
+   "src": "Gelaran Imam Ahmad bin 'Isa"
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Berhijrah demi menjaga agama keluarga",
+    "Pengorbanan seorang datuk menjadi berkat generasi",
+    "Ilmu dan akhlak lebih kekal daripada harta"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 260,
+  "end": 345,
+  "unit": "H",
+  "markers": [
+   [
+    260,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    345,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   260,
+   317,
+   345
+  ],
+  "keys": [
+   [
+    0,
+    260
+   ],
+   [
+    21,
+    260
+   ],
+   [
+    34,
+    280
+   ],
+   [
+    43.6,
+    317
+   ],
+   [
+    61.8,
+    318
+   ],
+   [
+    80.5,
+    330
+   ],
+   [
+    94.5,
+    345
+   ],
+   [
+    120,
+    345
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "pewaris Nabi ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَن يُهَاجِرْ فِي سَبِيلِ اللَّهِ يَجِدْ فِي الْأَرْضِ مُرَاغَمًا كَثِيرًا وَسَعَةً"
+  ],
+  "tr": [
+   "\"Sesiapa berhijrah di jalan Allah,",
+   "nescaya dia mendapati di bumi",
+   "tempat yang luas dan rezeki.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah an-Nisa', ayat 100",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 21",
+   "lines": [
+    "Sepuluh ulama,",
+    "dari Shan'a hingga Tarim"
+   ],
+   "q": false,
+   "cta": "Musim 22: Cahaya Afrika. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nBeliau meninggalkan Basrah demi menjaga agama keluarganya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh satu, episod dua ratus tiga belas — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ahmad bin 'Isa al-Muhajir**, rahimahullah — datuk ulama Ba'alawi."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah sekitar tahun dua ratus enam puluh Hijrah, keturunan Imam Ja'far ash-Shadiq. Beliau dibesarkan dalam keluarga ilmu dan hidup senang, tetapi Basrah dilanda fitnah dan huru-hara."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "256 H: Imam al-Bukhari wafat. 310 H: Imam ath-Thabari wafat di Baghdad. 317 H: Al-Muhajir berhijrah; Qaramitah menyerang Makkah. 345 H: Al-Muhajir wafat di Husaisah."
+  ],
+  [
+   "Hijrah 317 h",
+   "0:42–0:56",
+   "Pada tahun tiga ratus tujuh belas Hijrah beliau meninggalkan Basrah bersama keluarga, singgah di Madinah dan menunaikan haji di Makkah."
+  ],
+  [
+   "Salasilah nasab",
+   "0:46–0:55",
+   "Nenek moyang: Ja'far ash-Shadiq, 'Ali al-'Uraidhi. Anak cucu: 'Ubaidillah, 'Alawi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta pewaris Nabi ﷺ."
+  ],
+  [
+   "Ke hadhramaut",
+   "1:00–1:20",
+   "Beliau kemudian ke Hadhramaut, menetap di al-Hajrain lalu di Husaisah. Beliau menyebarkan mazhab Ahli Sunnah, membeli tanah, berkebun, dan disegani penduduk."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Pada tahun hijrahnya, 317 H, kaum Qaramitah menyerang Makkah dan membawa lari Hajar Aswad. Ia hanya dikembalikan lebih dua puluh tahun kemudian."
+  ],
+  [
+   "Benih ba'alawi",
+   "1:20–1:34",
+   "Cucunya, 'Alawi, menjadi asal nama Ba'alawi. Daripada keturunannya lahir al-Faqih al-Muqaddam, dan anak cucunya tersebar ke India, Afrika dan Nusantara."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Husaisah pada tahun tiga ratus empat puluh lima Hijrah. Beliau digelar al-Muhajir ilallah, orang yang berhijrah kepada Allah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Berhijrah demi menjaga agama keluarga 2. Pengorbanan seorang datuk menjadi berkat generasi 3. Ilmu dan akhlak lebih kekal daripada harta"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesiapa berhijrah di jalan Allah, nescaya dia mendapati di bumi tempat yang luas dan rezeki.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 21: sepuluh ulama, dari Shan'a hingga Tarim. Musim 22: Cahaya Afrika."
+  ]
+ ],
+ "pron": "**al-Muhajir** (al-Mu-ha-jir), **Husaisah** (Hu-sai-sah), **al-'Uraidhi** (al-'U-rai-dhi).",
+ "notes": [
+  "Ahmad bin 'Isa al-Muhajir; lahir di Basrah sekitar 260 H (tidak pasti); berhijrah 317 H; wafat 345 H di Husaisah, Hadhramaut — *al-Masyra' ar-Rawi*.",
+  "Hajar Aswad dibawa lari Qaramitah pada 317 H dan dikembalikan pada 339 H.",
+  "Ayat an-Nisa' 100."
+ ],
+ "refs": "Asy-Syilli, *al-Masyra' ar-Rawi*; 'Alawi bin Thahir al-Haddad, *'Uqud al-Almas*; ath-Thabari dan Ibnu Katsir tentang peristiwa 317 H.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nDatuk ulama Ba'alawi yang meninggalkan Basrah pada 317 H demi menjaga agama keluarganya. Daripada keturunannya lahir ulama Tarim yang membawa Islam hingga ke Nusantara.\n\nInilah Imam Ahmad bin 'Isa al-Muhajir rahimahullah.\n\n\"Sesiapa berhijrah di jalan Allah, nescaya dia mendapati di bumi tempat yang luas dan rezeki.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 213 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#ahmadbinisa #almuhajir #hadhramaut #baalawi #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat al-Muhajir yang Meninggalkan Basrah Menuju Hadhramaut: Imam Ahmad bin 'Isa rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Basrah tinggallah Ahmad anak 'Isa, zuriat Imam Ja'far ash-Shadiq, hidup ia dalam kesenangan.\n\nSyahdan tatkala negeri itu dilanda fitnah, berhijrahlah ia bersama ahlinya ke Madinah, Makkah dan Hadhramaut.\n\nHatta daripada zuriatnya lahir para ulama Tarim yang membawa cahaya ke tanah Melayu.\n\nMaka tamatlah Musim 21. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 21 · Episod 213\n#almuhajir #hikayatulama #mengenalulama #hadhramaut #hijrah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 213",
+  "ar": "أحمد بن عيسى المهاجر",
+  "t1": "Imam ",
+  "t2": "Ahmad bin 'Isa al-Muhajir",
+  "tag": "Al-Muhajir ilallah",
+  "years": "±260 – 345 H",
+  "doa": "rahimahullah",
+  "cam": [
+   44.03,
+   22.71,
+   1090
+  ],
+  "hl": [
+   "368",
+   "682",
+   "887"
+  ],
+  "pts": {
+   "Basrah": [
+    47.78,
+    30.51
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Hadhramaut": [
+    48.45,
+    15.5
+   ]
+  },
+  "route": [
+   "Basrah",
+   "Madinah",
+   "Hadhramaut"
+  ],
+  "star": "Hadhramaut",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ],
+   "Hadhramaut": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
