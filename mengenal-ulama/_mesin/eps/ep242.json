@@ -1,0 +1,633 @@
+{
+ "v": 2,
+ "n": 242,
+ "slug": "ep242-ahmad-jaudat-pasya",
+ "epLabel": "MUSIM 24 · EPISOD 242",
+ "epTitle": "Episod 242",
+ "seriesSub": "Musim kedua puluh empat · pelita Anatolia dan Balkan",
+ "name": {
+  "t1": "",
+  "t2": "Ahmad Jaudat Pasya",
+  "sub": "rahimahullah · Ketua penyusun Majallah al-Ahkam",
+  "medal": "أحمد جودت",
+  "bioAr": "أحمد جودت باشا"
+ },
+ "fullname": "Ahmad Jaudat bin Isma'il Agha al-Lofchawi (Ahmet Cevdet Paşa)",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad Jaudat"
+  ],
+  [
+   "Lahir",
+   "1238 H · Lovech"
+  ],
+  [
+   "Wafat",
+   "1312 H · Istanbul"
+  ],
+  [
+   "Jawatan",
+   "Menteri Keadilan"
+  ],
+  [
+   "Karya",
+   "Majallah al-Ahkam"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Undang-undang Islam",
+   "1851 perkara,",
+   "dipakai di banyak negeri."
+  ],
+  "globe": [
+   34.7,
+   38.1
+  ],
+  "points": [
+   [
+    24.72,
+    43.14
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    24.72,
+    43.14
+   ],
+   "label": "Lovech · tempat lahir",
+   "hl": "100"
+  },
+  "b": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · madrasah",
+   "hl": "792"
+  },
+  "c": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · Majallah al-Ahkam",
+   "hl": "792"
+  },
+  "d": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · 1312 H",
+   "hl": "792"
+  }
+ },
+ "cams": [
+  [
+   0,
+   34.7,
+   38.1,
+   330
+  ],
+  [
+   12.2,
+   29.71,
+   40.62,
+   330
+  ],
+  [
+   13.6,
+   24.72,
+   43.59,
+   330
+  ],
+  [
+   14.8,
+   24.72,
+   43.59,
+   5600
+  ],
+  [
+   41.4,
+   24.72,
+   43.59,
+   5700
+  ],
+  [
+   42.4,
+   26.85,
+   42.08,
+   2218
+  ],
+  [
+   43.6,
+   28.98,
+   41.46,
+   5500
+  ],
+  [
+   59.4,
+   28.98,
+   41.46,
+   5600
+  ],
+  [
+   61.8,
+   28.98,
+   41.46,
+   5600
+  ],
+  [
+   94,
+   28.98,
+   41.46,
+   6000
+  ],
+  [
+   120,
+   28.98,
+   41.46,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK LOVECH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Lovech, Bulgaria, 1238 H"
+    ],
+    [
+     27.1,
+     "Belajar al-Qur'an dan bahasa Arab di kampungnya"
+    ],
+    [
+     32.8,
+     "Berangkat ke Istanbul, 1255 H"
+    ],
+    [
+     38.4,
+     "Belajar di madrasah Istanbul"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "ULAMA DAN SEJARAWAN",
+   "items": [
+    [
+     43.6,
+     "Menguasai fiqh, bahasa dan sejarah"
+    ],
+    [
+     46.7,
+     "Dilantik sejarawan rasmi negara"
+    ],
+    [
+     49.7,
+     "★ Mengarang Tarikh-i Jaudat, dua belas jilid"
+    ],
+    [
+     52.8,
+     "Menulis kitab tatabahasa Turki"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MAJALLAH AL-AHKAM",
+   "items": [
+    [
+     61.8,
+     "Mengetuai jawatankuasa ulama penyusun"
+    ],
+    [
+     65.5,
+     "Bermula 1285 H"
+    ],
+    [
+     69.1,
+     "★ Majallah al-Ahkam al-'Adliyyah siap, 1293 H"
+    ],
+    [
+     72.8,
+     "1851 perkara undang-undang muamalat"
+    ],
+    [
+     76.4,
+     "Berdasarkan fiqh Hanafi"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "NEGARAWAN",
+   "items": [
+    [
+     80.5,
+     "Menteri Keadilan dan Pendidikan"
+    ],
+    [
+     85.5,
+     "Mengarang Qishash-i Anbiya'"
+    ],
+    [
+     90.4,
+     "Puterinya, Fatimah 'Aliyah, penulis terkenal"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Istanbul, 1312 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di Masjid Fatih"
+    ],
+    [
+     103.2,
+     "Majallah dipakai di banyak negeri hingga abad ke-20"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1238 H",
+     "Ahmad Jaudat lahir di Lovech",
+     1
+    ],
+    [
+     "1255 H",
+     "Tanzimat diisytiharkan"
+    ],
+    [
+     "1293 H",
+     "Majallah al-Ahkam siap disusun",
+     1
+    ],
+    [
+     "1312 H",
+     "Ahmad Jaudat Pasya wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Istanbul|madrasah Fatih"
+   ],
+   "murid": [
+    "Ahli jawatankuasa Majallah|para ulama",
+    "Fatimah 'Aliyah|puterinya"
+   ],
+   "la": "GURU",
+   "lb": "SELEPASNYA"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Majallah al-Ahkam al-'Adliyyah mengandungi 1851 perkara undang-undang muamalat berdasarkan fiqh Hanafi, dan dipakai di beberapa negeri hingga abad ke-20."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MAJALLAH AL-AHKAM",
+   "ar": "مَجَلَّةُ الْأَحْكَامِ الْعَدْلِيَّةِ",
+   "tr": "\"Himpunan hukum muamalat dalam 1851 perkara, disusun berdasarkan fiqh Hanafi.\"",
+   "src": "Istanbul, siap 1293 H"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مجلة|الأحكام",
+     "Majallah al-Ahkam",
+     "Undang-undang",
+     0
+    ],
+    [
+     "تاريخ|جودت",
+     "Tarikh-i Jaudat",
+     "Sejarah",
+     1
+    ],
+    [
+     "قصص|الأنبياء",
+     "Qishash-i Anbiya'",
+     "Sejarah nabi",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 74,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1238 – 1312 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Fiqh boleh disusun untuk keperluan zaman",
+    "Kerja ilmu besar dilakukan berjamaah",
+    "Ilmu sejarah menjaga ingatan umat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1238,
+  "end": 1312,
+  "unit": "H",
+  "markers": [
+   [
+    1238,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1312,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1238,
+   1293,
+   1312
+  ],
+  "keys": [
+   [
+    0,
+    1238
+   ],
+   [
+    21,
+    1238
+   ],
+   [
+    34,
+    1255
+   ],
+   [
+    43.6,
+    1270
+   ],
+   [
+    61.8,
+    1285
+   ],
+   [
+    80.5,
+    1293
+   ],
+   [
+    94.5,
+    1312
+   ],
+   [
+    120,
+    1312
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ"
+  ],
+  "tr": [
+   "\"Apabila kamu menghukum",
+   "di antara manusia, hendaklah",
+   "kamu menghukum dengan adil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nisa', ayat 58",
+  "next": {
+   "label": "EPISOD 243",
+   "lines": [
+    "Wakil Masyikhah",
+    "yang berhijrah",
+    "ke Kaherah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nUndang-undang Islam 1851 perkara, dipakai di banyak negeri."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh empat, episod dua ratus empat puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Ahmad Jaudat Pasya**, rahimahullah — ketua penyusun Majallah al-Ahkam."
+  ],
+  [
+   "Anak lovech",
+   "0:21–0:42",
+   "Beliau lahir di Lovech, Bulgaria, pada tahun seribu dua ratus tiga puluh lapan Hijrah. Beliau belajar al-Qur'an dan bahasa Arab di kampungnya, lalu berangkat ke Istanbul dan belajar di madrasah di sana."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1238 H: Ahmad Jaudat lahir di Lovech. 1255 H: Tanzimat diisytiharkan. 1293 H: Majallah al-Ahkam siap disusun. 1312 H: Ahmad Jaudat Pasya wafat."
+  ],
+  [
+   "Ulama dan sejarawan",
+   "0:42–0:56",
+   "Beliau menguasai fiqh, bahasa dan sejarah, dilantik sejarawan rasmi negara, dan mengarang Tarikh-i Jaudat dua belas jilid."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Guru: Ulama Istanbul. Selepasnya: Ahli jawatankuasa Majallah, Fatimah 'Aliyah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Majallah al-ahkam",
+   "1:00–1:20",
+   "Beliau mengetuai jawatankuasa ulama yang menyusun Majallah al-Ahkam al-'Adliyyah, yang siap pada tahun seribu dua ratus sembilan puluh tiga Hijrah, dengan 1851 perkara undang-undang berdasarkan fiqh Hanafi."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Majallah al-Ahkam al-'Adliyyah mengandungi 1851 perkara undang-undang muamalat berdasarkan fiqh Hanafi, dan dipakai di beberapa negeri hingga abad ke-20."
+  ],
+  [
+   "Negarawan",
+   "1:20–1:34",
+   "Beliau menjadi Menteri Keadilan dan Pendidikan, serta mengarang Qishash-i Anbiya'."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Istanbul pada tahun seribu tiga ratus dua belas Hijrah dan dikebumikan di perkarangan Masjid Fatih."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Fiqh boleh disusun untuk keperluan zaman 2. Kerja ilmu besar dilakukan berjamaah 3. Ilmu sejarah menjaga ingatan umat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"* / /\nEpisod seterusnya: wakil Masyikhah yang berhijrah ke Kaherah."
+  ]
+ ],
+ "pron": "**Jaudat** (Jau-dat), **Majallah** (Ma-jal-lah), **Lovech** (Lo-vetch).",
+ "notes": [
+  "Ahmad Jaudat Pasya (Ahmet Cevdet Paşa); lahir 1238 H (1822 M) di Lovech (Lofça), Bulgaria; wafat 1312 H (1895 M) di Istanbul.",
+  "*Majallah al-Ahkam al-'Adliyyah* disusun 1285–1293 H (1869–1876 M), 1851 perkara.",
+  "Ayat an-Nisa' 58."
+ ],
+ "refs": "Fatimah 'Aliyah, *Ahmad Jaudat Pasya wa Zamanuhu*; Ebül'ulâ Mardin, *Medenî Hukuk Cephesinden Ahmet Cevdet Paşa*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nUlama kelahiran Lovech, Bulgaria, yang mengetuai penyusunan Majallah al-Ahkam al-'Adliyyah, undang-undang muamalat Islam 1851 perkara.\n\nInilah Ahmad Jaudat Pasya rahimahullah.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 242\nIkuti untuk episod seterusnya.\n\n#ahmadjaudatpasya #majallah #fiqhhanafi #bulgaria #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Negeri Lovech Penyusun Majallah al-Ahkam: Ahmad Jaudat Pasya rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Lovech di bumi Bulgaria lahirlah Ahmad Jaudat, lalu menuntut ia ke Istanbul.\n\nSyahdan dikarangnya sejarah negeri dua belas jilid, lalu dihimpunkannya para ulama menyusun undang-undang.\n\nHatta siaplah Majallah al-Ahkam seribu lapan ratus lima puluh satu perkara, dipakai di banyak negeri.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 242\n#jaudatpasya #hikayatulama #mengenalulama #majallah #bulgaria"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 242",
+  "ar": "أحمد جودت باشا",
+  "t1": "",
+  "t2": "Ahmad Jaudat Pasya",
+  "tag": "Penyusun Majallah",
+  "years": "1238 – 1312 H",
+  "doa": "rahimahullah",
+  "cam": [
+   26.8,
+   42.1,
+   2200
+  ],
+  "hl": [
+   "100",
+   "792"
+  ],
+  "pts": {
+   "Lovech": [
+    24.72,
+    43.14
+   ],
+   "Istanbul": [
+    28.98,
+    41.01
+   ]
+  },
+  "route": [
+   "Lovech",
+   "Istanbul"
+  ],
+  "star": "Istanbul",
+  "off": {
+   "Lovech": [
+    0,
+    -24,
+    "center"
+   ],
+   "Istanbul": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
