@@ -1,0 +1,681 @@
+{
+ "v": 2,
+ "n": 243,
+ "slug": "ep243-syeikh-muhammad-zahid-al-kautsari",
+ "epLabel": "MUSIM 24 · EPISOD 243",
+ "epTitle": "Episod 243",
+ "seriesSub": "Musim kedua puluh empat · pelita Anatolia dan Balkan",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Muhammad Zahid al-Kautsari",
+  "sub": "rahimahullah · Wakil Masyikhah Islam",
+  "medal": "الكوثري",
+  "bioAr": "محمد زاهد الكوثري",
+  "hsize": 38
+ },
+ "fullname": "Muhammad Zahid bin al-Hasan bin 'Ali al-Kautsari",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad Zahid"
+  ],
+  [
+   "Lahir",
+   "1296 H · Düzce"
+  ],
+  [
+   "Wafat",
+   "1371 H · Kaherah"
+  ],
+  [
+   "Jawatan",
+   "Wakil Masyikhah"
+  ],
+  [
+   "Karya",
+   "Maqalat al-Kautsari"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Beliau meninggalkan tanah air",
+   "demi menyelamatkan",
+   "ilmunya."
+  ],
+  "globe": [
+   41.2,
+   35.8
+  ],
+  "points": [
+   [
+    31.16,
+    40.84
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.16,
+    40.84
+   ],
+   "label": "Düzce · tempat lahir",
+   "hl": "792"
+  },
+  "b": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · Masjid Fatih",
+   "hl": "792"
+  },
+  "c": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · berhijrah",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 1371 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   35.8,
+   330
+  ],
+  [
+   12.2,
+   36.18,
+   38.32,
+   330
+  ],
+  [
+   13.6,
+   31.16,
+   41.29,
+   330
+  ],
+  [
+   14.8,
+   31.16,
+   41.29,
+   5600
+  ],
+  [
+   41.4,
+   31.16,
+   41.29,
+   5700
+  ],
+  [
+   42.4,
+   30.07,
+   40.92,
+   3582
+  ],
+  [
+   43.6,
+   28.98,
+   41.46,
+   5500
+  ],
+  [
+   59.4,
+   28.98,
+   41.46,
+   5600
+  ],
+  [
+   60.2,
+   32.63,
+   37.26,
+   1202
+  ],
+  [
+   61.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   94,
+   36.29,
+   33.96,
+   6000
+  ],
+  [
+   94.8,
+   33.77,
+   31.77,
+   1845
+  ],
+  [
+   95.6,
+   31.24,
+   30.49,
+   5400
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DÜZCE",
+   "items": [
+    [
+     21.5,
+     "Lahir dekat Düzce, 1296 H"
+    ],
+    [
+     27.1,
+     "Keluarganya berasal dari Kaukasus"
+    ],
+    [
+     32.8,
+     "Berangkat ke Istanbul menuntut ilmu"
+    ],
+    [
+     38.4,
+     "Belajar di Masjid Fatih"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "GURU MASJID FATIH",
+   "items": [
+    [
+     43.6,
+     "Menamatkan pengajian dan mengajar di Masjid Fatih"
+    ],
+    [
+     48.2,
+     "Menjadi guru di madrasah tinggi"
+    ],
+    [
+     52.8,
+     "★ Dilantik Wakil Masyikhah Islam"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HIJRAH",
+   "items": [
+    [
+     61.8,
+     "Menolak tekanan terhadap pengajian agama"
+    ],
+    [
+     66.7,
+     "Meninggalkan Istanbul, 1341 H"
+    ],
+    [
+     71.5,
+     "Berhijrah ke Kaherah, lalu ke Damsyik"
+    ],
+    [
+     76.4,
+     "Kembali ke Kaherah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PENYELAMAT MANUSKRIP",
+   "items": [
+    [
+     80.5,
+     "Menyunting dan menerbitkan kitab lama"
+    ],
+    [
+     83.8,
+     "★ Maqalat al-Kautsari"
+    ],
+    [
+     87.1,
+     "Mengarang riwayat para imam Hanafi"
+    ],
+    [
+     90.4,
+     "Mendampingi pencari ilmu di Kaherah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah, 1371 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di perkuburan Imam asy-Syafi'i"
+    ],
+    [
+     103.2,
+     "Muridnya, 'Abd al-Fattah Abu Ghuddah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1296 H",
+     "Muhammad Zahid lahir dekat Düzce",
+     1
+    ],
+    [
+     "1341 H",
+     "Beliau berhijrah meninggalkan Istanbul",
+     1
+    ],
+    [
+     "1342 H",
+     "Khilafah 'Uthmaniyyah dibubarkan"
+    ],
+    [
+     "1371 H",
+     "Syeikh al-Kautsari wafat di Kaherah",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Masjid Fatih|Istanbul"
+   ],
+   "murid": [
+    "'Abd al-Fattah Abu Ghuddah|Halab",
+    "Ahmad Khairi|Kaherah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh al-Kautsari menyunting dan menerbitkan banyak manuskrip lama di Kaherah. Mukadimah dan catatannya kemudian dihimpun dalam Maqalat al-Kautsari."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MAQALAT AL-KAUTSARI",
+   "ar": "مَقَالَاتُ الْكَوْثَرِيِّ",
+   "tr": "\"Himpunan makalah dan mukadimah Syeikh al-Kautsari tentang ilmu dan para ulama.\"",
+   "src": "Kaherah, abad ke-14 Hijrah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مقالات|الكوثري",
+     "Maqalat al-Kautsari",
+     "Makalah",
+     0
+    ],
+    [
+     "حسن|التقاضي",
+     "Husn at-Taqadhi",
+     "Riwayat Abu Yusuf",
+     1
+    ],
+    [
+     "تأنيب|الخطيب",
+     "Ta'nib al-Khathib",
+     "Kritik riwayat",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 75,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1296 – 1371 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Selamatkan ilmu walau terpaksa berhijrah",
+    "Manuskrip lama ialah warisan umat",
+    "Teguh mempertahankan pengajian agama"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1296,
+  "end": 1371,
+  "unit": "H",
+  "markers": [
+   [
+    1296,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1371,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1296,
+   1341,
+   1371
+  ],
+  "keys": [
+   [
+    0,
+    1296
+   ],
+   [
+    21,
+    1296
+   ],
+   [
+    34,
+    1315
+   ],
+   [
+    43.6,
+    1330
+   ],
+   [
+    61.8,
+    1341
+   ],
+   [
+    80.5,
+    1355
+   ],
+   [
+    94.5,
+    1371
+   ],
+   [
+    120,
+    1371
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "warisan ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَن يُهَاجِرْ فِي سَبِيلِ اللَّهِ يَجِدْ فِي الْأَرْضِ مُرَاغَمًا كَثِيرًا وَسَعَةً"
+  ],
+  "tr": [
+   "\"Sesiapa berhijrah di jalan Allah,",
+   "nescaya dia mendapati di bumi",
+   "tempat yang luas dan rezeki.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah an-Nisa', ayat 100",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 24",
+   "lines": [
+    "Sepuluh ulama,",
+    "dari Anatolia hingga Balkan"
+   ],
+   "q": false,
+   "cta": "Musim 25: Mutiara Asia Tengah dan Volga. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nBeliau meninggalkan tanah air demi menyelamatkan ilmunya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh empat, episod dua ratus empat puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Muhammad Zahid al-Kautsari**, rahimahullah — wakil Masyikhah Islam."
+  ],
+  [
+   "Anak düzce",
+   "0:21–0:42",
+   "Beliau lahir dekat Düzce pada tahun seribu dua ratus sembilan puluh enam Hijrah, dari keluarga yang berasal dari Kaukasus. Beliau berangkat ke Istanbul dan belajar di Masjid Fatih."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1296 H: Muhammad Zahid lahir dekat Düzce. 1341 H: Beliau berhijrah meninggalkan Istanbul. 1342 H: Khilafah 'Uthmaniyyah dibubarkan. 1371 H: Syeikh al-Kautsari wafat di Kaherah."
+  ],
+  [
+   "Guru masjid fatih",
+   "0:42–0:56",
+   "Beliau menamatkan pengajian lalu mengajar di Masjid Fatih dan madrasah tinggi, kemudian dilantik Wakil Masyikhah Islam."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Masjid Fatih. Antara murid beliau: 'Abd al-Fattah Abu Ghuddah, Ahmad Khairi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta warisan ulama."
+  ],
+  [
+   "Hijrah",
+   "1:00–1:20",
+   "Kerana tekanan terhadap pengajian agama, beliau meninggalkan Istanbul pada tahun seribu tiga ratus empat puluh satu Hijrah, berhijrah ke Kaherah dan Damsyik, lalu kembali ke Kaherah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh al-Kautsari menyunting dan menerbitkan banyak manuskrip lama di Kaherah. Mukadimah dan catatannya kemudian dihimpun dalam Maqalat al-Kautsari."
+  ],
+  [
+   "Penyelamat manuskrip",
+   "1:20–1:34",
+   "Beliau menyunting dan menerbitkan banyak kitab lama. Mukadimah dan makalahnya dihimpun dalam Maqalat al-Kautsari."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah pada tahun seribu tiga ratus tujuh puluh satu Hijrah dan dikebumikan berhampiran makam Imam asy-Syafi'i."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Selamatkan ilmu walau terpaksa berhijrah 2. Manuskrip lama ialah warisan umat 3. Teguh mempertahankan pengajian agama"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesiapa berhijrah di jalan Allah, nescaya dia mendapati di bumi tempat yang luas dan rezeki.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 24: sepuluh ulama, dari Anatolia hingga Balkan. Musim 25: Mutiara Asia Tengah dan Volga."
+  ]
+ ],
+ "pron": "**al-Kautsari** (al-Kau-tsa-ri), **Masyikhah** (Ma-syi-khah), **Düzce** (Duz-je).",
+ "notes": [
+  "Muhammad Zahid al-Kautsari; lahir 1296 H (1879 M) dekat Düzce; wafat 1371 H (1952 M) di Kaherah.",
+  "Wakil Masyikhah Islam (timbalan Syaikhul Islam) di Istanbul; berhijrah 1341 H (1922 M).",
+  "Ayat an-Nisa' 100."
+ ],
+ "refs": "Ahmad Khairi, *al-Imam al-Kautsari*; 'Abd al-Fattah Abu Ghuddah, mukadimah *Maqalat al-Kautsari*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nWakil Masyikhah Islam di Istanbul yang berhijrah ke Kaherah pada 1341 H. Di sana beliau menyunting dan menerbitkan banyak kitab lama.\n\nInilah Syeikh Muhammad Zahid al-Kautsari rahimahullah.\n\n\"Sesiapa berhijrah di jalan Allah, nescaya dia mendapati di bumi tempat yang luas dan rezeki.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 243 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#alkautsari #istanbul #kaherah #manuskrip #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Wakil Masyikhah yang Berhijrah Membawa Ilmu ke Kaherah: Syeikh Muhammad Zahid al-Kautsari rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula dekat negeri Düzce lahirlah Muhammad Zahid, lalu menuntut ia di Masjid Fatih di Istanbul.\n\nSyahdan tatkala pengajian agama ditekan, berhijrahlah ia meninggalkan tanah airnya ke Kaherah.\n\nHatta di sana diterbitkannya kitab-kitab lama, diselamatkannya warisan ulama daripada hilang.\n\nMaka tamatlah Musim 24. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 24 · Episod 243\n#alkautsari #hikayatulama #mengenalulama #kaherah #istanbul"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 243",
+  "ar": "محمد زاهد الكوثري",
+  "t1": "Syeikh ",
+  "t2": "Muhammad Zahid al-Kautsari",
+  "tag": "Wakil Masyikhah",
+  "years": "1296 – 1371 H",
+  "doa": "rahimahullah",
+  "cam": [
+   32.63,
+   35.23,
+   1347
+  ],
+  "hl": [
+   "792",
+   "760",
+   "818"
+  ],
+  "pts": {
+   "Düzce": [
+    31.16,
+    40.84
+   ],
+   "Istanbul": [
+    28.98,
+    41.01
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Düzce",
+   "Istanbul",
+   "Damsyik",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Düzce": [
+    0,
+    -24,
+    "center"
+   ],
+   "Istanbul": [
+    0,
+    30,
+    "center"
+   ],
+   "Damsyik": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
