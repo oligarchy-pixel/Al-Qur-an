@@ -1,0 +1,679 @@
+{
+ "v": 2,
+ "n": 233,
+ "slug": "ep233-syeikh-abul-hasan-ali-an-nadwi",
+ "epLabel": "MUSIM 23 · EPISOD 233",
+ "epTitle": "Episod 233",
+ "seriesSub": "Musim kedua puluh tiga · pelita Benua Hindi",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Abul Hasan 'Ali an-Nadwi",
+  "sub": "rahimahullah · Pemikir dan pendakwah dunia",
+  "medal": "الندوي",
+  "bioAr": "أبو الحسن علي الحسني الندوي",
+  "hsize": 40
+ },
+ "fullname": "Abu al-Hasan 'Ali bin 'Abd al-Hayy al-Hasani an-Nadwi",
+ "bio": [
+  [
+   "Nama",
+   "'Ali bin 'Abd al-Hayy"
+  ],
+  [
+   "Lahir",
+   "1332 H · Rae Bareli"
+  ],
+  [
+   "Wafat",
+   "1420 H · Rae Bareli"
+  ],
+  [
+   "Institusi",
+   "Nadwatul 'Ulama"
+  ],
+  [
+   "Karya",
+   "Madza Khasira al-'Alam"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Wafat pada hari Jumaat,",
+   "ketika membaca",
+   "Surah Yasin."
+  ],
+  "globe": [
+   91.2,
+   21.2
+  ],
+  "points": [
+   [
+    81.23,
+    26.23
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    81.23,
+    26.23
+   ],
+   "label": "Takia Kalan, Rae Bareli · lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    80.95,
+    26.85
+   ],
+   "label": "Lucknow · Nadwatul 'Ulama",
+   "hl": "356"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · Rabithah al-'Alam al-Islami",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    81.23,
+    26.23
+   ],
+   "label": "Rae Bareli · 1420 H",
+   "hl": "356"
+  }
+ },
+ "cams": [
+  [
+   0,
+   91.2,
+   21.2,
+   330
+  ],
+  [
+   12.2,
+   86.22,
+   23.71,
+   330
+  ],
+  [
+   13.6,
+   81.23,
+   26.68,
+   330
+  ],
+  [
+   14.8,
+   81.23,
+   26.68,
+   5600
+  ],
+  [
+   41.4,
+   81.23,
+   26.68,
+   5700
+  ],
+  [
+   42.4,
+   81.09,
+   26.54,
+   4800
+  ],
+  [
+   43.6,
+   80.95,
+   27.3,
+   5500
+  ],
+  [
+   59.4,
+   80.95,
+   27.3,
+   5600
+  ],
+  [
+   60.2,
+   60.39,
+   24.14,
+   380
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   60.53,
+   23.83,
+   380
+  ],
+  [
+   95.6,
+   81.23,
+   26.68,
+   5400
+  ],
+  [
+   120,
+   81.23,
+   26.68,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK RAE BARELI",
+   "items": [
+    [
+     21.5,
+     "Lahir di Takia Kalan, Rae Bareli, 1332 H"
+    ],
+    [
+     25.7,
+     "Ayahnya, 'Abd al-Hayy al-Hasani, sejarawan"
+    ],
+    [
+     29.9,
+     "Ayahnya wafat ketika beliau sembilan tahun"
+    ],
+    [
+     34.2,
+     "Dididik ibu dan abangnya"
+    ],
+    [
+     38.4,
+     "Menguasai bahasa Arab sejak muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "NADWATUL 'ULAMA",
+   "items": [
+    [
+     43.6,
+     "Belajar di Nadwatul 'Ulama, Lucknow"
+    ],
+    [
+     48.2,
+     "Mengambil hadith di Deoband"
+    ],
+    [
+     52.8,
+     "Menjadi guru tafsir dan sastera di Nadwah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SUARA KEPADA DUNIA",
+   "items": [
+    [
+     61.8,
+     "★ Mengarang Madza Khasira al-'Alam"
+    ],
+    [
+     65.5,
+     "'Apakah kerugian dunia akibat kemunduran umat Islam?'"
+    ],
+    [
+     69.1,
+     "Ahli pengasas Rabithah al-'Alam al-Islami"
+    ],
+    [
+     72.8,
+     "Menjadi Rektor Nadwatul 'Ulama"
+    ],
+    [
+     76.4,
+     "Berceramah di Arab, Eropah dan Amerika"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PENGIKTIRAFAN",
+   "items": [
+    [
+     80.5,
+     "Menerima Anugerah Raja Faisal, 1400 H"
+    ],
+    [
+     85.5,
+     "Pengerusi Pusat Pengajian Islam Oxford"
+    ],
+    [
+     90.4,
+     "Ratusan karya dalam Arab dan Urdu"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Rae Bareli, Ramadan 1420 H"
+    ],
+    [
+     97.4,
+     "Hari Jumaat, ketika membaca Surah Yasin"
+    ],
+    [
+     100.3,
+     "Dikebumikan di Takia Kalan"
+    ],
+    [
+     103.2,
+     "★ Karyanya dibaca di seluruh dunia Islam"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1332 H",
+     "Abul Hasan 'Ali lahir",
+     1
+    ],
+    [
+     "1369 H",
+     "Madza Khasira al-'Alam terbit di Kaherah"
+    ],
+    [
+     "1381 H",
+     "Rabithah al-'Alam al-Islami diasaskan di Makkah"
+    ],
+    [
+     "1420 H",
+     "Syeikh an-Nadwi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Abd al-Hayy al-Hasani|ayahnya",
+    "Husain Ahmad al-Madani|hadith di Deoband"
+   ],
+   "murid": [
+    "Ulama Nadwatul 'Ulama|generasi seterusnya",
+    "Pembaca karyanya|di seluruh dunia"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh Abul Hasan 'Ali an-Nadwi wafat pada hari Jumaat, 22 Ramadan 1420 H, ketika sedang membaca Surah Yasin sebelum solat Jumaat."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MADZA KHASIRA AL-'ALAM",
+   "ar": "مَاذَا خَسِرَ الْعَالَمُ بِانْحِطَاطِ الْمُسْلِمِينَ",
+   "tr": "\"Apakah kerugian dunia akibat kemunduran umat Islam?\"",
+   "src": "Kitab an-Nadwi, terbit 1369 H"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "ماذا خسر|العالم",
+     "Madza Khasira al-'Alam",
+     "Pemikiran",
+     0
+    ],
+    [
+     "قصص|النبيين",
+     "Qashash an-Nabiyyin",
+     "Kisah para nabi",
+     1
+    ],
+    [
+     "السيرة|النبوية",
+     "As-Sirah an-Nabawiyyah",
+     "Sirah",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 88,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1332 – 1420 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Umat Islam berperanan memimpin kebaikan dunia",
+    "Kuasai bahasa untuk menyampaikan dakwah",
+    "Semoga kita dimatikan dalam keadaan beribadah"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1332,
+  "end": 1420,
+  "unit": "H",
+  "markers": [
+   [
+    1332,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1420,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1332,
+   1381,
+   1400,
+   1420
+  ],
+  "keys": [
+   [
+    0,
+    1332
+   ],
+   [
+    21,
+    1332
+   ],
+   [
+    34,
+    1345
+   ],
+   [
+    43.6,
+    1355
+   ],
+   [
+    61.8,
+    1381
+   ],
+   [
+    80.5,
+    1400
+   ],
+   [
+    94.5,
+    1420
+   ],
+   [
+    120,
+    1420
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "umat ini"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ"
+  ],
+  "tr": [
+   "\"Hendaklah ada di antara kamu",
+   "segolongan yang menyeru",
+   "kepada kebaikan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Ali 'Imran, ayat 104",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 23",
+   "lines": [
+    "Sepuluh ulama,",
+    "dari Kairana hingga Rae Bareli"
+   ],
+   "q": false,
+   "cta": "Musim 24: Pelita Anatolia dan Balkan. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nWafat pada hari Jumaat, ketika membaca Surah Yasin."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tiga, episod dua ratus tiga puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Abul Hasan 'Ali an-Nadwi**, rahimahullah — pemikir dan pendakwah dunia."
+  ],
+  [
+   "Anak rae bareli",
+   "0:21–0:42",
+   "Beliau lahir di Takia Kalan, Rae Bareli, pada tahun seribu tiga ratus tiga puluh dua Hijrah. Ayahnya, 'Abd al-Hayy al-Hasani, seorang sejarawan, wafat ketika beliau berusia sembilan tahun. Beliau dididik ibu dan abangnya, dan menguasai bahasa Arab sejak muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1332 H: Abul Hasan 'Ali lahir. 1369 H: Madza Khasira al-'Alam terbit di Kaherah. 1381 H: Rabithah al-'Alam al-Islami diasaskan di Makkah. 1420 H: Syeikh an-Nadwi wafat."
+  ],
+  [
+   "Nadwatul 'ulama",
+   "0:42–0:56",
+   "Beliau belajar di Nadwatul 'Ulama, Lucknow, mengambil hadith di Deoband, lalu menjadi guru tafsir dan sastera di Nadwah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Abd al-Hayy al-Hasani, Husain Ahmad al-Madani. Antara murid beliau: Ulama Nadwatul 'Ulama, Pembaca karyanya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta umat ini."
+  ],
+  [
+   "Suara kepada dunia",
+   "1:00–1:20",
+   "Beliau mengarang Madza Khasira al-'Alam, 'Apakah kerugian dunia akibat kemunduran umat Islam?'. Beliau ahli pengasas Rabithah al-'Alam al-Islami, menjadi Rektor Nadwatul 'Ulama, dan berceramah di Arab, Eropah dan Amerika."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh Abul Hasan 'Ali an-Nadwi wafat pada hari Jumaat, 22 Ramadan 1420 H, ketika sedang membaca Surah Yasin sebelum solat Jumaat."
+  ],
+  [
+   "Pengiktirafan",
+   "1:20–1:34",
+   "Beliau menerima Anugerah Raja Faisal pada tahun seribu empat ratus Hijrah, mempengerusikan Pusat Pengajian Islam Oxford, dan meninggalkan ratusan karya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Rae Bareli pada bulan Ramadan tahun seribu empat ratus dua puluh Hijrah, pada hari Jumaat, ketika membaca Surah Yasin."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Umat Islam berperanan memimpin kebaikan dunia 2. Kuasai bahasa untuk menyampaikan dakwah 3. Semoga kita dimatikan dalam keadaan beribadah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 23: sepuluh ulama, dari Kairana hingga Rae Bareli. Musim 24: Pelita Anatolia dan Balkan."
+  ]
+ ],
+ "pron": "**an-Nadwi** (an-Nad-wi), **Rae Bareli** (Rai Ba-re-li), **Madza Khasira** (Ma-dza Kha-si-ra).",
+ "notes": [
+  "Abu al-Hasan 'Ali al-Hasani an-Nadwi; lahir 1332 H (1913 M) di Takia Kalan, Rae Bareli; wafat 22 Ramadan 1420 H (31 Disember 1999 M).",
+  "*Madza Khasira al-'Alam* terbit 1369 H (1950 M) di Kaherah; Anugerah Raja Faisal 1400 H (1980 M).",
+  "Ayat Ali 'Imran 104."
+ ],
+ "refs": "An-Nadwi, *Fi Masirat al-Hayah* (riwayat diri); Muhammad al-Hasani, *Abu al-Hasan 'Ali an-Nadwi*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nPemikir dan pendakwah dari Lucknow, pengarang Madza Khasira al-'Alam. Beliau wafat pada hari Jumaat dalam bulan Ramadan, ketika membaca Surah Yasin.\n\nInilah Syeikh Abul Hasan 'Ali an-Nadwi rahimahullah.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 233 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#abulhasanannadwi #nadwatululama #lucknow #india #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pemikir Lucknow yang Wafat Sambil Membaca Yasin: Syeikh Abul Hasan 'Ali an-Nadwi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Takia Kalan di negeri Rae Bareli lahirlah 'Ali anak 'Abd al-Hayy, yatim ia pada umur sembilan tahun.\n\nSyahdan menuntutlah ia di Nadwatul 'Ulama, lalu dikarangnya kitab yang mengejutkan dunia: Apakah kerugian dunia dengan mundurnya umat Islam?\n\nHatta wafatlah ia pada hari Jumaat dalam bulan Ramadan, sedang membaca Surah Yasin.\n\nMaka tamatlah Musim 23. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 23 · Episod 233\n#annadwi #hikayatulama #mengenalulama #lucknow #india"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 233",
+  "ar": "أبو الحسن علي الحسني الندوي",
+  "t1": "Syeikh ",
+  "t2": "Abul Hasan 'Ali an-Nadwi",
+  "tag": "Pemikir dan pendakwah",
+  "years": "1332 – 1420 H",
+  "doa": "rahimahullah",
+  "cam": [
+   60.53,
+   23.84,
+   607
+  ],
+  "hl": [
+   "356",
+   "682"
+  ],
+  "pts": {
+   "Rae Bareli": [
+    81.23,
+    26.23
+   ],
+   "Lucknow": [
+    80.95,
+    26.85
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Rae Bareli",
+   "Lucknow",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Rae Bareli": [
+    16,
+    8,
+    "left"
+   ],
+   "Lucknow": [
+    -14,
+    8,
+    "right"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
