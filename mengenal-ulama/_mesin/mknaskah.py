@@ -7,6 +7,15 @@ L.append(f"**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Mel
 L.append("## Cara merakam\n\n- Baca dengan **laju yang sederhana tetapi bertenaga**; naskah ini padat, jadi elakkan jeda panjang.\n- Pada pembukaan, **berhenti sejenak selepas zikir** supaya penonton sempat mengucapkannya.\n- Sebut **\""+d.get('cover',{}).get('doa','rahimahullah')+"\"** dengan jelas. Berhenti ±0,5 saat pada setiap tanda **/ /**.\n- Hantar rakaman, saya akan selaraskan animasi dengan suara tuan dan pastikan video tepat 2 minit.\n"+(f"- Sebutan: {d['pron']}\n" if d.get('pron') else '')+"\n---\n\n## Naskah narasi\n")
 for i,(title,tm,txt) in enumerate(d['narr'],1):
     L.append(f"### {i}. {title} — {tm}\n> "+txt.replace('\n','\n> ')+" / /\n")
+X=[o for o in d.get('overlays',[]) if o['type'] in ('era','sanad','fakta','ibrah')]
+if X:
+    L.append("---\n\n## Adegan sisipan (dipaparkan di atas peta)\n")
+    for o in X:
+        tm=f"{int(o['a']//60)}:{int(o['a']%60):02d}–{int(o['b']//60)}:{int(o['b']%60):02d}"
+        if o['type']=='era': L.append(f"**Dunia pada zamannya** ({tm})\n\n"+'\n'.join(f"- **{r[0]}**: {r[1]}" for r in o['rows'])+"\n")
+        elif o['type']=='sanad': L.append(f"**Salasilah ilmu** ({tm})\n\n- Guru: "+', '.join(x.replace('|',' — ') for x in o.get('guru',[]))+("\n- Murid: "+', '.join(x.replace('|',' — ') for x in o['murid']) if o.get('murid') else '')+"\n")
+        elif o['type']=='fakta': L.append(f"**Tahukah tuan-tuan?** ({tm})\n\n> {o['text']}"+(f" ({o['src']})" if o.get('src') else '')+"\n")
+        elif o['type']=='ibrah': L.append(f"**Ibrah untuk kita** ({tm})\n\n"+'\n'.join(f"{i}. {x}" for i,x in enumerate(o['items'],1))+"\n")
 L.append("---\n\n## Biodata (yang dipaparkan dalam video)\n\n| | |\n|---|---|\n| Nama | "+d['fullname']+" |")
 for k,v in d['bio']:
     if k!='Nama': L.append(f"| {k} | {v} |")

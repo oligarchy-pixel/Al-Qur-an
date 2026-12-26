@@ -30,6 +30,16 @@ for a,b in zip(K,K[1:]):
 for L in d['legs']:
     if L.get('sea'): waves(L['a'],L['b'])
 for o in d.get('overlays',[]): shimmer(o['a'])
+if d.get('v',1)>=2:
+    for c in d['chapters']:
+        for it in c['items']: tap(it[0],.07)
+    for o in d.get('overlays',[]):
+        g=o.get('gap',1.4 if o['type']=='era' else 1.3)
+        if o['type']=='era': [tap(o['a']+.5+i*g,.09) for i in range(len(o['rows']))]
+        elif o['type']=='ibrah': [tap(o['a']+.5+i*g,.09) for i in range(len(o['items']))]
+        elif o['type']=='sanad':
+            [tap(o['a']+.3+i*.4,.08) for i in range(len(o.get('guru',[])))];boom(o['a']+2,.12,70);[tap(o['a']+3.6+i*.4,.08) for i in range(len(o.get('murid',[])))]
+        elif o['type']=='fakta': boom(o['a']+.2,.1,80)
 for s in [10.5,57.5,114.5,115.4,116.3]: tap(s)
 shimmer(117.4)
 out=np.clip(out,-1,1)
