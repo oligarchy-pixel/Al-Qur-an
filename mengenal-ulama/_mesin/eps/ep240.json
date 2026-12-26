@@ -1,0 +1,635 @@
+{
+ "v": 2,
+ "n": 240,
+ "slug": "ep240-syeikh-hasan-kafi-al-aqhisari",
+ "epLabel": "MUSIM 24 · EPISOD 240",
+ "epTitle": "Episod 240",
+ "seriesSub": "Musim kedua puluh empat · pelita Anatolia dan Balkan",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Hasan Kafi al-Aqhisari",
+  "sub": "rahimahullah · Ulama Bosnia",
+  "medal": "الآقحصاري",
+  "bioAr": "حسن كافي الآقحصاري",
+  "hsize": 40
+ },
+ "fullname": "Hasan Kafi bin Thurkhan bin Dawud al-Aqhisari al-Busnawi",
+ "bio": [
+  [
+   "Nama",
+   "Hasan Kafi bin Thurkhan"
+  ],
+  [
+   "Lahir",
+   "951 H · Prusac"
+  ],
+  [
+   "Wafat",
+   "1025 H · Prusac"
+  ],
+  [
+   "Negeri",
+   "Bosnia"
+  ],
+  [
+   "Karya",
+   "Ushul al-Hikam"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Ulama Bosnia yang menulis",
+   "nasihat",
+   "untuk menjaga negara."
+  ],
+  "globe": [
+   27.4,
+   39.1
+  ],
+  "points": [
+   [
+    17.38,
+    44.1
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    17.38,
+    44.1
+   ],
+   "label": "Prusac (Aqhisar) · tempat lahir",
+   "hl": "070"
+  },
+  "b": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · menuntut ilmu",
+   "hl": "792"
+  },
+  "c": {
+   "ll": [
+    17.38,
+    44.1
+   ],
+   "label": "Aqhisar · qadhi",
+   "hl": "070"
+  },
+  "d": {
+   "ll": [
+    17.38,
+    44.1
+   ],
+   "label": "Prusac · 1025 H",
+   "hl": "070"
+  }
+ },
+ "cams": [
+  [
+   0,
+   27.4,
+   39.1,
+   330
+  ],
+  [
+   12.2,
+   22.39,
+   41.6,
+   330
+  ],
+  [
+   13.6,
+   17.38,
+   44.55,
+   330
+  ],
+  [
+   14.8,
+   17.38,
+   44.55,
+   5600
+  ],
+  [
+   41.4,
+   17.38,
+   44.55,
+   5700
+  ],
+  [
+   42.4,
+   23.18,
+   42.55,
+   1071
+  ],
+  [
+   43.6,
+   28.98,
+   41.46,
+   5500
+  ],
+  [
+   59.4,
+   28.98,
+   41.46,
+   5600
+  ],
+  [
+   60.2,
+   23.18,
+   42.55,
+   1071
+  ],
+  [
+   61.8,
+   17.38,
+   44.55,
+   5600
+  ],
+  [
+   94,
+   17.38,
+   44.55,
+   6000
+  ],
+  [
+   120,
+   17.38,
+   44.55,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BOSNIA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Prusac (Aqhisar), Bosnia, 951 H"
+    ],
+    [
+     27.1,
+     "Belajar di kampung halamannya"
+    ],
+    [
+     32.8,
+     "Berangkat ke Istanbul, 961 H"
+    ],
+    [
+     38.4,
+     "Belajar dengan ulama Istanbul selama bertahun-tahun"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "QADHI AQHISAR",
+   "items": [
+    [
+     43.6,
+     "Pulang ke Bosnia"
+    ],
+    [
+     48.2,
+     "Dilantik Qadhi Aqhisar"
+    ],
+    [
+     52.8,
+     "Mengajar dan mengarang"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "NASIHAT UNTUK NEGARA",
+   "items": [
+    [
+     61.8,
+     "Menyertai kempen Eğri bersama Sultan Muhammad III"
+    ],
+    [
+     66.7,
+     "★ Mengarang Ushul al-Hikam fi Nizham al-'Alam"
+    ],
+    [
+     71.5,
+     "Menasihati pemerintah tentang keadilan dan musyawarah"
+    ],
+    [
+     76.4,
+     "Kitabnya diterjemah ke bahasa Turki"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AKIDAH",
+   "items": [
+    [
+     80.5,
+     "Raudhat al-Jannat dalam akidah"
+    ],
+    [
+     85.5,
+     "Nur al-Yaqin: syarah Akidah ath-Thahawiyyah"
+    ],
+    [
+     90.4,
+     "Mengasaskan masjid dan madrasah di Prusac"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Prusac, 1025 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di kampungnya"
+    ],
+    [
+     103.2,
+     "★ Dikenang sebagai ulama besar Bosnia"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "951 H",
+     "Hasan Kafi lahir di Prusac",
+     1
+    ],
+    [
+     "974 H",
+     "Sultan Sulaiman wafat di Szigetvár"
+    ],
+    [
+     "1005 H",
+     "Ushul al-Hikam dikarang",
+     1
+    ],
+    [
+     "1025 H",
+     "Syeikh Hasan Kafi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Istanbul|gurunya"
+   ],
+   "murid": [
+    "Pelajar Prusac|madrasahnya",
+    "Pemerintah 'Uthmaniyyah|membaca nasihatnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Dalam Ushul al-Hikam, Hasan Kafi menyebut empat asas kekuatan negara: keadilan, musyawarah, ketenteraan yang teratur, dan pemerintahan oleh orang yang layak."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "USHUL AL-HIKAM",
+   "ar": "أُصُولُ الْحِكَمِ فِي نِظَامِ الْعَالَمِ",
+   "tr": "\"Asas-asas hikmah dalam mengatur dunia.\"",
+   "src": "Kitab Hasan Kafi al-Aqhisari, 1005 H"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أصول|الحكم",
+     "Ushul al-Hikam",
+     "Siasah",
+     0
+    ],
+    [
+     "روضات|الجنات",
+     "Raudhat al-Jannat",
+     "Akidah",
+     1
+    ],
+    [
+     "نور|اليقين",
+     "Nur al-Yaqin",
+     "Syarah ath-Thahawiyyah",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 74,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "951 – 1025 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ulama berperanan menasihati pemerintah",
+    "Keadilan dan musyawarah asas kekuatan",
+    "Ilmu dibawa pulang untuk kampung halaman"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 951,
+  "end": 1025,
+  "unit": "H",
+  "markers": [
+   [
+    951,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1025,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   951,
+   1005,
+   1025
+  ],
+  "keys": [
+   [
+    0,
+    951
+   ],
+   [
+    21,
+    951
+   ],
+   [
+    34,
+    961
+   ],
+   [
+    43.6,
+    990
+   ],
+   [
+    61.8,
+    1004
+   ],
+   [
+    80.5,
+    1005
+   ],
+   [
+    94.5,
+    1025
+   ],
+   [
+    120,
+    1025
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Balkan"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ"
+  ],
+  "tr": [
+   "\"Dan urusan mereka",
+   "diputuskan dengan",
+   "musyawarah sesama mereka.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah asy-Syura, ayat 38",
+  "next": {
+   "label": "EPISOD 241",
+   "lines": [
+    "Pengarang",
+    "Tafsir Ruh al-Bayan"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nUlama Bosnia yang menulis nasihat untuk menjaga negara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh empat, episod dua ratus empat puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Hasan Kafi al-Aqhisari**, rahimahullah — ulama Bosnia."
+  ],
+  [
+   "Anak bosnia",
+   "0:21–0:42",
+   "Beliau lahir di Prusac, Bosnia, pada tahun sembilan ratus lima puluh satu Hijrah. Beliau belajar di kampungnya, lalu berangkat ke Istanbul dan belajar dengan ulama di sana selama bertahun-tahun."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "951 H: Hasan Kafi lahir di Prusac. 974 H: Sultan Sulaiman wafat di Szigetvár. 1005 H: Ushul al-Hikam dikarang. 1025 H: Syeikh Hasan Kafi wafat."
+  ],
+  [
+   "Qadhi aqhisar",
+   "0:42–0:56",
+   "Beliau pulang ke Bosnia, dilantik Qadhi Aqhisar, lalu mengajar dan mengarang."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Istanbul. Antara murid beliau: Pelajar Prusac, Pemerintah 'Uthmaniyyah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Balkan."
+  ],
+  [
+   "Nasihat untuk negara",
+   "1:00–1:20",
+   "Beliau menyertai kempen Eğri bersama Sultan Muhammad III, dan mengarang Ushul al-Hikam yang menasihati pemerintah tentang keadilan dan musyawarah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Dalam Ushul al-Hikam, Hasan Kafi menyebut empat asas kekuatan negara: keadilan, musyawarah, ketenteraan yang teratur, dan pemerintahan oleh orang yang layak."
+  ],
+  [
+   "Akidah",
+   "1:20–1:34",
+   "Dalam akidah beliau mengarang Raudhat al-Jannat dan Nur al-Yaqin, serta mengasaskan masjid dan madrasah di Prusac."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Prusac pada tahun seribu dua puluh lima Hijrah, dan dikenang sebagai ulama besar Bosnia."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ulama berperanan menasihati pemerintah 2. Keadilan dan musyawarah asas kekuatan 3. Ilmu dibawa pulang untuk kampung halaman"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan urusan mereka diputuskan dengan musyawarah sesama mereka.\"* / /\nEpisod seterusnya: pengarang Tafsir Ruh al-Bayan."
+  ]
+ ],
+ "pron": "**al-Aqhisari** (al-Aq-hi-sa-ri), **Prusac** (Pru-syats), **Ushul al-Hikam** (U-shul al-Hi-kam).",
+ "notes": [
+  "Hasan Kafi al-Aqhisari (Hasan Kafija Pruščak); lahir 951 H (1544 M) di Prusac, Bosnia; wafat 1025 H (1616 M) di Prusac.",
+  "*Ushul al-Hikam fi Nizham al-'Alam* dikarang 1005 H (1596 M).",
+  "Ayat asy-Syura 38."
+ ],
+ "refs": "Kajian Mehmed Handžić tentang ulama Bosnia; Hasan Kafi, mukadimah *Ushul al-Hikam*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama dari Prusac, Bosnia, yang menjadi qadhi dan menulis Ushul al-Hikam, nasihat kepada pemerintah tentang keadilan dan musyawarah.\n\nInilah Syeikh Hasan Kafi al-Aqhisari rahimahullah.\n\n\"Dan urusan mereka diputuskan dengan musyawarah sesama mereka.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 240\nIkuti untuk episod seterusnya.\n\n#hasankafi #bosnia #balkan #ushulalhikam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Qadhi Negeri Bosnia yang Menasihati Sultan: Syeikh Hasan Kafi al-Aqhisari rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Prusac di bumi Bosnia lahirlah Hasan Kafi, lalu menuntut ia ke Istanbul.\n\nSyahdan pulanglah ia menjadi qadhi, lalu dikarangnya Ushul al-Hikam menasihati raja tentang adil dan musyawarah.\n\nHatta didirikannya masjid dan madrasah di kampungnya, dikenang orang Bosnia hingga kini.\n\n\"Dan urusan mereka diputuskan dengan musyawarah sesama mereka.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 240\n#hasankafi #hikayatulama #mengenalulama #bosnia #balkan"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 240",
+  "ar": "حسن كافي الآقحصاري",
+  "t1": "Syeikh ",
+  "t2": "Hasan Kafi al-Aqhisari",
+  "tag": "Ulama Bosnia",
+  "years": "951 – 1025 H",
+  "doa": "rahimahullah",
+  "cam": [
+   22.5,
+   42.5,
+   2600
+  ],
+  "hl": [
+   "070",
+   "792"
+  ],
+  "pts": {
+   "Prusac": [
+    17.38,
+    44.1
+   ],
+   "Istanbul": [
+    28.98,
+    41.01
+   ]
+  },
+  "route": [
+   "Prusac",
+   "Istanbul"
+  ],
+  "star": "Istanbul",
+  "off": {
+   "Prusac": [
+    0,
+    -24,
+    "center"
+   ],
+   "Istanbul": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
