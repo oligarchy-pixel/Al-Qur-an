@@ -1,0 +1,673 @@
+{
+ "v": 2,
+ "n": 220,
+ "slug": "ep220-syeikh-ahmadu-bamba",
+ "epLabel": "MUSIM 22 · EPISOD 220",
+ "epTitle": "Episod 220",
+ "seriesSub": "Musim kedua puluh dua · cahaya Afrika",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ahmadu Bamba",
+  "sub": "rahimahullah · Ulama dan penyair Senegal",
+  "medal": "أحمد بمب",
+  "bioAr": "أحمد بن محمد بن حبيب الله"
+ },
+ "fullname": "Ahmad bin Muhammad bin Habibullah al-Mbakki, Ahmadu Bamba",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "1270 H · Mbacké"
+  ],
+  [
+   "Wafat",
+   "1346 H · Diourbel"
+  ],
+  [
+   "Kota",
+   "Pengasas Touba"
+  ],
+  [
+   "Karya",
+   "Masalik al-Jinan"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Dibuang bertahun-tahun",
+   "oleh penjajah,",
+   "beliau membalas dengan syair dan doa."
+  ],
+  "globe": [
+   -5.9,
+   9.8
+  ],
+  "points": [
+   [
+    -15.91,
+    14.79
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -15.91,
+    14.79
+   ],
+   "label": "Mbacké · tempat lahir",
+   "hl": "686"
+  },
+  "b": {
+   "ll": [
+    -15.88,
+    14.86
+   ],
+   "label": "Touba · diasaskan",
+   "hl": "686"
+  },
+  "c": {
+   "ll": [
+    10.65,
+    -3.43
+   ],
+   "label": "Gabon · dibuang",
+   "hl": "266"
+  },
+  "d": {
+   "ll": [
+    -15.88,
+    14.86
+   ],
+   "label": "Touba · makam, 1346 H",
+   "hl": "686"
+  }
+ },
+ "cams": [
+  [
+   0,
+   -5.9,
+   9.8,
+   330
+  ],
+  [
+   12.2,
+   -10.91,
+   12.29,
+   330
+  ],
+  [
+   13.6,
+   -15.91,
+   15.24,
+   330
+  ],
+  [
+   14.8,
+   -15.91,
+   15.24,
+   5600
+  ],
+  [
+   41.4,
+   -15.91,
+   15.24,
+   5700
+  ],
+  [
+   42.4,
+   -15.89,
+   14.82,
+   4800
+  ],
+  [
+   43.6,
+   -15.88,
+   15.31,
+   5500
+  ],
+  [
+   59.4,
+   -15.88,
+   15.31,
+   5600
+  ],
+  [
+   60.2,
+   -2.62,
+   5.71,
+   438
+  ],
+  [
+   61.8,
+   10.65,
+   -2.98,
+   5600
+  ],
+  [
+   94,
+   10.65,
+   -2.98,
+   6000
+  ],
+  [
+   94.8,
+   -2.62,
+   5.71,
+   438
+  ],
+  [
+   95.6,
+   -15.88,
+   15.31,
+   5400
+  ],
+  [
+   120,
+   -15.88,
+   15.31,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8,
+   "sea": true
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MBACKÉ",
+   "items": [
+    [
+     21.5,
+     "Lahir di Mbacké, Senegal, 1270 H"
+    ],
+    [
+     25.7,
+     "Ayahnya, Momar Anta Saly, seorang qadhi"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     34.2,
+     "Belajar fiqh, nahu dan tasawuf"
+    ],
+    [
+     38.4,
+     "Gemar menyendiri untuk beribadah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENGASASKAN TOUBA",
+   "items": [
+    [
+     43.6,
+     "Mengajar murid yang ramai"
+    ],
+    [
+     48.2,
+     "Mengasaskan kota Touba, 1304 H"
+    ],
+    [
+     52.8,
+     "Menyeru kepada ilmu, kerja dan ibadah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DIBUANG KE GABON",
+   "items": [
+    [
+     61.8,
+     "Penjajah Perancis bimbang pengaruhnya"
+    ],
+    [
+     65.5,
+     "Dibuang ke Gabon, 1313 H"
+    ],
+    [
+     69.1,
+     "★ Menulis ribuan bait syair di pembuangan"
+    ],
+    [
+     72.8,
+     "Tetap menolak kekerasan"
+    ],
+    [
+     76.4,
+     "Dibuang lagi ke Mauritania"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MASALIK AL-JINAN",
+   "items": [
+    [
+     80.5,
+     "Masalik al-Jinan: syair tasawuf"
+    ],
+    [
+     85.5,
+     "Qasidah memuji Rasulullah ﷺ"
+    ],
+    [
+     90.4,
+     "Muridnya membina masjid besar Touba"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Diourbel, 1346 H"
+    ],
+    [
+     97.4,
+     "Dikebumikan di Touba"
+    ],
+    [
+     100.3,
+     "Jutaan orang menziarahi Touba setiap tahun"
+    ],
+    [
+     103.2,
+     "★ Syairnya dilagukan di Senegal"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1270 H",
+     "Ahmadu Bamba lahir",
+     1
+    ],
+    [
+     "1304 H",
+     "Kota Touba diasaskan",
+     1
+    ],
+    [
+     "1313 H",
+     "Dibuang ke Gabon oleh Perancis"
+    ],
+    [
+     "1346 H",
+     "Syeikh Ahmadu Bamba wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Momar Anta Saly|ayahnya",
+    "Ulama Mauritania|guru fiqh dan tasawuf"
+   ],
+   "murid": [
+    "Ibrahima Fall|murid terkemuka",
+    "Mamadou Moustapha|puteranya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Semasa di pembuangan, Syeikh Ahmadu Bamba dikatakan menulis ribuan bait syair memuji Allah dan Rasul-Nya, tanpa menyeru kepada kekerasan."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MASALIK AL-JINAN",
+   "ar": "مَسَالِكُ الْجِنَانِ",
+   "tr": "\"Jalan-jalan menuju syurga: syair tasawuf tentang ilmu, adab dan penyucian jiwa.\"",
+   "src": "Kitab Masalik al-Jinan"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مسالك|الجنان",
+     "Masalik al-Jinan",
+     "Syair tasawuf",
+     0
+    ],
+    [
+     "مواهب|القدوس",
+     "Mawahib al-Quddus",
+     "Syair akidah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 76,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1270 – 1346 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Balaslah kezaliman dengan sabar dan doa",
+    "Kerja dan ibadah sama-sama mulia",
+    "Seni syair boleh menjadi jalan dakwah"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1270,
+  "end": 1346,
+  "unit": "H",
+  "markers": [
+   [
+    1270,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1346,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1270,
+   1304,
+   1313,
+   1346
+  ],
+  "keys": [
+   [
+    0,
+    1270
+   ],
+   [
+    21,
+    1270
+   ],
+   [
+    34,
+    1285
+   ],
+   [
+    43.6,
+    1304
+   ],
+   [
+    61.8,
+    1313
+   ],
+   [
+    80.5,
+    1325
+   ],
+   [
+    94.5,
+    1346
+   ],
+   [
+    120,
+    1346
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "kesabaran"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمِنْ آيَاتِهِ خَلْقُ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافُ أَلْسِنَتِكُمْ وَأَلْوَانِكُمْ"
+  ],
+  "tr": [
+   "\"Antara tanda kekuasaan-Nya: langit,",
+   "bumi, dan perbezaan",
+   "bahasa serta warna kulitmu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah ar-Rum, ayat 22",
+  "next": {
+   "label": "EPISOD 221",
+   "lines": [
+    "Ulama Kaolack",
+    "yang muridnya",
+    "berjuta di Afrika"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nDibuang bertahun-tahun oleh penjajah, beliau membalas dengan syair dan doa."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh dua, episod dua ratus dua puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ahmadu Bamba**, rahimahullah — ulama dan penyair Senegal."
+  ],
+  [
+   "Anak mbacké",
+   "0:21–0:42",
+   "Beliau lahir di Mbacké, Senegal, pada tahun seribu dua ratus tujuh puluh Hijrah. Ayahnya, Momar Anta Saly, seorang qadhi. Beliau menghafal al-Qur'an sejak kecil, belajar fiqh, nahu dan tasawuf, dan gemar menyendiri untuk beribadah."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1270 H: Ahmadu Bamba lahir. 1304 H: Kota Touba diasaskan. 1313 H: Dibuang ke Gabon oleh Perancis. 1346 H: Syeikh Ahmadu Bamba wafat."
+  ],
+  [
+   "Mengasaskan touba",
+   "0:42–0:56",
+   "Beliau mengajar murid yang ramai dan mengasaskan kota Touba pada tahun seribu tiga ratus empat Hijrah, menyeru kepada ilmu, kerja dan ibadah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Momar Anta Saly, Ulama Mauritania. Antara murid beliau: Ibrahima Fall, Mamadou Moustapha."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta kesabaran."
+  ],
+  [
+   "Dibuang ke gabon",
+   "1:00–1:20",
+   "Penjajah Perancis bimbang akan pengaruhnya, lalu membuangnya ke Gabon. Di pembuangan beliau menulis ribuan bait syair dan tetap menolak kekerasan; kemudian beliau dibuang lagi ke Mauritania."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Semasa di pembuangan, Syeikh Ahmadu Bamba dikatakan menulis ribuan bait syair memuji Allah dan Rasul-Nya, tanpa menyeru kepada kekerasan."
+  ],
+  [
+   "Masalik al-jinan",
+   "1:20–1:34",
+   "Masalik al-Jinan ialah syair tasawufnya, dan qasidahnya memuji Rasulullah ﷺ. Murid-muridnya membina masjid besar Touba."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Diourbel pada tahun seribu tiga ratus empat puluh enam Hijrah dan dikebumikan di Touba. Syairnya masih dilagukan di Senegal."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Balaslah kezaliman dengan sabar dan doa 2. Kerja dan ibadah sama-sama mulia 3. Seni syair boleh menjadi jalan dakwah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Antara tanda kekuasaan-Nya: langit, bumi, dan perbezaan bahasa serta warna kulitmu.\"* / /\nEpisod seterusnya: ulama Kaolack yang muridnya berjuta di Afrika."
+  ]
+ ],
+ "pron": "**Bamba** (Bam-ba), **Mbacké** (Mbak-ke), **Touba** (Tu-ba), **Masalik al-Jinan** (Ma-sa-lik al-Ji-nan).",
+ "notes": [
+  "Ahmadu Bamba; lahir 1270 H (1853 M) di Mbacké; dibuang ke Gabon 1895–1902 M dan ke Mauritania 1903–1907 M; wafat 1346 H (1927 M) di Diourbel; dimakamkan di Touba.",
+  "'Ribuan bait syair' ialah anggaran yang biasa disebut dalam riwayat beliau.",
+  "Ayat ar-Rum 22."
+ ],
+ "refs": "C. A. Babou, *Fighting the Greater Jihad*; J. Hunwick, *Arabic Literature of Africa* jilid 4.",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nUlama dan penyair Senegal yang mengasaskan kota Touba. Dibuang penjajah ke Gabon dan Mauritania, beliau membalas dengan sabar, doa dan ribuan bait syair.\n\nInilah Syeikh Ahmadu Bamba rahimahullah.\n\n\"Antara tanda kekuasaan-Nya: langit, bumi, dan perbezaan bahasa serta warna kulitmu.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 220\nIkuti untuk episod seterusnya.\n\n#ahmadubamba #touba #senegal #afrikabarat #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Senegal yang Dibuang ke Gabon dan Membalas dengan Syair: Syeikh Ahmadu Bamba rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di negeri Mbacké lahirlah Ahmad anak Muhammad, alim ia dan gemar beribadah.\n\nSyahdan dibuang akan dia oleh Perancis ke negeri Gabon bertahun-tahun lamanya.\n\nHatta dibalasnya dengan sabar dan syair, hingga kota Touba diziarahi orang yang tiada terbilang.\n\n\"Antara tanda kekuasaan-Nya: langit, bumi, dan perbezaan bahasa serta warna kulitmu.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 220\n#ahmadubamba #hikayatulama #mengenalulama #senegal #afrika"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 220",
+  "ar": "أحمد بن محمد بن حبيب الله",
+  "t1": "Syeikh ",
+  "t2": "Ahmadu Bamba",
+  "tag": "Pengasas Touba",
+  "years": "1270 – 1346 H",
+  "doa": "rahimahullah",
+  "cam": [
+   -2.63,
+   5.42,
+   868
+  ],
+  "hl": [
+   "686",
+   "266"
+  ],
+  "pts": {
+   "Mbacké": [
+    -15.91,
+    14.79
+   ],
+   "Touba": [
+    -15.88,
+    14.86
+   ],
+   "Gabon": [
+    10.65,
+    -3.43
+   ]
+  },
+  "route": [
+   "Mbacké",
+   "Touba",
+   "Gabon"
+  ],
+  "star": "Gabon",
+  "off": {
+   "Mbacké": [
+    -14,
+    8,
+    "right"
+   ],
+   "Touba": [
+    16,
+    8,
+    "left"
+   ],
+   "Gabon": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
