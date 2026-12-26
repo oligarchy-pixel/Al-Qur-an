@@ -1,0 +1,594 @@
+{
+ "v": 2,
+ "n": 222,
+ "slug": "ep222-habib-saleh-lamu",
+ "epLabel": "MUSIM 22 · EPISOD 222",
+ "epTitle": "Episod 222",
+ "seriesSub": "Musim kedua puluh dua · cahaya Afrika",
+ "name": {
+  "t1": "Habib ",
+  "t2": "Saleh Jamal al-Lail",
+  "sub": "rahimahullah · Ulama Lamu, Kenya",
+  "medal": "جمل الليل",
+  "bioAr": "صالح بن علوي جمل الليل"
+ },
+ "fullname": "Al-Habib Shalih bin 'Alawi bin 'Abdullah Jamal al-Lail, Habib Swaleh",
+ "bio": [
+  [
+   "Nama",
+   "Shalih bin 'Alawi"
+  ],
+  [
+   "Lahir",
+   "±1270 H · Komoro"
+  ],
+  [
+   "Wafat",
+   "1354 H · Lamu"
+  ],
+  [
+   "Masjid",
+   "Riyadha, Lamu"
+  ],
+  [
+   "Dikenali",
+   "Habib Swaleh"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Masjid Riyadha di Lamu",
+   "menjadi pusat ilmu",
+   "Afrika Timur."
+  ],
+  "globe": [
+   53.3,
+   -16.7
+  ],
+  "points": [
+   [
+    43.33,
+    -11.7
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    43.33,
+    -11.7
+   ],
+   "label": "Komoro · tempat lahir",
+   "hl": "174"
+  },
+  "b": {
+   "ll": [
+    40.9,
+    -2.27
+   ],
+   "label": "Lamu · berhijrah",
+   "hl": "404"
+  },
+  "c": {
+   "ll": [
+    40.9,
+    -2.27
+   ],
+   "label": "Lamu · Masjid Riyadha",
+   "hl": "404"
+  },
+  "d": {
+   "ll": [
+    40.9,
+    -2.27
+   ],
+   "label": "Lamu · 1354 H",
+   "hl": "404"
+  }
+ },
+ "cams": [
+  [
+   0,
+   53.3,
+   -16.7,
+   330
+  ],
+  [
+   12.2,
+   48.31,
+   -14.2,
+   330
+  ],
+  [
+   13.6,
+   43.33,
+   -11.25,
+   330
+  ],
+  [
+   14.8,
+   43.33,
+   -11.25,
+   5600
+  ],
+  [
+   41.4,
+   43.33,
+   -11.25,
+   5700
+  ],
+  [
+   42.4,
+   42.11,
+   -6.98,
+   1277
+  ],
+  [
+   43.6,
+   40.9,
+   -1.82,
+   5500
+  ],
+  [
+   59.4,
+   40.9,
+   -1.82,
+   5600
+  ],
+  [
+   61.8,
+   40.9,
+   -1.82,
+   5600
+  ],
+  [
+   94,
+   40.9,
+   -1.82,
+   6000
+  ],
+  [
+   120,
+   40.9,
+   -1.82,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KOMORO",
+   "items": [
+    [
+     21.5,
+     "Lahir di Pulau Komoro, sekitar 1270 H"
+    ],
+    [
+     25.7,
+     "Keturunan Ba'alawi dari Hadhramaut"
+    ],
+    [
+     29.9,
+     "Belajar al-Qur'an dengan keluarganya"
+    ],
+    [
+     34.2,
+     "Menuntut ilmu dengan ulama Komoro"
+    ],
+    [
+     38.4,
+     "Belayar ke Afrika Timur"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE LAMU",
+   "items": [
+    [
+     43.6,
+     "Tiba di Pulau Lamu, Kenya"
+    ],
+    [
+     48.2,
+     "Mengajar al-Qur'an kepada orang miskin"
+    ],
+    [
+     52.8,
+     "Menerima murid tanpa mengira darjat"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MASJID RIYADHA",
+   "items": [
+    [
+     61.8,
+     "Membina Masjid Riyadha di Lamu"
+    ],
+    [
+     65.5,
+     "Menjadi pusat pengajian Afrika Timur"
+    ],
+    [
+     69.1,
+     "★ Menghidupkan majlis Maulid Lamu"
+    ],
+    [
+     72.8,
+     "Mengajar ilmu fiqh dan tasawuf"
+    ],
+    [
+     76.4,
+     "Pelajar dari Kenya, Tanzania dan Uganda"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MAULID LAMU",
+   "items": [
+    [
+     80.5,
+     "Maulid tahunan menghimpun ribuan orang"
+    ],
+    [
+     85.5,
+     "Qasidah dilagukan dalam bahasa Arab dan Swahili"
+    ],
+    [
+     90.4,
+     "Diteruskan anak cucunya hingga kini"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Lamu, 1354 H"
+    ],
+    [
+     97.4,
+     "Dimakamkan berhampiran Masjid Riyadha"
+    ],
+    [
+     100.3,
+     "Puteranya meneruskan pengajian"
+    ],
+    [
+     103.2,
+     "★ Lamu kekal kota ilmu"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1278 H",
+     "Kesultanan Zanzibar berpisah daripada Oman"
+    ],
+    [
+     "1313 H",
+     "Pesisir Kenya menjadi naungan British"
+    ],
+    [
+     "1354 H",
+     "Habib Saleh wafat di Lamu",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Komoro|guru awalnya",
+    "Ulama Ba'alawi|sanad Hadhramaut"
+   ],
+   "murid": [
+    "Habib Ahmad Badawi|puteranya",
+    "Ulama pesisir Swahili|murid-muridnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Habib Saleh dikenali kerana mengajar golongan miskin dan hamba yang dimerdekakan, yang sebelumnya jarang diberi peluang belajar."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MASJID RIYADHA",
+   "ar": "مَسْجِدُ الرِّيَاضَةِ",
+   "tr": "\"Masjid dan pusat pengajian di Lamu yang dibina beliau, tempat Maulid Lamu diadakan setiap tahun.\"",
+   "src": "Lamu, Kenya"
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu hak semua orang, kaya atau miskin",
+    "Masjid ialah pusat ilmu dan masyarakat",
+    "Cinta Rasulullah ﷺ menyatukan umat"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 1270,
+  "end": 1354,
+  "unit": "H",
+  "markers": [
+   [
+    1270,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    1354,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1270,
+   1319,
+   1354
+  ],
+  "keys": [
+   [
+    0,
+    1270
+   ],
+   [
+    21,
+    1270
+   ],
+   [
+    34,
+    1285
+   ],
+   [
+    43.6,
+    1295
+   ],
+   [
+    61.8,
+    1319
+   ],
+   [
+    80.5,
+    1330
+   ],
+   [
+    94.5,
+    1354
+   ],
+   [
+    120,
+    1354
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "Rasulullah ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ"
+  ],
+  "tr": [
+   "\"Dan tidaklah Kami mengutusmu",
+   "melainkan sebagai rahmat",
+   "bagi sekalian alam.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Anbiya', ayat 107",
+  "next": {
+   "label": "EPISOD 223",
+   "lines": [
+    "Penterjemah",
+    "al-Qur'an",
+    "ke bahasa Swahili"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nMasjid Riyadha di Lamu menjadi pusat ilmu Afrika Timur."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh dua, episod dua ratus dua puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Habib Saleh Jamal al-Lail**, rahimahullah — ulama Lamu, Kenya."
+  ],
+  [
+   "Anak komoro",
+   "0:21–0:42",
+   "Beliau lahir di Pulau Komoro sekitar tahun seribu dua ratus tujuh puluh Hijrah, keturunan Ba'alawi dari Hadhramaut. Beliau belajar al-Qur'an dengan keluarganya dan ulama Komoro, lalu belayar ke Afrika Timur."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1278 H: Kesultanan Zanzibar berpisah daripada Oman. 1313 H: Pesisir Kenya menjadi naungan British. 1354 H: Habib Saleh wafat di Lamu."
+  ],
+  [
+   "Ke lamu",
+   "0:42–0:56",
+   "Beliau tiba di Pulau Lamu, Kenya, mengajar al-Qur'an kepada orang miskin dan menerima murid tanpa mengira darjat."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Komoro, Ulama Ba'alawi. Antara murid beliau: Habib Ahmad Badawi, Ulama pesisir Swahili."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta Rasulullah ﷺ."
+  ],
+  [
+   "Masjid riyadha",
+   "1:00–1:20",
+   "Beliau membina Masjid Riyadha, yang menjadi pusat pengajian Afrika Timur, dan menghidupkan majlis Maulid Lamu. Pelajar datang dari Kenya, Tanzania dan Uganda."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Habib Saleh dikenali kerana mengajar golongan miskin dan hamba yang dimerdekakan, yang sebelumnya jarang diberi peluang belajar."
+  ],
+  [
+   "Maulid lamu",
+   "1:20–1:34",
+   "Maulid tahunan Lamu menghimpun ribuan orang, dengan qasidah dalam bahasa Arab dan Swahili, dan diteruskan anak cucunya hingga kini."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Lamu pada tahun seribu tiga ratus lima puluh empat Hijrah dan dimakamkan berhampiran Masjid Riyadha."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Ilmu hak semua orang, kaya atau miskin 2. Masjid ialah pusat ilmu dan masyarakat 3. Cinta Rasulullah ﷺ menyatukan umat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"* / /\nEpisod seterusnya: penterjemah al-Qur'an ke bahasa Swahili."
+  ]
+ ],
+ "pron": "**Jamal al-Lail** (Ja-mal al-Lail), **Lamu** (La-mu), **Riyadha** (Ri-ya-dha).",
+ "notes": [
+  "Habib Shalih bin 'Alawi Jamal al-Lail (Habib Swaleh); lahir di Komoro sekitar 1853 M (±1270 H); wafat 1935 M (1354 H) di Lamu.",
+  "Masjid Riyadha diasaskan sekitar 1900 M (±1319 H).",
+  "Ayat al-Anbiya' 107."
+ ],
+ "refs": "'Abdullah Saleh al-Farsy, *Baadhi ya Wanavyuoni wa Kishafi wa Mashariki ya Afrika*; A. H. el-Zein, *The Sacred Meadows*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUlama dari Komoro yang berhijrah ke Lamu, Kenya, lalu membina Masjid Riyadha. Beliau mengajar golongan miskin dan menghidupkan Maulid Lamu yang dihadiri ribuan orang.\n\nInilah Habib Saleh Jamal al-Lail rahimahullah.\n\n\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 222\nIkuti untuk episod seterusnya.\n\n#habibsaleh #lamu #kenya #afrikatimur #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Komoro yang Mendirikan Masjid Riyadha di Pulau Lamu: Habib Saleh Jamal al-Lail rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di Pulau Komoro lahirlah Shalih anak 'Alawi, zuriat Ba'alawi dari Hadhramaut.\n\nSyahdan belayarlah ia ke Pulau Lamu, diajarnya orang miskin dan hamba yang dimerdekakan.\n\nHatta didirikannya Masjid Riyadha, tempat maulid dibaca orang beribu-ribu setiap tahun.\n\n\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 222\n#habibsaleh #hikayatulama #mengenalulama #lamu #afrika"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 222",
+  "ar": "صالح بن علوي جمل الليل",
+  "t1": "Habib ",
+  "t2": "Saleh Jamal al-Lail",
+  "tag": "Ulama Lamu",
+  "years": "±1270 – 1354 H",
+  "doa": "rahimahullah",
+  "cam": [
+   42.11,
+   -7.28,
+   1480
+  ],
+  "hl": [
+   "174",
+   "404"
+  ],
+  "pts": {
+   "Komoro": [
+    43.33,
+    -11.7
+   ],
+   "Lamu": [
+    40.9,
+    -2.27
+   ]
+  },
+  "route": [
+   "Komoro",
+   "Lamu"
+  ],
+  "star": "Lamu",
+  "off": {
+   "Komoro": [
+    0,
+    -24,
+    "center"
+   ],
+   "Lamu": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
