@@ -1,0 +1,657 @@
+{
+ "v": 2,
+ "n": 249,
+ "slug": "ep249-syeikh-abd-an-nashir-al-qursawi",
+ "epLabel": "MUSIM 25 · EPISOD 249",
+ "epTitle": "Episod 249",
+ "seriesSub": "Musim kedua puluh lima · mutiara Asia Tengah dan Volga",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Abd an-Nashir al-Qursawi",
+  "sub": "rahimahullah · Ulama Kazan",
+  "medal": "القورصاوي",
+  "bioAr": "عبد الناصر القورصاوي",
+  "hsize": 38
+ },
+ "fullname": "Abu an-Nashr 'Abd an-Nashir bin Ibrahim al-Qursawi al-Bulghari",
+ "bio": [
+  [
+   "Nama",
+   "'Abd an-Nashir bin Ibrahim"
+  ],
+  [
+   "Lahir",
+   "1190 H · Qursa"
+  ],
+  [
+   "Wafat",
+   "1227 H · Istanbul"
+  ],
+  [
+   "Negeri",
+   "Kazan, Volga"
+  ],
+  [
+   "Karya",
+   "Al-Irsyad lil-'Ibad"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Wafat di Istanbul,",
+   "dalam perjalanan",
+   "menunaikan haji."
+  ],
+  "globe": [
+   59.7,
+   51.2
+  ],
+  "points": [
+   [
+    49.7,
+    56.2
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    49.7,
+    56.2
+   ],
+   "label": "Qursa, Kazan · tempat lahir",
+   "hl": "643"
+  },
+  "b": {
+   "ll": [
+    64.42,
+    39.77
+   ],
+   "label": "Bukhara · menuntut ilmu",
+   "hl": "860"
+  },
+  "c": {
+   "ll": [
+    49.7,
+    56.2
+   ],
+   "label": "Qursa · mengajar",
+   "hl": "643"
+  },
+  "d": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · 1227 H",
+   "hl": "792"
+  }
+ },
+ "cams": [
+  [
+   0,
+   59.7,
+   51.2,
+   330
+  ],
+  [
+   12.2,
+   54.7,
+   53.7,
+   330
+  ],
+  [
+   13.6,
+   49.7,
+   56.65,
+   330
+  ],
+  [
+   14.8,
+   49.7,
+   56.65,
+   5600
+  ],
+  [
+   41.4,
+   49.7,
+   56.65,
+   5700
+  ],
+  [
+   42.4,
+   57.06,
+   47.98,
+   623
+  ],
+  [
+   43.6,
+   64.42,
+   40.22,
+   5500
+  ],
+  [
+   59.4,
+   64.42,
+   40.22,
+   5600
+  ],
+  [
+   60.2,
+   57.06,
+   47.98,
+   623
+  ],
+  [
+   61.8,
+   49.7,
+   56.65,
+   5600
+  ],
+  [
+   94,
+   49.7,
+   56.65,
+   6000
+  ],
+  [
+   94.8,
+   39.34,
+   48.61,
+   541
+  ],
+  [
+   95.6,
+   28.98,
+   41.46,
+   5400
+  ],
+  [
+   120,
+   28.98,
+   41.46,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK QURSA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Qursa, dekat Kazan, 1190 H"
+    ],
+    [
+     29.9,
+     "Belajar di madrasah kampungnya"
+    ],
+    [
+     38.4,
+     "Berangkat ke Bukhara menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BUKHARA",
+   "items": [
+    [
+     43.6,
+     "Belajar dengan ulama Bukhara"
+    ],
+    [
+     46.7,
+     "★ Mengajak kembali kepada al-Qur'an dan sunnah"
+    ],
+    [
+     49.7,
+     "Pendapatnya ditentang keras"
+    ],
+    [
+     52.8,
+     "Terpaksa pulang ke kampungnya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU QURSA",
+   "items": [
+    [
+     61.8,
+     "Mengajar di Qursa"
+    ],
+    [
+     69.1,
+     "Murid datang dari serata Volga"
+    ],
+    [
+     76.4,
+     "Menggalakkan berfikir dengan dalil"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYANYA",
+   "items": [
+    [
+     80.5,
+     "★ Al-Irsyad lil-'Ibad"
+    ],
+    [
+     85.5,
+     "Menulis tentang usul fiqh dan akidah"
+    ],
+    [
+     90.4,
+     "Pemikirannya dibahas ulama Kazan selepasnya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Berangkat menunaikan haji"
+    ],
+    [
+     97.4,
+     "Wafat di Istanbul, 1227 H"
+    ],
+    [
+     100.3,
+     "Dikebumikan di Üsküdar"
+    ],
+    [
+     103.2,
+     "★ Dikenang sebagai perintis ulama Volga"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1190 H",
+     "'Abd an-Nashir lahir di Qursa",
+     1
+    ],
+    [
+     "1202 H",
+     "Majlis Agama Islam Orenburg diasaskan di Ufa"
+    ],
+    [
+     "1227 H",
+     "Syeikh al-Qursawi wafat di Istanbul",
+     1
+    ],
+    [
+     "1233 H",
+     "Syihabuddin al-Marjani lahir"
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Bukhara|gurunya"
+   ],
+   "murid": [
+    "Pelajar Volga|madrasah Qursa",
+    "Syihabuddin al-Marjani|meneruskan pemikirannya"
+   ],
+   "la": "GURU",
+   "lb": "PENERUSNYA"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh al-Qursawi wafat di Istanbul dalam perjalanan menunaikan haji pada 1227 H, dan dikebumikan di Üsküdar, jauh dari kampung halamannya di Volga."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-IRSYAD LIL-'IBAD",
+   "ar": "الْإِرْشَادُ لِلْعِبَادِ",
+   "tr": "\"Petunjuk untuk hamba-hamba Allah.\"",
+   "src": "Kitab Syeikh al-Qursawi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الإرشاد|للعباد",
+     "Al-Irsyad lil-'Ibad",
+     "Akidah dan usul",
+     0
+    ],
+    [
+     "لوائح|الغيوب",
+     "Lawa'ih al-Ghuyub",
+     "Risalah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 37,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1190 – 1227 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Berpeganglah pada al-Qur'an dan sunnah",
+    "Teguh walau pendapat ditentang",
+    "Niat haji tetap dicatat walau wafat di jalan"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1190,
+  "end": 1227,
+  "unit": "H",
+  "markers": [
+   [
+    1190,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1227,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1190,
+   1227
+  ],
+  "keys": [
+   [
+    0,
+    1190
+   ],
+   [
+    21,
+    1190
+   ],
+   [
+    34,
+    1205
+   ],
+   [
+    43.6,
+    1212
+   ],
+   [
+    61.8,
+    1218
+   ],
+   [
+    80.5,
+    1225
+   ],
+   [
+    94.5,
+    1227
+   ],
+   [
+    120,
+    1227
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Volga"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Adakah sama",
+   "orang yang mengetahui",
+   "dengan orang yang tidak mengetahui?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah az-Zumar, ayat 9",
+  "next": {
+   "label": "EPISOD 250",
+   "lines": [
+    "Guru dan bapa mertua",
+    "Imam Syamil"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nWafat di Istanbul, dalam perjalanan menunaikan haji."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lima, episod dua ratus empat puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Abd an-Nashir al-Qursawi**, rahimahullah — ulama Kazan."
+  ],
+  [
+   "Anak qursa",
+   "0:21–0:42",
+   "Beliau lahir di Qursa, dekat Kazan, pada tahun seribu seratus sembilan puluh Hijrah. Beliau belajar di madrasah kampungnya, lalu berangkat ke Bukhara menuntut ilmu."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1190 H: 'Abd an-Nashir lahir di Qursa. 1202 H: Majlis Agama Islam Orenburg diasaskan di Ufa. 1227 H: Syeikh al-Qursawi wafat di Istanbul. 1233 H: Syihabuddin al-Marjani lahir."
+  ],
+  [
+   "Bukhara",
+   "0:42–0:56",
+   "Di Bukhara beliau mengajak kembali kepada al-Qur'an dan sunnah. Pendapatnya ditentang keras, hingga beliau terpaksa pulang ke kampungnya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Guru: Ulama Bukhara. Penerusnya: Pelajar Volga, Syihabuddin al-Marjani."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Volga."
+  ],
+  [
+   "Guru qursa",
+   "1:00–1:20",
+   "Beliau mengajar di Qursa. Murid datang dari serata Volga, dan beliau menggalakkan berfikir dengan dalil."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh al-Qursawi wafat di Istanbul dalam perjalanan menunaikan haji pada 1227 H, dan dikebumikan di Üsküdar, jauh dari kampung halamannya di Volga."
+  ],
+  [
+   "Karyanya",
+   "1:20–1:34",
+   "Beliau mengarang al-Irsyad lil-'Ibad, dan pemikirannya dibahas ulama Kazan selepasnya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau berangkat menunaikan haji, namun wafat di Istanbul pada tahun seribu dua ratus dua puluh tujuh Hijrah dan dikebumikan di Üsküdar."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Berpeganglah pada al-Qur'an dan sunnah 2. Teguh walau pendapat ditentang 3. Niat haji tetap dicatat walau wafat di jalan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"* / /\nEpisod seterusnya: guru dan bapa mertua Imam Syamil."
+  ]
+ ],
+ "pron": "**al-Qursawi** (al-Qur-sa-wi), **Qursa** (Qur-sa), **Üsküdar** (Us-ku-dar).",
+ "notes": [
+  "Abu an-Nashr 'Abd an-Nashir al-Qursawi; lahir 1190 H (1776 M) di Qursa, dekat Kazan; wafat 1227 H (1812 M) di Istanbul, dikebumikan di Üsküdar.",
+  "Ayat az-Zumar 9."
+ ],
+ "refs": "Syihabuddin al-Marjani, *Mustafad al-Akhbar*; Michael Kemper, *Sufis und Gelehrte in Tatarien und Baschkirien*.",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nUlama dari Qursa, Kazan, yang belajar di Bukhara dan mengajak kembali kepada al-Qur'an dan sunnah. Beliau wafat di Istanbul dalam perjalanan menunaikan haji.\n\nInilah Syeikh 'Abd an-Nashir al-Qursawi rahimahullah.\n\n\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 249\nIkuti untuk episod seterusnya.\n\n#alqursawi #kazan #tatarstan #volga #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Negeri Kazan yang Wafat dalam Perjalanan ke Tanah Suci: Syeikh 'Abd an-Nashir al-Qursawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula di negeri Qursa dekat Kazan lahirlah 'Abd an-Nashir, lalu menuntut ia ke Bukhara.\n\nSyahdan diajaknya orang kembali kepada al-Qur'an dan sunnah, walau ditentang keras.\n\nHatta berangkatlah ia menunaikan haji, lalu wafat di Istanbul dalam perjalanan.\n\n\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 249\n#alqursawi #hikayatulama #mengenalulama #kazan #volga"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 249",
+  "ar": "عبد الناصر القورصاوي",
+  "t1": "Syeikh ",
+  "t2": "'Abd an-Nashir al-Qursawi",
+  "tag": "Ulama Kazan",
+  "years": "1190 – 1227 H",
+  "doa": "rahimahullah",
+  "cam": [
+   52,
+   48,
+   700
+  ],
+  "hl": [
+   "643",
+   "860",
+   "792"
+  ],
+  "pts": {
+   "Kazan": [
+    49.7,
+    56.2
+   ],
+   "Bukhara": [
+    64.42,
+    39.77
+   ],
+   "Istanbul": [
+    28.98,
+    41.01
+   ]
+  },
+  "route": [
+   "Kazan",
+   "Bukhara",
+   "Istanbul"
+  ],
+  "star": "Istanbul",
+  "off": {
+   "Kazan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Bukhara": [
+    0,
+    30,
+    "center"
+   ],
+   "Istanbul": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
