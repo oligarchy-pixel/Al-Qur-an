@@ -1,0 +1,653 @@
+{
+ "v": 2,
+ "n": 245,
+ "slug": "ep245-syeikh-ahmad-yasawi",
+ "epLabel": "MUSIM 25 · EPISOD 245",
+ "epTitle": "Episod 245",
+ "seriesSub": "Musim kedua puluh lima · mutiara Asia Tengah dan Volga",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ahmad Yasawi",
+  "sub": "rahimahullah · Pendakwah padang Turkistan",
+  "medal": "أحمد يسوي",
+  "bioAr": "أحمد بن إبراهيم اليسوي"
+ },
+ "fullname": "Khoja Ahmad bin Ibrahim al-Yasawi",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Ibrahim"
+  ],
+  [
+   "Lahir",
+   "±480 H · Sayram"
+  ],
+  [
+   "Wafat",
+   "562 H · Yasi"
+  ],
+  [
+   "Negeri",
+   "Turkistan"
+  ],
+  [
+   "Karya",
+   "Diwan-i Hikmat"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Beliau berdakwah",
+   "dengan syair",
+   "dalam bahasa Turki."
+  ],
+  "globe": [
+   79.8,
+   37.3
+  ],
+  "points": [
+   [
+    69.77,
+    42.3
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    69.77,
+    42.3
+   ],
+   "label": "Sayram · tempat lahir",
+   "hl": "398"
+  },
+  "b": {
+   "ll": [
+    68.25,
+    43.3
+   ],
+   "label": "Yasi · masa kecil",
+   "hl": "398"
+  },
+  "c": {
+   "ll": [
+    64.42,
+    39.77
+   ],
+   "label": "Bukhara · berguru",
+   "hl": "860"
+  },
+  "d": {
+   "ll": [
+    68.25,
+    43.3
+   ],
+   "label": "Yasi (Turkistan) · 562 H",
+   "hl": "398"
+  }
+ },
+ "cams": [
+  [
+   0,
+   79.8,
+   37.3,
+   330
+  ],
+  [
+   12.2,
+   74.78,
+   39.8,
+   330
+  ],
+  [
+   13.6,
+   69.77,
+   42.75,
+   330
+  ],
+  [
+   14.8,
+   69.77,
+   42.75,
+   5600
+  ],
+  [
+   41.4,
+   69.77,
+   42.75,
+   5700
+  ],
+  [
+   42.4,
+   69.01,
+   42.8,
+   3927
+  ],
+  [
+   43.6,
+   68.25,
+   43.75,
+   5500
+  ],
+  [
+   59.4,
+   68.25,
+   43.75,
+   5600
+  ],
+  [
+   60.2,
+   66.34,
+   41.53,
+   2080
+  ],
+  [
+   61.8,
+   64.42,
+   40.22,
+   5600
+  ],
+  [
+   94,
+   64.42,
+   40.22,
+   6000
+  ],
+  [
+   94.8,
+   66.34,
+   41.53,
+   2080
+  ],
+  [
+   95.6,
+   68.25,
+   43.75,
+   5400
+  ],
+  [
+   120,
+   68.25,
+   43.75,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SAYRAM",
+   "items": [
+    [
+     21.5,
+     "Lahir di Sayram, Turkistan"
+    ],
+    [
+     27.1,
+     "Tahun lahirnya tidak tercatat"
+    ],
+    [
+     32.8,
+     "Ayahnya, Syeikh Ibrahim, wafat ketika beliau kecil"
+    ],
+    [
+     38.4,
+     "Berpindah ke Yasi bersama kakaknya"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BUKHARA",
+   "items": [
+    [
+     43.6,
+     "Berangkat ke Bukhara menuntut ilmu"
+    ],
+    [
+     48.2,
+     "Berguru dengan Syeikh Yusuf al-Hamadani"
+    ],
+    [
+     52.8,
+     "Menjadi antara khalifah gurunya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PULANG KE YASI",
+   "items": [
+    [
+     61.8,
+     "Pulang berdakwah di Yasi"
+    ],
+    [
+     66.7,
+     "★ Menyampaikan ajaran dalam syair bahasa Turki"
+    ],
+    [
+     71.5,
+     "Syairnya dihimpun dalam Diwan-i Hikmat"
+    ],
+    [
+     76.4,
+     "Dakwahnya sampai kepada kaum nomad"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "USIA ENAM PULUH TIGA",
+   "items": [
+    [
+     80.5,
+     "★ Diriwayatkan beruzlah pada usia 63"
+    ],
+    [
+     85.5,
+     "Mengikut usia Rasulullah ﷺ"
+    ],
+    [
+     90.4,
+     "Beribadah di bilik bawah tanah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Yasi, 562 H"
+    ],
+    [
+     97.4,
+     "Yasi kini dikenali sebagai bandar Turkistan"
+    ],
+    [
+     100.3,
+     "Timur membina makam besar untuknya"
+    ],
+    [
+     103.2,
+     "★ Makamnya Tapak Warisan Dunia UNESCO"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±480 H",
+     "Ahmad Yasawi lahir di Sayram",
+     1
+    ],
+    [
+     "535 H",
+     "Syeikh Yusuf al-Hamadani wafat"
+    ],
+    [
+     "562 H",
+     "Syeikh Ahmad Yasawi wafat di Yasi",
+     1
+    ],
+    [
+     "799 H",
+     "Timur memerintahkan pembinaan makamnya"
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Arslan Baba|guru pertama (riwayat)",
+    "Yusuf al-Hamadani|syeikhnya di Bukhara"
+   ],
+   "murid": [
+    "Hakim Ata|muridnya",
+    "Pengikut Yasawiyah|di Turkistan"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Makam Ahmad Yasawi di bandar Turkistan dibina atas perintah Timur pada akhir abad ke-8 Hijrah, dan kini disenaraikan sebagai Tapak Warisan Dunia UNESCO."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "DIWAN-I HIKMAT",
+   "ar": "دِيوَانِ حِكْمَت",
+   "tr": "\"Himpunan syair hikmah dalam bahasa Turki, dinyanyikan kaum nomad Asia Tengah.\"",
+   "src": "Diwan-i Hikmat, Syeikh Ahmad Yasawi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "ديوان|حكمت",
+     "Diwan-i Hikmat",
+     "Syair hikmah",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Sampaikan agama dalam bahasa kaum sendiri",
+    "Syair yang baik boleh menjadi dakwah",
+    "Teladani Rasulullah ﷺ dalam setiap hal"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 480,
+  "end": 562,
+  "unit": "H",
+  "markers": [
+   [
+    480,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    562,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   480,
+   562
+  ],
+  "keys": [
+   [
+    0,
+    480
+   ],
+   [
+    21,
+    480
+   ],
+   [
+    34,
+    495
+   ],
+   [
+    43.6,
+    515
+   ],
+   [
+    61.8,
+    530
+   ],
+   [
+    80.5,
+    543
+   ],
+   [
+    94.5,
+    562
+   ],
+   [
+    120,
+    562
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "dakwah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَنْ أَحْسَنُ قَوْلًا مِّمَّن دَعَا إِلَى اللَّهِ"
+  ],
+  "tr": [
+   "\"Siapakah yang lebih baik perkataannya",
+   "daripada orang yang",
+   "menyeru kepada Allah?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Fussilat, ayat 33",
+  "next": {
+   "label": "EPISOD 246",
+   "lines": [
+    "Tangan bekerja,",
+    "hati bersama Allah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nBeliau berdakwah dengan syair dalam bahasa Turki."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lima, episod dua ratus empat puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ahmad Yasawi**, rahimahullah — pendakwah padang Turkistan."
+  ],
+  [
+   "Anak sayram",
+   "0:21–0:42",
+   "Beliau lahir di Sayram, Turkistan; tahun lahirnya tidak tercatat. Ayahnya, Syeikh Ibrahim, wafat ketika beliau kecil, lalu beliau berpindah ke Yasi bersama kakaknya."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±480 H: Ahmad Yasawi lahir di Sayram. 535 H: Syeikh Yusuf al-Hamadani wafat. 562 H: Syeikh Ahmad Yasawi wafat di Yasi. 799 H: Timur memerintahkan pembinaan makamnya."
+  ],
+  [
+   "Bukhara",
+   "0:42–0:56",
+   "Beliau berangkat ke Bukhara, berguru dengan Syeikh Yusuf al-Hamadani, dan menjadi antara khalifahnya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Arslan Baba, Yusuf al-Hamadani. Antara murid beliau: Hakim Ata, Pengikut Yasawiyah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta dakwah."
+  ],
+  [
+   "Pulang ke yasi",
+   "1:00–1:20",
+   "Beliau pulang berdakwah di Yasi, menyampaikan ajaran dalam syair bahasa Turki. Syairnya dihimpun dalam Diwan-i Hikmat, dan dakwahnya sampai kepada kaum nomad."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Makam Ahmad Yasawi di bandar Turkistan dibina atas perintah Timur pada akhir abad ke-8 Hijrah, dan kini disenaraikan sebagai Tapak Warisan Dunia UNESCO."
+  ],
+  [
+   "Usia enam puluh tiga",
+   "1:20–1:34",
+   "Diriwayatkan pada usia enam puluh tiga tahun, mengikut usia Rasulullah ﷺ, beliau beruzlah beribadah di bilik bawah tanah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Yasi pada tahun lima ratus enam puluh dua Hijrah. Timur kemudian membina makam besar untuknya, kini Tapak Warisan Dunia UNESCO."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Sampaikan agama dalam bahasa kaum sendiri 2. Syair yang baik boleh menjadi dakwah 3. Teladani Rasulullah ﷺ dalam setiap hal"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Siapakah yang lebih baik perkataannya daripada orang yang menyeru kepada Allah?\"* / /\nEpisod seterusnya: tangan bekerja, hati bersama Allah."
+  ]
+ ],
+ "pron": "**Yasawi** (Ya-sa-wi), **Sayram** (Sai-ram), **Diwan-i Hikmat** (Di-wa-ni Hik-mat).",
+ "notes": [
+  "Khoja Ahmad Yasawi; tahun lahir tidak pasti (anggaran ±480 H); wafat 562 H (1166 M) di Yasi, kini bandar Turkistan, Kazakhstan.",
+  "Makamnya dibina atas perintah Timur mulai 799 H (1389 M); Tapak Warisan Dunia UNESCO sejak 2003.",
+  "Kisah Arslan Baba dan bilik bawah tanah ialah riwayat tradisi.",
+  "Ayat Fussilat 33."
+ ],
+ "refs": "Fuad Köprülü, *Türk Edebiyatında İlk Mutasavvıflar*; laman UNESCO, *Mausoleum of Khoja Ahmed Yasawi*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nPendakwah dari Sayram yang berguru dengan Syeikh Yusuf al-Hamadani, lalu menyampaikan ajaran Islam dalam syair bahasa Turki kepada kaum nomad Asia Tengah.\n\nInilah Syeikh Ahmad Yasawi rahimahullah.\n\n\"Siapakah yang lebih baik perkataannya daripada orang yang menyeru kepada Allah?\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 245\nIkuti untuk episod seterusnya.\n\n#ahmadyasawi #turkistan #kazakhstan #asiatengah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pendakwah Padang Turkistan yang Bersyair dalam Bahasa Kaumnya: Syeikh Ahmad Yasawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Sayram lahirlah Ahmad anak Ibrahim, yatim ia semasa kecilnya.\n\nSyahdan menuntutlah ia di Bukhara, lalu pulang ke Yasi berdakwah dengan syair dalam bahasa Turki.\n\nHatta makamnya dibina besar oleh Timur, diziarahi orang hingga kini.\n\n\"Siapakah yang lebih baik perkataannya daripada orang yang menyeru kepada Allah?\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 245\n#ahmadyasawi #hikayatulama #mengenalulama #turkistan #asiatengah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 245",
+  "ar": "أحمد بن إبراهيم اليسوي",
+  "t1": "Syeikh ",
+  "t2": "Ahmad Yasawi",
+  "tag": "Pendakwah Turkistan",
+  "years": "±480 – 562 H",
+  "doa": "rahimahullah",
+  "cam": [
+   67.2,
+   41.8,
+   1500
+  ],
+  "hl": [
+   "398",
+   "860"
+  ],
+  "pts": {
+   "Sayram": [
+    69.77,
+    42.3
+   ],
+   "Yasi": [
+    68.25,
+    43.3
+   ],
+   "Bukhara": [
+    64.42,
+    39.77
+   ],
+   "Turkistan": [
+    68.25,
+    43.3
+   ]
+  },
+  "route": [
+   "Sayram",
+   "Yasi",
+   "Bukhara",
+   "Turkistan"
+  ],
+  "star": "Turkistan",
+  "off": {
+   "Sayram": [
+    0,
+    -24,
+    "center"
+   ],
+   "Yasi": [
+    16,
+    8,
+    "left"
+   ],
+   "Bukhara": [
+    0,
+    -24,
+    "center"
+   ],
+   "Turkistan": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
