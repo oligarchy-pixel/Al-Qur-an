@@ -1,0 +1,681 @@
+{
+ "v": 2,
+ "n": 228,
+ "slug": "ep228-syeikh-khalil-ahmad-as-saharanpuri",
+ "epLabel": "MUSIM 23 · EPISOD 228",
+ "epTitle": "Episod 228",
+ "seriesSub": "Musim kedua puluh tiga · pelita Benua Hindi",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Khalil Ahmad as-Saharanpuri",
+  "sub": "rahimahullah · Pengarang Badzl al-Majhud",
+  "medal": "السهارنفوري",
+  "bioAr": "خليل أحمد السهارنفوري",
+  "hsize": 38
+ },
+ "fullname": "Khalil Ahmad bin Majid 'Ali al-Anshari al-Ayyubi as-Saharanpuri",
+ "bio": [
+  [
+   "Nama",
+   "Khalil Ahmad"
+  ],
+  [
+   "Lahir",
+   "1269 H · Nanauta"
+  ],
+  [
+   "Wafat",
+   "1346 H · Madinah"
+  ],
+  [
+   "Madrasah",
+   "Mazhahir 'Ulum"
+  ],
+  [
+   "Karya",
+   "Badzl al-Majhud"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Syarah Abu Dawudnya",
+   "disiapkan di Madinah,",
+   "lalu beliau wafat di sana."
+  ],
+  "globe": [
+   87.4,
+   24.7
+  ],
+  "points": [
+   [
+    77.42,
+    29.71
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    77.42,
+    29.71
+   ],
+   "label": "Nanauta · tempat lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    77.68,
+    29.69
+   ],
+   "label": "Deoband · menuntut ilmu",
+   "hl": "356"
+  },
+  "c": {
+   "ll": [
+    77.55,
+    29.96
+   ],
+   "label": "Saharanpur · Mazhahir 'Ulum",
+   "hl": "356"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 1346 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   87.4,
+   24.7,
+   330
+  ],
+  [
+   12.2,
+   82.41,
+   27.2,
+   330
+  ],
+  [
+   13.6,
+   77.42,
+   30.16,
+   330
+  ],
+  [
+   14.8,
+   77.42,
+   30.16,
+   5600
+  ],
+  [
+   41.4,
+   77.42,
+   30.16,
+   5700
+  ],
+  [
+   42.4,
+   77.55,
+   29.7,
+   4800
+  ],
+  [
+   43.6,
+   77.68,
+   30.14,
+   5500
+  ],
+  [
+   59.4,
+   77.68,
+   30.14,
+   5600
+  ],
+  [
+   60.2,
+   77.62,
+   29.83,
+   4800
+  ],
+  [
+   61.8,
+   77.55,
+   30.41,
+   5600
+  ],
+  [
+   94,
+   77.55,
+   30.41,
+   6000
+  ],
+  [
+   94.8,
+   58.58,
+   27.21,
+   380
+  ],
+  [
+   95.6,
+   39.61,
+   24.92,
+   5400
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK NANAUTA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Nanauta, India, 1269 H"
+    ],
+    [
+     25.7,
+     "Keluarga keturunan Abu Ayyub al-Anshari"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     34.2,
+     "Belajar bahasa Arab dan Parsi"
+    ],
+    [
+     38.4,
+     "Masuk Darul 'Ulum Deoband"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DEOBAND DAN SAHARANPUR",
+   "items": [
+    [
+     43.6,
+     "Belajar di Deoband dan Mazhahir 'Ulum"
+    ],
+    [
+     48.2,
+     "Hadith dengan Syeikh Mazhhar an-Nanautawi"
+    ],
+    [
+     52.8,
+     "Berguru dan berbaiah dengan Rasyid Ahmad al-Gangohi"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MAZHAHIR 'ULUM",
+   "items": [
+    [
+     61.8,
+     "Mengajar di beberapa madrasah"
+    ],
+    [
+     65.5,
+     "Menjadi mudir Mazhahir 'Ulum Saharanpur"
+    ],
+    [
+     69.1,
+     "★ Memulakan Badzl al-Majhud"
+    ],
+    [
+     72.8,
+     "Syarah Sunan Abu Dawud"
+    ],
+    [
+     76.4,
+     "Dibantu muridnya Muhammad Zakariyya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "BADZL AL-MAJHUD",
+   "items": [
+    [
+     80.5,
+     "Ditulis bertahun-tahun di India"
+    ],
+    [
+     85.5,
+     "Disiapkan di Madinah, 1345 H"
+    ],
+    [
+     90.4,
+     "Dicetak dalam banyak jilid"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Berhijrah ke Madinah, 1344 H"
+    ],
+    [
+     97.4,
+     "Wafat di Madinah, 1346 H"
+    ],
+    [
+     100.3,
+     "Dikebumikan di Baqi'"
+    ],
+    [
+     103.2,
+     "★ Badzl al-Majhud dikaji hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1269 H",
+     "Khalil Ahmad lahir di Nanauta",
+     1
+    ],
+    [
+     "1283 H",
+     "Darul 'Ulum Deoband diasaskan"
+    ],
+    [
+     "1323 H",
+     "Gurunya, Rasyid Ahmad al-Gangohi, wafat"
+    ],
+    [
+     "1346 H",
+     "Syeikh Khalil Ahmad wafat di Madinah",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Rasyid Ahmad al-Gangohi|gurunya",
+    "Mazhhar an-Nanautawi|hadith"
+   ],
+   "murid": [
+    "Muhammad Zakariyya|al-Kandahlawi",
+    "Muhammad Ilyas|al-Kandahlawi"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh Khalil Ahmad menyiapkan Badzl al-Majhud, syarah Sunan Abu Dawud, di Madinah pada 1345 H, dan wafat di sana setahun kemudian."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "BADZL AL-MAJHUD",
+   "ar": "بَذْلُ الْمَجْهُودِ فِي حَلِّ أَبِي دَاوُدَ",
+   "tr": "\"Mencurahkan segala usaha untuk menghuraikan Sunan Abu Dawud.\"",
+   "src": "Kitab Badzl al-Majhud"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "بذل|المجهود",
+     "Badzl al-Majhud",
+     "Syarah Abu Dawud",
+     0
+    ],
+    [
+     "المهند|على المفند",
+     "Al-Muhannad",
+     "Akidah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 77,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1269 – 1346 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Sempurnakan amal walau mengambil masa bertahun",
+    "Bimbing murid hingga menjadi penerus",
+    "Pilihlah tempat yang mulia untuk akhir hayat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1269,
+  "end": 1346,
+  "unit": "H",
+  "markers": [
+   [
+    1269,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1346,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1269,
+   1344,
+   1345,
+   1346
+  ],
+  "keys": [
+   [
+    0,
+    1269
+   ],
+   [
+    21,
+    1269
+   ],
+   [
+    34,
+    1285
+   ],
+   [
+    43.6,
+    1295
+   ],
+   [
+    61.8,
+    1320
+   ],
+   [
+    80.5,
+    1345
+   ],
+   [
+    94.5,
+    1346
+   ],
+   [
+    120,
+    1346
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "Madinah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ"
+  ],
+  "tr": [
+   "\"Wahai Tuhan kami, ampunilah kami",
+   "dan saudara-saudara kami",
+   "yang mendahului kami dalam iman.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hasyr, ayat 10",
+  "next": {
+   "label": "EPISOD 229",
+   "lines": [
+    "Muhaddith Kasymir,",
+    "Syaikh al-Hadith",
+    "Deoband"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nSyarah Abu Dawudnya disiapkan di Madinah, lalu beliau wafat di sana."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tiga, episod dua ratus dua puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Khalil Ahmad as-Saharanpuri**, rahimahullah — pengarang Badzl al-Majhud."
+  ],
+  [
+   "Anak nanauta",
+   "0:21–0:42",
+   "Beliau lahir di Nanauta, India, pada tahun seribu dua ratus enam puluh sembilan Hijrah, keturunan Abu Ayyub al-Anshari. Beliau menghafal al-Qur'an, belajar bahasa Arab dan Parsi, lalu masuk Darul 'Ulum Deoband."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1269 H: Khalil Ahmad lahir di Nanauta. 1283 H: Darul 'Ulum Deoband diasaskan. 1323 H: Gurunya, Rasyid Ahmad al-Gangohi, wafat. 1346 H: Syeikh Khalil Ahmad wafat di Madinah."
+  ],
+  [
+   "Deoband dan saharanpur",
+   "0:42–0:56",
+   "Beliau belajar di Deoband dan Mazhahir 'Ulum, mengambil hadith daripada Syeikh Mazhhar an-Nanautawi, dan berguru serta berbaiah dengan Rasyid Ahmad al-Gangohi."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Rasyid Ahmad al-Gangohi, Mazhhar an-Nanautawi. Antara murid beliau: Muhammad Zakariyya, Muhammad Ilyas."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta Madinah."
+  ],
+  [
+   "Mazhahir 'ulum",
+   "1:00–1:20",
+   "Beliau menjadi mudir Mazhahir 'Ulum Saharanpur dan memulakan Badzl al-Majhud, syarah Sunan Abu Dawud, dibantu muridnya Muhammad Zakariyya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh Khalil Ahmad menyiapkan Badzl al-Majhud, syarah Sunan Abu Dawud, di Madinah pada 1345 H, dan wafat di sana setahun kemudian."
+  ],
+  [
+   "Badzl al-majhud",
+   "1:20–1:34",
+   "Kitab itu ditulis bertahun-tahun di India dan disiapkan di Madinah pada tahun seribu tiga ratus empat puluh lima Hijrah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau berhijrah ke Madinah dan wafat di sana pada tahun seribu tiga ratus empat puluh enam Hijrah, lalu dikebumikan di Baqi'."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Sempurnakan amal walau mengambil masa bertahun 2. Bimbing murid hingga menjadi penerus 3. Pilihlah tempat yang mulia untuk akhir hayat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\"* / /\nEpisod seterusnya: muhaddith Kasymir, Syaikh al-Hadith Deoband."
+  ]
+ ],
+ "pron": "**as-Saharanpuri** (as-Sa-ha-ran-pu-ri), **Badzl al-Majhud** (Badzl al-Maj-hud), **Mazhahir** (Ma-zha-hir).",
+ "notes": [
+  "Khalil Ahmad as-Saharanpuri; lahir Safar 1269 H (1852 M) di Nanauta; wafat 1346 H (1927 M) di Madinah.",
+  "*Badzl al-Majhud* disiapkan di Madinah pada Sya'ban 1345 H.",
+  "Ayat al-Hasyr 10."
+ ],
+ "refs": "'Asyiq Ilahi al-Mirathi, *Tadzkirat al-Khalil*; Muhammad Zakariyya al-Kandahlawi, mukadimah *Badzl al-Majhud*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama Saharanpur yang menulis Badzl al-Majhud, syarah Sunan Abu Dawud, bertahun-tahun lamanya, lalu menyiapkannya di Madinah dan wafat di sana.\n\nInilah Syeikh Khalil Ahmad as-Saharanpuri rahimahullah.\n\n\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 228\nIkuti untuk episod seterusnya.\n\n#saharanpuri #badzlalmajhud #abudawud #madinah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pensyarah Abu Dawud yang Menamatkan Kitabnya di Madinah: Syeikh Khalil Ahmad as-Saharanpuri rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Nanauta lahirlah Khalil Ahmad, zuriat Abu Ayyub al-Anshari.\n\nSyahdan menjadi mudirlah ia di Saharanpur, mensyarah Sunan Abu Dawud bertahun-tahun lamanya.\n\nHatta ditamatkannya kitab itu di Madinah, lalu wafat dan bersemadi di Baqi'.\n\n\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 228\n#saharanpuri #hikayatulama #mengenalulama #madinah #hadith"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 228",
+  "ar": "خليل أحمد السهارنفوري",
+  "t1": "Syeikh ",
+  "t2": "Khalil Ahmad as-Saharanpuri",
+  "tag": "Pensyarah Abu Dawud",
+  "years": "1269 – 1346 H",
+  "doa": "rahimahullah",
+  "cam": [
+   58.65,
+   26.91,
+   651
+  ],
+  "hl": [
+   "356",
+   "682"
+  ],
+  "pts": {
+   "Nanauta": [
+    77.42,
+    29.71
+   ],
+   "Deoband": [
+    77.68,
+    29.69
+   ],
+   "Saharanpur": [
+    77.55,
+    29.96
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Nanauta",
+   "Deoband",
+   "Saharanpur",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Nanauta": [
+    -14,
+    8,
+    "right"
+   ],
+   "Deoband": [
+    16,
+    8,
+    "left"
+   ],
+   "Saharanpur": [
+    16,
+    8,
+    "left"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
