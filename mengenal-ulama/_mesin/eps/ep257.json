@@ -1,0 +1,669 @@
+{
+ "v": 2,
+ "n": 257,
+ "slug": "ep257-syeikh-ma-dexin",
+ "epLabel": "MUSIM 26 · EPISOD 257",
+ "epTitle": "Episod 257",
+ "seriesSub": "Musim kedua puluh enam · cahaya dari Negeri China",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ma Dexin",
+  "sub": "rahimahullah · Haji dari Yunnan",
+  "medal": "ما دي شين",
+  "bioAr": "يوسف ما دي شين"
+ },
+ "fullname": "Ma Dexin (馬德新), Yusuf Ma Fuchu",
+ "bio": [
+  [
+   "Nama",
+   "Yusuf Ma Dexin"
+  ],
+  [
+   "Lahir",
+   "1209 H · Dali"
+  ],
+  [
+   "Wafat",
+   "1291 H · Kunming"
+  ],
+  [
+   "Negeri",
+   "China"
+  ],
+  [
+   "Karya",
+   "Chaojin Tuji"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Lapan tahun",
+   "perjalanannya",
+   "menunaikan haji."
+  ],
+  "globe": [
+   110.2,
+   20.6
+  ],
+  "points": [
+   [
+    100.23,
+    25.6
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    100.23,
+    25.6
+   ],
+   "label": "Dali, Yunnan · tempat lahir",
+   "hl": "156"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji 1257 H",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · menuntut ilmu",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    102.71,
+    25.04
+   ],
+   "label": "Kunming · 1291 H",
+   "hl": "156"
+  }
+ },
+ "cams": [
+  [
+   0,
+   110.2,
+   20.6,
+   330
+  ],
+  [
+   12.2,
+   105.22,
+   23.1,
+   330
+  ],
+  [
+   13.6,
+   100.23,
+   26.05,
+   330
+  ],
+  [
+   14.8,
+   100.23,
+   26.05,
+   5600
+  ],
+  [
+   41.4,
+   100.23,
+   26.05,
+   5700
+  ],
+  [
+   42.4,
+   70.03,
+   23.51,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   35.53,
+   25.73,
+   1058
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   94.8,
+   66.97,
+   27.54,
+   380
+  ],
+  [
+   95.6,
+   102.71,
+   25.49,
+   5400
+  ],
+  [
+   120,
+   102.71,
+   25.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DALI",
+   "items": [
+    [
+     21.5,
+     "Lahir di Dali, Yunnan, 1209 H"
+    ],
+    [
+     29.9,
+     "Belajar bahasa Arab dan kitab Islam"
+    ],
+    [
+     38.4,
+     "Mengajar di masjid-masjid Yunnan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "PERJALANAN HAJI",
+   "items": [
+    [
+     43.6,
+     "Berangkat ke Makkah, 1257 H"
+    ],
+    [
+     46.7,
+     "Melalui Burma dan jalan laut"
+    ],
+    [
+     49.7,
+     "Menunaikan haji di Makkah"
+    ],
+    [
+     52.8,
+     "★ Menuntut ilmu di Kaherah dan Istanbul"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PULANG KE YUNNAN",
+   "items": [
+    [
+     61.8,
+     "Pulang selepas kira-kira lapan tahun"
+    ],
+    [
+     66.7,
+     "★ Mencatat perjalanan dalam Chaojin Tuji"
+    ],
+    [
+     71.5,
+     "Mengajar ramai murid"
+    ],
+    [
+     76.4,
+     "Mengarang lebih tiga puluh kitab"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MENTERJEMAH AL-QUR'AN",
+   "items": [
+    [
+     80.5,
+     "Mula menterjemah makna al-Qur'an ke bahasa Cina"
+    ],
+    [
+     85.5,
+     "Antara usaha terjemahan terawal"
+    ],
+    [
+     90.4,
+     "Menulis dalam bahasa Arab dan Cina"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Yunnan dilanda perang"
+    ],
+    [
+     98.8,
+     "Wafat di Kunming, 1291 H"
+    ],
+    [
+     103.2,
+     "Dikenang sebagai ulama besar Yunnan"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1209 H",
+     "Ma Dexin lahir di Dali",
+     1
+    ],
+    [
+     "1257 H",
+     "Berangkat menunaikan haji",
+     1
+    ],
+    [
+     "1272 H",
+     "Kebangkitan Muslim Yunnan bermula"
+    ],
+    [
+     "1291 H",
+     "Syeikh Ma Dexin wafat di Kunming",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Yunnan|guru awalnya",
+    "Ulama Kaherah|dan Makkah"
+   ],
+   "murid": [
+    "Ma Lianyuan|murid dan penerusnya",
+    "Pelajar Yunnan|ramai muridnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ma Dexin mencatat perjalanan hajinya dalam Chaojin Tuji, antara catatan perjalanan haji terawal yang ditulis oleh Muslim China."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "CHAOJIN TUJI",
+   "ar": "朝覲途記",
+   "tr": "\"Catatan perjalanan menunaikan haji.\"",
+   "src": "Catatan Ma Dexin"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "朝覲|途記",
+     "Chaojin Tuji",
+     "Catatan haji",
+     0
+    ],
+    [
+     "寶命|真經直解",
+     "Baoming Zhenjing Zhijie",
+     "Terjemahan al-Qur'an",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 82,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1209 – 1291 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Perjalanan haji juga perjalanan ilmu",
+    "Catatlah pengalaman untuk generasi akan datang",
+    "Bawa pulang ilmu untuk kampung halaman"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1209,
+  "end": 1291,
+  "unit": "H",
+  "markers": [
+   [
+    1209,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1291,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1209,
+   1257,
+   1291
+  ],
+  "keys": [
+   [
+    0,
+    1209
+   ],
+   [
+    21,
+    1209
+   ],
+   [
+    34,
+    1230
+   ],
+   [
+    43.6,
+    1257
+   ],
+   [
+    61.8,
+    1265
+   ],
+   [
+    80.5,
+    1280
+   ],
+   [
+    94.5,
+    1291
+   ],
+   [
+    120,
+    1291
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama China"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ"
+  ],
+  "tr": [
+   "\"Dan tidaklah Kami mengutusmu",
+   "melainkan sebagai rahmat",
+   "bagi sekalian alam.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Anbiya', ayat 107",
+  "next": {
+   "label": "EPISOD 258",
+   "lines": [
+    "Penterjemah",
+    "al-Qur'an",
+    "ke bahasa Cina"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nLapan tahun perjalanannya menunaikan haji."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh enam, episod dua ratus lima puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ma Dexin**, rahimahullah — haji dari Yunnan."
+  ],
+  [
+   "Anak dali",
+   "0:21–0:42",
+   "Beliau lahir di Dali, Yunnan, pada tahun seribu dua ratus sembilan Hijrah. Beliau belajar bahasa Arab dan kitab Islam, lalu mengajar di masjid-masjid Yunnan."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1209 H: Ma Dexin lahir di Dali. 1257 H: Berangkat menunaikan haji. 1272 H: Kebangkitan Muslim Yunnan bermula. 1291 H: Syeikh Ma Dexin wafat di Kunming."
+  ],
+  [
+   "Perjalanan haji",
+   "0:42–0:56",
+   "Pada tahun seribu dua ratus lima puluh tujuh Hijrah beliau berangkat ke Makkah melalui Burma dan jalan laut. Selepas haji, beliau menuntut ilmu di Kaherah dan Istanbul."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Yunnan, Ulama Kaherah. Antara murid beliau: Ma Lianyuan, Pelajar Yunnan."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama China."
+  ],
+  [
+   "Pulang ke yunnan",
+   "1:00–1:20",
+   "Beliau pulang selepas kira-kira lapan tahun, mencatat perjalanannya dalam Chaojin Tuji, mengajar ramai murid, dan mengarang lebih tiga puluh kitab."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ma Dexin mencatat perjalanan hajinya dalam Chaojin Tuji, antara catatan perjalanan haji terawal yang ditulis oleh Muslim China."
+  ],
+  [
+   "Menterjemah al-qur'an",
+   "1:20–1:34",
+   "Beliau mula menterjemah makna al-Qur'an ke bahasa Cina, antara usaha terjemahan terawal."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Ketika Yunnan dilanda perang, beliau wafat di Kunming pada tahun seribu dua ratus sembilan puluh satu Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Perjalanan haji juga perjalanan ilmu 2. Catatlah pengalaman untuk generasi akan datang 3. Bawa pulang ilmu untuk kampung halaman"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"* / /\nEpisod seterusnya: penterjemah al-Qur'an ke bahasa Cina."
+  ]
+ ],
+ "pron": "**Ma Dexin** (Ma De-sin), **Chaojin Tuji** (Chao-jin Tu-ji), **Dali** (Da-li).",
+ "notes": [
+  "Yusuf Ma Dexin (Ma Fuchu); lahir 1794 M (1209 H) di Dali, Yunnan; wafat 1874 M (1291 H) di Kunming.",
+  "Perjalanan haji 1841–1849 M.",
+  "Ayat al-Anbiya' 107."
+ ],
+ "refs": "Kristian Petersen, *Interpreting Islam in China*; David G. Atwill, *The Chinese Sultanate*.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nUlama Yunnan yang menunaikan haji melalui Burma dan jalan laut, menuntut ilmu di Kaherah dan Istanbul, lalu mencatat perjalanannya dalam Chaojin Tuji.\n\nInilah Syeikh Ma Dexin rahimahullah.\n\n\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 257\nIkuti untuk episod seterusnya.\n\n#madexin #yunnan #haji #islamchina #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Haji dari Negeri Yunnan yang Mencatat Perjalanannya: Syeikh Ma Dexin rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Dali di Yunnan lahirlah Yusuf Ma Dexin, mengajar ia di masjid-masjid negerinya.\n\nSyahdan berangkatlah ia ke Makkah melalui Burma dan lautan, lalu menuntut ilmu di Kaherah dan Istanbul.\n\nHatta pulanglah ia membawa ilmu, dan dicatatnya perjalanan hajinya untuk anak cucu.\n\n\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 257\n#madexin #hikayatulama #mengenalulama #yunnan #haji"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 257",
+  "ar": "يوسف ما دي شين",
+  "t1": "Syeikh ",
+  "t2": "Ma Dexin",
+  "tag": "Haji dari Yunnan",
+  "years": "1209 – 1291 H",
+  "doa": "rahimahullah",
+  "cam": [
+   66.97,
+   25.43,
+   377
+  ],
+  "hl": [
+   "156",
+   "682",
+   "818"
+  ],
+  "pts": {
+   "Dali": [
+    100.23,
+    25.6
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Kunming": [
+    102.71,
+    25.04
+   ]
+  },
+  "route": [
+   "Dali",
+   "Makkah",
+   "Kaherah",
+   "Kunming"
+  ],
+  "star": "Kunming",
+  "off": {
+   "Dali": [
+    -14,
+    8,
+    "right"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kunming": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
