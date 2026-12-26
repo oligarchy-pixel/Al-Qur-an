@@ -1,0 +1,659 @@
+{
+ "v": 2,
+ "n": 218,
+ "slug": "ep218-sultan-muhammad-bello",
+ "epLabel": "MUSIM 22 · EPISOD 218",
+ "epTitle": "Episod 218",
+ "seriesSub": "Musim kedua puluh dua · cahaya Afrika",
+ "name": {
+  "t1": "Sultan ",
+  "t2": "Muhammad Bello",
+  "sub": "rahimahullah · Sultan ulama Sokoto",
+  "medal": "محمد بلو",
+  "bioAr": "محمد بلو بن عثمان بن فودي"
+ },
+ "fullname": "Muhammad Bello bin 'Utsman bin Fodio",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad Bello"
+  ],
+  [
+   "Lahir",
+   "1195 H · Degel"
+  ],
+  [
+   "Wafat",
+   "1253 H · Wurno"
+  ],
+  [
+   "Jawatan",
+   "Sultan Sokoto"
+  ],
+  [
+   "Karya",
+   "Infaq al-Maisur"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Sultan yang menulis",
+   "lebih banyak kitab",
+   "daripada surat perintah."
+  ],
+  "globe": [
+   15.3,
+   8.3
+  ],
+  "points": [
+   [
+    5.32,
+    13.33
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    5.32,
+    13.33
+   ],
+   "label": "Degel · tempat lahir",
+   "hl": "566"
+  },
+  "b": {
+   "ll": [
+    5.24,
+    13.06
+   ],
+   "label": "Sokoto · membina kota",
+   "hl": "566"
+  },
+  "c": {
+   "ll": [
+    5.24,
+    13.06
+   ],
+   "label": "Sokoto · sultan",
+   "hl": "566"
+  },
+  "d": {
+   "ll": [
+    5.43,
+    13.29
+   ],
+   "label": "Wurno · 1253 H",
+   "hl": "566"
+  }
+ },
+ "cams": [
+  [
+   0,
+   15.3,
+   8.3,
+   330
+  ],
+  [
+   12.2,
+   10.31,
+   10.82,
+   330
+  ],
+  [
+   13.6,
+   5.32,
+   13.78,
+   330
+  ],
+  [
+   14.8,
+   5.32,
+   13.78,
+   5600
+  ],
+  [
+   41.4,
+   5.32,
+   13.78,
+   5700
+  ],
+  [
+   42.4,
+   5.28,
+   13.2,
+   4800
+  ],
+  [
+   43.6,
+   5.24,
+   13.51,
+   5500
+  ],
+  [
+   59.4,
+   5.24,
+   13.51,
+   5600
+  ],
+  [
+   61.8,
+   5.24,
+   13.51,
+   5600
+  ],
+  [
+   94,
+   5.24,
+   13.51,
+   6000
+  ],
+  [
+   94.8,
+   5.33,
+   13.18,
+   4800
+  ],
+  [
+   95.6,
+   5.43,
+   13.74,
+   5400
+  ],
+  [
+   120,
+   5.43,
+   13.74,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "PUTERA USMAN DAN FODIO",
+   "items": [
+    [
+     21.5,
+     "Lahir di Degel, 1195 H"
+    ],
+    [
+     25.7,
+     "Putera Usman dan Fodio"
+    ],
+    [
+     29.9,
+     "Belajar dengan ayah dan bapa saudaranya"
+    ],
+    [
+     34.2,
+     "Menghafal al-Qur'an dan hadith"
+    ],
+    [
+     38.4,
+     "Membesar dalam suasana dakwah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MEMBINA SOKOTO",
+   "items": [
+    [
+     43.6,
+     "Menyertai gerakan islah ayahnya"
+    ],
+    [
+     48.2,
+     "Membina kota Sokoto, 1224 H"
+    ],
+    [
+     52.8,
+     "Menjadi pentadbir yang cekap"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SULTAN SOKOTO",
+   "items": [
+    [
+     61.8,
+     "Dilantik Sultan selepas ayahnya, 1232 H"
+    ],
+    [
+     65.5,
+     "Membina masjid, sekolah dan pasar"
+    ],
+    [
+     69.1,
+     "★ Mengarang Infaq al-Maisur"
+    ],
+    [
+     72.8,
+     "Sejarah Afrika Barat dalam bahasa Arab"
+    ],
+    [
+     76.4,
+     "Berutus surat dengan ulama dan raja"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SULTAN YANG MENGARANG",
+   "items": [
+    [
+     80.5,
+     "Puluhan karya: sejarah, fiqh, perubatan"
+    ],
+    [
+     85.5,
+     "Menulis tentang adab memerintah"
+    ],
+    [
+     90.4,
+     "Saudara perempuannya, Nana Asma'u, juga ulama"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Wurno, 1253 H"
+    ],
+    [
+     97.4,
+     "Dikebumikan di Wurno"
+    ],
+    [
+     100.3,
+     "Memerintah dua puluh satu tahun"
+    ],
+    [
+     103.2,
+     "★ Kesultanan Sokoto bertahan seabad"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1195 H",
+     "Muhammad Bello lahir di Degel",
+     1
+    ],
+    [
+     "1224 H",
+     "Kota Sokoto diasaskan"
+    ],
+    [
+     "1232 H",
+     "Usman dan Fodio wafat; Bello menjadi Sultan",
+     1
+    ],
+    [
+     "1253 H",
+     "Sultan Bello wafat di Wurno",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Usman dan Fodio|ayahnya",
+    "'Abdullah bin Fodio|bapa saudaranya"
+   ],
+   "murid": [
+    "Al-Hajj 'Umar al-Futi|tetamu dan menantunya",
+    "Ulama Sokoto|generasi seterusnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Muhammad Bello menulis berpuluh-puluh kitab, termasuk tentang perubatan. Saudara perempuannya, Nana Asma'u, juga seorang ulama dan penyair."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "INFAQ AL-MAISUR",
+   "ar": "إِنْفَاقُ الْمَيْسُورِ فِي تَارِيخِ بِلَادِ التَّكْرُورِ",
+   "tr": "\"Sejarah negeri Takrur dan gerakan islah, ditulis oleh seorang sultan.\"",
+   "src": "Kitab Infaq al-Maisur"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "إنفاق|الميسور",
+     "Infaq al-Maisur",
+     "Sejarah",
+     0
+    ],
+    [
+     "الغيث|الوبل",
+     "Al-Ghaits al-Wabl",
+     "Adab memerintah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 58,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1195 – 1253 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Pemimpin yang baik ialah pemimpin yang berilmu",
+    "Bina kota dengan masjid dan sekolah",
+    "Catatlah sejarah supaya generasi belajar"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1195,
+  "end": 1253,
+  "unit": "H",
+  "markers": [
+   [
+    1195,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1253,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1195,
+   1224,
+   1232,
+   1253
+  ],
+  "keys": [
+   [
+    0,
+    1195
+   ],
+   [
+    21,
+    1195
+   ],
+   [
+    34,
+    1210
+   ],
+   [
+    43.6,
+    1224
+   ],
+   [
+    61.8,
+    1232
+   ],
+   [
+    80.5,
+    1240
+   ],
+   [
+    94.5,
+    1253
+   ],
+   [
+    120,
+    1253
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "pemimpin berilmu"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ"
+  ],
+  "tr": [
+   "\"Dan urusan mereka",
+   "diputuskan dengan",
+   "musyawarah sesama mereka.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah asy-Syura, ayat 38",
+  "next": {
+   "label": "EPISOD 219",
+   "lines": [
+    "Dari Futa Toro",
+    "ke Makkah",
+    "dan Sokoto"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nSultan yang menulis lebih banyak kitab daripada surat perintah."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh dua, episod dua ratus lapan belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Sultan Muhammad Bello**, rahimahullah — sultan ulama Sokoto."
+  ],
+  [
+   "Putera usman dan fodio",
+   "0:21–0:42",
+   "Beliau lahir di Degel pada tahun seribu seratus sembilan puluh lima Hijrah, putera Usman dan Fodio. Beliau belajar dengan ayah dan bapa saudaranya, menghafal al-Qur'an dan hadith, dan membesar dalam suasana dakwah."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1195 H: Muhammad Bello lahir di Degel. 1224 H: Kota Sokoto diasaskan. 1232 H: Usman dan Fodio wafat; Bello menjadi Sultan. 1253 H: Sultan Bello wafat di Wurno."
+  ],
+  [
+   "Membina sokoto",
+   "0:42–0:56",
+   "Beliau menyertai gerakan islah ayahnya, membina kota Sokoto pada tahun seribu dua ratus dua puluh empat Hijrah, dan menjadi pentadbir yang cekap."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Usman dan Fodio, 'Abdullah bin Fodio. Antara murid beliau: Al-Hajj 'Umar al-Futi, Ulama Sokoto."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta pemimpin berilmu."
+  ],
+  [
+   "Sultan sokoto",
+   "1:00–1:20",
+   "Selepas ayahnya wafat, beliau dilantik Sultan Sokoto. Beliau membina masjid, sekolah dan pasar, dan mengarang Infaq al-Maisur, sejarah Afrika Barat dalam bahasa Arab."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Muhammad Bello menulis berpuluh-puluh kitab, termasuk tentang perubatan. Saudara perempuannya, Nana Asma'u, juga seorang ulama dan penyair."
+  ],
+  [
+   "Sultan yang mengarang",
+   "1:20–1:34",
+   "Beliau menulis puluhan karya dalam sejarah, fiqh dan perubatan, termasuk tentang adab memerintah. Saudara perempuannya, Nana Asma'u, juga seorang ulama."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Wurno pada tahun seribu dua ratus lima puluh tiga Hijrah, selepas memerintah dua puluh satu tahun."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Pemimpin yang baik ialah pemimpin yang berilmu 2. Bina kota dengan masjid dan sekolah 3. Catatlah sejarah supaya generasi belajar"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan urusan mereka diputuskan dengan musyawarah sesama mereka.\"* / /\nEpisod seterusnya: dari Futa Toro ke Makkah dan Sokoto."
+  ]
+ ],
+ "pron": "**Bello** (Bel-lo), **Wurno** (Wur-no), **Infaq al-Maisur** (In-faq al-Mai-sur).",
+ "notes": [
+  "Muhammad Bello; lahir 1195 H (1781 M) di Degel; Sultan Sokoto 1232–1253 H (1817–1837 M); wafat di Wurno.",
+  "Karya: *Infaq al-Maisur*, *al-Ghaits al-Wabl fi Sirat al-Imam al-'Adl*.",
+  "Nana Asma'u (Ep72) ialah saudara perempuannya.",
+  "Ayat asy-Syura 38."
+ ],
+ "refs": "Muhammad Bello, *Infaq al-Maisur*; M. Last, *The Sokoto Caliphate*; J. Hunwick, *Arabic Literature of Africa* jilid 2.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nPutera Usman dan Fodio yang membina kota Sokoto dan memerintah sebagai sultan ulama. Kitabnya Infaq al-Maisur mencatat sejarah Afrika Barat.\n\nInilah Sultan Muhammad Bello rahimahullah.\n\n\"Dan urusan mereka diputuskan dengan musyawarah sesama mereka.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 218\nIkuti untuk episod seterusnya.\n\n#muhammadbello #sokoto #nigeria #sejarahislam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Sultan yang Lebih Banyak Mengarang Kitab daripada Surat Perintah: Sultan Muhammad Bello rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Degel lahirlah Muhammad Bello, putera Usman dan Fodio.\n\nSyahdan dibinanya kota Sokoto, lalu menjadi sultan menggantikan ayahandanya.\n\nHatta dikarangnya Infaq al-Maisur, hikayat negeri Takrur yang dibaca hingga kini.\n\n\"Dan urusan mereka diputuskan dengan musyawarah sesama mereka.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 218\n#muhammadbello #hikayatulama #mengenalulama #sokoto #afrika"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 218",
+  "ar": "محمد بلو بن عثمان بن فودي",
+  "t1": "Sultan ",
+  "t2": "Muhammad Bello",
+  "tag": "Sultan Sokoto",
+  "years": "1195 – 1253 H",
+  "doa": "rahimahullah",
+  "cam": [
+   5.33,
+   12.89,
+   12000
+  ],
+  "hl": [
+   "566"
+  ],
+  "pts": {
+   "Degel": [
+    5.32,
+    13.33
+   ],
+   "Sokoto": [
+    5.24,
+    13.06
+   ],
+   "Wurno": [
+    5.43,
+    13.29
+   ]
+  },
+  "route": [
+   "Degel",
+   "Sokoto",
+   "Wurno"
+  ],
+  "star": "Wurno",
+  "off": {
+   "Degel": [
+    16,
+    8,
+    "left"
+   ],
+   "Sokoto": [
+    -14,
+    8,
+    "right"
+   ],
+   "Wurno": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
