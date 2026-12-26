@@ -1,0 +1,586 @@
+{
+ "v": 2,
+ "n": 216,
+ "slug": "ep216-sidi-al-mukhtar-al-kunti",
+ "epLabel": "MUSIM 22 · EPISOD 216",
+ "epTitle": "Episod 216",
+ "seriesSub": "Musim kedua puluh dua · cahaya Afrika",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Sidi al-Mukhtar al-Kunti",
+  "sub": "rahimahullah · Pendamai kabilah Sahara",
+  "medal": "الكنتي",
+  "bioAr": "المختار الكنتي",
+  "hsize": 40
+ },
+ "fullname": "Sidi al-Mukhtar bin Ahmad bin Abi Bakr al-Kunti al-Wafi",
+ "bio": [
+  [
+   "Nama",
+   "Al-Mukhtar bin Ahmad"
+  ],
+  [
+   "Lahir",
+   "1142 H · Azawad"
+  ],
+  [
+   "Wafat",
+   "1226 H · Azawad"
+  ],
+  [
+   "Mazhab",
+   "Maliki"
+  ],
+  [
+   "Kabilah",
+   "Kunta"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Kabilah-kabilah Sahara",
+   "datang kepadanya",
+   "untuk berdamai."
+  ],
+  "globe": [
+   7.4,
+   14.4
+  ],
+  "points": [
+   [
+    -2.6,
+    19.4
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -2.6,
+    19.4
+   ],
+   "label": "Azawad · tempat lahir",
+   "hl": "466"
+  },
+  "b": {
+   "ll": [
+    -2.6,
+    19.4
+   ],
+   "label": "Azawad · menuntut ilmu",
+   "hl": "466"
+  },
+  "c": {
+   "ll": [
+    -2.6,
+    19.4
+   ],
+   "label": "Azawad · zawiyah",
+   "hl": "466"
+  },
+  "d": {
+   "ll": [
+    -2.6,
+    19.4
+   ],
+   "label": "Azawad · 1226 H",
+   "hl": "466"
+  }
+ },
+ "cams": [
+  [
+   0,
+   7.4,
+   14.4,
+   330
+  ],
+  [
+   12.2,
+   2.4,
+   16.9,
+   330
+  ],
+  [
+   13.6,
+   -2.6,
+   19.85,
+   330
+  ],
+  [
+   14.8,
+   -2.6,
+   19.85,
+   5600
+  ],
+  [
+   41.4,
+   -2.6,
+   19.85,
+   5700
+  ],
+  [
+   43.6,
+   -2.6,
+   19.85,
+   5500
+  ],
+  [
+   59.4,
+   -2.6,
+   19.85,
+   5600
+  ],
+  [
+   61.8,
+   -2.6,
+   19.85,
+   5600
+  ],
+  [
+   94,
+   -2.6,
+   19.85,
+   6000
+  ],
+  [
+   120,
+   -2.6,
+   19.85,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SAHARA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Azawad, utara Timbuktu, 1142 H"
+    ],
+    [
+     25.7,
+     "Dari kabilah Kunta yang terkenal berilmu"
+    ],
+    [
+     29.9,
+     "Ayahnya wafat ketika beliau kecil"
+    ],
+    [
+     34.2,
+     "Belajar al-Qur'an dan fiqh Maliki"
+    ],
+    [
+     38.4,
+     "Mengembara mencari guru di Sahara"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENCARI GURU",
+   "items": [
+    [
+     43.6,
+     "Berguru dengan Syeikh 'Ali bin an-Najib"
+    ],
+    [
+     48.2,
+     "Menerima Thariqah Qadiriyyah"
+    ],
+    [
+     52.8,
+     "Menghafal banyak matan ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "ZAWIYAH AZAWAD",
+   "items": [
+    [
+     61.8,
+     "Membina zawiyah di Azawad"
+    ],
+    [
+     65.5,
+     "Pelajar datang dari merata Sahara"
+    ],
+    [
+     69.1,
+     "★ Mendamaikan kabilah yang bertelagah"
+    ],
+    [
+     72.8,
+     "Mengarang kitab fiqh, tasawuf dan adab"
+    ],
+    [
+     76.4,
+     "Kafilah dagang meminta perlindungannya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "THARIQAH QADIRIYYAH",
+   "items": [
+    [
+     80.5,
+     "Menghidupkan Qadiriyyah di Sahara"
+    ],
+    [
+     85.5,
+     "Ajarannya sampai ke Senegal dan Nigeria"
+    ],
+    [
+     90.4,
+     "Zuriatnya meneruskan dakwah di Sahara"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Azawad, 1226 H"
+    ],
+    [
+     97.4,
+     "Puteranya Sidi Muhammad menggantikannya"
+    ],
+    [
+     100.3,
+     "Cucunya Ahmad al-Bakka'i di Timbuktu"
+    ],
+    [
+     103.2,
+     "★ Digelar al-Kunti al-Kabir"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1142 H",
+     "Al-Mukhtar lahir di Azawad",
+     1
+    ],
+    [
+     "1168 H",
+     "Usman dan Fodio lahir di Gobir"
+    ],
+    [
+     "1206 H",
+     "Murtadha az-Zabidi wafat di Kaherah"
+    ],
+    [
+     "1226 H",
+     "Al-Mukhtar al-Kunti wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Ali bin an-Najib|guru Qadiriyyah"
+   ],
+   "murid": [
+    "Sidi Muhammad|puteranya",
+    "Ahmad al-Bakka'i|cucunya"
+   ],
+   "la": "GURU",
+   "lb": "ZURIAT PENERUS"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Di Sahara, kafilah dagang yang melalui padang pasir sering meminta perlindungan dan doa daripada zawiyah keluarga Kunta."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "PENDAMAI SAHARA",
+   "ar": "الصُّلْحُ خَيْرٌ",
+   "tr": "\"Perdamaian itu lebih baik — prinsip yang beliau tegakkan antara kabilah-kabilah Sahara.\"",
+   "src": "Surah an-Nisa', ayat 128"
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 84,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1142 – 1226 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ulama boleh menjadi pendamai masyarakat",
+    "Padang pasir pun boleh menjadi taman ilmu",
+    "Didik generasi penerus sebelum pergi"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1142,
+  "end": 1226,
+  "unit": "H",
+  "markers": [
+   [
+    1142,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1226,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1142,
+   1226
+  ],
+  "keys": [
+   [
+    0,
+    1142
+   ],
+   [
+    21,
+    1142
+   ],
+   [
+    34,
+    1155
+   ],
+   [
+    43.6,
+    1170
+   ],
+   [
+    61.8,
+    1190
+   ],
+   [
+    80.5,
+    1210
+   ],
+   [
+    94.5,
+    1226
+   ],
+   [
+    120,
+    1226
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "perdamaian"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ"
+  ],
+  "tr": [
+   "\"Sesungguhnya yang paling mulia",
+   "di antara kamu di sisi Allah",
+   "ialah yang paling bertakwa.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hujurat, ayat 13",
+  "next": {
+   "label": "EPISOD 217",
+   "lines": [
+    "Adik dan murid",
+    "Usman dan Fodio"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nKabilah-kabilah Sahara datang kepadanya untuk berdamai."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh dua, episod dua ratus enam belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Sidi al-Mukhtar al-Kunti**, rahimahullah — pendamai kabilah Sahara."
+  ],
+  [
+   "Anak sahara",
+   "0:21–0:42",
+   "Beliau lahir di Azawad, utara Timbuktu, pada tahun seribu seratus empat puluh dua Hijrah, dari kabilah Kunta yang terkenal berilmu. Ayahnya wafat ketika beliau kecil. Beliau belajar al-Qur'an dan fiqh Maliki, lalu mengembara mencari guru."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1142 H: Al-Mukhtar lahir di Azawad. 1168 H: Usman dan Fodio lahir di Gobir. 1206 H: Murtadha az-Zabidi wafat di Kaherah. 1226 H: Al-Mukhtar al-Kunti wafat."
+  ],
+  [
+   "Mencari guru",
+   "0:42–0:56",
+   "Beliau berguru dengan Syeikh 'Ali bin an-Najib, menerima Thariqah Qadiriyyah, dan menghafal banyak matan ilmu."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Guru: 'Ali bin an-Najib. Zuriat penerus: Sidi Muhammad, Ahmad al-Bakka'i."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta perdamaian."
+  ],
+  [
+   "Zawiyah azawad",
+   "1:00–1:20",
+   "Beliau membina zawiyah di Azawad, dan pelajar datang dari merata Sahara. Beliau mendamaikan kabilah yang bertelagah, mengarang kitab fiqh, tasawuf dan adab, dan kafilah dagang meminta perlindungannya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Di Sahara, kafilah dagang yang melalui padang pasir sering meminta perlindungan dan doa daripada zawiyah keluarga Kunta."
+  ],
+  [
+   "Thariqah qadiriyyah",
+   "1:20–1:34",
+   "Beliau menghidupkan Thariqah Qadiriyyah di Sahara; ajarannya sampai ke Senegal dan Nigeria."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Azawad pada tahun seribu dua ratus dua puluh enam Hijrah. Puteranya Sidi Muhammad menggantikannya, dan cucunya Ahmad al-Bakka'i masyhur di Timbuktu."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ulama boleh menjadi pendamai masyarakat 2. Padang pasir pun boleh menjadi taman ilmu 3. Didik generasi penerus sebelum pergi"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"* / /\nEpisod seterusnya: adik dan murid Usman dan Fodio."
+  ]
+ ],
+ "pron": "**al-Kunti** (al-Kun-ti), **Azawad** (A-za-wad), **al-Bakka'i** (al-Bak-ka-'i).",
+ "notes": [
+  "Sidi al-Mukhtar al-Kunti; lahir 1142 H (1729 M) di Azawad; wafat 1226 H (1811 M).",
+  "Gurunya dalam Qadiriyyah: Syeikh 'Ali bin an-Najib.",
+  "Petikan 'ash-shulhu khair' daripada Surah an-Nisa' 128, sebagai prinsip, bukan kata-kata beliau.",
+  "Ayat al-Hujurat 13."
+ ],
+ "refs": "Sidi Muhammad al-Kunti, *at-Thara'if wa at-Tala'id*; A. Batran, *The Qadiriyya Brotherhood in West Africa*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nUlama Kunta dari Azawad, utara Timbuktu, yang membina zawiyah di padang pasir, mendamaikan kabilah-kabilah dan menghidupkan ilmu di Sahara.\n\nInilah Syeikh Sidi al-Mukhtar al-Kunti rahimahullah.\n\n\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 216\nIkuti untuk episod seterusnya.\n\n#alkunti #timbuktu #sahara #mali #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pendamai Kabilah di Padang Sahara: Syeikh Sidi al-Mukhtar al-Kunti rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di padang Azawad lahirlah al-Mukhtar dari kabilah Kunta, yatim ia semasa kecil.\n\nSyahdan didirikannya zawiyah di tengah padang pasir, datanglah penuntut dari merata Sahara.\n\nHatta kabilah yang bertelagah pun datang kepadanya, didamaikannya dengan hikmah.\n\n\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 216\n#alkunti #hikayatulama #mengenalulama #sahara #afrika"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 216",
+  "ar": "المختار الكنتي",
+  "t1": "Syeikh ",
+  "t2": "Sidi al-Mukhtar al-Kunti",
+  "tag": "Pendamai Sahara",
+  "years": "1142 – 1226 H",
+  "doa": "rahimahullah",
+  "cam": [
+   -2.8,
+   18.5,
+   1400
+  ],
+  "hl": [
+   "466"
+  ],
+  "pts": {
+   "Azawad": [
+    -2.6,
+    19.4
+   ]
+  },
+  "route": [
+   "Azawad"
+  ],
+  "star": "Azawad",
+  "off": {
+   "Azawad": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
