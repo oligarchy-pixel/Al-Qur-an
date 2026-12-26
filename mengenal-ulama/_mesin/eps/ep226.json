@@ -1,0 +1,651 @@
+{
+ "v": 2,
+ "n": 226,
+ "slug": "ep226-syeikh-muhammad-qasim-an-nanautawi",
+ "epLabel": "MUSIM 23 · EPISOD 226",
+ "epTitle": "Episod 226",
+ "seriesSub": "Musim kedua puluh tiga · pelita Benua Hindi",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Qasim an-Nanautawi",
+  "sub": "rahimahullah · Pengasas Darul 'Ulum Deoband",
+  "medal": "النانوتوي",
+  "bioAr": "محمد قاسم النانوتوي"
+ },
+ "fullname": "Muhammad Qasim bin Asad 'Ali an-Nanautawi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad Qasim"
+  ],
+  [
+   "Lahir",
+   "1248 H · Nanauta"
+  ],
+  [
+   "Wafat",
+   "1297 H · Deoband"
+  ],
+  [
+   "Madrasah",
+   "Darul 'Ulum"
+  ],
+  [
+   "Karya",
+   "Hujjat al-Islam"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Madrasah yang bermula",
+   "di bawah pohon delima",
+   "kini terkenal di seluruh dunia."
+  ],
+  "globe": [
+   87.4,
+   24.7
+  ],
+  "points": [
+   [
+    77.42,
+    29.71
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    77.42,
+    29.71
+   ],
+   "label": "Nanauta · tempat lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    77.21,
+    28.65
+   ],
+   "label": "Delhi · menuntut ilmu",
+   "hl": "356"
+  },
+  "c": {
+   "ll": [
+    77.68,
+    29.69
+   ],
+   "label": "Deoband · Darul 'Ulum",
+   "hl": "356"
+  },
+  "d": {
+   "ll": [
+    77.68,
+    29.69
+   ],
+   "label": "Deoband · 1297 H",
+   "hl": "356"
+  }
+ },
+ "cams": [
+  [
+   0,
+   87.4,
+   24.7,
+   330
+  ],
+  [
+   12.2,
+   82.41,
+   27.2,
+   330
+  ],
+  [
+   13.6,
+   77.42,
+   30.16,
+   330
+  ],
+  [
+   14.8,
+   77.42,
+   30.16,
+   5600
+  ],
+  [
+   41.4,
+   77.42,
+   30.16,
+   5700
+  ],
+  [
+   42.4,
+   77.31,
+   29.18,
+   4800
+  ],
+  [
+   43.6,
+   77.21,
+   29.1,
+   5500
+  ],
+  [
+   59.4,
+   77.21,
+   29.1,
+   5600
+  ],
+  [
+   60.2,
+   77.44,
+   29.17,
+   4775
+  ],
+  [
+   61.8,
+   77.68,
+   30.14,
+   5600
+  ],
+  [
+   94,
+   77.68,
+   30.14,
+   6000
+  ],
+  [
+   120,
+   77.68,
+   30.14,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK NANAUTA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Nanauta, India, 1248 H"
+    ],
+    [
+     25.7,
+     "Keluarga keturunan Sayyidina Abu Bakr"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     34.2,
+     "Belajar di Deoband dan Saharanpur"
+    ],
+    [
+     38.4,
+     "Dikenali cerdas sejak muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DELHI",
+   "items": [
+    [
+     43.6,
+     "Belajar di Delhi dengan Mamluk 'Ali"
+    ],
+    [
+     48.2,
+     "Hadith dengan Syah 'Abd al-Ghani ad-Dihlawi"
+    ],
+    [
+     52.8,
+     "Bekerja menyunting kitab hadith"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DARUL 'ULUM DEOBAND",
+   "items": [
+    [
+     61.8,
+     "Peristiwa 1857 M mengubah India"
+    ],
+    [
+     65.5,
+     "★ Mengasaskan Darul 'Ulum Deoband, 1283 H"
+    ],
+    [
+     69.1,
+     "Bermula dengan seorang guru dan seorang murid"
+    ],
+    [
+     72.8,
+     "Di bawah pohon delima, Masjid Chatta"
+    ],
+    [
+     76.4,
+     "Dibiayai derma orang ramai"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DAKWAH DAN HUJAH",
+   "items": [
+    [
+     80.5,
+     "Berhujah dalam perbahasan agama di Shahjahanpur"
+    ],
+    [
+     85.5,
+     "Mengarang Hujjat al-Islam"
+    ],
+    [
+     90.4,
+     "Mengasaskan madrasah di kota-kota lain"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Deoband, 1297 H"
+    ],
+    [
+     97.4,
+     "Usianya empat puluh sembilan tahun"
+    ],
+    [
+     100.3,
+     "Dikebumikan di Qasimi, Deoband"
+    ],
+    [
+     103.2,
+     "★ Darul 'Ulum melahirkan ribuan ulama"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1248 H",
+     "Qasim lahir di Nanauta",
+     1
+    ],
+    [
+     "1273 H",
+     "Peristiwa 1857 M di India"
+    ],
+    [
+     "1283 H",
+     "Darul 'Ulum Deoband diasaskan",
+     1
+    ],
+    [
+     "1297 H",
+     "Syeikh Qasim wafat di Deoband",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Mamluk 'Ali|gurunya di Delhi",
+    "Syah 'Abd al-Ghani|hadith"
+   ],
+   "murid": [
+    "Mahmud Hasan|Syaikh al-Hind",
+    "Ulama Deoband|generasi seterusnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Darul 'Ulum Deoband bermula pada 1283 H di bawah pohon delima di Masjid Chatta, dengan seorang guru dan seorang murid, kedua-duanya bernama Mahmud."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "DARUL 'ULUM DEOBAND",
+   "ar": "دَارُ الْعُلُومِ دِيُوبَنْد",
+   "tr": "\"Madrasah yang bermula dengan seorang guru dan seorang murid, kini antara pusat pengajian Islam terbesar di dunia.\"",
+   "src": "Deoband, 1283 H"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حجة|الإسلام",
+     "Hujjat al-Islam",
+     "Akidah",
+     0
+    ],
+    [
+     "تقرير|دل پذير",
+     "Taqrir-i Dilpazir",
+     "Risalah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 49,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1248 – 1297 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Usaha besar bermula dengan langkah kecil",
+    "Madrasah berdiri dengan derma umat",
+    "Ilmu ialah benteng sesuatu bangsa"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1248,
+  "end": 1297,
+  "unit": "H",
+  "markers": [
+   [
+    1248,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1297,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1248,
+   1283,
+   1297
+  ],
+  "keys": [
+   [
+    0,
+    1248
+   ],
+   [
+    21,
+    1248
+   ],
+   [
+    34,
+    1262
+   ],
+   [
+    43.6,
+    1270
+   ],
+   [
+    61.8,
+    1283
+   ],
+   [
+    80.5,
+    1290
+   ],
+   [
+    94.5,
+    1297
+   ],
+   [
+    120,
+    1297
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "madrasah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ"
+  ],
+  "tr": [
+   "\"Mengapa tidak pergi",
+   "dari setiap golongan beberapa orang",
+   "untuk mendalami ilmu agama?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah at-Taubah, ayat 122",
+  "next": {
+   "label": "EPISOD 227",
+   "lines": [
+    "Muhaddith Gangoh",
+    "yang mengajar",
+    "Kutub Sittah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nMadrasah yang bermula di bawah pohon delima kini terkenal di seluruh dunia."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tiga, episod dua ratus dua puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Qasim an-Nanautawi**, rahimahullah — pengasas Darul 'Ulum Deoband."
+  ],
+  [
+   "Anak nanauta",
+   "0:21–0:42",
+   "Beliau lahir di Nanauta, India, pada tahun seribu dua ratus empat puluh lapan Hijrah, dari keluarga keturunan Sayyidina Abu Bakr. Beliau menghafal al-Qur'an sejak kecil, belajar di Deoband dan Saharanpur, dan dikenali cerdas sejak muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1248 H: Qasim lahir di Nanauta. 1273 H: Peristiwa 1857 M di India. 1283 H: Darul 'Ulum Deoband diasaskan. 1297 H: Syeikh Qasim wafat di Deoband."
+  ],
+  [
+   "Delhi",
+   "0:42–0:56",
+   "Di Delhi beliau belajar dengan Mamluk 'Ali dan mengambil hadith daripada Syah 'Abd al-Ghani ad-Dihlawi, lalu bekerja menyunting kitab hadith."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Mamluk 'Ali, Syah 'Abd al-Ghani. Antara murid beliau: Mahmud Hasan, Ulama Deoband."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta madrasah."
+  ],
+  [
+   "Darul 'ulum deoband",
+   "1:00–1:20",
+   "Selepas peristiwa 1857 Masihi, beliau mengasaskan Darul 'Ulum Deoband pada tahun seribu dua ratus lapan puluh tiga Hijrah. Ia bermula di bawah pohon delima di Masjid Chatta, dengan seorang guru dan seorang murid, dibiayai derma orang ramai."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Darul 'Ulum Deoband bermula pada 1283 H di bawah pohon delima di Masjid Chatta, dengan seorang guru dan seorang murid, kedua-duanya bernama Mahmud."
+  ],
+  [
+   "Dakwah dan hujah",
+   "1:20–1:34",
+   "Beliau berhujah dalam perbahasan agama, mengarang Hujjat al-Islam, dan mengasaskan madrasah di kota-kota lain."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Deoband pada tahun seribu dua ratus sembilan puluh tujuh Hijrah, dalam usia empat puluh sembilan tahun. Darul 'Ulum melahirkan ribuan ulama."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Usaha besar bermula dengan langkah kecil 2. Madrasah berdiri dengan derma umat 3. Ilmu ialah benteng sesuatu bangsa"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"* / /\nEpisod seterusnya: muhaddith Gangoh yang mengajar Kutub Sittah."
+  ]
+ ],
+ "pron": "**an-Nanautawi** (an-Na-nau-ta-wi), **Deoband** (De-o-band), **Chatta** (Chat-ta).",
+ "notes": [
+  "Muhammad Qasim an-Nanautawi; lahir 1248 H (1832 M) di Nanauta; wafat 1297 H (1880 M) di Deoband.",
+  "Darul 'Ulum Deoband diasaskan 15 Muharram 1283 H (30 Mei 1866 M); guru pertama Mulla Mahmud, murid pertama Mahmud Hasan.",
+  "Ayat at-Taubah 122."
+ ],
+ "refs": "Muhammad Ya'qub an-Nanautawi, *Sawanih Qasimi*; B. D. Metcalf, *Islamic Revival in British India: Deoband, 1860–1900*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama India yang mengasaskan Darul 'Ulum Deoband di bawah pohon delima pada 1283 H, dengan seorang guru dan seorang murid. Madrasah itu kemudian melahirkan ribuan ulama.\n\nInilah Syeikh Qasim an-Nanautawi rahimahullah.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 226\nIkuti untuk episod seterusnya.\n\n#nanautawi #deoband #darululum #india #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim yang Mendirikan Madrasah di Bawah Pohon Delima: Syeikh Muhammad Qasim an-Nanautawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Nanauta lahirlah Muhammad Qasim, cerdas ia sejak kecil.\n\nSyahdan selepas negeri Hindi dilanda huru-hara, didirikannya madrasah di Deoband di bawah sepohon delima.\n\nHatta madrasah itu melahirkan ulama beribu-ribu di serata dunia.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 226\n#nanautawi #hikayatulama #mengenalulama #deoband #india"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 226",
+  "ar": "محمد قاسم النانوتوي",
+  "t1": "Syeikh ",
+  "t2": "Qasim an-Nanautawi",
+  "tag": "Pengasas Deoband",
+  "years": "1248 – 1297 H",
+  "doa": "rahimahullah",
+  "cam": [
+   77.44,
+   28.88,
+   12000
+  ],
+  "hl": [
+   "356"
+  ],
+  "pts": {
+   "Nanauta": [
+    77.42,
+    29.71
+   ],
+   "Delhi": [
+    77.21,
+    28.65
+   ],
+   "Deoband": [
+    77.68,
+    29.69
+   ]
+  },
+  "route": [
+   "Nanauta",
+   "Delhi",
+   "Deoband"
+  ],
+  "star": "Deoband",
+  "off": {
+   "Nanauta": [
+    16,
+    8,
+    "left"
+   ],
+   "Delhi": [
+    -14,
+    8,
+    "right"
+   ],
+   "Deoband": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
