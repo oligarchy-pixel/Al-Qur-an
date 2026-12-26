@@ -1,0 +1,670 @@
+{
+ "v": 2,
+ "n": 230,
+ "slug": "ep230-syeikh-asyraf-ali-at-thanawi",
+ "epLabel": "MUSIM 23 · EPISOD 230",
+ "epTitle": "Episod 230",
+ "seriesSub": "Musim kedua puluh tiga · pelita Benua Hindi",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Asyraf 'Ali at-Thanawi",
+  "sub": "rahimahullah · Hakim al-Ummah",
+  "medal": "التهانوي",
+  "bioAr": "أشرف علي التهانوي"
+ },
+ "fullname": "Muhammad Asyraf 'Ali bin 'Abd al-Haqq al-Faruqi at-Thanawi",
+ "bio": [
+  [
+   "Nama",
+   "Asyraf 'Ali"
+  ],
+  [
+   "Lahir",
+   "1280 H · Thana Bhawan"
+  ],
+  [
+   "Wafat",
+   "1362 H · Thana Bhawan"
+  ],
+  [
+   "Gelaran",
+   "Hakim al-Ummah"
+  ],
+  [
+   "Karya",
+   "Bahisyti Zewar"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Kitab panduannya untuk wanita",
+   "menjadi hadiah perkahwinan",
+   "di rumah-rumah India."
+  ],
+  "globe": [
+   87.4,
+   24.6
+  ],
+  "points": [
+   [
+    77.4,
+    29.58
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    77.4,
+    29.58
+   ],
+   "label": "Thana Bhawan · tempat lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    77.68,
+    29.69
+   ],
+   "label": "Deoband · menuntut ilmu",
+   "hl": "356"
+  },
+  "c": {
+   "ll": [
+    80.33,
+    26.45
+   ],
+   "label": "Kanpur · mengajar",
+   "hl": "356"
+  },
+  "d": {
+   "ll": [
+    77.4,
+    29.58
+   ],
+   "label": "Thana Bhawan · 1362 H",
+   "hl": "356"
+  }
+ },
+ "cams": [
+  [
+   0,
+   87.4,
+   24.6,
+   330
+  ],
+  [
+   12.2,
+   82.4,
+   27.09,
+   330
+  ],
+  [
+   13.6,
+   77.4,
+   30.03,
+   330
+  ],
+  [
+   14.8,
+   77.4,
+   30.03,
+   5600
+  ],
+  [
+   41.4,
+   77.4,
+   30.03,
+   5700
+  ],
+  [
+   42.4,
+   77.54,
+   29.63,
+   4800
+  ],
+  [
+   43.6,
+   77.68,
+   30.14,
+   5500
+  ],
+  [
+   59.4,
+   77.68,
+   30.14,
+   5600
+  ],
+  [
+   60.2,
+   79.0,
+   28.07,
+   2424
+  ],
+  [
+   61.8,
+   80.33,
+   26.9,
+   5600
+  ],
+  [
+   94,
+   80.33,
+   26.9,
+   6000
+  ],
+  [
+   94.8,
+   78.87,
+   28.02,
+   2385
+  ],
+  [
+   95.6,
+   77.4,
+   30.03,
+   5400
+  ],
+  [
+   120,
+   77.4,
+   30.03,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK THANA BHAWAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Thana Bhawan, India, 1280 H"
+    ],
+    [
+     25.7,
+     "Keturunan Sayyidina 'Umar al-Faruq"
+    ],
+    [
+     29.9,
+     "Ibunya wafat ketika beliau kecil"
+    ],
+    [
+     34.2,
+     "Menghafal al-Qur'an di Meerut"
+    ],
+    [
+     38.4,
+     "Belajar bahasa Arab dan Parsi"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DEOBAND",
+   "items": [
+    [
+     43.6,
+     "Belajar di Darul 'Ulum Deoband"
+    ],
+    [
+     48.2,
+     "Tamat pengajian pada usia sembilan belas"
+    ],
+    [
+     52.8,
+     "Berguru dengan Ya'qub an-Nanautawi"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KANPUR DAN THANA BHAWAN",
+   "items": [
+    [
+     61.8,
+     "Mengajar di Kanpur selama empat belas tahun"
+    ],
+    [
+     65.5,
+     "Pulang membina khanqah di Thana Bhawan"
+    ],
+    [
+     69.1,
+     "★ Mengarang Bahisyti Zewar"
+    ],
+    [
+     72.8,
+     "Panduan fiqh dan adab untuk wanita"
+    ],
+    [
+     76.4,
+     "Menulis tafsir Bayan al-Qur'an"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "HAKIM AL-UMMAH",
+   "items": [
+    [
+     80.5,
+     "Karyanya dikatakan ratusan buah"
+    ],
+    [
+     85.5,
+     "Menjawab persoalan masyarakat dengan hikmah"
+    ],
+    [
+     90.4,
+     "Digelar Hakim al-Ummah, doktor umat"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Thana Bhawan, 1362 H"
+    ],
+    [
+     97.4,
+     "Dikebumikan di Thana Bhawan"
+    ],
+    [
+     100.3,
+     "Muridnya tersebar di India dan Pakistan"
+    ],
+    [
+     103.2,
+     "★ Bahisyti Zewar masih dibaca"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1280 H",
+     "Asyraf 'Ali lahir",
+     1
+    ],
+    [
+     "1301 H",
+     "Tamat pengajian di Deoband"
+    ],
+    [
+     "1315 H",
+     "Pulang ke Thana Bhawan",
+     1
+    ],
+    [
+     "1362 H",
+     "Syeikh Asyraf 'Ali wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ya'qub an-Nanautawi|guru di Deoband",
+    "Haji Imdadullah|guru tasawuf"
+   ],
+   "murid": [
+    "Mufti Muhammad Syafi'|Ma'arif al-Qur'an",
+    "Zafar Ahmad al-'Utsmani|I'la' as-Sunan"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Bahisyti Zewar bermaksud 'perhiasan syurga'. Kitab panduan fiqh dan adab untuk wanita ini lazim dihadiahkan kepada pengantin di India dan Pakistan."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "BAHISYTI ZEWAR",
+   "ar": "بِهِشْتِي زِيوَر",
+   "tr": "\"Perhiasan syurga: panduan fiqh, adab dan rumah tangga untuk wanita Muslim.\"",
+   "src": "Kitab Bahisyti Zewar"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "بهشتي|زيور",
+     "Bahisyti Zewar",
+     "Fiqh wanita",
+     0
+    ],
+    [
+     "بيان|القرآن",
+     "Bayan al-Qur'an",
+     "Tafsir Urdu",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 82,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1280 – 1362 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu agama juga hak wanita",
+    "Tulislah dengan bahasa yang mudah difahami",
+    "Hikmah dalam menjawab persoalan umat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1280,
+  "end": 1362,
+  "unit": "H",
+  "markers": [
+   [
+    1280,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1362,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1280,
+   1301,
+   1315,
+   1362
+  ],
+  "keys": [
+   [
+    0,
+    1280
+   ],
+   [
+    21,
+    1280
+   ],
+   [
+    34,
+    1295
+   ],
+   [
+    43.6,
+    1301
+   ],
+   [
+    61.8,
+    1315
+   ],
+   [
+    80.5,
+    1340
+   ],
+   [
+    94.5,
+    1362
+   ],
+   [
+    120,
+    1362
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu agama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Maka bertanyalah",
+   "kepada ahli ilmu",
+   "jika kamu tidak mengetahui.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 43",
+  "next": {
+   "label": "EPISOD 231",
+   "lines": [
+    "Pengarang",
+    "Fadha'il A'mal,",
+    "wafat di Madinah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nKitab panduannya untuk wanita menjadi hadiah perkahwinan di rumah-rumah India."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tiga, episod dua ratus tiga puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Asyraf 'Ali at-Thanawi**, rahimahullah — hakim al-Ummah."
+  ],
+  [
+   "Anak thana bhawan",
+   "0:21–0:42",
+   "Beliau lahir di Thana Bhawan, India, pada tahun seribu dua ratus lapan puluh Hijrah, keturunan Sayyidina 'Umar al-Faruq. Ibunya wafat ketika beliau kecil. Beliau menghafal al-Qur'an di Meerut dan belajar bahasa Arab serta Parsi."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1280 H: Asyraf 'Ali lahir. 1301 H: Tamat pengajian di Deoband. 1315 H: Pulang ke Thana Bhawan. 1362 H: Syeikh Asyraf 'Ali wafat."
+  ],
+  [
+   "Deoband",
+   "0:42–0:56",
+   "Beliau belajar di Darul 'Ulum Deoband, tamat pada usia sembilan belas, dan berguru antaranya dengan Ya'qub an-Nanautawi."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ya'qub an-Nanautawi, Haji Imdadullah. Antara murid beliau: Mufti Muhammad Syafi', Zafar Ahmad al-'Utsmani."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu agama."
+  ],
+  [
+   "Kanpur dan thana bhawan",
+   "1:00–1:20",
+   "Beliau mengajar di Kanpur selama empat belas tahun, lalu pulang membina khanqah di Thana Bhawan. Beliau mengarang Bahisyti Zewar, panduan fiqh dan adab untuk wanita, dan tafsir Bayan al-Qur'an."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Bahisyti Zewar bermaksud 'perhiasan syurga'. Kitab panduan fiqh dan adab untuk wanita ini lazim dihadiahkan kepada pengantin di India dan Pakistan."
+  ],
+  [
+   "Hakim al-ummah",
+   "1:20–1:34",
+   "Karyanya dikatakan ratusan buah. Beliau menjawab persoalan masyarakat dengan hikmah sehingga digelar Hakim al-Ummah, doktor umat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Thana Bhawan pada tahun seribu tiga ratus enam puluh dua Hijrah. Bahisyti Zewar masih dibaca hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ilmu agama juga hak wanita 2. Tulislah dengan bahasa yang mudah difahami 3. Hikmah dalam menjawab persoalan umat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"* / /\nEpisod seterusnya: pengarang Fadha'il A'mal, wafat di Madinah."
+  ]
+ ],
+ "pron": "**at-Thanawi** (at-Tha-na-wi), **Bahisyti Zewar** (Ba-hisy-ti Ze-war), **Hakim al-Ummah** (Ha-kim al-Um-mah).",
+ "notes": [
+  "Asyraf 'Ali at-Thanawi; lahir 1280 H (1863 M) di Thana Bhawan; tamat Deoband 1301 H; wafat 1362 H (1943 M).",
+  "Jumlah karyanya disebut ratusan; angka tepat berbeza antara sumber.",
+  "Ayat an-Nahl 43."
+ ],
+ "refs": "'Abd al-Majid Daryabadi, *Hakim al-Umma*; 'Abd al-Hayy al-Hasani, *Nuzhat al-Khawathir*.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nUlama India yang digelar Hakim al-Ummah. Kitabnya Bahisyti Zewar, panduan fiqh dan adab untuk wanita, lazim dihadiahkan kepada pengantin di India dan Pakistan.\n\nInilah Syeikh Asyraf 'Ali at-Thanawi rahimahullah.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 230\nIkuti untuk episod seterusnya.\n\n#asyrafalithanawi #bahisytizewar #india #fiqh #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Doktor Umat Pengarang Perhiasan Syurga: Syeikh Asyraf 'Ali at-Thanawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di negeri Thana Bhawan lahirlah Asyraf 'Ali, yatim piatu ia daripada bondanya.\n\nSyahdan menuntutlah ia di Deoband, lalu mengajar di Kanpur empat belas tahun lamanya.\n\nHatta dikarangnya Bahisyti Zewar, perhiasan syurga bagi kaum perempuan.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 230\n#thanawi #hikayatulama #mengenalulama #india #fiqh"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 230",
+  "ar": "أشرف علي التهانوي",
+  "t1": "Syeikh ",
+  "t2": "Asyraf 'Ali at-Thanawi",
+  "tag": "Hakim al-Ummah",
+  "years": "1280 – 1362 H",
+  "doa": "rahimahullah",
+  "cam": [
+   78.87,
+   27.77,
+   6651
+  ],
+  "hl": [
+   "356"
+  ],
+  "pts": {
+   "Thana Bhawan": [
+    77.4,
+    29.58
+   ],
+   "Deoband": [
+    77.68,
+    29.69
+   ],
+   "Kanpur": [
+    80.33,
+    26.45
+   ]
+  },
+  "route": [
+   "Thana Bhawan",
+   "Deoband",
+   "Kanpur"
+  ],
+  "star": "Kanpur",
+  "off": {
+   "Thana Bhawan": [
+    -14,
+    8,
+    "right"
+   ],
+   "Deoband": [
+    16,
+    8,
+    "left"
+   ],
+   "Kanpur": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
