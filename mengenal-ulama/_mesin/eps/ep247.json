@@ -1,0 +1,639 @@
+{
+ "v": 2,
+ "n": 247,
+ "slug": "ep247-khwajah-ubaidullah-ahrar",
+ "epLabel": "MUSIM 25 · EPISOD 247",
+ "epTitle": "Episod 247",
+ "seriesSub": "Musim kedua puluh lima · mutiara Asia Tengah dan Volga",
+ "name": {
+  "t1": "Khwajah ",
+  "t2": "'Ubaidullah Ahrar",
+  "sub": "rahimahullah · Pembela rakyat Samarqand",
+  "medal": "عبيد الله أحرار",
+  "bioAr": "عبيد الله أحرار"
+ },
+ "fullname": "Nashiruddin 'Ubaidullah bin Mahmud asy-Syasyi, Khwajah Ahrar",
+ "bio": [
+  [
+   "Nama",
+   "'Ubaidullah bin Mahmud"
+  ],
+  [
+   "Lahir",
+   "806 H · Bagistan"
+  ],
+  [
+   "Wafat",
+   "895 H · Samarqand"
+  ],
+  [
+   "Tarekat",
+   "Naqsyabandiyah"
+  ],
+  [
+   "Gelaran",
+   "Khwajah Ahrar"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Hartanya yang banyak",
+   "digunakan untuk",
+   "membela rakyat."
+  ],
+  "globe": [
+   79.6,
+   36.4
+  ],
+  "points": [
+   [
+    69.6,
+    41.4
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    69.6,
+    41.4
+   ],
+   "label": "Bagistan, Tasykent · tempat lahir",
+   "hl": "860"
+  },
+  "b": {
+   "ll": [
+    62.2,
+    34.35
+   ],
+   "label": "Herat · menuntut ilmu",
+   "hl": "004"
+  },
+  "c": {
+   "ll": [
+    66.96,
+    39.65
+   ],
+   "label": "Samarqand · membela rakyat",
+   "hl": "860"
+  },
+  "d": {
+   "ll": [
+    66.96,
+    39.65
+   ],
+   "label": "Samarqand · 895 H",
+   "hl": "860"
+  }
+ },
+ "cams": [
+  [
+   0,
+   79.6,
+   36.4,
+   330
+  ],
+  [
+   12.2,
+   74.6,
+   38.9,
+   330
+  ],
+  [
+   13.6,
+   69.6,
+   41.85,
+   330
+  ],
+  [
+   14.8,
+   69.6,
+   41.85,
+   5600
+  ],
+  [
+   41.4,
+   69.6,
+   41.85,
+   5700
+  ],
+  [
+   42.4,
+   65.9,
+   37.88,
+   1227
+  ],
+  [
+   43.6,
+   62.2,
+   34.8,
+   5500
+  ],
+  [
+   59.4,
+   62.2,
+   34.8,
+   5600
+  ],
+  [
+   60.2,
+   64.58,
+   37.0,
+   1644
+  ],
+  [
+   61.8,
+   66.96,
+   40.1,
+   5600
+  ],
+  [
+   94,
+   66.96,
+   40.1,
+   6000
+  ],
+  [
+   120,
+   66.96,
+   40.1,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK TASYKENT",
+   "items": [
+    [
+     21.5,
+     "Lahir di Bagistan, Tasykent, 806 H"
+    ],
+    [
+     29.9,
+     "Belajar di Samarqand"
+    ],
+    [
+     38.4,
+     "Lebih tertarik kepada pendidikan jiwa"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "HERAT",
+   "items": [
+    [
+     43.6,
+     "Berangkat ke Herat"
+    ],
+    [
+     48.2,
+     "Berguru dengan Ya'qub Charkhi"
+    ],
+    [
+     52.8,
+     "Ya'qub murid Syeikh Baha'uddin Naqsyaband"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PETANI YANG KAYA",
+   "items": [
+    [
+     61.8,
+     "Pulang ke Tasykent dan bertani"
+    ],
+    [
+     66.7,
+     "Diberkati harta dan ladang yang luas"
+    ],
+    [
+     71.5,
+     "★ Hartanya digunakan untuk fakir miskin"
+    ],
+    [
+     76.4,
+     "Menanggung keperluan murid dan pelajar"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PEMBELA RAKYAT",
+   "items": [
+    [
+     80.5,
+     "Menasihati pemerintah Timuriyah"
+    ],
+    [
+     83.8,
+     "★ Dikatakan memujuk pemerintah memansuhkan cukai yang membebankan"
+    ],
+    [
+     87.1,
+     "Mendamaikan raja yang berperang"
+    ],
+    [
+     90.4,
+     "Mulla Jami memuji akhlaknya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat dekat Samarqand, 895 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di Samarqand"
+    ],
+    [
+     103.2,
+     "Pengikutnya dikenali sebagai Ahrari"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "806 H",
+     "'Ubaidullah lahir di Tasykent",
+     1
+    ],
+    [
+     "853 H",
+     "Ulugh Beg wafat"
+    ],
+    [
+     "855 H",
+     "Abu Sa'id Mirza menguasai Samarqand"
+    ],
+    [
+     "895 H",
+     "Khwajah Ahrar wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ya'qub Charkhi|syeikhnya di Herat"
+   ],
+   "murid": [
+    "Muhammad Qadhi|Silsilat al-'Arifin",
+    "Mulla Jami|sahabat yang memujinya"
+   ],
+   "la": "GURU",
+   "lb": "MURID DAN SAHABAT"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Khwajah Ahrar dikatakan memujuk pemerintah Samarqand memansuhkan cukai tamgha yang membebankan peniaga dan rakyat."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KHWAJAH AHRAR",
+   "ar": "خَوَاجَهٔ أَحْرَار",
+   "tr": "\"Gelaran yang bermaksud 'Tuan bagi orang-orang merdeka'.\"",
+   "src": "Gelaran Khwajah 'Ubaidullah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "رساله|والديه",
+     "Risalah Walidiyyah",
+     "Tasawuf",
+     0
+    ],
+    [
+     "فقرات",
+     "Faqarat",
+     "Kata hikmah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 89,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "806 – 895 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Harta ialah amanah untuk menolong orang",
+    "Ulama berperanan membela rakyat",
+    "Kaya dan zuhud boleh berhimpun"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 806,
+  "end": 895,
+  "unit": "H",
+  "markers": [
+   [
+    806,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    895,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   806,
+   855,
+   895
+  ],
+  "keys": [
+   [
+    0,
+    806
+   ],
+   [
+    21,
+    806
+   ],
+   [
+    34,
+    820
+   ],
+   [
+    43.6,
+    835
+   ],
+   [
+    61.8,
+    855
+   ],
+   [
+    80.5,
+    870
+   ],
+   [
+    94.5,
+    895
+   ],
+   [
+    120,
+    895
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "sifat pemurah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَن يُؤْتَ الْحِكْمَةَ فَقَدْ أُوتِيَ خَيْرًا كَثِيرًا"
+  ],
+  "tr": [
+   "\"Sesiapa yang diberi hikmah,",
+   "sungguh dia telah diberi",
+   "kebaikan yang banyak.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Baqarah, ayat 269",
+  "next": {
+   "label": "EPISOD 248",
+   "lines": [
+    "Pengarang",
+    "Syarah Mulla Jami"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nHartanya yang banyak digunakan untuk membela rakyat."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lima, episod dua ratus empat puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Khwajah 'Ubaidullah Ahrar**, rahimahullah — pembela rakyat Samarqand."
+  ],
+  [
+   "Anak tasykent",
+   "0:21–0:42",
+   "Beliau lahir di Bagistan, Tasykent, pada tahun lapan ratus enam Hijrah. Beliau belajar di Samarqand, namun lebih tertarik kepada pendidikan jiwa."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "806 H: 'Ubaidullah lahir di Tasykent. 853 H: Ulugh Beg wafat. 855 H: Abu Sa'id Mirza menguasai Samarqand. 895 H: Khwajah Ahrar wafat."
+  ],
+  [
+   "Herat",
+   "0:42–0:56",
+   "Beliau berangkat ke Herat dan berguru dengan Ya'qub Charkhi, murid Syeikh Baha'uddin Naqsyaband."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Guru: Ya'qub Charkhi. Murid dan sahabat: Muhammad Qadhi, Mulla Jami."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta sifat pemurah."
+  ],
+  [
+   "Petani yang kaya",
+   "1:00–1:20",
+   "Beliau pulang ke Tasykent dan bertani, lalu diberkati harta dan ladang yang luas. Hartanya digunakan untuk fakir miskin dan menanggung para pelajar."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Khwajah Ahrar dikatakan memujuk pemerintah Samarqand memansuhkan cukai tamgha yang membebankan peniaga dan rakyat."
+  ],
+  [
+   "Pembela rakyat",
+   "1:20–1:34",
+   "Beliau menasihati pemerintah Timuriyah, dan dikatakan memujuk mereka memansuhkan cukai yang membebankan rakyat. Beliau juga mendamaikan raja yang berperang."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat dekat Samarqand pada tahun lapan ratus sembilan puluh lima Hijrah dan dikebumikan di Samarqand."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Harta ialah amanah untuk menolong orang 2. Ulama berperanan membela rakyat 3. Kaya dan zuhud boleh berhimpun"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"* / /\nEpisod seterusnya: pengarang Syarah Mulla Jami."
+  ]
+ ],
+ "pron": "**Ahrar** (Ah-rar), **Charkhi** (Char-khi), **Bagistan** (Ba-gis-tan).",
+ "notes": [
+  "Nashiruddin 'Ubaidullah Ahrar; lahir Ramadan 806 H (1404 M) di Bagistan, Tasykent; wafat Rabi' al-Awwal 895 H (1490 M) di Kamangaran, dekat Samarqand.",
+  "Kisah pemansuhan cukai tamgha disebut dalam *Rasyahat 'Ain al-Hayat*.",
+  "Ayat al-Baqarah 269."
+ ],
+ "refs": "Fakhruddin 'Ali Shafi, *Rasyahat 'Ain al-Hayat*; Jo-Ann Gross & Asom Urunbaev, *The Letters of Khwaja 'Ubayd Allah Ahrar*.",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nSyeikh Naqsyabandiyah dari Tasykent yang diberkati harta yang banyak, lalu menggunakannya untuk fakir miskin dan membela rakyat Samarqand.\n\nInilah Khwajah 'Ubaidullah Ahrar rahimahullah.\n\n\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 247\nIkuti untuk episod seterusnya.\n\n#ubaidullahahrar #samarqand #naqsyabandiyah #uzbekistan #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Syeikh Kaya yang Membela Rakyat Samarqand: Khwajah 'Ubaidullah Ahrar rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di negeri Tasykent lahirlah 'Ubaidullah, lalu berguru ia dengan Ya'qub Charkhi di Herat.\n\nSyahdan diberkati Allah ia dengan ladang dan harta, maka dibelanjakannya untuk fakir dan para penuntut.\n\nHatta dinasihatinya raja-raja Samarqand supaya meringankan beban rakyat.\n\n\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 247\n#ahrar #hikayatulama #mengenalulama #samarqand #asiatengah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 247",
+  "ar": "عبيد الله أحرار",
+  "t1": "Khwajah ",
+  "t2": "'Ubaidullah Ahrar",
+  "tag": "Pembela rakyat",
+  "years": "806 – 895 H",
+  "doa": "rahimahullah",
+  "cam": [
+   65.9,
+   37.58,
+   1747
+  ],
+  "hl": [
+   "860",
+   "004"
+  ],
+  "pts": {
+   "Tasykent": [
+    69.6,
+    41.4
+   ],
+   "Herat": [
+    62.2,
+    34.35
+   ],
+   "Samarqand": [
+    66.96,
+    39.65
+   ]
+  },
+  "route": [
+   "Tasykent",
+   "Herat",
+   "Samarqand"
+  ],
+  "star": "Samarqand",
+  "off": {
+   "Tasykent": [
+    0,
+    -24,
+    "center"
+   ],
+   "Herat": [
+    0,
+    30,
+    "center"
+   ],
+   "Samarqand": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
