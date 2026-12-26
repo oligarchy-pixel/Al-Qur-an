@@ -1,0 +1,630 @@
+{
+ "v": 2,
+ "n": 239,
+ "slug": "ep239-syeikh-ibrahim-al-halabi",
+ "epLabel": "MUSIM 24 · EPISOD 239",
+ "epTitle": "Episod 239",
+ "seriesSub": "Musim kedua puluh empat · pelita Anatolia dan Balkan",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ibrahim al-Halabi",
+  "sub": "rahimahullah · Pengarang Multaqa al-Abhur",
+  "medal": "الحلبي",
+  "bioAr": "إبراهيم بن محمد الحلبي"
+ },
+ "fullname": "Ibrahim bin Muhammad bin Ibrahim al-Halabi",
+ "bio": [
+  [
+   "Nama",
+   "Ibrahim bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "±866 H · Halab"
+  ],
+  [
+   "Wafat",
+   "956 H · Istanbul"
+  ],
+  [
+   "Jawatan",
+   "Imam Masjid Fatih"
+  ],
+  [
+   "Karya",
+   "Multaqa al-Abhur"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Kitabnya menjadi",
+   "pegangan madrasah",
+   "empat ratus tahun."
+  ],
+  "globe": [
+   47.2,
+   31.2
+  ],
+  "points": [
+   [
+    37.16,
+    36.2
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    37.16,
+    36.2
+   ],
+   "label": "Halab · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · menuntut ilmu",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · Masjid Fatih",
+   "hl": "792"
+  },
+  "d": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · 956 H",
+   "hl": "792"
+  }
+ },
+ "cams": [
+  [
+   0,
+   47.2,
+   31.2,
+   330
+  ],
+  [
+   12.2,
+   42.18,
+   33.7,
+   330
+  ],
+  [
+   13.6,
+   37.16,
+   36.65,
+   330
+  ],
+  [
+   14.8,
+   37.16,
+   36.65,
+   5600
+  ],
+  [
+   41.4,
+   37.16,
+   36.65,
+   5700
+  ],
+  [
+   42.4,
+   34.2,
+   33.12,
+   1422
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   30.11,
+   35.52,
+   1136
+  ],
+  [
+   61.8,
+   28.98,
+   41.46,
+   5600
+  ],
+  [
+   94,
+   28.98,
+   41.46,
+   6000
+  ],
+  [
+   120,
+   28.98,
+   41.46,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK HALAB",
+   "items": [
+    [
+     21.5,
+     "Lahir di Halab, sekitar 866 H"
+    ],
+    [
+     29.9,
+     "Belajar dengan ulama Halab"
+    ],
+    [
+     38.4,
+     "Mendalami qiraat dan fiqh Hanafi"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT DI KAHERAH",
+   "items": [
+    [
+     43.6,
+     "Berangkat ke Kaherah"
+    ],
+    [
+     48.2,
+     "Belajar dengan ulama al-Azhar"
+    ],
+    [
+     52.8,
+     "Mendalami hadith, tafsir dan qiraat"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "ISTANBUL",
+   "items": [
+    [
+     61.8,
+     "Berhijrah ke Istanbul"
+    ],
+    [
+     66.7,
+     "Menjadi imam dan khatib Masjid Fatih"
+    ],
+    [
+     71.5,
+     "Mengajar di Dar al-Qurra'"
+    ],
+    [
+     76.4,
+     "Hidup sederhana dan zuhud"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KITAB-KITABNYA",
+   "items": [
+    [
+     80.5,
+     "★ Multaqa al-Abhur, siap 923 H"
+    ],
+    [
+     83.8,
+     "Menghimpun empat kitab fiqh Hanafi"
+    ],
+    [
+     87.1,
+     "Ghunyat al-Mutamalli: syarah Munyat al-Mushalli"
+    ],
+    [
+     90.4,
+     "Diringkaskan sebagai Halabi Saghir"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Istanbul, 956 H"
+    ],
+    [
+     98.8,
+     "Usianya lebih sembilan puluh tahun"
+    ],
+    [
+     103.2,
+     "★ Multaqa dikaji di madrasah 'Uthmaniyyah berabad lamanya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±866 H",
+     "Ibrahim al-Halabi lahir di Halab",
+     1
+    ],
+    [
+     "923 H",
+     "Multaqa al-Abhur siap; Sultan Salim memasuki Kaherah",
+     1
+    ],
+    [
+     "926 H",
+     "Sultan Sulaiman al-Qanuni menaiki takhta"
+    ],
+    [
+     "956 H",
+     "Syeikh Ibrahim al-Halabi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Halab|guru awalnya",
+    "Ulama Kaherah|di al-Azhar"
+   ],
+   "murid": [
+    "Pelajar Dar al-Qurra'|Istanbul",
+    "Madrasah 'Uthmaniyyah|mengkaji Multaqa"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Multaqa al-Abhur menghimpun masalah daripada empat kitab fiqh Hanafi, dan menjadi kitab teks utama di madrasah 'Uthmaniyyah selama beberapa abad."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MULTAQA AL-ABHUR",
+   "ar": "مُلْتَقَى الْأَبْحُرِ",
+   "tr": "\"Pertemuan lautan-lautan: menghimpun empat kitab fiqh Hanafi dalam satu kitab.\"",
+   "src": "Kitab Syeikh Ibrahim al-Halabi, 923 H"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "ملتقى|الأبحر",
+     "Multaqa al-Abhur",
+     "Fiqh Hanafi",
+     0
+    ],
+    [
+     "غنية|المتملي",
+     "Ghunyat al-Mutamalli",
+     "Fiqh solat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ringkasan yang baik memudahkan penuntut",
+    "Zuhud walau tinggal di kota besar",
+    "Berkat umur pada amal dan ilmu"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 866,
+  "end": 956,
+  "unit": "H",
+  "markers": [
+   [
+    866,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    956,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   866,
+   923,
+   956
+  ],
+  "keys": [
+   [
+    0,
+    866
+   ],
+   [
+    21,
+    866
+   ],
+   [
+    34,
+    885
+   ],
+   [
+    43.6,
+    900
+   ],
+   [
+    61.8,
+    923
+   ],
+   [
+    80.5,
+    940
+   ],
+   [
+    94.5,
+    956
+   ],
+   [
+    120,
+    956
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ"
+  ],
+  "tr": [
+   "\"Mengapa tidak pergi",
+   "dari setiap golongan beberapa orang",
+   "untuk mendalami ilmu agama?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah at-Taubah, ayat 122",
+  "next": {
+   "label": "EPISOD 240",
+   "lines": [
+    "Ulama Bosnia",
+    "yang menasihati",
+    "sultan"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nKitabnya menjadi pegangan madrasah empat ratus tahun."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh empat, episod dua ratus tiga puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ibrahim al-Halabi**, rahimahullah — pengarang Multaqa al-Abhur."
+  ],
+  [
+   "Anak halab",
+   "0:21–0:42",
+   "Beliau lahir di Halab sekitar tahun lapan ratus enam puluh enam Hijrah. Beliau belajar dengan ulama Halab dan mendalami qiraat serta fiqh Hanafi."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±866 H: Ibrahim al-Halabi lahir di Halab. 923 H: Multaqa al-Abhur siap; Sultan Salim memasuki Kaherah. 926 H: Sultan Sulaiman al-Qanuni menaiki takhta. 956 H: Syeikh Ibrahim al-Halabi wafat."
+  ],
+  [
+   "Menuntut di kaherah",
+   "0:42–0:56",
+   "Beliau berangkat ke Kaherah dan belajar dengan ulama al-Azhar dalam hadith, tafsir dan qiraat."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Halab, Ulama Kaherah. Antara murid beliau: Pelajar Dar al-Qurra', Madrasah 'Uthmaniyyah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Istanbul",
+   "1:00–1:20",
+   "Beliau berhijrah ke Istanbul, menjadi imam dan khatib Masjid Fatih, dan mengajar di Dar al-Qurra'. Hidupnya sederhana dan zuhud."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Multaqa al-Abhur menghimpun masalah daripada empat kitab fiqh Hanafi, dan menjadi kitab teks utama di madrasah 'Uthmaniyyah selama beberapa abad."
+  ],
+  [
+   "Kitab-kitabnya",
+   "1:20–1:34",
+   "Beliau mengarang Multaqa al-Abhur yang siap pada tahun sembilan ratus dua puluh tiga Hijrah, menghimpun empat kitab fiqh Hanafi. Beliau juga mengarang Ghunyat al-Mutamalli, syarah Munyat al-Mushalli."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Istanbul pada tahun sembilan ratus lima puluh enam Hijrah, dalam usia lebih sembilan puluh tahun."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Ringkasan yang baik memudahkan penuntut 2. Zuhud walau tinggal di kota besar 3. Berkat umur pada amal dan ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"* / /\nEpisod seterusnya: ulama Bosnia yang menasihati sultan."
+  ]
+ ],
+ "pron": "**al-Halabi** (al-Ha-la-bi), **Multaqa al-Abhur** (Mul-ta-qa al-Ab-hur), **Ghunyah** (Ghun-yah).",
+ "notes": [
+  "Ibrahim bin Muhammad al-Halabi; lahir sekitar 866 H (anggaran) di Halab; wafat 956 H (1549 M) di Istanbul.",
+  "*Multaqa al-Abhur* siap 923 H, menghimpun *al-Quduri*, *al-Mukhtar*, *al-Kanz* dan *al-Wiqayah*.",
+  "Ayat at-Taubah 122."
+ ],
+ "refs": "Ibnu al-Hanbali, *Durr al-Habab*; Thasy Kubri Zadah, *asy-Syaqa'iq an-Nu'maniyyah*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nUlama Halab yang menjadi imam Masjid Fatih di Istanbul. Kitabnya Multaqa al-Abhur menghimpun empat kitab fiqh Hanafi dan dikaji di madrasah 'Uthmaniyyah berabad lamanya.\n\nInilah Syeikh Ibrahim al-Halabi rahimahullah.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 239\nIkuti untuk episod seterusnya.\n\n#ibrahimalhalabi #multaqaalabhur #fiqhhanafi #istanbul #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Masjid Fatih Penghimpun Empat Lautan Fiqh: Syeikh Ibrahim al-Halabi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Halab lahirlah Ibrahim anak Muhammad, lalu menuntut ia hingga ke Kaherah.\n\nSyahdan berhijrahlah ia ke Istanbul, menjadi imam di Masjid Fatih, hidupnya zuhud lagi sederhana.\n\nHatta dikarangnya Multaqa al-Abhur, menghimpun empat kitab fiqh dalam satu kitab.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 239\n#alhalabi #hikayatulama #mengenalulama #istanbul #fiqh"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 239",
+  "ar": "إبراهيم بن محمد الحلبي",
+  "t1": "Syeikh ",
+  "t2": "Ibrahim al-Halabi",
+  "tag": "Pengarang Multaqa",
+  "years": "±866 – 956 H",
+  "doa": "rahimahullah",
+  "cam": [
+   33.07,
+   35.23,
+   1347
+  ],
+  "hl": [
+   "760",
+   "818",
+   "792"
+  ],
+  "pts": {
+   "Halab": [
+    37.16,
+    36.2
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Istanbul": [
+    28.98,
+    41.01
+   ]
+  },
+  "route": [
+   "Halab",
+   "Kaherah",
+   "Istanbul"
+  ],
+  "star": "Istanbul",
+  "off": {
+   "Halab": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ],
+   "Istanbul": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
