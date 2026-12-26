@@ -383,7 +383,7 @@ def write_wav(path, x):
 
 # ---------- kartu standar (intro / fadhilah / outro) ----------
 def card_intro(canvas, t, no, title, sub, col, accent, a_all=1.0, y=860, total=None):
-    total = total or (10 if no <= 10 else 20 if no <= 20 else 40 if no <= 40 else 60 if no <= 60 else 70 if no <= 70 else 95 if no <= 95 else 120 if no <= 120 else 145 if no <= 145 else 170 if no <= 170 else 195)
+    total = total or (10 if no <= 10 else 20 if no <= 20 else 40 if no <= 40 else 60 if no <= 60 else 70 if no <= 70 else 95 if no <= 95 else 120 if no <= 120 else 145 if no <= 145 else 170 if no <= 170 else 195 if no <= 195 else 220)
     a = window(t, 0.2, 3.2, 0.6, 0.6) * a_all
     if a <= 0: return
     paste(canvas, text_img(f"DZIKIR HARIAN  ·  {no:02d}/{total}", "sans", 30, accent, weight=600, track=6), W / 2, y - 150, a)
