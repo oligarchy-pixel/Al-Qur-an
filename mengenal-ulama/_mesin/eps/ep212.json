@@ -1,0 +1,627 @@
+{
+ "v": 2,
+ "n": 212,
+ "slug": "ep212-habib-abdullah-bin-husain-bin-thahir",
+ "epLabel": "MUSIM 21 · EPISOD 212",
+ "epTitle": "Episod 212",
+ "seriesSub": "Musim kedua puluh satu · cahaya Yaman dan Hadhramaut",
+ "name": {
+  "t1": "Habib ",
+  "t2": "'Abdullah bin Husain bin Thahir",
+  "sub": "rahimahullah · Pengarang Sullam at-Taufiq",
+  "medal": "ابن طاهر",
+  "bioAr": "عبد الله بن حسين بن طاهر",
+  "hsize": 36
+ },
+ "fullname": "Al-Habib 'Abdullah bin Husain bin Thahir Ba'alawi",
+ "bio": [
+  [
+   "Nama",
+   "'Abdullah bin Husain"
+  ],
+  [
+   "Lahir",
+   "1191 H · Tarim"
+  ],
+  [
+   "Wafat",
+   "1272 H · Al-Masilah"
+  ],
+  [
+   "Karya",
+   "Sullam at-Taufiq"
+  ],
+  [
+   "Saudara",
+   "Habib Thahir bin Husain"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Sullam at-Taufiq,",
+   "'tangga taufiq',",
+   "dihafal di pondok Nusantara."
+  ],
+  "globe": [
+   59.0,
+   11.1
+  ],
+  "points": [
+   [
+    48.99,
+    16.05
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · tempat lahir",
+   "hl": "887"
+  },
+  "b": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · menuntut ilmu",
+   "hl": "887"
+  },
+  "c": {
+   "ll": [
+    49.09,
+    16.02
+   ],
+   "label": "Al-Masilah · berdakwah",
+   "hl": "887"
+  },
+  "d": {
+   "ll": [
+    49.09,
+    16.02
+   ],
+   "label": "Al-Masilah · 1272 H",
+   "hl": "887"
+  }
+ },
+ "cams": [
+  [
+   0,
+   59.0,
+   11.1,
+   330
+  ],
+  [
+   12.2,
+   54.0,
+   13.57,
+   330
+  ],
+  [
+   13.6,
+   48.99,
+   16.5,
+   330
+  ],
+  [
+   14.8,
+   48.99,
+   16.5,
+   5600
+  ],
+  [
+   41.4,
+   48.99,
+   16.5,
+   5700
+  ],
+  [
+   43.6,
+   48.99,
+   16.5,
+   5500
+  ],
+  [
+   59.4,
+   48.99,
+   16.5,
+   5600
+  ],
+  [
+   60.2,
+   49.04,
+   16.04,
+   4800
+  ],
+  [
+   61.8,
+   49.09,
+   16.47,
+   5600
+  ],
+  [
+   94,
+   49.09,
+   16.47,
+   6000
+  ],
+  [
+   120,
+   49.09,
+   16.47,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK TARIM",
+   "items": [
+    [
+     21.5,
+     "Lahir di Tarim, 1191 H"
+    ],
+    [
+     25.7,
+     "Membesar bersama abangnya, Thahir"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an dan matan fiqh"
+    ],
+    [
+     34.2,
+     "Berguru dengan ulama Tarim"
+    ],
+    [
+     38.4,
+     "Tekun beribadah sejak muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DUA BERSAUDARA",
+   "items": [
+    [
+     43.6,
+     "Belajar bersama abangnya, Habib Thahir"
+    ],
+    [
+     48.2,
+     "Kedua-duanya dikenali alim dan warak"
+    ],
+    [
+     52.8,
+     "Berdakwah ke kampung-kampung Hadhramaut"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AL-MASILAH",
+   "items": [
+    [
+     61.8,
+     "Berpindah ke al-Masilah, dekat Tarim"
+    ],
+    [
+     65.5,
+     "Membina masjid dan tempat mengajar"
+    ],
+    [
+     69.1,
+     "★ Mengarang Sullam at-Taufiq"
+    ],
+    [
+     72.8,
+     "Akidah, fiqh dan penyucian hati"
+    ],
+    [
+     76.4,
+     "Bahasa ringkas untuk orang awam"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TANGGA TAUFIQ",
+   "items": [
+    [
+     80.5,
+     "Disyarah Nawawi al-Bantani: Mirqat Su'ud at-Tashdiq"
+    ],
+    [
+     85.5,
+     "Dihafal di pondok Jawa dan Madura"
+    ],
+    [
+     90.4,
+     "Dikaji di Yaman, Afrika Timur dan Nusantara"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di al-Masilah, 1272 H"
+    ],
+    [
+     97.4,
+     "Dikebumikan di al-Masilah"
+    ],
+    [
+     100.3,
+     "Usianya lapan puluh satu tahun"
+    ],
+    [
+     103.2,
+     "★ Sullamnya terus dibaca"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1230 H",
+     "Nawawi al-Bantani lahir di Banten"
+    ],
+    [
+     "1232 H",
+     "Ahmad Zaini Dahlan lahir di Makkah"
+    ],
+    [
+     "1252 H",
+     "Ibnu 'Abidin wafat di Damsyik"
+    ],
+    [
+     "1272 H",
+     "Habib 'Abdullah wafat di al-Masilah",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "WARISAN SULLAM",
+   "guru": [
+    "Habib Thahir bin Husain|abangnya"
+   ],
+   "murid": [
+    "Nawawi al-Bantani|Mirqat Su'ud at-Tashdiq"
+   ],
+   "la": "BELAJAR BERSAMA",
+   "lb": "SYARAH SULLAM"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Sullam at-Taufiq bermula dengan akidah, kemudian fiqh, dan diakhiri dengan maksiat hati, lidah, mata dan anggota lain yang perlu dijauhi."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SULLAM AT-TAUFIQ",
+   "ar": "سُلَّمُ التَّوْفِيقِ",
+   "tr": "\"Tangga taufiq menuju cinta Allah: ringkasan akidah, fiqh dan adab bagi orang awam.\"",
+   "src": "Kitab Sullam at-Taufiq"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "SULLAM DAN SYARAHNYA",
+   "books": [
+    [
+     "سلم|التوفيق",
+     "Sullam at-Taufiq",
+     "Akidah dan fiqh",
+     0
+    ],
+    [
+     "مرقاة|صعود التصديق",
+     "Mirqat Su'ud",
+     "Syarah al-Bantani",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 81,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1191 – 1272 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu fardu ain wajib bagi setiap orang",
+    "Jagalah hati, lidah dan mata daripada maksiat",
+    "Kitab yang ikhlas dibaca merentas benua"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1191,
+  "end": 1272,
+  "unit": "H",
+  "markers": [
+   [
+    1191,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1272,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1191,
+   1272
+  ],
+  "keys": [
+   [
+    0,
+    1191
+   ],
+   [
+    21,
+    1191
+   ],
+   [
+    34,
+    1205
+   ],
+   [
+    43.6,
+    1220
+   ],
+   [
+    61.8,
+    1240
+   ],
+   [
+    80.5,
+    1255
+   ],
+   [
+    94.5,
+    1272
+   ],
+   [
+    120,
+    1272
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan pernah",
+  "mengaji Sullam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Adakah sama",
+   "orang yang mengetahui",
+   "dengan orang yang tidak mengetahui?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah az-Zumar, ayat 9",
+  "next": {
+   "label": "EPISOD 213",
+   "lines": [
+    "Datuk ulama Ba'alawi",
+    "yang berhijrah",
+    "dari Basrah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nSullam at-Taufiq, 'tangga taufiq', dihafal di pondok Nusantara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh satu, episod dua ratus dua belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Habib 'Abdullah bin Husain bin Thahir**, rahimahullah — pengarang Sullam at-Taufiq."
+  ],
+  [
+   "Anak tarim",
+   "0:21–0:42",
+   "Beliau lahir di Tarim pada tahun seribu seratus sembilan puluh satu Hijrah dan membesar bersama abangnya, Thahir. Beliau menghafal al-Qur'an dan matan fiqh, berguru dengan ulama Tarim dan tekun beribadah sejak muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1230 H: Nawawi al-Bantani lahir di Banten. 1232 H: Ahmad Zaini Dahlan lahir di Makkah. 1252 H: Ibnu 'Abidin wafat di Damsyik. 1272 H: Habib 'Abdullah wafat di al-Masilah."
+  ],
+  [
+   "Dua bersaudara",
+   "0:42–0:56",
+   "Beliau belajar bersama abangnya, Habib Thahir. Kedua-duanya dikenali alim dan warak, dan berdakwah ke kampung-kampung Hadhramaut."
+  ],
+  [
+   "Warisan sullam",
+   "0:46–0:55",
+   "Belajar bersama: Habib Thahir bin Husain. Syarah sullam: Nawawi al-Bantani."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan pernah mengaji Sullam."
+  ],
+  [
+   "Al-masilah",
+   "1:00–1:20",
+   "Beliau kemudian berpindah ke al-Masilah, dekat Tarim, membina masjid dan tempat mengajar. Di sana beliau mengarang Sullam at-Taufiq: akidah, fiqh dan penyucian hati dalam bahasa yang ringkas."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Sullam at-Taufiq bermula dengan akidah, kemudian fiqh, dan diakhiri dengan maksiat hati, lidah, mata dan anggota lain yang perlu dijauhi."
+  ],
+  [
+   "Tangga taufiq",
+   "1:20–1:34",
+   "Nawawi al-Bantani mensyarahnya dalam Mirqat Su'ud at-Tashdiq. Sullam dihafal di pondok Jawa dan Madura, dan dikaji di Yaman, Afrika Timur dan Nusantara."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di al-Masilah pada tahun seribu dua ratus tujuh puluh dua Hijrah, dalam usia lapan puluh satu tahun. Sullamnya terus dibaca hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ilmu fardu ain wajib bagi setiap orang 2. Jagalah hati, lidah dan mata daripada maksiat 3. Kitab yang ikhlas dibaca merentas benua"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"* / /\nEpisod seterusnya: datuk ulama Ba'alawi yang berhijrah dari Basrah."
+  ]
+ ],
+ "pron": "**Sullam at-Taufiq** (Sul-lam at-Tau-fiq), **al-Masilah** (al-Ma-si-lah), **Mirqat** (Mir-qat).",
+ "notes": [
+  "Al-Habib 'Abdullah bin Husain bin Thahir Ba'alawi; lahir 1191 H di Tarim; wafat 1272 H di al-Masilah.",
+  "Syarah Sullam: *Mirqat Su'ud at-Tashdiq* (Nawawi al-Bantani).",
+  "Ayat az-Zumar 9."
+ ],
+ "refs": "Mukadimah *Mirqat Su'ud at-Tashdiq* (Nawawi al-Bantani); 'Abdullah bin Thahir, riwayat keluarga Bin Thahir.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nUlama Tarim yang berdakwah di al-Masilah. Kitabnya Sullam at-Taufiq, tangga akidah, fiqh dan adab, masih dihafal di pondok Jawa, Madura dan seluruh Nusantara.\n\nInilah Habib 'Abdullah bin Husain bin Thahir rahimahullah.\n\n\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 212\nIkuti untuk episod seterusnya.\n\n#sullamattaufiq #binthahir #tarim #hadhramaut #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengarang Tangga Taufiq dari Negeri al-Masilah: Habib 'Abdullah bin Husain bin Thahir rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Tarim lahirlah 'Abdullah anak Husain, menuntut ilmu bersama kekandanya Thahir.\n\nSyahdan berpindahlah ia ke al-Masilah, didirikannya masjid dan diajarnya orang kampung.\n\nHatta dikarangnya Sullam at-Taufiq, tangga yang didaki anak-anak pondok di tanah Jawa dan Melayu.\n\n\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 212\n#sullamattaufiq #hikayatulama #mengenalulama #tarim #fiqh"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 212",
+  "ar": "عبد الله بن حسين بن طاهر",
+  "t1": "Habib ",
+  "t2": "'Abdullah bin Husain bin Thahir",
+  "tag": "Pengarang Sullam",
+  "years": "1191 – 1272 H",
+  "doa": "rahimahullah",
+  "cam": [
+   49.04,
+   16.0,
+   2200
+  ],
+  "hl": [
+   "887"
+  ],
+  "pts": {
+   "Tarim": [
+    48.99,
+    16.05
+   ],
+   "Al-Masilah": [
+    49.09,
+    16.02
+   ]
+  },
+  "route": [
+   "Tarim",
+   "Al-Masilah"
+  ],
+  "star": "Al-Masilah",
+  "off": {
+   "Tarim": [
+    -14,
+    8,
+    "right"
+   ],
+   "Al-Masilah": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
