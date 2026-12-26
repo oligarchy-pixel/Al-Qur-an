@@ -1,0 +1,597 @@
+{
+ "v": 2,
+ "n": 211,
+ "slug": "ep211-imam-abdullah-al-aidarus",
+ "epLabel": "MUSIM 21 · EPISOD 211",
+ "epTitle": "Episod 211",
+ "seriesSub": "Musim kedua puluh satu · cahaya Yaman dan Hadhramaut",
+ "name": {
+  "t1": "Imam ",
+  "t2": "'Abdullah al-'Aidarus",
+  "sub": "rahimahullah · Al-'Aidarus al-Akbar",
+  "medal": "العيدروس",
+  "bioAr": "عبد الله بن أبي بكر العيدروس"
+ },
+ "fullname": "'Abdullah bin Abi Bakr as-Sakran bin 'Abdurrahman as-Saqqaf Ba'alawi, al-'Aidarus",
+ "bio": [
+  [
+   "Nama",
+   "'Abdullah bin Abi Bakr"
+  ],
+  [
+   "Lahir",
+   "811 H · Tarim"
+  ],
+  [
+   "Wafat",
+   "865 H"
+  ],
+  [
+   "Gelaran",
+   "Al-'Aidarus"
+  ],
+  [
+   "Karya",
+   "Al-Kibrit al-Ahmar"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Anak yatim ini",
+   "menjadi pemimpin",
+   "ulama Tarim."
+  ],
+  "globe": [
+   59.0,
+   11.1
+  ],
+  "points": [
+   [
+    48.99,
+    16.05
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · tempat lahir",
+   "hl": "887"
+  },
+  "b": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · menuntut ilmu",
+   "hl": "887"
+  },
+  "c": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Tarim · memimpin",
+   "hl": "887"
+  },
+  "d": {
+   "ll": [
+    48.99,
+    16.05
+   ],
+   "label": "Zanbal, Tarim · 865 H",
+   "hl": "887"
+  }
+ },
+ "cams": [
+  [
+   0,
+   59.0,
+   11.1,
+   330
+  ],
+  [
+   12.2,
+   54.0,
+   13.57,
+   330
+  ],
+  [
+   13.6,
+   48.99,
+   16.5,
+   330
+  ],
+  [
+   14.8,
+   48.99,
+   16.5,
+   5600
+  ],
+  [
+   41.4,
+   48.99,
+   16.5,
+   5700
+  ],
+  [
+   43.6,
+   48.99,
+   16.5,
+   5500
+  ],
+  [
+   59.4,
+   48.99,
+   16.5,
+   5600
+  ],
+  [
+   61.8,
+   48.99,
+   16.5,
+   5600
+  ],
+  [
+   94,
+   48.99,
+   16.5,
+   6000
+  ],
+  [
+   120,
+   48.99,
+   16.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "CUCU AS-SAQQAF",
+   "items": [
+    [
+     21.5,
+     "Lahir di Tarim, 811 H"
+    ],
+    [
+     25.7,
+     "Ayahnya Abu Bakr as-Sakran"
+    ],
+    [
+     29.9,
+     "Datuknya 'Abdurrahman as-Saqqaf"
+    ],
+    [
+     34.2,
+     "Ayahnya wafat ketika beliau kecil"
+    ],
+    [
+     38.4,
+     "Dididik bapa saudaranya, 'Umar al-Muhdhar"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar fiqh, hadith dan tasawuf"
+    ],
+    [
+     48.2,
+     "Menelaah Ihya' 'Ulumiddin al-Ghazali"
+    ],
+    [
+     52.8,
+     "Tekun beribadah dan bermujahadah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AL-'AIDARUS",
+   "items": [
+    [
+     61.8,
+     "Memimpin ulama Tarim selepas al-Muhdhar"
+    ],
+    [
+     65.5,
+     "Digelar al-'Aidarus"
+    ],
+    [
+     69.1,
+     "★ Mengarang al-Kibrit al-Ahmar"
+    ],
+    [
+     72.8,
+     "Terkenal amat pemurah kepada fakir"
+    ],
+    [
+     76.4,
+     "Menjamu tetamu dan membantu yang susah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KELUARGA AL-'AIDARUS",
+   "items": [
+    [
+     80.5,
+     "Keturunannya dikenali sebagai al-'Aidarus"
+    ],
+    [
+     85.5,
+     "Puteranya Abu Bakr al-'Adani masyhur di Aden"
+    ],
+    [
+     90.4,
+     "Anak cucunya sampai ke India dan Nusantara"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat pada tahun 865 H"
+    ],
+    [
+     97.4,
+     "Dikebumikan di Zanbal, Tarim"
+    ],
+    [
+     100.3,
+     "Usianya sekitar lima puluh empat tahun"
+    ],
+    [
+     103.2,
+     "★ Namanya menjadi nama keluarga"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "833 H",
+     "Bapa saudaranya, 'Umar al-Muhdhar, wafat"
+    ],
+    [
+     "842 H",
+     "Ibnu Hajar menyiapkan Fath al-Bari"
+    ],
+    [
+     "857 H",
+     "Konstantinopel dibuka Sultan Muhammad al-Fatih"
+    ],
+    [
+     "865 H",
+     "Al-'Aidarus wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Umar al-Muhdhar|bapa saudara dan gurunya"
+   ],
+   "murid": [
+    "Abu Bakr al-'Adani|puteranya, ulama Aden"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ayahnya wafat ketika beliau berusia sekitar sepuluh tahun. Anak yatim itu dididik bapa saudaranya hingga menjadi pemimpin ulama Tarim."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-KIBRIT AL-AHMAR",
+   "ar": "الْكِبْرِيتُ الْأَحْمَرُ",
+   "tr": "\"Belerang merah: risalah tentang ilmu, amal dan jalan menuju Allah.\"",
+   "src": "Risalah al-'Aidarus"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الكبريت|الأحمر",
+     "Al-Kibrit al-Ahmar",
+     "Tasawuf",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 54,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "811 – 865 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Anak yatim boleh menjadi pemimpin ilmu",
+    "Pemurah ialah tanda hati yang zuhud",
+    "Didikan keluarga membentuk generasi"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 811,
+  "end": 865,
+  "unit": "H",
+  "markers": [
+   [
+    811,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    865,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   811,
+   821,
+   833,
+   865
+  ],
+  "keys": [
+   [
+    0,
+    811
+   ],
+   [
+    21,
+    811
+   ],
+   [
+    34,
+    821
+   ],
+   [
+    43.6,
+    833
+   ],
+   [
+    61.8,
+    845
+   ],
+   [
+    80.5,
+    855
+   ],
+   [
+    94.5,
+    865
+   ],
+   [
+    120,
+    865
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Tarim"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ"
+  ],
+  "tr": [
+   "\"Ingatlah,",
+   "dengan mengingati Allah",
+   "hati menjadi tenteram.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah ar-Ra'd, ayat 28",
+  "next": {
+   "label": "EPISOD 212",
+   "lines": [
+    "Pengarang",
+    "Sullam at-Taufiq,",
+    "'tangga taufiq'"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nAnak yatim ini menjadi pemimpin ulama Tarim."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh satu, episod dua ratus sebelas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam 'Abdullah al-'Aidarus**, rahimahullah — al-'Aidarus al-Akbar."
+  ],
+  [
+   "Cucu as-saqqaf",
+   "0:21–0:42",
+   "Beliau lahir di Tarim pada tahun lapan ratus sebelas Hijrah. Ayahnya Abu Bakr as-Sakran dan datuknya 'Abdurrahman as-Saqqaf. Ayahnya wafat ketika beliau kecil, lalu beliau dididik bapa saudaranya, 'Umar al-Muhdhar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "833 H: Bapa saudaranya, 'Umar al-Muhdhar, wafat. 842 H: Ibnu Hajar menyiapkan Fath al-Bari. 857 H: Konstantinopel dibuka Sultan Muhammad al-Fatih. 865 H: Al-'Aidarus wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar fiqh, hadith dan tasawuf, banyak menelaah Ihya' 'Ulumiddin karya al-Ghazali, serta tekun beribadah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Umar al-Muhdhar. Antara murid beliau: Abu Bakr al-'Adani."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Tarim."
+  ],
+  [
+   "Al-'aidarus",
+   "1:00–1:20",
+   "Selepas al-Muhdhar wafat, beliau memimpin ulama Tarim dan digelar al-'Aidarus. Beliau mengarang al-Kibrit al-Ahmar, dan terkenal amat pemurah: menjamu tetamu dan membantu fakir."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ayahnya wafat ketika beliau berusia sekitar sepuluh tahun. Anak yatim itu dididik bapa saudaranya hingga menjadi pemimpin ulama Tarim."
+  ],
+  [
+   "Keluarga al-'aidarus",
+   "1:20–1:34",
+   "Keturunannya dikenali sebagai keluarga al-'Aidarus. Puteranya Abu Bakr al-'Adani masyhur di Aden, dan anak cucunya sampai ke India dan Nusantara."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat pada tahun lapan ratus enam puluh lima Hijrah dan dikebumikan di Zanbal, Tarim. Namanya kekal sebagai nama keluarga."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Anak yatim boleh menjadi pemimpin ilmu 2. Pemurah ialah tanda hati yang zuhud 3. Didikan keluarga membentuk generasi"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"* / /\nEpisod seterusnya: pengarang Sullam at-Taufiq, 'tangga taufiq'."
+  ]
+ ],
+ "pron": "**al-'Aidarus** (al-'Ai-da-rus), **as-Sakran** (as-Sak-ran), **al-Muhdhar** (al-Muh-dhar).",
+ "notes": [
+  "'Abdullah bin Abi Bakr as-Sakran al-'Aidarus; lahir 811 H di Tarim; wafat 865 H; dikebumikan di Tarim — *al-Masyra' ar-Rawi*; *an-Nur as-Safir* ('Abd al-Qadir al-'Aidarus).",
+  "Tempat wafatnya disebut dalam perjalanan; video hanya menyebut dikebumikan di Tarim.",
+  "Ayat ar-Ra'd 28."
+ ],
+ "refs": "'Abd al-Qadir al-'Aidarus, *an-Nur as-Safir*; asy-Syilli, *al-Masyra' ar-Rawi*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nAnak yatim dari Tarim yang dididik bapa saudaranya lalu menjadi pemimpin ulama. Pemurah dan zuhud, namanya kekal sebagai nama keluarga al-'Aidarus.\n\nInilah Imam 'Abdullah al-'Aidarus rahimahullah.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 211\nIkuti untuk episod seterusnya.\n\n#alaidarus #tarim #hadhramaut #baalawi #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Anak Yatim yang Menjadi Penghulu Ulama Tarim: Imam 'Abdullah al-'Aidarus rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Tarim lahirlah 'Abdullah anak Abu Bakr as-Sakran, yatim ia pada masa kecilnya.\n\nSyahdan dididik akan dia oleh bapa saudaranya 'Umar al-Muhdhar hingga alimlah ia dan masyhur pemurahnya.\n\nHatta anak cucunya dinamai al-'Aidarus, tersebar ke Aden, Hindi dan tanah Melayu.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 21 · Episod 211\n#alaidarus #hikayatulama #mengenalulama #tarim #hadhramaut"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 211",
+  "ar": "عبد الله بن أبي بكر العيدروس",
+  "t1": "Imam ",
+  "t2": "'Abdullah al-'Aidarus",
+  "tag": "Al-'Aidarus al-Akbar",
+  "years": "811 – 865 H",
+  "doa": "rahimahullah",
+  "cam": [
+   48.99,
+   16.05,
+   2200
+  ],
+  "hl": [
+   "887"
+  ],
+  "pts": {
+   "Tarim": [
+    48.99,
+    16.05
+   ]
+  },
+  "route": [
+   "Tarim"
+  ],
+  "star": "Tarim",
+  "off": {
+   "Tarim": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
