@@ -1,0 +1,641 @@
+{
+ "v": 2,
+ "n": 258,
+ "slug": "ep258-syeikh-ma-jian",
+ "epLabel": "MUSIM 26 · EPISOD 258",
+ "epTitle": "Episod 258",
+ "seriesSub": "Musim kedua puluh enam · cahaya dari Negeri China",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ma Jian",
+  "sub": "rahimahullah · Penterjemah al-Qur'an ke bahasa Cina",
+  "medal": "محمد مكين",
+  "bioAr": "محمد مكين ما جيان"
+ },
+ "fullname": "Muhammad Makin Ma Jian (馬堅)",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad Makin Ma Jian"
+  ],
+  [
+   "Lahir",
+   "1324 H · Shadian"
+  ],
+  [
+   "Wafat",
+   "1398 H · Beijing"
+  ],
+  [
+   "Pengajian",
+   "Al-Azhar"
+  ],
+  [
+   "Karya",
+   "Terjemahan al-Qur'an"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Al-Qur'an diterjemahnya",
+   "ke bahasa Cina,",
+   "Konfusius ke bahasa Arab."
+  ],
+  "globe": [
+   113.2,
+   18.4
+  ],
+  "points": [
+   [
+    103.2,
+    23.4
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    103.2,
+    23.4
+   ],
+   "label": "Shadian, Yunnan · tempat lahir",
+   "hl": "156"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · al-Azhar",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    116.4,
+    39.9
+   ],
+   "label": "Beijing · Universiti Peking",
+   "hl": "156"
+  },
+  "d": {
+   "ll": [
+    116.4,
+    39.9
+   ],
+   "label": "Beijing · 1398 H",
+   "hl": "156"
+  }
+ },
+ "cams": [
+  [
+   0,
+   113.2,
+   18.4,
+   330
+  ],
+  [
+   12.2,
+   108.2,
+   20.9,
+   330
+  ],
+  [
+   13.6,
+   103.2,
+   23.85,
+   330
+  ],
+  [
+   14.8,
+   103.2,
+   23.85,
+   5600
+  ],
+  [
+   41.4,
+   103.2,
+   23.85,
+   5700
+  ],
+  [
+   42.4,
+   67.22,
+   26.72,
+   380
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   73.82,
+   34.97,
+   380
+  ],
+  [
+   61.8,
+   116.4,
+   40.35,
+   5600
+  ],
+  [
+   94,
+   116.4,
+   40.35,
+   6000
+  ],
+  [
+   120,
+   116.4,
+   40.35,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SHADIAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Shadian, Yunnan, 1324 H"
+    ],
+    [
+     29.9,
+     "Belajar di masjid kampungnya"
+    ],
+    [
+     38.4,
+     "Melanjutkan ke maktab perguruan Islam"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "AL-AZHAR",
+   "items": [
+    [
+     43.6,
+     "Dihantar ke al-Azhar, 1350 H"
+    ],
+    [
+     46.7,
+     "Belajar bahasa Arab dan ilmu Islam"
+    ],
+    [
+     49.7,
+     "★ Menterjemah kitab Konfusius ke bahasa Arab"
+    ],
+    [
+     52.8,
+     "Terbit di Kaherah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "UNIVERSITI PEKING",
+   "items": [
+    [
+     61.8,
+     "Pulang ke China"
+    ],
+    [
+     66.7,
+     "Mengajar bahasa Arab di Universiti Peking"
+    ],
+    [
+     71.5,
+     "Mengasaskan pengajian bahasa Arab di sana"
+    ],
+    [
+     76.4,
+     "Menterjemah kitab sejarah dari Arab ke Cina"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TERJEMAHAN AL-QUR'AN",
+   "items": [
+    [
+     80.5,
+     "★ Menterjemah makna al-Qur'an ke bahasa Cina"
+    ],
+    [
+     85.5,
+     "Bahasa yang jelas dan indah"
+    ],
+    [
+     90.4,
+     "Sebahagiannya terbit ketika beliau hidup"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Beijing, 1398 H"
+    ],
+    [
+     98.8,
+     "Terjemahan lengkapnya terbit 1401 H"
+    ],
+    [
+     103.2,
+     "★ Dibaca Muslim China hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1324 H",
+     "Ma Jian lahir di Shadian",
+     1
+    ],
+    [
+     "1350 H",
+     "Berangkat ke al-Azhar",
+     1
+    ],
+    [
+     "1365 H",
+     "Mula mengajar di Universiti Peking"
+    ],
+    [
+     "1398 H",
+     "Syeikh Ma Jian wafat di Beijing",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Yunnan|guru awalnya",
+    "Ulama al-Azhar|Kaherah"
+   ],
+   "murid": [
+    "Pelajar bahasa Arab|Universiti Peking",
+    "Pembaca terjemahannya|di seluruh China"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Terjemahan lengkap al-Qur'an oleh Ma Jian terbit pada 1401 H (1981 M), tiga tahun selepas beliau wafat. Beliau juga menterjemah kitab Konfusius ke bahasa Arab."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "TERJEMAHAN MA JIAN",
+   "ar": "古蘭經",
+   "tr": "\"Al-Qur'an dalam bahasa Cina: terjemahan Ma Jian yang dibaca jutaan Muslim China.\"",
+   "src": "Terbit 1401 H (1981 M)"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "古蘭經",
+     "Terjemahan al-Qur'an",
+     "Bahasa Cina",
+     0
+    ],
+    [
+     "论语",
+     "Terjemahan Lunyu",
+     "Bahasa Arab",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 74,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1324 – 1398 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Terjemahan membuka pintu al-Qur'an kepada sesuatu bangsa",
+    "Ilmu bahasa ialah jambatan antara umat",
+    "Amal ilmu terus mengalir selepas wafat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1324,
+  "end": 1398,
+  "unit": "H",
+  "markers": [
+   [
+    1324,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1398,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1324,
+   1350,
+   1365,
+   1398
+  ],
+  "keys": [
+   [
+    0,
+    1324
+   ],
+   [
+    21,
+    1324
+   ],
+   [
+    34,
+    1340
+   ],
+   [
+    43.6,
+    1350
+   ],
+   [
+    61.8,
+    1365
+   ],
+   [
+    80.5,
+    1385
+   ],
+   [
+    94.5,
+    1398
+   ],
+   [
+    120,
+    1398
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kami menurunkannya",
+   "sebagai al-Qur'an berbahasa Arab",
+   "agar kamu memahaminya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Yusuf, ayat 2",
+  "next": {
+   "label": "EPISOD 259",
+   "lines": [
+    "Seorang lagi",
+    "pelita dari",
+    "negeri China"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nAl-Qur'an diterjemahnya ke bahasa Cina, Konfusius ke bahasa Arab."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh enam, episod dua ratus lima puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ma Jian**, rahimahullah — penterjemah al-Qur'an ke bahasa Cina."
+  ],
+  [
+   "Anak shadian",
+   "0:21–0:42",
+   "Beliau lahir di Shadian, Yunnan, pada tahun seribu tiga ratus dua puluh empat Hijrah. Beliau belajar di masjid kampungnya, lalu melanjutkan ke maktab perguruan Islam."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1324 H: Ma Jian lahir di Shadian. 1350 H: Berangkat ke al-Azhar. 1365 H: Mula mengajar di Universiti Peking. 1398 H: Syeikh Ma Jian wafat di Beijing."
+  ],
+  [
+   "Al-azhar",
+   "0:42–0:56",
+   "Pada tahun seribu tiga ratus lima puluh Hijrah beliau dihantar ke al-Azhar. Di sana beliau belajar bahasa Arab dan ilmu Islam, serta menterjemah kitab Konfusius ke bahasa Arab."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Yunnan, Ulama al-Azhar. Antara murid beliau: Pelajar bahasa Arab, Pembaca terjemahannya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Universiti peking",
+   "1:00–1:20",
+   "Beliau pulang ke China dan mengajar bahasa Arab di Universiti Peking, mengasaskan pengajian bahasa Arab di sana, dan menterjemah kitab sejarah dari Arab ke Cina."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Terjemahan lengkap al-Qur'an oleh Ma Jian terbit pada 1401 H (1981 M), tiga tahun selepas beliau wafat. Beliau juga menterjemah kitab Konfusius ke bahasa Arab."
+  ],
+  [
+   "Terjemahan al-qur'an",
+   "1:20–1:34",
+   "Beliau menterjemah makna al-Qur'an ke bahasa Cina dengan bahasa yang jelas dan indah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Beijing pada tahun seribu tiga ratus sembilan puluh lapan Hijrah. Terjemahan lengkapnya terbit tiga tahun kemudian, dan dibaca Muslim China hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Terjemahan membuka pintu al-Qur'an kepada sesuatu bangsa 2. Ilmu bahasa ialah jambatan antara umat 3. Amal ilmu terus mengalir selepas wafat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"* / /\nEpisod seterusnya: seorang lagi pelita dari negeri China."
+  ]
+ ],
+ "pron": "**Ma Jian** (Ma Jian), **Shadian** (Sya-dian), **Lunyu** (Lun-yu).",
+ "notes": [
+  "Muhammad Makin Ma Jian; lahir 1906 M (1324 H) di Shadian, Yunnan; wafat 1978 M (1398 H) di Beijing.",
+  "Di al-Azhar 1931–1939 M; terjemahan *Lunyu* (Analects) ke bahasa Arab terbit di Kaherah 1935 M; terjemahan lengkap al-Qur'an terbit 1981 M.",
+  "Ayat Yusuf 2."
+ ],
+ "refs": "Kajian tentang Ma Jian dalam *Journal of Qur'anic Studies*; Ma Jian, mukadimah terjemahan al-Qur'an (1981).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama Yunnan lulusan al-Azhar yang mengajar bahasa Arab di Universiti Peking. Beliau menterjemah al-Qur'an ke bahasa Cina, dan kitab Konfusius ke bahasa Arab.\n\nInilah Syeikh Ma Jian rahimahullah.\n\n\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 258\nIkuti untuk episod seterusnya.\n\n#majian #terjemahanalquran #yunnan #islamchina #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penterjemah Kalam Allah ke Bahasa Cina: Syeikh Ma Jian rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Shadian di Yunnan lahirlah Ma Jian, lalu menuntut ia hingga ke al-Azhar.\n\nSyahdan diterjemahnya kitab Konfusius ke bahasa Arab, lalu pulang mengajar bahasa Arab di Peking.\n\nHatta diterjemahnya makna al-Qur'an ke bahasa Cina, dibaca orang setelah wafatnya.\n\n\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 258\n#majian #hikayatulama #mengenalulama #china #alquran"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 258",
+  "ar": "محمد مكين ما جيان",
+  "t1": "Syeikh ",
+  "t2": "Ma Jian",
+  "tag": "Penterjemah al-Qur'an",
+  "years": "1324 – 1398 H",
+  "doa": "rahimahullah",
+  "cam": [
+   73.82,
+   31.35,
+   322
+  ],
+  "hl": [
+   "156",
+   "818"
+  ],
+  "pts": {
+   "Shadian": [
+    103.2,
+    23.4
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Beijing": [
+    116.4,
+    39.9
+   ]
+  },
+  "route": [
+   "Shadian",
+   "Kaherah",
+   "Beijing"
+  ],
+  "star": "Beijing",
+  "off": {
+   "Shadian": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ],
+   "Beijing": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
