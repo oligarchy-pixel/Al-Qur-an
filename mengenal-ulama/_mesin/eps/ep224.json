@@ -1,0 +1,660 @@
+{
+ "v": 2,
+ "n": 224,
+ "slug": "ep224-syeikh-rahmatullah-al-kairanawi",
+ "epLabel": "MUSIM 23 · EPISOD 224",
+ "epTitle": "Episod 224",
+ "seriesSub": "Musim kedua puluh tiga · pelita Benua Hindi",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Rahmatullah al-Kairanawi",
+  "sub": "rahimahullah · Pengasas Madrasah Saulatiyah, Makkah",
+  "medal": "الكيرانوي",
+  "bioAr": "رحمة الله الكيرانوي",
+  "hsize": 40
+ },
+ "fullname": "Rahmatullah bin Khalil ar-Rahman al-'Utsmani al-Kairanawi al-Hindi",
+ "bio": [
+  [
+   "Nama",
+   "Rahmatullah bin Khalil"
+  ],
+  [
+   "Lahir",
+   "1233 H · Kairana"
+  ],
+  [
+   "Wafat",
+   "1308 H · Makkah"
+  ],
+  [
+   "Madrasah",
+   "Saulatiyah"
+  ],
+  [
+   "Karya",
+   "Izhar al-Haqq"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Madrasah yang diasaskannya di Makkah",
+   "melahirkan ramai",
+   "ulama Nusantara."
+  ],
+  "globe": [
+   87.2,
+   24.4
+  ],
+  "points": [
+   [
+    77.2,
+    29.39
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    77.2,
+    29.39
+   ],
+   "label": "Kairana · tempat lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    78.01,
+    27.18
+   ],
+   "label": "Agra · perdebatan 1270 H",
+   "hl": "356"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · Madrasah Saulatiyah",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · 1308 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   87.2,
+   24.4,
+   330
+  ],
+  [
+   12.2,
+   82.2,
+   26.89,
+   330
+  ],
+  [
+   13.6,
+   77.2,
+   29.84,
+   330
+  ],
+  [
+   14.8,
+   77.2,
+   29.84,
+   5600
+  ],
+  [
+   41.4,
+   77.2,
+   29.84,
+   5700
+  ],
+  [
+   42.4,
+   77.61,
+   28.29,
+   3445
+  ],
+  [
+   43.6,
+   78.01,
+   27.63,
+   5500
+  ],
+  [
+   59.4,
+   78.01,
+   27.63,
+   5600
+  ],
+  [
+   60.2,
+   58.92,
+   24.3,
+   380
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   120,
+   39.83,
+   21.87,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KAIRANA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kairana, India, 1233 H"
+    ],
+    [
+     25.7,
+     "Keturunan Sayyidina 'Utsman bin 'Affan"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     34.2,
+     "Belajar di Delhi dan Lucknow"
+    ],
+    [
+     38.4,
+     "Mahir bahasa Arab, Parsi dan perbandingan agama"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "PERDEBATAN AGRA",
+   "items": [
+    [
+     43.6,
+     "Mubaligh Kristian giat berdakwah di India"
+    ],
+    [
+     46.7,
+     "Berdebat dengan paderi Pfander di Agra, 1270 H"
+    ],
+    [
+     49.7,
+     "Perdebatan itu masyhur dalam sejarah India"
+    ],
+    [
+     52.8,
+     "Dikenali sebagai pembela akidah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HIJRAH KE MAKKAH",
+   "items": [
+    [
+     61.8,
+     "Selepas peristiwa 1857 M, diburu British"
+    ],
+    [
+     65.5,
+     "Berhijrah ke Makkah"
+    ],
+    [
+     69.1,
+     "★ Mengarang Izhar al-Haqq, 1280 H"
+    ],
+    [
+     72.8,
+     "Ditulis atas jemputan Sultan 'Uthmaniyyah"
+    ],
+    [
+     76.4,
+     "Mengasaskan Madrasah Saulatiyah, 1291 H"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MADRASAH SAULATIYAH",
+   "items": [
+    [
+     80.5,
+     "Dinamai sempena dermawan Saulat an-Nisa'"
+    ],
+    [
+     85.5,
+     "Pelajar dari India, Jawi dan Afrika"
+    ],
+    [
+     90.4,
+     "Ramai ulama Nusantara belajar di sana"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Makkah, 1308 H"
+    ],
+    [
+     97.4,
+     "Dikebumikan di perkuburan Ma'la"
+    ],
+    [
+     100.3,
+     "Madrasah Saulatiyah masih berdiri"
+    ],
+    [
+     103.2,
+     "★ Izhar al-Haqq diterjemah ke pelbagai bahasa"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1233 H",
+     "Rahmatullah lahir di Kairana",
+     1
+    ],
+    [
+     "1273 H",
+     "Peristiwa 1857 M di India"
+    ],
+    [
+     "1291 H",
+     "Madrasah Saulatiyah diasaskan di Makkah",
+     1
+    ],
+    [
+     "1308 H",
+     "Syeikh Rahmatullah wafat di Makkah",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Delhi|hadith dan fiqh",
+    "Ulama Lucknow|bahasa dan ilmu aqli"
+   ],
+   "murid": [
+    "Ulama Saulatiyah|generasi pengajar",
+    "Pelajar Jawi|dari Nusantara"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Madrasah Saulatiyah di Makkah dinamai sempena Saulat an-Nisa' Begum, seorang dermawan wanita dari Calcutta yang membiayai pembinaannya."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "IZHAR AL-HAQQ",
+   "ar": "إِظْهَارُ الْحَقِّ",
+   "tr": "\"Menzahirkan kebenaran: kitab perbandingan agama yang ditulis dengan hujah ilmiah.\"",
+   "src": "Kitab Izhar al-Haqq, 1280 H"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "إظهار|الحق",
+     "Izhar al-Haqq",
+     "Perbandingan agama",
+     0
+    ],
+    [
+     "إزالة|الأوهام",
+     "Izalat al-Auham",
+     "Risalah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 75,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1233 – 1308 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Pertahankan akidah dengan ilmu dan hujah",
+    "Hijrah boleh membuka jalan dakwah baharu",
+    "Wakaf pendidikan memberi pahala berpanjangan"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1233,
+  "end": 1308,
+  "unit": "H",
+  "markers": [
+   [
+    1233,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1308,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1233,
+   1270,
+   1280,
+   1291,
+   1308
+  ],
+  "keys": [
+   [
+    0,
+    1233
+   ],
+   [
+    21,
+    1233
+   ],
+   [
+    34,
+    1250
+   ],
+   [
+    43.6,
+    1270
+   ],
+   [
+    61.8,
+    1280
+   ],
+   [
+    80.5,
+    1291
+   ],
+   [
+    94.5,
+    1308
+   ],
+   [
+    120,
+    1308
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "pembela akidah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ"
+  ],
+  "tr": [
+   "\"Serulah ke jalan Tuhanmu",
+   "dengan hikmah",
+   "dan nasihat yang baik.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 125",
+  "next": {
+   "label": "EPISOD 225",
+   "lines": [
+    "Wafat sebelum empat puluh,",
+    "meninggalkan",
+    "lebih seratus kitab"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nMadrasah yang diasaskannya di Makkah melahirkan ramai ulama Nusantara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tiga — Pelita Benua Hindi — episod dua ratus dua puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Rahmatullah al-Kairanawi**, rahimahullah — pengasas Madrasah Saulatiyah, Makkah."
+  ],
+  [
+   "Anak kairana",
+   "0:21–0:42",
+   "Beliau lahir di Kairana, India, pada tahun seribu dua ratus tiga puluh tiga Hijrah, keturunan Sayyidina 'Utsman bin 'Affan. Beliau menghafal al-Qur'an sejak kecil, belajar di Delhi dan Lucknow, dan mahir bahasa Arab, Parsi serta perbandingan agama."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1233 H: Rahmatullah lahir di Kairana. 1273 H: Peristiwa 1857 M di India. 1291 H: Madrasah Saulatiyah diasaskan di Makkah. 1308 H: Syeikh Rahmatullah wafat di Makkah."
+  ],
+  [
+   "Perdebatan agra",
+   "0:42–0:56",
+   "Ketika mubaligh Kristian giat di India, beliau berdebat dengan paderi Pfander di Agra pada tahun seribu dua ratus tujuh puluh Hijrah, dan dikenali sebagai pembela akidah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Delhi, Ulama Lucknow. Antara murid beliau: Ulama Saulatiyah, Pelajar Jawi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta pembela akidah."
+  ],
+  [
+   "Hijrah ke makkah",
+   "1:00–1:20",
+   "Selepas peristiwa 1857 Masihi, beliau diburu British lalu berhijrah ke Makkah. Di sana beliau mengarang Izhar al-Haqq atas jemputan Sultan 'Uthmaniyyah, dan mengasaskan Madrasah Saulatiyah pada tahun seribu dua ratus sembilan puluh satu Hijrah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Madrasah Saulatiyah di Makkah dinamai sempena Saulat an-Nisa' Begum, seorang dermawan wanita dari Calcutta yang membiayai pembinaannya."
+  ],
+  [
+   "Madrasah saulatiyah",
+   "1:20–1:34",
+   "Madrasah itu dinamai sempena dermawan Saulat an-Nisa'. Pelajar datang dari India, Jawi dan Afrika, dan ramai ulama Nusantara belajar di sana."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Makkah pada tahun seribu tiga ratus lapan Hijrah dan dikebumikan di Ma'la. Madrasah Saulatiyah masih berdiri hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Pertahankan akidah dengan ilmu dan hujah 2. Hijrah boleh membuka jalan dakwah baharu 3. Wakaf pendidikan memberi pahala berpanjangan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"* / /\nEpisod seterusnya: wafat sebelum empat puluh, meninggalkan lebih seratus kitab."
+  ]
+ ],
+ "pron": "**al-Kairanawi** (al-Kai-ra-na-wi), **Saulatiyah** (Sau-la-ti-yah), **Izhar al-Haqq** (Iz-har al-Haqq).",
+ "notes": [
+  "Rahmatullah al-Kairanawi; lahir 1233 H (1818 M) di Kairana; wafat 1308 H (1891 M) di Makkah.",
+  "Perdebatan dengan Karl Pfander di Agra pada 1854 M (1270 H).",
+  "*Izhar al-Haqq* ditulis 1280 H; Madrasah Saulatiyah diasaskan 1291 H (1874 M).",
+  "Ayat an-Nahl 125."
+ ],
+ "refs": "'Abd al-Hayy al-Hasani, *Nuzhat al-Khawathir*; M. Salim, mukadimah tahqiq *Izhar al-Haqq*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama India yang mempertahankan akidah dalam perdebatan Agra, lalu berhijrah ke Makkah dan mengasaskan Madrasah Saulatiyah. Ramai ulama Nusantara pernah belajar di sana.\n\nInilah Syeikh Rahmatullah al-Kairanawi rahimahullah.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 224\nIkuti untuk episod seterusnya.\n\n#rahmatullahalkairanawi #saulatiyah #makkah #india #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Kairana Pengasas Madrasah Saulatiyah di Tanah Suci: Syeikh Rahmatullah al-Kairanawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Kairana di benua Hindi lahirlah Rahmatullah, zuriat Sayyidina 'Utsman.\n\nSyahdan dipertahankannya akidah dalam perdebatan di Agra, lalu berhijrahlah ia ke Makkah.\n\nHatta didirikannya Madrasah Saulatiyah, tempat anak-anak Jawi menuntut ilmu di Tanah Suci.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 224\n#alkairanawi #hikayatulama #mengenalulama #makkah #india"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 224",
+  "ar": "رحمة الله الكيرانوي",
+  "t1": "Syeikh ",
+  "t2": "Rahmatullah al-Kairanawi",
+  "tag": "Pengasas Saulatiyah",
+  "years": "1233 – 1308 H",
+  "doa": "rahimahullah",
+  "cam": [
+   58.92,
+   25.11,
+   649
+  ],
+  "hl": [
+   "356",
+   "682"
+  ],
+  "pts": {
+   "Kairana": [
+    77.2,
+    29.39
+   ],
+   "Agra": [
+    78.01,
+    27.18
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Kairana",
+   "Agra",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Kairana": [
+    -14,
+    8,
+    "right"
+   ],
+   "Agra": [
+    16,
+    8,
+    "left"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
