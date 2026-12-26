@@ -1,0 +1,664 @@
+{
+ "v": 2,
+ "n": 231,
+ "slug": "ep231-syeikh-muhammad-zakariyya-al-kandahlawi",
+ "epLabel": "MUSIM 23 · EPISOD 231",
+ "epTitle": "Episod 231",
+ "seriesSub": "Musim kedua puluh tiga · pelita Benua Hindi",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Zakariyya al-Kandahlawi",
+  "sub": "rahimahullah · Pengarang Fadha'il A'mal",
+  "medal": "الكاندهلوي",
+  "bioAr": "محمد زكريا الكاندهلوي",
+  "hsize": 40
+ },
+ "fullname": "Muhammad Zakariyya bin Muhammad Yahya al-Kandahlawi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad Zakariyya"
+  ],
+  [
+   "Lahir",
+   "1315 H · Kandhla"
+  ],
+  [
+   "Wafat",
+   "1402 H · Madinah"
+  ],
+  [
+   "Jawatan",
+   "Syaikh al-Hadith"
+  ],
+  [
+   "Karya",
+   "Fadha'il A'mal"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Kitab Fadha'il A'malnya",
+   "dibaca di masjid-masjid",
+   "seluruh dunia."
+  ],
+  "globe": [
+   87.3,
+   24.3
+  ],
+  "points": [
+   [
+    77.27,
+    29.32
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    77.27,
+    29.32
+   ],
+   "label": "Kandhla · tempat lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    77.55,
+    29.96
+   ],
+   "label": "Saharanpur · menuntut ilmu",
+   "hl": "356"
+  },
+  "c": {
+   "ll": [
+    77.55,
+    29.96
+   ],
+   "label": "Saharanpur · Syaikh al-Hadith",
+   "hl": "356"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 1402 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   87.3,
+   24.3,
+   330
+  ],
+  [
+   12.2,
+   82.28,
+   26.81,
+   330
+  ],
+  [
+   13.6,
+   77.27,
+   29.77,
+   330
+  ],
+  [
+   14.8,
+   77.27,
+   29.77,
+   5600
+  ],
+  [
+   41.4,
+   77.27,
+   29.77,
+   5700
+  ],
+  [
+   42.4,
+   77.41,
+   29.64,
+   4800
+  ],
+  [
+   43.6,
+   77.55,
+   30.41,
+   5500
+  ],
+  [
+   59.4,
+   77.55,
+   30.41,
+   5600
+  ],
+  [
+   61.8,
+   77.55,
+   30.41,
+   5600
+  ],
+  [
+   94,
+   77.55,
+   30.41,
+   6000
+  ],
+  [
+   94.8,
+   58.58,
+   27.21,
+   380
+  ],
+  [
+   95.6,
+   39.61,
+   24.92,
+   5400
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KANDHLA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kandhla, India, 1315 H"
+    ],
+    [
+     25.7,
+     "Ayahnya, Muhammad Yahya, ulama hadith"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     34.2,
+     "Dididik di Gangoh bersama ayahnya"
+    ],
+    [
+     38.4,
+     "Rasyid Ahmad al-Gangohi mendoakannya"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MAZHAHIR 'ULUM",
+   "items": [
+    [
+     43.6,
+     "Belajar di Mazhahir 'Ulum Saharanpur"
+    ],
+    [
+     48.2,
+     "Berguru dengan Khalil Ahmad as-Saharanpuri"
+    ],
+    [
+     52.8,
+     "Membantu gurunya menulis Badzl al-Majhud"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SYAIKH AL-HADITH",
+   "items": [
+    [
+     61.8,
+     "Menjadi Syaikh al-Hadith Saharanpur"
+    ],
+    [
+     65.5,
+     "Mengajar Bukhari dan Abu Dawud puluhan tahun"
+    ],
+    [
+     69.1,
+     "★ Mengarang Aujaz al-Masalik"
+    ],
+    [
+     72.8,
+     "Syarah Muwaththa' Imam Malik"
+    ],
+    [
+     76.4,
+     "Menulis risalah Fadha'il A'mal"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "FADHA'IL A'MAL",
+   "items": [
+    [
+     80.5,
+     "Kelebihan al-Qur'an, solat, zikir dan selawat"
+    ],
+    [
+     85.5,
+     "Dibaca dalam halaqah di masjid"
+    ],
+    [
+     90.4,
+     "Diterjemah ke banyak bahasa, termasuk Melayu"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Berhijrah ke Madinah"
+    ],
+    [
+     97.4,
+     "Wafat di Madinah, 1402 H"
+    ],
+    [
+     100.3,
+     "Dikebumikan di Baqi'"
+    ],
+    [
+     103.2,
+     "★ Karyanya dibaca di seluruh dunia"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1315 H",
+     "Muhammad Zakariyya lahir",
+     1
+    ],
+    [
+     "1345 H",
+     "Badzl al-Majhud siap di Madinah"
+    ],
+    [
+     "1363 H",
+     "Bapa saudaranya Muhammad Ilyas wafat"
+    ],
+    [
+     "1402 H",
+     "Syeikh Zakariyya wafat di Madinah",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Khalil Ahmad|as-Saharanpuri",
+    "Muhammad Yahya|ayahnya"
+   ],
+   "murid": [
+    "Muhammad Yusuf|al-Kandahlawi",
+    "Ulama hadith|dari India hingga Afrika"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh Zakariyya membantu gurunya, Khalil Ahmad as-Saharanpuri, menulis Badzl al-Majhud, dan kemudian menulis mukadimahnya sendiri yang panjang."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AUJAZ AL-MASALIK",
+   "ar": "أَوْجَزُ الْمَسَالِكِ إِلَى مُوَطَّأِ مَالِكٍ",
+   "tr": "\"Jalan paling ringkas kepada Muwaththa' Imam Malik: syarah besar karya Syeikh Zakariyya.\"",
+   "src": "Kitab Aujaz al-Masalik"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أوجز|المسالك",
+     "Aujaz al-Masalik",
+     "Syarah Muwaththa'",
+     0
+    ],
+    [
+     "فضائل|الأعمال",
+     "Fadha'il A'mal",
+     "Kelebihan amal",
+     1
+    ],
+    [
+     "الأبواب|والتراجم",
+     "Al-Abwab wa at-Tarajim",
+     "Bukhari",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 87,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1315 – 1402 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Berkhidmat kepada guru membuka pintu ilmu",
+    "Galakkan amal soleh dengan kelebihannya",
+    "Sampaikan hadith dalam bahasa umat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1315,
+  "end": 1402,
+  "unit": "H",
+  "markers": [
+   [
+    1315,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1402,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1315,
+   1345,
+   1402
+  ],
+  "keys": [
+   [
+    0,
+    1315
+   ],
+   [
+    21,
+    1315
+   ],
+   [
+    34,
+    1328
+   ],
+   [
+    43.6,
+    1335
+   ],
+   [
+    61.8,
+    1345
+   ],
+   [
+    80.5,
+    1380
+   ],
+   [
+    94.5,
+    1402
+   ],
+   [
+    120,
+    1402
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "hadith Nabi ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا"
+  ],
+  "tr": [
+   "\"Apa yang dibawa Rasul kepadamu,",
+   "ambillah; dan apa yang dilarangnya,",
+   "tinggalkanlah.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hasyr, ayat 7",
+  "next": {
+   "label": "EPISOD 232",
+   "lines": [
+    "Pengarang",
+    "Hayat ash-Shahabah,",
+    "kisah para sahabat"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nKitab Fadha'il A'malnya dibaca di masjid-masjid seluruh dunia."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tiga, episod dua ratus tiga puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Zakariyya al-Kandahlawi**, rahimahullah — pengarang Fadha'il A'mal."
+  ],
+  [
+   "Anak kandhla",
+   "0:21–0:42",
+   "Beliau lahir di Kandhla, India, pada tahun seribu tiga ratus lima belas Hijrah. Ayahnya, Muhammad Yahya, ulama hadith. Beliau menghafal al-Qur'an sejak kecil dan dididik di Gangoh bersama ayahnya."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1315 H: Muhammad Zakariyya lahir. 1345 H: Badzl al-Majhud siap di Madinah. 1363 H: Bapa saudaranya Muhammad Ilyas wafat. 1402 H: Syeikh Zakariyya wafat di Madinah."
+  ],
+  [
+   "Mazhahir 'ulum",
+   "0:42–0:56",
+   "Beliau belajar di Mazhahir 'Ulum Saharanpur, berguru dengan Khalil Ahmad as-Saharanpuri, dan membantu gurunya menulis Badzl al-Majhud."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Khalil Ahmad, Muhammad Yahya. Antara murid beliau: Muhammad Yusuf, Ulama hadith."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta hadith Nabi ﷺ."
+  ],
+  [
+   "Syaikh al-hadith",
+   "1:00–1:20",
+   "Beliau menjadi Syaikh al-Hadith Saharanpur, mengajar Bukhari dan Abu Dawud puluhan tahun. Beliau mengarang Aujaz al-Masalik, syarah Muwaththa', dan risalah-risalah Fadha'il A'mal."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh Zakariyya membantu gurunya, Khalil Ahmad as-Saharanpuri, menulis Badzl al-Majhud, dan kemudian menulis mukadimahnya sendiri yang panjang."
+  ],
+  [
+   "Fadha'il a'mal",
+   "1:20–1:34",
+   "Fadha'il A'mal menghimpun kelebihan al-Qur'an, solat, zikir dan selawat. Ia dibaca dalam halaqah di masjid dan diterjemah ke banyak bahasa, termasuk bahasa Melayu."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau berhijrah ke Madinah dan wafat di sana pada tahun seribu empat ratus dua Hijrah, lalu dikebumikan di Baqi'."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Berkhidmat kepada guru membuka pintu ilmu 2. Galakkan amal soleh dengan kelebihannya 3. Sampaikan hadith dalam bahasa umat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"* / /\nEpisod seterusnya: pengarang Hayat ash-Shahabah, kisah para sahabat."
+  ]
+ ],
+ "pron": "**al-Kandahlawi** (al-Kan-dah-la-wi), **Fadha'il A'mal** (Fa-dha-'il A'-mal), **Aujaz** (Au-jaz).",
+ "notes": [
+  "Muhammad Zakariyya al-Kandahlawi; lahir 1315 H (1898 M) di Kandhla; wafat 1402 H (1982 M) di Madinah; dikebumikan di Baqi'.",
+  "Karya: *Aujaz al-Masalik*, *al-Abwab wa at-Tarajim*, *Fadha'il A'mal*.",
+  "Ayat al-Hasyr 7."
+ ],
+ "refs": "Muhammad Zakariyya, *Aap Beeti* (riwayat diri); Abu al-Hasan 'Ali an-Nadwi, *Hadhrat Shaikh al-Hadith*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nSyaikh al-Hadith Saharanpur yang mengarang Aujaz al-Masalik dan Fadha'il A'mal. Kitabnya dibaca dalam halaqah di masjid-masjid seluruh dunia, termasuk Nusantara.\n\nInilah Syeikh Zakariyya al-Kandahlawi rahimahullah.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 231\nIkuti untuk episod seterusnya.\n\n#zakariyyaalkandahlawi #fadhailamal #hadith #madinah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Syaikh al-Hadith Pengarang Kelebihan Amal yang Bersemadi di Baqi': Syeikh Muhammad Zakariyya al-Kandahlawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Kandhla lahirlah Muhammad Zakariyya, anak seorang alim hadith.\n\nSyahdan berkhidmatlah ia kepada gurunya Khalil Ahmad, lalu menjadi guru hadith di Saharanpur.\n\nHatta dikarangnya Fadha'il A'mal, dibaca orang di masjid-masjid hingga ke tanah Melayu.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 231\n#kandahlawi #hikayatulama #mengenalulama #madinah #hadith"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 231",
+  "ar": "محمد زكريا الكاندهلوي",
+  "t1": "Syeikh ",
+  "t2": "Zakariyya al-Kandahlawi",
+  "tag": "Syaikh al-Hadith",
+  "years": "1315 – 1402 H",
+  "doa": "rahimahullah",
+  "cam": [
+   58.58,
+   26.91,
+   653
+  ],
+  "hl": [
+   "356",
+   "682"
+  ],
+  "pts": {
+   "Kandhla": [
+    77.27,
+    29.32
+   ],
+   "Saharanpur": [
+    77.55,
+    29.96
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Kandhla",
+   "Saharanpur",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Kandhla": [
+    -14,
+    8,
+    "right"
+   ],
+   "Saharanpur": [
+    16,
+    8,
+    "left"
+   ],
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
