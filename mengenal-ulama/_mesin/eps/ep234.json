@@ -1,0 +1,686 @@
+{
+ "v": 2,
+ "n": 234,
+ "slug": "ep234-syeikh-aq-syamsuddin",
+ "epLabel": "MUSIM 24 · EPISOD 234",
+ "epTitle": "Episod 234",
+ "seriesSub": "Musim kedua puluh empat · pelita Anatolia dan Balkan",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Aq Syamsuddin",
+  "sub": "rahimahullah · Guru Sultan Muhammad al-Fatih",
+  "medal": "آق شمس الدين",
+  "bioAr": "محمد بن حمزة آق شمس الدين"
+ },
+ "fullname": "Muhammad bin Hamzah ad-Dimasyqi ar-Rumi, Aq Syamsuddin",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Hamzah"
+  ],
+  [
+   "Lahir",
+   "792 H · Damsyik"
+  ],
+  [
+   "Wafat",
+   "863 H · Göynük"
+  ],
+  [
+   "Gelaran",
+   "Aq Syamsuddin"
+  ],
+  [
+   "Murid",
+   "Sultan al-Fatih"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Guru yang membesarkan",
+   "penakluk",
+   "Konstantinopel."
+  ],
+  "globe": [
+   46.3,
+   28.5
+  ],
+  "points": [
+   [
+    36.29,
+    33.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    35.83,
+    40.65
+   ],
+   "label": "Amasya · menuntut ilmu",
+   "hl": "792"
+  },
+  "c": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Konstantinopel · 857 H",
+   "hl": "792"
+  },
+  "d": {
+   "ll": [
+    30.78,
+    40.4
+   ],
+   "label": "Göynük · 863 H",
+   "hl": "792"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.3,
+   28.5,
+   330
+  ],
+  [
+   12.2,
+   41.3,
+   31.0,
+   330
+  ],
+  [
+   13.6,
+   36.29,
+   33.96,
+   330
+  ],
+  [
+   14.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   41.4,
+   36.29,
+   33.96,
+   5700
+  ],
+  [
+   42.4,
+   36.06,
+   37.08,
+   1638
+  ],
+  [
+   43.6,
+   35.83,
+   41.1,
+   5500
+  ],
+  [
+   59.4,
+   35.83,
+   41.1,
+   5600
+  ],
+  [
+   60.2,
+   32.41,
+   40.83,
+   1693
+  ],
+  [
+   61.8,
+   28.98,
+   41.46,
+   5600
+  ],
+  [
+   94,
+   28.98,
+   41.46,
+   6000
+  ],
+  [
+   94.8,
+   29.88,
+   40.7,
+   3845
+  ],
+  [
+   95.6,
+   30.78,
+   40.85,
+   5400
+  ],
+  [
+   120,
+   30.78,
+   40.85,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DAMSYIK",
+   "items": [
+    [
+     21.5,
+     "Lahir di Damsyik, 792 H"
+    ],
+    [
+     25.7,
+     "Dibawa ayahnya ke Anatolia ketika kecil"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an pada usia tujuh"
+    ],
+    [
+     34.2,
+     "Belajar di Amasya dan Osmancik"
+    ],
+    [
+     38.4,
+     "Mengajar di madrasah ketika masih muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENCARI GURU",
+   "items": [
+    [
+     43.6,
+     "Meninggalkan madrasah untuk mendidik jiwa"
+    ],
+    [
+     48.2,
+     "Berguru dengan Haji Bayram Wali di Ankara"
+    ],
+    [
+     52.8,
+     "Menjadi pengganti gurunya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU SANG PUTERA",
+   "items": [
+    [
+     61.8,
+     "Mendidik Putera Muhammad sejak kecil"
+    ],
+    [
+     65.5,
+     "Menanam cita-cita membuka Konstantinopel"
+    ],
+    [
+     69.1,
+     "★ Hadir ketika kota itu dibuka, 857 H"
+    ],
+    [
+     72.8,
+     "Menemui makam Abu Ayyub al-Anshari"
+    ],
+    [
+     76.4,
+     "Diriwayatkan memimpin Jumaat pertama di Aya Sofya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "ILMU DAN PERUBATAN",
+   "items": [
+    [
+     80.5,
+     "Turut mendalami ilmu perubatan"
+    ],
+    [
+     85.5,
+     "Mengarang Maddat al-Hayat"
+    ],
+    [
+     90.4,
+     "Menulis tentang penyakit yang berjangkit"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Memilih pulang ke Göynük"
+    ],
+    [
+     97.4,
+     "Menolak jawatan di istana"
+    ],
+    [
+     100.3,
+     "Wafat di Göynük, 863 H"
+    ],
+    [
+     103.2,
+     "★ Makamnya diziarahi hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "792 H",
+     "Aq Syamsuddin lahir di Damsyik",
+     1
+    ],
+    [
+     "804 H",
+     "Pertempuran Ankara: Bayazid ditawan Timur"
+    ],
+    [
+     "857 H",
+     "Konstantinopel dibuka Sultan Muhammad al-Fatih",
+     1
+    ],
+    [
+     "863 H",
+     "Syeikh Aq Syamsuddin wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Haji Bayram Wali|syeikhnya di Ankara"
+   ],
+   "murid": [
+    "Sultan Muhammad al-Fatih|penakluk Konstantinopel",
+    "Hamdullah Hamdi|puteranya, penyair"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Dalam kitab Maddat al-Hayat, Aq Syamsuddin menulis bahawa penyakit berjangkit merebak melalui benih-benih halus yang tidak kelihatan oleh mata."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "GURU SANG PENAKLUK",
+   "ar": "فَلَنِعْمَ الْأَمِيرُ أَمِيرُهَا",
+   "tr": "\"Sebaik-baik pemimpin ialah pemimpinnya, dan sebaik-baik tentera ialah tenteranya.\"",
+   "src": "Hadith tentang pembukaan Konstantinopel, riwayat Ahmad"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مادة|الحياة",
+     "Maddat al-Hayat",
+     "Perubatan",
+     0
+    ],
+    [
+     "الرسالة|النورية",
+     "Ar-Risalah an-Nuriyyah",
+     "Tasawuf",
+     1
+    ],
+    [
+     "حل|المشكلات",
+     "Hall al-Musykilat",
+     "Akidah",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 71,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "792 – 863 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Guru yang baik membentuk cita-cita murid",
+    "Ilmu agama dan ilmu dunia saling melengkapi",
+    "Kemuliaan tidak memerlukan jawatan"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 792,
+  "end": 863,
+  "unit": "H",
+  "markers": [
+   [
+    792,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    863,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   792,
+   857,
+   863
+  ],
+  "keys": [
+   [
+    0,
+    792
+   ],
+   [
+    21,
+    792
+   ],
+   [
+    34,
+    805
+   ],
+   [
+    43.6,
+    830
+   ],
+   [
+    61.8,
+    857
+   ],
+   [
+    80.5,
+    860
+   ],
+   [
+    94.5,
+    863
+   ],
+   [
+    120,
+    863
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "guru yang ikhlas"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا"
+  ],
+  "tr": [
+   "\"Orang yang bersungguh-sungguh",
+   "pada jalan Kami, pasti Kami",
+   "tunjukkan jalan-jalan Kami.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-'Ankabut, ayat 69",
+  "next": {
+   "label": "EPISOD 235",
+   "lines": [
+    "Mufti Istanbul",
+    "yang merotan",
+    "putera sultan"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nGuru yang membesarkan penakluk Konstantinopel."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh empat — Pelita Anatolia dan Balkan — episod dua ratus tiga puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Aq Syamsuddin**, rahimahullah — guru Sultan Muhammad al-Fatih."
+  ],
+  [
+   "Anak damsyik",
+   "0:21–0:42",
+   "Beliau lahir di Damsyik pada tahun tujuh ratus sembilan puluh dua Hijrah, lalu dibawa ayahnya ke Anatolia ketika kecil. Beliau menghafal al-Qur'an pada usia tujuh tahun, belajar di Amasya dan Osmancik, dan mengajar di madrasah ketika masih muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "792 H: Aq Syamsuddin lahir di Damsyik. 804 H: Pertempuran Ankara: Bayazid ditawan Timur. 857 H: Konstantinopel dibuka Sultan Muhammad al-Fatih. 863 H: Syeikh Aq Syamsuddin wafat."
+  ],
+  [
+   "Mencari guru",
+   "0:42–0:56",
+   "Beliau meninggalkan madrasah untuk mendidik jiwa, berguru dengan Haji Bayram Wali di Ankara, lalu menjadi penggantinya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Haji Bayram Wali. Antara murid beliau: Sultan Muhammad al-Fatih, Hamdullah Hamdi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta guru yang ikhlas."
+  ],
+  [
+   "Guru sang putera",
+   "1:00–1:20",
+   "Beliau mendidik Putera Muhammad sejak kecil dan menanam cita-cita membuka Konstantinopel. Beliau hadir ketika kota itu dibuka pada tahun lapan ratus lima puluh tujuh Hijrah, dan menemui makam Abu Ayyub al-Anshari."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Dalam kitab Maddat al-Hayat, Aq Syamsuddin menulis bahawa penyakit berjangkit merebak melalui benih-benih halus yang tidak kelihatan oleh mata."
+  ],
+  [
+   "Ilmu dan perubatan",
+   "1:20–1:34",
+   "Beliau turut mendalami ilmu perubatan dan mengarang Maddat al-Hayat, yang menyentuh tentang penyakit berjangkit."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menolak jawatan di istana dan pulang ke Göynük, lalu wafat di sana pada tahun lapan ratus enam puluh tiga Hijrah. Makamnya diziarahi hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Guru yang baik membentuk cita-cita murid 2. Ilmu agama dan ilmu dunia saling melengkapi 3. Kemuliaan tidak memerlukan jawatan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"* / /\nEpisod seterusnya: mufti Istanbul yang merotan putera sultan."
+  ]
+ ],
+ "pron": "**Aq Syamsuddin** (Aq Syam-sud-din), **Göynük** (Goi-nuk), **Haji Bayram** (Ha-ji Bai-ram).",
+ "notes": [
+  "Muhammad bin Hamzah, Aq Syamsuddin (Akşemseddin); lahir 792 H (1390 M) di Damsyik; wafat 863 H (1459 M) di Göynük.",
+  "Konstantinopel dibuka 20 Jumada al-Ula 857 H (29 Mei 1453 M).",
+  "Kisah memimpin Jumaat pertama di Aya Sofya ialah riwayat yang masyhur; tulisan tentang benih penyakit sering disebut daripada *Maddat al-Hayat*.",
+  "Ayat al-'Ankabut 69."
+ ],
+ "refs": "Thasy Kubri Zadah, *asy-Syaqa'iq an-Nu'maniyyah*; kajian Ali İhsan Yurd tentang Akşemseddin.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nGuru Sultan Muhammad al-Fatih yang menanam cita-cita membuka Konstantinopel, lalu hadir ketika kota itu dibuka pada 857 H. Beliau juga menulis tentang ilmu perubatan.\n\nInilah Syeikh Aq Syamsuddin rahimahullah.\n\n\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 234\nIkuti untuk episod seterusnya.\n\n#aqsyamsuddin #muhammadalfatih #konstantinopel #turki #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Guru yang Membesarkan Penakluk Kota Konstantinopel: Syeikh Aq Syamsuddin rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Damsyik lahirlah Muhammad bin Hamzah, lalu dibawa ayahnya ke bumi Rum.\n\nSyahdan dididiknya Putera Muhammad sejak kecil, ditanamnya cita-cita membuka kota Konstantinopel.\n\nHatta tatkala kota itu dibuka, hadirlah ia, lalu ditemuinya makam Abu Ayyub al-Anshari.\n\n\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"\n\nMengenal Ulama Dunia · Musim 24 · Episod 234\n#aqsyamsuddin #hikayatulama #mengenalulama #alfatih #turki"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 234",
+  "ar": "محمد بن حمزة آق شمس الدين",
+  "t1": "Syeikh ",
+  "t2": "Aq Syamsuddin",
+  "tag": "Guru al-Fatih",
+  "years": "792 – 863 H",
+  "doa": "rahimahullah",
+  "cam": [
+   32.63,
+   36.96,
+   1690
+  ],
+  "hl": [
+   "760",
+   "792"
+  ],
+  "pts": {
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Amasya": [
+    35.83,
+    40.65
+   ],
+   "Istanbul": [
+    28.98,
+    41.01
+   ],
+   "Göynük": [
+    30.78,
+    40.4
+   ]
+  },
+  "route": [
+   "Damsyik",
+   "Amasya",
+   "Istanbul",
+   "Göynük"
+  ],
+  "star": "Göynük",
+  "off": {
+   "Damsyik": [
+    0,
+    -24,
+    "center"
+   ],
+   "Amasya": [
+    0,
+    30,
+    "center"
+   ],
+   "Istanbul": [
+    0,
+    -24,
+    "center"
+   ],
+   "Göynük": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
