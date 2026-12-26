@@ -1,0 +1,680 @@
+{
+ "v": 2,
+ "n": 232,
+ "slug": "ep232-syeikh-muhammad-yusuf-al-kandahlawi",
+ "epLabel": "MUSIM 23 · EPISOD 232",
+ "epTitle": "Episod 232",
+ "seriesSub": "Musim kedua puluh tiga · pelita Benua Hindi",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Muhammad Yusuf al-Kandahlawi",
+  "sub": "rahimahullah · Pengarang Hayat ash-Shahabah",
+  "medal": "محمد يوسف",
+  "bioAr": "محمد يوسف الكاندهلوي",
+  "hsize": 38
+ },
+ "fullname": "Muhammad Yusuf bin Muhammad Ilyas al-Kandahlawi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad Yusuf"
+  ],
+  [
+   "Lahir",
+   "1335 H · Kandhla"
+  ],
+  [
+   "Wafat",
+   "1384 H · Lahore"
+  ],
+  [
+   "Makam",
+   "Nizamuddin, Delhi"
+  ],
+  [
+   "Karya",
+   "Hayat ash-Shahabah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Kisah para sahabat",
+   "dihimpunnya",
+   "dalam tiga jilid."
+  ],
+  "globe": [
+   87.3,
+   24.3
+  ],
+  "points": [
+   [
+    77.27,
+    29.32
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    77.27,
+    29.32
+   ],
+   "label": "Kandhla · tempat lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    77.55,
+    29.96
+   ],
+   "label": "Saharanpur · menuntut ilmu",
+   "hl": "356"
+  },
+  "c": {
+   "ll": [
+    77.25,
+    28.59
+   ],
+   "label": "Nizamuddin, Delhi · berdakwah",
+   "hl": "356"
+  },
+  "d": {
+   "ll": [
+    74.35,
+    31.55
+   ],
+   "label": "Lahore · 1384 H",
+   "hl": "586"
+  }
+ },
+ "cams": [
+  [
+   0,
+   87.3,
+   24.3,
+   330
+  ],
+  [
+   12.2,
+   82.28,
+   26.81,
+   330
+  ],
+  [
+   13.6,
+   77.27,
+   29.77,
+   330
+  ],
+  [
+   14.8,
+   77.27,
+   29.77,
+   5600
+  ],
+  [
+   41.4,
+   77.27,
+   29.77,
+   5700
+  ],
+  [
+   42.4,
+   77.41,
+   29.64,
+   4800
+  ],
+  [
+   43.6,
+   77.55,
+   30.41,
+   5500
+  ],
+  [
+   59.4,
+   77.55,
+   30.41,
+   5600
+  ],
+  [
+   60.2,
+   77.4,
+   29.27,
+   4408
+  ],
+  [
+   61.8,
+   77.25,
+   29.04,
+   5600
+  ],
+  [
+   94,
+   77.25,
+   29.04,
+   6000
+  ],
+  [
+   94.8,
+   75.8,
+   30.07,
+   2441
+  ],
+  [
+   95.6,
+   74.35,
+   32.0,
+   5400
+  ],
+  [
+   120,
+   74.35,
+   32.0,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KANDHLA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kandhla, India, 1335 H"
+    ],
+    [
+     25.7,
+     "Putera Syeikh Muhammad Ilyas"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an pada usia sepuluh"
+    ],
+    [
+     34.2,
+     "Dibesarkan di Nizamuddin, Delhi"
+    ],
+    [
+     38.4,
+     "Belajar dengan ayah dan bapa saudaranya"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar di Mazhahir 'Ulum Saharanpur"
+    ],
+    [
+     48.2,
+     "Mendalami hadith dan sirah"
+    ],
+    [
+     52.8,
+     "Mula mengarang syarah Ma'ani al-Atsar"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HAYAT ASH-SHAHABAH",
+   "items": [
+    [
+     61.8,
+     "Mengambil alih dakwah ayahnya, 1363 H"
+    ],
+    [
+     65.5,
+     "Berjalan ke banyak negeri"
+    ],
+    [
+     69.1,
+     "★ Menghimpun Hayat ash-Shahabah"
+    ],
+    [
+     72.8,
+     "Kisah sahabat daripada kitab-kitab hadith"
+    ],
+    [
+     76.4,
+     "Ditulis dalam bahasa Arab, tiga jilid"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AMANI AL-AHBAR",
+   "items": [
+    [
+     80.5,
+     "Syarah Syarh Ma'ani al-Atsar ath-Thahawi"
+    ],
+    [
+     85.5,
+     "Ditulis di celah perjalanan dakwah"
+    ],
+    [
+     90.4,
+     "Diterbitkan dalam beberapa jilid"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Lahore, 1384 H"
+    ],
+    [
+     97.4,
+     "Usianya empat puluh sembilan tahun"
+    ],
+    [
+     100.3,
+     "Jenazahnya dibawa ke Nizamuddin, Delhi"
+    ],
+    [
+     103.2,
+     "★ Hayat ash-Shahabah dibaca di seluruh dunia"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1335 H",
+     "Muhammad Yusuf lahir",
+     1
+    ],
+    [
+     "1363 H",
+     "Ayahnya Muhammad Ilyas wafat"
+    ],
+    [
+     "1366 H",
+     "Benua kecil India dipisahkan menjadi India dan Pakistan"
+    ],
+    [
+     "1384 H",
+     "Syeikh Muhammad Yusuf wafat di Lahore",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Muhammad Ilyas|ayahnya",
+    "Muhammad Zakariyya|bapa saudaranya"
+   ],
+   "murid": [
+    "In'amul Hasan|penggantinya",
+    "Pendakwah|di banyak negeri"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Hayat ash-Shahabah menghimpun kisah para sahabat Nabi ﷺ daripada kitab-kitab hadith dan sirah, lengkap dengan sumbernya."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "HAYAT ASH-SHAHABAH",
+   "ar": "حَيَاةُ الصَّحَابَةِ",
+   "tr": "\"Kehidupan para sahabat: kisah pengorbanan, ibadah dan akhlak mereka daripada kitab hadith dan sirah.\"",
+   "src": "Kitab Hayat ash-Shahabah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حياة|الصحابة",
+     "Hayat ash-Shahabah",
+     "Sirah sahabat",
+     0
+    ],
+    [
+     "أماني|الأحبار",
+     "Amani al-Ahbar",
+     "Syarah ath-Thahawi",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 49,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1335 – 1384 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Contohi kehidupan para sahabat",
+    "Teruskan menulis walau sibuk berdakwah",
+    "Usia pendek boleh meninggalkan warisan besar"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1335,
+  "end": 1384,
+  "unit": "H",
+  "markers": [
+   [
+    1335,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1384,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1335,
+   1363,
+   1384
+  ],
+  "keys": [
+   [
+    0,
+    1335
+   ],
+   [
+    21,
+    1335
+   ],
+   [
+    34,
+    1345
+   ],
+   [
+    43.6,
+    1355
+   ],
+   [
+    61.8,
+    1363
+   ],
+   [
+    80.5,
+    1375
+   ],
+   [
+    94.5,
+    1384
+   ],
+   [
+    120,
+    1384
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para sahabat"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "مِنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللَّهَ عَلَيْهِ"
+  ],
+  "tr": [
+   "\"Di antara orang mukmin",
+   "ada lelaki yang menepati",
+   "janji mereka kepada Allah.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Ahzab, ayat 23",
+  "next": {
+   "label": "EPISOD 233",
+   "lines": [
+    "Pemikir dari Lucknow,",
+    "pengarang",
+    "Madza Khasira al-'Alam"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nKisah para sahabat dihimpunnya dalam tiga jilid."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tiga, episod dua ratus tiga puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Muhammad Yusuf al-Kandahlawi**, rahimahullah — pengarang Hayat ash-Shahabah."
+  ],
+  [
+   "Anak kandhla",
+   "0:21–0:42",
+   "Beliau lahir di Kandhla, India, pada tahun seribu tiga ratus tiga puluh lima Hijrah, putera Syeikh Muhammad Ilyas. Beliau menghafal al-Qur'an pada usia sepuluh, dibesarkan di Nizamuddin, Delhi, dan belajar dengan ayah serta bapa saudaranya."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1335 H: Muhammad Yusuf lahir. 1363 H: Ayahnya Muhammad Ilyas wafat. 1366 H: Benua kecil India dipisahkan menjadi India dan Pakistan. 1384 H: Syeikh Muhammad Yusuf wafat di Lahore."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar di Mazhahir 'Ulum Saharanpur, mendalami hadith dan sirah, dan mula mengarang syarah Ma'ani al-Atsar."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Muhammad Ilyas, Muhammad Zakariyya. Antara murid beliau: In'amul Hasan, Pendakwah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para sahabat."
+  ],
+  [
+   "Hayat ash-shahabah",
+   "1:00–1:20",
+   "Pada tahun seribu tiga ratus enam puluh tiga Hijrah beliau mengambil alih dakwah ayahnya dan berjalan ke banyak negeri. Beliau menghimpun Hayat ash-Shahabah, kisah para sahabat daripada kitab-kitab hadith, dalam tiga jilid berbahasa Arab."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Hayat ash-Shahabah menghimpun kisah para sahabat Nabi ﷺ daripada kitab-kitab hadith dan sirah, lengkap dengan sumbernya."
+  ],
+  [
+   "Amani al-ahbar",
+   "1:20–1:34",
+   "Beliau juga menulis Amani al-Ahbar, syarah kitab ath-Thahawi, di celah perjalanan dakwahnya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Lahore pada tahun seribu tiga ratus lapan puluh empat Hijrah, dalam usia empat puluh sembilan tahun, dan jenazahnya dibawa ke Nizamuddin, Delhi."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Contohi kehidupan para sahabat 2. Teruskan menulis walau sibuk berdakwah 3. Usia pendek boleh meninggalkan warisan besar"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"* / /\nEpisod seterusnya: pemikir dari Lucknow, pengarang Madza Khasira al-'Alam."
+  ]
+ ],
+ "pron": "**al-Kandahlawi** (al-Kan-dah-la-wi), **Hayat ash-Shahabah** (Ha-yat ash-Sha-ha-bah), **Nizamuddin** (Ni-za-mud-din).",
+ "notes": [
+  "Muhammad Yusuf al-Kandahlawi; lahir 1335 H (1917 M) di Kandhla; wafat 1384 H (1965 M) di Lahore; dimakamkan di Nizamuddin, Delhi.",
+  "Karya: *Hayat ash-Shahabah* (3 jilid), *Amani al-Ahbar*.",
+  "Ayat al-Ahzab 23."
+ ],
+ "refs": "Muhammad Tsani al-Hasani, *Sawanih Hadhrat Maulana Muhammad Yusuf*; Abu al-Hasan 'Ali an-Nadwi, mukadimah *Hayat ash-Shahabah*.",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nPutera Syeikh Muhammad Ilyas yang menghimpun Hayat ash-Shahabah, kisah para sahabat daripada kitab hadith dan sirah. Beliau wafat di Lahore dalam usia empat puluh sembilan tahun.\n\nInilah Syeikh Muhammad Yusuf al-Kandahlawi rahimahullah.\n\n\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 232\nIkuti untuk episod seterusnya.\n\n#muhammadyusuf #hayatashshahabah #sahabat #india #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penghimpun Kisah Para Sahabat yang Wafat di Lahore: Syeikh Muhammad Yusuf al-Kandahlawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di negeri Kandhla lahirlah Muhammad Yusuf, putera Syeikh Muhammad Ilyas.\n\nSyahdan berjalanlah ia ke banyak negeri berdakwah, sambil menghimpun kisah para sahabat.\n\nHatta disusunnya Hayat ash-Shahabah tiga jilid, dibaca orang di seluruh dunia.\n\n\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 232\n#muhammadyusuf #hikayatulama #mengenalulama #sahabat #india"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 232",
+  "ar": "محمد يوسف الكاندهلوي",
+  "t1": "Syeikh ",
+  "t2": "Muhammad Yusuf al-Kandahlawi",
+  "tag": "Penghimpun kisah sahabat",
+  "years": "1335 – 1384 H",
+  "doa": "rahimahullah",
+  "cam": [
+   75.95,
+   29.77,
+   7131
+  ],
+  "hl": [
+   "356",
+   "586"
+  ],
+  "pts": {
+   "Kandhla": [
+    77.27,
+    29.32
+   ],
+   "Saharanpur": [
+    77.55,
+    29.96
+   ],
+   "Delhi": [
+    77.25,
+    28.59
+   ],
+   "Lahore": [
+    74.35,
+    31.55
+   ]
+  },
+  "route": [
+   "Kandhla",
+   "Saharanpur",
+   "Delhi",
+   "Lahore"
+  ],
+  "star": "Lahore",
+  "off": {
+   "Kandhla": [
+    -14,
+    8,
+    "right"
+   ],
+   "Saharanpur": [
+    16,
+    8,
+    "left"
+   ],
+   "Delhi": [
+    -14,
+    8,
+    "right"
+   ],
+   "Lahore": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
