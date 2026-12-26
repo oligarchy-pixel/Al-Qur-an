@@ -1,0 +1,661 @@
+{
+ "v": 2,
+ "n": 255,
+ "slug": "ep255-syeikh-ma-zhu",
+ "epLabel": "MUSIM 26 · EPISOD 255",
+ "epTitle": "Episod 255",
+ "seriesSub": "Musim kedua puluh enam · cahaya dari Negeri China",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ma Zhu",
+  "sub": "rahimahullah · Pengarang Qingzhen Zhinan",
+  "medal": "ما تشو",
+  "bioAr": "ما تشو"
+ },
+ "fullname": "Ma Zhu (馬注), digelar Wenbing",
+ "bio": [
+  [
+   "Nama",
+   "Ma Zhu"
+  ],
+  [
+   "Lahir",
+   "1050 H · Baoshan"
+  ],
+  [
+   "Wafat",
+   "1123 H · Yunnan"
+  ],
+  [
+   "Negeri",
+   "China"
+  ],
+  [
+   "Karya",
+   "Qingzhen Zhinan"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Keturunan gabenor Yunnan",
+   "yang menulis",
+   "pedoman Islam."
+  ],
+  "globe": [
+   109.2,
+   20.1
+  ],
+  "points": [
+   [
+    99.17,
+    25.12
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    99.17,
+    25.12
+   ],
+   "label": "Baoshan, Yunnan · tempat lahir",
+   "hl": "156"
+  },
+  "b": {
+   "ll": [
+    102.71,
+    25.04
+   ],
+   "label": "Kunming · istana Ming selatan",
+   "hl": "156"
+  },
+  "c": {
+   "ll": [
+    116.4,
+    39.9
+   ],
+   "label": "Beijing · membawa kitabnya",
+   "hl": "156"
+  },
+  "d": {
+   "ll": [
+    99.17,
+    25.12
+   ],
+   "label": "Yunnan · 1123 H",
+   "hl": "156"
+  }
+ },
+ "cams": [
+  [
+   0,
+   109.2,
+   20.1,
+   330
+  ],
+  [
+   12.2,
+   104.19,
+   22.61,
+   330
+  ],
+  [
+   13.6,
+   99.17,
+   25.57,
+   330
+  ],
+  [
+   14.8,
+   99.17,
+   25.57,
+   5600
+  ],
+  [
+   41.4,
+   99.17,
+   25.57,
+   5700
+  ],
+  [
+   42.4,
+   100.94,
+   25.08,
+   2707
+  ],
+  [
+   43.6,
+   102.71,
+   25.49,
+   5500
+  ],
+  [
+   59.4,
+   102.71,
+   25.49,
+   5600
+  ],
+  [
+   60.2,
+   109.56,
+   32.47,
+   675
+  ],
+  [
+   61.8,
+   116.4,
+   40.35,
+   5600
+  ],
+  [
+   94,
+   116.4,
+   40.35,
+   6000
+  ],
+  [
+   94.8,
+   107.78,
+   32.51,
+   607
+  ],
+  [
+   95.6,
+   99.17,
+   25.57,
+   5400
+  ],
+  [
+   120,
+   99.17,
+   25.57,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK YUNNAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Baoshan, Yunnan, 1050 H"
+    ],
+    [
+     27.1,
+     "Keturunan Sayyid Ajall Syamsuddin"
+    ],
+    [
+     32.8,
+     "Gabenor Yunnan zaman Yuan"
+    ],
+    [
+     38.4,
+     "Belajar kitab Konfusius sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "ISTANA MING SELATAN",
+   "items": [
+    [
+     43.6,
+     "Berkhidmat di istana Ming selatan ketika muda"
+    ],
+    [
+     48.2,
+     "Istana itu runtuh"
+    ],
+    [
+     52.8,
+     "Kembali menuntut ilmu agama"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QINGZHEN ZHINAN",
+   "items": [
+    [
+     61.8,
+     "Belajar bahasa Arab dan kitab Islam"
+    ],
+    [
+     66.7,
+     "★ Mengarang Qingzhen Zhinan: Pedoman Islam"
+    ],
+    [
+     71.5,
+     "Sepuluh jilid dalam bahasa Cina"
+    ],
+    [
+     76.4,
+     "Menjelaskan akidah, ibadah dan akhlak"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KE BEIJING",
+   "items": [
+    [
+     80.5,
+     "Berangkat ke Beijing membawa kitabnya"
+    ],
+    [
+     85.5,
+     "Berdakwah dan berdialog dengan cendekiawan"
+    ],
+    [
+     90.4,
+     "Mengembara ke banyak wilayah China"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Pulang ke Yunnan"
+    ],
+    [
+     98.8,
+     "Wafat di Yunnan, 1123 H"
+    ],
+    [
+     103.2,
+     "★ Qingzhen Zhinan dibaca Muslim China"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1050 H",
+     "Ma Zhu lahir di Baoshan",
+     1
+    ],
+    [
+     "1053 H",
+     "Dinasti Ming runtuh di Beijing"
+    ],
+    [
+     "1072 H",
+     "Istana Ming selatan berakhir di Yunnan"
+    ],
+    [
+     "1123 H",
+     "Syeikh Ma Zhu wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "WARISAN HAN KITAB",
+   "guru": [
+    "Wang Daiyu|perintis sebelumnya",
+    "Ulama Yunnan|guru agamanya"
+   ],
+   "murid": [
+    "Muslim Yunnan|pembaca kitabnya",
+    "Ulama Han Kitab|selepasnya"
+   ],
+   "la": "SEBELUMNYA",
+   "lb": "SELEPASNYA"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ma Zhu ialah keturunan Sayyid Ajall Syamsuddin 'Umar, gabenor Yunnan pada zaman Dinasti Yuan yang membina masjid dan sekolah di wilayah itu."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "QINGZHEN ZHINAN",
+   "ar": "清真指南",
+   "tr": "\"Pedoman Islam: menjelaskan akidah, ibadah dan akhlak dalam bahasa Cina.\"",
+   "src": "Kitab Ma Zhu, sepuluh jilid"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "清真|指南",
+     "Qingzhen Zhinan",
+     "Pedoman Islam",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 73,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1050 – 1123 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Kenali asal usul untuk menguatkan jati diri",
+    "Ujian zaman membawa kembali kepada agama",
+    "Kitab panduan memudahkan umat beramal"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1050,
+  "end": 1123,
+  "unit": "H",
+  "markers": [
+   [
+    1050,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1123,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1050,
+   1072,
+   1123
+  ],
+  "keys": [
+   [
+    0,
+    1050
+   ],
+   [
+    21,
+    1050
+   ],
+   [
+    34,
+    1066
+   ],
+   [
+    43.6,
+    1075
+   ],
+   [
+    61.8,
+    1090
+   ],
+   [
+    80.5,
+    1105
+   ],
+   [
+    94.5,
+    1123
+   ],
+   [
+    120,
+    1123
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama China"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ"
+  ],
+  "tr": [
+   "\"Serulah ke jalan Tuhanmu",
+   "dengan hikmah",
+   "dan nasihat yang baik.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 125",
+  "next": {
+   "label": "EPISOD 256",
+   "lines": [
+    "Pengarang sirah Nabi",
+    "dalam bahasa Cina"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nKeturunan gabenor Yunnan yang menulis pedoman Islam."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh enam, episod dua ratus lima puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ma Zhu**, rahimahullah — pengarang Qingzhen Zhinan."
+  ],
+  [
+   "Anak yunnan",
+   "0:21–0:42",
+   "Beliau lahir di Baoshan, Yunnan, pada tahun seribu lima puluh Hijrah, keturunan Sayyid Ajall Syamsuddin, gabenor Yunnan zaman Yuan. Beliau belajar kitab Konfusius sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1050 H: Ma Zhu lahir di Baoshan. 1053 H: Dinasti Ming runtuh di Beijing. 1072 H: Istana Ming selatan berakhir di Yunnan. 1123 H: Syeikh Ma Zhu wafat."
+  ],
+  [
+   "Istana ming selatan",
+   "0:42–0:56",
+   "Ketika muda beliau berkhidmat di istana Ming selatan. Apabila istana itu runtuh, beliau kembali menuntut ilmu agama."
+  ],
+  [
+   "Warisan han kitab",
+   "0:46–0:55",
+   "Sebelumnya: Wang Daiyu, Ulama Yunnan. Selepasnya: Muslim Yunnan, Ulama Han Kitab."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama China."
+  ],
+  [
+   "Qingzhen zhinan",
+   "1:00–1:20",
+   "Beliau belajar bahasa Arab dan kitab Islam, lalu mengarang Qingzhen Zhinan, Pedoman Islam, sepuluh jilid dalam bahasa Cina tentang akidah, ibadah dan akhlak."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ma Zhu ialah keturunan Sayyid Ajall Syamsuddin 'Umar, gabenor Yunnan pada zaman Dinasti Yuan yang membina masjid dan sekolah di wilayah itu."
+  ],
+  [
+   "Ke beijing",
+   "1:20–1:34",
+   "Beliau berangkat ke Beijing membawa kitabnya, berdakwah dan berdialog dengan cendekiawan, serta mengembara ke banyak wilayah China."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau pulang ke Yunnan dan wafat di sana pada tahun seribu seratus dua puluh tiga Hijrah. Qingzhen Zhinan dibaca Muslim China."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Kenali asal usul untuk menguatkan jati diri 2. Ujian zaman membawa kembali kepada agama 3. Kitab panduan memudahkan umat beramal"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"* / /\nEpisod seterusnya: pengarang sirah Nabi dalam bahasa Cina."
+  ]
+ ],
+ "pron": "**Ma Zhu** (Ma Ju), **Qingzhen Zhinan** (Ching-jen Ji-nan), **Yunnan** (Yun-nan).",
+ "notes": [
+  "Ma Zhu; lahir 1640 M (1050 H) di Baoshan, Yunnan; wafat 1711 M (1123 H).",
+  "Keturunan Sayyid Ajall Syamsuddin 'Umar (wafat 1279 M), gabenor Yunnan zaman Yuan.",
+  "Ayat an-Nahl 125."
+ ],
+ "refs": "Kristian Petersen, *Interpreting Islam in China*; Zvi Ben-Dor Benite, *The Dao of Muhammad*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUlama Yunnan, keturunan Sayyid Ajall Syamsuddin, yang mengarang Qingzhen Zhinan, pedoman Islam sepuluh jilid dalam bahasa Cina.\n\nInilah Syeikh Ma Zhu rahimahullah.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 255\nIkuti untuk episod seterusnya.\n\n#mazhu #qingzhenzhinan #yunnan #islamchina #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Zuriat Gabenor Yunnan Pengarang Pedoman Islam: Syeikh Ma Zhu rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Baoshan di Yunnan lahirlah Ma Zhu, zuriat Sayyid Ajall Syamsuddin.\n\nSyahdan setelah istana Ming runtuh, kembalilah ia menuntut ilmu agama.\n\nHatta dikarangnya Qingzhen Zhinan sepuluh jilid, dibawanya hingga ke Beijing.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 255\n#mazhu #hikayatulama #mengenalulama #yunnan #china"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 255",
+  "ar": "ما تشو",
+  "t1": "Syeikh ",
+  "t2": "Ma Zhu",
+  "tag": "Pengarang Pedoman Islam",
+  "years": "1050 – 1123 H",
+  "doa": "rahimahullah",
+  "cam": [
+   107.78,
+   32.17,
+   1098
+  ],
+  "hl": [
+   "156"
+  ],
+  "pts": {
+   "Baoshan": [
+    99.17,
+    25.12
+   ],
+   "Kunming": [
+    102.71,
+    25.04
+   ],
+   "Beijing": [
+    116.4,
+    39.9
+   ],
+   "Yunnan": [
+    99.17,
+    25.12
+   ]
+  },
+  "route": [
+   "Baoshan",
+   "Kunming",
+   "Beijing",
+   "Yunnan"
+  ],
+  "star": "Yunnan",
+  "off": {
+   "Baoshan": [
+    16,
+    8,
+    "left"
+   ],
+   "Kunming": [
+    0,
+    30,
+    "center"
+   ],
+   "Beijing": [
+    0,
+    -24,
+    "center"
+   ],
+   "Yunnan": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
