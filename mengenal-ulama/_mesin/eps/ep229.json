@@ -1,0 +1,629 @@
+{
+ "v": 2,
+ "n": 229,
+ "slug": "ep229-syeikh-anwar-syah-al-kasymiri",
+ "epLabel": "MUSIM 23 · EPISOD 229",
+ "epTitle": "Episod 229",
+ "seriesSub": "Musim kedua puluh tiga · pelita Benua Hindi",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Anwar Syah al-Kasymiri",
+  "sub": "rahimahullah · Muhaddith Deoband",
+  "medal": "الكشميري",
+  "bioAr": "محمد أنور شاه الكشميري",
+  "hsize": 40
+ },
+ "fullname": "Muhammad Anwar Syah bin Mu'azzam Syah al-Kasymiri",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad Anwar Syah"
+  ],
+  [
+   "Lahir",
+   "1292 H · Kasymir"
+  ],
+  [
+   "Wafat",
+   "1352 H · Deoband"
+  ],
+  [
+   "Jawatan",
+   "Syaikh al-Hadith"
+  ],
+  [
+   "Karya",
+   "Faidh al-Bari"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Dikenali dengan",
+   "hafalan yang luar biasa",
+   "dan bacaan yang luas."
+  ],
+  "globe": [
+   84.3,
+   29.5
+  ],
+  "points": [
+   [
+    74.35,
+    34.55
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    74.35,
+    34.55
+   ],
+   "label": "Lembah Lolab, Kasymir · tempat lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    77.68,
+    29.69
+   ],
+   "label": "Deoband · menuntut ilmu",
+   "hl": "356"
+  },
+  "c": {
+   "ll": [
+    77.68,
+    29.69
+   ],
+   "label": "Deoband · Syaikh al-Hadith",
+   "hl": "356"
+  },
+  "d": {
+   "ll": [
+    77.68,
+    29.69
+   ],
+   "label": "Deoband · 1352 H",
+   "hl": "356"
+  }
+ },
+ "cams": [
+  [
+   0,
+   84.3,
+   29.5,
+   330
+  ],
+  [
+   12.2,
+   79.32,
+   32.02,
+   330
+  ],
+  [
+   13.6,
+   74.35,
+   35.0,
+   330
+  ],
+  [
+   14.8,
+   74.35,
+   35.0,
+   5600
+  ],
+  [
+   41.4,
+   74.35,
+   35.0,
+   5700
+  ],
+  [
+   42.4,
+   76.02,
+   32.12,
+   1900
+  ],
+  [
+   43.6,
+   77.68,
+   30.14,
+   5500
+  ],
+  [
+   59.4,
+   77.68,
+   30.14,
+   5600
+  ],
+  [
+   61.8,
+   77.68,
+   30.14,
+   5600
+  ],
+  [
+   94,
+   77.68,
+   30.14,
+   6000
+  ],
+  [
+   120,
+   77.68,
+   30.14,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KASYMIR",
+   "items": [
+    [
+     21.5,
+     "Lahir di lembah Lolab, Kasymir, 1292 H"
+    ],
+    [
+     25.7,
+     "Ayahnya, Mu'azzam Syah, seorang alim"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     34.2,
+     "Belajar bahasa Arab dan Parsi di Kasymir"
+    ],
+    [
+     38.4,
+     "Merantau ke Hazara dan Deoband"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID DEOBAND",
+   "items": [
+    [
+     43.6,
+     "Belajar di Darul 'Ulum Deoband"
+    ],
+    [
+     48.2,
+     "Berguru dengan Syaikh al-Hind Mahmud Hasan"
+    ],
+    [
+     52.8,
+     "Mengambil ijazah daripada Rasyid Ahmad al-Gangohi"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SYAIKH AL-HADITH",
+   "items": [
+    [
+     61.8,
+     "Mengajar di Delhi dan Kasymir"
+    ],
+    [
+     65.5,
+     "Menjadi Syaikh al-Hadith Deoband"
+    ],
+    [
+     69.1,
+     "★ Pengajian Bukharinya dicatat: Faidh al-Bari"
+    ],
+    [
+     72.8,
+     "Dikenali kuat hafalan dan luas bacaan"
+    ],
+    [
+     76.4,
+     "Ramai murid menjadi ulama besar"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA",
+   "items": [
+    [
+     80.5,
+     "Al-'Arf asy-Syadzi: catatan pengajian Tirmidzi"
+    ],
+    [
+     85.5,
+     "Mengajar di Dabhel, Gujerat"
+    ],
+    [
+     90.4,
+     "Menulis tentang akidah dan usul"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Pulang ke Deoband"
+    ],
+    [
+     97.4,
+     "Wafat di Deoband, 1352 H"
+    ],
+    [
+     100.3,
+     "Dikebumikan di Deoband"
+    ],
+    [
+     103.2,
+     "★ Faidh al-Bari dikaji hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1292 H",
+     "Anwar Syah lahir di Kasymir",
+     1
+    ],
+    [
+     "1323 H",
+     "Rasyid Ahmad al-Gangohi wafat"
+    ],
+    [
+     "1339 H",
+     "Syaikh al-Hind Mahmud Hasan wafat"
+    ],
+    [
+     "1352 H",
+     "Syeikh Anwar Syah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Mahmud Hasan|Syaikh al-Hind",
+    "Rasyid Ahmad al-Gangohi|ijazah hadith"
+   ],
+   "murid": [
+    "Muhammad Yusuf al-Banuri|Karachi",
+    "Badr 'Alam al-Mirathi|pencatat Faidh al-Bari"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Faidh al-Bari ialah catatan pengajian Sahih al-Bukhari yang disampaikan Syeikh Anwar Syah, dihimpun oleh muridnya Badr 'Alam al-Mirathi."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "FAIDH AL-BARI",
+   "ar": "فَيْضُ الْبَارِي عَلَى صَحِيحِ الْبُخَارِيِّ",
+   "tr": "\"Limpahan kurnia Allah: catatan pengajian Sahih al-Bukhari di Darul 'Ulum Deoband.\"",
+   "src": "Kitab Faidh al-Bari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "فيض|الباري",
+     "Faidh al-Bari",
+     "Syarah Bukhari",
+     0
+    ],
+    [
+     "العرف|الشذي",
+     "Al-'Arf asy-Syadzi",
+     "Syarah Tirmidzi",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 60,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1292 – 1352 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Hafalan yang kuat lahir daripada pembacaan yang tekun",
+    "Guru yang hebat dinilai melalui muridnya",
+    "Merantau demi ilmu ialah tradisi ulama"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1292,
+  "end": 1352,
+  "unit": "H",
+  "markers": [
+   [
+    1292,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1352,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1292,
+   1333,
+   1352
+  ],
+  "keys": [
+   [
+    0,
+    1292
+   ],
+   [
+    21,
+    1292
+   ],
+   [
+    34,
+    1305
+   ],
+   [
+    43.6,
+    1315
+   ],
+   [
+    61.8,
+    1333
+   ],
+   [
+    80.5,
+    1346
+   ],
+   [
+    94.5,
+    1352
+   ],
+   [
+    120,
+    1352
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "Sahih al-Bukhari"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَقُل رَّبِّ زِدْنِي عِلْمًا"
+  ],
+  "tr": [
+   "\"Dan katakanlah:",
+   "Wahai Tuhanku,",
+   "tambahkanlah ilmuku.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Taha, ayat 114",
+  "next": {
+   "label": "EPISOD 230",
+   "lines": [
+    "Hakim al-Ummah,",
+    "pengarang",
+    "Bahisyti Zewar"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nDikenali dengan hafalan yang luar biasa dan bacaan yang luas."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tiga, episod dua ratus dua puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Anwar Syah al-Kasymiri**, rahimahullah — muhaddith Deoband."
+  ],
+  [
+   "Anak kasymir",
+   "0:21–0:42",
+   "Beliau lahir di lembah Lolab, Kasymir, pada tahun seribu dua ratus sembilan puluh dua Hijrah. Ayahnya, Mu'azzam Syah, seorang alim. Beliau menghafal al-Qur'an sejak kecil, belajar bahasa Arab dan Parsi, lalu merantau ke Hazara dan Deoband."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1292 H: Anwar Syah lahir di Kasymir. 1323 H: Rasyid Ahmad al-Gangohi wafat. 1339 H: Syaikh al-Hind Mahmud Hasan wafat. 1352 H: Syeikh Anwar Syah wafat."
+  ],
+  [
+   "Murid deoband",
+   "0:42–0:56",
+   "Di Darul 'Ulum Deoband beliau berguru dengan Syaikh al-Hind Mahmud Hasan dan mengambil ijazah daripada Rasyid Ahmad al-Gangohi."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Mahmud Hasan, Rasyid Ahmad al-Gangohi. Antara murid beliau: Muhammad Yusuf al-Banuri, Badr 'Alam al-Mirathi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta Sahih al-Bukhari."
+  ],
+  [
+   "Syaikh al-hadith",
+   "1:00–1:20",
+   "Beliau mengajar di Delhi dan Kasymir, kemudian menjadi Syaikh al-Hadith Deoband. Pengajian Bukharinya dicatat dalam Faidh al-Bari. Beliau dikenali kuat hafalan dan luas bacaan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Faidh al-Bari ialah catatan pengajian Sahih al-Bukhari yang disampaikan Syeikh Anwar Syah, dihimpun oleh muridnya Badr 'Alam al-Mirathi."
+  ],
+  [
+   "Karya",
+   "1:20–1:34",
+   "Pengajian Tirmidzinya dicatat dalam al-'Arf asy-Syadzi. Beliau juga mengajar di Dabhel, Gujerat, dan menulis tentang akidah dan usul."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau pulang ke Deoband dan wafat di sana pada tahun seribu tiga ratus lima puluh dua Hijrah. Faidh al-Bari dikaji hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Hafalan yang kuat lahir daripada pembacaan yang tekun 2. Guru yang hebat dinilai melalui muridnya 3. Merantau demi ilmu ialah tradisi ulama"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"* / /\nEpisod seterusnya: hakim al-Ummah, pengarang Bahisyti Zewar."
+  ]
+ ],
+ "pron": "**al-Kasymiri** (al-Kasy-mi-ri), **Lolab** (Lo-lab), **Faidh al-Bari** (Faidh al-Ba-ri).",
+ "notes": [
+  "Muhammad Anwar Syah al-Kasymiri; lahir 1292 H (1875 M) di Kasymir; wafat 1352 H (1933 M) di Deoband.",
+  "*Faidh al-Bari* dihimpun muridnya Badr 'Alam al-Mirathi; *al-'Arf asy-Syadzi* oleh Muhammad Chiragh.",
+  "Ayat Taha 114."
+ ],
+ "refs": "Muhammad Yusuf al-Banuri, *Nafhat al-'Anbar*; 'Abd al-Hayy al-Hasani, *Nuzhat al-Khawathir*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nMuhaddith dari Kasymir yang menjadi Syaikh al-Hadith Darul 'Ulum Deoband. Terkenal dengan hafalan yang kuat, pengajian Bukharinya dihimpun dalam Faidh al-Bari.\n\nInilah Syeikh Anwar Syah al-Kasymiri rahimahullah.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 229\nIkuti untuk episod seterusnya.\n\n#anwarsyahalkasymiri #faidhalbari #deoband #kasymir #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Muhaddith Kasymir yang Kuat Hafalannya: Syeikh Anwar Syah al-Kasymiri rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di lembah Lolab di negeri Kasymir lahirlah Anwar Syah, anak seorang alim.\n\nSyahdan merantaulah ia ke Deoband, berguru dengan Syaikh al-Hind hingga menjadi guru hadith di sana.\n\nHatta pengajian Bukharinya dihimpun dalam Faidh al-Bari, dibaca orang hingga kini.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 229\n#alkasymiri #hikayatulama #mengenalulama #deoband #hadith"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 229",
+  "ar": "محمد أنور شاه الكشميري",
+  "t1": "Syeikh ",
+  "t2": "Anwar Syah al-Kasymiri",
+  "tag": "Muhaddith Deoband",
+  "years": "1292 – 1352 H",
+  "doa": "rahimahullah",
+  "cam": [
+   76.02,
+   31.82,
+   2095
+  ],
+  "hl": [
+   "356"
+  ],
+  "pts": {
+   "Kasymir": [
+    74.35,
+    34.55
+   ],
+   "Deoband": [
+    77.68,
+    29.69
+   ]
+  },
+  "route": [
+   "Kasymir",
+   "Deoband"
+  ],
+  "star": "Deoband",
+  "off": {
+   "Kasymir": [
+    0,
+    -24,
+    "center"
+   ],
+   "Deoband": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
