@@ -1,0 +1,685 @@
+{
+ "v": 2,
+ "n": 225,
+ "slug": "ep225-imam-abd-al-hayy-al-laknawi",
+ "epLabel": "MUSIM 23 · EPISOD 225",
+ "epTitle": "Episod 225",
+ "seriesSub": "Musim kedua puluh tiga · pelita Benua Hindi",
+ "name": {
+  "t1": "Imam ",
+  "t2": "'Abd al-Hayy al-Laknawi",
+  "sub": "rahimahullah · Muhaddith Lucknow",
+  "medal": "اللكنوي",
+  "bioAr": "عبد الحي اللكنوي",
+  "hsize": 40
+ },
+ "fullname": "Abu al-Hasanat Muhammad 'Abd al-Hayy bin 'Abd al-Halim al-Anshari al-Laknawi",
+ "bio": [
+  [
+   "Nama",
+   "'Abd al-Hayy bin 'Abd al-Halim"
+  ],
+  [
+   "Lahir",
+   "1264 H · Banda"
+  ],
+  [
+   "Wafat",
+   "1304 H · Lucknow"
+  ],
+  [
+   "Usia",
+   "39 tahun"
+  ],
+  [
+   "Karya",
+   "Lebih 100 kitab"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Wafat sebelum usia empat puluh,",
+   "meninggalkan",
+   "lebih seratus kitab."
+  ],
+  "globe": [
+   90.3,
+   20.5
+  ],
+  "points": [
+   [
+    80.33,
+    25.48
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    80.33,
+    25.48
+   ],
+   "label": "Banda · tempat lahir",
+   "hl": "356"
+  },
+  "b": {
+   "ll": [
+    78.47,
+    17.39
+   ],
+   "label": "Hyderabad · belajar dan mengajar",
+   "hl": "356"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    80.95,
+    26.85
+   ],
+   "label": "Lucknow · 1304 H",
+   "hl": "356"
+  }
+ },
+ "cams": [
+  [
+   0,
+   90.3,
+   20.5,
+   330
+  ],
+  [
+   12.2,
+   85.31,
+   22.99,
+   330
+  ],
+  [
+   13.6,
+   80.33,
+   25.93,
+   330
+  ],
+  [
+   14.8,
+   80.33,
+   25.93,
+   5600
+  ],
+  [
+   41.4,
+   80.33,
+   25.93,
+   5700
+  ],
+  [
+   42.4,
+   79.4,
+   21.44,
+   1456
+  ],
+  [
+   43.6,
+   78.47,
+   17.84,
+   5500
+  ],
+  [
+   59.4,
+   78.47,
+   17.84,
+   5600
+  ],
+  [
+   60.2,
+   59.15,
+   19.41,
+   380
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   60.39,
+   24.14,
+   380
+  ],
+  [
+   95.6,
+   80.95,
+   27.3,
+   5400
+  ],
+  [
+   120,
+   80.95,
+   27.3,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BANDA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Banda, India, 1264 H"
+    ],
+    [
+     25.7,
+     "Keluarga Farangi Mahal yang berilmu"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an pada usia sepuluh"
+    ],
+    [
+     34.2,
+     "Belajar dengan ayahnya, 'Abd al-Halim"
+    ],
+    [
+     38.4,
+     "Menamatkan pengajian pada usia tujuh belas"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "HYDERABAD",
+   "items": [
+    [
+     43.6,
+     "Mengikut ayahnya ke Hyderabad"
+    ],
+    [
+     48.2,
+     "Mengajar dan mula mengarang"
+    ],
+    [
+     52.8,
+     "Menguasai fiqh Hanafi dan hadith"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HAJI DAN IJAZAH",
+   "items": [
+    [
+     61.8,
+     "Menunaikan haji ke Makkah"
+    ],
+    [
+     65.5,
+     "Berguru dengan Sayyid Ahmad Zaini Dahlan"
+    ],
+    [
+     69.1,
+     "★ Mengarang at-Ta'liq al-Mumajjad"
+    ],
+    [
+     72.8,
+     "Syarah Muwaththa' riwayat Muhammad"
+    ],
+    [
+     76.4,
+     "Pulang ke Lucknow"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "LEBIH SERATUS KITAB",
+   "items": [
+    [
+     80.5,
+     "Al-Fawa'id al-Bahiyyah: riwayat ulama Hanafi"
+    ],
+    [
+     85.5,
+     "Ar-Raf' wa at-Takmil: ilmu jarh dan ta'dil"
+    ],
+    [
+     90.4,
+     "Dikenali adil dan tidak taksub mazhab"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Lucknow, 1304 H"
+    ],
+    [
+     97.4,
+     "Usianya tiga puluh sembilan tahun"
+    ],
+    [
+     100.3,
+     "Dikebumikan di Lucknow"
+    ],
+    [
+     103.2,
+     "★ Karyanya dikaji di seluruh dunia Islam"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1264 H",
+     "'Abd al-Hayy lahir di Banda",
+     1
+    ],
+    [
+     "1273 H",
+     "Peristiwa 1857 M di India"
+    ],
+    [
+     "1283 H",
+     "Darul 'Ulum Deoband diasaskan"
+    ],
+    [
+     "1304 H",
+     "Imam al-Laknawi wafat di Lucknow",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Abd al-Halim al-Laknawi|ayahnya",
+    "Ahmad Zaini Dahlan|gurunya di Makkah"
+   ],
+   "murid": [
+    "Ulama Lucknow|murid-muridnya",
+    "Pengkaji hadith|hingga kini"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam al-Laknawi wafat dalam usia tiga puluh sembilan tahun, namun meninggalkan lebih seratus karya dalam hadith, fiqh dan riwayat ulama."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AT-TA'LIQ AL-MUMAJJAD",
+   "ar": "التَّعْلِيقُ الْمُمَجَّدُ",
+   "tr": "\"Syarah Muwaththa' Imam Malik riwayat Imam Muhammad bin al-Hasan asy-Syaibani.\"",
+   "src": "Kitab at-Ta'liq al-Mumajjad"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "التعليق|الممجد",
+     "At-Ta'liq al-Mumajjad",
+     "Syarah Muwaththa'",
+     0
+    ],
+    [
+     "الفوائد|البهية",
+     "Al-Fawa'id al-Bahiyyah",
+     "Riwayat ulama",
+     1
+    ],
+    [
+     "الرفع|والتكميل",
+     "Ar-Raf' wa at-Takmil",
+     "Jarh dan ta'dil",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 40,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1264 – 1304 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Usia pendek boleh penuh berkat",
+    "Adil terhadap pendapat mazhab lain",
+    "Manfaatkan masa muda untuk ilmu"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1264,
+  "end": 1304,
+  "unit": "H",
+  "markers": [
+   [
+    1264,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1304,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1264,
+   1279,
+   1304
+  ],
+  "keys": [
+   [
+    0,
+    1264
+   ],
+   [
+    21,
+    1264
+   ],
+   [
+    34,
+    1274
+   ],
+   [
+    43.6,
+    1279
+   ],
+   [
+    61.8,
+    1290
+   ],
+   [
+    80.5,
+    1295
+   ],
+   [
+    94.5,
+    1304
+   ],
+   [
+    120,
+    1304
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu hadith"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ"
+  ],
+  "tr": [
+   "\"Allah meninggikan",
+   "orang beriman dan orang berilmu",
+   "beberapa darjat.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Mujadilah, ayat 11",
+  "next": {
+   "label": "EPISOD 226",
+   "lines": [
+    "Madrasah yang bermula",
+    "di bawah pohon delima"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nWafat sebelum usia empat puluh, meninggalkan lebih seratus kitab."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tiga, episod dua ratus dua puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam 'Abd al-Hayy al-Laknawi**, rahimahullah — muhaddith Lucknow."
+  ],
+  [
+   "Anak banda",
+   "0:21–0:42",
+   "Beliau lahir di Banda, India, pada tahun seribu dua ratus enam puluh empat Hijrah, dari keluarga Farangi Mahal yang berilmu. Beliau menghafal al-Qur'an pada usia sepuluh, belajar dengan ayahnya, dan menamatkan pengajian pada usia tujuh belas."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1264 H: 'Abd al-Hayy lahir di Banda. 1273 H: Peristiwa 1857 M di India. 1283 H: Darul 'Ulum Deoband diasaskan. 1304 H: Imam al-Laknawi wafat di Lucknow."
+  ],
+  [
+   "Hyderabad",
+   "0:42–0:56",
+   "Beliau mengikut ayahnya ke Hyderabad, mengajar dan mula mengarang, serta menguasai fiqh Hanafi dan hadith."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Abd al-Halim al-Laknawi, Ahmad Zaini Dahlan. Antara murid beliau: Ulama Lucknow, Pengkaji hadith."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu hadith."
+  ],
+  [
+   "Haji dan ijazah",
+   "1:00–1:20",
+   "Beliau menunaikan haji ke Makkah dan berguru dengan Sayyid Ahmad Zaini Dahlan. Beliau mengarang at-Ta'liq al-Mumajjad, syarah Muwaththa' riwayat Imam Muhammad, lalu pulang ke Lucknow."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam al-Laknawi wafat dalam usia tiga puluh sembilan tahun, namun meninggalkan lebih seratus karya dalam hadith, fiqh dan riwayat ulama."
+  ],
+  [
+   "Lebih seratus kitab",
+   "1:20–1:34",
+   "Antara karyanya al-Fawa'id al-Bahiyyah tentang riwayat ulama Hanafi, dan ar-Raf' wa at-Takmil dalam ilmu jarh dan ta'dil. Beliau dikenali adil dan tidak taksub mazhab."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Lucknow pada tahun seribu tiga ratus empat Hijrah, dalam usia tiga puluh sembilan tahun. Karyanya dikaji di seluruh dunia Islam."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Usia pendek boleh penuh berkat 2. Adil terhadap pendapat mazhab lain 3. Manfaatkan masa muda untuk ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"* / /\nEpisod seterusnya: madrasah yang bermula di bawah pohon delima."
+  ]
+ ],
+ "pron": "**al-Laknawi** (al-Lak-na-wi), **Farangi Mahal** (Fa-ran-gi Ma-hal), **Mumajjad** (Mu-maj-jad).",
+ "notes": [
+  "Abu al-Hasanat 'Abd al-Hayy al-Laknawi; lahir 1264 H (1848 M) di Banda; wafat 1304 H (1886 M) di Lucknow.",
+  "Berguru dengan Sayyid Ahmad Zaini Dahlan di Makkah (Ep200).",
+  "Ayat al-Mujadilah 11."
+ ],
+ "refs": "Al-Laknawi, *an-Nafi' al-Kabir* (riwayat diri); 'Abd al-Hayy al-Hasani, *Nuzhat al-Khawathir*; 'Abd al-Fattah Abu Ghuddah, mukadimah tahqiq.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nMuhaddith Lucknow yang wafat dalam usia tiga puluh sembilan tahun, namun meninggalkan lebih seratus kitab dalam hadith, fiqh dan riwayat ulama.\n\nInilah Imam 'Abd al-Hayy al-Laknawi rahimahullah.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 225\nIkuti untuk episod seterusnya.\n\n#allaknawi #lucknow #india #hadith #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Muhaddith Lucknow yang Pendek Umurnya tetapi Panjang Ilmunya: Imam 'Abd al-Hayy al-Laknawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Banda lahirlah 'Abd al-Hayy dari keluarga Farangi Mahal, tamat pengajiannya pada umur tujuh belas.\n\nSyahdan menunaikan haji ia, lalu berguru dengan Sayyid Ahmad Zaini Dahlan di Makkah.\n\nHatta wafatlah ia pada umur tiga puluh sembilan, meninggalkan lebih seratus kitab.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 23 · Episod 225\n#allaknawi #hikayatulama #mengenalulama #lucknow #hadith"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 225",
+  "ar": "عبد الحي اللكنوي",
+  "t1": "Imam ",
+  "t2": "'Abd al-Hayy al-Laknawi",
+  "tag": "Muhaddith Lucknow",
+  "years": "1264 – 1304 H",
+  "doa": "rahimahullah",
+  "cam": [
+   60.39,
+   21.82,
+   610
+  ],
+  "hl": [
+   "356",
+   "682"
+  ],
+  "pts": {
+   "Banda": [
+    80.33,
+    25.48
+   ],
+   "Hyderabad": [
+    78.47,
+    17.39
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Lucknow": [
+    80.95,
+    26.85
+   ]
+  },
+  "route": [
+   "Banda",
+   "Hyderabad",
+   "Makkah",
+   "Lucknow"
+  ],
+  "star": "Lucknow",
+  "off": {
+   "Banda": [
+    -14,
+    8,
+    "right"
+   ],
+   "Hyderabad": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Lucknow": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
