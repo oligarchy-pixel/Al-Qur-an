@@ -1,0 +1,679 @@
+{
+ "v": 2,
+ "n": 215,
+ "slug": "ep215-ahmad-baba-at-timbukti",
+ "epLabel": "MUSIM 22 · EPISOD 215",
+ "epTitle": "Episod 215",
+ "seriesSub": "Musim kedua puluh dua · cahaya Afrika",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ahmad Baba at-Timbukti",
+  "sub": "rahimahullah · Ulama besar Timbuktu",
+  "medal": "أحمد بابا",
+  "bioAr": "أحمد بابا التنبكتي",
+  "hsize": 40
+ },
+ "fullname": "Abu al-'Abbas Ahmad bin Ahmad bin Ahmad bin 'Umar Aqit at-Timbukti, Ahmad Baba",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Ahmad"
+  ],
+  [
+   "Lahir",
+   "963 H · Araouane"
+  ],
+  [
+   "Wafat",
+   "1036 H · Timbuktu"
+  ],
+  [
+   "Mazhab",
+   "Maliki"
+  ],
+  [
+   "Karya",
+   "Nail al-Ibtihaj"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Dirampas 1,600 kitabnya,",
+   "dibuang ke Marrakesh,",
+   "namun ilmunya tetap bersinar."
+  ],
+  "globe": [
+   6.5,
+   13.9
+  ],
+  "points": [
+   [
+    -3.53,
+    18.9
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -3.53,
+    18.9
+   ],
+   "label": "Araouane · tempat lahir",
+   "hl": "466"
+  },
+  "b": {
+   "ll": [
+    -3.0,
+    16.77
+   ],
+   "label": "Timbuktu · menuntut ilmu",
+   "hl": "466"
+  },
+  "c": {
+   "ll": [
+    -7.99,
+    31.63
+   ],
+   "label": "Marrakesh · dibuang",
+   "hl": "504"
+  },
+  "d": {
+   "ll": [
+    -3.0,
+    16.77
+   ],
+   "label": "Timbuktu · 1036 H",
+   "hl": "466"
+  }
+ },
+ "cams": [
+  [
+   0,
+   6.5,
+   13.9,
+   330
+  ],
+  [
+   12.2,
+   1.49,
+   16.4,
+   330
+  ],
+  [
+   13.6,
+   -3.53,
+   19.35,
+   330
+  ],
+  [
+   14.8,
+   -3.53,
+   19.35,
+   5600
+  ],
+  [
+   41.4,
+   -3.53,
+   19.35,
+   5700
+  ],
+  [
+   42.4,
+   -3.26,
+   17.84,
+   3575
+  ],
+  [
+   43.6,
+   -3.0,
+   17.22,
+   5500
+  ],
+  [
+   59.4,
+   -3.0,
+   17.22,
+   5600
+  ],
+  [
+   60.2,
+   -5.5,
+   24.2,
+   848
+  ],
+  [
+   61.8,
+   -7.99,
+   32.08,
+   5600
+  ],
+  [
+   94,
+   -7.99,
+   32.08,
+   6000
+  ],
+  [
+   94.8,
+   -5.5,
+   24.2,
+   848
+  ],
+  [
+   95.6,
+   -3.0,
+   17.22,
+   5400
+  ],
+  [
+   120,
+   -3.0,
+   17.22,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ARAOUANE",
+   "items": [
+    [
+     21.5,
+     "Lahir di Araouane, utara Timbuktu, 963 H"
+    ],
+    [
+     25.7,
+     "Dari keluarga ulama Aqit"
+    ],
+    [
+     29.9,
+     "Dibesarkan di Timbuktu"
+    ],
+    [
+     34.2,
+     "Belajar dengan ayah dan bapa saudaranya"
+    ],
+    [
+     38.4,
+     "Timbuktu ketika itu kota kitab dan ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID BAGHAYOGHO",
+   "items": [
+    [
+     43.6,
+     "Berguru dengan Muhammad Baghayogho"
+    ],
+    [
+     48.2,
+     "Membaca kitab fiqh, hadith dan nahu"
+    ],
+    [
+     52.8,
+     "Memiliki perpustakaan besar"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DIBUANG KE MARRAKESH",
+   "items": [
+    [
+     61.8,
+     "Tentera Maghribi menawan Timbuktu, 999 H"
+    ],
+    [
+     65.5,
+     "Ditangkap dan dibawa ke Marrakesh"
+    ],
+    [
+     69.1,
+     "Kitab-kitabnya dirampas"
+    ],
+    [
+     72.8,
+     "★ Mengajar di Marrakesh walaupun tawanan"
+    ],
+    [
+     76.4,
+     "Ulama Maghribi berguru dengannya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "NAIL AL-IBTIHAJ",
+   "items": [
+    [
+     80.5,
+     "Menyusun riwayat ulama Maliki"
+    ],
+    [
+     85.5,
+     "Menulis Mi'raj ash-Shu'ud tentang perhambaan"
+    ],
+    [
+     90.4,
+     "Lebih empat puluh karya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Dibebaskan dan pulang ke Timbuktu"
+    ],
+    [
+     97.4,
+     "Wafat di Timbuktu, 1036 H"
+    ],
+    [
+     100.3,
+     "Pusat manuskrip di Timbuktu dinamai sempena beliau"
+    ],
+    [
+     103.2,
+     "★ Lambang ilmu Afrika Barat"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "963 H",
+     "Ahmad Baba lahir; Songhai di puncak kekuatan",
+     1
+    ],
+    [
+     "974 H",
+     "Sultan Sulaiman al-Qanuni wafat"
+    ],
+    [
+     "999 H",
+     "Maghribi menewaskan Songhai di Tondibi"
+    ],
+    [
+     "1036 H",
+     "Ahmad Baba wafat di Timbuktu",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Muhammad Baghayogho|guru utamanya",
+    "Ahmad bin 'Umar|ayahnya"
+   ],
+   "murid": [
+    "Ulama Fez dan Marrakesh|semasa dibuang",
+    "Penuntut Timbuktu|selepas pulang"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ahmad Baba berkata, antara yang dirampas daripadanya ialah 1,600 buah kitab, dan dialah yang paling sedikit kitabnya dalam keluarganya."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "NAIL AL-IBTIHAJ",
+   "ar": "نَيْلُ الِابْتِهَاجِ بِتَطْرِيزِ الدِّيبَاجِ",
+   "tr": "\"Riwayat hidup ulama mazhab Maliki, menyambung kitab ad-Dibaj karya Ibnu Farhun.\"",
+   "src": "Kitab Nail al-Ibtihaj"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "نيل|الابتهاج",
+     "Nail al-Ibtihaj",
+     "Riwayat ulama",
+     0
+    ],
+    [
+     "معراج|الصعود",
+     "Mi'raj ash-Shu'ud",
+     "Fatwa",
+     1
+    ],
+    [
+     "كفاية|المحتاج",
+     "Kifayat al-Muhtaj",
+     "Riwayat ulama",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 73,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "963 – 1036 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Perpustakaan boleh dirampas, ilmu tidak",
+    "Teruskan mengajar walau dalam ujian",
+    "Afrika mempunyai warisan ilmu yang agung"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 963,
+  "end": 1036,
+  "unit": "H",
+  "markers": [
+   [
+    963,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1036,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   963,
+   999,
+   1002,
+   1016,
+   1036
+  ],
+  "keys": [
+   [
+    0,
+    963
+   ],
+   [
+    21,
+    963
+   ],
+   [
+    34,
+    975
+   ],
+   [
+    43.6,
+    990
+   ],
+   [
+    61.8,
+    1002
+   ],
+   [
+    80.5,
+    1010
+   ],
+   [
+    94.5,
+    1036
+   ],
+   [
+    120,
+    1036
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "khazanah ilmu"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ن ۚ وَالْقَلَمِ وَمَا يَسْطُرُونَ"
+  ],
+  "tr": [
+   "\"Nun.",
+   "Demi pena",
+   "dan apa yang mereka tulis.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Qalam, ayat 1",
+  "next": {
+   "label": "EPISOD 216",
+   "lines": [
+    "Pendamai",
+    "kabilah-kabilah",
+    "Sahara"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nDirampas 1,600 kitabnya, dibuang ke Marrakesh, namun ilmunya tetap bersinar."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh dua, episod dua ratus lima belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ahmad Baba at-Timbukti**, rahimahullah — ulama besar Timbuktu."
+  ],
+  [
+   "Anak araouane",
+   "0:21–0:42",
+   "Beliau lahir di Araouane, utara Timbuktu, pada tahun sembilan ratus enam puluh tiga Hijrah, dari keluarga ulama Aqit. Beliau dibesarkan di Timbuktu, kota kitab dan ilmu, dan belajar dengan ayah serta bapa saudaranya."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "963 H: Ahmad Baba lahir; Songhai di puncak kekuatan. 974 H: Sultan Sulaiman al-Qanuni wafat. 999 H: Maghribi menewaskan Songhai di Tondibi. 1036 H: Ahmad Baba wafat di Timbuktu."
+  ],
+  [
+   "Murid baghayogho",
+   "0:42–0:56",
+   "Beliau berguru dengan Muhammad Baghayogho, membaca kitab fiqh, hadith dan nahu, dan memiliki perpustakaan besar."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Muhammad Baghayogho, Ahmad bin 'Umar. Antara murid beliau: Ulama Fez dan Marrakesh, Penuntut Timbuktu."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta khazanah ilmu."
+  ],
+  [
+   "Dibuang ke marrakesh",
+   "1:00–1:20",
+   "Pada tahun sembilan ratus sembilan puluh sembilan Hijrah tentera Maghribi menawan Timbuktu. Beliau ditangkap, kitab-kitabnya dirampas, dan beliau dibawa ke Marrakesh. Di sana beliau tetap mengajar, dan ulama Maghribi berguru dengannya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ahmad Baba berkata, antara yang dirampas daripadanya ialah 1,600 buah kitab, dan dialah yang paling sedikit kitabnya dalam keluarganya."
+  ],
+  [
+   "Nail al-ibtihaj",
+   "1:20–1:34",
+   "Beliau menyusun Nail al-Ibtihaj, riwayat ulama Maliki, dan menulis Mi'raj ash-Shu'ud, dengan lebih empat puluh karya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau kemudian dibebaskan, pulang ke Timbuktu, dan wafat di sana pada tahun seribu tiga puluh enam Hijrah. Pusat manuskrip di Timbuktu kini dinamai sempena beliau."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Perpustakaan boleh dirampas, ilmu tidak 2. Teruskan mengajar walau dalam ujian 3. Afrika mempunyai warisan ilmu yang agung"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Nun. Demi pena dan apa yang mereka tulis.\"* / /\nEpisod seterusnya: pendamai kabilah-kabilah Sahara."
+  ]
+ ],
+ "pron": "**at-Timbukti** (at-Tim-buk-ti), **Araouane** (A-ra-wan), **Baghayogho** (Ba-gha-yo-gho).",
+ "notes": [
+  "Ahmad Baba at-Timbukti; lahir 963 H di Araouane; wafat 1036 H di Timbuktu — riwayat diri dalam *Nail al-Ibtihaj* dan *Kifayat al-Muhtaj*.",
+  "Ditawan selepas penaklukan Maghribi (1591 M), dibawa ke Marrakesh 1002 H, kembali 1016 H.",
+  "Kisah 1,600 kitab daripada kata-kata beliau sendiri seperti dinukil al-Maqqari.",
+  "Ayat al-Qalam 1."
+ ],
+ "refs": "Ahmad Baba, *Nail al-Ibtihaj*; al-Maqqari, *Nafh ath-Thib*; as-Sa'di, *Tarikh as-Sudan*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama Timbuktu yang ditawan dan dibawa ke Marrakesh, dirampas kitab-kitabnya, namun tetap mengajar. Nail al-Ibtihaj karyanya menjadi rujukan riwayat ulama Maliki.\n\nInilah Syeikh Ahmad Baba at-Timbukti rahimahullah.\n\n\"Nun. Demi pena dan apa yang mereka tulis.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 215\nIkuti untuk episod seterusnya.\n\n#ahmadbaba #timbuktu #mali #afrikabarat #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Timbuktu yang Dirampas Kitabnya dan Dibuang ke Marrakesh: Syeikh Ahmad Baba rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Araouane lahirlah Ahmad Baba, lalu dibesarkan di Timbuktu, kota segala kitab.\n\nSyahdan datanglah tentera Maghribi, dirampas kitabnya dan dibawa ia ke Marrakesh sebagai tawanan.\n\nHatta di negeri asing itu pun ia mengajar, hingga ulama Maghribi berguru kepadanya.\n\n\"Nun. Demi pena dan apa yang mereka tulis.\"\n\nMengenal Ulama Dunia · Musim 22 · Episod 215\n#ahmadbaba #hikayatulama #mengenalulama #timbuktu #afrika"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 215",
+  "ar": "أحمد بابا التنبكتي",
+  "t1": "Syeikh ",
+  "t2": "Ahmad Baba at-Timbukti",
+  "tag": "Ulama Timbuktu",
+  "years": "963 – 1036 H",
+  "doa": "rahimahullah",
+  "cam": [
+   -5.5,
+   23.9,
+   1098
+  ],
+  "hl": [
+   "466",
+   "504"
+  ],
+  "pts": {
+   "Araouane": [
+    -3.53,
+    18.9
+   ],
+   "Timbuktu": [
+    -3.0,
+    16.77
+   ],
+   "Marrakesh": [
+    -7.99,
+    31.63
+   ]
+  },
+  "route": [
+   "Araouane",
+   "Timbuktu",
+   "Marrakesh"
+  ],
+  "star": "Marrakesh",
+  "off": {
+   "Araouane": [
+    0,
+    -24,
+    "center"
+   ],
+   "Timbuktu": [
+    0,
+    30,
+    "center"
+   ],
+   "Marrakesh": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
