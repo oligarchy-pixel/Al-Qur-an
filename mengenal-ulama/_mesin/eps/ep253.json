@@ -1,0 +1,628 @@
+{
+ "v": 2,
+ "n": 253,
+ "slug": "ep253-mufti-ziyauddin-babakhanov",
+ "epLabel": "MUSIM 25 · EPISOD 253",
+ "epTitle": "Episod 253",
+ "seriesSub": "Musim kedua puluh lima · mutiara Asia Tengah dan Volga",
+ "name": {
+  "t1": "Mufti ",
+  "t2": "Ziyauddin Babakhanov",
+  "sub": "rahimahullah · Mufti Asia Tengah",
+  "medal": "ضياء الدين باباخانوف",
+  "bioAr": "ضياء الدين بن إيشان باباخان",
+  "hsize": 40
+ },
+ "fullname": "Ziyauddin bin Isyan Babakhan bin 'Abd al-Majid Khan",
+ "bio": [
+  [
+   "Nama",
+   "Ziyauddin bin Babakhan"
+  ],
+  [
+   "Lahir",
+   "1326 H · Tasykent"
+  ],
+  [
+   "Wafat",
+   "1402 H · Tasykent"
+  ],
+  [
+   "Jawatan",
+   "Mufti Asia Tengah"
+  ],
+  [
+   "Ayah",
+   "Mufti Isyan Babakhan"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Menjaga ilmu",
+   "pada zaman",
+   "masjid ditutup."
+  ],
+  "globe": [
+   79.2,
+   36.3
+  ],
+  "points": [
+   [
+    69.24,
+    41.3
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    69.24,
+    41.3
+   ],
+   "label": "Tasykent · tempat lahir",
+   "hl": "860"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · al-Azhar",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    69.24,
+    41.3
+   ],
+   "label": "Tasykent · Mufti",
+   "hl": "860"
+  },
+  "d": {
+   "ll": [
+    69.24,
+    41.3
+   ],
+   "label": "Tasykent · 1402 H",
+   "hl": "860"
+  }
+ },
+ "cams": [
+  [
+   0,
+   79.2,
+   36.3,
+   330
+  ],
+  [
+   12.2,
+   74.22,
+   38.8,
+   330
+  ],
+  [
+   13.6,
+   69.24,
+   41.75,
+   330
+  ],
+  [
+   14.8,
+   69.24,
+   41.75,
+   5600
+  ],
+  [
+   41.4,
+   69.24,
+   41.75,
+   5700
+  ],
+  [
+   42.4,
+   50.24,
+   35.67,
+   380
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   50.24,
+   35.67,
+   380
+  ],
+  [
+   61.8,
+   69.24,
+   41.75,
+   5600
+  ],
+  [
+   94,
+   69.24,
+   41.75,
+   6000
+  ],
+  [
+   120,
+   69.24,
+   41.75,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK TASYKENT",
+   "items": [
+    [
+     21.5,
+     "Lahir di Tasykent, 1326 H"
+    ],
+    [
+     27.1,
+     "Ayahnya, Isyan Babakhan, seorang ulama"
+    ],
+    [
+     32.8,
+     "Belajar dengan ayahnya"
+    ],
+    [
+     38.4,
+     "Zaman pengajian agama disekat"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "ZAMAN SUKAR",
+   "items": [
+    [
+     43.6,
+     "Masjid dan madrasah banyak ditutup"
+    ],
+    [
+     48.2,
+     "Belajar dan mengajar secara terbatas"
+    ],
+    [
+     52.8,
+     "Ayahnya menjadi Mufti pertama Asia Tengah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AL-AZHAR",
+   "items": [
+    [
+     61.8,
+     "Menuntut ilmu di al-Azhar, Kaherah"
+    ],
+    [
+     69.1,
+     "Pulang membantu ayahnya"
+    ],
+    [
+     76.4,
+     "Mengajar generasi baharu"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MUFTI ASIA TENGAH",
+   "items": [
+    [
+     80.5,
+     "★ Dilantik Mufti Asia Tengah, 1376 H"
+    ],
+    [
+     83.8,
+     "Menggantikan ayahnya"
+    ],
+    [
+     87.1,
+     "Menjaga madrasah yang dibenarkan dibuka"
+    ],
+    [
+     90.4,
+     "Menerbitkan al-Qur'an dan kitab di Tasykent"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Tasykent, 1402 H"
+    ],
+    [
+     98.8,
+     "Tiga generasi keluarganya menjadi mufti"
+    ],
+    [
+     103.2,
+     "★ Ilmu terus hidup di Asia Tengah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1326 H",
+     "Ziyauddin lahir di Tasykent",
+     1
+    ],
+    [
+     "1362 H",
+     "Majlis Agama Islam Asia Tengah diasaskan"
+    ],
+    [
+     "1376 H",
+     "Ziyauddin dilantik Mufti Asia Tengah",
+     1
+    ],
+    [
+     "1402 H",
+     "Mufti Ziyauddin wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Isyan Babakhan|ayahnya, mufti pertama",
+    "Ulama al-Azhar|Kaherah"
+   ],
+   "murid": [
+    "Shamsuddin Babakhanov|puteranya, mufti selepasnya",
+    "Pelajar Asia Tengah|generasi baharu"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Tiga generasi keluarga Babakhanov menjadi mufti Asia Tengah: Isyan Babakhan, puteranya Ziyauddin, dan cucunya Shamsuddin."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "PENJAGA AMANAH",
+   "ar": "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ",
+   "tr": "\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"",
+   "src": "Surah al-Hijr, ayat 9"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الإسلام|والمسلمون",
+     "Islam dan Muslim",
+     "di negeri Soviet",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 76,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1326 – 1402 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Jaga ilmu walau pada zaman sukar",
+    "Keluarga berilmu mewariskan amanah",
+    "Teguh menjaga masjid dan madrasah"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1326,
+  "end": 1402,
+  "unit": "H",
+  "markers": [
+   [
+    1326,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1402,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1326,
+   1362,
+   1376,
+   1402
+  ],
+  "keys": [
+   [
+    0,
+    1326
+   ],
+   [
+    21,
+    1326
+   ],
+   [
+    34,
+    1345
+   ],
+   [
+    43.6,
+    1362
+   ],
+   [
+    61.8,
+    1366
+   ],
+   [
+    80.5,
+    1376
+   ],
+   [
+    94.5,
+    1402
+   ],
+   [
+    120,
+    1402
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Asia Tengah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ"
+  ],
+  "tr": [
+   "\"Mengapa tidak pergi",
+   "dari setiap golongan beberapa orang",
+   "untuk mendalami ilmu agama?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah at-Taubah, ayat 122",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 25",
+   "lines": [
+    "Sepuluh ulama,",
+    "dari Nasaf hingga Tasykent"
+   ],
+   "q": false,
+   "cta": "Musim 26: Cahaya dari Negeri China. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nMenjaga ilmu pada zaman masjid ditutup."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lima, episod dua ratus lima puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Mufti Ziyauddin Babakhanov**, rahimahullah — mufti Asia Tengah."
+  ],
+  [
+   "Anak tasykent",
+   "0:21–0:42",
+   "Beliau lahir di Tasykent pada tahun seribu tiga ratus dua puluh enam Hijrah. Ayahnya, Isyan Babakhan, seorang ulama, dan beliau belajar dengan ayahnya ketika pengajian agama disekat."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1326 H: Ziyauddin lahir di Tasykent. 1362 H: Majlis Agama Islam Asia Tengah diasaskan. 1376 H: Ziyauddin dilantik Mufti Asia Tengah. 1402 H: Mufti Ziyauddin wafat."
+  ],
+  [
+   "Zaman sukar",
+   "0:42–0:56",
+   "Masjid dan madrasah banyak ditutup. Beliau belajar dan mengajar secara terbatas, dan ayahnya kemudian menjadi Mufti pertama Asia Tengah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Isyan Babakhan, Ulama al-Azhar. Antara murid beliau: Shamsuddin Babakhanov, Pelajar Asia Tengah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Asia Tengah."
+  ],
+  [
+   "Al-azhar",
+   "1:00–1:20",
+   "Beliau menuntut ilmu di al-Azhar, Kaherah, lalu pulang membantu ayahnya dan mengajar generasi baharu."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Tiga generasi keluarga Babakhanov menjadi mufti Asia Tengah: Isyan Babakhan, puteranya Ziyauddin, dan cucunya Shamsuddin."
+  ],
+  [
+   "Mufti asia tengah",
+   "1:20–1:34",
+   "Pada tahun seribu tiga ratus tujuh puluh enam Hijrah beliau dilantik Mufti Asia Tengah menggantikan ayahnya, menjaga madrasah yang dibenarkan dibuka, dan menerbitkan al-Qur'an serta kitab di Tasykent."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Tasykent pada tahun seribu empat ratus dua Hijrah. Tiga generasi keluarganya menjadi mufti, dan ilmu terus hidup di Asia Tengah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Jaga ilmu walau pada zaman sukar 2. Keluarga berilmu mewariskan amanah 3. Teguh menjaga masjid dan madrasah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 25: sepuluh ulama, dari Nasaf hingga Tasykent. Musim 26: Cahaya dari Negeri China."
+  ]
+ ],
+ "pron": "**Babakhanov** (Ba-ba-kha-nov), **Ziyauddin** (Zi-ya-ud-din), **Isyan** (I-syan).",
+ "notes": [
+  "Ziyauddin Babakhanov; lahir 1326 H (1908 M) di Tasykent; wafat 1402 H (1982 M) di Tasykent.",
+  "Mufti Majlis Agama Islam Asia Tengah dan Kazakhstan 1376–1402 H (1957–1982 M), menggantikan ayahnya Isyan Babakhan; digantikan puteranya Shamsuddin.",
+  "Ayat at-Taubah 122."
+ ],
+ "refs": "Eren Tasar, *Soviet and Muslim: The Institutionalization of Islam in Central Asia*; Bakhtiyar Babadzhanov, kajian tentang keluarga Babakhanov.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nMufti Asia Tengah dari Tasykent yang menjaga masjid, madrasah dan penerbitan al-Qur'an pada zaman pengajian agama disekat. Tiga generasi keluarganya menjadi mufti.\n\nInilah Mufti Ziyauddin Babakhanov rahimahullah.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 25 · Episod 253 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#ziyauddinbabakhanov #tasykent #uzbekistan #asiatengah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Mufti Tasykent yang Menjaga Ilmu pada Zaman Masjid Ditutup: Mufti Ziyauddin Babakhanov rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Tasykent lahirlah Ziyauddin anak Isyan Babakhan, pada zaman pengajian agama disekat.\n\nSyahdan menuntutlah ia ke al-Azhar, lalu pulang membantu ayahandanya menjaga ilmu.\n\nHatta menjadi Mufti Asia Tengah ia, dijaganya madrasah dan dicetaknya al-Qur'an di Tasykent.\n\nMaka tamatlah Musim 25. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 25 · Episod 253\n#babakhanov #hikayatulama #mengenalulama #tasykent #asiatengah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 253",
+  "ar": "ضياء الدين بن إيشان باباخان",
+  "t1": "Mufti ",
+  "t2": "Ziyauddin Babakhanov",
+  "tag": "Mufti Asia Tengah",
+  "years": "1326 – 1402 H",
+  "doa": "rahimahullah",
+  "cam": [
+   50.24,
+   35.37,
+   652
+  ],
+  "hl": [
+   "860",
+   "818"
+  ],
+  "pts": {
+   "Tasykent": [
+    69.24,
+    41.3
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Tasykent",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Tasykent": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
