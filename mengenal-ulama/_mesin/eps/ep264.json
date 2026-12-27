@@ -1,0 +1,622 @@
+{
+ "v": 2,
+ "n": 264,
+ "slug": "ep264-sayyidatina-ummu-salamah",
+ "epLabel": "MUSIM 27 · EPISOD 264",
+ "epTitle": "Episod 264",
+ "seriesSub": "Musim kedua puluh tujuh · mutiara Wanita Berilmu",
+ "name": {
+  "t1": "Sayyidatina ",
+  "t2": "Ummu Salamah",
+  "sub": "radhiyallahu 'anha · Ummul Mukminin, perawi hadith",
+  "medal": "أم سلمة",
+  "bioAr": "أم سلمة هند بنت أبي أمية"
+ },
+ "fullname": "Ummu Salamah Hind binti Abi Umayyah al-Makhzumiyyah",
+ "bio": [
+  [
+   "Nama",
+   "Hind binti Abi Umayyah"
+  ],
+  [
+   "Gelaran",
+   "Ummul Mukminin"
+  ],
+  [
+   "Wafat",
+   "±61 H · Madinah"
+  ],
+  [
+   "Hijrah",
+   "Habsyah dan Madinah"
+  ],
+  [
+   "Riwayat",
+   "Ratusan hadith"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Nasihatnya",
+   "di Hudaibiyah",
+   "diikuti Rasulullah ﷺ."
+  ],
+  "globe": [
+   49.8,
+   16.4
+  ],
+  "points": [
+   [
+    39.83,
+    21.42
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    38.72,
+    14.12
+   ],
+   "label": "Habsyah · hijrah pertama",
+   "hl": "231"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · rumah Rasulullah ﷺ",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · ±61 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.8,
+   16.4,
+   330
+  ],
+  [
+   12.2,
+   44.81,
+   18.91,
+   330
+  ],
+  [
+   13.6,
+   39.83,
+   21.87,
+   330
+  ],
+  [
+   14.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   41.4,
+   39.83,
+   21.87,
+   5700
+  ],
+  [
+   42.4,
+   39.27,
+   17.77,
+   1598
+  ],
+  [
+   43.6,
+   38.72,
+   14.57,
+   5500
+  ],
+  [
+   59.4,
+   38.72,
+   14.57,
+   5600
+  ],
+  [
+   60.2,
+   39.16,
+   19.29,
+   1210
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MAKKAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Makkah dalam keluarga Bani Makhzum"
+    ],
+    [
+     29.9,
+     "Antara yang awal memeluk Islam"
+    ],
+    [
+     38.4,
+     "Bersama suaminya, Abu Salamah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DUA HIJRAH",
+   "items": [
+    [
+     43.6,
+     "Berhijrah ke Habsyah"
+    ],
+    [
+     46.7,
+     "Kemudian berhijrah ke Madinah"
+    ],
+    [
+     49.7,
+     "Terpisah daripada suami dan anaknya setahun"
+    ],
+    [
+     52.8,
+     "Bersabar hingga bersatu semula"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "UMMUL MUKMININ",
+   "items": [
+    [
+     61.8,
+     "Abu Salamah syahid"
+    ],
+    [
+     69.1,
+     "★ Menjadi isteri Rasulullah ﷺ, 4 H"
+    ],
+    [
+     76.4,
+     "Dikenali dengan akal dan hikmahnya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "NASIHAT DI HUDAIBIYAH",
+   "items": [
+    [
+     80.5,
+     "Para sahabat berat hati selepas perjanjian"
+    ],
+    [
+     85.5,
+     "★ Beliau menasihati Rasulullah ﷺ"
+    ],
+    [
+     90.4,
+     "Baginda bercukur, lalu sahabat mengikut"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "GURU UMAT",
+   "items": [
+    [
+     94.5,
+     "Meriwayatkan ratusan hadith"
+    ],
+    [
+     97.4,
+     "Ulama Madinah belajar daripadanya"
+    ],
+    [
+     100.3,
+     "Antara Ummahat al-Mukminin yang terakhir wafat"
+    ],
+    [
+     103.2,
+     "Wafat di Madinah, sekitar 61 H"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±596 M",
+     "Lahir di Makkah",
+     1
+    ],
+    [
+     "615 M",
+     "Hijrah ke Habsyah"
+    ],
+    [
+     "628 M",
+     "Perjanjian Hudaibiyah",
+     1
+    ],
+    [
+     "±681 M",
+     "Ummu Salamah wafat di Madinah",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Rasulullah ﷺ|suami dan gurunya",
+    "Abu Salamah|suami pertamanya"
+   ],
+   "murid": [
+    "Sa'id bin al-Musayyib|tabi'in",
+    "Ulama Madinah|ramai muridnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Di Hudaibiyah, ketika para sahabat berat hati, Ummu Salamah menasihati Rasulullah ﷺ supaya bercukur dahulu tanpa berkata apa-apa. Baginda berbuat demikian, lalu para sahabat segera mengikut."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "HADITH RIWAYATNYA",
+   "ar": "أم سلمة",
+   "tr": "\"Antara Ummahat al-Mukminin yang paling banyak meriwayatkan hadith.\"",
+   "src": "Sayyidatina Ummu Salamah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حديث",
+     "Hadith riwayatnya",
+     "Ratusan hadith",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Nasihat yang bijak membuka jalan keluar",
+    "Sabar ketika berpisah demi agama",
+    "Wanita juga guru kepada umat"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 596,
+  "end": 681,
+  "unit": "M",
+  "markers": [
+   [
+    596,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    681,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   596,
+   615,
+   628,
+   681
+  ],
+  "keys": [
+   [
+    0,
+    596
+   ],
+   [
+    21,
+    596
+   ],
+   [
+    34,
+    610
+   ],
+   [
+    43.6,
+    615
+   ],
+   [
+    61.8,
+    622
+   ],
+   [
+    80.5,
+    628
+   ],
+   [
+    94.5,
+    681
+   ],
+   [
+    120,
+    681
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "Ummahat al-Mukminin"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ"
+  ],
+  "tr": [
+   "\"Sesungguhnya pada diri Rasulullah",
+   "ada teladan yang baik",
+   "bagi kamu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Ahzab, ayat 21",
+  "next": {
+   "label": "EPISOD 265",
+   "lines": [
+    "Dzat an-Nithaqain"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nNasihatnya di Hudaibiyah diikuti Rasulullah ﷺ."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tujuh — Mutiara Wanita Berilmu — episod dua ratus enam puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Sayyidatina Ummu Salamah**, radhiyallahu 'anha — ummul Mukminin, perawi hadith."
+  ],
+  [
+   "Anak makkah",
+   "0:21–0:42",
+   "Beliau lahir di Makkah dalam keluarga Bani Makhzum, dan bersama suaminya, Abu Salamah, antara yang awal memeluk Islam."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±596 M: Lahir di Makkah. 615 M: Hijrah ke Habsyah. 628 M: Perjanjian Hudaibiyah. ±681 M: Ummu Salamah wafat di Madinah."
+  ],
+  [
+   "Dua hijrah",
+   "0:42–0:56",
+   "Beliau berhijrah ke Habsyah, kemudian ke Madinah. Beliau terpisah daripada suami dan anaknya setahun, lalu bersabar hingga bersatu semula."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Rasulullah ﷺ, Abu Salamah. Antara murid beliau: Sa'id bin al-Musayyib, Ulama Madinah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta Ummahat al-Mukminin."
+  ],
+  [
+   "Ummul mukminin",
+   "1:00–1:20",
+   "Selepas Abu Salamah syahid, beliau menjadi isteri Rasulullah ﷺ pada tahun keempat Hijrah, dan dikenali dengan akal dan hikmahnya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Di Hudaibiyah, ketika para sahabat berat hati, Ummu Salamah menasihati Rasulullah ﷺ supaya bercukur dahulu tanpa berkata apa-apa. Baginda berbuat demikian, lalu para sahabat segera mengikut."
+  ],
+  [
+   "Nasihat di hudaibiyah",
+   "1:20–1:34",
+   "Di Hudaibiyah, ketika para sahabat berat hati, beliau menasihati Rasulullah ﷺ supaya bercukur dahulu. Baginda berbuat demikian, lalu para sahabat mengikut."
+  ],
+  [
+   "Guru umat",
+   "1:34–1:47",
+   "Beliau meriwayatkan ratusan hadith, dan ulama Madinah belajar daripadanya. Beliau wafat di Madinah sekitar tahun enam puluh satu Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Nasihat yang bijak membuka jalan keluar 2. Sabar ketika berpisah demi agama 3. Wanita juga guru kepada umat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"* / /\nEpisod seterusnya: dzat an-Nithaqain."
+  ]
+ ],
+ "pron": "**Ummu Salamah** (Um-mu Sa-la-mah), **Hudaibiyah** (Hu-dai-bi-yah).",
+ "notes": [
+  "Ummu Salamah Hind binti Abi Umayyah; tahun lahir tidak pasti (anggaran ±596 M); wafat sekitar 61–62 H (±681 M) di Madinah.",
+  "Berkahwin dengan Rasulullah ﷺ pada 4 H; peristiwa Hudaibiyah 6 H (628 M).",
+  "Ayat al-Ahzab 21."
+ ],
+ "refs": "Sahih al-Bukhari (Kitab asy-Syurut, kisah Hudaibiyah); Ibnu Sa'd, *ath-Thabaqat*; adz-Dzahabi, *Siyar A'lam an-Nubala'*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUmmul Mukminin yang berhijrah dua kali, meriwayatkan ratusan hadith, dan nasihatnya di Hudaibiyah diikuti Rasulullah ﷺ.\n\nInilah Sayyidatina Ummu Salamah radhiyallahu 'anha.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 264\nIkuti untuk episod seterusnya.\n\n#ummusalamah #ummahatulmukminin #sahabiyah #wanitaberilmu #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ummul Mukminin yang Bijak Bestari: Sayyidatina Ummu Salamah radhiyallahu 'anha",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Makkah lahirlah Hind binti Abi Umayyah, yang masyhur bernama Ummu Salamah.\n\nSyahdan berhijrahlah ia ke Habsyah dan ke Madinah, lalu menjadi isteri Rasulullah ﷺ.\n\nHatta di Hudaibiyah nasihatnya diikuti Baginda, dan ratusan hadith diriwayatkannya bagi umat.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 264\n#ummusalamah #hikayatulama #mengenalulama #sahabiyah #madinah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 264",
+  "ar": "أم سلمة هند بنت أبي أمية",
+  "t1": "Sayyidatina ",
+  "t2": "Ummu Salamah",
+  "tag": "Ummul Mukminin",
+  "years": "w. ±61 H",
+  "doa": "radhiyallahu 'anha",
+  "cam": [
+   39.27,
+   18.99,
+   1398
+  ],
+  "hl": [
+   "682",
+   "231"
+  ],
+  "pts": {
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Habsyah": [
+    38.72,
+    14.12
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Makkah",
+   "Habsyah",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Habsyah": [
+    0,
+    30,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
