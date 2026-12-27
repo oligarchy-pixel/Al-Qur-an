@@ -1,0 +1,628 @@
+{
+ "v": 2,
+ "n": 270,
+ "slug": "ep270-sitt-al-wuzara",
+ "epLabel": "MUSIM 27 · EPISOD 270",
+ "epTitle": "Episod 270",
+ "seriesSub": "Musim kedua puluh tujuh · mutiara Wanita Berilmu",
+ "name": {
+  "t1": "",
+  "t2": "Sitt al-Wuzara'",
+  "sub": "rahimahallah · Guru Sahih al-Bukhari",
+  "medal": "ست الوزراء",
+  "bioAr": "ست الوزراء بنت عمر التنوخية",
+  "hsize": 40
+ },
+ "fullname": "Sitt al-Wuzara' binti 'Umar bin As'ad at-Tanukhiyyah",
+ "bio": [
+  [
+   "Nama",
+   "Sitt al-Wuzara'"
+  ],
+  [
+   "Lahir",
+   "624 H · Damsyik"
+  ],
+  [
+   "Wafat",
+   "716 H · Damsyik"
+  ],
+  [
+   "Usia",
+   "±92 tahun"
+  ],
+  [
+   "Mengajar",
+   "Sahih al-Bukhari"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Ulama beratur",
+   "mendengar Sahih al-Bukhari",
+   "daripadanya."
+  ],
+  "globe": [
+   46.3,
+   28.5
+  ],
+  "points": [
+   [
+    36.29,
+    33.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · mendengar Sahih al-Bukhari",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · mengajar",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · 716 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.3,
+   28.5,
+   330
+  ],
+  [
+   12.2,
+   41.3,
+   31.0,
+   330
+  ],
+  [
+   13.6,
+   36.29,
+   33.96,
+   330
+  ],
+  [
+   14.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   41.4,
+   36.29,
+   33.96,
+   5700
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   60.2,
+   33.77,
+   31.77,
+   1845
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   94.8,
+   33.77,
+   31.77,
+   1845
+  ],
+  [
+   95.6,
+   36.29,
+   33.96,
+   5400
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DAMSYIK",
+   "items": [
+    [
+     21.5,
+     "Lahir di Damsyik, 624 H"
+    ],
+    [
+     29.9,
+     "Keluarga ulama mazhab Hanbali"
+    ],
+    [
+     38.4,
+     "Dibawa ke majlis hadith sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "SAHIH AL-BUKHARI",
+   "items": [
+    [
+     43.6,
+     "★ Mendengar Sahih al-Bukhari ketika kecil"
+    ],
+    [
+     48.2,
+     "Daripada Ibnu az-Zabidi, 630 H"
+    ],
+    [
+     52.8,
+     "Sanadnya menjadi tinggi kerana usianya panjang"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU DAMSYIK",
+   "items": [
+    [
+     61.8,
+     "Mengajar Sahih al-Bukhari di Damsyik"
+    ],
+    [
+     69.1,
+     "Ulama dan pelajar datang mendengar"
+    ],
+    [
+     76.4,
+     "Mengajar juga Musnad asy-Syafi'i"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KE KAHERAH",
+   "items": [
+    [
+     80.5,
+     "Dijemput ke Kaherah"
+    ],
+    [
+     85.5,
+     "★ Mengajar Sahih al-Bukhari di sana"
+    ],
+    [
+     90.4,
+     "Ulama Mesir mendengar daripadanya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Pulang ke Damsyik"
+    ],
+    [
+     98.8,
+     "Wafat di Damsyik, 716 H"
+    ],
+    [
+     103.2,
+     "Usia sekitar sembilan puluh dua tahun"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "624 H",
+     "Lahir di Damsyik",
+     1
+    ],
+    [
+     "630 H",
+     "Mendengar Sahih al-Bukhari",
+     1
+    ],
+    [
+     "±715 H",
+     "Mengajar di Kaherah"
+    ],
+    [
+     "716 H",
+     "Sitt al-Wuzara' wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu az-Zabidi|Sahih al-Bukhari",
+    "Bapanya, 'Umar|ulama Hanbali"
+   ],
+   "murid": [
+    "Ulama Damsyik|ramai muridnya",
+    "Ulama Kaherah|pendengar Sahih"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Sitt al-Wuzara' mendengar Sahih al-Bukhari ketika kecil pada tahun 630 H. Kerana usianya panjang, ulama Damsyik dan Kaherah datang mendengar Sahih al-Bukhari daripadanya."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SAHIH AL-BUKHARI",
+   "ar": "صحيح البخاري",
+   "tr": "\"Ulama Damsyik dan Kaherah mendengar Sahih al-Bukhari daripadanya.\"",
+   "src": "Sitt al-Wuzara' binti 'Umar"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "صحيح|البخاري",
+     "Sahih al-Bukhari",
+     "Diajarkan",
+     0
+    ],
+    [
+     "مسند|الشافعي",
+     "Musnad asy-Syafi'i",
+     "Diajarkan",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 92,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "624 – 716 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Bawa anak ke majlis ilmu sejak kecil",
+    "Umur panjang dalam ketaatan memberi manfaat",
+    "Wanita turut menjadi mata rantai sanad"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 624,
+  "end": 716,
+  "unit": "H",
+  "markers": [
+   [
+    624,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    716,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   624,
+   630,
+   716
+  ],
+  "keys": [
+   [
+    0,
+    624
+   ],
+   [
+    21,
+    624
+   ],
+   [
+    34,
+    630
+   ],
+   [
+    43.6,
+    660
+   ],
+   [
+    61.8,
+    690
+   ],
+   [
+    80.5,
+    715
+   ],
+   [
+    94.5,
+    716
+   ],
+   [
+    120,
+    716
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu hadith"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا"
+  ],
+  "tr": [
+   "\"Apa yang dibawa Rasul kepadamu,",
+   "ambillah; dan apa yang dilarangnya,",
+   "tinggalkanlah.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hasyr, ayat 7",
+  "next": {
+   "label": "EPISOD 271",
+   "lines": [
+    "Guru hadith",
+    "di Kaherah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nUlama beratur mendengar Sahih al-Bukhari daripadanya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tujuh, episod dua ratus tujuh puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Sitt al-Wuzara'**, rahimahallah — guru Sahih al-Bukhari."
+  ],
+  [
+   "Anak damsyik",
+   "0:21–0:42",
+   "Beliau lahir di Damsyik pada tahun enam ratus dua puluh empat Hijrah, dalam keluarga ulama mazhab Hanbali, dan dibawa ke majlis hadith sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "624 H: Lahir di Damsyik. 630 H: Mendengar Sahih al-Bukhari. ±715 H: Mengajar di Kaherah. 716 H: Sitt al-Wuzara' wafat."
+  ],
+  [
+   "Sahih al-bukhari",
+   "0:42–0:56",
+   "Ketika kecil beliau mendengar Sahih al-Bukhari daripada Ibnu az-Zabidi pada tahun enam ratus tiga puluh Hijrah. Kerana usianya panjang, sanadnya menjadi tinggi."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu az-Zabidi, Bapanya, 'Umar. Antara murid beliau: Ulama Damsyik, Ulama Kaherah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu hadith."
+  ],
+  [
+   "Guru damsyik",
+   "1:00–1:20",
+   "Beliau mengajar Sahih al-Bukhari di Damsyik. Ulama dan pelajar datang mendengar, dan beliau mengajar juga Musnad asy-Syafi'i."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Sitt al-Wuzara' mendengar Sahih al-Bukhari ketika kecil pada tahun 630 H. Kerana usianya panjang, ulama Damsyik dan Kaherah datang mendengar Sahih al-Bukhari daripadanya."
+  ],
+  [
+   "Ke kaherah",
+   "1:20–1:34",
+   "Beliau dijemput ke Kaherah dan mengajar Sahih al-Bukhari di sana. Ulama Mesir mendengar daripadanya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau pulang ke Damsyik dan wafat di sana pada tahun tujuh ratus enam belas Hijrah, pada usia sekitar sembilan puluh dua tahun."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Bawa anak ke majlis ilmu sejak kecil 2. Umur panjang dalam ketaatan memberi manfaat 3. Wanita turut menjadi mata rantai sanad"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"* / /\nEpisod seterusnya: guru hadith di Kaherah."
+  ]
+ ],
+ "pron": "**Sitt al-Wuzara'** (Sitt al-Wu-za-ra'), **at-Tanukhiyyah** (at-Ta-nu-khiy-yah).",
+ "notes": [
+  "Sitt al-Wuzara' binti 'Umar at-Tanukhiyyah; lahir 624 H di Damsyik; wafat 716 H.",
+  "Mendengar Sahih al-Bukhari daripada al-Husain bin al-Mubarak az-Zabidi pada 630 H.",
+  "Ayat al-Hasyr 7."
+ ],
+ "refs": "Adz-Dzahabi, *Mu'jam asy-Syuyukh*; Ibnu Hajar, *ad-Durar al-Kaminah*; Mohammad Akram Nadwi, *al-Muhaddithat*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nMuhaddithah Damsyik yang mendengar Sahih al-Bukhari ketika kecil, lalu mengajarnya kepada ulama di Damsyik dan Kaherah hingga usia lanjut.\n\nInilah Sitt al-Wuzara' rahimahallah.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 270\nIkuti untuk episod seterusnya.\n\n#sittalwuzara #muhaddithah #damsyik #sahihalbukhari #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Muhaddithah Damsyik Guru Sahih al-Bukhari: Sitt al-Wuzara' rahimahallah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Damsyik lahirlah Sitt al-Wuzara', dibawa ke majlis hadith sejak kecil.\n\nSyahdan didengarnya Sahih al-Bukhari tatkala masih kanak-kanak.\n\nHatta panjang umurnya, datanglah ulama Damsyik dan Mesir mendengar Sahih daripadanya.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 270\n#sittalwuzara #hikayatulama #mengenalulama #muhaddithah #damsyik"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 270",
+  "ar": "ست الوزراء بنت عمر التنوخية",
+  "t1": "",
+  "t2": "Sitt al-Wuzara'",
+  "tag": "Guru Sahih al-Bukhari",
+  "years": "624 – 716 H",
+  "doa": "rahimahallah",
+  "cam": [
+   33.77,
+   31.47,
+   2298
+  ],
+  "hl": [
+   "760",
+   "818"
+  ],
+  "pts": {
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Damsyik",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Damsyik": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
