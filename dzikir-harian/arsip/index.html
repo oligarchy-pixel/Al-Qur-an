@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arsip Dzikir Harian</title>
-<meta name="claude:search" content="Halaman utama arsip dua ratus dua puluh video animasi dzikir harian vertikal 9:16. Setiap kartu menampilkan cover, teks Arab, dalil, caption siap salin, serta tautan ke video kualitas asli Full HD yang dibagi dalam sebelas bagian. Galeri gelap hijau zamrud dengan aksen emas.">
+<meta name="claude:search" content="Halaman utama arsip dua ratus empat puluh lima video animasi dzikir harian vertikal 9:16. Setiap kartu menampilkan cover, teks Arab, dalil, caption siap salin, serta tautan ke video kualitas asli Full HD yang dibagi dalam dua belas bagian. Galeri gelap hijau zamrud dengan aksen emas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -64,8 +64,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
   <div class="wrap">
     <div>
       <p class="ar">ذِكْرُ اللهِ كُلَّ يَوْمٍ</p>
-      <h1>Arsip Dzikir Harian: 220 video siap unggah</h1>
-      <p>Dua ratus dua puluh episode animasi dzikir dan doa harian, dari episode 1 sampai 220, masing-masing dengan gaya visual sendiri. Format 9:16 Full HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan efek suara lembut (tanpa suara bacaan) dan tempo yang tenang. Setiap video punya cover dan caption lengkap dengan dalil. Video tersimpan dalam kualitas asli (tanpa kompres ulang), dibagi sebelas bagian karena batas ukuran arsip; klik cover atau tombol tonton untuk membuka videonya.</p>
+      <h1>Arsip Dzikir Harian: 245 video siap unggah</h1>
+      <p>Dua ratus empat puluh lima episode animasi dzikir dan doa harian, dari episode 1 sampai 245, masing-masing dengan gaya visual sendiri. Format 9:16 Full HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan efek suara lembut (tanpa suara bacaan) dan tempo yang tenang. Setiap video punya cover dan caption lengkap dengan dalil. Video tersimpan dalam kualitas asli (tanpa kompres ulang), dibagi dua belas bagian karena batas ukuran arsip; klik cover atau tombol tonton untuk membuka videonya.</p>
       <div class="row">
         <button class="main" id="zipCC">Unduh semua cover + caption (ZIP)</button>
         <button id="copyAll">Salin semua caption</button>
@@ -81,7 +81,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
         <a class="lnk" href="https://claude.ai/artifact/C3gxKmj99Bs99jdwd4jE8m">Video HD bagian 8 · Ep 146–170</a>
         <a class="lnk" href="https://claude.ai/artifact/33QtaytA3vy6mC9SinsBPq">Video HD bagian 9 · Ep 171–190</a>
         <a class="lnk" href="https://claude.ai/artifact/Uqd3yGUsDHDiLBQty5BZuN">Video HD bagian 10 · Ep 191–214</a>
-        <a class="lnk" href="https://claude.ai/artifact/G53qhm1c2oPLQPu4zB4qU5">Video HD bagian 11 · Ep 215–220</a>
+        <a class="lnk" href="https://claude.ai/artifact/G53qhm1c2oPLQPu4zB4qU5">Video HD bagian 11 · Ep 215–234</a>
+        <a class="lnk" href="https://claude.ai/artifact/323yM37N8DQu747qp9NsVG">Video HD bagian 12 · Ep 235–245</a>
       </div>
       <p class="note" id="dlNote">Tombol unduh berfungsi saat halaman dibuka di claude.ai.</p>
     </div>
@@ -95,8 +96,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
 <div class="toast" id="toast" role="status"></div>
 <script>
 {
-const PU = ["https://claude.ai/artifact/V4KfuhSnmoFNTx18gyUM8a", "https://claude.ai/artifact/5o9BF2k3YeTsZ4vbqNbGx2", "https://claude.ai/artifact/UNdHJz8hb54Ly9eckcrKDQ", "https://claude.ai/artifact/JjzXLGFpMztxHZW2owMcyw", "https://claude.ai/artifact/HNi2CLCuW5A61zcsc9K6ae", "https://claude.ai/artifact/3UbEJvoDYvxTDaVnoNdX6r", "https://claude.ai/artifact/KrUyUbVnooPt1RzdDBNdY8", "https://claude.ai/artifact/C3gxKmj99Bs99jdwd4jE8m", "https://claude.ai/artifact/33QtaytA3vy6mC9SinsBPq", "https://claude.ai/artifact/Uqd3yGUsDHDiLBQty5BZuN", "https://claude.ai/artifact/G53qhm1c2oPLQPu4zB4qU5"];
-const PR = [[1, 28], [29, 61], [62, 95], [96, 110], [111, 120], [121, 131], [132, 145], [146, 170], [171, 190], [191, 214], [215, 220]];
+const PU = ["https://claude.ai/artifact/V4KfuhSnmoFNTx18gyUM8a", "https://claude.ai/artifact/5o9BF2k3YeTsZ4vbqNbGx2", "https://claude.ai/artifact/UNdHJz8hb54Ly9eckcrKDQ", "https://claude.ai/artifact/JjzXLGFpMztxHZW2owMcyw", "https://claude.ai/artifact/HNi2CLCuW5A61zcsc9K6ae", "https://claude.ai/artifact/3UbEJvoDYvxTDaVnoNdX6r", "https://claude.ai/artifact/KrUyUbVnooPt1RzdDBNdY8", "https://claude.ai/artifact/C3gxKmj99Bs99jdwd4jE8m", "https://claude.ai/artifact/33QtaytA3vy6mC9SinsBPq", "https://claude.ai/artifact/Uqd3yGUsDHDiLBQty5BZuN", "https://claude.ai/artifact/G53qhm1c2oPLQPu4zB4qU5", "https://claude.ai/artifact/323yM37N8DQu747qp9NsVG"];
+const PR = [[1, 28], [29, 61], [62, 95], [96, 110], [111, 120], [121, 131], [132, 145], [146, 170], [171, 190], [191, 214], [215, 234], [235, 245]];
 const pu = v => { const n = +v.n; const i = PR.findIndex(([a, b]) => n >= a && n <= b); return [PU[i] + "#v" + v.n, i + 1]; };
 const V = [
   {n:"01", slug:"01_tasbih_setelah_shalat", t:"Dzikir setelah shalat", ar:"سُبْحَانَ اللهِ · الْحَمْدُ لِلَّهِ · اللهُ أَكْبَرُ", c:"33 · 33 · 33 + 1 tahlil", s:"Cincin tasbih 3D berputar", d:"HR. Muslim 597", dur:"2:44"},
@@ -318,13 +319,38 @@ const V = [
   {"n": "217", "slug": "217_doa_istri_imran_fataqabbal_minnii", "t": "Doa istri 'Imran: fataqabbal minnii", "ar": "رَبِّ إِنِّي نَذَرْتُ لَكَ مَا فِي بَطْنِي مُحَرَّرًا", "c": "4×", "s": "Cat air: benih menjadi pohon kurma", "d": "QS. Ali 'Imran: 35", "dur": "2:46"},
   {"n": "218", "slug": "218_doa_bilqis_aslamtu_maa_sulaimaan", "t": "Doa Bilqis: aslamtu ma'a sulaimaan", "ar": "رَبِّ إِنِّي ظَلَمْتُ نَفْسِي", "c": "5×", "s": "Lantai kaca & ikan berenang", "d": "QS. An-Naml: 44", "dur": "2:50"},
   {"n": "219", "slug": "219_rabbis_sijnu_ahabbu_ilayya", "t": "Rabbis sijnu ahabbu ilayya", "ar": "رَبِّ السِّجْنُ أَحَبُّ إِلَيَّ مِمَّا يَدْعُونَنِي إِلَيْهِ", "c": "4×", "s": "Lorong pintu-pintu tertutup", "d": "QS. Yusuf: 33–34", "dur": "2:50"},
-  {"n": "220", "slug": "220_adzhaba_annal_hazan", "t": "Alhamdulillaahil ladzii adzhaba 'annal hazan", "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَذْهَبَ عَنَّا الْحَزَنَ", "c": "5×", "s": "Lentera terbang menuju fajar", "d": "QS. Fathir: 33–34", "dur": "2:51"}
+  {"n": "220", "slug": "220_adzhaba_annal_hazan", "t": "Alhamdulillaahil ladzii adzhaba 'annal hazan", "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَذْهَبَ عَنَّا الْحَزَنَ", "c": "5×", "s": "Lentera terbang menuju fajar", "d": "QS. Fathir: 33–34", "dur": "2:51"},
+  {"n": "221", "slug": "221_ilman_naafian_rizqan_thayyiban", "t": "Ilman naafi'an, rizqan thayyiban, 'amalan mutaqabbalan", "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا", "c": "5×", "s": "Tiga toples terisi & jendela fajar", "d": "HR. Ibnu Majah 925", "dur": "2:49"},
+  {"n": "222", "slug": "222_allaahumma_laka_aslamtu", "t": "Allaahumma laka aslamtu", "ar": "اللَّهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ", "c": "2×", "s": "Kompas kuningan lima arah", "d": "HR. Muslim 2717", "dur": "2:46"},
+  {"n": "223", "slug": "223_lakal_hamdu_al_mannaan", "t": "Lakal hamdu, al-mannaan, badii'us samaawaat", "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنَّ لَكَ الْحَمْدَ", "c": "3×", "s": "Kisi bintang emas di marun", "d": "HR. Abu Dawud 1495", "dur": "2:57"},
+  {"n": "224", "slug": "224_al_ahadush_shamad", "t": "Al-Ahadush Shamad: bertawasul dengan tauhid", "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنِّي أَشْهَدُ أَنَّكَ أَنْتَ اللهُ لَا إِلَٰهَ إِلَّا أَنْتَ", "c": "3×", "s": "Lingkaran ensō tinta sumi", "d": "HR. Abu Dawud 1493", "dur": "2:57"},
+  {"n": "225", "slug": "225_yaa_dzal_jalaali_wal_ikraam", "t": "Yaa Dzal Jalaali wal Ikraam", "ar": "يَا ذَا الْجَلَالِ وَالْإِكْرَامِ", "c": "12×", "s": "Lapisan gunung kertas senja", "d": "HR. At-Tirmidzi 3525", "dur": "2:57"},
+  {"n": "226", "slug": "226_ighfir_lii_khathii_atii_wa_jahlii", "t": "Ighfir lii khathii-atii wa jahlii", "ar": "اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي", "c": "2×", "s": "Papan tulis & penghapus", "d": "HR. Al-Bukhari 6398", "dur": "2:38"},
+  {"n": "227", "slug": "227_rahmataka_arjuu", "t": "Allaahumma rahmataka arjuu", "ar": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو", "c": "3×", "s": "Perahu kertas di hujan malam", "d": "HR. Abu Dawud 5090", "dur": "2:48"},
+  {"n": "228", "slug": "228_baarik_lahum_fiimaa_razaqtahum", "t": "Doa untuk tuan rumah: baarik lahum", "ar": "اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ", "c": "6×", "s": "Meja makan dari atas & cahaya berkah", "d": "HR. Muslim 2042", "dur": "2:57"},
+  {"n": "229", "slug": "229_rabbi_ainnii_wa_laa_tuin_alayya", "t": "Rabbi a'innii wa laa tu'in 'alayya", "ar": "رَبِّ أَعِنِّي وَلَا تُعِنْ عَلَيَّ", "c": "2×", "s": "Perahu layar & angin berbalik", "d": "HR. Abu Dawud 1510", "dur": "2:32"},
+  {"n": "230", "slug": "230_doa_ibrahim_waadin_ghairi_dzii_zar", "t": "Doa Ibrahim di lembah tandus", "ar": "رَبَّنَا إِنِّي أَسْكَنْتُ مِنْ ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ عِنْدَ بَيْتِكَ الْمُحَرَّمِ", "c": "2×", "s": "Lembah gurun, mata air & kurma", "d": "QS. Ibrahim: 37", "dur": "2:32"},
+  {"n": "231", "slug": "231_doa_sulaiman_innaka_antal_wahhaab", "t": "Doa Sulaiman: innaka antal wahhaab", "ar": "رَبِّ اغْفِرْ لِي", "c": "4×", "s": "Peta perkamen & arus angin", "d": "QS. Shad: 35", "dur": "2:58"},
+  {"n": "232", "slug": "232_doa_isa_anzil_alainaa_maa_idah", "t": "Doa 'Isa: anzil 'alainaa maa-idah", "ar": "اللَّهُمَّ رَبَّنَا أَنْزِلْ عَلَيْنَا مَائِدَةً مِنَ السَّمَاءِ", "c": "3×", "s": "Hidangan turun dari langit", "d": "QS. Al-Ma'idah: 114", "dur": "2:48"},
+  {"n": "233", "slug": "233_rabbanaghfir_lii_yauma_yaquumul_hisaab", "t": "Rabbanaghfir lii wa liwaalidayya", "ar": "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ", "c": "5×", "s": "Gravir pohon tiga dahan & timbangan", "d": "QS. Ibrahim: 41", "dur": "2:46"},
+  {"n": "234", "slug": "234_auudzu_bika_minal_hadmi_wat_taraddii", "t": "Berlindung dari al-hadm wat taraddii", "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَدْمِ، وَأَعُوذُ بِكَ مِنَ التَّرَدِّي", "c": "2×", "s": "Poster piktogram keselamatan", "d": "HR. Abu Dawud 1552", "dur": "2:51"},
+  {"n": "235", "slug": "235_ghalabatid_daini_wa_ghalabatil_aduww", "t": "Min ghalabatid daini wa ghalabatil 'aduww", "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ", "c": "4×", "s": "Risograf rantai terlepas", "d": "HR. An-Nasa'i 5475", "dur": "2:52"},
+  {"n": "236", "slug": "236_wajjahtu_wajhiya", "t": "Wajjahtu wajhiya (doa iftitah)", "ar": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا", "c": "2×", "s": "Ladang bunga matahari", "d": "HR. Muslim 771", "dur": "2:41"},
+  {"n": "237", "slug": "237_fitnatil_ghinaa_wa_fitnatil_faqr", "t": "Fitnatil ghinaa wa fitnatil faqr", "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ فِتْنَةِ الْغِنَى", "c": "5×", "s": "Timbangan kuningan di beludru", "d": "HR. Al-Bukhari 6368", "dur": "2:55"},
+  {"n": "238", "slug": "238_alhimnii_rusydii", "t": "Allaahumma alhimnii rusydii", "ar": "اللَّهُمَّ أَلْهِمْنِي رُشْدِي", "c": "6×", "s": "Labirin malam & lentera", "d": "HR. At-Tirmidzi 3483", "dur": "2:53"},
+  {"n": "239", "slug": "239_qanninii_bimaa_razaqtanii", "t": "Allaahumma qanni'nii bimaa razaqtanii", "ar": "اللَّهُمَّ قَنِّعْنِي بِمَا رَزَقْتَنِي", "c": "4×", "s": "Dapur pixel art", "d": "HR. Al-Hakim 1878", "dur": "2:58"},
+  {"n": "240", "slug": "240_min_khairi_maa_saalaka_nabiyyuka", "t": "Min khairi maa sa-alaka minhu nabiyyuka Muhammad", "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ مِنْهُ نَبِيُّكَ مُحَمَّدٌ ﷺ", "c": "2×", "s": "Peta harta karun", "d": "HR. At-Tirmidzi 3521", "dur": "2:36"},
+  {"n": "241", "slug": "241_doa_nuh_maa_laisa_lii_bihi_ilm", "t": "Doa Nuh: maa laisa lii bihi 'ilm", "ar": "رَبِّ إِنِّي أَعُوذُ بِكَ أَنْ أَسْأَلَكَ مَا لَيْسَ لِي بِهِ عِلْمٌ", "c": "4×", "s": "Cetak linoleum bahtera & bukit Judi", "d": "QS. Hud: 47", "dur": "2:55"},
+  {"n": "242", "slug": "242_hab_lii_hukman_lisaana_shidqin", "t": "Doa Ibrahim: hab lii hukman, lisaana shidq", "ar": "رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ", "c": "3×", "s": "Lanskap low-poly menuju gerbang cahaya", "d": "QS. Asy-Syu'ara: 83–85", "dur": "2:45"},
+  {"n": "243", "slug": "243_alhiqnii_bir_rafiiqil_alaa", "t": "Alhiqnii bir rafiiqil a'laa", "ar": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي", "c": "6×", "s": "Jendela gouache Madinah", "d": "HR. Al-Bukhari 5674", "dur": "2:52"},
+  {"n": "244", "slug": "244_an_uradda_ilaa_ardzalil_umur", "t": "An uradda ilaa ardzalil 'umur", "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبُخْلِ، وَأَعُوذُ بِكَ مِنَ الْجُبْنِ", "c": "3×", "s": "Pohon empat musim", "d": "HR. Al-Bukhari 6365", "dur": "2:58"},
+  {"n": "245", "slug": "245_subhaana_rabbika_rabbil_izzah", "t": "Subhaana rabbika rabbil 'izzah (penutup)", "ar": "سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ", "c": "4×", "s": "Buku bersampul ornamen emas", "d": "QS. Ash-Shaffat: 180–182", "dur": "2:58"}
 ];
 const caps = {};
 const $ = id => document.getElementById(id);
 const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 2600); };
 
-$("strip").innerHTML = V.filter(v => ["01","02","07","12","22","36","40","48","54","60","66","68","79","85","95","100","104","111","116","120","125","130","135","140","145","150","155","160","165","170","175","180","185","190","195","200","205","210","215","220"].includes(v.n)).map(v => `<img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" data-go="v${v.n}" loading="lazy">`).join("");
+$("strip").innerHTML = V.filter(v => ["01","02","07","12","22","36","40","48","54","60","66","68","79","85","95","100","104","111","116","120","125","130","135","140","145","150","155","160","165","170","175","180","185","190","195","200","205","210","215","220","225","230","235","240","245"].includes(v.n)).map(v => `<img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" data-go="v${v.n}" loading="lazy">`).join("");
 const card = v => `
 <article id="v${v.n}">
   <a class="poster" href="${pu(v)[0]}"><img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" loading="lazy"><span>Tonton video HD</span></a>
@@ -342,7 +368,7 @@ const card = v => `
     </div>
   </div>
 </article>`;
-$("grid").innerHTML = `<h2 class="sec">Episode 01–220</h2>` + V.map(card).join("");
+$("grid").innerHTML = `<h2 class="sec">Episode 01–245</h2>` + V.map(card).join("");
 
 V.forEach(v => fetch(`media/${v.slug}_caption.txt`).then(r => r.text()).then(tx => { caps[v.n] = tx; $("cap" + v.n).textContent = tx; }).catch(() => { $("cap" + v.n).textContent = "Caption gagal dimuat."; }));
 
