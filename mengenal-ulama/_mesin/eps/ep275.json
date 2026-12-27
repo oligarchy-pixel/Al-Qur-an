@@ -1,0 +1,590 @@
+{
+ "v": 2,
+ "n": 275,
+ "slug": "ep275-syeikh-abdul-ghani-al-ghunaimi",
+ "epLabel": "MUSIM 28 · EPISOD 275",
+ "epTitle": "Episod 275",
+ "seriesSub": "Musim kedua puluh lapan · bintang-bintang Negeri Syam",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Abdul Ghani al-Ghunaimi",
+  "sub": "rahimahullah · Pengarang al-Lubab",
+  "medal": "عبد الغني الغنيمي",
+  "bioAr": "عبد الغني الغنيمي الميداني",
+  "hsize": 38
+ },
+ "fullname": "'Abdul Ghani al-Ghunaimi al-Maidani ad-Dimasyqi",
+ "bio": [
+  [
+   "Nama",
+   "'Abdul Ghani al-Ghunaimi"
+  ],
+  [
+   "Lahir",
+   "1222 H · Damsyik"
+  ],
+  [
+   "Wafat",
+   "1298 H · Damsyik"
+  ],
+  [
+   "Guru",
+   "Ibnu 'Abidin"
+  ],
+  [
+   "Karya",
+   "Al-Lubab"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Syarah Mukhtasar al-Quduri",
+   "yang dipelajari",
+   "hingga kini."
+  ],
+  "globe": [
+   46.3,
+   28.5
+  ],
+  "points": [
+   [
+    36.29,
+    33.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Maidan, Damsyik · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · berguru",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · mengajar",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · 1298 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.3,
+   28.5,
+   330
+  ],
+  [
+   12.2,
+   41.3,
+   31.0,
+   330
+  ],
+  [
+   13.6,
+   36.29,
+   33.96,
+   330
+  ],
+  [
+   14.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   41.4,
+   36.29,
+   33.96,
+   5700
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   61.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   94,
+   36.29,
+   33.96,
+   6000
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MAIDAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di daerah Maidan, Damsyik, 1222 H"
+    ],
+    [
+     29.9,
+     "Belajar al-Qur'an sejak kecil"
+    ],
+    [
+     38.4,
+     "Keluarga yang mencintai ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID IBNU 'ABIDIN",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Imam Ibnu 'Abidin"
+    ],
+    [
+     48.2,
+     "Mendalami fiqh Hanafi"
+    ],
+    [
+     52.8,
+     "Belajar hadith, akidah dan bahasa"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AL-LUBAB",
+   "items": [
+    [
+     61.8,
+     "★ Mengarang al-Lubab fi Syarh al-Kitab"
+    ],
+    [
+     66.7,
+     "Syarah Mukhtasar al-Quduri"
+    ],
+    [
+     71.5,
+     "Bahasa yang jelas untuk pelajar"
+    ],
+    [
+     76.4,
+     "Dipelajari di banyak negeri"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA LAIN",
+   "items": [
+    [
+     80.5,
+     "Syarah al-'Aqidah ath-Thahawiyyah"
+    ],
+    [
+     85.5,
+     "Risalah-risalah fiqh dan akhlak"
+    ],
+    [
+     90.4,
+     "Mengajar di masjid-masjid Damsyik"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Damsyik, 1298 H"
+    ],
+    [
+     98.8,
+     "Dikenang sebagai faqih Hanafi Syam"
+    ],
+    [
+     103.2,
+     "Al-Lubab terus diajar hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1222 H",
+     "Lahir di Damsyik",
+     1
+    ],
+    [
+     "1252 H",
+     "Gurunya, Ibnu 'Abidin, wafat"
+    ],
+    [
+     "1277 H",
+     "Peristiwa besar di Damsyik"
+    ],
+    [
+     "1298 H",
+     "Syeikh al-Ghunaimi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu 'Abidin|Damsyik",
+    "Ulama Maidan|guru awalnya"
+   ],
+   "murid": [
+    "Pelajar Damsyik|ramai muridnya",
+    "Pembaca al-Lubab|banyak negeri"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Lubab fi Syarh al-Kitab karya Syeikh 'Abdul Ghani al-Ghunaimi ialah syarah Mukhtasar al-Quduri yang masih dipelajari pelajar fiqh Hanafi hingga kini."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-LUBAB",
+   "ar": "اللباب في شرح الكتاب",
+   "tr": "\"Syarah Mukhtasar al-Quduri, untuk pelajar fiqh Hanafi.\"",
+   "src": "Karya Syeikh 'Abdul Ghani al-Ghunaimi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "اللباب|في شرح الكتاب",
+     "Al-Lubab",
+     "Fiqh Hanafi",
+     0
+    ],
+    [
+     "شرح|الطحاوية",
+     "Syarah ath-Thahawiyyah",
+     "Akidah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 76,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1222 – 1298 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Murid yang baik meneruskan ilmu gurunya",
+    "Syarah yang jelas memudahkan pelajar",
+    "Kitab ringkas boleh memberi manfaat panjang"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1222,
+  "end": 1298,
+  "unit": "H",
+  "markers": [
+   [
+    1222,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1298,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1222,
+   1252,
+   1277,
+   1298
+  ],
+  "keys": [
+   [
+    0,
+    1222
+   ],
+   [
+    21,
+    1222
+   ],
+   [
+    34,
+    1240
+   ],
+   [
+    43.6,
+    1252
+   ],
+   [
+    61.8,
+    1265
+   ],
+   [
+    80.5,
+    1277
+   ],
+   [
+    94.5,
+    1298
+   ],
+   [
+    120,
+    1298
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Maka bertanyalah",
+   "kepada ahli ilmu",
+   "jika kamu tidak mengetahui.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 43",
+  "next": {
+   "label": "EPISOD 276",
+   "lines": [
+    "Muhaddith",
+    "negeri Syam"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nSyarah Mukhtasar al-Quduri yang dipelajari hingga kini."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lapan, episod dua ratus tujuh puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Abdul Ghani al-Ghunaimi**, rahimahullah — pengarang al-Lubab."
+  ],
+  [
+   "Anak maidan",
+   "0:21–0:42",
+   "Beliau lahir di daerah Maidan, Damsyik, pada tahun seribu dua ratus dua puluh dua Hijrah, dan belajar al-Qur'an sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1222 H: Lahir di Damsyik. 1252 H: Gurunya, Ibnu 'Abidin, wafat. 1277 H: Peristiwa besar di Damsyik. 1298 H: Syeikh al-Ghunaimi wafat."
+  ],
+  [
+   "Murid ibnu 'abidin",
+   "0:42–0:56",
+   "Beliau berguru kepada Imam Ibnu 'Abidin, mendalami fiqh Hanafi, serta belajar hadith, akidah dan bahasa."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu 'Abidin, Ulama Maidan. Antara murid beliau: Pelajar Damsyik, Pembaca al-Lubab."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Al-lubab",
+   "1:00–1:20",
+   "Beliau mengarang al-Lubab fi Syarh al-Kitab, syarah Mukhtasar al-Quduri dengan bahasa yang jelas untuk pelajar. Kitab itu dipelajari di banyak negeri."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Lubab fi Syarh al-Kitab karya Syeikh 'Abdul Ghani al-Ghunaimi ialah syarah Mukhtasar al-Quduri yang masih dipelajari pelajar fiqh Hanafi hingga kini."
+  ],
+  [
+   "Karya lain",
+   "1:20–1:34",
+   "Beliau juga mensyarah al-'Aqidah ath-Thahawiyyah, menulis risalah fiqh dan akhlak, dan mengajar di masjid-masjid Damsyik."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Damsyik pada tahun seribu dua ratus sembilan puluh lapan Hijrah. Al-Lubab terus diajar hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Murid yang baik meneruskan ilmu gurunya 2. Syarah yang jelas memudahkan pelajar 3. Kitab ringkas boleh memberi manfaat panjang"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"* / /\nEpisod seterusnya: muhaddith negeri Syam."
+  ]
+ ],
+ "pron": "**al-Ghunaimi** (al-Ghu-nai-mi), **al-Lubab** (al-Lu-bab), **al-Quduri** (al-Qu-du-ri).",
+ "notes": [
+  "Syeikh 'Abdul Ghani al-Ghunaimi al-Maidani; lahir 1222 H (1807 M) di Damsyik; wafat 1298 H (1881 M).",
+  "Murid Imam Ibnu 'Abidin (Ep 193).",
+  "Ayat an-Nahl 43."
+ ],
+ "refs": "Al-Baithar, *Hilyat al-Basyar*; mukadimah cetakan *al-Lubab fi Syarh al-Kitab*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nMurid Imam Ibnu 'Abidin yang mengarang al-Lubab, syarah Mukhtasar al-Quduri yang masih dipelajari pelajar fiqh Hanafi hingga kini.\n\nInilah Syeikh 'Abdul Ghani al-Ghunaimi rahimahullah.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 275\nIkuti untuk episod seterusnya.\n\n#alghunaimi #allubab #damsyik #fiqhhanafi #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Murid Ibnu 'Abidin Pengarang al-Lubab: Syeikh 'Abdul Ghani al-Ghunaimi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di daerah Maidan di Damsyik lahirlah 'Abdul Ghani al-Ghunaimi.\n\nSyahdan bergurulah ia kepada Imam Ibnu 'Abidin, mendalami fiqh Hanafi.\n\nHatta dikarangnya al-Lubab, syarah al-Quduri yang dipelajari orang hingga kini.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 275\n#alghunaimi #hikayatulama #mengenalulama #damsyik #fiqh"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 275",
+  "ar": "عبد الغني الغنيمي الميداني",
+  "t1": "Syeikh ",
+  "t2": "'Abdul Ghani al-Ghunaimi",
+  "tag": "Pengarang al-Lubab",
+  "years": "1222 – 1298 H",
+  "doa": "rahimahullah",
+  "cam": [
+   37.5,
+   34.6,
+   2600
+  ],
+  "hl": [
+   "760"
+  ],
+  "pts": {
+   "Damsyik": [
+    36.29,
+    33.51
+   ]
+  },
+  "route": [
+   "Damsyik"
+  ],
+  "star": "Damsyik",
+  "off": {
+   "Damsyik": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
