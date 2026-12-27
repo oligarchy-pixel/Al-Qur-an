@@ -1,0 +1,659 @@
+{
+ "v": 2,
+ "n": 259,
+ "slug": "ep259-syeikh-ma-lianyuan",
+ "epLabel": "MUSIM 26 · EPISOD 259",
+ "epTitle": "Episod 259",
+ "seriesSub": "Musim kedua puluh enam · cahaya dari Negeri China",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ma Lianyuan",
+  "sub": "rahimahullah · Pengarang kitab nahu dari Yunnan",
+  "medal": "ما ليان يوان",
+  "bioAr": "ما ليان يوان"
+ },
+ "fullname": "Ma Lianyuan (馬聯元), digelar Muhammad Nur al-Haqq",
+ "bio": [
+  [
+   "Nama",
+   "Ma Lianyuan"
+  ],
+  [
+   "Lahir",
+   "1257 H · Yunnan"
+  ],
+  [
+   "Wafat",
+   "1321 H · Kanpur"
+  ],
+  [
+   "Guru",
+   "Ma Dexin"
+  ],
+  [
+   "Karya",
+   "Kitab nahu dan saraf"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Kitab nahunya",
+   "dibaca pelajar",
+   "masjid-masjid China."
+  ],
+  "globe": [
+   112.5,
+   19.4
+  ],
+  "points": [
+   [
+    102.54,
+    24.35
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    102.54,
+    24.35
+   ],
+   "label": "Yuxi, Yunnan · tempat lahir",
+   "hl": "156"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji dan menuntut ilmu",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    102.71,
+    25.04
+   ],
+   "label": "Yunnan · mengajar",
+   "hl": "156"
+  },
+  "d": {
+   "ll": [
+    80.33,
+    26.45
+   ],
+   "label": "Kanpur · 1321 H",
+   "hl": "356"
+  }
+ },
+ "cams": [
+  [
+   0,
+   112.5,
+   19.4,
+   330
+  ],
+  [
+   12.2,
+   107.52,
+   21.88,
+   330
+  ],
+  [
+   13.6,
+   102.54,
+   24.8,
+   330
+  ],
+  [
+   14.8,
+   102.54,
+   24.8,
+   5600
+  ],
+  [
+   41.4,
+   102.54,
+   24.8,
+   5700
+  ],
+  [
+   42.4,
+   71.19,
+   22.89,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   71.27,
+   23.23,
+   380
+  ],
+  [
+   61.8,
+   102.71,
+   25.49,
+   5600
+  ],
+  [
+   94,
+   102.71,
+   25.49,
+   6000
+  ],
+  [
+   94.8,
+   91.52,
+   25.74,
+   614
+  ],
+  [
+   95.6,
+   80.33,
+   26.9,
+   5400
+  ],
+  [
+   120,
+   80.33,
+   26.9,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK YUNNAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Yunnan, 1257 H"
+    ],
+    [
+     29.9,
+     "Belajar al-Qur'an sejak kecil"
+    ],
+    [
+     38.4,
+     "Menjadi murid Syeikh Ma Dexin"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENGEMBARA",
+   "items": [
+    [
+     43.6,
+     "Menunaikan haji ketika muda"
+    ],
+    [
+     46.7,
+     "Menuntut ilmu di Tanah Arab"
+    ],
+    [
+     49.7,
+     "Singgah di negeri-negeri Islam lain"
+    ],
+    [
+     52.8,
+     "Pulang membawa kitab"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU YUNNAN",
+   "items": [
+    [
+     61.8,
+     "Mengajar di masjid-masjid Yunnan"
+    ],
+    [
+     66.7,
+     "★ Menyusun kitab nahu dan saraf"
+    ],
+    [
+     71.5,
+     "Kitab untuk pelajar bahasa Arab"
+    ],
+    [
+     76.4,
+     "Murid datang dari banyak wilayah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DUA BAHASA",
+   "items": [
+    [
+     80.5,
+     "Menulis dalam bahasa Arab"
+    ],
+    [
+     85.5,
+     "Menulis juga dalam bahasa Cina"
+    ],
+    [
+     90.4,
+     "Menghuraikan kitab untuk orang awam"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Berangkat ke India untuk mencetak kitab"
+    ],
+    [
+     98.8,
+     "Wafat di Kanpur, 1321 H"
+    ],
+    [
+     103.2,
+     "★ Kitabnya terus dipakai di madrasah China"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1257 H",
+     "Ma Lianyuan lahir di Yunnan",
+     1
+    ],
+    [
+     "1291 H",
+     "Gurunya, Ma Dexin, wafat"
+    ],
+    [
+     "1320 H",
+     "Berangkat ke India"
+    ],
+    [
+     "1321 H",
+     "Syeikh Ma Lianyuan wafat di Kanpur",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ma Dexin|Yunnan",
+    "Ulama Makkah|ketika haji"
+   ],
+   "murid": [
+    "Pelajar Yunnan|ramai muridnya",
+    "Madrasah masjid|seluruh China"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ma Lianyuan menyusun kitab nahu dan saraf bahasa Arab untuk pelajar masjid di China. Beliau wafat di Kanpur, India, ketika berusaha mencetak kitab-kitabnya."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB NAHU",
+   "ar": "صرف ونحو",
+   "tr": "\"Kitab nahu dan saraf untuk pelajar bahasa Arab di masjid-masjid China.\"",
+   "src": "Karya Ma Lianyuan"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "صرف",
+     "Kitab Saraf",
+     "Bahasa Arab",
+     0
+    ],
+    [
+     "نحو",
+     "Kitab Nahu",
+     "Bahasa Arab",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 64,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1257 – 1321 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Mudahkan jalan ilmu untuk pelajar",
+    "Guru yang baik melahirkan guru yang lebih ramai",
+    "Berkorban untuk menyebarkan kitab"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1257,
+  "end": 1321,
+  "unit": "H",
+  "markers": [
+   [
+    1257,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1321,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1257,
+   1291,
+   1320,
+   1321
+  ],
+  "keys": [
+   [
+    0,
+    1257
+   ],
+   [
+    21,
+    1257
+   ],
+   [
+    34,
+    1275
+   ],
+   [
+    43.6,
+    1290
+   ],
+   [
+    61.8,
+    1305
+   ],
+   [
+    80.5,
+    1320
+   ],
+   [
+    94.5,
+    1321
+   ],
+   [
+    120,
+    1321
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama China"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَقُل رَّبِّ زِدْنِي عِلْمًا"
+  ],
+  "tr": [
+   "\"Dan katakanlah:",
+   "Wahai Tuhanku,",
+   "tambahkanlah ilmuku.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Taha, ayat 114",
+  "next": {
+   "label": "EPISOD 260",
+   "lines": [
+    "Pengasas sekolah",
+    "Islam moden",
+    "di Beijing"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nKitab nahunya dibaca pelajar masjid-masjid China."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh enam, episod dua ratus lima puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ma Lianyuan**, rahimahullah — pengarang kitab nahu dari Yunnan."
+  ],
+  [
+   "Anak yunnan",
+   "0:21–0:42",
+   "Beliau lahir di Yunnan pada tahun seribu dua ratus lima puluh tujuh Hijrah, belajar al-Qur'an sejak kecil, lalu menjadi murid Syeikh Ma Dexin."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1257 H: Ma Lianyuan lahir di Yunnan. 1291 H: Gurunya, Ma Dexin, wafat. 1320 H: Berangkat ke India. 1321 H: Syeikh Ma Lianyuan wafat di Kanpur."
+  ],
+  [
+   "Mengembara",
+   "0:42–0:56",
+   "Ketika muda beliau menunaikan haji dan menuntut ilmu di Tanah Arab, singgah di negeri-negeri Islam lain, lalu pulang membawa kitab."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ma Dexin, Ulama Makkah. Antara murid beliau: Pelajar Yunnan, Madrasah masjid."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama China."
+  ],
+  [
+   "Guru yunnan",
+   "1:00–1:20",
+   "Beliau mengajar di masjid-masjid Yunnan dan menyusun kitab nahu dan saraf untuk pelajar bahasa Arab. Murid datang dari banyak wilayah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ma Lianyuan menyusun kitab nahu dan saraf bahasa Arab untuk pelajar masjid di China. Beliau wafat di Kanpur, India, ketika berusaha mencetak kitab-kitabnya."
+  ],
+  [
+   "Dua bahasa",
+   "1:20–1:34",
+   "Beliau menulis dalam bahasa Arab dan bahasa Cina, menghuraikan kitab untuk orang awam."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau berangkat ke India untuk mencetak kitab-kitabnya, lalu wafat di Kanpur pada tahun seribu tiga ratus dua puluh satu Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Mudahkan jalan ilmu untuk pelajar 2. Guru yang baik melahirkan guru yang lebih ramai 3. Berkorban untuk menyebarkan kitab"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"* / /\nEpisod seterusnya: pengasas sekolah Islam moden di Beijing."
+  ]
+ ],
+ "pron": "**Ma Lianyuan** (Ma Lian-yuan), **Kanpur** (Kan-pur).",
+ "notes": [
+  "Ma Lianyuan; lahir 1841 M (1257 H) di Yunnan; wafat 1903 M (1321 H) di Kanpur, India.",
+  "Murid Ma Dexin (Ep 257).",
+  "Ayat Taha 114."
+ ],
+ "refs": "Kristian Petersen, *Interpreting Islam in China*; kajian sejarah pendidikan masjid di Yunnan.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nMurid Syeikh Ma Dexin yang menyusun kitab nahu dan saraf untuk pelajar masjid di China, lalu wafat di India ketika berusaha mencetak kitabnya.\n\nInilah Syeikh Ma Lianyuan rahimahullah.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 259\nIkuti untuk episod seterusnya.\n\n#malianyuan #yunnan #islamchina #bahasaarab #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Murid Ma Dexin yang Wafat di Negeri Hindi: Syeikh Ma Lianyuan rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Yunnan lahirlah Ma Lianyuan, berguru ia kepada Syeikh Ma Dexin.\n\nSyahdan dikarangnya kitab nahu dan saraf bagi segala pelajar masjid.\n\nHatta berangkatlah ia ke negeri Hindi hendak mencetak kitabnya, lalu wafat di Kanpur.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 259\n#malianyuan #hikayatulama #mengenalulama #yunnan #china"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 259",
+  "ar": "ما ليان يوان",
+  "t1": "Syeikh ",
+  "t2": "Ma Lianyuan",
+  "tag": "Pengarang kitab nahu",
+  "years": "1257 – 1321 H",
+  "doa": "rahimahullah",
+  "cam": [
+   71.19,
+   23.64,
+   424
+  ],
+  "hl": [
+   "156",
+   "682",
+   "356"
+  ],
+  "pts": {
+   "Yunnan": [
+    102.54,
+    24.35
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Kanpur": [
+    80.33,
+    26.45
+   ]
+  },
+  "route": [
+   "Yunnan",
+   "Makkah",
+   "Kanpur"
+  ],
+  "star": "Kanpur",
+  "off": {
+   "Yunnan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Kanpur": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
