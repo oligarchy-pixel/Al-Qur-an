@@ -1,0 +1,655 @@
+{
+ "v": 2,
+ "n": 263,
+ "slug": "ep263-imam-ma-songting",
+ "epLabel": "MUSIM 26 · EPISOD 263",
+ "epTitle": "Episod 263",
+ "seriesSub": "Musim kedua puluh enam · cahaya dari Negeri China",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ma Songting",
+  "sub": "rahimahullah · Pengasas Maktab Chengda",
+  "medal": "ما سونغ تينغ",
+  "bioAr": "عبد الرحيم ما سونغ تينغ"
+ },
+ "fullname": "Ma Songting (馬松亭), 'Abd ar-Rahim",
+ "bio": [
+  [
+   "Nama",
+   "Ma Songting"
+  ],
+  [
+   "Lahir",
+   "1313 H · Beijing"
+  ],
+  [
+   "Wafat",
+   "1413 H · Beijing"
+  ],
+  [
+   "Negeri",
+   "China"
+  ],
+  [
+   "Jasa",
+   "Maktab Chengda"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Pelajarnya dihantar",
+   "ke al-Azhar,",
+   "pulang menjadi ulama."
+  ],
+  "globe": [
+   126.4,
+   34.9
+  ],
+  "points": [
+   [
+    116.4,
+    39.9
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    116.4,
+    39.9
+   ],
+   "label": "Beijing · tempat lahir",
+   "hl": "156"
+  },
+  "b": {
+   "ll": [
+    117.0,
+    36.65
+   ],
+   "label": "Jinan · Maktab Chengda dibuka",
+   "hl": "156"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · al-Azhar",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    116.4,
+    39.9
+   ],
+   "label": "Beijing · 1413 H",
+   "hl": "156"
+  }
+ },
+ "cams": [
+  [
+   0,
+   126.4,
+   34.9,
+   330
+  ],
+  [
+   12.2,
+   121.4,
+   37.4,
+   330
+  ],
+  [
+   13.6,
+   116.4,
+   40.35,
+   330
+  ],
+  [
+   14.8,
+   116.4,
+   40.35,
+   5600
+  ],
+  [
+   41.4,
+   116.4,
+   40.35,
+   5700
+  ],
+  [
+   42.4,
+   116.7,
+   38.27,
+   2827
+  ],
+  [
+   43.6,
+   117.0,
+   37.1,
+   5500
+  ],
+  [
+   59.4,
+   117.0,
+   37.1,
+   5600
+  ],
+  [
+   60.2,
+   74.12,
+   33.34,
+   380
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   94.8,
+   73.82,
+   34.97,
+   380
+  ],
+  [
+   95.6,
+   116.4,
+   40.35,
+   5400
+  ],
+  [
+   120,
+   116.4,
+   40.35,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BEIJING",
+   "items": [
+    [
+     21.5,
+     "Lahir di Beijing, 1313 H"
+    ],
+    [
+     29.9,
+     "Belajar di masjid sejak kecil"
+    ],
+    [
+     38.4,
+     "Menjadi imam ketika muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MAKTAB CHENGDA",
+   "items": [
+    [
+     43.6,
+     "★ Bersama rakan membuka Maktab Chengda"
+    ],
+    [
+     46.7,
+     "Dibuka di Jinan, lalu berpindah ke Beijing"
+    ],
+    [
+     49.7,
+     "Melatih guru dan imam"
+    ],
+    [
+     52.8,
+     "Mengajar bahasa Arab dan ilmu umum"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KE AL-AZHAR",
+   "items": [
+    [
+     61.8,
+     "Berangkat ke Kaherah"
+    ],
+    [
+     66.7,
+     "Bertemu ulama al-Azhar"
+    ],
+    [
+     71.5,
+     "★ Pelajar Chengda dihantar ke al-Azhar"
+    ],
+    [
+     76.4,
+     "Antaranya Ma Jian"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "IMAM BEIJING",
+   "items": [
+    [
+     80.5,
+     "Menjadi imam Masjid Dongsi"
+    ],
+    [
+     85.5,
+     "Menyeru umat menuntut ilmu"
+    ],
+    [
+     90.4,
+     "Membuka perpustakaan untuk pelajar"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Beijing, 1413 H"
+    ],
+    [
+     98.8,
+     "Usia hampir seratus tahun"
+    ],
+    [
+     103.2,
+     "★ Muridnya menjadi ulama dan penterjemah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1313 H",
+     "Ma Songting lahir di Beijing",
+     1
+    ],
+    [
+     "1344 H",
+     "Maktab Chengda dibuka di Jinan",
+     1
+    ],
+    [
+     "1350 H",
+     "Pelajar Chengda ke al-Azhar"
+    ],
+    [
+     "1413 H",
+     "Imam Ma Songting wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Wang Kuan|imam Beijing",
+    "Ulama Beijing|guru awalnya"
+   ],
+   "murid": [
+    "Ma Jian|penterjemah al-Qur'an",
+    "Pelajar Chengda|guru dan imam"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Maktab Chengda yang diasaskan bersama Ma Songting menghantar pelajarnya ke al-Azhar. Antara mereka ialah Ma Jian, penterjemah al-Qur'an ke bahasa Cina."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MAKTAB CHENGDA",
+   "ar": "成達師範",
+   "tr": "\"Maktab guru yang melatih imam, dan menghantar pelajarnya ke al-Azhar.\"",
+   "src": "Diasaskan 1344 H (1925 M)"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "成達|師範",
+     "Maktab Chengda",
+     "Jinan · Beijing",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 100,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1313 – 1413 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Hantar anak muda menuntut ilmu",
+    "Bina institusi, bukan hanya mengajar seorang diri",
+    "Hasil seorang guru dilihat pada muridnya"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1313,
+  "end": 1413,
+  "unit": "H",
+  "markers": [
+   [
+    1313,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1413,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1313,
+   1344,
+   1350,
+   1413
+  ],
+  "keys": [
+   [
+    0,
+    1313
+   ],
+   [
+    21,
+    1313
+   ],
+   [
+    34,
+    1330
+   ],
+   [
+    43.6,
+    1344
+   ],
+   [
+    61.8,
+    1350
+   ],
+   [
+    80.5,
+    1390
+   ],
+   [
+    94.5,
+    1413
+   ],
+   [
+    120,
+    1413
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama China"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ"
+  ],
+  "tr": [
+   "\"Mengapa tidak pergi",
+   "dari setiap golongan beberapa orang",
+   "untuk mendalami ilmu agama?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah at-Taubah, ayat 122",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 26",
+   "lines": [
+    "Sepuluh ulama,",
+    "dari Nanjing hingga Beijing"
+   ],
+   "q": false,
+   "cta": "Musim 27: Mutiara Wanita Berilmu. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nPelajarnya dihantar ke al-Azhar, pulang menjadi ulama."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh enam, episod dua ratus enam puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ma Songting**, rahimahullah — pengasas Maktab Chengda."
+  ],
+  [
+   "Anak beijing",
+   "0:21–0:42",
+   "Beliau lahir di Beijing pada tahun seribu tiga ratus tiga belas Hijrah, belajar di masjid sejak kecil, dan menjadi imam ketika muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1313 H: Ma Songting lahir di Beijing. 1344 H: Maktab Chengda dibuka di Jinan. 1350 H: Pelajar Chengda ke al-Azhar. 1413 H: Imam Ma Songting wafat."
+  ],
+  [
+   "Maktab chengda",
+   "0:42–0:56",
+   "Bersama rakan-rakannya beliau membuka Maktab Chengda di Jinan, yang kemudian berpindah ke Beijing, untuk melatih guru dan imam."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Wang Kuan, Ulama Beijing. Antara murid beliau: Ma Jian, Pelajar Chengda."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama China."
+  ],
+  [
+   "Ke al-azhar",
+   "1:00–1:20",
+   "Beliau berangkat ke Kaherah dan bertemu ulama al-Azhar. Pelajar Chengda dihantar ke al-Azhar, antaranya Ma Jian."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Maktab Chengda yang diasaskan bersama Ma Songting menghantar pelajarnya ke al-Azhar. Antara mereka ialah Ma Jian, penterjemah al-Qur'an ke bahasa Cina."
+  ],
+  [
+   "Imam beijing",
+   "1:20–1:34",
+   "Beliau menjadi imam Masjid Dongsi, menyeru umat menuntut ilmu, dan membuka perpustakaan untuk pelajar."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Beijing pada tahun seribu empat ratus tiga belas Hijrah, pada usia hampir seratus tahun."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Hantar anak muda menuntut ilmu 2. Bina institusi, bukan hanya mengajar seorang diri 3. Hasil seorang guru dilihat pada muridnya"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 26: sepuluh ulama, dari Nanjing hingga Beijing. Musim 27: Mutiara Wanita Berilmu."
+  ]
+ ],
+ "pron": "**Ma Songting** (Ma Song-ting), **Chengda** (Cheng-da), **Dongsi** (Dong-si).",
+ "notes": [
+  "Ma Songting ('Abd ar-Rahim); lahir 1895 M (1313 H) di Beijing; wafat 1992 M (1413 H).",
+  "Maktab Chengda dibuka di Jinan 1925 M, berpindah ke Beijing 1929 M; pelajarnya ke al-Azhar mulai 1931 M.",
+  "Ayat at-Taubah 122."
+ ],
+ "refs": "John T. Chen, kajian tentang pelajar Chengda di al-Azhar; kajian sejarah Muslim Beijing.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nImam Beijing yang turut mengasaskan Maktab Chengda dan menghantar pelajarnya ke al-Azhar, antaranya Ma Jian, penterjemah al-Qur'an.\n\nInilah Imam Ma Songting rahimahullah.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 263 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#masongting #chengda #beijing #islamchina #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Beijing yang Menghantar Muridnya ke al-Azhar: Imam Ma Songting rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di negeri Beijing lahirlah Ma Songting, menjadi imam ia sejak muda.\n\nSyahdan dibinanya Maktab Chengda bagi melatih guru dan imam.\n\nHatta dihantarnya murid-muridnya ke al-Azhar, lalu pulang mereka menjadi ulama.\n\nMaka tamatlah Musim 26. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 26 · Episod 263\n#masongting #hikayatulama #mengenalulama #beijing #china"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 263",
+  "ar": "عبد الرحيم ما سونغ تينغ",
+  "t1": "Imam ",
+  "t2": "Ma Songting",
+  "tag": "Pengasas Maktab Chengda",
+  "years": "1313 – 1413 H",
+  "doa": "rahimahullah",
+  "cam": [
+   74.12,
+   34.67,
+   319
+  ],
+  "hl": [
+   "156",
+   "818"
+  ],
+  "pts": {
+   "Beijing": [
+    116.4,
+    39.9
+   ],
+   "Jinan": [
+    117.0,
+    36.65
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Beijing",
+   "Jinan",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Beijing": [
+    -14,
+    8,
+    "right"
+   ],
+   "Jinan": [
+    16,
+    8,
+    "left"
+   ],
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
