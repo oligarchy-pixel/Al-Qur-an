@@ -1,0 +1,595 @@
+{
+ "v": 2,
+ "n": 265,
+ "slug": "ep265-sayyidatina-hafshah-binti-umar",
+ "epLabel": "MUSIM 27 · EPISOD 265",
+ "epTitle": "Episod 265",
+ "seriesSub": "Musim kedua puluh tujuh · mutiara Wanita Berilmu",
+ "name": {
+  "t1": "Sayyidatina ",
+  "t2": "Hafshah",
+  "sub": "radhiyallahu 'anha · Ummul Mukminin, penjaga mushaf",
+  "medal": "حفصة بنت عمر",
+  "bioAr": "حفصة بنت عمر بن الخطاب"
+ },
+ "fullname": "Hafshah binti 'Umar bin al-Khaththab",
+ "bio": [
+  [
+   "Nama",
+   "Hafshah binti 'Umar"
+  ],
+  [
+   "Gelaran",
+   "Ummul Mukminin"
+  ],
+  [
+   "Wafat",
+   "±45 H · Madinah"
+  ],
+  [
+   "Bapa",
+   "'Umar al-Khaththab"
+  ],
+  [
+   "Amanah",
+   "Mushaf Abu Bakr"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Mushaf pertama",
+   "disimpan",
+   "di rumahnya."
+  ],
+  "globe": [
+   49.8,
+   16.4
+  ],
+  "points": [
+   [
+    39.83,
+    21.42
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · hijrah",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · menjaga mushaf",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · ±45 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.8,
+   16.4,
+   330
+  ],
+  [
+   12.2,
+   44.81,
+   18.91,
+   330
+  ],
+  [
+   13.6,
+   39.83,
+   21.87,
+   330
+  ],
+  [
+   14.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   41.4,
+   39.83,
+   21.87,
+   5700
+  ],
+  [
+   42.4,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "PUTERI 'UMAR",
+   "items": [
+    [
+     21.5,
+     "Lahir di Makkah, puteri 'Umar al-Khaththab"
+    ],
+    [
+     29.9,
+     "Pandai membaca dan menulis"
+    ],
+    [
+     38.4,
+     "Memeluk Islam bersama keluarganya"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "HIJRAH",
+   "items": [
+    [
+     43.6,
+     "Berhijrah ke Madinah"
+    ],
+    [
+     48.2,
+     "Suami pertamanya wafat selepas Badar"
+    ],
+    [
+     52.8,
+     "★ Menjadi isteri Rasulullah ﷺ, 3 H"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AHLI IBADAH",
+   "items": [
+    [
+     61.8,
+     "Banyak berpuasa"
+    ],
+    [
+     69.1,
+     "Banyak bangun malam"
+    ],
+    [
+     76.4,
+     "Meriwayatkan hadith daripada Rasulullah ﷺ"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PENJAGA MUSHAF",
+   "items": [
+    [
+     80.5,
+     "Mushaf Abu Bakr disimpan oleh 'Umar"
+    ],
+    [
+     83.8,
+     "★ Selepas 'Umar wafat, diamanahkan kepadanya"
+    ],
+    [
+     87.1,
+     "'Utsman menyalin mushaf daripadanya"
+    ],
+    [
+     90.4,
+     "Salinan dihantar ke banyak negeri"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Madinah, sekitar 45 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di Baqi'"
+    ],
+    [
+     103.2,
+     "★ Amanahnya menjaga al-Qur'an dikenang umat"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±605 M",
+     "Lahir di Makkah",
+     1
+    ],
+    [
+     "625 M",
+     "Menjadi isteri Rasulullah ﷺ"
+    ],
+    [
+     "±650 M",
+     "'Utsman menyalin mushaf daripadanya",
+     1
+    ],
+    [
+     "±665 M",
+     "Hafshah wafat di Madinah",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Rasulullah ﷺ|suami dan gurunya",
+    "'Umar al-Khaththab|bapanya"
+   ],
+   "murid": [
+    "'Abdullah bin 'Umar|saudaranya",
+    "Ulama Madinah|perawi hadithnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Mushaf yang dihimpun pada zaman Abu Bakr disimpan oleh 'Umar, kemudian diamanahkan kepada Hafshah. Daripada mushaf itulah 'Utsman menyalin mushaf-mushaf yang dihantar ke banyak negeri."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MUSHAF HAFSHAH",
+   "ar": "حفصة",
+   "tr": "\"Mushaf yang dihimpun pada zaman Abu Bakr, disimpan di rumah Hafshah.\"",
+   "src": "Sahih al-Bukhari, Kitab Fadha'il al-Qur'an"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مصحف",
+     "Mushaf Abu Bakr",
+     "Amanah",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Amanah yang kecil di mata boleh menjadi besar di sisi Allah",
+    "Wanita turut menjaga warisan al-Qur'an",
+    "Ilmu membaca dan menulis membuka jalan khidmat"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 605,
+  "end": 665,
+  "unit": "M",
+  "markers": [
+   [
+    605,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    665,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   605,
+   625,
+   665
+  ],
+  "keys": [
+   [
+    0,
+    605
+   ],
+   [
+    21,
+    605
+   ],
+   [
+    34,
+    615
+   ],
+   [
+    43.6,
+    622
+   ],
+   [
+    61.8,
+    625
+   ],
+   [
+    80.5,
+    650
+   ],
+   [
+    94.5,
+    665
+   ],
+   [
+    120,
+    665
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kamilah yang menurunkan",
+   "az-Zikr, dan Kamilah",
+   "yang memeliharanya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hijr, ayat 9",
+  "next": {
+   "label": "EPISOD 266",
+   "lines": [
+    "Murid 'Aisyah,",
+    "guru az-Zuhri"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nMushaf pertama disimpan di rumahnya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tujuh, episod dua ratus enam puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Sayyidatina Hafshah**, radhiyallahu 'anha — ummul Mukminin, penjaga mushaf."
+  ],
+  [
+   "Puteri 'umar",
+   "0:21–0:42",
+   "Beliau lahir di Makkah, puteri 'Umar al-Khaththab. Beliau pandai membaca dan menulis, dan memeluk Islam bersama keluarganya."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±605 M: Lahir di Makkah. 625 M: Menjadi isteri Rasulullah ﷺ. ±650 M: 'Utsman menyalin mushaf daripadanya. ±665 M: Hafshah wafat di Madinah."
+  ],
+  [
+   "Hijrah",
+   "0:42–0:56",
+   "Beliau berhijrah ke Madinah. Selepas suami pertamanya wafat, beliau menjadi isteri Rasulullah ﷺ pada tahun ketiga Hijrah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Rasulullah ﷺ, 'Umar al-Khaththab. Antara murid beliau: 'Abdullah bin 'Umar, Ulama Madinah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Ahli ibadah",
+   "1:00–1:20",
+   "Beliau dikenali banyak berpuasa dan bangun malam, serta meriwayatkan hadith daripada Rasulullah ﷺ."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Mushaf yang dihimpun pada zaman Abu Bakr disimpan oleh 'Umar, kemudian diamanahkan kepada Hafshah. Daripada mushaf itulah 'Utsman menyalin mushaf-mushaf yang dihantar ke banyak negeri."
+  ],
+  [
+   "Penjaga mushaf",
+   "1:20–1:34",
+   "Mushaf yang dihimpun pada zaman Abu Bakr disimpan oleh 'Umar, kemudian diamanahkan kepadanya. Daripada mushaf itulah 'Utsman menyalin mushaf yang dihantar ke banyak negeri."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Madinah sekitar tahun empat puluh lima Hijrah, dan dikebumikan di Baqi'."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Amanah yang kecil di mata boleh menjadi besar di sisi Allah 2. Wanita turut menjaga warisan al-Qur'an 3. Ilmu membaca dan menulis membuka jalan khidmat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"* / /\nEpisod seterusnya: murid 'Aisyah, guru az-Zuhri."
+  ]
+ ],
+ "pron": "**Hafshah** (Haf-shah), **Baqi'** (Ba-qi').",
+ "notes": [
+  "Hafshah binti 'Umar; tahun lahir tidak pasti (anggaran ±605 M); wafat sekitar 41–45 H di Madinah.",
+  "Kisah mushaf dalam Sahih al-Bukhari, Kitab Fadha'il al-Qur'an.",
+  "Ayat al-Hijr 9."
+ ],
+ "refs": "Sahih al-Bukhari (Kitab Fadha'il al-Qur'an, bab pengumpulan al-Qur'an); Ibnu Sa'd, *ath-Thabaqat*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nUmmul Mukminin, puteri 'Umar al-Khaththab, yang diamanahkan menyimpan mushaf zaman Abu Bakr. Daripadanya 'Utsman menyalin mushaf untuk umat.\n\nInilah Sayyidatina Hafshah radhiyallahu 'anha.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 265\nIkuti untuk episod seterusnya.\n\n#hafshah #ummahatulmukminin #mushaf #wanitaberilmu #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ummul Mukminin Penjaga Mushaf: Sayyidatina Hafshah binti 'Umar radhiyallahu 'anha",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di negeri Makkah lahirlah Hafshah, puteri 'Umar al-Khaththab.\n\nSyahdan menjadilah ia isteri Rasulullah ﷺ, ahli puasa dan ahli malam.\n\nHatta diamanahkan kepadanya mushaf Abu Bakr, dan daripadanya disalin mushaf bagi segala negeri.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 265\n#hafshah #hikayatulama #mengenalulama #sahabiyah #alquran"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 265",
+  "ar": "حفصة بنت عمر بن الخطاب",
+  "t1": "Sayyidatina ",
+  "t2": "Hafshah",
+  "tag": "Penjaga mushaf",
+  "years": "w. ±45 H",
+  "doa": "radhiyallahu 'anha",
+  "cam": [
+   39.7,
+   23.0,
+   2600
+  ],
+  "hl": [
+   "682"
+  ],
+  "pts": {
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Makkah",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
