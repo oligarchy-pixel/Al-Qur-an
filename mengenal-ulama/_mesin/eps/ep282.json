@@ -1,0 +1,596 @@
+{
+ "v": 2,
+ "n": 282,
+ "slug": "ep282-syeikh-abdullah-sirajuddin",
+ "epLabel": "MUSIM 28 · EPISOD 282",
+ "epTitle": "Episod 282",
+ "seriesSub": "Musim kedua puluh lapan · bintang-bintang Negeri Syam",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Abdullah Sirajuddin",
+  "sub": "rahimahullah · Guru Madrasah Sya'baniyyah Halab",
+  "medal": "عبد الله سراج الدين",
+  "bioAr": "عبد الله سراج الدين الحسيني",
+  "hsize": 40
+ },
+ "fullname": "'Abdullah bin Muhammad Najib Sirajuddin al-Husaini al-Halabi",
+ "bio": [
+  [
+   "Nama",
+   "'Abdullah Sirajuddin"
+  ],
+  [
+   "Lahir",
+   "1343 H · Halab"
+  ],
+  [
+   "Wafat",
+   "1422 H · Halab"
+  ],
+  [
+   "Bapa",
+   "Muhammad Najib Sirajuddin"
+  ],
+  [
+   "Jasa",
+   "Madrasah Sya'baniyyah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Kitabnya",
+   "memperkenalkan",
+   "Rasulullah ﷺ."
+  ],
+  "globe": [
+   47.2,
+   31.2
+  ],
+  "points": [
+   [
+    37.16,
+    36.2
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    37.16,
+    36.2
+   ],
+   "label": "Halab · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    37.16,
+    36.2
+   ],
+   "label": "Halab · berguru",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    37.16,
+    36.2
+   ],
+   "label": "Madrasah Sya'baniyyah · mengajar",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    37.16,
+    36.2
+   ],
+   "label": "Halab · 1422 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   47.2,
+   31.2,
+   330
+  ],
+  [
+   12.2,
+   42.18,
+   33.7,
+   330
+  ],
+  [
+   13.6,
+   37.16,
+   36.65,
+   330
+  ],
+  [
+   14.8,
+   37.16,
+   36.65,
+   5600
+  ],
+  [
+   41.4,
+   37.16,
+   36.65,
+   5700
+  ],
+  [
+   43.6,
+   37.16,
+   36.65,
+   5500
+  ],
+  [
+   59.4,
+   37.16,
+   36.65,
+   5600
+  ],
+  [
+   61.8,
+   37.16,
+   36.65,
+   5600
+  ],
+  [
+   94,
+   37.16,
+   36.65,
+   6000
+  ],
+  [
+   120,
+   37.16,
+   36.65,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK HALAB",
+   "items": [
+    [
+     21.5,
+     "Lahir di Halab, 1343 H"
+    ],
+    [
+     29.9,
+     "Putera Syeikh Muhammad Najib Sirajuddin"
+    ],
+    [
+     38.4,
+     "Menghafal al-Qur'an sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar daripada bapanya"
+    ],
+    [
+     48.2,
+     "Belajar di madrasah Halab"
+    ],
+    [
+     52.8,
+     "Mendalami hadith dan tafsir"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MADRASAH SYA'BANIYYAH",
+   "items": [
+    [
+     61.8,
+     "★ Memimpin Madrasah Sya'baniyyah di Halab"
+    ],
+    [
+     69.1,
+     "Melatih pelajar dari banyak negeri"
+    ],
+    [
+     76.4,
+     "Mengajar hadith dan tafsir"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KITAB-KITABNYA",
+   "items": [
+    [
+     80.5,
+     "★ Sayyiduna Muhammad Rasulullah ﷺ"
+    ],
+    [
+     83.8,
+     "Kitab tentang selawat kepada Nabi ﷺ"
+    ],
+    [
+     87.1,
+     "Hadyu al-Qur'an"
+    ],
+    [
+     90.4,
+     "Syarah al-Manzhumah al-Baiquniyyah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Halab, 1422 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di Halab"
+    ],
+    [
+     103.2,
+     "★ Muridnya tersebar ke banyak negeri"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1343 H",
+     "Lahir di Halab",
+     1
+    ],
+    [
+     "1373 H",
+     "Bapanya wafat"
+    ],
+    [
+     "±1380 H",
+     "Memimpin Madrasah Sya'baniyyah",
+     1
+    ],
+    [
+     "1422 H",
+     "Syeikh 'Abdullah Sirajuddin wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Muhammad Najib Sirajuddin|bapanya",
+    "Ulama Halab|guru-gurunya"
+   ],
+   "murid": [
+    "Pelajar Sya'baniyyah|banyak negeri",
+    "Pembaca kitabnya|seluruh dunia"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh 'Abdullah Sirajuddin memimpin Madrasah Sya'baniyyah di Halab, dan mengarang kitab Sayyiduna Muhammad Rasulullah ﷺ yang memperkenalkan sifat dan akhlak Nabi ﷺ."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SAYYIDUNA MUHAMMAD ﷺ",
+   "ar": "سيدنا محمد رسول الله ﷺ",
+   "tr": "\"Memperkenalkan sifat, akhlak dan keistimewaan Rasulullah ﷺ.\"",
+   "src": "Karya Syeikh 'Abdullah Sirajuddin"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "سيدنا محمد|رسول الله ﷺ",
+     "Sayyiduna Muhammad ﷺ",
+     "Sirah dan syamail",
+     0
+    ],
+    [
+     "هدي|القرآن",
+     "Hadyu al-Qur'an",
+     "Tafsir",
+     1
+    ],
+    [
+     "شرح|البيقونية",
+     "Syarah al-Baiquniyyah",
+     "Ilmu hadith",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 79,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1343 – 1422 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Kenali Rasulullah ﷺ untuk mencintainya",
+    "Warisan ilmu bapa diteruskan anak",
+    "Madrasah menghubungkan pelajar dari banyak negeri"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1343,
+  "end": 1422,
+  "unit": "H",
+  "markers": [
+   [
+    1343,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1422,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1343,
+   1373,
+   1422
+  ],
+  "keys": [
+   [
+    0,
+    1343
+   ],
+   [
+    21,
+    1343
+   ],
+   [
+    34,
+    1360
+   ],
+   [
+    43.6,
+    1373
+   ],
+   [
+    61.8,
+    1380
+   ],
+   [
+    80.5,
+    1400
+   ],
+   [
+    94.5,
+    1422
+   ],
+   [
+    120,
+    1422
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "Rasulullah ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ"
+  ],
+  "tr": [
+   "\"Sesungguhnya pada diri Rasulullah",
+   "ada teladan yang baik",
+   "bagi kamu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Ahzab, ayat 21",
+  "next": {
+   "label": "EPISOD 283",
+   "lines": [
+    "Pengarang",
+    "al-Fiqh al-Islami wa Adillatuh"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nKitabnya memperkenalkan Rasulullah ﷺ."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lapan, episod dua ratus lapan puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Abdullah Sirajuddin**, rahimahullah — guru Madrasah Sya'baniyyah Halab."
+  ],
+  [
+   "Anak halab",
+   "0:21–0:42",
+   "Beliau lahir di Halab pada tahun seribu tiga ratus empat puluh tiga Hijrah, putera Syeikh Muhammad Najib Sirajuddin, dan menghafal al-Qur'an sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1343 H: Lahir di Halab. 1373 H: Bapanya wafat. ±1380 H: Memimpin Madrasah Sya'baniyyah. 1422 H: Syeikh 'Abdullah Sirajuddin wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar daripada bapanya dan di madrasah Halab, mendalami hadith dan tafsir."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Muhammad Najib Sirajuddin, Ulama Halab. Antara murid beliau: Pelajar Sya'baniyyah, Pembaca kitabnya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta Rasulullah ﷺ."
+  ],
+  [
+   "Madrasah sya'baniyyah",
+   "1:00–1:20",
+   "Beliau memimpin Madrasah Sya'baniyyah di Halab, melatih pelajar dari banyak negeri, dan mengajar hadith serta tafsir."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh 'Abdullah Sirajuddin memimpin Madrasah Sya'baniyyah di Halab, dan mengarang kitab Sayyiduna Muhammad Rasulullah ﷺ yang memperkenalkan sifat dan akhlak Nabi ﷺ."
+  ],
+  [
+   "Kitab-kitabnya",
+   "1:20–1:34",
+   "Beliau mengarang Sayyiduna Muhammad Rasulullah ﷺ, kitab tentang selawat kepada Nabi ﷺ, Hadyu al-Qur'an, dan syarah al-Manzhumah al-Baiquniyyah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Halab pada tahun seribu empat ratus dua puluh dua Hijrah. Muridnya tersebar ke banyak negeri."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Kenali Rasulullah ﷺ untuk mencintainya 2. Warisan ilmu bapa diteruskan anak 3. Madrasah menghubungkan pelajar dari banyak negeri"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"* / /\nEpisod seterusnya: pengarang al-Fiqh al-Islami wa Adillatuh."
+  ]
+ ],
+ "pron": "**Sirajuddin** (Si-ra-jud-din), **Sya'baniyyah** (Sya'-ba-niy-yah).",
+ "notes": [
+  "Syeikh 'Abdullah Sirajuddin; lahir 1343 H (1924 M) di Halab; wafat 1422 H (2002 M).",
+  "Memimpin Madrasah Sya'baniyyah di Halab.",
+  "Ayat al-Ahzab 21."
+ ],
+ "refs": "Kajian tentang ulama Halab abad ke-20; mukadimah cetakan kitab-kitab beliau.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUlama Halab yang memimpin Madrasah Sya'baniyyah dan mengarang kitab Sayyiduna Muhammad Rasulullah ﷺ, memperkenalkan sifat dan akhlak Nabi ﷺ.\n\nInilah Syeikh 'Abdullah Sirajuddin rahimahullah.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 282\nIkuti untuk episod seterusnya.\n\n#abdullahsirajuddin #halab #ulamasyam #sirahnabi #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Halab yang Memperkenalkan Rasulullah: Syeikh 'Abdullah Sirajuddin rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Halab lahirlah 'Abdullah Sirajuddin, putera seorang alim besar.\n\nSyahdan dipimpinnya Madrasah Sya'baniyyah, datanglah penuntut dari banyak negeri.\n\nHatta dikarangnya kitab memperkenalkan Rasulullah ﷺ, dibaca orang di serata dunia.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 282\n#sirajuddin #hikayatulama #mengenalulama #halab #syam"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 282",
+  "ar": "عبد الله سراج الدين الحسيني",
+  "t1": "Syeikh ",
+  "t2": "'Abdullah Sirajuddin",
+  "tag": "Guru Sya'baniyyah",
+  "years": "1343 – 1422 H",
+  "doa": "rahimahullah",
+  "cam": [
+   37.5,
+   34.6,
+   2600
+  ],
+  "hl": [
+   "760"
+  ],
+  "pts": {
+   "Halab": [
+    37.16,
+    36.2
+   ]
+  },
+  "route": [
+   "Halab"
+  ],
+  "star": "Halab",
+  "off": {
+   "Halab": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
