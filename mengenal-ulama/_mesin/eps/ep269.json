@@ -1,0 +1,570 @@
+{
+ "v": 2,
+ "n": 269,
+ "slug": "ep269-rabiah-al-adawiyah",
+ "epLabel": "MUSIM 27 · EPISOD 269",
+ "epTitle": "Episod 269",
+ "seriesSub": "Musim kedua puluh tujuh · mutiara Wanita Berilmu",
+ "name": {
+  "t1": "",
+  "t2": "Rabi'ah al-'Adawiyah",
+  "sub": "rahimahallah · Ahli zuhud Basrah",
+  "medal": "رابعة العدوية",
+  "bioAr": "رابعة العدوية البصرية",
+  "hsize": 40
+ },
+ "fullname": "Rabi'ah binti Isma'il al-'Adawiyah al-Bashriyyah",
+ "bio": [
+  [
+   "Nama",
+   "Rabi'ah al-'Adawiyah"
+  ],
+  [
+   "Negeri",
+   "Basrah"
+  ],
+  [
+   "Wafat",
+   "±185 H"
+  ],
+  [
+   "Dikenali",
+   "Zuhud dan mahabbah"
+  ],
+  [
+   "Hidup",
+   "Sederhana"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Beribadah",
+   "kerana cinta",
+   "kepada Allah."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.78,
+    30.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.78,
+    30.51
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    47.78,
+    30.51
+   ],
+   "label": "Basrah · beribadah",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    47.78,
+    30.51
+   ],
+   "label": "Basrah · dikunjungi ulama",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    47.78,
+    30.51
+   ],
+   "label": "Basrah · ±185 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.79,
+   28.01,
+   330
+  ],
+  [
+   13.6,
+   47.78,
+   30.96,
+   330
+  ],
+  [
+   14.8,
+   47.78,
+   30.96,
+   5600
+  ],
+  [
+   41.4,
+   47.78,
+   30.96,
+   5700
+  ],
+  [
+   43.6,
+   47.78,
+   30.96,
+   5500
+  ],
+  [
+   59.4,
+   47.78,
+   30.96,
+   5600
+  ],
+  [
+   61.8,
+   47.78,
+   30.96,
+   5600
+  ],
+  [
+   94,
+   47.78,
+   30.96,
+   6000
+  ],
+  [
+   120,
+   47.78,
+   30.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, sekitar 100 H"
+    ],
+    [
+     29.9,
+     "Tahun lahirnya tidak tercatat dengan pasti"
+    ],
+    [
+     38.4,
+     "Hidup dalam keadaan miskin"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "AHLI IBADAH",
+   "items": [
+    [
+     43.6,
+     "Banyak bangun malam"
+    ],
+    [
+     48.2,
+     "Hidup sederhana dengan sedikit harta"
+    ],
+    [
+     52.8,
+     "Menolak hadiah dan kemewahan"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MAHABBAH",
+   "items": [
+    [
+     61.8,
+     "★ Mengajar ibadah kerana cinta kepada Allah"
+    ],
+    [
+     69.1,
+     "Bukan semata-mata kerana takut atau berharap"
+    ],
+    [
+     76.4,
+     "Kata-katanya dinukil dalam kitab tasawuf"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DIKUNJUNGI ULAMA",
+   "items": [
+    [
+     80.5,
+     "Ulama Basrah datang menziarahinya"
+    ],
+    [
+     85.5,
+     "Bertanya dan meminta nasihat"
+    ],
+    [
+     90.4,
+     "Antaranya Sufyan ats-Tsauri"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Basrah, sekitar 185 H"
+    ],
+    [
+     98.8,
+     "Kata-katanya dinukil ulama selepasnya"
+    ],
+    [
+     103.2,
+     "★ Namanya menjadi lambang zuhud"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±100 H",
+     "Lahir di Basrah",
+     1
+    ],
+    [
+     "110 H",
+     "Imam Hasan al-Basri wafat"
+    ],
+    [
+     "161 H",
+     "Sufyan ats-Tsauri wafat"
+    ],
+    [
+     "±185 H",
+     "Rabi'ah wafat di Basrah",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SEZAMAN DENGANNYA",
+   "guru": [
+    "Ulama Basrah|zaman tabi'in"
+   ],
+   "murid": [
+    "Sufyan ats-Tsauri|penziarahnya",
+    "Ahli zuhud Basrah|selepasnya"
+   ],
+   "la": "GURU DAN SUASANA",
+   "lb": "YANG MENZIARAHINYA"
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Rabi'ah al-'Adawiyah dikenali mengajar bahawa ibadah dilakukan kerana cinta kepada Allah. Ulama Basrah, termasuk Sufyan ats-Tsauri, datang menziarahinya meminta nasihat."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA-KATANYA",
+   "ar": "رابعة",
+   "tr": "\"Aku beribadah kepada-Nya kerana cinta kepada-Nya.\"",
+   "src": "Dinukil dalam kitab-kitab tasawuf"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أقوال",
+     "Kata-kata hikmah",
+     "Dinukil ulama",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ibadah yang ikhlas lahir daripada cinta",
+    "Kesederhanaan membebaskan hati",
+    "Nasihat orang soleh dicari ulama"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 100,
+  "end": 185,
+  "unit": "H",
+  "markers": [
+   [
+    100,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    185,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   100,
+   110,
+   161,
+   185
+  ],
+  "keys": [
+   [
+    0,
+    100
+   ],
+   [
+    21,
+    100
+   ],
+   [
+    34,
+    120
+   ],
+   [
+    43.6,
+    140
+   ],
+   [
+    61.8,
+    161
+   ],
+   [
+    80.5,
+    175
+   ],
+   [
+    94.5,
+    185
+   ],
+   [
+    120,
+    185
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "orang soleh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ"
+  ],
+  "tr": [
+   "\"Ingatlah,",
+   "dengan mengingati Allah",
+   "hati menjadi tenteram.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah ar-Ra'd, ayat 28",
+  "next": {
+   "label": "EPISOD 270",
+   "lines": [
+    "Penyair dan sufi",
+    "dari Damsyik"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nBeribadah kerana cinta kepada Allah."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tujuh, episod dua ratus enam puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Rabi'ah al-'Adawiyah**, rahimahallah — ahli zuhud Basrah."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah sekitar tahun seratus Hijrah; tahun lahirnya tidak tercatat dengan pasti. Beliau hidup dalam keadaan miskin."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±100 H: Lahir di Basrah. 110 H: Imam Hasan al-Basri wafat. 161 H: Sufyan ats-Tsauri wafat. ±185 H: Rabi'ah wafat di Basrah."
+  ],
+  [
+   "Ahli ibadah",
+   "0:42–0:56",
+   "Beliau banyak bangun malam, hidup sederhana dengan sedikit harta, dan menolak hadiah serta kemewahan."
+  ],
+  [
+   "Sezaman dengannya",
+   "0:46–0:55",
+   "Guru dan suasana: Ulama Basrah. Yang menziarahinya: Sufyan ats-Tsauri, Ahli zuhud Basrah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta orang soleh."
+  ],
+  [
+   "Mahabbah",
+   "1:00–1:20",
+   "Beliau dikenali mengajar ibadah kerana cinta kepada Allah, bukan semata-mata kerana takut atau berharap. Kata-katanya dinukil dalam kitab tasawuf."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Rabi'ah al-'Adawiyah dikenali mengajar bahawa ibadah dilakukan kerana cinta kepada Allah. Ulama Basrah, termasuk Sufyan ats-Tsauri, datang menziarahinya meminta nasihat."
+  ],
+  [
+   "Dikunjungi ulama",
+   "1:20–1:34",
+   "Ulama Basrah datang menziarahinya untuk bertanya dan meminta nasihat, antaranya Sufyan ats-Tsauri."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Basrah sekitar tahun seratus lapan puluh lima Hijrah. Namanya menjadi lambang zuhud."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Ibadah yang ikhlas lahir daripada cinta 2. Kesederhanaan membebaskan hati 3. Nasihat orang soleh dicari ulama"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"* / /\nEpisod seterusnya: penyair dan sufi dari Damsyik."
+  ]
+ ],
+ "pron": "**Rabi'ah** (Ra-bi'-ah), **al-'Adawiyah** (al-'A-da-wi-yah).",
+ "notes": [
+  "Rabi'ah al-'Adawiyah; tahun lahir dan wafat tidak pasti (anggaran ±100–185 H), di Basrah.",
+  "Banyak kisah tentangnya diriwayatkan kemudian; video ini memilih yang masyhur dalam kitab-kitab tasawuf.",
+  "Ayat ar-Ra'd 28."
+ ],
+ "refs": "Al-Qusyairi, *ar-Risalah*; adz-Dzahabi, *Siyar A'lam an-Nubala'*; Ibnu al-Jauzi, *Shifat ash-Shafwah*.",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nWanita Basrah yang hidup sederhana dan mengajar ibadah kerana cinta kepada Allah. Ulama Basrah datang menziarahinya meminta nasihat.\n\nInilah Rabi'ah al-'Adawiyah rahimahallah.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 269\nIkuti untuk episod seterusnya.\n\n#rabiahaladawiyah #zuhud #basrah #wanitaberilmu #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ahli Zuhud Negeri Basrah yang Beribadah kerana Cinta: Rabi'ah al-'Adawiyah rahimahallah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula di negeri Basrah lahirlah Rabi'ah al-'Adawiyah, hidup ia dalam kesederhanaan.\n\nSyahdan beribadahlah ia siang dan malam, kerana cinta kepada Tuhannya.\n\nHatta datanglah ulama menziarahinya, meminta nasihat daripadanya.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 269\n#rabiah #hikayatulama #mengenalulama #zuhud #basrah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 269",
+  "ar": "رابعة العدوية البصرية",
+  "t1": "",
+  "t2": "Rabi'ah al-'Adawiyah",
+  "tag": "Ahli zuhud Basrah",
+  "years": "±100 – 185 H",
+  "doa": "rahimahallah",
+  "cam": [
+   45.5,
+   31.5,
+   2600
+  ],
+  "hl": [
+   "368"
+  ],
+  "pts": {
+   "Basrah": [
+    47.78,
+    30.51
+   ]
+  },
+  "route": [
+   "Basrah"
+  ],
+  "star": "Basrah",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
