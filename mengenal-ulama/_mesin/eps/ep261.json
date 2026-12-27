@@ -1,0 +1,662 @@
+{
+ "v": 2,
+ "n": 261,
+ "slug": "ep261-imam-da-pusheng",
+ "epLabel": "MUSIM 26 · EPISOD 261",
+ "epTitle": "Episod 261",
+ "seriesSub": "Musim kedua puluh enam · cahaya dari Negeri China",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Da Pusheng",
+  "sub": "rahimahullah · Imam dan pendidik Shanghai",
+  "medal": "دا بو شنغ",
+  "bioAr": "نور محمد دا بو شنغ"
+ },
+ "fullname": "Da Pusheng (達浦生), Nur Muhammad",
+ "bio": [
+  [
+   "Nama",
+   "Da Pusheng"
+  ],
+  [
+   "Lahir",
+   "1291 H · Liuhe"
+  ],
+  [
+   "Wafat",
+   "1385 H · Beijing"
+  ],
+  [
+   "Negeri",
+   "China"
+  ],
+  [
+   "Jasa",
+   "Sekolah guru Islam"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Ketika negerinya diserang,",
+   "beliau mengembara",
+   "membawa suara umat."
+  ],
+  "globe": [
+   128.8,
+   27.4
+  ],
+  "points": [
+   [
+    118.83,
+    32.36
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    118.83,
+    32.36
+   ],
+   "label": "Liuhe, Jiangsu · tempat lahir",
+   "hl": "156"
+  },
+  "b": {
+   "ll": [
+    121.47,
+    31.23
+   ],
+   "label": "Shanghai · sekolah guru Islam",
+   "hl": "156"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · membawa suara umat",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    116.4,
+    39.9
+   ],
+   "label": "Beijing · 1385 H",
+   "hl": "156"
+  }
+ },
+ "cams": [
+  [
+   0,
+   128.8,
+   27.4,
+   330
+  ],
+  [
+   12.2,
+   123.81,
+   29.88,
+   330
+  ],
+  [
+   13.6,
+   118.83,
+   32.81,
+   330
+  ],
+  [
+   14.8,
+   118.83,
+   32.81,
+   5600
+  ],
+  [
+   41.4,
+   118.83,
+   32.81,
+   5700
+  ],
+  [
+   42.4,
+   120.15,
+   31.8,
+   3079
+  ],
+  [
+   43.6,
+   121.47,
+   31.68,
+   5500
+  ],
+  [
+   59.4,
+   121.47,
+   31.68,
+   5600
+  ],
+  [
+   60.2,
+   76.36,
+   30.63,
+   380
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   94.8,
+   73.82,
+   34.97,
+   380
+  ],
+  [
+   95.6,
+   116.4,
+   40.35,
+   5400
+  ],
+  [
+   120,
+   116.4,
+   40.35,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK JIANGSU",
+   "items": [
+    [
+     21.5,
+     "Lahir di Liuhe, Jiangsu, 1291 H"
+    ],
+    [
+     29.9,
+     "Belajar di masjid sejak kecil"
+    ],
+    [
+     38.4,
+     "Menjadi imam ketika muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "PENDIDIK",
+   "items": [
+    [
+     43.6,
+     "Mengajar di sekolah Islam di Beijing"
+    ],
+    [
+     46.7,
+     "★ Mengasaskan sekolah guru Islam di Shanghai"
+    ],
+    [
+     49.7,
+     "Melatih imam dan guru"
+    ],
+    [
+     52.8,
+     "Mengajar bahasa Arab dan ilmu umum"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MENGEMBARA",
+   "items": [
+    [
+     61.8,
+     "Negerinya diserang ketika perang"
+    ],
+    [
+     66.7,
+     "Berangkat ke Kaherah dan Makkah"
+    ],
+    [
+     71.5,
+     "★ Menerangkan keadaan Muslim China"
+    ],
+    [
+     76.4,
+     "Bertemu ulama dan pemimpin"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SELEPAS PERANG",
+   "items": [
+    [
+     80.5,
+     "Pulang ke China"
+    ],
+    [
+     85.5,
+     "Terus mendidik umat"
+    ],
+    [
+     90.4,
+     "Memimpin persatuan Muslim China"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Beijing, 1385 H"
+    ],
+    [
+     98.8,
+     "Usia lebih sembilan puluh tahun"
+    ],
+    [
+     103.2,
+     "Muridnya menjadi imam di banyak masjid"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1291 H",
+     "Da Pusheng lahir di Liuhe",
+     1
+    ],
+    [
+     "1347 H",
+     "Sekolah guru Islam Shanghai dibuka",
+     1
+    ],
+    [
+     "1357 H",
+     "Mengembara ke Kaherah dan Makkah"
+    ],
+    [
+     "1385 H",
+     "Imam Da Pusheng wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Jiangsu|guru awalnya",
+    "Ulama Beijing|tempat mengajar"
+   ],
+   "murid": [
+    "Pelajar Shanghai|sekolah guru",
+    "Imam masjid|di banyak wilayah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ketika perang melanda China, Da Pusheng mengembara ke Kaherah dan Makkah untuk menerangkan keadaan Muslim China kepada dunia Islam."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "IMAM DA PUSHENG",
+   "ar": "上海",
+   "tr": "\"Sekolah guru Islam di Shanghai: melatih imam dan guru untuk umat.\"",
+   "src": "Jasa Imam Da Pusheng"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "師範",
+     "Sekolah guru Islam",
+     "Shanghai",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 94,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1291 – 1385 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu dan guru ialah pelaburan umat",
+    "Suarakan nasib saudara seagama",
+    "Umur panjang diisi dengan mendidik"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1291,
+  "end": 1385,
+  "unit": "H",
+  "markers": [
+   [
+    1291,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1385,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1291,
+   1347,
+   1357,
+   1385
+  ],
+  "keys": [
+   [
+    0,
+    1291
+   ],
+   [
+    21,
+    1291
+   ],
+   [
+    34,
+    1310
+   ],
+   [
+    43.6,
+    1330
+   ],
+   [
+    61.8,
+    1347
+   ],
+   [
+    80.5,
+    1357
+   ],
+   [
+    94.5,
+    1385
+   ],
+   [
+    120,
+    1385
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama China"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ"
+  ],
+  "tr": [
+   "\"Hendaklah ada di antara kamu",
+   "segolongan yang menyeru",
+   "kepada kebaikan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Ali 'Imran, ayat 104",
+  "next": {
+   "label": "EPISOD 262",
+   "lines": [
+    "Penterjemah al-Qur'an",
+    "dan penyusun kamus"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nKetika negerinya diserang, beliau mengembara membawa suara umat."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh enam, episod dua ratus enam puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Da Pusheng**, rahimahullah — imam dan pendidik Shanghai."
+  ],
+  [
+   "Anak jiangsu",
+   "0:21–0:42",
+   "Beliau lahir di Liuhe, Jiangsu, pada tahun seribu dua ratus sembilan puluh satu Hijrah. Beliau belajar di masjid sejak kecil dan menjadi imam ketika muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1291 H: Da Pusheng lahir di Liuhe. 1347 H: Sekolah guru Islam Shanghai dibuka. 1357 H: Mengembara ke Kaherah dan Makkah. 1385 H: Imam Da Pusheng wafat."
+  ],
+  [
+   "Pendidik",
+   "0:42–0:56",
+   "Beliau mengajar di sekolah Islam di Beijing, lalu mengasaskan sekolah guru Islam di Shanghai, melatih imam dan guru dengan bahasa Arab dan ilmu umum."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Jiangsu, Ulama Beijing. Antara murid beliau: Pelajar Shanghai, Imam masjid."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama China."
+  ],
+  [
+   "Mengembara",
+   "1:00–1:20",
+   "Ketika negerinya diserang dalam perang, beliau berangkat ke Kaherah dan Makkah, menerangkan keadaan Muslim China, dan bertemu ulama serta pemimpin."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ketika perang melanda China, Da Pusheng mengembara ke Kaherah dan Makkah untuk menerangkan keadaan Muslim China kepada dunia Islam."
+  ],
+  [
+   "Selepas perang",
+   "1:20–1:34",
+   "Beliau pulang ke China, terus mendidik umat, dan memimpin persatuan Muslim China."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Beijing pada tahun seribu tiga ratus lapan puluh lima Hijrah, pada usia lebih sembilan puluh tahun."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ilmu dan guru ialah pelaburan umat 2. Suarakan nasib saudara seagama 3. Umur panjang diisi dengan mendidik"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"* / /\nEpisod seterusnya: penterjemah al-Qur'an dan penyusun kamus."
+  ]
+ ],
+ "pron": "**Da Pusheng** (Da Pu-sheng), **Liuhe** (Liu-he).",
+ "notes": [
+  "Da Pusheng (Nur Muhammad); lahir 1874 M (1291 H) di Liuhe, Jiangsu; wafat 1965 M (1385 H) di Beijing.",
+  "Sekolah guru Islam Shanghai dibuka 1928 M; perjalanan ke Timur Tengah 1938 M.",
+  "Ayat Ali 'Imran 104."
+ ],
+ "refs": "Kajian sejarah Muslim China abad ke-20; John T. Chen, kajian tentang pelajar Muslim China di Kaherah.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nImam dari Jiangsu yang mengasaskan sekolah guru Islam di Shanghai, dan ketika perang mengembara ke Kaherah dan Makkah membawa suara Muslim China.\n\nInilah Imam Da Pusheng rahimahullah.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 261\nIkuti untuk episod seterusnya.\n\n#dapusheng #shanghai #islamchina #pendidikan #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam yang Membawa Suara Umat ke Negeri Mesir: Imam Da Pusheng rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Liuhe lahirlah Da Pusheng, menjadi imam ia sejak muda.\n\nSyahdan dibinanya sekolah guru di Shanghai bagi melatih imam dan pengajar.\n\nHatta tatkala perang melanda, berangkatlah ia ke Mesir dan Makkah membawa khabar umatnya.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 261\n#dapusheng #hikayatulama #mengenalulama #shanghai #china"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 261",
+  "ar": "نور محمد دا بو شنغ",
+  "t1": "Imam ",
+  "t2": "Da Pusheng",
+  "tag": "Imam dan pendidik",
+  "years": "1291 – 1385 H",
+  "doa": "rahimahullah",
+  "cam": [
+   76.36,
+   34.67,
+   305
+  ],
+  "hl": [
+   "156",
+   "818"
+  ],
+  "pts": {
+   "Liuhe": [
+    118.83,
+    32.36
+   ],
+   "Shanghai": [
+    121.47,
+    31.23
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Beijing": [
+    116.4,
+    39.9
+   ]
+  },
+  "route": [
+   "Liuhe",
+   "Shanghai",
+   "Kaherah",
+   "Beijing"
+  ],
+  "star": "Beijing",
+  "off": {
+   "Liuhe": [
+    -14,
+    8,
+    "right"
+   ],
+   "Shanghai": [
+    16,
+    8,
+    "left"
+   ],
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Beijing": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
