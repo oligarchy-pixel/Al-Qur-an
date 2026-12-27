@@ -1,0 +1,616 @@
+{
+ "v": 2,
+ "n": 271,
+ "slug": "ep271-aisyah-al-bauniyyah",
+ "epLabel": "MUSIM 27 · EPISOD 271",
+ "epTitle": "Episod 271",
+ "seriesSub": "Musim kedua puluh tujuh · mutiara Wanita Berilmu",
+ "name": {
+  "t1": "",
+  "t2": "'Aisyah al-Ba'uniyyah",
+  "sub": "rahimahallah · Penyair dan sufi Damsyik",
+  "medal": "عائشة الباعونية",
+  "bioAr": "عائشة بنت يوسف الباعونية",
+  "hsize": 40
+ },
+ "fullname": "'Aisyah binti Yusuf al-Ba'uniyyah",
+ "bio": [
+  [
+   "Nama",
+   "'Aisyah al-Ba'uniyyah"
+  ],
+  [
+   "Negeri",
+   "Damsyik"
+  ],
+  [
+   "Wafat",
+   "922 H · Damsyik"
+  ],
+  [
+   "Hafal",
+   "Al-Qur'an, usia 8"
+  ],
+  [
+   "Karya",
+   "Al-Fath al-Mubin"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Syairnya",
+   "memuji",
+   "Rasulullah ﷺ."
+  ],
+  "globe": [
+   46.3,
+   28.5
+  ],
+  "points": [
+   [
+    36.29,
+    33.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · menuntut ilmu",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · mengarang",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · 922 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.3,
+   28.5,
+   330
+  ],
+  [
+   12.2,
+   41.3,
+   31.0,
+   330
+  ],
+  [
+   13.6,
+   36.29,
+   33.96,
+   330
+  ],
+  [
+   14.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   41.4,
+   36.29,
+   33.96,
+   5700
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   60.2,
+   33.77,
+   31.77,
+   1845
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   94.8,
+   33.77,
+   31.77,
+   1845
+  ],
+  [
+   95.6,
+   36.29,
+   33.96,
+   5400
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "KELUARGA ULAMA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Damsyik dalam keluarga Ba'uni"
+    ],
+    [
+     29.9,
+     "Keluarga qadhi dan ulama"
+    ],
+    [
+     38.4,
+     "Tahun lahirnya tidak tercatat dengan pasti"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "HAFIZAH",
+   "items": [
+    [
+     43.6,
+     "★ Menghafal al-Qur'an pada usia lapan tahun"
+    ],
+    [
+     48.2,
+     "Belajar fiqh, hadith dan bahasa"
+    ],
+    [
+     52.8,
+     "Belajar tasawuf daripada guru-guru Damsyik"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PENYAIR",
+   "items": [
+    [
+     61.8,
+     "Menggubah syair memuji Rasulullah ﷺ"
+    ],
+    [
+     69.1,
+     "★ Mengarang al-Fath al-Mubin fi Madh al-Amin"
+    ],
+    [
+     76.4,
+     "Syair badi'iyyah dengan huraiannya sendiri"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KE KAHERAH",
+   "items": [
+    [
+     80.5,
+     "Tinggal beberapa tahun di Kaherah"
+    ],
+    [
+     85.5,
+     "Mengarang dan bertemu ulama"
+    ],
+    [
+     90.4,
+     "Karyanya dipuji ulama Mesir"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Pulang ke Damsyik"
+    ],
+    [
+     98.8,
+     "Wafat di Damsyik, 922 H"
+    ],
+    [
+     103.2,
+     "Karyanya masih dikaji hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±865 H",
+     "Lahir di Damsyik",
+     1
+    ],
+    [
+     "±873 H",
+     "Menghafal al-Qur'an"
+    ],
+    [
+     "±919 H",
+     "Tinggal di Kaherah"
+    ],
+    [
+     "922 H",
+     "'Aisyah al-Ba'uniyyah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Keluarga Ba'uni|qadhi dan ulama",
+    "Guru tasawuf|Damsyik"
+   ],
+   "murid": [
+    "Pembaca syairnya|Syam dan Mesir",
+    "Pengkaji sastera|hingga kini"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "'Aisyah al-Ba'uniyyah menghafal al-Qur'an pada usia lapan tahun. Beliau mengarang syair memuji Rasulullah ﷺ, lalu menghuraikan syairnya sendiri."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-FATH AL-MUBIN",
+   "ar": "الفتح المبين في مدح الأمين",
+   "tr": "\"Pembukaan yang nyata, dalam memuji al-Amin ﷺ.\"",
+   "src": "Karya 'Aisyah al-Ba'uniyyah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الفتح|المبين",
+     "Al-Fath al-Mubin",
+     "Syair pujian Nabi",
+     0
+    ],
+    [
+     "المنتخب",
+     "Al-Muntakhab",
+     "Tasawuf",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Gunakan bakat untuk memuji Rasulullah ﷺ",
+    "Hafazan awal menjadi asas ilmu",
+    "Ilmu dan seni boleh berjalan bersama"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 865,
+  "end": 922,
+  "unit": "H",
+  "markers": [
+   [
+    865,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    922,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   865,
+   919,
+   922
+  ],
+  "keys": [
+   [
+    0,
+    865
+   ],
+   [
+    21,
+    865
+   ],
+   [
+    34,
+    873
+   ],
+   [
+    43.6,
+    890
+   ],
+   [
+    61.8,
+    905
+   ],
+   [
+    80.5,
+    919
+   ],
+   [
+    94.5,
+    922
+   ],
+   [
+    120,
+    922
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "Rasulullah ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ"
+  ],
+  "tr": [
+   "\"Dan tidaklah Kami mengutusmu",
+   "melainkan sebagai rahmat",
+   "bagi sekalian alam.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Anbiya', ayat 107",
+  "next": {
+   "label": "EPISOD 272",
+   "lines": [
+    "Pengarang",
+    "at-Tafsir al-Bayani"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nSyairnya memuji Rasulullah ﷺ."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tujuh, episod dua ratus tujuh puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **'Aisyah al-Ba'uniyyah**, rahimahallah — penyair dan sufi Damsyik."
+  ],
+  [
+   "Keluarga ulama",
+   "0:21–0:42",
+   "Beliau lahir di Damsyik dalam keluarga Ba'uni, keluarga qadhi dan ulama. Tahun lahirnya tidak tercatat dengan pasti."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±865 H: Lahir di Damsyik. ±873 H: Menghafal al-Qur'an. ±919 H: Tinggal di Kaherah. 922 H: 'Aisyah al-Ba'uniyyah wafat."
+  ],
+  [
+   "Hafizah",
+   "0:42–0:56",
+   "Beliau menghafal al-Qur'an pada usia lapan tahun, belajar fiqh, hadith dan bahasa, serta tasawuf daripada guru-guru Damsyik."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Keluarga Ba'uni, Guru tasawuf. Antara murid beliau: Pembaca syairnya, Pengkaji sastera."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta Rasulullah ﷺ."
+  ],
+  [
+   "Penyair",
+   "1:00–1:20",
+   "Beliau menggubah syair memuji Rasulullah ﷺ, dan mengarang al-Fath al-Mubin fi Madh al-Amin dengan huraiannya sendiri."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "'Aisyah al-Ba'uniyyah menghafal al-Qur'an pada usia lapan tahun. Beliau mengarang syair memuji Rasulullah ﷺ, lalu menghuraikan syairnya sendiri."
+  ],
+  [
+   "Ke kaherah",
+   "1:20–1:34",
+   "Beliau tinggal beberapa tahun di Kaherah, mengarang dan bertemu ulama. Karyanya dipuji ulama Mesir."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau pulang ke Damsyik dan wafat di sana pada tahun sembilan ratus dua puluh dua Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Gunakan bakat untuk memuji Rasulullah ﷺ 2. Hafazan awal menjadi asas ilmu 3. Ilmu dan seni boleh berjalan bersama"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"* / /\nEpisod seterusnya: pengarang at-Tafsir al-Bayani."
+  ]
+ ],
+ "pron": "**'Aisyah** ('Ai-syah), **al-Ba'uniyyah** (al-Ba-'u-niy-yah).",
+ "notes": [
+  "'Aisyah binti Yusuf al-Ba'uniyyah; tahun lahir tidak pasti (anggaran ±865 H); wafat 922 H (1517 M) di Damsyik.",
+  "*Al-Fath al-Mubin fi Madh al-Amin* ialah badi'iyyah dengan huraian beliau sendiri.",
+  "Ayat al-Anbiya' 107."
+ ],
+ "refs": "Najmuddin al-Ghazzi, *al-Kawakib as-Sa'irah*; Th. Emil Homerin, *Emanations of Grace: Mystical Poems by 'A'ishah al-Ba'uniyyah*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nWanita Damsyik yang menghafal al-Qur'an pada usia lapan tahun, lalu menjadi penyair dan sufi yang mengarang syair memuji Rasulullah ﷺ.\n\nInilah 'Aisyah al-Ba'uniyyah rahimahallah.\n\n\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 271\nIkuti untuk episod seterusnya.\n\n#aisyahalbauniyyah #syair #damsyik #wanitaberilmu #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penyair Damsyik yang Memuji al-Amin: 'Aisyah al-Ba'uniyyah rahimahallah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Damsyik lahirlah 'Aisyah al-Ba'uniyyah, dalam keluarga qadhi dan ulama.\n\nSyahdan dihafalnya al-Qur'an tatkala berumur lapan tahun.\n\nHatta digubahnya syair memuji Rasulullah ﷺ, dihuraikannya pula dengan tangannya sendiri.\n\n\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 271\n#aisyahalbauniyyah #hikayatulama #mengenalulama #syair #damsyik"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 271",
+  "ar": "عائشة بنت يوسف الباعونية",
+  "t1": "",
+  "t2": "'Aisyah al-Ba'uniyyah",
+  "tag": "Penyair dan sufi",
+  "years": "±865 – 922 H",
+  "doa": "rahimahallah",
+  "cam": [
+   33.77,
+   31.47,
+   2298
+  ],
+  "hl": [
+   "760",
+   "818"
+  ],
+  "pts": {
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Damsyik",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Damsyik": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
