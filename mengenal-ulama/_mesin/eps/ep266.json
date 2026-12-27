@@ -1,0 +1,623 @@
+{
+ "v": 2,
+ "n": 266,
+ "slug": "ep266-sayyidatina-asma-binti-abi-bakr",
+ "epLabel": "MUSIM 27 · EPISOD 266",
+ "epTitle": "Episod 266",
+ "seriesSub": "Musim kedua puluh tujuh · mutiara Wanita Berilmu",
+ "name": {
+  "t1": "Sayyidatina ",
+  "t2": "Asma'",
+  "sub": "radhiyallahu 'anha · Dzat an-Nithaqain",
+  "medal": "أسماء بنت أبي بكر",
+  "bioAr": "أسماء بنت أبي بكر الصديق"
+ },
+ "fullname": "Asma' binti Abi Bakr ash-Shiddiq",
+ "bio": [
+  [
+   "Nama",
+   "Asma' binti Abi Bakr"
+  ],
+  [
+   "Gelaran",
+   "Dzat an-Nithaqain"
+  ],
+  [
+   "Wafat",
+   "73 H · Makkah"
+  ],
+  [
+   "Usia",
+   "±100 tahun"
+  ],
+  [
+   "Anak",
+   "'Abdullah bin az-Zubair"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Dua tali pinggang",
+   "untuk bekalan",
+   "hijrah Rasulullah ﷺ."
+  ],
+  "globe": [
+   49.8,
+   16.4
+  ],
+  "points": [
+   [
+    39.83,
+    21.42
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.85,
+    21.38
+   ],
+   "label": "Gua Tsur · bekalan hijrah",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · hijrah",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · 73 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.8,
+   16.4,
+   330
+  ],
+  [
+   12.2,
+   44.81,
+   18.91,
+   330
+  ],
+  [
+   13.6,
+   39.83,
+   21.87,
+   330
+  ],
+  [
+   14.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   41.4,
+   39.83,
+   21.87,
+   5700
+  ],
+  [
+   43.6,
+   39.85,
+   21.83,
+   5500
+  ],
+  [
+   59.4,
+   39.85,
+   21.83,
+   5600
+  ],
+  [
+   60.2,
+   39.73,
+   22.92,
+   2941
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   94.8,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   95.6,
+   39.83,
+   21.87,
+   5400
+  ],
+  [
+   120,
+   39.83,
+   21.87,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "PUTERI ABU BAKR",
+   "items": [
+    [
+     21.5,
+     "Lahir di Makkah, puteri Abu Bakr ash-Shiddiq"
+    ],
+    [
+     29.9,
+     "Antara yang awal memeluk Islam"
+    ],
+    [
+     38.4,
+     "Kakak kepada Sayyidatina 'Aisyah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DZAT AN-NITHAQAIN",
+   "items": [
+    [
+     43.6,
+     "Malam hijrah Rasulullah ﷺ"
+    ],
+    [
+     46.7,
+     "Membawa bekalan ke Gua Tsur"
+    ],
+    [
+     49.7,
+     "★ Membelah tali pinggangnya menjadi dua"
+    ],
+    [
+     52.8,
+     "Digelar Dzat an-Nithaqain"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HIJRAH",
+   "items": [
+    [
+     61.8,
+     "Berhijrah ke Madinah"
+    ],
+    [
+     69.1,
+     "Melahirkan 'Abdullah bin az-Zubair"
+    ],
+    [
+     76.4,
+     "Bayi pertama Muhajirin di Madinah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SABAR DAN BERANI",
+   "items": [
+    [
+     80.5,
+     "Hidup sederhana bersama az-Zubair"
+    ],
+    [
+     85.5,
+     "Meriwayatkan hadith daripada Rasulullah ﷺ"
+    ],
+    [
+     90.4,
+     "Tegas menasihati anaknya berpegang pada kebenaran"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Hidup hingga usia sekitar seratus tahun"
+    ],
+    [
+     98.8,
+     "Wafat di Makkah, 73 H"
+    ],
+    [
+     103.2,
+     "★ Lambang keberanian dan pengorbanan"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±595 M",
+     "Lahir di Makkah",
+     1
+    ],
+    [
+     "622 M",
+     "Bekalan hijrah ke Gua Tsur",
+     1
+    ],
+    [
+     "623 M",
+     "'Abdullah bin az-Zubair lahir"
+    ],
+    [
+     "692 M",
+     "Asma' wafat di Makkah",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Rasulullah ﷺ|gurunya",
+    "Abu Bakr ash-Shiddiq|bapanya"
+   ],
+   "murid": [
+    "'Abdullah bin az-Zubair|anaknya",
+    "'Urwah bin az-Zubair|anaknya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Pada malam hijrah, Asma' membelah tali pinggangnya menjadi dua untuk mengikat bekalan Rasulullah ﷺ dan Abu Bakr. Kerana itu beliau digelar Dzat an-Nithaqain."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "DZAT AN-NITHAQAIN",
+   "ar": "ذات النطاقين",
+   "tr": "\"Dia membelah tali pinggangnya menjadi dua untuk mengikat bekalan.\"",
+   "src": "Sahih al-Bukhari, Kitab Manaqib al-Anshar"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حديث",
+     "Hadith riwayatnya",
+     "Sahih al-Bukhari dan Muslim",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Berkorban untuk agama walau dengan yang sedikit",
+    "Wanita turut berjasa dalam sejarah hijrah",
+    "Keberanian tidak hilang walau usia lanjut"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 595,
+  "end": 692,
+  "unit": "M",
+  "markers": [
+   [
+    595,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    692,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   595,
+   622,
+   623,
+   692
+  ],
+  "keys": [
+   [
+    0,
+    595
+   ],
+   [
+    21,
+    595
+   ],
+   [
+    34,
+    610
+   ],
+   [
+    43.6,
+    622
+   ],
+   [
+    61.8,
+    623
+   ],
+   [
+    80.5,
+    660
+   ],
+   [
+    94.5,
+    692
+   ],
+   [
+    120,
+    692
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para sahabat"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا"
+  ],
+  "tr": [
+   "\"Orang yang bersungguh-sungguh",
+   "pada jalan Kami, pasti Kami",
+   "tunjukkan jalan-jalan Kami.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-'Ankabut, ayat 69",
+  "next": {
+   "label": "EPISOD 267",
+   "lines": [
+    "Hafizah dari Basrah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nDua tali pinggang untuk bekalan hijrah Rasulullah ﷺ."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tujuh, episod dua ratus enam puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Sayyidatina Asma'**, radhiyallahu 'anha — dzat an-Nithaqain."
+  ],
+  [
+   "Puteri abu bakr",
+   "0:21–0:42",
+   "Beliau lahir di Makkah, puteri Abu Bakr ash-Shiddiq dan kakak kepada Sayyidatina 'Aisyah, serta antara yang awal memeluk Islam."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±595 M: Lahir di Makkah. 622 M: Bekalan hijrah ke Gua Tsur. 623 M: 'Abdullah bin az-Zubair lahir. 692 M: Asma' wafat di Makkah."
+  ],
+  [
+   "Dzat an-nithaqain",
+   "0:42–0:56",
+   "Pada malam hijrah, beliau membawa bekalan ke Gua Tsur, lalu membelah tali pinggangnya menjadi dua untuk mengikatnya. Beliau digelar Dzat an-Nithaqain."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Rasulullah ﷺ, Abu Bakr ash-Shiddiq. Antara murid beliau: 'Abdullah bin az-Zubair, 'Urwah bin az-Zubair."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para sahabat."
+  ],
+  [
+   "Hijrah",
+   "1:00–1:20",
+   "Beliau berhijrah ke Madinah dan melahirkan 'Abdullah bin az-Zubair, bayi pertama Muhajirin di Madinah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Pada malam hijrah, Asma' membelah tali pinggangnya menjadi dua untuk mengikat bekalan Rasulullah ﷺ dan Abu Bakr. Kerana itu beliau digelar Dzat an-Nithaqain."
+  ],
+  [
+   "Sabar dan berani",
+   "1:20–1:34",
+   "Beliau hidup sederhana bersama az-Zubair, meriwayatkan hadith, dan tegas menasihati anaknya berpegang pada kebenaran."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau hidup hingga usia sekitar seratus tahun, lalu wafat di Makkah pada tahun tujuh puluh tiga Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Berkorban untuk agama walau dengan yang sedikit 2. Wanita turut berjasa dalam sejarah hijrah 3. Keberanian tidak hilang walau usia lanjut"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"* / /\nEpisod seterusnya: hafizah dari Basrah."
+  ]
+ ],
+ "pron": "**Asma'** (As-ma'), **Dzat an-Nithaqain** (Dzat an-Ni-tha-qain), **Tsur** (Tsur).",
+ "notes": [
+  "Asma' binti Abi Bakr; tahun lahir tidak pasti (anggaran ±595 M); wafat 73 H (692 M) di Makkah.",
+  "Kisah Dzat an-Nithaqain dalam Sahih al-Bukhari.",
+  "Ayat al-'Ankabut 69."
+ ],
+ "refs": "Sahih al-Bukhari (Kitab Manaqib al-Anshar, bab hijrah); adz-Dzahabi, *Siyar A'lam an-Nubala'*.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nPuteri Abu Bakr ash-Shiddiq yang membelah tali pinggangnya untuk bekalan hijrah Rasulullah ﷺ, lalu digelar Dzat an-Nithaqain.\n\nInilah Sayyidatina Asma' radhiyallahu 'anha.\n\n\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 266\nIkuti untuk episod seterusnya.\n\n#asmabintiabibakr #sahabiyah #hijrah #wanitaberilmu #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Puteri ash-Shiddiq Empunya Dua Tali Pinggang: Sayyidatina Asma' binti Abi Bakr radhiyallahu 'anha",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Makkah lahirlah Asma', puteri Abu Bakr ash-Shiddiq.\n\nSyahdan pada malam hijrah dibelahnya tali pinggangnya menjadi dua bagi mengikat bekalan.\n\nHatta hiduplah ia hingga seratus tahun, tetap berani dan berpegang pada kebenaran.\n\n\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 266\n#asma #hikayatulama #mengenalulama #sahabiyah #hijrah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 266",
+  "ar": "أسماء بنت أبي بكر الصديق",
+  "t1": "Sayyidatina ",
+  "t2": "Asma'",
+  "tag": "Dzat an-Nithaqain",
+  "years": "w. 73 H",
+  "doa": "radhiyallahu 'anha",
+  "cam": [
+   39.7,
+   23.0,
+   2600
+  ],
+  "hl": [
+   "682"
+  ],
+  "pts": {
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Gua Tsur": [
+    39.85,
+    21.38
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Makkah",
+   "Gua Tsur",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Makkah": [
+    -14,
+    8,
+    "right"
+   ],
+   "Gua Tsur": [
+    16,
+    8,
+    "left"
+   ],
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
