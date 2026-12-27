@@ -1,0 +1,582 @@
+{
+ "v": 2,
+ "n": 279,
+ "slug": "ep279-syeikh-raghib-at-tabbakh",
+ "epLabel": "MUSIM 28 · EPISOD 279",
+ "epTitle": "Episod 279",
+ "seriesSub": "Musim kedua puluh lapan · bintang-bintang Negeri Syam",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Raghib at-Tabbakh",
+  "sub": "rahimahullah · Sejarawan negeri Halab",
+  "medal": "راغب الطباخ",
+  "bioAr": "محمد راغب الطباخ الحلبي"
+ },
+ "fullname": "Muhammad Raghib bin Mahmud at-Tabbakh al-Halabi",
+ "bio": [
+  [
+   "Nama",
+   "Raghib at-Tabbakh"
+  ],
+  [
+   "Lahir",
+   "1293 H · Halab"
+  ],
+  [
+   "Wafat",
+   "1370 H · Halab"
+  ],
+  [
+   "Negeri",
+   "Syria"
+  ],
+  [
+   "Karya",
+   "I'lam an-Nubala'"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Sejarah ulama Halab",
+   "dihimpun",
+   "dalam tujuh jilid."
+  ],
+  "globe": [
+   47.2,
+   31.2
+  ],
+  "points": [
+   [
+    37.16,
+    36.2
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    37.16,
+    36.2
+   ],
+   "label": "Halab · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    37.16,
+    36.2
+   ],
+   "label": "Halab · menuntut ilmu",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    37.16,
+    36.2
+   ],
+   "label": "Halab · mengajar",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    37.16,
+    36.2
+   ],
+   "label": "Halab · 1370 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   47.2,
+   31.2,
+   330
+  ],
+  [
+   12.2,
+   42.18,
+   33.7,
+   330
+  ],
+  [
+   13.6,
+   37.16,
+   36.65,
+   330
+  ],
+  [
+   14.8,
+   37.16,
+   36.65,
+   5600
+  ],
+  [
+   41.4,
+   37.16,
+   36.65,
+   5700
+  ],
+  [
+   43.6,
+   37.16,
+   36.65,
+   5500
+  ],
+  [
+   59.4,
+   37.16,
+   36.65,
+   5600
+  ],
+  [
+   61.8,
+   37.16,
+   36.65,
+   5600
+  ],
+  [
+   94,
+   37.16,
+   36.65,
+   6000
+  ],
+  [
+   120,
+   37.16,
+   36.65,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK HALAB",
+   "items": [
+    [
+     21.5,
+     "Lahir di Halab, 1293 H"
+    ],
+    [
+     29.9,
+     "Bekerja dalam perniagaan keluarga ketika muda"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu dengan tekun"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar di masjid dan madrasah Halab"
+    ],
+    [
+     48.2,
+     "Mendalami hadith dan sejarah"
+    ],
+    [
+     52.8,
+     "Mengumpul manuskrip lama"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "I'LAM AN-NUBALA'",
+   "items": [
+    [
+     61.8,
+     "★ Mengarang I'lam an-Nubala' bi Tarikh Halab"
+    ],
+    [
+     66.7,
+     "Sejarah Halab dan ulamanya"
+    ],
+    [
+     71.5,
+     "Tujuh jilid"
+    ],
+    [
+     76.4,
+     "Menjadi rujukan sejarah hingga kini"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "GURU HALAB",
+   "items": [
+    [
+     80.5,
+     "Mengajar di madrasah syariah Halab"
+    ],
+    [
+     85.5,
+     "Mengusahakan percetakan kitab"
+    ],
+    [
+     90.4,
+     "★ Antara muridnya, 'Abdul Fattah Abu Ghuddah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Halab, 1370 H"
+    ],
+    [
+     98.8,
+     "Kitabnya dicetak semula hingga kini"
+    ],
+    [
+     103.2,
+     "★ Dikenang sebagai sejarawan Halab"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1293 H",
+     "Lahir di Halab",
+     1
+    ],
+    [
+     "1342 H",
+     "I'lam an-Nubala' mula terbit",
+     1
+    ],
+    [
+     "1355 H",
+     "Mengajar di madrasah syariah"
+    ],
+    [
+     "1370 H",
+     "Syeikh at-Tabbakh wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Halab|guru-gurunya"
+   ],
+   "murid": [
+    "'Abdul Fattah Abu Ghuddah|Halab",
+    "Pelajar Halab|ramai muridnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh Raghib at-Tabbakh menghimpun sejarah Halab dan ulamanya dalam I'lam an-Nubala' bi Tarikh Halab asy-Syahba', sebanyak tujuh jilid."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "I'LAM AN-NUBALA'",
+   "ar": "إعلام النبلاء بتاريخ حلب الشهباء",
+   "tr": "\"Sejarah Halab dan ulamanya, dalam tujuh jilid.\"",
+   "src": "Karya Syeikh Raghib at-Tabbakh"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "إعلام|النبلاء",
+     "I'lam an-Nubala'",
+     "Sejarah Halab",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 77,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1293 – 1370 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Catat sejarah ulama supaya tidak dilupakan",
+    "Berniaga tidak menghalang menuntut ilmu",
+    "Jaga manuskrip warisan umat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1293,
+  "end": 1370,
+  "unit": "H",
+  "markers": [
+   [
+    1293,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1370,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1293,
+   1342,
+   1370
+  ],
+  "keys": [
+   [
+    0,
+    1293
+   ],
+   [
+    21,
+    1293
+   ],
+   [
+    34,
+    1310
+   ],
+   [
+    43.6,
+    1330
+   ],
+   [
+    61.8,
+    1342
+   ],
+   [
+    80.5,
+    1355
+   ],
+   [
+    94.5,
+    1370
+   ],
+   [
+    120,
+    1370
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Syam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَفَوْقَ كُلِّ ذِي عِلْمٍ عَلِيمٌ"
+  ],
+  "tr": [
+   "\"Dan di atas",
+   "setiap yang berilmu",
+   "ada lagi yang lebih mengetahui.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Yusuf, ayat 76",
+  "next": {
+   "label": "EPISOD 280",
+   "lines": [
+    "Pencinta ilmu",
+    "dan waktu"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nSejarah ulama Halab dihimpun dalam tujuh jilid."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lapan, episod dua ratus tujuh puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Raghib at-Tabbakh**, rahimahullah — sejarawan negeri Halab."
+  ],
+  [
+   "Anak halab",
+   "0:21–0:42",
+   "Beliau lahir di Halab pada tahun seribu dua ratus sembilan puluh tiga Hijrah. Ketika muda beliau bekerja dalam perniagaan keluarga, sambil menuntut ilmu dengan tekun."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1293 H: Lahir di Halab. 1342 H: I'lam an-Nubala' mula terbit. 1355 H: Mengajar di madrasah syariah. 1370 H: Syeikh at-Tabbakh wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar di masjid dan madrasah Halab, mendalami hadith dan sejarah, dan mengumpul manuskrip lama."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Halab. Antara murid beliau: 'Abdul Fattah Abu Ghuddah, Pelajar Halab."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Syam."
+  ],
+  [
+   "I'lam an-nubala'",
+   "1:00–1:20",
+   "Beliau mengarang I'lam an-Nubala' bi Tarikh Halab, sejarah Halab dan ulamanya dalam tujuh jilid, yang menjadi rujukan hingga kini."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh Raghib at-Tabbakh menghimpun sejarah Halab dan ulamanya dalam I'lam an-Nubala' bi Tarikh Halab asy-Syahba', sebanyak tujuh jilid."
+  ],
+  [
+   "Guru halab",
+   "1:20–1:34",
+   "Beliau mengajar di madrasah syariah Halab dan mengusahakan percetakan kitab. Antara muridnya ialah 'Abdul Fattah Abu Ghuddah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Halab pada tahun seribu tiga ratus tujuh puluh Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Catat sejarah ulama supaya tidak dilupakan 2. Berniaga tidak menghalang menuntut ilmu 3. Jaga manuskrip warisan umat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui.\"* / /\nEpisod seterusnya: pencinta ilmu dan waktu."
+  ]
+ ],
+ "pron": "**at-Tabbakh** (at-Tab-bakh), **Halab** (Ha-lab), **I'lam an-Nubala'** (I'-lam an-Nu-ba-la').",
+ "notes": [
+  "Syeikh Muhammad Raghib at-Tabbakh; lahir 1293 H (1877 M) di Halab; wafat 1370 H (1951 M).",
+  "*I'lam an-Nubala' bi Tarikh Halab asy-Syahba'* dalam tujuh jilid.",
+  "Ayat Yusuf 76."
+ ],
+ "refs": "Az-Zirikli, *al-A'lam*; 'Abdul Fattah Abu Ghuddah, catatan tentang gurunya.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nSejarawan Halab yang menghimpun sejarah negeri dan ulamanya dalam tujuh jilid, dan guru kepada Syeikh 'Abdul Fattah Abu Ghuddah.\n\nInilah Syeikh Raghib at-Tabbakh rahimahullah.\n\n\"Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 279\nIkuti untuk episod seterusnya.\n\n#raghibattabbakh #halab #sejarah #ulamasyam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Sejarawan Negeri Halab yang Menghimpun Riwayat Ulama: Syeikh Raghib at-Tabbakh rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Halab lahirlah Raghib at-Tabbakh, berniaga ia sambil menuntut ilmu.\n\nSyahdan dihimpunnya riwayat negeri dan ulama Halab dalam tujuh jilid.\n\nHatta diajarnya pelajar Halab, dan 'Abdul Fattah Abu Ghuddah antara muridnya.\n\n\"Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 279\n#tabbakh #hikayatulama #mengenalulama #halab #sejarah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 279",
+  "ar": "محمد راغب الطباخ الحلبي",
+  "t1": "Syeikh ",
+  "t2": "Raghib at-Tabbakh",
+  "tag": "Sejarawan Halab",
+  "years": "1293 – 1370 H",
+  "doa": "rahimahullah",
+  "cam": [
+   37.5,
+   34.6,
+   2600
+  ],
+  "hl": [
+   "760"
+  ],
+  "pts": {
+   "Halab": [
+    37.16,
+    36.2
+   ]
+  },
+  "route": [
+   "Halab"
+  ],
+  "star": "Halab",
+  "off": {
+   "Halab": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
