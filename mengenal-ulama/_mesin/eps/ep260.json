@@ -1,0 +1,659 @@
+{
+ "v": 2,
+ "n": 260,
+ "slug": "ep260-imam-wang-kuan",
+ "epLabel": "MUSIM 26 · EPISOD 260",
+ "epTitle": "Episod 260",
+ "seriesSub": "Musim kedua puluh enam · cahaya dari Negeri China",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Wang Kuan",
+  "sub": "rahimahullah · Pengasas sekolah Islam moden di Beijing",
+  "medal": "وانغ كوان",
+  "bioAr": "عبد الرحمن وانغ كوان"
+ },
+ "fullname": "Wang Kuan (王寬), Imam 'Abd ar-Rahman",
+ "bio": [
+  [
+   "Nama",
+   "Wang Kuan"
+  ],
+  [
+   "Lahir",
+   "1264 H · Beijing"
+  ],
+  [
+   "Wafat",
+   "1337 H · Beijing"
+  ],
+  [
+   "Negeri",
+   "China"
+  ],
+  [
+   "Jasa",
+   "Sekolah Islam moden"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Pulang dari Istanbul,",
+   "beliau membuka",
+   "sekolah untuk umat."
+  ],
+  "globe": [
+   126.4,
+   34.9
+  ],
+  "points": [
+   [
+    116.4,
+    39.9
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    116.4,
+    39.9
+   ],
+   "label": "Beijing · tempat lahir",
+   "hl": "156"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Istanbul · melihat sekolah moden",
+   "hl": "792"
+  },
+  "d": {
+   "ll": [
+    116.4,
+    39.9
+   ],
+   "label": "Beijing · 1337 H",
+   "hl": "156"
+  }
+ },
+ "cams": [
+  [
+   0,
+   126.4,
+   34.9,
+   330
+  ],
+  [
+   12.2,
+   121.4,
+   37.4,
+   330
+  ],
+  [
+   13.6,
+   116.4,
+   40.35,
+   330
+  ],
+  [
+   14.8,
+   116.4,
+   40.35,
+   5600
+  ],
+  [
+   41.4,
+   116.4,
+   40.35,
+   5700
+  ],
+  [
+   42.4,
+   78.12,
+   30.66,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   34.41,
+   31.21,
+   614
+  ],
+  [
+   61.8,
+   28.98,
+   41.46,
+   5600
+  ],
+  [
+   94,
+   28.98,
+   41.46,
+   6000
+  ],
+  [
+   94.8,
+   72.69,
+   40.45,
+   380
+  ],
+  [
+   95.6,
+   116.4,
+   40.35,
+   5400
+  ],
+  [
+   120,
+   116.4,
+   40.35,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BEIJING",
+   "items": [
+    [
+     21.5,
+     "Lahir di Beijing, 1264 H"
+    ],
+    [
+     29.9,
+     "Belajar di masjid sejak kecil"
+    ],
+    [
+     38.4,
+     "Menjadi imam masjid di Beijing"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "PERJALANAN",
+   "items": [
+    [
+     43.6,
+     "Menunaikan haji"
+    ],
+    [
+     46.7,
+     "Singgah di Istanbul dan Kaherah"
+    ],
+    [
+     49.7,
+     "Melihat sekolah moden umat Islam"
+    ],
+    [
+     52.8,
+     "Pulang membawa kitab dan cita-cita"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SEKOLAH BAHARU",
+   "items": [
+    [
+     61.8,
+     "★ Membuka sekolah Islam moden di Beijing"
+    ],
+    [
+     66.7,
+     "Mengajar ilmu agama dan ilmu umum"
+    ],
+    [
+     71.5,
+     "Membuka sekolah guru untuk Muslim"
+    ],
+    [
+     76.4,
+     "Mengajak masjid lain membuka sekolah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MENYATUKAN UMAT",
+   "items": [
+    [
+     80.5,
+     "Menubuhkan persatuan Muslim China"
+    ],
+    [
+     85.5,
+     "Menyeru umat menuntut ilmu"
+    ],
+    [
+     90.4,
+     "Menjadi imam yang dihormati"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Beijing, 1337 H"
+    ],
+    [
+     98.8,
+     "Dikenang sebagai imam pendidik"
+    ],
+    [
+     103.2,
+     "★ Sekolahnya melahirkan guru dan imam"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1264 H",
+     "Wang Kuan lahir di Beijing",
+     1
+    ],
+    [
+     "1324 H",
+     "Pulang dari haji dan Istanbul"
+    ],
+    [
+     "1325 H",
+     "Membuka sekolah di Beijing",
+     1
+    ],
+    [
+     "1337 H",
+     "Imam Wang Kuan wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Beijing|guru awalnya",
+    "Ulama Makkah|ketika haji"
+   ],
+   "murid": [
+    "Pelajar sekolahnya|Beijing",
+    "Guru dan imam|selepasnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Selepas pulang dari haji dan Istanbul, Wang Kuan membuka sekolah Islam moden di Beijing yang mengajar ilmu agama bersama ilmu umum."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SEKOLAH WANG KUAN",
+   "ar": "北京",
+   "tr": "\"Ilmu agama dan ilmu umum diajarkan bersama, untuk anak-anak Muslim Beijing.\"",
+   "src": "Sekolah yang dibuka Imam Wang Kuan"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "學堂",
+     "Sekolah Islam",
+     "Beijing",
+     0
+    ],
+    [
+     "師範",
+     "Sekolah guru",
+     "Beijing",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 73,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1264 – 1337 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Belajar daripada pengalaman umat di negeri lain",
+    "Sekolah ialah benteng umat",
+    "Imam membina umat, bukan hanya mengimami solat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1264,
+  "end": 1337,
+  "unit": "H",
+  "markers": [
+   [
+    1264,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1337,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1264,
+   1324,
+   1325,
+   1337
+  ],
+  "keys": [
+   [
+    0,
+    1264
+   ],
+   [
+    21,
+    1264
+   ],
+   [
+    34,
+    1290
+   ],
+   [
+    43.6,
+    1310
+   ],
+   [
+    61.8,
+    1324
+   ],
+   [
+    80.5,
+    1325
+   ],
+   [
+    94.5,
+    1337
+   ],
+   [
+    120,
+    1337
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama China"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ"
+  ],
+  "tr": [
+   "\"Allah meninggikan",
+   "orang beriman dan orang berilmu",
+   "beberapa darjat.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Mujadilah, ayat 11",
+  "next": {
+   "label": "EPISOD 261",
+   "lines": [
+    "Imam dan pendidik",
+    "Shanghai"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nPulang dari Istanbul, beliau membuka sekolah untuk umat."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh enam, episod dua ratus enam puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Wang Kuan**, rahimahullah — pengasas sekolah Islam moden di Beijing."
+  ],
+  [
+   "Anak beijing",
+   "0:21–0:42",
+   "Beliau lahir di Beijing pada tahun seribu dua ratus enam puluh empat Hijrah, belajar di masjid sejak kecil, lalu menjadi imam masjid di Beijing."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1264 H: Wang Kuan lahir di Beijing. 1324 H: Pulang dari haji dan Istanbul. 1325 H: Membuka sekolah di Beijing. 1337 H: Imam Wang Kuan wafat."
+  ],
+  [
+   "Perjalanan",
+   "0:42–0:56",
+   "Beliau menunaikan haji dan singgah di Istanbul dan Kaherah, melihat sekolah moden umat Islam, lalu pulang membawa kitab dan cita-cita."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Beijing, Ulama Makkah. Antara murid beliau: Pelajar sekolahnya, Guru dan imam."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama China."
+  ],
+  [
+   "Sekolah baharu",
+   "1:00–1:20",
+   "Beliau membuka sekolah Islam moden di Beijing yang mengajar ilmu agama dan ilmu umum, membuka sekolah guru, dan mengajak masjid lain membuka sekolah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Selepas pulang dari haji dan Istanbul, Wang Kuan membuka sekolah Islam moden di Beijing yang mengajar ilmu agama bersama ilmu umum."
+  ],
+  [
+   "Menyatukan umat",
+   "1:20–1:34",
+   "Beliau menubuhkan persatuan Muslim China dan menyeru umat menuntut ilmu."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Beijing pada tahun seribu tiga ratus tiga puluh tujuh Hijrah. Sekolahnya melahirkan guru dan imam."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Belajar daripada pengalaman umat di negeri lain 2. Sekolah ialah benteng umat 3. Imam membina umat, bukan hanya mengimami solat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"* / /\nEpisod seterusnya: imam dan pendidik Shanghai."
+  ]
+ ],
+ "pron": "**Wang Kuan** (Wang Kuan), **Beijing** (Bei-jing).",
+ "notes": [
+  "Wang Kuan (Imam 'Abd ar-Rahman); lahir 1848 M (1264 H) di Beijing; wafat 1919 M (1337 H).",
+  "Membuka sekolah di Beijing sekitar 1907 M selepas pulang dari haji dan Istanbul.",
+  "Ayat al-Mujadilah 11."
+ ],
+ "refs": "Kajian sejarah pendidikan Muslim China moden; Zvi Ben-Dor Benite, kajian tentang Muslim Beijing.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nImam Beijing yang, selepas pulang dari haji dan Istanbul, membuka sekolah Islam moden yang mengajar ilmu agama bersama ilmu umum.\n\nInilah Imam Wang Kuan rahimahullah.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 260\nIkuti untuk episod seterusnya.\n\n#wangkuan #beijing #islamchina #pendidikan #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Beijing yang Membuka Sekolah bagi Umat: Imam Wang Kuan rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di negeri Beijing lahirlah Wang Kuan, menjadi imam ia di masjid negerinya.\n\nSyahdan berangkatlah ia menunaikan haji, dan dilihatnya sekolah umat di Istanbul.\n\nHatta pulanglah ia lalu dibukanya sekolah, diajarnya ilmu agama dan ilmu dunia.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 26 · Episod 260\n#wangkuan #hikayatulama #mengenalulama #beijing #china"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 260",
+  "ar": "عبد الرحمن وانغ كوان",
+  "t1": "Imam ",
+  "t2": "Wang Kuan",
+  "tag": "Pengasas sekolah Islam",
+  "years": "1264 – 1337 H",
+  "doa": "rahimahullah",
+  "cam": [
+   72.69,
+   30.91,
+   314
+  ],
+  "hl": [
+   "156",
+   "682",
+   "792"
+  ],
+  "pts": {
+   "Beijing": [
+    116.4,
+    39.9
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Istanbul": [
+    28.98,
+    41.01
+   ]
+  },
+  "route": [
+   "Beijing",
+   "Makkah",
+   "Istanbul"
+  ],
+  "star": "Istanbul",
+  "off": {
+   "Beijing": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Istanbul": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
