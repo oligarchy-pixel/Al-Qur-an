@@ -1,0 +1,660 @@
+{
+ "v": 2,
+ "n": 278,
+ "slug": "ep278-syeikh-jamaluddin-al-qasimi",
+ "epLabel": "MUSIM 28 · EPISOD 278",
+ "epTitle": "Episod 278",
+ "seriesSub": "Musim kedua puluh lapan · bintang-bintang Negeri Syam",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Jamaluddin al-Qasimi",
+  "sub": "rahimahullah · Pengarang Mahasin at-Ta'wil",
+  "medal": "جمال الدين القاسمي",
+  "bioAr": "محمد جمال الدين القاسمي"
+ },
+ "fullname": "Muhammad Jamaluddin bin Muhammad Sa'id al-Qasimi",
+ "bio": [
+  [
+   "Nama",
+   "Jamaluddin al-Qasimi"
+  ],
+  [
+   "Lahir",
+   "1283 H · Damsyik"
+  ],
+  [
+   "Wafat",
+   "1332 H · Damsyik"
+  ],
+  [
+   "Usia",
+   "±49 tahun"
+  ],
+  [
+   "Karya",
+   "Mahasin at-Ta'wil"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Umur pendek,",
+   "kitab",
+   "berjilid-jilid."
+  ],
+  "globe": [
+   46.3,
+   28.5
+  ],
+  "points": [
+   [
+    36.29,
+    33.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · ziarah ulama",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · ziarah",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · 1332 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.3,
+   28.5,
+   330
+  ],
+  [
+   12.2,
+   41.3,
+   31.0,
+   330
+  ],
+  [
+   13.6,
+   36.29,
+   33.96,
+   330
+  ],
+  [
+   14.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   41.4,
+   36.29,
+   33.96,
+   5700
+  ],
+  [
+   42.4,
+   33.77,
+   31.77,
+   1845
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   35.42,
+   27.25,
+   1244
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   94.8,
+   37.95,
+   28.99,
+   1289
+  ],
+  [
+   95.6,
+   36.29,
+   33.96,
+   5400
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DAMSYIK",
+   "items": [
+    [
+     21.5,
+     "Lahir di Damsyik, 1283 H"
+    ],
+    [
+     29.9,
+     "Bapanya, Muhammad Sa'id, ulama dan penyair"
+    ],
+    [
+     38.4,
+     "Menghafal al-Qur'an sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "IMAM MASJID",
+   "items": [
+    [
+     43.6,
+     "Menggantikan bapanya sebagai imam"
+    ],
+    [
+     48.2,
+     "Mengajar di masjid Damsyik"
+    ],
+    [
+     52.8,
+     "Membaca kitab di hadapan orang ramai"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MAHASIN AT-TA'WIL",
+   "items": [
+    [
+     61.8,
+     "★ Mengarang tafsir Mahasin at-Ta'wil"
+    ],
+    [
+     66.7,
+     "Berjilid-jilid, menghimpun pendapat ulama"
+    ],
+    [
+     71.5,
+     "Qawa'id at-Tahdith dalam ilmu hadith"
+    ],
+    [
+     76.4,
+     "Ishlah al-Masajid tentang adab masjid"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MENGEMBARA",
+   "items": [
+    [
+     80.5,
+     "Menziarahi Mesir dan bertemu ulamanya"
+    ],
+    [
+     85.5,
+     "Menziarahi Madinah"
+    ],
+    [
+     90.4,
+     "Pulang dan terus mengarang"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Damsyik, 1332 H"
+    ],
+    [
+     98.8,
+     "Usia sekitar empat puluh sembilan tahun"
+    ],
+    [
+     103.2,
+     "★ Puluhan kitab ditinggalkannya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1283 H",
+     "Lahir di Damsyik",
+     1
+    ],
+    [
+     "1317 H",
+     "Bapanya wafat"
+    ],
+    [
+     "1328 H",
+     "Perjalanan ke Mesir dan Madinah"
+    ],
+    [
+     "1332 H",
+     "Syeikh al-Qasimi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Muhammad Sa'id|bapanya",
+    "Ulama Damsyik|guru-gurunya"
+   ],
+   "murid": [
+    "Ulama Damsyik|murid-muridnya",
+    "Pembaca tafsirnya|banyak negeri"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh Jamaluddin al-Qasimi wafat pada usia sekitar empat puluh sembilan tahun, tetapi meninggalkan puluhan kitab, antaranya tafsir Mahasin at-Ta'wil yang berjilid-jilid."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MAHASIN AT-TA'WIL",
+   "ar": "محاسن التأويل",
+   "tr": "\"Tafsir yang menghimpun pendapat ulama dalam berjilid-jilid.\"",
+   "src": "Karya Syeikh Jamaluddin al-Qasimi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "محاسن|التأويل",
+     "Mahasin at-Ta'wil",
+     "Tafsir",
+     0
+    ],
+    [
+     "قواعد|التحديث",
+     "Qawa'id at-Tahdith",
+     "Ilmu hadith",
+     1
+    ],
+    [
+     "إصلاح|المساجد",
+     "Ishlah al-Masajid",
+     "Adab masjid",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 49,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1283 – 1332 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Umur yang berkat diukur dengan amal",
+    "Imam masjid juga pengajar umat",
+    "Himpunan pendapat ulama memudahkan pembaca"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1283,
+  "end": 1332,
+  "unit": "H",
+  "markers": [
+   [
+    1283,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1332,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1283,
+   1317,
+   1328,
+   1332
+  ],
+  "keys": [
+   [
+    0,
+    1283
+   ],
+   [
+    21,
+    1283
+   ],
+   [
+    34,
+    1300
+   ],
+   [
+    43.6,
+    1317
+   ],
+   [
+    61.8,
+    1325
+   ],
+   [
+    80.5,
+    1328
+   ],
+   [
+    94.5,
+    1332
+   ],
+   [
+    120,
+    1332
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Syam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَن يُؤْتَ الْحِكْمَةَ فَقَدْ أُوتِيَ خَيْرًا كَثِيرًا"
+  ],
+  "tr": [
+   "\"Sesiapa yang diberi hikmah,",
+   "sungguh dia telah diberi",
+   "kebaikan yang banyak.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Baqarah, ayat 269",
+  "next": {
+   "label": "EPISOD 279",
+   "lines": [
+    "Pengasas",
+    "Ma'had at-Taujih"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nUmur pendek, kitab berjilid-jilid."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lapan, episod dua ratus tujuh puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Jamaluddin al-Qasimi**, rahimahullah — pengarang Mahasin at-Ta'wil."
+  ],
+  [
+   "Anak damsyik",
+   "0:21–0:42",
+   "Beliau lahir di Damsyik pada tahun seribu dua ratus lapan puluh tiga Hijrah. Bapanya, Muhammad Sa'id, ulama dan penyair, dan beliau menghafal al-Qur'an sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1283 H: Lahir di Damsyik. 1317 H: Bapanya wafat. 1328 H: Perjalanan ke Mesir dan Madinah. 1332 H: Syeikh al-Qasimi wafat."
+  ],
+  [
+   "Imam masjid",
+   "0:42–0:56",
+   "Beliau menggantikan bapanya sebagai imam, mengajar di masjid Damsyik, dan membaca kitab di hadapan orang ramai."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Muhammad Sa'id, Ulama Damsyik. Antara murid beliau: Ulama Damsyik, Pembaca tafsirnya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Syam."
+  ],
+  [
+   "Mahasin at-ta'wil",
+   "1:00–1:20",
+   "Beliau mengarang tafsir Mahasin at-Ta'wil yang berjilid-jilid, Qawa'id at-Tahdith dalam ilmu hadith, dan Ishlah al-Masajid tentang adab masjid."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh Jamaluddin al-Qasimi wafat pada usia sekitar empat puluh sembilan tahun, tetapi meninggalkan puluhan kitab, antaranya tafsir Mahasin at-Ta'wil yang berjilid-jilid."
+  ],
+  [
+   "Mengembara",
+   "1:20–1:34",
+   "Beliau menziarahi Mesir dan bertemu ulamanya, menziarahi Madinah, lalu pulang dan terus mengarang."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Damsyik pada tahun seribu tiga ratus tiga puluh dua Hijrah, pada usia sekitar empat puluh sembilan tahun."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Umur yang berkat diukur dengan amal 2. Imam masjid juga pengajar umat 3. Himpunan pendapat ulama memudahkan pembaca"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"* / /\nEpisod seterusnya: pengasas Ma'had at-Taujih."
+  ]
+ ],
+ "pron": "**al-Qasimi** (al-Qa-si-mi), **Mahasin at-Ta'wil** (Ma-ha-sin at-Ta'-wil).",
+ "notes": [
+  "Syeikh Jamaluddin al-Qasimi; lahir 1283 H (1866 M) di Damsyik; wafat 1332 H (1914 M).",
+  "*Mahasin at-Ta'wil* ialah tafsir berjilid-jilid.",
+  "Ayat al-Baqarah 269."
+ ],
+ "refs": "Zhafir al-Qasimi, *Jamaluddin al-Qasimi wa 'Ashruhu*; az-Zirikli, *al-A'lam*.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nImam masjid di Damsyik yang wafat pada usia sekitar empat puluh sembilan tahun, tetapi meninggalkan puluhan kitab, antaranya tafsir Mahasin at-Ta'wil.\n\nInilah Syeikh Jamaluddin al-Qasimi rahimahullah.\n\n\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 278\nIkuti untuk episod seterusnya.\n\n#jamaluddinalqasimi #tafsir #damsyik #ulamasyam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Damsyik yang Pendek Umurnya Panjang Karyanya: Syeikh Jamaluddin al-Qasimi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di negeri Damsyik lahirlah Jamaluddin al-Qasimi, menjadi imam ia menggantikan ayahandanya.\n\nSyahdan dikarangnya tafsir Mahasin at-Ta'wil berjilid-jilid.\n\nHatta wafatlah ia dalam usia muda, meninggalkan puluhan kitab bagi umat.\n\n\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 278\n#alqasimi #hikayatulama #mengenalulama #damsyik #tafsir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 278",
+  "ar": "محمد جمال الدين القاسمي",
+  "t1": "Syeikh ",
+  "t2": "Jamaluddin al-Qasimi",
+  "tag": "Pengarang Mahasin at-Ta'wil",
+  "years": "1283 – 1332 H",
+  "doa": "rahimahullah",
+  "cam": [
+   35.42,
+   28.69,
+   1518
+  ],
+  "hl": [
+   "760",
+   "818",
+   "682"
+  ],
+  "pts": {
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Damsyik",
+   "Kaherah",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Damsyik": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
