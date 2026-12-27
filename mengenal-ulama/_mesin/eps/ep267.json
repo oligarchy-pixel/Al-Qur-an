@@ -1,0 +1,569 @@
+{
+ "v": 2,
+ "n": 267,
+ "slug": "ep267-amrah-binti-abdirrahman",
+ "epLabel": "MUSIM 27 · EPISOD 267",
+ "epTitle": "Episod 267",
+ "seriesSub": "Musim kedua puluh tujuh · mutiara Wanita Berilmu",
+ "name": {
+  "t1": "",
+  "t2": "'Amrah binti 'Abdirrahman",
+  "sub": "rahimahallah · Murid Sayyidatina 'Aisyah",
+  "medal": "عمرة بنت عبد الرحمن",
+  "bioAr": "عمرة بنت عبد الرحمن الأنصارية",
+  "hsize": 38
+ },
+ "fullname": "'Amrah binti 'Abdirrahman bin Sa'd al-Anshariyyah",
+ "bio": [
+  [
+   "Nama",
+   "'Amrah binti 'Abdirrahman"
+  ],
+  [
+   "Negeri",
+   "Madinah"
+  ],
+  [
+   "Wafat",
+   "±106 H"
+  ],
+  [
+   "Guru",
+   "Sayyidatina 'Aisyah"
+  ],
+  [
+   "Murid",
+   "Az-Zuhri"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Khalifah memerintahkan",
+   "hadithnya",
+   "ditulis."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · rumah 'Aisyah",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · mengajar",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · ±106 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MADINAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Madinah dalam keluarga Anshar"
+    ],
+    [
+     29.9,
+     "Dibesarkan di rumah Sayyidatina 'Aisyah"
+    ],
+    [
+     38.4,
+     "Belajar daripadanya sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID 'AISYAH",
+   "items": [
+    [
+     43.6,
+     "★ Antara yang paling tahu hadith 'Aisyah"
+    ],
+    [
+     48.2,
+     "Meriwayatkan juga daripada sahabiyah lain"
+    ],
+    [
+     52.8,
+     "Dipercayai ulama Madinah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "RUJUKAN ULAMA",
+   "items": [
+    [
+     61.8,
+     "Ulama datang bertanya kepadanya"
+    ],
+    [
+     69.1,
+     "Az-Zuhri belajar daripadanya"
+    ],
+    [
+     76.4,
+     "Dikenali faqih dan teliti"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DITULIS KHALIFAH",
+   "items": [
+    [
+     80.5,
+     "'Umar bin 'Abdul 'Aziz memerintahkan hadith ditulis"
+    ],
+    [
+     85.5,
+     "★ Hadith 'Amrah antara yang disebut"
+    ],
+    [
+     90.4,
+     "Ditulis oleh Abu Bakr bin Hazm"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat sekitar 106 H"
+    ],
+    [
+     98.8,
+     "Hadithnya ada dalam kitab-kitab sahih"
+    ],
+    [
+     103.2,
+     "★ Dikenang sebagai muhaddithah Madinah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±21 H",
+     "Lahir di Madinah",
+     1
+    ],
+    [
+     "58 H",
+     "Sayyidatina 'Aisyah wafat"
+    ],
+    [
+     "±100 H",
+     "Perintah menulis hadith",
+     1
+    ],
+    [
+     "±106 H",
+     "'Amrah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Sayyidatina 'Aisyah|Ummul Mukminin",
+    "Ummu Salamah|Ummul Mukminin"
+   ],
+   "murid": [
+    "Az-Zuhri|Madinah",
+    "Abu Bakr bin Hazm|Madinah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "'Umar bin 'Abdul 'Aziz memerintahkan Abu Bakr bin Hazm menulis hadith, dan hadith 'Amrah binti 'Abdirrahman antara yang disebut secara khusus."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "PERINTAH KHALIFAH",
+   "ar": "عمرة",
+   "tr": "\"Lihatlah hadith Rasulullah ﷺ, atau hadith 'Amrah, lalu tulislah.\"",
+   "src": "Diriwayatkan tentang 'Umar bin 'Abdul 'Aziz"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حديث",
+     "Hadith riwayatnya",
+     "Kitab-kitab sahih",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Belajar dekat dengan guru yang alim",
+    "Ilmu wanita dihormati para khalifah",
+    "Tulis ilmu supaya tidak hilang"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 21,
+  "end": 106,
+  "unit": "H",
+  "markers": [
+   [
+    21,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    106,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   21,
+   58,
+   106
+  ],
+  "keys": [
+   [
+    0,
+    21
+   ],
+   [
+    21,
+    21
+   ],
+   [
+    34,
+    35
+   ],
+   [
+    43.6,
+    58
+   ],
+   [
+    61.8,
+    80
+   ],
+   [
+    80.5,
+    100
+   ],
+   [
+    94.5,
+    106
+   ],
+   [
+    120,
+    106
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu hadith"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Maka bertanyalah",
+   "kepada ahli ilmu",
+   "jika kamu tidak mengetahui.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 43",
+  "next": {
+   "label": "EPISOD 268",
+   "lines": [
+    "Ahli zuhud",
+    "dari Basrah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nKhalifah memerintahkan hadithnya ditulis."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tujuh, episod dua ratus enam puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **'Amrah binti 'Abdirrahman**, rahimahallah — murid Sayyidatina 'Aisyah."
+  ],
+  [
+   "Anak madinah",
+   "0:21–0:42",
+   "Beliau lahir di Madinah dalam keluarga Anshar, dibesarkan di rumah Sayyidatina 'Aisyah, dan belajar daripadanya sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±21 H: Lahir di Madinah. 58 H: Sayyidatina 'Aisyah wafat. ±100 H: Perintah menulis hadith. ±106 H: 'Amrah wafat."
+  ],
+  [
+   "Murid 'aisyah",
+   "0:42–0:56",
+   "Beliau antara yang paling tahu hadith 'Aisyah, meriwayatkan juga daripada sahabiyah lain, dan dipercayai ulama Madinah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Sayyidatina 'Aisyah, Ummu Salamah. Antara murid beliau: Az-Zuhri, Abu Bakr bin Hazm."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu hadith."
+  ],
+  [
+   "Rujukan ulama",
+   "1:00–1:20",
+   "Ulama datang bertanya kepadanya, dan az-Zuhri belajar daripadanya. Beliau dikenali faqih dan teliti."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "'Umar bin 'Abdul 'Aziz memerintahkan Abu Bakr bin Hazm menulis hadith, dan hadith 'Amrah binti 'Abdirrahman antara yang disebut secara khusus."
+  ],
+  [
+   "Ditulis khalifah",
+   "1:20–1:34",
+   "'Umar bin 'Abdul 'Aziz memerintahkan hadith ditulis, dan hadith 'Amrah antara yang disebut secara khusus."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat sekitar tahun seratus enam Hijrah. Hadithnya ada dalam kitab-kitab sahih."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Belajar dekat dengan guru yang alim 2. Ilmu wanita dihormati para khalifah 3. Tulis ilmu supaya tidak hilang"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"* / /\nEpisod seterusnya: ahli zuhud dari Basrah."
+  ]
+ ],
+ "pron": "**'Amrah** ('Am-rah), **Hazm** (Hazm).",
+ "notes": [
+  "'Amrah binti 'Abdirrahman al-Anshariyyah; tahun lahir dan wafat tidak pasti (anggaran ±21–106 H; ada pendapat wafat 98 H).",
+  "Perintah 'Umar bin 'Abdul 'Aziz kepada Abu Bakr bin Hazm disebut dalam Sahih al-Bukhari (Kitab al-'Ilm) dan Sunan ad-Darimi.",
+  "Ayat an-Nahl 43."
+ ],
+ "refs": "Sahih al-Bukhari (Kitab al-'Ilm); adz-Dzahabi, *Siyar A'lam an-Nubala'*; Mohammad Akram Nadwi, *al-Muhaddithat*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nWanita Anshar yang dibesarkan di rumah Sayyidatina 'Aisyah. Hadithnya disebut khusus apabila 'Umar bin 'Abdul 'Aziz memerintahkan hadith ditulis.\n\nInilah 'Amrah binti 'Abdirrahman rahimahallah.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 267\nIkuti untuk episod seterusnya.\n\n#amrah #muhaddithah #madinah #wanitaberilmu #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Murid Ummul Mukminin yang Hadithnya Dititah Tulis: 'Amrah binti 'Abdirrahman rahimahallah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Madinah lahirlah 'Amrah, dibesarkan di rumah Sayyidatina 'Aisyah.\n\nSyahdan menjadilah ia rujukan ulama, dan az-Zuhri berguru kepadanya.\n\nHatta dititahkan khalifah 'Umar bin 'Abdul 'Aziz supaya hadithnya ditulis.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 267\n#amrah #hikayatulama #mengenalulama #muhaddithah #madinah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 267",
+  "ar": "عمرة بنت عبد الرحمن الأنصارية",
+  "t1": "",
+  "t2": "'Amrah binti 'Abdirrahman",
+  "tag": "Murid 'Aisyah",
+  "years": "±21 – 106 H",
+  "doa": "rahimahallah",
+  "cam": [
+   39.7,
+   23.0,
+   2600
+  ],
+  "hl": [
+   "682"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
