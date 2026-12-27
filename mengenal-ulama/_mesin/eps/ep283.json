@@ -1,0 +1,645 @@
+{
+ "v": 2,
+ "n": 283,
+ "slug": "ep283-syeikh-wahbah-az-zuhaili",
+ "epLabel": "MUSIM 28 · EPISOD 283",
+ "epTitle": "Episod 283",
+ "seriesSub": "Musim kedua puluh lapan · bintang-bintang Negeri Syam",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Wahbah az-Zuhaili",
+  "sub": "rahimahullah · Pengarang al-Fiqh al-Islami wa Adillatuh",
+  "medal": "وهبة الزحيلي",
+  "bioAr": "وهبة بن مصطفى الزحيلي"
+ },
+ "fullname": "Wahbah bin Mushthafa az-Zuhaili",
+ "bio": [
+  [
+   "Nama",
+   "Wahbah az-Zuhaili"
+  ],
+  [
+   "Lahir",
+   "1351 H · Dair 'Athiyyah"
+  ],
+  [
+   "Wafat",
+   "1436 H · Damsyik"
+  ],
+  [
+   "Pengajian",
+   "Al-Azhar"
+  ],
+  [
+   "Karya",
+   "Al-Fiqh al-Islami"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Fiqh empat mazhab",
+   "dihimpun",
+   "dengan dalilnya."
+  ],
+  "globe": [
+   46.8,
+   29.1
+  ],
+  "points": [
+   [
+    36.77,
+    34.09
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.77,
+    34.09
+   ],
+   "label": "Dair 'Athiyyah · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · al-Azhar",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · Universiti Damsyik",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · 1436 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.8,
+   29.1,
+   330
+  ],
+  [
+   12.2,
+   41.78,
+   31.6,
+   330
+  ],
+  [
+   13.6,
+   36.77,
+   34.54,
+   330
+  ],
+  [
+   14.8,
+   36.77,
+   34.54,
+   5600
+  ],
+  [
+   41.4,
+   36.77,
+   34.54,
+   5700
+  ],
+  [
+   42.4,
+   34.01,
+   32.06,
+   1694
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   33.77,
+   31.77,
+   1845
+  ],
+  [
+   61.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   94,
+   36.29,
+   33.96,
+   6000
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DAIR 'ATHIYYAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Dair 'Athiyyah, Syria, 1351 H"
+    ],
+    [
+     29.9,
+     "Bapanya petani yang menghafal al-Qur'an"
+    ],
+    [
+     38.4,
+     "Belajar di Damsyik"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "AL-AZHAR",
+   "items": [
+    [
+     43.6,
+     "Belajar di al-Azhar"
+    ],
+    [
+     48.2,
+     "Belajar juga undang-undang di Kaherah"
+    ],
+    [
+     52.8,
+     "★ Doktor falsafah tentang fiqh peperangan"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PENSYARAH",
+   "items": [
+    [
+     61.8,
+     "Pensyarah di Universiti Damsyik"
+    ],
+    [
+     69.1,
+     "Mengajar di banyak negeri"
+    ],
+    [
+     76.4,
+     "Menulis dalam pelbagai bidang"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KITAB BESAR",
+   "items": [
+    [
+     80.5,
+     "★ Al-Fiqh al-Islami wa Adillatuh"
+    ],
+    [
+     83.8,
+     "Fiqh empat mazhab dengan dalilnya"
+    ],
+    [
+     87.1,
+     "At-Tafsir al-Munir"
+    ],
+    [
+     90.4,
+     "Ushul al-Fiqh al-Islami"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Damsyik, 1436 H"
+    ],
+    [
+     98.8,
+     "Usia lebih lapan puluh tahun"
+    ],
+    [
+     103.2,
+     "★ Kitabnya dipelajari di seluruh dunia"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1351 H",
+     "Lahir di Dair 'Athiyyah",
+     1
+    ],
+    [
+     "1375 H",
+     "Lulus dari al-Azhar"
+    ],
+    [
+     "1383 H",
+     "Doktor falsafah di Kaherah",
+     1
+    ],
+    [
+     "1436 H",
+     "Syeikh Wahbah az-Zuhaili wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Damsyik|guru awalnya",
+    "Ulama al-Azhar|Kaherah"
+   ],
+   "murid": [
+    "Pelajar Universiti Damsyik|ramai muridnya",
+    "Pembaca kitabnya|seluruh dunia"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Fiqh al-Islami wa Adillatuh karya Syeikh Wahbah az-Zuhaili menghimpun fiqh empat mazhab beserta dalilnya, dan dipelajari di banyak negeri, termasuk Nusantara."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-FIQH AL-ISLAMI",
+   "ar": "الفقه الإسلامي وأدلته",
+   "tr": "\"Fiqh empat mazhab, beserta dalil-dalilnya.\"",
+   "src": "Karya Syeikh Wahbah az-Zuhaili"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الفقه الإسلامي|وأدلته",
+     "Al-Fiqh al-Islami wa Adillatuh",
+     "Fiqh",
+     0
+    ],
+    [
+     "التفسير|المنير",
+     "At-Tafsir al-Munir",
+     "Tafsir",
+     1
+    ],
+    [
+     "أصول|الفقه",
+     "Ushul al-Fiqh al-Islami",
+     "Ushul fiqh",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 85,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1351 – 1436 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Kenali pandangan mazhab dengan dalilnya",
+    "Pena ulama sampai ke serata dunia",
+    "Tekun menulis sepanjang hayat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1351,
+  "end": 1436,
+  "unit": "H",
+  "markers": [
+   [
+    1351,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1436,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1351,
+   1375,
+   1383,
+   1436
+  ],
+  "keys": [
+   [
+    0,
+    1351
+   ],
+   [
+    21,
+    1351
+   ],
+   [
+    34,
+    1375
+   ],
+   [
+    43.6,
+    1383
+   ],
+   [
+    61.8,
+    1405
+   ],
+   [
+    80.5,
+    1420
+   ],
+   [
+    94.5,
+    1436
+   ],
+   [
+    120,
+    1436
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Syam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ"
+  ],
+  "tr": [
+   "\"Sesungguhnya yang takut kepada Allah",
+   "di antara hamba-hamba-Nya",
+   "hanyalah para ulama.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Fathir, ayat 28",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 28",
+   "lines": [
+    "Sepuluh ulama,",
+    "dari Damsyik hingga Halab"
+   ],
+   "q": false,
+   "cta": "Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nFiqh empat mazhab dihimpun dengan dalilnya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lapan, episod dua ratus lapan puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Wahbah az-Zuhaili**, rahimahullah — pengarang al-Fiqh al-Islami wa Adillatuh."
+  ],
+  [
+   "Anak dair 'athiyyah",
+   "0:21–0:42",
+   "Beliau lahir di Dair 'Athiyyah, Syria, pada tahun seribu tiga ratus lima puluh satu Hijrah. Bapanya petani yang menghafal al-Qur'an, dan beliau belajar di Damsyik."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1351 H: Lahir di Dair 'Athiyyah. 1375 H: Lulus dari al-Azhar. 1383 H: Doktor falsafah di Kaherah. 1436 H: Syeikh Wahbah az-Zuhaili wafat."
+  ],
+  [
+   "Al-azhar",
+   "0:42–0:56",
+   "Beliau belajar di al-Azhar, belajar juga undang-undang di Kaherah, dan meraih doktor falsafah tentang fiqh peperangan."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Damsyik, Ulama al-Azhar. Antara murid beliau: Pelajar Universiti Damsyik, Pembaca kitabnya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Syam."
+  ],
+  [
+   "Pensyarah",
+   "1:00–1:20",
+   "Beliau menjadi pensyarah di Universiti Damsyik, mengajar di banyak negeri, dan menulis dalam pelbagai bidang."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Fiqh al-Islami wa Adillatuh karya Syeikh Wahbah az-Zuhaili menghimpun fiqh empat mazhab beserta dalilnya, dan dipelajari di banyak negeri, termasuk Nusantara."
+  ],
+  [
+   "Kitab besar",
+   "1:20–1:34",
+   "Beliau mengarang al-Fiqh al-Islami wa Adillatuh yang menghimpun fiqh empat mazhab dengan dalilnya, juga at-Tafsir al-Munir dan Ushul al-Fiqh al-Islami."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Damsyik pada tahun seribu empat ratus tiga puluh enam Hijrah. Kitabnya dipelajari di seluruh dunia."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Kenali pandangan mazhab dengan dalilnya 2. Pena ulama sampai ke serata dunia 3. Tekun menulis sepanjang hayat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 28: sepuluh ulama, dari Damsyik hingga Halab."
+  ]
+ ],
+ "pron": "**az-Zuhaili** (az-Zu-hai-li), **Dair 'Athiyyah** (Dair 'A-thiy-yah), **Adillatuh** (A-dil-la-tuh).",
+ "notes": [
+  "Syeikh Wahbah az-Zuhaili; lahir 1351 H (1932 M) di Dair 'Athiyyah, Syria; wafat 1436 H (2015 M) di Damsyik.",
+  "Lulus al-Azhar 1956 M; doktor falsafah 1963 M dengan tesis *Atsar al-Harb fi al-Fiqh al-Islami*.",
+  "Ayat Fathir 28."
+ ],
+ "refs": "Mukadimah *al-Fiqh al-Islami wa Adillatuh*; kajian tentang biografi Syeikh Wahbah az-Zuhaili.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nUlama Syria lulusan al-Azhar yang mengarang al-Fiqh al-Islami wa Adillatuh, menghimpun fiqh empat mazhab dengan dalilnya, dan dipelajari di seluruh dunia.\n\nInilah Syeikh Wahbah az-Zuhaili rahimahullah.\n\n\"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 283 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#wahbahazzuhaili #fiqh #syria #ulamasyam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Faqih Syam Penghimpun Fiqh Empat Mazhab: Syeikh Wahbah az-Zuhaili rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Dair 'Athiyyah lahirlah Wahbah az-Zuhaili, putera petani yang hafiz al-Qur'an.\n\nSyahdan menuntutlah ia ke al-Azhar, lalu pulang mengajar di Damsyik.\n\nHatta dihimpunnya fiqh empat mazhab dengan dalilnya, dipelajari orang di serata dunia.\n\nMaka tamatlah Musim 28. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 28 · Episod 283\n#wahbahzuhaili #hikayatulama #mengenalulama #syam #fiqh"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 283",
+  "ar": "وهبة بن مصطفى الزحيلي",
+  "t1": "Syeikh ",
+  "t2": "Wahbah az-Zuhaili",
+  "tag": "Pengarang al-Fiqh al-Islami",
+  "years": "1351 – 1436 H",
+  "doa": "rahimahullah",
+  "cam": [
+   34.01,
+   31.76,
+   2217
+  ],
+  "hl": [
+   "760",
+   "818"
+  ],
+  "pts": {
+   "Dair 'Athiyyah": [
+    36.77,
+    34.09
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ]
+  },
+  "route": [
+   "Dair 'Athiyyah",
+   "Kaherah",
+   "Damsyik"
+  ],
+  "star": "Damsyik",
+  "off": {
+   "Dair 'Athiyyah": [
+    16,
+    8,
+    "left"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ],
+   "Damsyik": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}
