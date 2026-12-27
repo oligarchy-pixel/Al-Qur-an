@@ -1,6 +1,6 @@
 # Arsip Mengenal Ulama Dunia
 
-Siri video pendek (9:16) tentang 258 ulama dari 34 negara asal, dalam dua puluh enam musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
+Siri video pendek (9:16) tentang 283 ulama dari 34 negara asal, dalam dua puluh lapan musim. Setiap episod mempunyai folder sendiri dengan video, video tanpa suara, trek efek bunyi, sampul cerah HD dan `NASKAH.md` (naskah narasi, biodata, catatan data, rujukan dan kapsyen).
 
 Arsip ini dijana daripada fail `NASKAH.md` setiap episod. Jika naskah dikemas kini, kemas kini juga arsip ini.
 
@@ -268,12 +268,37 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 | 256 | 26 | Syeikh Liu Zhi | China (Nanjing) | ±1070–1152 H | 2:00 | Belum | [`ep256-syeikh-liu-zhi`](ep256-syeikh-liu-zhi/) |
 | 257 | 26 | Syeikh Ma Dexin | China (Dali, Kunming) | 1209–1291 H | 2:00 | Belum | [`ep257-syeikh-ma-dexin`](ep257-syeikh-ma-dexin/) |
 | 258 | 26 | Syeikh Ma Jian | China (Yunnan, Beijing) | 1324–1398 H | 2:00 | Belum | [`ep258-syeikh-ma-jian`](ep258-syeikh-ma-jian/) |
+| 259 | 26 | Syeikh Ma Lianyuan | China (Yunnan) → India (Kanpur) | 1257–1321 H | 2:00 | Belum | [`ep259-syeikh-ma-lianyuan`](ep259-syeikh-ma-lianyuan/) |
+| 260 | 26 | Imam Wang Kuan | China (Beijing) | 1264–1337 H | 2:00 | Belum | [`ep260-imam-wang-kuan`](ep260-imam-wang-kuan/) |
+| 261 | 26 | Imam Da Pusheng | China (Jiangsu, Shanghai, Beijing) | 1291–1385 H | 2:00 | Belum | [`ep261-imam-da-pusheng`](ep261-imam-da-pusheng/) |
+| 262 | 26 | Syeikh Wang Jingzhai | China (Tianjin) | 1296–1368 H | 2:00 | Belum | [`ep262-syeikh-wang-jingzhai`](ep262-syeikh-wang-jingzhai/) |
+| 263 | 26 | Imam Ma Songting | China (Beijing) | 1313–1413 H | 2:00 | Belum | [`ep263-imam-ma-songting`](ep263-imam-ma-songting/) |
+| 264 | 27 | Sayyidatina Ummu Salamah | Arab Saudi (Makkah, Madinah) | w. ±61 H | 2:00 | Belum | [`ep264-sayyidatina-ummu-salamah`](ep264-sayyidatina-ummu-salamah/) |
+| 265 | 27 | Sayyidatina Hafshah binti 'Umar | Arab Saudi (Makkah, Madinah) | w. ±45 H | 2:00 | Belum | [`ep265-sayyidatina-hafshah-binti-umar`](ep265-sayyidatina-hafshah-binti-umar/) |
+| 266 | 27 | Sayyidatina Asma' binti Abi Bakr | Arab Saudi (Makkah, Madinah) | w. 73 H | 2:00 | Belum | [`ep266-sayyidatina-asma-binti-abi-bakr`](ep266-sayyidatina-asma-binti-abi-bakr/) |
+| 267 | 27 | 'Amrah binti 'Abdirrahman | Arab Saudi (Madinah) | ±21–106 H | 2:00 | Belum | [`ep267-amrah-binti-abdirrahman`](ep267-amrah-binti-abdirrahman/) |
+| 268 | 27 | Hafshah binti Sirin | Irak (Basrah) | ±31–101 H | 2:00 | Belum | [`ep268-hafshah-binti-sirin`](ep268-hafshah-binti-sirin/) |
+| 269 | 27 | Rabi'ah al-'Adawiyah | Irak (Basrah) | ±100–185 H | 2:00 | Belum | [`ep269-rabiah-al-adawiyah`](ep269-rabiah-al-adawiyah/) |
+| 270 | 27 | Sitt al-Wuzara' | Syria (Damsyik) | 624–716 H | 2:00 | Belum | [`ep270-sitt-al-wuzara`](ep270-sitt-al-wuzara/) |
+| 271 | 27 | 'Aisyah al-Ba'uniyyah | Syria (Damsyik) | ±865–922 H | 2:00 | Belum | [`ep271-aisyah-al-bauniyyah`](ep271-aisyah-al-bauniyyah/) |
+| 272 | 27 | Ummu Hani' al-Hurriniyyah | Mesir (Kaherah) | 778–871 H | 2:00 | Belum | [`ep272-ummu-hani-al-hurriniyyah`](ep272-ummu-hani-al-hurriniyyah/) |
+| 273 | 27 | Bint asy-Syathi' | Mesir (Dumyat, Kaherah) | 1331–1419 H | 2:00 | Belum | [`ep273-dr-aisyah-bint-asy-syathi`](ep273-dr-aisyah-bint-asy-syathi/) |
+| 274 | 28 | Syeikh 'Abdul Ghani an-Nabulusi | Syria (Damsyik) | 1050–1143 H | 2:00 | Belum | [`ep274-syeikh-abdul-ghani-an-nabulusi`](ep274-syeikh-abdul-ghani-an-nabulusi/) |
+| 275 | 28 | Syeikh 'Abdul Ghani al-Ghunaimi | Syria (Damsyik) | 1222–1298 H | 2:00 | Belum | [`ep275-syeikh-abdul-ghani-al-ghunaimi`](ep275-syeikh-abdul-ghani-al-ghunaimi/) |
+| 276 | 28 | Syeikh Yusuf an-Nabhani | Palestin (Ijzim) → Lubnan (Beirut) | 1265–1350 H | 2:00 | Belum | [`ep276-syeikh-yusuf-an-nabhani`](ep276-syeikh-yusuf-an-nabhani/) |
+| 277 | 28 | Syeikh Badruddin al-Hasani | Syria (Damsyik) | 1267–1354 H | 2:00 | Belum | [`ep277-syeikh-badruddin-al-hasani`](ep277-syeikh-badruddin-al-hasani/) |
+| 278 | 28 | Syeikh Jamaluddin al-Qasimi | Syria (Damsyik) | 1283–1332 H | 2:00 | Belum | [`ep278-syeikh-jamaluddin-al-qasimi`](ep278-syeikh-jamaluddin-al-qasimi/) |
+| 279 | 28 | Syeikh Raghib at-Tabbakh | Syria (Halab) | 1293–1370 H | 2:00 | Belum | [`ep279-syeikh-raghib-at-tabbakh`](ep279-syeikh-raghib-at-tabbakh/) |
+| 280 | 28 | Syeikh Hasan Habannakah | Syria (Damsyik) | 1326–1398 H | 2:00 | Belum | [`ep280-syeikh-hasan-habannakah`](ep280-syeikh-hasan-habannakah/) |
+| 281 | 28 | Syeikh 'Abdul Fattah Abu Ghuddah | Syria (Halab) → Arab Saudi (Riyadh) | 1336–1417 H | 2:00 | Belum | [`ep281-syeikh-abdul-fattah-abu-ghuddah`](ep281-syeikh-abdul-fattah-abu-ghuddah/) |
+| 282 | 28 | Syeikh 'Abdullah Sirajuddin | Syria (Halab) | 1343–1422 H | 2:00 | Belum | [`ep282-syeikh-abdullah-sirajuddin`](ep282-syeikh-abdullah-sirajuddin/) |
+| 283 | 28 | Syeikh Wahbah az-Zuhaili | Syria (Dair 'Athiyyah, Damsyik) | 1351–1436 H | 2:00 | Belum | [`ep283-syeikh-wahbah-az-zuhaili`](ep283-syeikh-wahbah-az-zuhaili/) |
 
-**Ringkasan:** 258 ulama · 34 negara asal · rentang 570 M hingga 2021 M · jumlah ±517 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
+**Ringkasan:** 283 ulama · 34 negara asal · rentang 570 M hingga 2021 M · jumlah ±567 minit video. Episod 02 dan 03 sudah mempunyai narasi; episod lain masih efek bunyi sahaja dan menunggu rakaman narasi.
 
 ## Mengikut wilayah
 
-- **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48), Sayyidatina Aisyah (Ep 64), Ummu ad-Darda' as-Sughra (Ep 65), Sayyidah Nafisah (Ep 66), Syuhdah al-Katibah (Ep 70), Zainab binti al-Kamal (Ep 71), Imam 'Ashim al-Kufi (Ep 74), Imam Nafi' al-Madani (Ep 75), Imam al-Khalil al-Farahidi (Ep 76), Imam Ibnu Mujahid (Ep 78), Imam Ibnu al-Jazari (Ep 82), Syeikh Mahmud Khalil al-Husari (Ep 83), Sayyidina Mu'adz bin Jabal (Ep 84), Sayyidina 'Abdullah bin Mas'ud (Ep 85), Sayyidina Zaid bin Tsabit (Ep 86), Sayyidina Abu ad-Darda' (Ep 88), Sayyidina Abu Musa al-Asy'ari (Ep 89), Sayyidina Abu Hurairah (Ep 90), Sayyidina 'Abdullah bin 'Umar (Ep 91), Sayyidina Anas bin Malik (Ep 92), Sayyidina 'Abdullah bin 'Abbas (Ep 93), Imam Sa'id bin al-Musayyib (Ep 94), Imam 'Ali Zainal 'Abidin (Ep 95), Imam 'Atha' bin Abi Rabah (Ep 96), Imam Mujahid bin Jabr (Ep 97), Imam Thawus bin Kaisan (Ep 98), Imam Sa'id bin Jubair (Ep 99), Imam Muhammad bin Sirin (Ep 100), Imam 'Amir asy-Sya'bi (Ep 101), Imam Ibnu Syihab az-Zuhri (Ep 102), Khalifah 'Umar bin 'Abdul 'Aziz (Ep 103), Imam ad-Daraqutni (Ep 107), Al-Khathib al-Baghdadi (Ep 109), Imam Ibnu ash-Shalah (Ep 110), Imam al-Mizzi (Ep 111), Imam adz-Dzahabi (Ep 112), Imam Ibnu Rajab al-Hanbali (Ep 113), Syeikh Ma'ruf al-Karkhi (Ep 126), Imam al-Harith al-Muhasibi (Ep 128), Imam al-Junaid al-Baghdadi (Ep 129), Imam Abu Thalib al-Makki (Ep 130), Imam Ibnu 'Athaillah as-Sakandari (Ep 133), Imam Qatadah bin Di'amah (Ep 134), Imam Ibnu al-Jauzi (Ep 138), Imam al-Alusi (Ep 142), Syeikh Muhammad 'Ali ash-Shabuni (Ep 143), Imam Abu Yusuf (Ep 144), Imam Muhammad bin al-Hasan asy-Syaibani (Ep 145), Imam al-Muzani (Ep 147), Imam al-Mawardi (Ep 148), Imam al-Qarafi (Ep 152), Imam Ibnu Hajar al-Haitami (Ep 153), Imam al-Auza'i (Ep 184), Imam Ibnu 'Asakir (Ep 185), Imam Taqiyuddin as-Subki (Ep 186), Imam Tajuddin as-Subki (Ep 187), Imam Ibnu Daqiq al-'Id (Ep 188), Imam as-Sakhawi (Ep 190), Syaikhul Islam Zakariyya al-Anshari (Ep 191), Imam al-Qasthallani (Ep 192), Imam Ibnu 'Abidin (Ep 193), Syeikh Ahmad al-Qusyasyi (Ep 194), Syeikh Ibrahim al-Kurani (Ep 195), Imam Ibnu 'Allan (Ep 196), Syeikh Muhammad Sulaiman al-Kurdi (Ep 198), Syeikh Muhammad as-Samman (Ep 199), Sayyid Ahmad Zaini Dahlan (Ep 200), Sayyid Bakri Syatha (Ep 201), Sayyid 'Alawi bin 'Abbas al-Maliki (Ep 203), Imam asy-Syaukani (Ep 204), Sayyid 'Abd ar-Rahman al-Masyhur (Ep 207), Habib 'Ali bin Muhammad al-Habsyi (Ep 208), Syeikh Salim bin Sumair (Ep 209), Al-Faqih al-Muqaddam (Ep 210), Imam 'Abdullah al-'Aidarus (Ep 211), Habib 'Abdullah bin Husain bin Thahir (Ep 212), Imam Ahmad bin 'Isa al-Muhajir (Ep 213)
+- **Timur Tengah:** Imam Asy-Syafi'i (Ep 01), Imam an-Nawawi (Ep 04), Imam Malik bin Anas (Ep 05), Imam Abu Hanifah (Ep 06), Imam Ahmad bin Hanbal (Ep 07), Al-Hafiz Ibnu Hajar (Ep 09), Al-Hafiz Ibnu Katsir (Ep 15), Imam as-Suyuti (Ep 17), Imam al-Haddad (Ep 19), Syeikh Mutawalli asy-Sya'rawi (Ep 30), Imam Ibnu Qudamah al-Maqdisi (Ep 39), Al-'Izz bin 'Abdissalam (Ep 40), Imam Hasan al-Basri (Ep 44), Imam Sufyan ats-Tsauri (Ep 45), Imam al-Laits bin Sa'd (Ep 46), Imam Abu al-Hasan al-Asy'ari (Ep 48), Sayyidatina Aisyah (Ep 64), Ummu ad-Darda' as-Sughra (Ep 65), Sayyidah Nafisah (Ep 66), Syuhdah al-Katibah (Ep 70), Zainab binti al-Kamal (Ep 71), Imam 'Ashim al-Kufi (Ep 74), Imam Nafi' al-Madani (Ep 75), Imam al-Khalil al-Farahidi (Ep 76), Imam Ibnu Mujahid (Ep 78), Imam Ibnu al-Jazari (Ep 82), Syeikh Mahmud Khalil al-Husari (Ep 83), Sayyidina Mu'adz bin Jabal (Ep 84), Sayyidina 'Abdullah bin Mas'ud (Ep 85), Sayyidina Zaid bin Tsabit (Ep 86), Sayyidina Abu ad-Darda' (Ep 88), Sayyidina Abu Musa al-Asy'ari (Ep 89), Sayyidina Abu Hurairah (Ep 90), Sayyidina 'Abdullah bin 'Umar (Ep 91), Sayyidina Anas bin Malik (Ep 92), Sayyidina 'Abdullah bin 'Abbas (Ep 93), Imam Sa'id bin al-Musayyib (Ep 94), Imam 'Ali Zainal 'Abidin (Ep 95), Imam 'Atha' bin Abi Rabah (Ep 96), Imam Mujahid bin Jabr (Ep 97), Imam Thawus bin Kaisan (Ep 98), Imam Sa'id bin Jubair (Ep 99), Imam Muhammad bin Sirin (Ep 100), Imam 'Amir asy-Sya'bi (Ep 101), Imam Ibnu Syihab az-Zuhri (Ep 102), Khalifah 'Umar bin 'Abdul 'Aziz (Ep 103), Imam ad-Daraqutni (Ep 107), Al-Khathib al-Baghdadi (Ep 109), Imam Ibnu ash-Shalah (Ep 110), Imam al-Mizzi (Ep 111), Imam adz-Dzahabi (Ep 112), Imam Ibnu Rajab al-Hanbali (Ep 113), Syeikh Ma'ruf al-Karkhi (Ep 126), Imam al-Harith al-Muhasibi (Ep 128), Imam al-Junaid al-Baghdadi (Ep 129), Imam Abu Thalib al-Makki (Ep 130), Imam Ibnu 'Athaillah as-Sakandari (Ep 133), Imam Qatadah bin Di'amah (Ep 134), Imam Ibnu al-Jauzi (Ep 138), Imam al-Alusi (Ep 142), Syeikh Muhammad 'Ali ash-Shabuni (Ep 143), Imam Abu Yusuf (Ep 144), Imam Muhammad bin al-Hasan asy-Syaibani (Ep 145), Imam al-Muzani (Ep 147), Imam al-Mawardi (Ep 148), Imam al-Qarafi (Ep 152), Imam Ibnu Hajar al-Haitami (Ep 153), Imam al-Auza'i (Ep 184), Imam Ibnu 'Asakir (Ep 185), Imam Taqiyuddin as-Subki (Ep 186), Imam Tajuddin as-Subki (Ep 187), Imam Ibnu Daqiq al-'Id (Ep 188), Imam as-Sakhawi (Ep 190), Syaikhul Islam Zakariyya al-Anshari (Ep 191), Imam al-Qasthallani (Ep 192), Imam Ibnu 'Abidin (Ep 193), Syeikh Ahmad al-Qusyasyi (Ep 194), Syeikh Ibrahim al-Kurani (Ep 195), Imam Ibnu 'Allan (Ep 196), Syeikh Muhammad Sulaiman al-Kurdi (Ep 198), Syeikh Muhammad as-Samman (Ep 199), Sayyid Ahmad Zaini Dahlan (Ep 200), Sayyid Bakri Syatha (Ep 201), Sayyid 'Alawi bin 'Abbas al-Maliki (Ep 203), Imam asy-Syaukani (Ep 204), Sayyid 'Abd ar-Rahman al-Masyhur (Ep 207), Habib 'Ali bin Muhammad al-Habsyi (Ep 208), Syeikh Salim bin Sumair (Ep 209), Al-Faqih al-Muqaddam (Ep 210), Imam 'Abdullah al-'Aidarus (Ep 211), Habib 'Abdullah bin Husain bin Thahir (Ep 212), Imam Ahmad bin 'Isa al-Muhajir (Ep 213), Sayyidatina Ummu Salamah (Ep 264), Sayyidatina Hafshah binti 'Umar (Ep 265), Sayyidatina Asma' binti Abi Bakr (Ep 266), 'Amrah binti 'Abdirrahman (Ep 267), Hafshah binti Sirin (Ep 268), Rabi'ah al-'Adawiyah (Ep 269), Sitt al-Wuzara' (Ep 270), 'Aisyah al-Ba'uniyyah (Ep 271), Ummu Hani' al-Hurriniyyah (Ep 272), Bint asy-Syathi' (Ep 273), Syeikh 'Abdul Ghani an-Nabulusi (Ep 274), Syeikh 'Abdul Ghani al-Ghunaimi (Ep 275), Syeikh Yusuf an-Nabhani (Ep 276), Syeikh Badruddin al-Hasani (Ep 277), Syeikh Jamaluddin al-Qasimi (Ep 278), Syeikh Raghib at-Tabbakh (Ep 279), Syeikh Hasan Habannakah (Ep 280), Syeikh 'Abdul Fattah Abu Ghuddah (Ep 281), Syeikh 'Abdullah Sirajuddin (Ep 282), Syeikh Wahbah az-Zuhaili (Ep 283)
 - **Asia Tengah & Parsi:** Imam al-Bukhari (Ep 02), Imam al-Ghazali (Ep 08), Imam Muslim bin al-Hajjaj (Ep 14), Imam at-Tirmidzi (Ep 24), Imam an-Nasa'i (Ep 25), Syeikh 'Abdul Qadir al-Jilani (Ep 26), Imam Abu Dawud (Ep 34), Imam Ibnu Majah (Ep 35), Imam ath-Thabari (Ep 36), Imam al-Baihaqi (Ep 37), Imam 'Abdullah bin al-Mubarak (Ep 47), Imam al-Haramain al-Juwaini (Ep 49), Imam Fakhruddin ar-Razi (Ep 50), Karimah al-Marwaziyyah (Ep 68), Fatimah as-Samarqandiyyah (Ep 69), Imam Sibawaih (Ep 77), Sayyidina Salman al-Farisi (Ep 87), Imam ad-Darimi (Ep 104), Imam Ibnu Khuzaimah (Ep 105), Imam Ibnu Hibban (Ep 106), Imam al-Hakim an-Naisaburi (Ep 108), Imam Ibrahim bin Adham (Ep 124), Imam Fudhail bin 'Iyadh (Ep 125), Imam Bisyr al-Hafi (Ep 127), Imam al-Qusyairi (Ep 131), Imam al-Wahidi (Ep 135), Imam al-Baghawi (Ep 136), Qadhi al-Baidhawi (Ep 139), Imam Abu al-Barakat an-Nasafi (Ep 140), Imam Abu Ishaq asy-Syirazi (Ep 149), Imam al-Kasani (Ep 150), Imam ar-Rafi'i (Ep 151), Imam Najmuddin Umar an-Nasafi (Ep 174), Imam az-Zamakhsyari (Ep 175), Imam Burhanuddin al-Marghinani (Ep 176), Imam Sa'duddin at-Taftazani (Ep 177), As-Sayyid asy-Syarif al-Jurjani (Ep 178), Imam al-Fairuzabadi (Ep 205), Imam Abu al-Mu'in an-Nasafi (Ep 244), Syeikh Ahmad Yasawi (Ep 245), Syeikh Baha'uddin Naqsyaband (Ep 246), Khwajah 'Ubaidullah Ahrar (Ep 247), Mulla 'Abd ar-Rahman Jami (Ep 248), Mufti Ziyauddin Babakhanov (Ep 253)
 - **Asia Selatan:** Syah Waliyullah ad-Dihlawi (Ep 10), Syeikh Zainuddin al-Malibari (Ep 54), Syeikh Nuruddin ar-Raniri (Ep 114), Syeikh 'Ali al-Muttaqi al-Hindi (Ep 180), Syeikh 'Abd al-Haqq ad-Dihlawi (Ep 182), Syeikh Ahmad Sirhindi (Ep 183), Syeikh Abu al-Hasan as-Sindi (Ep 197), Imam Murtadha az-Zabidi (Ep 206), Syeikh Rahmatullah al-Kairanawi (Ep 224), Imam 'Abd al-Hayy al-Laknawi (Ep 225), Syeikh Muhammad Qasim an-Nanautawi (Ep 226), Syeikh Rasyid Ahmad al-Gangohi (Ep 227), Syeikh Khalil Ahmad as-Saharanpuri (Ep 228), Syeikh Anwar Syah al-Kasymiri (Ep 229), Syeikh Asyraf 'Ali at-Thanawi (Ep 230), Syeikh Muhammad Zakariyya al-Kandahlawi (Ep 231), Syeikh Muhammad Yusuf al-Kandahlawi (Ep 232), Syeikh Abul Hasan 'Ali an-Nadwi (Ep 233)
 - **Afrika:** Syeikh Usman dan Fodio (Ep 11), Syeikh Muhammad al-Amin asy-Syinqiti (Ep 29), Nana Asma'u (Ep 72), Imam al-Maghili (Ep 214), Syeikh Ahmad Baba at-Timbukti (Ep 215), Syeikh Sidi al-Mukhtar al-Kunti (Ep 216), Syeikh 'Abdullah bin Fodio (Ep 217), Sultan Muhammad Bello (Ep 218), Al-Hajj 'Umar al-Futi (Ep 219), Syeikh Ahmadu Bamba (Ep 220), Syeikh Ibrahim Niasse (Ep 221), Habib Saleh Jamal al-Lail (Ep 222), Syeikh 'Abdullah Saleh al-Farsy (Ep 223)
@@ -281,7 +306,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 - **Anatolia:** Badiuzzaman Said Nursi (Ep 20), Imam al-Birgivi (Ep 42), Imam Syamsuddin al-Fanari (Ep 179), Syeikh Abu as-Su'ud al-'Imadi (Ep 181), Imam Badruddin al-'Aini (Ep 189), Syeikh Aq Syamsuddin (Ep 234), Syeikh Ahmad al-Kurani (Ep 235), Mulla Khusraw (Ep 236), Syaikhul Islam Ibnu Kamal Pasya (Ep 237), Imam Thasy Kubri Zadah (Ep 238), Syeikh Ibrahim al-Halabi (Ep 239), Syeikh Hasan Kafi al-Aqhisari (Ep 240), Syeikh Isma'il Haqqi al-Bursawi (Ep 241), Ahmad Jaudat Pasya (Ep 242), Syeikh Muhammad Zahid al-Kautsari (Ep 243)
 - **Nusantara:** Syeikh Yusuf al-Makassari (Ep 03), Syeikh Nawawi al-Bantani (Ep 12), Syeikh Arsyad al-Banjari (Ep 13), Tok Kenali (Ep 21), KH Hasyim Asy'ari (Ep 22), Buya Hamka (Ep 23), Syeikh 'Abdurrauf as-Singkili (Ep 31), Syeikh Daud al-Fathani (Ep 32), Syeikh Ahmad Khatib al-Minangkabawi (Ep 33), Syeikh Mahfuz at-Tarmasi (Ep 43), Syeikh Ahmad al-Fathani (Ep 53), Syeikh 'Abdul Samad al-Palimbani (Ep 55), Raja Ali Haji (Ep 58), Haji 'Abdul Rahman Limbong (Ep 60), KH Ahmad Dahlan (Ep 61), Rahmah El Yunusiyyah (Ep 73), Tok Pulau Manis (Ep 115), Syeikh Muhammad Nafis al-Banjari (Ep 116), Syaikhona Kholil Bangkalan (Ep 117), Tok Ku Paloh (Ep 118), Syeikh Tahir Jalaluddin (Ep 119), Syeikh Ihsan Jampes (Ep 120), Syeikh Abdullah Fahim (Ep 121), Syeikh Yasin al-Fadani (Ep 122), Syeikh Idris al-Marbawi (Ep 123), Syeikh Abdul Wahab Rokan (Ep 154), Kiai Saleh Darat (Ep 155), Syeikh Muhammad Jamil Jambek (Ep 156), Syeikh Sulaiman ar-Rasuli (Ep 157), Sayyid Alwi bin Tahir al-Haddad (Ep 158), Kiai Ahmad Rifa'i Kalisalak (Ep 159), Syeikh Abdurrahman Shiddiq al-Banjari (Ep 160), Haji Abdul Karim Amrullah (Ep 161), Syeikh Abdul Qadir al-Mandili (Ep 162), KH Bisri Mustofa (Ep 163)
 - **Kaukasus:** Imam Syamil ad-Daghistani (Ep 56), Syeikh 'Abd an-Nashir al-Qursawi (Ep 249), Syeikh Jamaluddin al-Ghumuqi (Ep 250), Syeikh Syihabuddin al-Marjani (Ep 251), Syeikh Ridha'uddin Fakhruddin (Ep 252)
-- **Asia Timur:** Syeikh Wang Daiyu (Ep 254), Syeikh Ma Zhu (Ep 255), Syeikh Liu Zhi (Ep 256), Syeikh Ma Dexin (Ep 257), Syeikh Ma Jian (Ep 258)
+- **Asia Timur:** Syeikh Wang Daiyu (Ep 254), Syeikh Ma Zhu (Ep 255), Syeikh Liu Zhi (Ep 256), Syeikh Ma Dexin (Ep 257), Syeikh Ma Jian (Ep 258), Syeikh Ma Lianyuan (Ep 259), Imam Wang Kuan (Ep 260), Imam Da Pusheng (Ep 261), Syeikh Wang Jingzhai (Ep 262), Imam Ma Songting (Ep 263)
 
 ---
 
@@ -13579,5 +13604,1380 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 - Ayat Yusuf 2.
 
 **Rujukan:** Kajian tentang Ma Jian dalam Journal of Qur'anic Studies; Ma Jian, mukadimah terjemahan al-Qur'an (1981).
+
+---
+
+## Episod 259: Syeikh Ma Lianyuan
+
+**Hikayat Murid Ma Dexin yang Wafat di Negeri Hindi: Syeikh Ma Lianyuan rahimahullah**
+
+*Pengarang kitab nahu* · China (Yunnan) → India (Kanpur) · 1257–1321 H · Musim 26
+
+**Fail:** [`ep259-syeikh-ma-lianyuan.mp4`](ep259-syeikh-ma-lianyuan/ep259-syeikh-ma-lianyuan.mp4) · [`NASKAH.md`](ep259-syeikh-ma-lianyuan/NASKAH.md) · [`cover-cerah-hd.png`](ep259-syeikh-ma-lianyuan/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ma Lianyuan (馬聯元), digelar Muhammad Nur al-Haqq |
+| Nama | Ma Lianyuan |
+| Lahir | 1257 H · Yunnan |
+| Wafat | 1321 H · Kanpur |
+| Guru | Ma Dexin |
+| Karya | Kitab nahu dan saraf |
+
+**Karya:** Kitab Saraf · Kitab Nahu
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Kitab nahunya dibaca pelajar masjid-masjid China.
+
+**Biodata.** Inilah Syeikh Ma Lianyuan, rahimahullah — pengarang kitab nahu dari Yunnan.
+
+**Anak yunnan.** Beliau lahir di Yunnan pada tahun seribu dua ratus lima puluh tujuh Hijrah, belajar al-Qur'an sejak kecil, lalu menjadi murid Syeikh Ma Dexin.
+
+**Dunia pada zamannya.** 1257 H: Ma Lianyuan lahir di Yunnan. 1291 H: Gurunya, Ma Dexin, wafat. 1320 H: Berangkat ke India. 1321 H: Syeikh Ma Lianyuan wafat di Kanpur.
+
+**Mengembara.** Ketika muda beliau menunaikan haji dan menuntut ilmu di Tanah Arab, singgah di negeri-negeri Islam lain, lalu pulang membawa kitab.
+
+**Salasilah ilmu.** Antara guru beliau: Ma Dexin, Ulama Makkah. Antara murid beliau: Pelajar Yunnan, Madrasah masjid.
+
+**Guru yunnan.** Beliau mengajar di masjid-masjid Yunnan dan menyusun kitab nahu dan saraf untuk pelajar bahasa Arab. Murid datang dari banyak wilayah.
+
+**Tahukah tuan-tuan?.** Ma Lianyuan menyusun kitab nahu dan saraf bahasa Arab untuk pelajar masjid di China. Beliau wafat di Kanpur, India, ketika berusaha mencetak kitab-kitabnya.
+
+**Dua bahasa.** Beliau menulis dalam bahasa Arab dan bahasa Cina, menghuraikan kitab untuk orang awam.
+
+**Akhir hayat.** Beliau berangkat ke India untuk mencetak kitab-kitabnya, lalu wafat di Kanpur pada tahun seribu tiga ratus dua puluh satu Hijrah.
+
+**Ibrah untuk kita.** 1. Mudahkan jalan ilmu untuk pelajar 2. Guru yang baik melahirkan guru yang lebih ramai 3. Berkorban untuk menyebarkan kitab
+
+**Penutup.** Allah berfirman: "Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku." Episod seterusnya: pengasas sekolah Islam moden di Beijing.
+
+### Catatan data
+
+- Ma Lianyuan; lahir 1841 M (1257 H) di Yunnan; wafat 1903 M (1321 H) di Kanpur, India.
+- Murid Ma Dexin (Ep 257).
+- Ayat Taha 114.
+
+**Rujukan:** Kristian Petersen, Interpreting Islam in China; kajian sejarah pendidikan masjid di Yunnan.
+
+---
+
+## Episod 260: Imam Wang Kuan
+
+**Hikayat Imam Beijing yang Membuka Sekolah bagi Umat: Imam Wang Kuan rahimahullah**
+
+*Pengasas sekolah Islam* · China (Beijing) · 1264–1337 H · Musim 26
+
+**Fail:** [`ep260-imam-wang-kuan.mp4`](ep260-imam-wang-kuan/ep260-imam-wang-kuan.mp4) · [`NASKAH.md`](ep260-imam-wang-kuan/NASKAH.md) · [`cover-cerah-hd.png`](ep260-imam-wang-kuan/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Wang Kuan (王寬), Imam 'Abd ar-Rahman |
+| Nama | Wang Kuan |
+| Lahir | 1264 H · Beijing |
+| Wafat | 1337 H · Beijing |
+| Negeri | China |
+| Jasa | Sekolah Islam moden |
+
+**Karya:** Sekolah Islam · Sekolah guru
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummanfa'na bima 'allamtana. Pulang dari Istanbul, beliau membuka sekolah untuk umat.
+
+**Biodata.** Inilah Imam Wang Kuan, rahimahullah — pengasas sekolah Islam moden di Beijing.
+
+**Anak beijing.** Beliau lahir di Beijing pada tahun seribu dua ratus enam puluh empat Hijrah, belajar di masjid sejak kecil, lalu menjadi imam masjid di Beijing.
+
+**Dunia pada zamannya.** 1264 H: Wang Kuan lahir di Beijing. 1324 H: Pulang dari haji dan Istanbul. 1325 H: Membuka sekolah di Beijing. 1337 H: Imam Wang Kuan wafat.
+
+**Perjalanan.** Beliau menunaikan haji dan singgah di Istanbul dan Kaherah, melihat sekolah moden umat Islam, lalu pulang membawa kitab dan cita-cita.
+
+**Salasilah ilmu.** Antara guru beliau: Ulama Beijing, Ulama Makkah. Antara murid beliau: Pelajar sekolahnya, Guru dan imam.
+
+**Sekolah baharu.** Beliau membuka sekolah Islam moden di Beijing yang mengajar ilmu agama dan ilmu umum, membuka sekolah guru, dan mengajak masjid lain membuka sekolah.
+
+**Tahukah tuan-tuan?.** Selepas pulang dari haji dan Istanbul, Wang Kuan membuka sekolah Islam moden di Beijing yang mengajar ilmu agama bersama ilmu umum.
+
+**Menyatukan umat.** Beliau menubuhkan persatuan Muslim China dan menyeru umat menuntut ilmu.
+
+**Akhir hayat.** Beliau wafat di Beijing pada tahun seribu tiga ratus tiga puluh tujuh Hijrah. Sekolahnya melahirkan guru dan imam.
+
+**Ibrah untuk kita.** 1. Belajar daripada pengalaman umat di negeri lain 2. Sekolah ialah benteng umat 3. Imam membina umat, bukan hanya mengimami solat
+
+**Penutup.** Allah berfirman: "Allah meninggikan orang beriman dan orang berilmu beberapa darjat." Episod seterusnya: imam dan pendidik Shanghai.
+
+### Catatan data
+
+- Wang Kuan (Imam 'Abd ar-Rahman); lahir 1848 M (1264 H) di Beijing; wafat 1919 M (1337 H).
+- Membuka sekolah di Beijing sekitar 1907 M selepas pulang dari haji dan Istanbul.
+- Ayat al-Mujadilah 11.
+
+**Rujukan:** Kajian sejarah pendidikan Muslim China moden; Zvi Ben-Dor Benite, kajian tentang Muslim Beijing.
+
+---
+
+## Episod 261: Imam Da Pusheng
+
+**Hikayat Imam yang Membawa Suara Umat ke Negeri Mesir: Imam Da Pusheng rahimahullah**
+
+*Imam dan pendidik* · China (Jiangsu, Shanghai, Beijing) · 1291–1385 H · Musim 26
+
+**Fail:** [`ep261-imam-da-pusheng.mp4`](ep261-imam-da-pusheng/ep261-imam-da-pusheng.mp4) · [`NASKAH.md`](ep261-imam-da-pusheng/NASKAH.md) · [`cover-cerah-hd.png`](ep261-imam-da-pusheng/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Da Pusheng (達浦生), Nur Muhammad |
+| Nama | Da Pusheng |
+| Lahir | 1291 H · Liuhe |
+| Wafat | 1385 H · Beijing |
+| Negeri | China |
+| Jasa | Sekolah guru Islam |
+
+**Karya:** Sekolah guru Islam
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: La hawla wa la quwwata illa billah. Ketika negerinya diserang, beliau mengembara membawa suara umat.
+
+**Biodata.** Inilah Imam Da Pusheng, rahimahullah — imam dan pendidik Shanghai.
+
+**Anak jiangsu.** Beliau lahir di Liuhe, Jiangsu, pada tahun seribu dua ratus sembilan puluh satu Hijrah. Beliau belajar di masjid sejak kecil dan menjadi imam ketika muda.
+
+**Dunia pada zamannya.** 1291 H: Da Pusheng lahir di Liuhe. 1347 H: Sekolah guru Islam Shanghai dibuka. 1357 H: Mengembara ke Kaherah dan Makkah. 1385 H: Imam Da Pusheng wafat.
+
+**Pendidik.** Beliau mengajar di sekolah Islam di Beijing, lalu mengasaskan sekolah guru Islam di Shanghai, melatih imam dan guru dengan bahasa Arab dan ilmu umum.
+
+**Salasilah ilmu.** Antara guru beliau: Ulama Jiangsu, Ulama Beijing. Antara murid beliau: Pelajar Shanghai, Imam masjid.
+
+**Mengembara.** Ketika negerinya diserang dalam perang, beliau berangkat ke Kaherah dan Makkah, menerangkan keadaan Muslim China, dan bertemu ulama serta pemimpin.
+
+**Tahukah tuan-tuan?.** Ketika perang melanda China, Da Pusheng mengembara ke Kaherah dan Makkah untuk menerangkan keadaan Muslim China kepada dunia Islam.
+
+**Selepas perang.** Beliau pulang ke China, terus mendidik umat, dan memimpin persatuan Muslim China.
+
+**Akhir hayat.** Beliau wafat di Beijing pada tahun seribu tiga ratus lapan puluh lima Hijrah, pada usia lebih sembilan puluh tahun.
+
+**Ibrah untuk kita.** 1. Ilmu dan guru ialah pelaburan umat 2. Suarakan nasib saudara seagama 3. Umur panjang diisi dengan mendidik
+
+**Penutup.** Allah berfirman: "Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan." Episod seterusnya: penterjemah al-Qur'an dan penyusun kamus.
+
+### Catatan data
+
+- Da Pusheng (Nur Muhammad); lahir 1874 M (1291 H) di Liuhe, Jiangsu; wafat 1965 M (1385 H) di Beijing.
+- Sekolah guru Islam Shanghai dibuka 1928 M; perjalanan ke Timur Tengah 1938 M.
+- Ayat Ali 'Imran 104.
+
+**Rujukan:** Kajian sejarah Muslim China abad ke-20; John T. Chen, kajian tentang pelajar Muslim China di Kaherah.
+
+---
+
+## Episod 262: Syeikh Wang Jingzhai
+
+**Hikayat Alim Tianjin yang Tiga Kali Menterjemah Kalam Allah: Syeikh Wang Jingzhai rahimahullah**
+
+*Penterjemah al-Qur'an* · China (Tianjin) · 1296–1368 H · Musim 26
+
+**Fail:** [`ep262-syeikh-wang-jingzhai.mp4`](ep262-syeikh-wang-jingzhai/ep262-syeikh-wang-jingzhai.mp4) · [`NASKAH.md`](ep262-syeikh-wang-jingzhai/NASKAH.md) · [`cover-cerah-hd.png`](ep262-syeikh-wang-jingzhai/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Wang Jingzhai (王靜齋), Ya'qub |
+| Nama | Wang Jingzhai |
+| Lahir | 1296 H · Tianjin |
+| Wafat | 1368 H |
+| Pengajian | Al-Azhar |
+| Karya | Terjemahan al-Qur'an |
+
+**Karya:** Terjemahan al-Qur'an · Kamus Arab–Cina
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Tiga kali beliau menterjemah al-Qur'an.
+
+**Biodata.** Inilah Syeikh Wang Jingzhai, rahimahullah — penterjemah al-Qur'an dan penyusun kamus.
+
+**Anak tianjin.** Beliau lahir di Tianjin pada tahun seribu dua ratus sembilan puluh enam Hijrah, belajar di masjid sejak kecil, lalu menjadi imam di beberapa masjid.
+
+**Dunia pada zamannya.** 1296 H: Wang Jingzhai lahir di Tianjin. 1340 H: Berangkat ke al-Azhar. 1365 H: Edisi akhir terjemahan al-Qur'an. 1368 H: Syeikh Wang Jingzhai wafat.
+
+**Al-azhar.** Ketika dewasa beliau berangkat ke al-Azhar, belajar dan mengumpul kitab, menunaikan haji, lalu pulang membawa ratusan kitab.
+
+**Salasilah ilmu.** Antara guru beliau: Ulama Tianjin, Ulama al-Azhar. Antara murid beliau: Imam dan guru, Pembaca terjemahannya.
+
+**Terjemahan al-qur'an.** Beliau menterjemah makna al-Qur'an ke bahasa Cina dan memperbaikinya hingga tiga kali. Edisi akhirnya ditulis dalam bahasa harian.
+
+**Tahukah tuan-tuan?.** Wang Jingzhai menterjemah makna al-Qur'an ke bahasa Cina dan memperbaikinya hingga tiga kali. Edisi akhirnya ditulis dalam bahasa harian yang mudah difahami.
+
+**Kamus dan akhbar.** Beliau menyusun kamus Arab–Cina, menerbitkan akhbar untuk umat, dan mengajar ramai murid.
+
+**Akhir hayat.** Beliau wafat pada tahun seribu tiga ratus enam puluh lapan Hijrah. Terjemahannya dibaca Muslim China.
+
+**Ibrah untuk kita.** 1. Perbaiki karya hingga menjadi lebih baik 2. Kamus membuka pintu ilmu 3. Bawa pulang kitab untuk umat
+
+**Penutup.** Allah berfirman: "Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya." Episod seterusnya: pengasas Maktab Chengda.
+
+### Catatan data
+
+- Wang Jingzhai (Ya'qub); lahir sekitar 1879 M (1296 H) di Tianjin; wafat 1949 M (1368 H).
+- Di al-Azhar sekitar 1922 M; edisi akhir terjemahan al-Qur'an terbit 1946 M.
+- Ayat Yusuf 2.
+
+**Rujukan:** Kajian tentang terjemahan al-Qur'an bahasa Cina; kajian sejarah Muslim Tianjin.
+
+---
+
+## Episod 263: Imam Ma Songting
+
+**Hikayat Imam Beijing yang Menghantar Muridnya ke al-Azhar: Imam Ma Songting rahimahullah**
+
+*Pengasas Maktab Chengda* · China (Beijing) · 1313–1413 H · Musim 26
+
+**Fail:** [`ep263-imam-ma-songting.mp4`](ep263-imam-ma-songting/ep263-imam-ma-songting.mp4) · [`NASKAH.md`](ep263-imam-ma-songting/NASKAH.md) · [`cover-cerah-hd.png`](ep263-imam-ma-songting/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ma Songting (馬松亭), 'Abd ar-Rahim |
+| Nama | Ma Songting |
+| Lahir | 1313 H · Beijing |
+| Wafat | 1413 H · Beijing |
+| Negeri | China |
+| Jasa | Maktab Chengda |
+
+**Karya:** Maktab Chengda
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummanfa'na bima 'allamtana. Pelajarnya dihantar ke al-Azhar, pulang menjadi ulama.
+
+**Biodata.** Inilah Imam Ma Songting, rahimahullah — pengasas Maktab Chengda.
+
+**Anak beijing.** Beliau lahir di Beijing pada tahun seribu tiga ratus tiga belas Hijrah, belajar di masjid sejak kecil, dan menjadi imam ketika muda.
+
+**Dunia pada zamannya.** 1313 H: Ma Songting lahir di Beijing. 1344 H: Maktab Chengda dibuka di Jinan. 1350 H: Pelajar Chengda ke al-Azhar. 1413 H: Imam Ma Songting wafat.
+
+**Maktab chengda.** Bersama rakan-rakannya beliau membuka Maktab Chengda di Jinan, yang kemudian berpindah ke Beijing, untuk melatih guru dan imam.
+
+**Salasilah ilmu.** Antara guru beliau: Wang Kuan, Ulama Beijing. Antara murid beliau: Ma Jian, Pelajar Chengda.
+
+**Ke al-azhar.** Beliau berangkat ke Kaherah dan bertemu ulama al-Azhar. Pelajar Chengda dihantar ke al-Azhar, antaranya Ma Jian.
+
+**Tahukah tuan-tuan?.** Maktab Chengda yang diasaskan bersama Ma Songting menghantar pelajarnya ke al-Azhar. Antara mereka ialah Ma Jian, penterjemah al-Qur'an ke bahasa Cina.
+
+**Imam beijing.** Beliau menjadi imam Masjid Dongsi, menyeru umat menuntut ilmu, dan membuka perpustakaan untuk pelajar.
+
+**Akhir hayat.** Beliau wafat di Beijing pada tahun seribu empat ratus tiga belas Hijrah, pada usia hampir seratus tahun.
+
+**Ibrah untuk kita.** 1. Hantar anak muda menuntut ilmu 2. Bina institusi, bukan hanya mengajar seorang diri 3. Hasil seorang guru dilihat pada muridnya
+
+**Penutup.** Allah berfirman: "Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?" Semoga Allah merahmati mereka semua. Tamat Musim 26: sepuluh ulama, dari Nanjing hingga Beijing. Musim 27: Mutiara Wanita Berilmu.
+
+### Catatan data
+
+- Ma Songting ('Abd ar-Rahim); lahir 1895 M (1313 H) di Beijing; wafat 1992 M (1413 H).
+- Maktab Chengda dibuka di Jinan 1925 M, berpindah ke Beijing 1929 M; pelajarnya ke al-Azhar mulai 1931 M.
+- Ayat at-Taubah 122.
+
+**Rujukan:** John T. Chen, kajian tentang pelajar Chengda di al-Azhar; kajian sejarah Muslim Beijing.
+
+---
+
+## Episod 264: Sayyidatina Ummu Salamah
+
+**Hikayat Ummul Mukminin yang Bijak Bestari: Sayyidatina Ummu Salamah radhiyallahu 'anha**
+
+*Ummul Mukminin* · Arab Saudi (Makkah, Madinah) · w. ±61 H · Musim 27
+
+**Fail:** [`ep264-sayyidatina-ummu-salamah.mp4`](ep264-sayyidatina-ummu-salamah/ep264-sayyidatina-ummu-salamah.mp4) · [`NASKAH.md`](ep264-sayyidatina-ummu-salamah/NASKAH.md) · [`cover-cerah-hd.png`](ep264-sayyidatina-ummu-salamah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ummu Salamah Hind binti Abi Umayyah al-Makhzumiyyah |
+| Nama | Hind binti Abi Umayyah |
+| Gelaran | Ummul Mukminin |
+| Wafat | ±61 H · Madinah |
+| Hijrah | Habsyah dan Madinah |
+| Riwayat | Ratusan hadith |
+
+**Karya:** Hadith riwayatnya
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad. Nasihatnya di Hudaibiyah diikuti Rasulullah ﷺ.
+
+**Biodata.** Inilah Sayyidatina Ummu Salamah, radhiyallahu 'anha — ummul Mukminin, perawi hadith.
+
+**Anak makkah.** Beliau lahir di Makkah dalam keluarga Bani Makhzum, dan bersama suaminya, Abu Salamah, antara yang awal memeluk Islam.
+
+**Dunia pada zamannya.** ±596 M: Lahir di Makkah. 615 M: Hijrah ke Habsyah. 628 M: Perjanjian Hudaibiyah. ±681 M: Ummu Salamah wafat di Madinah.
+
+**Dua hijrah.** Beliau berhijrah ke Habsyah, kemudian ke Madinah. Beliau terpisah daripada suami dan anaknya setahun, lalu bersabar hingga bersatu semula.
+
+**Salasilah ilmu.** Antara guru beliau: Rasulullah ﷺ, Abu Salamah. Antara murid beliau: Sa'id bin al-Musayyib, Ulama Madinah.
+
+**Ummul mukminin.** Selepas Abu Salamah syahid, beliau menjadi isteri Rasulullah ﷺ pada tahun keempat Hijrah, dan dikenali dengan akal dan hikmahnya.
+
+**Tahukah tuan-tuan?.** Di Hudaibiyah, ketika para sahabat berat hati, Ummu Salamah menasihati Rasulullah ﷺ supaya bercukur dahulu tanpa berkata apa-apa. Baginda berbuat demikian, lalu para sahabat segera mengikut.
+
+**Nasihat di hudaibiyah.** Di Hudaibiyah, ketika para sahabat berat hati, beliau menasihati Rasulullah ﷺ supaya bercukur dahulu. Baginda berbuat demikian, lalu para sahabat mengikut.
+
+**Guru umat.** Beliau meriwayatkan ratusan hadith, dan ulama Madinah belajar daripadanya. Beliau wafat di Madinah sekitar tahun enam puluh satu Hijrah.
+
+**Ibrah untuk kita.** 1. Nasihat yang bijak membuka jalan keluar 2. Sabar ketika berpisah demi agama 3. Wanita juga guru kepada umat
+
+**Penutup.** Allah berfirman: "Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu." Episod seterusnya: dzat an-Nithaqain.
+
+### Catatan data
+
+- Ummu Salamah Hind binti Abi Umayyah; tahun lahir tidak pasti (anggaran ±596 M); wafat sekitar 61–62 H (±681 M) di Madinah.
+- Berkahwin dengan Rasulullah ﷺ pada 4 H; peristiwa Hudaibiyah 6 H (628 M).
+- Ayat al-Ahzab 21.
+
+**Rujukan:** Sahih al-Bukhari (Kitab asy-Syurut, kisah Hudaibiyah); Ibnu Sa'd, ath-Thabaqat; adz-Dzahabi, Siyar A'lam an-Nubala'.
+
+---
+
+## Episod 265: Sayyidatina Hafshah binti 'Umar
+
+**Hikayat Ummul Mukminin Penjaga Mushaf: Sayyidatina Hafshah binti 'Umar radhiyallahu 'anha**
+
+*Penjaga mushaf* · Arab Saudi (Makkah, Madinah) · w. ±45 H · Musim 27
+
+**Fail:** [`ep265-sayyidatina-hafshah-binti-umar.mp4`](ep265-sayyidatina-hafshah-binti-umar/ep265-sayyidatina-hafshah-binti-umar.mp4) · [`NASKAH.md`](ep265-sayyidatina-hafshah-binti-umar/NASKAH.md) · [`cover-cerah-hd.png`](ep265-sayyidatina-hafshah-binti-umar/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Hafshah binti 'Umar bin al-Khaththab |
+| Nama | Hafshah binti 'Umar |
+| Gelaran | Ummul Mukminin |
+| Wafat | ±45 H · Madinah |
+| Bapa | 'Umar al-Khaththab |
+| Amanah | Mushaf Abu Bakr |
+
+**Karya:** Mushaf Abu Bakr
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanallahi wa bihamdih. Mushaf pertama disimpan di rumahnya.
+
+**Biodata.** Inilah Sayyidatina Hafshah, radhiyallahu 'anha — ummul Mukminin, penjaga mushaf.
+
+**Puteri 'umar.** Beliau lahir di Makkah, puteri 'Umar al-Khaththab. Beliau pandai membaca dan menulis, dan memeluk Islam bersama keluarganya.
+
+**Dunia pada zamannya.** ±605 M: Lahir di Makkah. 625 M: Menjadi isteri Rasulullah ﷺ. ±650 M: 'Utsman menyalin mushaf daripadanya. ±665 M: Hafshah wafat di Madinah.
+
+**Hijrah.** Beliau berhijrah ke Madinah. Selepas suami pertamanya wafat, beliau menjadi isteri Rasulullah ﷺ pada tahun ketiga Hijrah.
+
+**Salasilah ilmu.** Antara guru beliau: Rasulullah ﷺ, 'Umar al-Khaththab. Antara murid beliau: 'Abdullah bin 'Umar, Ulama Madinah.
+
+**Ahli ibadah.** Beliau dikenali banyak berpuasa dan bangun malam, serta meriwayatkan hadith daripada Rasulullah ﷺ.
+
+**Tahukah tuan-tuan?.** Mushaf yang dihimpun pada zaman Abu Bakr disimpan oleh 'Umar, kemudian diamanahkan kepada Hafshah. Daripada mushaf itulah 'Utsman menyalin mushaf-mushaf yang dihantar ke banyak negeri.
+
+**Penjaga mushaf.** Mushaf yang dihimpun pada zaman Abu Bakr disimpan oleh 'Umar, kemudian diamanahkan kepadanya. Daripada mushaf itulah 'Utsman menyalin mushaf yang dihantar ke banyak negeri.
+
+**Akhir hayat.** Beliau wafat di Madinah sekitar tahun empat puluh lima Hijrah, dan dikebumikan di Baqi'.
+
+**Ibrah untuk kita.** 1. Amanah yang kecil di mata boleh menjadi besar di sisi Allah 2. Wanita turut menjaga warisan al-Qur'an 3. Ilmu membaca dan menulis membuka jalan khidmat
+
+**Penutup.** Allah berfirman: "Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya." Episod seterusnya: murid 'Aisyah, guru az-Zuhri.
+
+### Catatan data
+
+- Hafshah binti 'Umar; tahun lahir tidak pasti (anggaran ±605 M); wafat sekitar 41–45 H di Madinah.
+- Kisah mushaf dalam Sahih al-Bukhari, Kitab Fadha'il al-Qur'an.
+- Ayat al-Hijr 9.
+
+**Rujukan:** Sahih al-Bukhari (Kitab Fadha'il al-Qur'an, bab pengumpulan al-Qur'an); Ibnu Sa'd, ath-Thabaqat.
+
+---
+
+## Episod 266: Sayyidatina Asma' binti Abi Bakr
+
+**Hikayat Puteri ash-Shiddiq Empunya Dua Tali Pinggang: Sayyidatina Asma' binti Abi Bakr radhiyallahu 'anha**
+
+*Dzat an-Nithaqain* · Arab Saudi (Makkah, Madinah) · w. 73 H · Musim 27
+
+**Fail:** [`ep266-sayyidatina-asma-binti-abi-bakr.mp4`](ep266-sayyidatina-asma-binti-abi-bakr/ep266-sayyidatina-asma-binti-abi-bakr.mp4) · [`NASKAH.md`](ep266-sayyidatina-asma-binti-abi-bakr/NASKAH.md) · [`cover-cerah-hd.png`](ep266-sayyidatina-asma-binti-abi-bakr/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Asma' binti Abi Bakr ash-Shiddiq |
+| Nama | Asma' binti Abi Bakr |
+| Gelaran | Dzat an-Nithaqain |
+| Wafat | 73 H · Makkah |
+| Usia | ±100 tahun |
+| Anak | 'Abdullah bin az-Zubair |
+
+**Karya:** Hadith riwayatnya
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: La hawla wa la quwwata illa billah. Dua tali pinggang untuk bekalan hijrah Rasulullah ﷺ.
+
+**Biodata.** Inilah Sayyidatina Asma', radhiyallahu 'anha — dzat an-Nithaqain.
+
+**Puteri abu bakr.** Beliau lahir di Makkah, puteri Abu Bakr ash-Shiddiq dan kakak kepada Sayyidatina 'Aisyah, serta antara yang awal memeluk Islam.
+
+**Dunia pada zamannya.** ±595 M: Lahir di Makkah. 622 M: Bekalan hijrah ke Gua Tsur. 623 M: 'Abdullah bin az-Zubair lahir. 692 M: Asma' wafat di Makkah.
+
+**Dzat an-nithaqain.** Pada malam hijrah, beliau membawa bekalan ke Gua Tsur, lalu membelah tali pinggangnya menjadi dua untuk mengikatnya. Beliau digelar Dzat an-Nithaqain.
+
+**Salasilah ilmu.** Antara guru beliau: Rasulullah ﷺ, Abu Bakr ash-Shiddiq. Antara murid beliau: 'Abdullah bin az-Zubair, 'Urwah bin az-Zubair.
+
+**Hijrah.** Beliau berhijrah ke Madinah dan melahirkan 'Abdullah bin az-Zubair, bayi pertama Muhajirin di Madinah.
+
+**Tahukah tuan-tuan?.** Pada malam hijrah, Asma' membelah tali pinggangnya menjadi dua untuk mengikat bekalan Rasulullah ﷺ dan Abu Bakr. Kerana itu beliau digelar Dzat an-Nithaqain.
+
+**Sabar dan berani.** Beliau hidup sederhana bersama az-Zubair, meriwayatkan hadith, dan tegas menasihati anaknya berpegang pada kebenaran.
+
+**Akhir hayat.** Beliau hidup hingga usia sekitar seratus tahun, lalu wafat di Makkah pada tahun tujuh puluh tiga Hijrah.
+
+**Ibrah untuk kita.** 1. Berkorban untuk agama walau dengan yang sedikit 2. Wanita turut berjasa dalam sejarah hijrah 3. Keberanian tidak hilang walau usia lanjut
+
+**Penutup.** Allah berfirman: "Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami." Episod seterusnya: hafizah dari Basrah.
+
+### Catatan data
+
+- Asma' binti Abi Bakr; tahun lahir tidak pasti (anggaran ±595 M); wafat 73 H (692 M) di Makkah.
+- Kisah Dzat an-Nithaqain dalam Sahih al-Bukhari.
+- Ayat al-'Ankabut 69.
+
+**Rujukan:** Sahih al-Bukhari (Kitab Manaqib al-Anshar, bab hijrah); adz-Dzahabi, Siyar A'lam an-Nubala'.
+
+---
+
+## Episod 267: 'Amrah binti 'Abdirrahman
+
+**Hikayat Murid Ummul Mukminin yang Hadithnya Dititah Tulis: 'Amrah binti 'Abdirrahman rahimahallah**
+
+*Murid 'Aisyah* · Arab Saudi (Madinah) · ±21–106 H · Musim 27
+
+**Fail:** [`ep267-amrah-binti-abdirrahman.mp4`](ep267-amrah-binti-abdirrahman/ep267-amrah-binti-abdirrahman.mp4) · [`NASKAH.md`](ep267-amrah-binti-abdirrahman/NASKAH.md) · [`cover-cerah-hd.png`](ep267-amrah-binti-abdirrahman/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | 'Amrah binti 'Abdirrahman bin Sa'd al-Anshariyyah |
+| Nama | 'Amrah binti 'Abdirrahman |
+| Negeri | Madinah |
+| Wafat | ±106 H |
+| Guru | Sayyidatina 'Aisyah |
+| Murid | Az-Zuhri |
+
+**Karya:** Hadith riwayatnya
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Khalifah memerintahkan hadithnya ditulis.
+
+**Biodata.** Inilah 'Amrah binti 'Abdirrahman, rahimahallah — murid Sayyidatina 'Aisyah.
+
+**Anak madinah.** Beliau lahir di Madinah dalam keluarga Anshar, dibesarkan di rumah Sayyidatina 'Aisyah, dan belajar daripadanya sejak kecil.
+
+**Dunia pada zamannya.** ±21 H: Lahir di Madinah. 58 H: Sayyidatina 'Aisyah wafat. ±100 H: Perintah menulis hadith. ±106 H: 'Amrah wafat.
+
+**Murid 'aisyah.** Beliau antara yang paling tahu hadith 'Aisyah, meriwayatkan juga daripada sahabiyah lain, dan dipercayai ulama Madinah.
+
+**Salasilah ilmu.** Antara guru beliau: Sayyidatina 'Aisyah, Ummu Salamah. Antara murid beliau: Az-Zuhri, Abu Bakr bin Hazm.
+
+**Rujukan ulama.** Ulama datang bertanya kepadanya, dan az-Zuhri belajar daripadanya. Beliau dikenali faqih dan teliti.
+
+**Tahukah tuan-tuan?.** 'Umar bin 'Abdul 'Aziz memerintahkan Abu Bakr bin Hazm menulis hadith, dan hadith 'Amrah binti 'Abdirrahman antara yang disebut secara khusus.
+
+**Ditulis khalifah.** 'Umar bin 'Abdul 'Aziz memerintahkan hadith ditulis, dan hadith 'Amrah antara yang disebut secara khusus.
+
+**Akhir hayat.** Beliau wafat sekitar tahun seratus enam Hijrah. Hadithnya ada dalam kitab-kitab sahih.
+
+**Ibrah untuk kita.** 1. Belajar dekat dengan guru yang alim 2. Ilmu wanita dihormati para khalifah 3. Tulis ilmu supaya tidak hilang
+
+**Penutup.** Allah berfirman: "Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui." Episod seterusnya: ahli zuhud dari Basrah.
+
+### Catatan data
+
+- 'Amrah binti 'Abdirrahman al-Anshariyyah; tahun lahir dan wafat tidak pasti (anggaran ±21–106 H; ada pendapat wafat 98 H).
+- Perintah 'Umar bin 'Abdul 'Aziz kepada Abu Bakr bin Hazm disebut dalam Sahih al-Bukhari (Kitab al-'Ilm) dan Sunan ad-Darimi.
+- Ayat an-Nahl 43.
+
+**Rujukan:** Sahih al-Bukhari (Kitab al-'Ilm); adz-Dzahabi, Siyar A'lam an-Nubala'; Mohammad Akram Nadwi, al-Muhaddithat.
+
+---
+
+## Episod 268: Hafshah binti Sirin
+
+**Hikayat Hafizah Negeri Basrah Saudara Ibnu Sirin: Hafshah binti Sirin rahimahallah**
+
+*Hafizah Basrah* · Irak (Basrah) · ±31–101 H · Musim 27
+
+**Fail:** [`ep268-hafshah-binti-sirin.mp4`](ep268-hafshah-binti-sirin/ep268-hafshah-binti-sirin.mp4) · [`NASKAH.md`](ep268-hafshah-binti-sirin/NASKAH.md) · [`cover-cerah-hd.png`](ep268-hafshah-binti-sirin/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Hafshah binti Sirin al-Anshariyyah |
+| Nama | Hafshah binti Sirin |
+| Negeri | Basrah |
+| Wafat | ±101 H |
+| Saudara | Muhammad bin Sirin |
+| Hafal | Al-Qur'an, usia 12 |
+
+**Karya:** Hadith riwayatnya
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Astaghfirullahal-'azim. Menghafal al-Qur'an pada usia dua belas tahun.
+
+**Biodata.** Inilah Hafshah binti Sirin, rahimahallah — hafizah dan ahli ibadah Basrah.
+
+**Anak basrah.** Beliau lahir di Basrah, saudara Imam Muhammad bin Sirin, dalam keluarga yang mencintai ilmu.
+
+**Dunia pada zamannya.** ±31 H: Lahir di Basrah. ±43 H: Menghafal al-Qur'an. ±101 H: Hafshah wafat. 110 H: Muhammad bin Sirin wafat.
+
+**Hafizah.** Beliau menghafal al-Qur'an pada usia dua belas tahun dan mahir dalam bacaannya. Saudaranya merujuk soal bacaan kepadanya.
+
+**Salasilah ilmu.** Antara guru beliau: Ummu 'Athiyyah, Anas bin Malik. Antara murid beliau: Qatadah, Ayyub as-Sakhtiyani.
+
+**Perawi hadith.** Beliau meriwayatkan hadith daripada Ummu 'Athiyyah dan sahabat lain. Hadithnya ada dalam Sahih al-Bukhari dan Muslim.
+
+**Tahukah tuan-tuan?.** Imam Muhammad bin Sirin, apabila ragu tentang sesuatu bacaan al-Qur'an, akan berkata: tanyalah Hafshah, bagaimana dia membacanya.
+
+**Ahli ibadah.** Beliau banyak bangun malam dan berpuasa, dan tinggal di tempat ibadahnya bertahun-tahun.
+
+**Akhir hayat.** Beliau wafat sekitar tahun seratus satu Hijrah, dipuji ulama kerana ilmu dan ibadahnya.
+
+**Ibrah untuk kita.** 1. Mulakan hafazan sejak kecil 2. Ilmu dan ibadah berjalan bersama 3. Saudara saling menghormati ilmu
+
+**Penutup.** Allah berfirman: "Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?" Episod seterusnya: guru Sahih al-Bukhari di Damsyik dan Kaherah.
+
+### Catatan data
+
+- Hafshah binti Sirin; tahun lahir dan wafat tidak pasti (anggaran ±31–101 H), di Basrah.
+- Saudara Imam Muhammad bin Sirin (Ep 101).
+- Ayat az-Zumar 9.
+
+**Rujukan:** Ibnu Sa'd, ath-Thabaqat; adz-Dzahabi, Siyar A'lam an-Nubala'; Mohammad Akram Nadwi, al-Muhaddithat.
+
+---
+
+## Episod 269: Rabi'ah al-'Adawiyah
+
+**Hikayat Ahli Zuhud Negeri Basrah yang Beribadah kerana Cinta: Rabi'ah al-'Adawiyah rahimahallah**
+
+*Ahli zuhud Basrah* · Irak (Basrah) · ±100–185 H · Musim 27
+
+**Fail:** [`ep269-rabiah-al-adawiyah.mp4`](ep269-rabiah-al-adawiyah/ep269-rabiah-al-adawiyah.mp4) · [`NASKAH.md`](ep269-rabiah-al-adawiyah/NASKAH.md) · [`cover-cerah-hd.png`](ep269-rabiah-al-adawiyah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Rabi'ah binti Isma'il al-'Adawiyah al-Bashriyyah |
+| Nama | Rabi'ah al-'Adawiyah |
+| Negeri | Basrah |
+| Wafat | ±185 H |
+| Dikenali | Zuhud dan mahabbah |
+| Hidup | Sederhana |
+
+**Karya:** Kata-kata hikmah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Astaghfirullahal-'azim. Beribadah kerana cinta kepada Allah.
+
+**Biodata.** Inilah Rabi'ah al-'Adawiyah, rahimahallah — ahli zuhud Basrah.
+
+**Anak basrah.** Beliau lahir di Basrah sekitar tahun seratus Hijrah; tahun lahirnya tidak tercatat dengan pasti. Beliau hidup dalam keadaan miskin.
+
+**Dunia pada zamannya.** ±100 H: Lahir di Basrah. 110 H: Imam Hasan al-Basri wafat. 161 H: Sufyan ats-Tsauri wafat. ±185 H: Rabi'ah wafat di Basrah.
+
+**Ahli ibadah.** Beliau banyak bangun malam, hidup sederhana dengan sedikit harta, dan menolak hadiah serta kemewahan.
+
+**Sezaman dengannya.** Guru dan suasana: Ulama Basrah. Yang menziarahinya: Sufyan ats-Tsauri, Ahli zuhud Basrah.
+
+**Mahabbah.** Beliau dikenali mengajar ibadah kerana cinta kepada Allah, bukan semata-mata kerana takut atau berharap. Kata-katanya dinukil dalam kitab tasawuf.
+
+**Tahukah tuan-tuan?.** Rabi'ah al-'Adawiyah dikenali mengajar bahawa ibadah dilakukan kerana cinta kepada Allah. Ulama Basrah, termasuk Sufyan ats-Tsauri, datang menziarahinya meminta nasihat.
+
+**Dikunjungi ulama.** Ulama Basrah datang menziarahinya untuk bertanya dan meminta nasihat, antaranya Sufyan ats-Tsauri.
+
+**Akhir hayat.** Beliau wafat di Basrah sekitar tahun seratus lapan puluh lima Hijrah. Namanya menjadi lambang zuhud.
+
+**Ibrah untuk kita.** 1. Ibadah yang ikhlas lahir daripada cinta 2. Kesederhanaan membebaskan hati 3. Nasihat orang soleh dicari ulama
+
+**Penutup.** Allah berfirman: "Ingatlah, dengan mengingati Allah hati menjadi tenteram." Episod seterusnya: penyair dan sufi dari Damsyik.
+
+### Catatan data
+
+- Rabi'ah al-'Adawiyah; tahun lahir dan wafat tidak pasti (anggaran ±100–185 H), di Basrah.
+- Banyak kisah tentangnya diriwayatkan kemudian; video ini memilih yang masyhur dalam kitab-kitab tasawuf.
+- Ayat ar-Ra'd 28.
+
+**Rujukan:** Al-Qusyairi, ar-Risalah; adz-Dzahabi, Siyar A'lam an-Nubala'; Ibnu al-Jauzi, Shifat ash-Shafwah.
+
+---
+
+## Episod 270: Sitt al-Wuzara'
+
+**Hikayat Muhaddithah Damsyik Guru Sahih al-Bukhari: Sitt al-Wuzara' rahimahallah**
+
+*Guru Sahih al-Bukhari* · Syria (Damsyik) · 624–716 H · Musim 27
+
+**Fail:** [`ep270-sitt-al-wuzara.mp4`](ep270-sitt-al-wuzara/ep270-sitt-al-wuzara.mp4) · [`NASKAH.md`](ep270-sitt-al-wuzara/NASKAH.md) · [`cover-cerah-hd.png`](ep270-sitt-al-wuzara/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Sitt al-Wuzara' binti 'Umar bin As'ad at-Tanukhiyyah |
+| Nama | Sitt al-Wuzara' |
+| Lahir | 624 H · Damsyik |
+| Wafat | 716 H · Damsyik |
+| Usia | ±92 tahun |
+| Mengajar | Sahih al-Bukhari |
+
+**Karya:** Sahih al-Bukhari · Musnad asy-Syafi'i
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad. Ulama beratur mendengar Sahih al-Bukhari daripadanya.
+
+**Biodata.** Inilah Sitt al-Wuzara', rahimahallah — guru Sahih al-Bukhari.
+
+**Anak damsyik.** Beliau lahir di Damsyik pada tahun enam ratus dua puluh empat Hijrah, dalam keluarga ulama mazhab Hanbali, dan dibawa ke majlis hadith sejak kecil.
+
+**Dunia pada zamannya.** 624 H: Lahir di Damsyik. 630 H: Mendengar Sahih al-Bukhari. ±715 H: Mengajar di Kaherah. 716 H: Sitt al-Wuzara' wafat.
+
+**Sahih al-bukhari.** Ketika kecil beliau mendengar Sahih al-Bukhari daripada Ibnu az-Zabidi pada tahun enam ratus tiga puluh Hijrah. Kerana usianya panjang, sanadnya menjadi tinggi.
+
+**Salasilah ilmu.** Antara guru beliau: Ibnu az-Zabidi, Bapanya, 'Umar. Antara murid beliau: Ulama Damsyik, Ulama Kaherah.
+
+**Guru damsyik.** Beliau mengajar Sahih al-Bukhari di Damsyik. Ulama dan pelajar datang mendengar, dan beliau mengajar juga Musnad asy-Syafi'i.
+
+**Tahukah tuan-tuan?.** Sitt al-Wuzara' mendengar Sahih al-Bukhari ketika kecil pada tahun 630 H. Kerana usianya panjang, ulama Damsyik dan Kaherah datang mendengar Sahih al-Bukhari daripadanya.
+
+**Ke kaherah.** Beliau dijemput ke Kaherah dan mengajar Sahih al-Bukhari di sana. Ulama Mesir mendengar daripadanya.
+
+**Akhir hayat.** Beliau pulang ke Damsyik dan wafat di sana pada tahun tujuh ratus enam belas Hijrah, pada usia sekitar sembilan puluh dua tahun.
+
+**Ibrah untuk kita.** 1. Bawa anak ke majlis ilmu sejak kecil 2. Umur panjang dalam ketaatan memberi manfaat 3. Wanita turut menjadi mata rantai sanad
+
+**Penutup.** Allah berfirman: "Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah." Episod seterusnya: guru hadith di Kaherah.
+
+### Catatan data
+
+- Sitt al-Wuzara' binti 'Umar at-Tanukhiyyah; lahir 624 H di Damsyik; wafat 716 H.
+- Mendengar Sahih al-Bukhari daripada al-Husain bin al-Mubarak az-Zabidi pada 630 H.
+- Ayat al-Hasyr 7.
+
+**Rujukan:** Adz-Dzahabi, Mu'jam asy-Syuyukh; Ibnu Hajar, ad-Durar al-Kaminah; Mohammad Akram Nadwi, al-Muhaddithat.
+
+---
+
+## Episod 271: 'Aisyah al-Ba'uniyyah
+
+**Hikayat Penyair Damsyik yang Memuji al-Amin: 'Aisyah al-Ba'uniyyah rahimahallah**
+
+*Penyair dan sufi* · Syria (Damsyik) · ±865–922 H · Musim 27
+
+**Fail:** [`ep271-aisyah-al-bauniyyah.mp4`](ep271-aisyah-al-bauniyyah/ep271-aisyah-al-bauniyyah.mp4) · [`NASKAH.md`](ep271-aisyah-al-bauniyyah/NASKAH.md) · [`cover-cerah-hd.png`](ep271-aisyah-al-bauniyyah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | 'Aisyah binti Yusuf al-Ba'uniyyah |
+| Nama | 'Aisyah al-Ba'uniyyah |
+| Negeri | Damsyik |
+| Wafat | 922 H · Damsyik |
+| Hafal | Al-Qur'an, usia 8 |
+| Karya | Al-Fath al-Mubin |
+
+**Karya:** Al-Fath al-Mubin · Al-Muntakhab
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad. Syairnya memuji Rasulullah ﷺ.
+
+**Biodata.** Inilah 'Aisyah al-Ba'uniyyah, rahimahallah — penyair dan sufi Damsyik.
+
+**Keluarga ulama.** Beliau lahir di Damsyik dalam keluarga Ba'uni, keluarga qadhi dan ulama. Tahun lahirnya tidak tercatat dengan pasti.
+
+**Dunia pada zamannya.** ±865 H: Lahir di Damsyik. ±873 H: Menghafal al-Qur'an. ±919 H: Tinggal di Kaherah. 922 H: 'Aisyah al-Ba'uniyyah wafat.
+
+**Hafizah.** Beliau menghafal al-Qur'an pada usia lapan tahun, belajar fiqh, hadith dan bahasa, serta tasawuf daripada guru-guru Damsyik.
+
+**Salasilah ilmu.** Antara guru beliau: Keluarga Ba'uni, Guru tasawuf. Antara murid beliau: Pembaca syairnya, Pengkaji sastera.
+
+**Penyair.** Beliau menggubah syair memuji Rasulullah ﷺ, dan mengarang al-Fath al-Mubin fi Madh al-Amin dengan huraiannya sendiri.
+
+**Tahukah tuan-tuan?.** 'Aisyah al-Ba'uniyyah menghafal al-Qur'an pada usia lapan tahun. Beliau mengarang syair memuji Rasulullah ﷺ, lalu menghuraikan syairnya sendiri.
+
+**Ke kaherah.** Beliau tinggal beberapa tahun di Kaherah, mengarang dan bertemu ulama. Karyanya dipuji ulama Mesir.
+
+**Akhir hayat.** Beliau pulang ke Damsyik dan wafat di sana pada tahun sembilan ratus dua puluh dua Hijrah.
+
+**Ibrah untuk kita.** 1. Gunakan bakat untuk memuji Rasulullah ﷺ 2. Hafazan awal menjadi asas ilmu 3. Ilmu dan seni boleh berjalan bersama
+
+**Penutup.** Allah berfirman: "Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam." Episod seterusnya: pengarang at-Tafsir al-Bayani.
+
+### Catatan data
+
+- 'Aisyah binti Yusuf al-Ba'uniyyah; tahun lahir tidak pasti (anggaran ±865 H); wafat 922 H (1517 M) di Damsyik.
+- Al-Fath al-Mubin fi Madh al-Amin ialah badi'iyyah dengan huraian beliau sendiri.
+- Ayat al-Anbiya' 107.
+
+**Rujukan:** Najmuddin al-Ghazzi, al-Kawakib as-Sa'irah; Th. Emil Homerin, Emanations of Grace: Mystical Poems by 'A'ishah al-Ba'uniyyah.
+
+---
+
+## Episod 272: Ummu Hani' al-Hurriniyyah
+
+**Hikayat Muhaddithah Kaherah Guru Imam as-Sakhawi: Ummu Hani' al-Hurriniyyah rahimahallah**
+
+*Guru hadith Kaherah* · Mesir (Kaherah) · 778–871 H · Musim 27
+
+**Fail:** [`ep272-ummu-hani-al-hurriniyyah.mp4`](ep272-ummu-hani-al-hurriniyyah/ep272-ummu-hani-al-hurriniyyah.mp4) · [`NASKAH.md`](ep272-ummu-hani-al-hurriniyyah/NASKAH.md) · [`cover-cerah-hd.png`](ep272-ummu-hani-al-hurriniyyah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Ummu Hani' Maryam binti Nuruddin al-Hurriniyyah |
+| Nama | Ummu Hani' Maryam |
+| Lahir | 778 H · Kaherah |
+| Wafat | 871 H · Kaherah |
+| Hafal | Al-Qur'an sejak kecil |
+| Murid | As-Sakhawi |
+
+**Karya:** Hadith riwayatnya
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummanfa'na bima 'allamtana. Ulama besar belajar daripadanya.
+
+**Biodata.** Inilah Ummu Hani' al-Hurriniyyah, rahimahallah — guru hadith Kaherah.
+
+**Anak kaherah.** Beliau lahir di Kaherah pada tahun tujuh ratus tujuh puluh lapan Hijrah. Datuknya seorang qadhi dan alim, dan beliau menghafal al-Qur'an sejak kecil.
+
+**Dunia pada zamannya.** 778 H: Lahir di Kaherah. ±785 H: Dibawa ke Makkah. 852 H: Ibnu Hajar al-'Asqalani wafat. 871 H: Ummu Hani' wafat.
+
+**Ke makkah.** Datuknya membawanya ke Makkah, dan di sana beliau mendengar hadith daripada ulama Makkah, lalu pulang dan terus belajar di Kaherah.
+
+**Salasilah ilmu.** Antara guru beliau: Datuknya, Ulama Makkah. Antara murid beliau: As-Sakhawi, Ulama Kaherah.
+
+**Ilmu yang luas.** Beliau belajar fiqh dan bahasa Arab, menulis dengan baik, dan menunaikan haji beberapa kali.
+
+**Tahukah tuan-tuan?.** Imam as-Sakhawi belajar hadith daripada Ummu Hani' al-Hurriniyyah, dan menulis riwayat hidupnya dalam kitabnya tentang tokoh-tokoh kurun kesembilan Hijrah.
+
+**Guru hadith.** Beliau mengajar hadith berpuluh tahun. Imam as-Sakhawi belajar daripadanya, dan ulama Kaherah meminta ijazah daripadanya.
+
+**Akhir hayat.** Beliau wafat di Kaherah pada tahun lapan ratus tujuh puluh satu Hijrah, pada usia lebih sembilan puluh tahun.
+
+**Ibrah untuk kita.** 1. Datuk dan nenek turut mendidik cucu 2. Ilmu wanita diwarisi ulama besar 3. Istiqamah mengajar hingga usia lanjut
+
+**Penutup.** Allah berfirman: "Allah meninggikan orang beriman dan orang berilmu beberapa darjat." Episod seterusnya: pengarang at-Tafsir al-Bayani.
+
+### Catatan data
+
+- Ummu Hani' Maryam binti Nuruddin al-Hurriniyyah; lahir 778 H; wafat 871 H di Kaherah.
+- Riwayat hidupnya dalam ad-Dau' al-Lami' oleh as-Sakhawi.
+- Ayat al-Mujadilah 11.
+
+**Rujukan:** As-Sakhawi, ad-Dau' al-Lami' li Ahl al-Qarn at-Tasi'; Mohammad Akram Nadwi, al-Muhaddithat.
+
+---
+
+## Episod 273: Bint asy-Syathi'
+
+**Hikayat Puteri Tepian Pantai yang Mentadabbur Bahasa al-Qur'an: Bint asy-Syathi' rahimahallah**
+
+*Pengarang tafsir* · Mesir (Dumyat, Kaherah) · 1331–1419 H · Musim 27
+
+**Fail:** [`ep273-dr-aisyah-bint-asy-syathi.mp4`](ep273-dr-aisyah-bint-asy-syathi/ep273-dr-aisyah-bint-asy-syathi.mp4) · [`NASKAH.md`](ep273-dr-aisyah-bint-asy-syathi/NASKAH.md) · [`cover-cerah-hd.png`](ep273-dr-aisyah-bint-asy-syathi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Dr. 'Aisyah 'Abdurrahman, dikenali sebagai Bint asy-Syathi' |
+| Nama | 'Aisyah 'Abdurrahman |
+| Lahir | 1331 H · Dumyat |
+| Wafat | 1419 H · Kaherah |
+| Negeri | Mesir |
+| Karya | At-Tafsir al-Bayani |
+
+**Karya:** At-Tafsir al-Bayani · Nisa' an-Nabi · Banat an-Nabi
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Mentadabbur bahasa al-Qur'an.
+
+**Biodata.** Inilah Bint asy-Syathi', rahimahallah — pengarang at-Tafsir al-Bayani.
+
+**Anak dumyat.** Beliau lahir di Dumyat, Mesir, pada tahun seribu tiga ratus tiga puluh satu Hijrah. Bapanya seorang guru lulusan al-Azhar, dan beliau menghafal al-Qur'an sejak kecil.
+
+**Dunia pada zamannya.** 1331 H: Lahir di Dumyat. 1381 H: Jilid pertama at-Tafsir al-Bayani. 1415 H: Hadiah Raja Faisal. 1419 H: Bint asy-Syathi' wafat.
+
+**Menuntut ilmu.** Beliau belajar di rumah dan di sekolah, lulus dari Universiti Kaherah, dan menulis dengan nama Bint asy-Syathi'.
+
+**Salasilah ilmu.** Antara guru beliau: Bapanya, Amin al-Khuli. Antara murid beliau: Pelajar 'Ain Syams, Pelajar al-Qarawiyyin.
+
+**At-tafsir al-bayani.** Beliau mengarang at-Tafsir al-Bayani yang mentadabbur makna kata dalam al-Qur'an, dan menulis juga tentang isteri dan puteri Nabi ﷺ.
+
+**Tahukah tuan-tuan?.** Bint asy-Syathi' mengajar bertahun-tahun di Universiti al-Qarawiyyin di Fes, antara universiti tertua di dunia.
+
+**Pensyarah.** Beliau menjadi pensyarah di Universiti 'Ain Syams, dan mengajar bertahun-tahun di al-Qarawiyyin, Fes.
+
+**Akhir hayat.** Beliau menerima Hadiah Raja Faisal, lalu wafat di Kaherah pada tahun seribu empat ratus sembilan belas Hijrah.
+
+**Ibrah untuk kita.** 1. Tadabbur bahasa al-Qur'an membuka makna 2. Gunakan pena untuk berkhidmat kepada al-Qur'an 3. Wanita boleh menjadi guru kepada umat
+
+**Penutup.** Allah berfirman: "Nun. Demi pena dan apa yang mereka tulis." Semoga Allah merahmati mereka semua. Tamat Musim 27: sepuluh wanita berilmu, dari Madinah hingga Kaherah. Musim 28: Bintang-bintang Negeri Syam.
+
+### Catatan data
+
+- Dr. 'Aisyah 'Abdurrahman (Bint asy-Syathi'); lahir 1913 M (1331 H) di Dumyat; wafat 1998 M (1419 H) di Kaherah.
+- Hadiah Raja Faisal 1994 M (1415 H).
+- Ayat al-Qalam 1.
+
+**Rujukan:** Bint asy-Syathi', at-Tafsir al-Bayani lil-Qur'an al-Karim; kajian tentang tafsir bayani moden.
+
+---
+
+## Episod 274: Syeikh 'Abdul Ghani an-Nabulusi
+
+**Hikayat Alim Damsyik yang Mengarang Ratusan Kitab: Syeikh 'Abdul Ghani an-Nabulusi rahimahullah**
+
+*Ulama besar Damsyik* · Syria (Damsyik) · 1050–1143 H · Musim 28
+
+**Fail:** [`ep274-syeikh-abdul-ghani-an-nabulusi.mp4`](ep274-syeikh-abdul-ghani-an-nabulusi/ep274-syeikh-abdul-ghani-an-nabulusi.mp4) · [`NASKAH.md`](ep274-syeikh-abdul-ghani-an-nabulusi/NASKAH.md) · [`cover-cerah-hd.png`](ep274-syeikh-abdul-ghani-an-nabulusi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | 'Abdul Ghani bin Isma'il an-Nabulusi ad-Dimasyqi |
+| Nama | 'Abdul Ghani an-Nabulusi |
+| Lahir | 1050 H · Damsyik |
+| Wafat | 1143 H · Damsyik |
+| Mazhab | Hanafi |
+| Karya | Ratusan kitab |
+
+**Karya:** Al-Hadiqah an-Nadiyyah · Dzakha'ir al-Mawarits · Al-Haqiqah wa al-Majaz
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Subhanallahi wa bihamdih. Ratusan kitab lahir dari penanya.
+
+**Biodata.** Inilah Syeikh 'Abdul Ghani an-Nabulusi, rahimahullah — ulama besar Damsyik.
+
+**Anak damsyik.** Beliau lahir di Damsyik pada tahun seribu lima puluh Hijrah, dalam keluarga ulama asal Nablus, dan menghafal al-Qur'an sejak kecil.
+
+**Dunia pada zamannya.** 1050 H: Lahir di Damsyik. 1105 H: Perjalanan haji. 1119 H: Berpindah ke Shalihiyyah. 1143 H: Syeikh an-Nabulusi wafat.
+
+**Menuntut ilmu.** Beliau belajar fiqh Hanafi, hadith dan bahasa, mendalami tasawuf, dan mengajar di Masjid Umawi ketika muda.
+
+**Salasilah ilmu.** Antara guru beliau: Bapanya, Isma'il, Ulama Damsyik. Antara murid beliau: Ulama Damsyik, Ulama Syam.
+
+**Mengembara.** Beliau menziarahi Baitul Maqdis, menunaikan haji pada tahun seribu seratus lima Hijrah, singgah di Mesir dan Tripoli, dan mencatat perjalanannya.
+
+**Tahukah tuan-tuan?.** Syeikh 'Abdul Ghani an-Nabulusi mengarang ratusan kitab dan risalah, antaranya al-Hadiqah an-Nadiyyah, syarah kitab ath-Thariqah al-Muhammadiyyah karya Imam al-Birgivi.
+
+**Ratusan kitab.** Beliau mengarang ratusan kitab dan risalah, antaranya al-Hadiqah an-Nadiyyah, syarah kitab Imam al-Birgivi, dan kitab indeks hadith Dzakha'ir al-Mawarits.
+
+**Akhir hayat.** Beliau menetap di Shalihiyyah, Damsyik, dan wafat di sana pada tahun seribu seratus empat puluh tiga Hijrah.
+
+**Ibrah untuk kita.** 1. Isi umur dengan menulis ilmu 2. Pengembaraan menambah ilmu dan pengalaman 3. Warisan pena kekal selepas wafat
+
+**Penutup.** Allah berfirman: "Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman." Episod seterusnya: pencinta Rasulullah ﷺ dari Palestin.
+
+### Catatan data
+
+- Syeikh 'Abdul Ghani an-Nabulusi; lahir 1050 H (1641 M) di Damsyik; wafat 1143 H (1731 M).
+- Al-Hadiqah an-Nadiyyah mensyarah ath-Thariqah al-Muhammadiyyah karya Imam al-Birgivi (Ep 42).
+- Ayat al-Hasyr 10.
+
+**Rujukan:** Al-Muradi, Silk ad-Durar; Elizabeth Sirriyeh, Sufi Visionary of Ottoman Damascus.
+
+---
+
+## Episod 275: Syeikh 'Abdul Ghani al-Ghunaimi
+
+**Hikayat Murid Ibnu 'Abidin Pengarang al-Lubab: Syeikh 'Abdul Ghani al-Ghunaimi rahimahullah**
+
+*Pengarang al-Lubab* · Syria (Damsyik) · 1222–1298 H · Musim 28
+
+**Fail:** [`ep275-syeikh-abdul-ghani-al-ghunaimi.mp4`](ep275-syeikh-abdul-ghani-al-ghunaimi/ep275-syeikh-abdul-ghani-al-ghunaimi.mp4) · [`NASKAH.md`](ep275-syeikh-abdul-ghani-al-ghunaimi/NASKAH.md) · [`cover-cerah-hd.png`](ep275-syeikh-abdul-ghani-al-ghunaimi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | 'Abdul Ghani al-Ghunaimi al-Maidani ad-Dimasyqi |
+| Nama | 'Abdul Ghani al-Ghunaimi |
+| Lahir | 1222 H · Damsyik |
+| Wafat | 1298 H · Damsyik |
+| Guru | Ibnu 'Abidin |
+| Karya | Al-Lubab |
+
+**Karya:** Al-Lubab · Syarah ath-Thahawiyyah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma faqqihna fid-din. Syarah Mukhtasar al-Quduri yang dipelajari hingga kini.
+
+**Biodata.** Inilah Syeikh 'Abdul Ghani al-Ghunaimi, rahimahullah — pengarang al-Lubab.
+
+**Anak maidan.** Beliau lahir di daerah Maidan, Damsyik, pada tahun seribu dua ratus dua puluh dua Hijrah, dan belajar al-Qur'an sejak kecil.
+
+**Dunia pada zamannya.** 1222 H: Lahir di Damsyik. 1252 H: Gurunya, Ibnu 'Abidin, wafat. 1277 H: Peristiwa besar di Damsyik. 1298 H: Syeikh al-Ghunaimi wafat.
+
+**Murid ibnu 'abidin.** Beliau berguru kepada Imam Ibnu 'Abidin, mendalami fiqh Hanafi, serta belajar hadith, akidah dan bahasa.
+
+**Salasilah ilmu.** Antara guru beliau: Ibnu 'Abidin, Ulama Maidan. Antara murid beliau: Pelajar Damsyik, Pembaca al-Lubab.
+
+**Al-lubab.** Beliau mengarang al-Lubab fi Syarh al-Kitab, syarah Mukhtasar al-Quduri dengan bahasa yang jelas untuk pelajar. Kitab itu dipelajari di banyak negeri.
+
+**Tahukah tuan-tuan?.** Al-Lubab fi Syarh al-Kitab karya Syeikh 'Abdul Ghani al-Ghunaimi ialah syarah Mukhtasar al-Quduri yang masih dipelajari pelajar fiqh Hanafi hingga kini.
+
+**Karya lain.** Beliau juga mensyarah al-'Aqidah ath-Thahawiyyah, menulis risalah fiqh dan akhlak, dan mengajar di masjid-masjid Damsyik.
+
+**Akhir hayat.** Beliau wafat di Damsyik pada tahun seribu dua ratus sembilan puluh lapan Hijrah. Al-Lubab terus diajar hingga kini.
+
+**Ibrah untuk kita.** 1. Murid yang baik meneruskan ilmu gurunya 2. Syarah yang jelas memudahkan pelajar 3. Kitab ringkas boleh memberi manfaat panjang
+
+**Penutup.** Allah berfirman: "Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui." Episod seterusnya: muhaddith negeri Syam.
+
+### Catatan data
+
+- Syeikh 'Abdul Ghani al-Ghunaimi al-Maidani; lahir 1222 H (1807 M) di Damsyik; wafat 1298 H (1881 M).
+- Murid Imam Ibnu 'Abidin (Ep 193).
+- Ayat an-Nahl 43.
+
+**Rujukan:** Al-Baithar, Hilyat al-Basyar; mukadimah cetakan al-Lubab fi Syarh al-Kitab.
+
+---
+
+## Episod 276: Syeikh Yusuf an-Nabhani
+
+**Hikayat Qadhi Beirut Pencinta Rasulullah: Syeikh Yusuf an-Nabhani rahimahullah**
+
+*Pengarang kitab selawat* · Palestin (Ijzim) → Lubnan (Beirut) · 1265–1350 H · Musim 28
+
+**Fail:** [`ep276-syeikh-yusuf-an-nabhani.mp4`](ep276-syeikh-yusuf-an-nabhani/ep276-syeikh-yusuf-an-nabhani.mp4) · [`NASKAH.md`](ep276-syeikh-yusuf-an-nabhani/NASKAH.md) · [`cover-cerah-hd.png`](ep276-syeikh-yusuf-an-nabhani/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Yusuf bin Isma'il an-Nabhani |
+| Nama | Yusuf an-Nabhani |
+| Lahir | 1265 H · Ijzim |
+| Wafat | 1350 H · Beirut |
+| Pengajian | Al-Azhar |
+| Jawatan | Qadhi Beirut |
+
+**Karya:** Afdhal ash-Shalawat · Al-Anwar al-Muhammadiyyah · Jami' Karamat al-Auliya'
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad. Penanya penuh dengan cinta kepada Rasulullah ﷺ.
+
+**Biodata.** Inilah Syeikh Yusuf an-Nabhani, rahimahullah — pengarang kitab selawat dan sirah.
+
+**Anak palestin.** Beliau lahir di Ijzim, Palestin, pada tahun seribu dua ratus enam puluh lima Hijrah, belajar al-Qur'an daripada bapanya, dan menghafalnya sejak kecil.
+
+**Dunia pada zamannya.** 1265 H: Lahir di Ijzim. 1283 H: Belajar di al-Azhar. ±1305 H: Qadhi di Beirut. 1350 H: Syeikh an-Nabhani wafat.
+
+**Al-azhar.** Ketika muda beliau berangkat ke al-Azhar, belajar beberapa tahun di Kaherah, dan berguru kepada ulama besar Mesir.
+
+**Salasilah ilmu.** Antara guru beliau: Ibrahim as-Saqqa, Ulama al-Azhar. Antara murid beliau: Pembaca kitabnya, Ulama Syam.
+
+**Qadhi.** Beliau menjadi qadhi di beberapa negeri, lalu mengetuai mahkamah di Beirut bertahun-tahun. Beliau dikenali adil dan warak.
+
+**Tahukah tuan-tuan?.** Syeikh Yusuf an-Nabhani mengarang banyak kitab selawat dan pujian kepada Rasulullah ﷺ, antaranya Afdhal ash-Shalawat 'ala Sayyid as-Sadat.
+
+**Kitab cinta.** Beliau mengarang Afdhal ash-Shalawat, al-Anwar al-Muhammadiyyah, Jami' Karamat al-Auliya', dan banyak syair pujian Nabi ﷺ.
+
+**Akhir hayat.** Beliau wafat pada tahun seribu tiga ratus lima puluh Hijrah. Kitab selawatnya dibaca hingga kini.
+
+**Ibrah untuk kita.** 1. Cinta Rasulullah ﷺ dizahirkan dengan amal dan pena 2. Keadilan ialah amanah seorang qadhi 3. Perbanyakkan selawat kepada Nabi ﷺ
+
+**Penutup.** Allah berfirman: "Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam." Episod seterusnya: pengarang Mahasin at-Ta'wil.
+
+### Catatan data
+
+- Syeikh Yusuf bin Isma'il an-Nabhani; lahir 1265 H (1849 M) di Ijzim, Palestin; wafat 1350 H (1932 M); terdapat perbezaan riwayat tentang tempat wafatnya.
+- Belajar di al-Azhar sekitar 1866–1873 M.
+- Ayat al-Anbiya' 107.
+
+**Rujukan:** Az-Zirikli, al-A'lam; mukadimah cetakan Afdhal ash-Shalawat.
+
+---
+
+## Episod 277: Syeikh Badruddin al-Hasani
+
+**Hikayat Muhaddith Negeri Syam di Masjid Umawi: Syeikh Badruddin al-Hasani rahimahullah**
+
+*Muhaddith negeri Syam* · Syria (Damsyik) · 1267–1354 H · Musim 28
+
+**Fail:** [`ep277-syeikh-badruddin-al-hasani.mp4`](ep277-syeikh-badruddin-al-hasani/ep277-syeikh-badruddin-al-hasani.mp4) · [`NASKAH.md`](ep277-syeikh-badruddin-al-hasani/NASKAH.md) · [`cover-cerah-hd.png`](ep277-syeikh-badruddin-al-hasani/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad Badruddin bin Yusuf al-Hasani |
+| Nama | Badruddin al-Hasani |
+| Lahir | 1267 H · Damsyik |
+| Wafat | 1354 H · Damsyik |
+| Gelaran | Muhaddith asy-Syam |
+| Mengajar | Masjid Umawi |
+
+**Karya:** Majlis hadith
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Digelar muhaddith negeri Syam.
+
+**Biodata.** Inilah Syeikh Badruddin al-Hasani, rahimahullah — muhaddith negeri Syam.
+
+**Anak damsyik.** Beliau lahir di Damsyik pada tahun seribu dua ratus enam puluh tujuh Hijrah. Bapanya, Yusuf al-Hasani, ulama asal Maghribi, dan beliau menghafal al-Qur'an sejak kecil.
+
+**Dunia pada zamannya.** 1267 H: Lahir di Damsyik. 1279 H: Bapanya wafat. 1344 H: Damsyik dilanda perang. 1354 H: Syeikh Badruddin wafat.
+
+**Menuntut ilmu.** Beliau belajar daripada bapanya, yang wafat ketika beliau remaja, lalu bertahun-tahun menelaah kitab. Beliau dikenali sangat kuat hafalannya.
+
+**Salasilah ilmu.** Antara guru beliau: Yusuf al-Hasani, Ulama Damsyik. Antara murid beliau: Hasan Habannakah, Ulama Syam.
+
+**Guru syam.** Beliau mengajar di Dar al-Hadith dan mengajar hadith di Masjid Umawi. Majlisnya dihadiri ulama dan orang awam.
+
+**Tahukah tuan-tuan?.** Syeikh Badruddin al-Hasani digelar Muhaddith ad-Diyar asy-Syamiyyah. Beliau mengajar hadith di Masjid Umawi dan Dar al-Hadith di Damsyik.
+
+**Muhaddith asy-syam.** Beliau digelar Muhaddith ad-Diyar asy-Syamiyyah, hidup zuhud dan sederhana, dan menyeru umat mempertahankan negeri.
+
+**Akhir hayat.** Beliau wafat di Damsyik pada tahun seribu tiga ratus lima puluh empat Hijrah. Ramai muridnya menjadi ulama Syam.
+
+**Ibrah untuk kita.** 1. Tekun menelaah membina ilmu yang kukuh 2. Zuhud menambah wibawa ulama 3. Guru yang baik melahirkan barisan ulama
+
+**Penutup.** Allah berfirman: "Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah." Episod seterusnya: sejarawan negeri Halab.
+
+### Catatan data
+
+- Syeikh Muhammad Badruddin al-Hasani; lahir 1267 H (1850 M) di Damsyik; wafat 1354 H (1935 M).
+- Gelaran Muhaddith ad-Diyar asy-Syamiyyah.
+- Ayat al-Hasyr 7.
+
+**Rujukan:** Az-Zirikli, al-A'lam; Muhammad Riyadh al-Malih, 'Alim al-Ummah wa Zahid al-'Ashr.
+
+---
+
+## Episod 278: Syeikh Jamaluddin al-Qasimi
+
+**Hikayat Imam Damsyik yang Pendek Umurnya Panjang Karyanya: Syeikh Jamaluddin al-Qasimi rahimahullah**
+
+*Pengarang Mahasin at-Ta'wil* · Syria (Damsyik) · 1283–1332 H · Musim 28
+
+**Fail:** [`ep278-syeikh-jamaluddin-al-qasimi.mp4`](ep278-syeikh-jamaluddin-al-qasimi/ep278-syeikh-jamaluddin-al-qasimi.mp4) · [`NASKAH.md`](ep278-syeikh-jamaluddin-al-qasimi/NASKAH.md) · [`cover-cerah-hd.png`](ep278-syeikh-jamaluddin-al-qasimi/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad Jamaluddin bin Muhammad Sa'id al-Qasimi |
+| Nama | Jamaluddin al-Qasimi |
+| Lahir | 1283 H · Damsyik |
+| Wafat | 1332 H · Damsyik |
+| Usia | ±49 tahun |
+| Karya | Mahasin at-Ta'wil |
+
+**Karya:** Mahasin at-Ta'wil · Qawa'id at-Tahdith · Ishlah al-Masajid
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummanfa'na bima 'allamtana. Umur pendek, kitab berjilid-jilid.
+
+**Biodata.** Inilah Syeikh Jamaluddin al-Qasimi, rahimahullah — pengarang Mahasin at-Ta'wil.
+
+**Anak damsyik.** Beliau lahir di Damsyik pada tahun seribu dua ratus lapan puluh tiga Hijrah. Bapanya, Muhammad Sa'id, ulama dan penyair, dan beliau menghafal al-Qur'an sejak kecil.
+
+**Dunia pada zamannya.** 1283 H: Lahir di Damsyik. 1317 H: Bapanya wafat. 1328 H: Perjalanan ke Mesir dan Madinah. 1332 H: Syeikh al-Qasimi wafat.
+
+**Imam masjid.** Beliau menggantikan bapanya sebagai imam, mengajar di masjid Damsyik, dan membaca kitab di hadapan orang ramai.
+
+**Salasilah ilmu.** Antara guru beliau: Muhammad Sa'id, Ulama Damsyik. Antara murid beliau: Ulama Damsyik, Pembaca tafsirnya.
+
+**Mahasin at-ta'wil.** Beliau mengarang tafsir Mahasin at-Ta'wil yang berjilid-jilid, Qawa'id at-Tahdith dalam ilmu hadith, dan Ishlah al-Masajid tentang adab masjid.
+
+**Tahukah tuan-tuan?.** Syeikh Jamaluddin al-Qasimi wafat pada usia sekitar empat puluh sembilan tahun, tetapi meninggalkan puluhan kitab, antaranya tafsir Mahasin at-Ta'wil yang berjilid-jilid.
+
+**Mengembara.** Beliau menziarahi Mesir dan bertemu ulamanya, menziarahi Madinah, lalu pulang dan terus mengarang.
+
+**Akhir hayat.** Beliau wafat di Damsyik pada tahun seribu tiga ratus tiga puluh dua Hijrah, pada usia sekitar empat puluh sembilan tahun.
+
+**Ibrah untuk kita.** 1. Umur yang berkat diukur dengan amal 2. Imam masjid juga pengajar umat 3. Himpunan pendapat ulama memudahkan pembaca
+
+**Penutup.** Allah berfirman: "Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak." Episod seterusnya: pengasas Ma'had at-Taujih.
+
+### Catatan data
+
+- Syeikh Jamaluddin al-Qasimi; lahir 1283 H (1866 M) di Damsyik; wafat 1332 H (1914 M).
+- Mahasin at-Ta'wil ialah tafsir berjilid-jilid.
+- Ayat al-Baqarah 269.
+
+**Rujukan:** Zhafir al-Qasimi, Jamaluddin al-Qasimi wa 'Ashruhu; az-Zirikli, al-A'lam.
+
+---
+
+## Episod 279: Syeikh Raghib at-Tabbakh
+
+**Hikayat Sejarawan Negeri Halab yang Menghimpun Riwayat Ulama: Syeikh Raghib at-Tabbakh rahimahullah**
+
+*Sejarawan Halab* · Syria (Halab) · 1293–1370 H · Musim 28
+
+**Fail:** [`ep279-syeikh-raghib-at-tabbakh.mp4`](ep279-syeikh-raghib-at-tabbakh/ep279-syeikh-raghib-at-tabbakh.mp4) · [`NASKAH.md`](ep279-syeikh-raghib-at-tabbakh/NASKAH.md) · [`cover-cerah-hd.png`](ep279-syeikh-raghib-at-tabbakh/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Muhammad Raghib bin Mahmud at-Tabbakh al-Halabi |
+| Nama | Raghib at-Tabbakh |
+| Lahir | 1293 H · Halab |
+| Wafat | 1370 H · Halab |
+| Negeri | Syria |
+| Karya | I'lam an-Nubala' |
+
+**Karya:** I'lam an-Nubala'
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Sejarah ulama Halab dihimpun dalam tujuh jilid.
+
+**Biodata.** Inilah Syeikh Raghib at-Tabbakh, rahimahullah — sejarawan negeri Halab.
+
+**Anak halab.** Beliau lahir di Halab pada tahun seribu dua ratus sembilan puluh tiga Hijrah. Ketika muda beliau bekerja dalam perniagaan keluarga, sambil menuntut ilmu dengan tekun.
+
+**Dunia pada zamannya.** 1293 H: Lahir di Halab. 1342 H: I'lam an-Nubala' mula terbit. 1355 H: Mengajar di madrasah syariah. 1370 H: Syeikh at-Tabbakh wafat.
+
+**Menuntut ilmu.** Beliau belajar di masjid dan madrasah Halab, mendalami hadith dan sejarah, dan mengumpul manuskrip lama.
+
+**Salasilah ilmu.** Antara guru beliau: Ulama Halab. Antara murid beliau: 'Abdul Fattah Abu Ghuddah, Pelajar Halab.
+
+**I'lam an-nubala'.** Beliau mengarang I'lam an-Nubala' bi Tarikh Halab, sejarah Halab dan ulamanya dalam tujuh jilid, yang menjadi rujukan hingga kini.
+
+**Tahukah tuan-tuan?.** Syeikh Raghib at-Tabbakh menghimpun sejarah Halab dan ulamanya dalam I'lam an-Nubala' bi Tarikh Halab asy-Syahba', sebanyak tujuh jilid.
+
+**Guru halab.** Beliau mengajar di madrasah syariah Halab dan mengusahakan percetakan kitab. Antara muridnya ialah 'Abdul Fattah Abu Ghuddah.
+
+**Akhir hayat.** Beliau wafat di Halab pada tahun seribu tiga ratus tujuh puluh Hijrah.
+
+**Ibrah untuk kita.** 1. Catat sejarah ulama supaya tidak dilupakan 2. Berniaga tidak menghalang menuntut ilmu 3. Jaga manuskrip warisan umat
+
+**Penutup.** Allah berfirman: "Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui." Episod seterusnya: pencinta ilmu dan waktu.
+
+### Catatan data
+
+- Syeikh Muhammad Raghib at-Tabbakh; lahir 1293 H (1877 M) di Halab; wafat 1370 H (1951 M).
+- I'lam an-Nubala' bi Tarikh Halab asy-Syahba' dalam tujuh jilid.
+- Ayat Yusuf 76.
+
+**Rujukan:** Az-Zirikli, al-A'lam; 'Abdul Fattah Abu Ghuddah, catatan tentang gurunya.
+
+---
+
+## Episod 280: Syeikh Hasan Habannakah
+
+**Hikayat Murid Muhaddith Syam Pembina Madrasah Maidan: Syeikh Hasan Habannakah rahimahullah**
+
+*Pengasas Ma'had at-Taujih* · Syria (Damsyik) · 1326–1398 H · Musim 28
+
+**Fail:** [`ep280-syeikh-hasan-habannakah.mp4`](ep280-syeikh-hasan-habannakah/ep280-syeikh-hasan-habannakah.mp4) · [`NASKAH.md`](ep280-syeikh-hasan-habannakah/NASKAH.md) · [`cover-cerah-hd.png`](ep280-syeikh-hasan-habannakah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Hasan bin Marzuq Habannakah al-Maidani |
+| Nama | Hasan Habannakah |
+| Lahir | 1326 H · Damsyik |
+| Wafat | 1398 H · Damsyik |
+| Guru | Badruddin al-Hasani |
+| Jasa | Ma'had at-Taujih |
+
+**Karya:** Ma'had at-Taujih
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahummanfa'na bima 'allamtana. Madrasahnya melahirkan ramai ulama Syam.
+
+**Biodata.** Inilah Syeikh Hasan Habannakah, rahimahullah — pengasas Ma'had at-Taujih.
+
+**Anak maidan.** Beliau lahir di daerah Maidan, Damsyik, pada tahun seribu tiga ratus dua puluh enam Hijrah, dalam keluarga sederhana, dan menuntut ilmu sejak kecil.
+
+**Dunia pada zamannya.** 1326 H: Lahir di Damsyik. 1354 H: Gurunya, Badruddin, wafat. ±1365 H: Ma'had at-Taujih berkembang. 1398 H: Syeikh Hasan Habannakah wafat.
+
+**Murid badruddin.** Beliau berguru kepada Syeikh Badruddin al-Hasani, mendalami fiqh, hadith dan bahasa, dan mula mengajar ketika muda.
+
+**Salasilah ilmu.** Antara guru beliau: Badruddin al-Hasani, Ulama Maidan. Antara murid beliau: Pelajar Ma'had at-Taujih, Ulama Syam.
+
+**Ma'had at-taujih.** Beliau mengasaskan Ma'had at-Taujih al-Islami di Maidan, tempat pelajar tinggal dan belajar. Ramai lulusannya menjadi ulama.
+
+**Tahukah tuan-tuan?.** Syeikh Hasan Habannakah mengasaskan Ma'had at-Taujih al-Islami di daerah Maidan, Damsyik. Ramai lulusannya menjadi ulama di Syam.
+
+**Suara ulama.** Beliau memimpin persatuan ulama Syam, menasihati umat dan pemimpin, dan dikenali berani menyatakan kebenaran.
+
+**Akhir hayat.** Beliau wafat di Damsyik pada tahun seribu tiga ratus sembilan puluh lapan Hijrah. Anak dan muridnya meneruskan ma'hadnya.
+
+**Ibrah untuk kita.** 1. Bina madrasah untuk generasi akan datang 2. Murid meneruskan jalan gurunya 3. Ulama menjadi suara kebenaran
+
+**Penutup.** Allah berfirman: "Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?" Episod seterusnya: guru Madrasah Sya'baniyyah Halab.
+
+### Catatan data
+
+- Syeikh Hasan Habannakah al-Maidani; lahir 1326 H (1908 M) di Damsyik; wafat 1398 H (1978 M).
+- Murid Syeikh Badruddin al-Hasani (Ep 277).
+- Ayat at-Taubah 122.
+
+**Rujukan:** 'Abdurrahman Habannakah al-Maidani, al-Walid ad-Da'iyah al-Murabbi; kajian sejarah ulama Damsyik.
+
+---
+
+## Episod 281: Syeikh 'Abdul Fattah Abu Ghuddah
+
+**Hikayat Alim Halab yang Mengajar Nilai Waktu: Syeikh 'Abdul Fattah Abu Ghuddah rahimahullah**
+
+*Pencinta ilmu dan waktu* · Syria (Halab) → Arab Saudi (Riyadh) · 1336–1417 H · Musim 28
+
+**Fail:** [`ep281-syeikh-abdul-fattah-abu-ghuddah.mp4`](ep281-syeikh-abdul-fattah-abu-ghuddah/ep281-syeikh-abdul-fattah-abu-ghuddah.mp4) · [`NASKAH.md`](ep281-syeikh-abdul-fattah-abu-ghuddah/NASKAH.md) · [`cover-cerah-hd.png`](ep281-syeikh-abdul-fattah-abu-ghuddah/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | 'Abdul Fattah bin Muhammad Abu Ghuddah al-Halabi |
+| Nama | 'Abdul Fattah Abu Ghuddah |
+| Lahir | 1336 H · Halab |
+| Wafat | 1417 H · Riyadh |
+| Pengajian | Al-Azhar |
+| Makam | Baqi', Madinah |
+
+**Karya:** Qimat az-Zaman · Shafahat min Shabr al-'Ulama'
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Rabbi zidni 'ilma. Betapa berharganya waktu di sisi ulama.
+
+**Biodata.** Inilah Syeikh 'Abdul Fattah Abu Ghuddah, rahimahullah — pencinta ilmu dan waktu.
+
+**Anak halab.** Beliau lahir di Halab pada tahun seribu tiga ratus tiga puluh enam Hijrah, dalam keluarga peniaga kain, dan belajar di madrasah syariah Halab.
+
+**Dunia pada zamannya.** 1336 H: Lahir di Halab. 1363 H: Belajar di al-Azhar. 1385 H: Mula mengajar di Riyadh. 1417 H: Syeikh Abu Ghuddah wafat.
+
+**Dua guru.** Beliau berguru kepada Syeikh Raghib at-Tabbakh, kemudian belajar di al-Azhar dan berguru kepada Syeikh Zahid al-Kautsari di Kaherah.
+
+**Salasilah ilmu.** Antara guru beliau: Raghib at-Tabbakh, Zahid al-Kautsari. Antara murid beliau: Pelajar Halab, Pembaca kitabnya.
+
+**Pentahqiq.** Beliau menyunting puluhan kitab ulama, dan menulis Qimat az-Zaman 'inda al-'Ulama' serta Shafahat min Shabr al-'Ulama'.
+
+**Tahukah tuan-tuan?.** Syeikh 'Abdul Fattah Abu Ghuddah menulis Qimat az-Zaman 'inda al-'Ulama', kitab tentang betapa ulama menjaga dan menghargai waktu.
+
+**Guru banyak negeri.** Beliau mengajar di Halab, di universiti di Riyadh, dan menziarahi banyak negeri untuk mengajar.
+
+**Akhir hayat.** Beliau wafat di Riyadh pada tahun seribu empat ratus tujuh belas Hijrah, dan dikebumikan di Baqi', Madinah.
+
+**Ibrah untuk kita.** 1. Waktu ialah modal penuntut ilmu 2. Sabar dalam menuntut ilmu 3. Menyunting kitab ulama menghidupkan warisan
+
+**Penutup.** Allah berfirman: "Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?" Episod seterusnya: pengarang al-Fiqh al-Islami wa Adillatuh.
+
+### Catatan data
+
+- Syeikh 'Abdul Fattah Abu Ghuddah; lahir 1336 H (1917 M) di Halab; wafat 1417 H (1997 M) di Riyadh; dikebumikan di Baqi'.
+- Murid Raghib at-Tabbakh (Ep 279) dan Zahid al-Kautsari (Ep 243).
+- Ayat az-Zumar 9.
+
+**Rujukan:** Muhammad Ali al-Hasyimi, 'Abdul Fattah Abu Ghuddah kama 'Araftuhu; az-Zirikli (lanjutan al-A'lam).
+
+---
+
+## Episod 282: Syeikh 'Abdullah Sirajuddin
+
+**Hikayat Alim Halab yang Memperkenalkan Rasulullah: Syeikh 'Abdullah Sirajuddin rahimahullah**
+
+*Guru Sya'baniyyah* · Syria (Halab) · 1343–1422 H · Musim 28
+
+**Fail:** [`ep282-syeikh-abdullah-sirajuddin.mp4`](ep282-syeikh-abdullah-sirajuddin/ep282-syeikh-abdullah-sirajuddin.mp4) · [`NASKAH.md`](ep282-syeikh-abdullah-sirajuddin/NASKAH.md) · [`cover-cerah-hd.png`](ep282-syeikh-abdullah-sirajuddin/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | 'Abdullah bin Muhammad Najib Sirajuddin al-Husaini al-Halabi |
+| Nama | 'Abdullah Sirajuddin |
+| Lahir | 1343 H · Halab |
+| Wafat | 1422 H · Halab |
+| Bapa | Muhammad Najib Sirajuddin |
+| Jasa | Madrasah Sya'baniyyah |
+
+**Karya:** Sayyiduna Muhammad ﷺ · Hadyu al-Qur'an · Syarah al-Baiquniyyah
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad. Kitabnya memperkenalkan Rasulullah ﷺ.
+
+**Biodata.** Inilah Syeikh 'Abdullah Sirajuddin, rahimahullah — guru Madrasah Sya'baniyyah Halab.
+
+**Anak halab.** Beliau lahir di Halab pada tahun seribu tiga ratus empat puluh tiga Hijrah, putera Syeikh Muhammad Najib Sirajuddin, dan menghafal al-Qur'an sejak kecil.
+
+**Dunia pada zamannya.** 1343 H: Lahir di Halab. 1373 H: Bapanya wafat. ±1380 H: Memimpin Madrasah Sya'baniyyah. 1422 H: Syeikh 'Abdullah Sirajuddin wafat.
+
+**Menuntut ilmu.** Beliau belajar daripada bapanya dan di madrasah Halab, mendalami hadith dan tafsir.
+
+**Salasilah ilmu.** Antara guru beliau: Muhammad Najib Sirajuddin, Ulama Halab. Antara murid beliau: Pelajar Sya'baniyyah, Pembaca kitabnya.
+
+**Madrasah sya'baniyyah.** Beliau memimpin Madrasah Sya'baniyyah di Halab, melatih pelajar dari banyak negeri, dan mengajar hadith serta tafsir.
+
+**Tahukah tuan-tuan?.** Syeikh 'Abdullah Sirajuddin memimpin Madrasah Sya'baniyyah di Halab, dan mengarang kitab Sayyiduna Muhammad Rasulullah ﷺ yang memperkenalkan sifat dan akhlak Nabi ﷺ.
+
+**Kitab-kitabnya.** Beliau mengarang Sayyiduna Muhammad Rasulullah ﷺ, kitab tentang selawat kepada Nabi ﷺ, Hadyu al-Qur'an, dan syarah al-Manzhumah al-Baiquniyyah.
+
+**Akhir hayat.** Beliau wafat di Halab pada tahun seribu empat ratus dua puluh dua Hijrah. Muridnya tersebar ke banyak negeri.
+
+**Ibrah untuk kita.** 1. Kenali Rasulullah ﷺ untuk mencintainya 2. Warisan ilmu bapa diteruskan anak 3. Madrasah menghubungkan pelajar dari banyak negeri
+
+**Penutup.** Allah berfirman: "Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu." Episod seterusnya: pengarang al-Fiqh al-Islami wa Adillatuh.
+
+### Catatan data
+
+- Syeikh 'Abdullah Sirajuddin; lahir 1343 H (1924 M) di Halab; wafat 1422 H (2002 M).
+- Memimpin Madrasah Sya'baniyyah di Halab.
+- Ayat al-Ahzab 21.
+
+**Rujukan:** Kajian tentang ulama Halab abad ke-20; mukadimah cetakan kitab-kitab beliau.
+
+---
+
+## Episod 283: Syeikh Wahbah az-Zuhaili
+
+**Hikayat Faqih Syam Penghimpun Fiqh Empat Mazhab: Syeikh Wahbah az-Zuhaili rahimahullah**
+
+*Pengarang al-Fiqh al-Islami* · Syria (Dair 'Athiyyah, Damsyik) · 1351–1436 H · Musim 28
+
+**Fail:** [`ep283-syeikh-wahbah-az-zuhaili.mp4`](ep283-syeikh-wahbah-az-zuhaili/ep283-syeikh-wahbah-az-zuhaili.mp4) · [`NASKAH.md`](ep283-syeikh-wahbah-az-zuhaili/NASKAH.md) · [`cover-cerah-hd.png`](ep283-syeikh-wahbah-az-zuhaili/cover-cerah-hd.png)
+
+| | |
+|---|---|
+| Nama | Wahbah bin Mushthafa az-Zuhaili |
+| Nama | Wahbah az-Zuhaili |
+| Lahir | 1351 H · Dair 'Athiyyah |
+| Wafat | 1436 H · Damsyik |
+| Pengajian | Al-Azhar |
+| Karya | Al-Fiqh al-Islami |
+
+**Karya:** Al-Fiqh al-Islami wa Adillatuh · At-Tafsir al-Munir · Ushul al-Fiqh al-Islami
+
+### Kisah
+
+**Pembuka.** Ucapkanlah: Allahumma faqqihna fid-din. Fiqh empat mazhab dihimpun dengan dalilnya.
+
+**Biodata.** Inilah Syeikh Wahbah az-Zuhaili, rahimahullah — pengarang al-Fiqh al-Islami wa Adillatuh.
+
+**Anak dair 'athiyyah.** Beliau lahir di Dair 'Athiyyah, Syria, pada tahun seribu tiga ratus lima puluh satu Hijrah. Bapanya petani yang menghafal al-Qur'an, dan beliau belajar di Damsyik.
+
+**Dunia pada zamannya.** 1351 H: Lahir di Dair 'Athiyyah. 1375 H: Lulus dari al-Azhar. 1383 H: Doktor falsafah di Kaherah. 1436 H: Syeikh Wahbah az-Zuhaili wafat.
+
+**Al-azhar.** Beliau belajar di al-Azhar, belajar juga undang-undang di Kaherah, dan meraih doktor falsafah tentang fiqh peperangan.
+
+**Salasilah ilmu.** Antara guru beliau: Ulama Damsyik, Ulama al-Azhar. Antara murid beliau: Pelajar Universiti Damsyik, Pembaca kitabnya.
+
+**Pensyarah.** Beliau menjadi pensyarah di Universiti Damsyik, mengajar di banyak negeri, dan menulis dalam pelbagai bidang.
+
+**Tahukah tuan-tuan?.** Al-Fiqh al-Islami wa Adillatuh karya Syeikh Wahbah az-Zuhaili menghimpun fiqh empat mazhab beserta dalilnya, dan dipelajari di banyak negeri, termasuk Nusantara.
+
+**Kitab besar.** Beliau mengarang al-Fiqh al-Islami wa Adillatuh yang menghimpun fiqh empat mazhab dengan dalilnya, juga at-Tafsir al-Munir dan Ushul al-Fiqh al-Islami.
+
+**Akhir hayat.** Beliau wafat di Damsyik pada tahun seribu empat ratus tiga puluh enam Hijrah. Kitabnya dipelajari di seluruh dunia.
+
+**Ibrah untuk kita.** 1. Kenali pandangan mazhab dengan dalilnya 2. Pena ulama sampai ke serata dunia 3. Tekun menulis sepanjang hayat
+
+**Penutup.** Allah berfirman: "Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama." Semoga Allah merahmati mereka semua. Tamat Musim 28: sepuluh ulama, dari Damsyik hingga Halab.
+
+### Catatan data
+
+- Syeikh Wahbah az-Zuhaili; lahir 1351 H (1932 M) di Dair 'Athiyyah, Syria; wafat 1436 H (2015 M) di Damsyik.
+- Lulus al-Azhar 1956 M; doktor falsafah 1963 M dengan tesis Atsar al-Harb fi al-Fiqh al-Islami.
+- Ayat Fathir 28.
+
+**Rujukan:** Mukadimah al-Fiqh al-Islami wa Adillatuh; kajian tentang biografi Syeikh Wahbah az-Zuhaili.
 
 ---

@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 258. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 283. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -266,6 +266,31 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 256 | Hikayat Alim Nanjing yang Menulis Sirah Nabi dalam Bahasa Cina: Syeikh Liu Zhi rahimahullah |
 | 257 | Hikayat Haji dari Negeri Yunnan yang Mencatat Perjalanannya: Syeikh Ma Dexin rahimahullah |
 | 258 | Hikayat Penterjemah Kalam Allah ke Bahasa Cina: Syeikh Ma Jian rahimahullah |
+| 259 | Hikayat Murid Ma Dexin yang Wafat di Negeri Hindi: Syeikh Ma Lianyuan rahimahullah |
+| 260 | Hikayat Imam Beijing yang Membuka Sekolah bagi Umat: Imam Wang Kuan rahimahullah |
+| 261 | Hikayat Imam yang Membawa Suara Umat ke Negeri Mesir: Imam Da Pusheng rahimahullah |
+| 262 | Hikayat Alim Tianjin yang Tiga Kali Menterjemah Kalam Allah: Syeikh Wang Jingzhai rahimahullah |
+| 263 | Hikayat Imam Beijing yang Menghantar Muridnya ke al-Azhar: Imam Ma Songting rahimahullah |
+| 264 | Hikayat Ummul Mukminin yang Bijak Bestari: Sayyidatina Ummu Salamah radhiyallahu 'anha |
+| 265 | Hikayat Ummul Mukminin Penjaga Mushaf: Sayyidatina Hafshah binti 'Umar radhiyallahu 'anha |
+| 266 | Hikayat Puteri ash-Shiddiq Empunya Dua Tali Pinggang: Sayyidatina Asma' binti Abi Bakr radhiyallahu 'anha |
+| 267 | Hikayat Murid Ummul Mukminin yang Hadithnya Dititah Tulis: 'Amrah binti 'Abdirrahman rahimahallah |
+| 268 | Hikayat Hafizah Negeri Basrah Saudara Ibnu Sirin: Hafshah binti Sirin rahimahallah |
+| 269 | Hikayat Ahli Zuhud Negeri Basrah yang Beribadah kerana Cinta: Rabi'ah al-'Adawiyah rahimahallah |
+| 270 | Hikayat Muhaddithah Damsyik Guru Sahih al-Bukhari: Sitt al-Wuzara' rahimahallah |
+| 271 | Hikayat Penyair Damsyik yang Memuji al-Amin: 'Aisyah al-Ba'uniyyah rahimahallah |
+| 272 | Hikayat Muhaddithah Kaherah Guru Imam as-Sakhawi: Ummu Hani' al-Hurriniyyah rahimahallah |
+| 273 | Hikayat Puteri Tepian Pantai yang Mentadabbur Bahasa al-Qur'an: Bint asy-Syathi' rahimahallah |
+| 274 | Hikayat Alim Damsyik yang Mengarang Ratusan Kitab: Syeikh 'Abdul Ghani an-Nabulusi rahimahullah |
+| 275 | Hikayat Murid Ibnu 'Abidin Pengarang al-Lubab: Syeikh 'Abdul Ghani al-Ghunaimi rahimahullah |
+| 276 | Hikayat Qadhi Beirut Pencinta Rasulullah: Syeikh Yusuf an-Nabhani rahimahullah |
+| 277 | Hikayat Muhaddith Negeri Syam di Masjid Umawi: Syeikh Badruddin al-Hasani rahimahullah |
+| 278 | Hikayat Imam Damsyik yang Pendek Umurnya Panjang Karyanya: Syeikh Jamaluddin al-Qasimi rahimahullah |
+| 279 | Hikayat Sejarawan Negeri Halab yang Menghimpun Riwayat Ulama: Syeikh Raghib at-Tabbakh rahimahullah |
+| 280 | Hikayat Murid Muhaddith Syam Pembina Madrasah Maidan: Syeikh Hasan Habannakah rahimahullah |
+| 281 | Hikayat Alim Halab yang Mengajar Nilai Waktu: Syeikh 'Abdul Fattah Abu Ghuddah rahimahullah |
+| 282 | Hikayat Alim Halab yang Memperkenalkan Rasulullah: Syeikh 'Abdullah Sirajuddin rahimahullah |
+| 283 | Hikayat Faqih Syam Penghimpun Fiqh Empat Mazhab: Syeikh Wahbah az-Zuhaili rahimahullah |
 
 ---
 
@@ -5701,4 +5726,529 @@ Hatta diterjemahnya makna al-Qur'an ke bahasa Cina, dibaca orang setelah wafatny
 
 Mengenal Ulama Dunia · Musim 26 · Episod 258
 #majian #hikayatulama #mengenalulama #china #alquran
+```
+
+## Episod 259: Syeikh Ma Lianyuan
+
+**Judul:** Hikayat Murid Ma Dexin yang Wafat di Negeri Hindi: Syeikh Ma Lianyuan rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Yunnan lahirlah Ma Lianyuan, berguru ia kepada Syeikh Ma Dexin.
+
+Syahdan dikarangnya kitab nahu dan saraf bagi segala pelajar masjid.
+
+Hatta berangkatlah ia ke negeri Hindi hendak mencetak kitabnya, lalu wafat di Kanpur.
+
+"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku."
+
+Mengenal Ulama Dunia · Musim 26 · Episod 259
+#malianyuan #hikayatulama #mengenalulama #yunnan #china
+```
+
+## Episod 260: Imam Wang Kuan
+
+**Judul:** Hikayat Imam Beijing yang Membuka Sekolah bagi Umat: Imam Wang Kuan rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di negeri Beijing lahirlah Wang Kuan, menjadi imam ia di masjid negerinya.
+
+Syahdan berangkatlah ia menunaikan haji, dan dilihatnya sekolah umat di Istanbul.
+
+Hatta pulanglah ia lalu dibukanya sekolah, diajarnya ilmu agama dan ilmu dunia.
+
+"Allah meninggikan orang beriman dan orang berilmu beberapa darjat."
+
+Mengenal Ulama Dunia · Musim 26 · Episod 260
+#wangkuan #hikayatulama #mengenalulama #beijing #china
+```
+
+## Episod 261: Imam Da Pusheng
+
+**Judul:** Hikayat Imam yang Membawa Suara Umat ke Negeri Mesir: Imam Da Pusheng rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Liuhe lahirlah Da Pusheng, menjadi imam ia sejak muda.
+
+Syahdan dibinanya sekolah guru di Shanghai bagi melatih imam dan pengajar.
+
+Hatta tatkala perang melanda, berangkatlah ia ke Mesir dan Makkah membawa khabar umatnya.
+
+"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan."
+
+Mengenal Ulama Dunia · Musim 26 · Episod 261
+#dapusheng #hikayatulama #mengenalulama #shanghai #china
+```
+
+## Episod 262: Syeikh Wang Jingzhai
+
+**Judul:** Hikayat Alim Tianjin yang Tiga Kali Menterjemah Kalam Allah: Syeikh Wang Jingzhai rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Tianjin lahirlah Wang Jingzhai, lalu menuntut ia hingga ke al-Azhar.
+
+Syahdan pulanglah ia membawa ratusan kitab, lalu disusunnya kamus Arab dan Cina.
+
+Hatta diterjemahnya makna al-Qur'an, diperbaikinya hingga tiga kali.
+
+"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya."
+
+Mengenal Ulama Dunia · Musim 26 · Episod 262
+#wangjingzhai #hikayatulama #mengenalulama #tianjin #china
+```
+
+## Episod 263: Imam Ma Songting
+
+**Judul:** Hikayat Imam Beijing yang Menghantar Muridnya ke al-Azhar: Imam Ma Songting rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di negeri Beijing lahirlah Ma Songting, menjadi imam ia sejak muda.
+
+Syahdan dibinanya Maktab Chengda bagi melatih guru dan imam.
+
+Hatta dihantarnya murid-muridnya ke al-Azhar, lalu pulang mereka menjadi ulama.
+
+Maka tamatlah Musim 26. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 26 · Episod 263
+#masongting #hikayatulama #mengenalulama #beijing #china
+```
+
+## Episod 264: Sayyidatina Ummu Salamah
+
+**Judul:** Hikayat Ummul Mukminin yang Bijak Bestari: Sayyidatina Ummu Salamah radhiyallahu 'anha
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Makkah lahirlah Hind binti Abi Umayyah, yang masyhur bernama Ummu Salamah.
+
+Syahdan berhijrahlah ia ke Habsyah dan ke Madinah, lalu menjadi isteri Rasulullah ﷺ.
+
+Hatta di Hudaibiyah nasihatnya diikuti Baginda, dan ratusan hadith diriwayatkannya bagi umat.
+
+"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu."
+
+Mengenal Ulama Dunia · Musim 27 · Episod 264
+#ummusalamah #hikayatulama #mengenalulama #sahabiyah #madinah
+```
+
+## Episod 265: Sayyidatina Hafshah binti 'Umar
+
+**Judul:** Hikayat Ummul Mukminin Penjaga Mushaf: Sayyidatina Hafshah binti 'Umar radhiyallahu 'anha
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di negeri Makkah lahirlah Hafshah, puteri 'Umar al-Khaththab.
+
+Syahdan menjadilah ia isteri Rasulullah ﷺ, ahli puasa dan ahli malam.
+
+Hatta diamanahkan kepadanya mushaf Abu Bakr, dan daripadanya disalin mushaf bagi segala negeri.
+
+"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya."
+
+Mengenal Ulama Dunia · Musim 27 · Episod 265
+#hafshah #hikayatulama #mengenalulama #sahabiyah #alquran
+```
+
+## Episod 266: Sayyidatina Asma' binti Abi Bakr
+
+**Judul:** Hikayat Puteri ash-Shiddiq Empunya Dua Tali Pinggang: Sayyidatina Asma' binti Abi Bakr radhiyallahu 'anha
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Makkah lahirlah Asma', puteri Abu Bakr ash-Shiddiq.
+
+Syahdan pada malam hijrah dibelahnya tali pinggangnya menjadi dua bagi mengikat bekalan.
+
+Hatta hiduplah ia hingga seratus tahun, tetap berani dan berpegang pada kebenaran.
+
+"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami."
+
+Mengenal Ulama Dunia · Musim 27 · Episod 266
+#asma #hikayatulama #mengenalulama #sahabiyah #hijrah
+```
+
+## Episod 267: 'Amrah binti 'Abdirrahman
+
+**Judul:** Hikayat Murid Ummul Mukminin yang Hadithnya Dititah Tulis: 'Amrah binti 'Abdirrahman rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Madinah lahirlah 'Amrah, dibesarkan di rumah Sayyidatina 'Aisyah.
+
+Syahdan menjadilah ia rujukan ulama, dan az-Zuhri berguru kepadanya.
+
+Hatta dititahkan khalifah 'Umar bin 'Abdul 'Aziz supaya hadithnya ditulis.
+
+"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui."
+
+Mengenal Ulama Dunia · Musim 27 · Episod 267
+#amrah #hikayatulama #mengenalulama #muhaddithah #madinah
+```
+
+## Episod 268: Hafshah binti Sirin
+
+**Judul:** Hikayat Hafizah Negeri Basrah Saudara Ibnu Sirin: Hafshah binti Sirin rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di negeri Basrah lahirlah Hafshah binti Sirin, saudara Imam Muhammad bin Sirin.
+
+Syahdan dihafalnya al-Qur'an tatkala berumur dua belas tahun.
+
+Hatta saudaranya sendiri merujuk kepadanya, dan ia tekun beribadah sepanjang hayat.
+
+"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?"
+
+Mengenal Ulama Dunia · Musim 27 · Episod 268
+#hafshah #hikayatulama #mengenalulama #hafizah #basrah
+```
+
+## Episod 269: Rabi'ah al-'Adawiyah
+
+**Judul:** Hikayat Ahli Zuhud Negeri Basrah yang Beribadah kerana Cinta: Rabi'ah al-'Adawiyah rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di negeri Basrah lahirlah Rabi'ah al-'Adawiyah, hidup ia dalam kesederhanaan.
+
+Syahdan beribadahlah ia siang dan malam, kerana cinta kepada Tuhannya.
+
+Hatta datanglah ulama menziarahinya, meminta nasihat daripadanya.
+
+"Ingatlah, dengan mengingati Allah hati menjadi tenteram."
+
+Mengenal Ulama Dunia · Musim 27 · Episod 269
+#rabiah #hikayatulama #mengenalulama #zuhud #basrah
+```
+
+## Episod 270: Sitt al-Wuzara'
+
+**Judul:** Hikayat Muhaddithah Damsyik Guru Sahih al-Bukhari: Sitt al-Wuzara' rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Damsyik lahirlah Sitt al-Wuzara', dibawa ke majlis hadith sejak kecil.
+
+Syahdan didengarnya Sahih al-Bukhari tatkala masih kanak-kanak.
+
+Hatta panjang umurnya, datanglah ulama Damsyik dan Mesir mendengar Sahih daripadanya.
+
+"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah."
+
+Mengenal Ulama Dunia · Musim 27 · Episod 270
+#sittalwuzara #hikayatulama #mengenalulama #muhaddithah #damsyik
+```
+
+## Episod 271: 'Aisyah al-Ba'uniyyah
+
+**Judul:** Hikayat Penyair Damsyik yang Memuji al-Amin: 'Aisyah al-Ba'uniyyah rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Damsyik lahirlah 'Aisyah al-Ba'uniyyah, dalam keluarga qadhi dan ulama.
+
+Syahdan dihafalnya al-Qur'an tatkala berumur lapan tahun.
+
+Hatta digubahnya syair memuji Rasulullah ﷺ, dihuraikannya pula dengan tangannya sendiri.
+
+"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam."
+
+Mengenal Ulama Dunia · Musim 27 · Episod 271
+#aisyahalbauniyyah #hikayatulama #mengenalulama #syair #damsyik
+```
+
+## Episod 272: Ummu Hani' al-Hurriniyyah
+
+**Judul:** Hikayat Muhaddithah Kaherah Guru Imam as-Sakhawi: Ummu Hani' al-Hurriniyyah rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di negeri Kaherah lahirlah Ummu Hani' Maryam, dihafalnya al-Qur'an sejak kecil.
+
+Syahdan dibawa datuknya ke Makkah, lalu didengarnya hadith daripada ulama di sana.
+
+Hatta mengajarlah ia berpuluh tahun, dan Imam as-Sakhawi berguru kepadanya.
+
+"Allah meninggikan orang beriman dan orang berilmu beberapa darjat."
+
+Mengenal Ulama Dunia · Musim 27 · Episod 272
+#ummuhani #hikayatulama #mengenalulama #muhaddithah #kaherah
+```
+
+## Episod 273: Bint asy-Syathi'
+
+**Judul:** Hikayat Puteri Tepian Pantai yang Mentadabbur Bahasa al-Qur'an: Bint asy-Syathi' rahimahallah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Dumyat lahirlah 'Aisyah 'Abdurrahman, yang masyhur bernama Bint asy-Syathi'.
+
+Syahdan dikarangnya tafsir yang mentadabbur makna kata-kata al-Qur'an.
+
+Hatta mengajarlah ia di Kaherah dan di al-Qarawiyyin, hingga dikenang umat.
+
+Maka tamatlah Musim 27. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 27 · Episod 273
+#bintasysyathi #hikayatulama #mengenalulama #tafsir #mesir
+```
+
+## Episod 274: Syeikh 'Abdul Ghani an-Nabulusi
+
+**Judul:** Hikayat Alim Damsyik yang Mengarang Ratusan Kitab: Syeikh 'Abdul Ghani an-Nabulusi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di negeri Damsyik lahirlah 'Abdul Ghani an-Nabulusi, zuriat ulama dari Nablus.
+
+Syahdan mengembaralah ia ke Baitul Maqdis, Mesir dan Tanah Hijaz.
+
+Hatta dikarangnya ratusan kitab, dan makamnya di Shalihiyyah diziarahi orang.
+
+"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman."
+
+Mengenal Ulama Dunia · Musim 28 · Episod 274
+#nabulusi #hikayatulama #mengenalulama #damsyik #syam
+```
+
+## Episod 275: Syeikh 'Abdul Ghani al-Ghunaimi
+
+**Judul:** Hikayat Murid Ibnu 'Abidin Pengarang al-Lubab: Syeikh 'Abdul Ghani al-Ghunaimi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di daerah Maidan di Damsyik lahirlah 'Abdul Ghani al-Ghunaimi.
+
+Syahdan bergurulah ia kepada Imam Ibnu 'Abidin, mendalami fiqh Hanafi.
+
+Hatta dikarangnya al-Lubab, syarah al-Quduri yang dipelajari orang hingga kini.
+
+"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui."
+
+Mengenal Ulama Dunia · Musim 28 · Episod 275
+#alghunaimi #hikayatulama #mengenalulama #damsyik #fiqh
+```
+
+## Episod 276: Syeikh Yusuf an-Nabhani
+
+**Judul:** Hikayat Qadhi Beirut Pencinta Rasulullah: Syeikh Yusuf an-Nabhani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Ijzim di Palestin lahirlah Yusuf an-Nabhani, lalu menuntut ia ke al-Azhar.
+
+Syahdan menjadilah ia qadhi di Beirut, adil lagi warak.
+
+Hatta dikarangnya kitab-kitab selawat dan pujian, dibaca umat hingga kini.
+
+"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam."
+
+Mengenal Ulama Dunia · Musim 28 · Episod 276
+#nabhani #hikayatulama #mengenalulama #palestin #selawat
+```
+
+## Episod 277: Syeikh Badruddin al-Hasani
+
+**Judul:** Hikayat Muhaddith Negeri Syam di Masjid Umawi: Syeikh Badruddin al-Hasani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Damsyik lahirlah Badruddin al-Hasani, putera ulama dari Maghribi.
+
+Syahdan ditelaahnya kitab bertahun-tahun, kuat lagi hafalannya.
+
+Hatta diajarnya hadith di Masjid Umawi, digelar muhaddith negeri Syam.
+
+"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah."
+
+Mengenal Ulama Dunia · Musim 28 · Episod 277
+#badruddin #hikayatulama #mengenalulama #damsyik #hadith
+```
+
+## Episod 278: Syeikh Jamaluddin al-Qasimi
+
+**Judul:** Hikayat Imam Damsyik yang Pendek Umurnya Panjang Karyanya: Syeikh Jamaluddin al-Qasimi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di negeri Damsyik lahirlah Jamaluddin al-Qasimi, menjadi imam ia menggantikan ayahandanya.
+
+Syahdan dikarangnya tafsir Mahasin at-Ta'wil berjilid-jilid.
+
+Hatta wafatlah ia dalam usia muda, meninggalkan puluhan kitab bagi umat.
+
+"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak."
+
+Mengenal Ulama Dunia · Musim 28 · Episod 278
+#alqasimi #hikayatulama #mengenalulama #damsyik #tafsir
+```
+
+## Episod 279: Syeikh Raghib at-Tabbakh
+
+**Judul:** Hikayat Sejarawan Negeri Halab yang Menghimpun Riwayat Ulama: Syeikh Raghib at-Tabbakh rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Halab lahirlah Raghib at-Tabbakh, berniaga ia sambil menuntut ilmu.
+
+Syahdan dihimpunnya riwayat negeri dan ulama Halab dalam tujuh jilid.
+
+Hatta diajarnya pelajar Halab, dan 'Abdul Fattah Abu Ghuddah antara muridnya.
+
+"Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui."
+
+Mengenal Ulama Dunia · Musim 28 · Episod 279
+#tabbakh #hikayatulama #mengenalulama #halab #sejarah
+```
+
+## Episod 280: Syeikh Hasan Habannakah
+
+**Judul:** Hikayat Murid Muhaddith Syam Pembina Madrasah Maidan: Syeikh Hasan Habannakah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di daerah Maidan di Damsyik lahirlah Hasan Habannakah, berguru ia kepada Syeikh Badruddin.
+
+Syahdan dibinanya Ma'had at-Taujih, tempat penuntut tinggal dan belajar.
+
+Hatta lahirlah daripadanya ramai ulama Syam, meneruskan jalan gurunya.
+
+"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?"
+
+Mengenal Ulama Dunia · Musim 28 · Episod 280
+#habannakah #hikayatulama #mengenalulama #damsyik #madrasah
+```
+
+## Episod 281: Syeikh 'Abdul Fattah Abu Ghuddah
+
+**Judul:** Hikayat Alim Halab yang Mengajar Nilai Waktu: Syeikh 'Abdul Fattah Abu Ghuddah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Halab lahirlah 'Abdul Fattah Abu Ghuddah, berguru ia kepada Raghib at-Tabbakh.
+
+Syahdan menuntutlah ia ke al-Azhar, berguru kepada al-Kautsari.
+
+Hatta dikarangnya kitab tentang nilai waktu, lalu dikebumikan di Baqi' yang mulia.
+
+"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?"
+
+Mengenal Ulama Dunia · Musim 28 · Episod 281
+#abughuddah #hikayatulama #mengenalulama #halab #syam
+```
+
+## Episod 282: Syeikh 'Abdullah Sirajuddin
+
+**Judul:** Hikayat Alim Halab yang Memperkenalkan Rasulullah: Syeikh 'Abdullah Sirajuddin rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Halab lahirlah 'Abdullah Sirajuddin, putera seorang alim besar.
+
+Syahdan dipimpinnya Madrasah Sya'baniyyah, datanglah penuntut dari banyak negeri.
+
+Hatta dikarangnya kitab memperkenalkan Rasulullah ﷺ, dibaca orang di serata dunia.
+
+"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu."
+
+Mengenal Ulama Dunia · Musim 28 · Episod 282
+#sirajuddin #hikayatulama #mengenalulama #halab #syam
+```
+
+## Episod 283: Syeikh Wahbah az-Zuhaili
+
+**Judul:** Hikayat Faqih Syam Penghimpun Fiqh Empat Mazhab: Syeikh Wahbah az-Zuhaili rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Dair 'Athiyyah lahirlah Wahbah az-Zuhaili, putera petani yang hafiz al-Qur'an.
+
+Syahdan menuntutlah ia ke al-Azhar, lalu pulang mengajar di Damsyik.
+
+Hatta dihimpunnya fiqh empat mazhab dengan dalilnya, dipelajari orang di serata dunia.
+
+Maka tamatlah Musim 28. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 28 · Episod 283
+#wahbahzuhaili #hikayatulama #mengenalulama #syam #fiqh
 ```
