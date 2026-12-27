@@ -1,0 +1,670 @@
+{
+ "v": 2,
+ "n": 274,
+ "slug": "ep274-syeikh-abdul-ghani-an-nabulusi",
+ "epLabel": "MUSIM 28 · EPISOD 274",
+ "epTitle": "Episod 274",
+ "seriesSub": "Musim kedua puluh lapan · bintang-bintang Negeri Syam",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Abdul Ghani an-Nabulusi",
+  "sub": "rahimahullah · Ulama besar Damsyik",
+  "medal": "عبد الغني النابلسي",
+  "bioAr": "عبد الغني بن إسماعيل النابلسي",
+  "hsize": 38
+ },
+ "fullname": "'Abdul Ghani bin Isma'il an-Nabulusi ad-Dimasyqi",
+ "bio": [
+  [
+   "Nama",
+   "'Abdul Ghani an-Nabulusi"
+  ],
+  [
+   "Lahir",
+   "1050 H · Damsyik"
+  ],
+  [
+   "Wafat",
+   "1143 H · Damsyik"
+  ],
+  [
+   "Mazhab",
+   "Hanafi"
+  ],
+  [
+   "Karya",
+   "Ratusan kitab"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Ratusan kitab",
+   "lahir",
+   "dari penanya."
+  ],
+  "globe": [
+   46.3,
+   28.5
+  ],
+  "points": [
+   [
+    36.29,
+    33.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    35.23,
+    31.78
+   ],
+   "label": "Baitul Maqdis · ziarah",
+   "hl": "275"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji 1105 H",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · 1143 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.3,
+   28.5,
+   330
+  ],
+  [
+   12.2,
+   41.3,
+   31.0,
+   330
+  ],
+  [
+   13.6,
+   36.29,
+   33.96,
+   330
+  ],
+  [
+   14.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   41.4,
+   36.29,
+   33.96,
+   5700
+  ],
+  [
+   42.4,
+   35.76,
+   32.64,
+   3723
+  ],
+  [
+   43.6,
+   35.23,
+   32.23,
+   5500
+  ],
+  [
+   59.4,
+   35.23,
+   32.23,
+   5600
+  ],
+  [
+   60.2,
+   37.53,
+   26.6,
+   1124
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   38.06,
+   27.46,
+   1027
+  ],
+  [
+   95.6,
+   36.29,
+   33.96,
+   5400
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DAMSYIK",
+   "items": [
+    [
+     21.5,
+     "Lahir di Damsyik, 1050 H"
+    ],
+    [
+     27.1,
+     "Keluarga ulama asal Nablus"
+    ],
+    [
+     32.8,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     38.4,
+     "Bapanya wafat ketika beliau masih muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar fiqh Hanafi, hadith dan bahasa"
+    ],
+    [
+     48.2,
+     "Mendalami tasawuf"
+    ],
+    [
+     52.8,
+     "Mengajar di Masjid Umawi ketika muda"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MENGEMBARA",
+   "items": [
+    [
+     61.8,
+     "Menziarahi Baitul Maqdis"
+    ],
+    [
+     66.7,
+     "Menunaikan haji, 1105 H"
+    ],
+    [
+     71.5,
+     "Singgah di Mesir dan Tripoli"
+    ],
+    [
+     76.4,
+     "Mencatat perjalanannya dalam kitab"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "RATUSAN KITAB",
+   "items": [
+    [
+     80.5,
+     "★ Mengarang ratusan kitab dan risalah"
+    ],
+    [
+     83.8,
+     "Al-Hadiqah an-Nadiyyah, syarah kitab al-Birgivi"
+    ],
+    [
+     87.1,
+     "Kitab indeks hadith, Dzakha'ir al-Mawarits"
+    ],
+    [
+     90.4,
+     "Kitab tafsir mimpi yang masyhur"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Menetap di Shalihiyyah, Damsyik"
+    ],
+    [
+     98.8,
+     "Wafat di Damsyik, 1143 H"
+    ],
+    [
+     103.2,
+     "★ Makamnya diziarahi hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1050 H",
+     "Lahir di Damsyik",
+     1
+    ],
+    [
+     "1105 H",
+     "Perjalanan haji",
+     1
+    ],
+    [
+     "1119 H",
+     "Berpindah ke Shalihiyyah"
+    ],
+    [
+     "1143 H",
+     "Syeikh an-Nabulusi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Bapanya, Isma'il|ulama Hanafi",
+    "Ulama Damsyik|guru-gurunya"
+   ],
+   "murid": [
+    "Ulama Damsyik|ramai muridnya",
+    "Ulama Syam|selepasnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh 'Abdul Ghani an-Nabulusi mengarang ratusan kitab dan risalah, antaranya al-Hadiqah an-Nadiyyah, syarah kitab ath-Thariqah al-Muhammadiyyah karya Imam al-Birgivi."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-HADIQAH AN-NADIYYAH",
+   "ar": "الحديقة الندية",
+   "tr": "\"Syarah kitab ath-Thariqah al-Muhammadiyyah karya Imam al-Birgivi.\"",
+   "src": "Karya Syeikh 'Abdul Ghani an-Nabulusi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الحديقة|الندية",
+     "Al-Hadiqah an-Nadiyyah",
+     "Akhlak",
+     0
+    ],
+    [
+     "ذخائر|المواريث",
+     "Dzakha'ir al-Mawarits",
+     "Indeks hadith",
+     1
+    ],
+    [
+     "الحقيقة|والمجاز",
+     "Al-Haqiqah wa al-Majaz",
+     "Catatan perjalanan",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 93,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1050 – 1143 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Isi umur dengan menulis ilmu",
+    "Pengembaraan menambah ilmu dan pengalaman",
+    "Warisan pena kekal selepas wafat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1050,
+  "end": 1143,
+  "unit": "H",
+  "markers": [
+   [
+    1050,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1143,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1050,
+   1105,
+   1119,
+   1143
+  ],
+  "keys": [
+   [
+    0,
+    1050
+   ],
+   [
+    21,
+    1050
+   ],
+   [
+    34,
+    1070
+   ],
+   [
+    43.6,
+    1090
+   ],
+   [
+    61.8,
+    1105
+   ],
+   [
+    80.5,
+    1119
+   ],
+   [
+    94.5,
+    1143
+   ],
+   [
+    120,
+    1143
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Syam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ"
+  ],
+  "tr": [
+   "\"Wahai Tuhan kami, ampunilah kami",
+   "dan saudara-saudara kami",
+   "yang mendahului kami dalam iman.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hasyr, ayat 10",
+  "next": {
+   "label": "EPISOD 275",
+   "lines": [
+    "Pencinta Rasulullah ﷺ",
+    "dari Palestin"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nRatusan kitab lahir dari penanya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lapan — Bintang-bintang Negeri Syam — episod dua ratus tujuh puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Abdul Ghani an-Nabulusi**, rahimahullah — ulama besar Damsyik."
+  ],
+  [
+   "Anak damsyik",
+   "0:21–0:42",
+   "Beliau lahir di Damsyik pada tahun seribu lima puluh Hijrah, dalam keluarga ulama asal Nablus, dan menghafal al-Qur'an sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1050 H: Lahir di Damsyik. 1105 H: Perjalanan haji. 1119 H: Berpindah ke Shalihiyyah. 1143 H: Syeikh an-Nabulusi wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar fiqh Hanafi, hadith dan bahasa, mendalami tasawuf, dan mengajar di Masjid Umawi ketika muda."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Bapanya, Isma'il, Ulama Damsyik. Antara murid beliau: Ulama Damsyik, Ulama Syam."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Syam."
+  ],
+  [
+   "Mengembara",
+   "1:00–1:20",
+   "Beliau menziarahi Baitul Maqdis, menunaikan haji pada tahun seribu seratus lima Hijrah, singgah di Mesir dan Tripoli, dan mencatat perjalanannya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh 'Abdul Ghani an-Nabulusi mengarang ratusan kitab dan risalah, antaranya al-Hadiqah an-Nadiyyah, syarah kitab ath-Thariqah al-Muhammadiyyah karya Imam al-Birgivi."
+  ],
+  [
+   "Ratusan kitab",
+   "1:20–1:34",
+   "Beliau mengarang ratusan kitab dan risalah, antaranya al-Hadiqah an-Nadiyyah, syarah kitab Imam al-Birgivi, dan kitab indeks hadith Dzakha'ir al-Mawarits."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menetap di Shalihiyyah, Damsyik, dan wafat di sana pada tahun seribu seratus empat puluh tiga Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Isi umur dengan menulis ilmu 2. Pengembaraan menambah ilmu dan pengalaman 3. Warisan pena kekal selepas wafat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\"* / /\nEpisod seterusnya: pencinta Rasulullah ﷺ dari Palestin."
+  ]
+ ],
+ "pron": "**an-Nabulusi** (an-Na-bu-lu-si), **Shalihiyyah** (Sha-li-hiy-yah).",
+ "notes": [
+  "Syeikh 'Abdul Ghani an-Nabulusi; lahir 1050 H (1641 M) di Damsyik; wafat 1143 H (1731 M).",
+  "*Al-Hadiqah an-Nadiyyah* mensyarah *ath-Thariqah al-Muhammadiyyah* karya Imam al-Birgivi (Ep 42).",
+  "Ayat al-Hasyr 10."
+ ],
+ "refs": "Al-Muradi, *Silk ad-Durar*; Elizabeth Sirriyeh, *Sufi Visionary of Ottoman Damascus*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nUlama besar Damsyik yang mengarang ratusan kitab, antaranya al-Hadiqah an-Nadiyyah, syarah kitab Imam al-Birgivi.\n\nInilah Syeikh 'Abdul Ghani an-Nabulusi rahimahullah.\n\n\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 274\nIkuti untuk episod seterusnya.\n\n#abdulghaninabulusi #damsyik #ulamasyam #hanafi #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Damsyik yang Mengarang Ratusan Kitab: Syeikh 'Abdul Ghani an-Nabulusi rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di negeri Damsyik lahirlah 'Abdul Ghani an-Nabulusi, zuriat ulama dari Nablus.\n\nSyahdan mengembaralah ia ke Baitul Maqdis, Mesir dan Tanah Hijaz.\n\nHatta dikarangnya ratusan kitab, dan makamnya di Shalihiyyah diziarahi orang.\n\n\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 274\n#nabulusi #hikayatulama #mengenalulama #damsyik #syam"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 274",
+  "ar": "عبد الغني بن إسماعيل النابلسي",
+  "t1": "Syeikh ",
+  "t2": "'Abdul Ghani an-Nabulusi",
+  "tag": "Ulama besar Damsyik",
+  "years": "1050 – 1143 H",
+  "doa": "rahimahullah",
+  "cam": [
+   37.53,
+   27.16,
+   1264
+  ],
+  "hl": [
+   "760",
+   "275",
+   "682"
+  ],
+  "pts": {
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Baitul Maqdis": [
+    35.23,
+    31.78
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Damsyik",
+   "Baitul Maqdis",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Damsyik": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baitul Maqdis": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
