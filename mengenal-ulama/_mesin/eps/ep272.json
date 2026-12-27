@@ -1,0 +1,615 @@
+{
+ "v": 2,
+ "n": 272,
+ "slug": "ep272-ummu-hani-al-hurriniyyah",
+ "epLabel": "MUSIM 27 · EPISOD 272",
+ "epTitle": "Episod 272",
+ "seriesSub": "Musim kedua puluh tujuh · mutiara Wanita Berilmu",
+ "name": {
+  "t1": "",
+  "t2": "Ummu Hani' al-Hurriniyyah",
+  "sub": "rahimahallah · Guru hadith Kaherah",
+  "medal": "أم هانئ الهورينية",
+  "bioAr": "أم هانئ مريم الهورينية",
+  "hsize": 38
+ },
+ "fullname": "Ummu Hani' Maryam binti Nuruddin al-Hurriniyyah",
+ "bio": [
+  [
+   "Nama",
+   "Ummu Hani' Maryam"
+  ],
+  [
+   "Lahir",
+   "778 H · Kaherah"
+  ],
+  [
+   "Wafat",
+   "871 H · Kaherah"
+  ],
+  [
+   "Hafal",
+   "Al-Qur'an sejak kecil"
+  ],
+  [
+   "Murid",
+   "As-Sakhawi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Ulama besar",
+   "belajar",
+   "daripadanya."
+  ],
+  "globe": [
+   41.2,
+   25.0
+  ],
+  "points": [
+   [
+    31.24,
+    30.04
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · mendengar hadith",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · mengajar",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 871 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   25.0,
+   330
+  ],
+  [
+   12.2,
+   36.22,
+   27.52,
+   330
+  ],
+  [
+   13.6,
+   31.24,
+   30.49,
+   330
+  ],
+  [
+   14.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   41.4,
+   31.24,
+   30.49,
+   5700
+  ],
+  [
+   42.4,
+   35.53,
+   25.73,
+   1058
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   35.53,
+   25.73,
+   1058
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KAHERAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kaherah, 778 H"
+    ],
+    [
+     29.9,
+     "Datuknya seorang qadhi dan alim"
+    ],
+    [
+     38.4,
+     "Menghafal al-Qur'an sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE MAKKAH",
+   "items": [
+    [
+     43.6,
+     "Dibawa datuknya ke Makkah"
+    ],
+    [
+     48.2,
+     "Mendengar hadith daripada ulama Makkah"
+    ],
+    [
+     52.8,
+     "Pulang dan terus belajar di Kaherah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "ILMU YANG LUAS",
+   "items": [
+    [
+     61.8,
+     "Belajar fiqh dan bahasa Arab"
+    ],
+    [
+     69.1,
+     "Menulis dengan baik"
+    ],
+    [
+     76.4,
+     "Menunaikan haji beberapa kali"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "GURU HADITH",
+   "items": [
+    [
+     80.5,
+     "Mengajar hadith berpuluh tahun"
+    ],
+    [
+     85.5,
+     "★ As-Sakhawi belajar daripadanya"
+    ],
+    [
+     90.4,
+     "Ulama Kaherah meminta ijazah daripadanya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah, 871 H"
+    ],
+    [
+     98.8,
+     "Usia lebih sembilan puluh tahun"
+    ],
+    [
+     103.2,
+     "★ Riwayat hidupnya ditulis as-Sakhawi"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "778 H",
+     "Lahir di Kaherah",
+     1
+    ],
+    [
+     "±785 H",
+     "Dibawa ke Makkah"
+    ],
+    [
+     "852 H",
+     "Ibnu Hajar al-'Asqalani wafat"
+    ],
+    [
+     "871 H",
+     "Ummu Hani' wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Datuknya|qadhi dan alim",
+    "Ulama Makkah|ketika kecil"
+   ],
+   "murid": [
+    "As-Sakhawi|Kaherah",
+    "Ulama Kaherah|ramai muridnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam as-Sakhawi belajar hadith daripada Ummu Hani' al-Hurriniyyah, dan menulis riwayat hidupnya dalam kitabnya tentang tokoh-tokoh kurun kesembilan Hijrah."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA AS-SAKHAWI",
+   "ar": "أم هانئ",
+   "tr": "\"Ramai ulama belajar daripadanya.\"",
+   "src": "Disebut dalam ad-Dau' al-Lami'"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حديث",
+     "Hadith riwayatnya",
+     "Diajarkan",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 93,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "778 – 871 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Datuk dan nenek turut mendidik cucu",
+    "Ilmu wanita diwarisi ulama besar",
+    "Istiqamah mengajar hingga usia lanjut"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 778,
+  "end": 871,
+  "unit": "H",
+  "markers": [
+   [
+    778,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    871,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   778,
+   852,
+   871
+  ],
+  "keys": [
+   [
+    0,
+    778
+   ],
+   [
+    21,
+    778
+   ],
+   [
+    34,
+    785
+   ],
+   [
+    43.6,
+    800
+   ],
+   [
+    61.8,
+    830
+   ],
+   [
+    80.5,
+    852
+   ],
+   [
+    94.5,
+    871
+   ],
+   [
+    120,
+    871
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu hadith"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ"
+  ],
+  "tr": [
+   "\"Allah meninggikan",
+   "orang beriman dan orang berilmu",
+   "beberapa darjat.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Mujadilah, ayat 11",
+  "next": {
+   "label": "EPISOD 273",
+   "lines": [
+    "Pengarang",
+    "at-Tafsir al-Bayani"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nUlama besar belajar daripadanya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tujuh, episod dua ratus tujuh puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Ummu Hani' al-Hurriniyyah**, rahimahallah — guru hadith Kaherah."
+  ],
+  [
+   "Anak kaherah",
+   "0:21–0:42",
+   "Beliau lahir di Kaherah pada tahun tujuh ratus tujuh puluh lapan Hijrah. Datuknya seorang qadhi dan alim, dan beliau menghafal al-Qur'an sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "778 H: Lahir di Kaherah. ±785 H: Dibawa ke Makkah. 852 H: Ibnu Hajar al-'Asqalani wafat. 871 H: Ummu Hani' wafat."
+  ],
+  [
+   "Ke makkah",
+   "0:42–0:56",
+   "Datuknya membawanya ke Makkah, dan di sana beliau mendengar hadith daripada ulama Makkah, lalu pulang dan terus belajar di Kaherah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Datuknya, Ulama Makkah. Antara murid beliau: As-Sakhawi, Ulama Kaherah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu hadith."
+  ],
+  [
+   "Ilmu yang luas",
+   "1:00–1:20",
+   "Beliau belajar fiqh dan bahasa Arab, menulis dengan baik, dan menunaikan haji beberapa kali."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam as-Sakhawi belajar hadith daripada Ummu Hani' al-Hurriniyyah, dan menulis riwayat hidupnya dalam kitabnya tentang tokoh-tokoh kurun kesembilan Hijrah."
+  ],
+  [
+   "Guru hadith",
+   "1:20–1:34",
+   "Beliau mengajar hadith berpuluh tahun. Imam as-Sakhawi belajar daripadanya, dan ulama Kaherah meminta ijazah daripadanya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah pada tahun lapan ratus tujuh puluh satu Hijrah, pada usia lebih sembilan puluh tahun."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Datuk dan nenek turut mendidik cucu 2. Ilmu wanita diwarisi ulama besar 3. Istiqamah mengajar hingga usia lanjut"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"* / /\nEpisod seterusnya: pengarang at-Tafsir al-Bayani."
+  ]
+ ],
+ "pron": "**Ummu Hani'** (Um-mu Ha-ni'), **al-Hurriniyyah** (al-Hur-ri-niy-yah).",
+ "notes": [
+  "Ummu Hani' Maryam binti Nuruddin al-Hurriniyyah; lahir 778 H; wafat 871 H di Kaherah.",
+  "Riwayat hidupnya dalam *ad-Dau' al-Lami'* oleh as-Sakhawi.",
+  "Ayat al-Mujadilah 11."
+ ],
+ "refs": "As-Sakhawi, *ad-Dau' al-Lami' li Ahl al-Qarn at-Tasi'*; Mohammad Akram Nadwi, *al-Muhaddithat*.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nMuhaddithah Kaherah yang dibawa datuknya ke Makkah ketika kecil, lalu mengajar hadith berpuluh tahun. Imam as-Sakhawi antara muridnya.\n\nInilah Ummu Hani' al-Hurriniyyah rahimahallah.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 272\nIkuti untuk episod seterusnya.\n\n#ummuhani #muhaddithah #kaherah #wanitaberilmu #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Muhaddithah Kaherah Guru Imam as-Sakhawi: Ummu Hani' al-Hurriniyyah rahimahallah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di negeri Kaherah lahirlah Ummu Hani' Maryam, dihafalnya al-Qur'an sejak kecil.\n\nSyahdan dibawa datuknya ke Makkah, lalu didengarnya hadith daripada ulama di sana.\n\nHatta mengajarlah ia berpuluh tahun, dan Imam as-Sakhawi berguru kepadanya.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 272\n#ummuhani #hikayatulama #mengenalulama #muhaddithah #kaherah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 272",
+  "ar": "أم هانئ مريم الهورينية",
+  "t1": "",
+  "t2": "Ummu Hani' al-Hurriniyyah",
+  "tag": "Guru hadith Kaherah",
+  "years": "778 – 871 H",
+  "doa": "rahimahallah",
+  "cam": [
+   35.53,
+   25.43,
+   1562
+  ],
+  "hl": [
+   "818",
+   "682"
+  ],
+  "pts": {
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Kaherah",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
