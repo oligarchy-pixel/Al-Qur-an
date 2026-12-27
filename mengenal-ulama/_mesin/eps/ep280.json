@@ -1,0 +1,583 @@
+{
+ "v": 2,
+ "n": 280,
+ "slug": "ep280-syeikh-hasan-habannakah",
+ "epLabel": "MUSIM 28 · EPISOD 280",
+ "epTitle": "Episod 280",
+ "seriesSub": "Musim kedua puluh lapan · bintang-bintang Negeri Syam",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Hasan Habannakah",
+  "sub": "rahimahullah · Pengasas Ma'had at-Taujih",
+  "medal": "حسن حبنكة",
+  "bioAr": "حسن حبنكة الميداني"
+ },
+ "fullname": "Hasan bin Marzuq Habannakah al-Maidani",
+ "bio": [
+  [
+   "Nama",
+   "Hasan Habannakah"
+  ],
+  [
+   "Lahir",
+   "1326 H · Damsyik"
+  ],
+  [
+   "Wafat",
+   "1398 H · Damsyik"
+  ],
+  [
+   "Guru",
+   "Badruddin al-Hasani"
+  ],
+  [
+   "Jasa",
+   "Ma'had at-Taujih"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Madrasahnya",
+   "melahirkan",
+   "ramai ulama Syam."
+  ],
+  "globe": [
+   46.3,
+   28.5
+  ],
+  "points": [
+   [
+    36.29,
+    33.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Maidan, Damsyik · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · berguru",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Maidan · Ma'had at-Taujih",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · 1398 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.3,
+   28.5,
+   330
+  ],
+  [
+   12.2,
+   41.3,
+   31.0,
+   330
+  ],
+  [
+   13.6,
+   36.29,
+   33.96,
+   330
+  ],
+  [
+   14.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   41.4,
+   36.29,
+   33.96,
+   5700
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   61.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   94,
+   36.29,
+   33.96,
+   6000
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MAIDAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di daerah Maidan, Damsyik, 1326 H"
+    ],
+    [
+     29.9,
+     "Keluarga sederhana"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID BADRUDDIN",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Syeikh Badruddin al-Hasani"
+    ],
+    [
+     48.2,
+     "Mendalami fiqh, hadith dan bahasa"
+    ],
+    [
+     52.8,
+     "Mula mengajar ketika muda"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MA'HAD AT-TAUJIH",
+   "items": [
+    [
+     61.8,
+     "★ Mengasaskan Ma'had at-Taujih al-Islami"
+    ],
+    [
+     66.7,
+     "Di daerah Maidan, Damsyik"
+    ],
+    [
+     71.5,
+     "Pelajar tinggal dan belajar di sana"
+    ],
+    [
+     76.4,
+     "Ramai lulusannya menjadi ulama"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SUARA ULAMA",
+   "items": [
+    [
+     80.5,
+     "Memimpin persatuan ulama Syam"
+    ],
+    [
+     85.5,
+     "Menasihati umat dan pemimpin"
+    ],
+    [
+     90.4,
+     "Dikenali berani menyatakan kebenaran"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Damsyik, 1398 H"
+    ],
+    [
+     98.8,
+     "Jenazahnya diiringi ramai orang"
+    ],
+    [
+     103.2,
+     "★ Anak dan muridnya meneruskan ma'hadnya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1326 H",
+     "Lahir di Damsyik",
+     1
+    ],
+    [
+     "1354 H",
+     "Gurunya, Badruddin, wafat"
+    ],
+    [
+     "±1365 H",
+     "Ma'had at-Taujih berkembang",
+     1
+    ],
+    [
+     "1398 H",
+     "Syeikh Hasan Habannakah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Badruddin al-Hasani|Damsyik",
+    "Ulama Maidan|guru awalnya"
+   ],
+   "murid": [
+    "Pelajar Ma'had at-Taujih|Damsyik",
+    "Ulama Syam|ramai muridnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh Hasan Habannakah mengasaskan Ma'had at-Taujih al-Islami di daerah Maidan, Damsyik. Ramai lulusannya menjadi ulama di Syam."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MA'HAD AT-TAUJIH",
+   "ar": "معهد التوجيه الإسلامي",
+   "tr": "\"Madrasah di Maidan yang melahirkan ramai ulama Syam.\"",
+   "src": "Diasaskan Syeikh Hasan Habannakah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "معهد|التوجيه",
+     "Ma'had at-Taujih",
+     "Damsyik",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 72,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1326 – 1398 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Bina madrasah untuk generasi akan datang",
+    "Murid meneruskan jalan gurunya",
+    "Ulama menjadi suara kebenaran"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1326,
+  "end": 1398,
+  "unit": "H",
+  "markers": [
+   [
+    1326,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1398,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1326,
+   1354,
+   1398
+  ],
+  "keys": [
+   [
+    0,
+    1326
+   ],
+   [
+    21,
+    1326
+   ],
+   [
+    34,
+    1340
+   ],
+   [
+    43.6,
+    1354
+   ],
+   [
+    61.8,
+    1365
+   ],
+   [
+    80.5,
+    1385
+   ],
+   [
+    94.5,
+    1398
+   ],
+   [
+    120,
+    1398
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Syam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ"
+  ],
+  "tr": [
+   "\"Mengapa tidak pergi",
+   "dari setiap golongan beberapa orang",
+   "untuk mendalami ilmu agama?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah at-Taubah, ayat 122",
+  "next": {
+   "label": "EPISOD 281",
+   "lines": [
+    "Guru Madrasah",
+    "Sya'baniyyah Halab"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nMadrasahnya melahirkan ramai ulama Syam."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lapan, episod dua ratus lapan puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Hasan Habannakah**, rahimahullah — pengasas Ma'had at-Taujih."
+  ],
+  [
+   "Anak maidan",
+   "0:21–0:42",
+   "Beliau lahir di daerah Maidan, Damsyik, pada tahun seribu tiga ratus dua puluh enam Hijrah, dalam keluarga sederhana, dan menuntut ilmu sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1326 H: Lahir di Damsyik. 1354 H: Gurunya, Badruddin, wafat. ±1365 H: Ma'had at-Taujih berkembang. 1398 H: Syeikh Hasan Habannakah wafat."
+  ],
+  [
+   "Murid badruddin",
+   "0:42–0:56",
+   "Beliau berguru kepada Syeikh Badruddin al-Hasani, mendalami fiqh, hadith dan bahasa, dan mula mengajar ketika muda."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Badruddin al-Hasani, Ulama Maidan. Antara murid beliau: Pelajar Ma'had at-Taujih, Ulama Syam."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Syam."
+  ],
+  [
+   "Ma'had at-taujih",
+   "1:00–1:20",
+   "Beliau mengasaskan Ma'had at-Taujih al-Islami di Maidan, tempat pelajar tinggal dan belajar. Ramai lulusannya menjadi ulama."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh Hasan Habannakah mengasaskan Ma'had at-Taujih al-Islami di daerah Maidan, Damsyik. Ramai lulusannya menjadi ulama di Syam."
+  ],
+  [
+   "Suara ulama",
+   "1:20–1:34",
+   "Beliau memimpin persatuan ulama Syam, menasihati umat dan pemimpin, dan dikenali berani menyatakan kebenaran."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Damsyik pada tahun seribu tiga ratus sembilan puluh lapan Hijrah. Anak dan muridnya meneruskan ma'hadnya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Bina madrasah untuk generasi akan datang 2. Murid meneruskan jalan gurunya 3. Ulama menjadi suara kebenaran"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"* / /\nEpisod seterusnya: guru Madrasah Sya'baniyyah Halab."
+  ]
+ ],
+ "pron": "**Habannakah** (Ha-ban-na-kah), **Maidan** (Mai-dan), **at-Taujih** (at-Tau-jih).",
+ "notes": [
+  "Syeikh Hasan Habannakah al-Maidani; lahir 1326 H (1908 M) di Damsyik; wafat 1398 H (1978 M).",
+  "Murid Syeikh Badruddin al-Hasani (Ep 277).",
+  "Ayat at-Taubah 122."
+ ],
+ "refs": "'Abdurrahman Habannakah al-Maidani, *al-Walid ad-Da'iyah al-Murabbi*; kajian sejarah ulama Damsyik.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nMurid Syeikh Badruddin al-Hasani yang mengasaskan Ma'had at-Taujih al-Islami di Damsyik. Ramai lulusannya menjadi ulama Syam.\n\nInilah Syeikh Hasan Habannakah rahimahullah.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 280\nIkuti untuk episod seterusnya.\n\n#hasanhabannakah #damsyik #madrasah #ulamasyam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Murid Muhaddith Syam Pembina Madrasah Maidan: Syeikh Hasan Habannakah rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di daerah Maidan di Damsyik lahirlah Hasan Habannakah, berguru ia kepada Syeikh Badruddin.\n\nSyahdan dibinanya Ma'had at-Taujih, tempat penuntut tinggal dan belajar.\n\nHatta lahirlah daripadanya ramai ulama Syam, meneruskan jalan gurunya.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 280\n#habannakah #hikayatulama #mengenalulama #damsyik #madrasah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 280",
+  "ar": "حسن حبنكة الميداني",
+  "t1": "Syeikh ",
+  "t2": "Hasan Habannakah",
+  "tag": "Pengasas Ma'had at-Taujih",
+  "years": "1326 – 1398 H",
+  "doa": "rahimahullah",
+  "cam": [
+   37.5,
+   34.6,
+   2600
+  ],
+  "hl": [
+   "760"
+  ],
+  "pts": {
+   "Damsyik": [
+    36.29,
+    33.51
+   ]
+  },
+  "route": [
+   "Damsyik"
+  ],
+  "star": "Damsyik",
+  "off": {
+   "Damsyik": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
