@@ -1,0 +1,659 @@
+{
+ "v": 2,
+ "n": 273,
+ "slug": "ep273-dr-aisyah-bint-asy-syathi",
+ "epLabel": "MUSIM 27 · EPISOD 273",
+ "epTitle": "Episod 273",
+ "seriesSub": "Musim kedua puluh tujuh · mutiara Wanita Berilmu",
+ "name": {
+  "t1": "",
+  "t2": "Bint asy-Syathi'",
+  "sub": "rahimahallah · Pengarang at-Tafsir al-Bayani",
+  "medal": "بنت الشاطئ",
+  "bioAr": "عائشة عبد الرحمن بنت الشاطئ",
+  "hsize": 40
+ },
+ "fullname": "Dr. 'Aisyah 'Abdurrahman, dikenali sebagai Bint asy-Syathi'",
+ "bio": [
+  [
+   "Nama",
+   "'Aisyah 'Abdurrahman"
+  ],
+  [
+   "Lahir",
+   "1331 H · Dumyat"
+  ],
+  [
+   "Wafat",
+   "1419 H · Kaherah"
+  ],
+  [
+   "Negeri",
+   "Mesir"
+  ],
+  [
+   "Karya",
+   "At-Tafsir al-Bayani"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Mentadabbur",
+   "bahasa",
+   "al-Qur'an."
+  ],
+  "globe": [
+   41.8,
+   26.4
+  ],
+  "points": [
+   [
+    31.81,
+    31.42
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.81,
+    31.42
+   ],
+   "label": "Dumyat · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · universiti",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    -5.0,
+    34.03
+   ],
+   "label": "Fes · al-Qarawiyyin",
+   "hl": "504"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 1419 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.8,
+   26.4,
+   330
+  ],
+  [
+   12.2,
+   36.8,
+   28.91,
+   330
+  ],
+  [
+   13.6,
+   31.81,
+   31.87,
+   330
+  ],
+  [
+   14.8,
+   31.81,
+   31.87,
+   5600
+  ],
+  [
+   41.4,
+   31.81,
+   31.87,
+   5700
+  ],
+  [
+   42.4,
+   31.52,
+   30.73,
+   4294
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   13.12,
+   32.03,
+   390
+  ],
+  [
+   61.8,
+   -5.0,
+   34.48,
+   5600
+  ],
+  [
+   94,
+   -5.0,
+   34.48,
+   6000
+  ],
+  [
+   94.8,
+   13.12,
+   32.03,
+   390
+  ],
+  [
+   95.6,
+   31.24,
+   30.49,
+   5400
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DUMYAT",
+   "items": [
+    [
+     21.5,
+     "Lahir di Dumyat, Mesir, 1331 H"
+    ],
+    [
+     29.9,
+     "Bapanya seorang guru lulusan al-Azhar"
+    ],
+    [
+     38.4,
+     "Menghafal al-Qur'an sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar di rumah dan di sekolah"
+    ],
+    [
+     48.2,
+     "Lulus dari Universiti Kaherah"
+    ],
+    [
+     52.8,
+     "Menulis dengan nama Bint asy-Syathi'"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AT-TAFSIR AL-BAYANI",
+   "items": [
+    [
+     61.8,
+     "★ Mengarang at-Tafsir al-Bayani lil-Qur'an"
+    ],
+    [
+     69.1,
+     "Mentadabbur makna kata dalam al-Qur'an"
+    ],
+    [
+     76.4,
+     "Menulis juga tentang isteri dan puteri Nabi ﷺ"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PENSYARAH",
+   "items": [
+    [
+     80.5,
+     "Pensyarah di Universiti 'Ain Syams"
+    ],
+    [
+     85.5,
+     "★ Mengajar bertahun-tahun di al-Qarawiyyin, Fes"
+    ],
+    [
+     90.4,
+     "Mengajar juga di negeri-negeri Arab lain"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Menerima Hadiah Raja Faisal"
+    ],
+    [
+     98.8,
+     "Wafat di Kaherah, 1419 H"
+    ],
+    [
+     103.2,
+     "Karyanya dikaji hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1331 H",
+     "Lahir di Dumyat",
+     1
+    ],
+    [
+     "1381 H",
+     "Jilid pertama at-Tafsir al-Bayani"
+    ],
+    [
+     "1415 H",
+     "Hadiah Raja Faisal"
+    ],
+    [
+     "1419 H",
+     "Bint asy-Syathi' wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Bapanya|guru lulusan al-Azhar",
+    "Amin al-Khuli|gurunya di universiti"
+   ],
+   "murid": [
+    "Pelajar 'Ain Syams|Kaherah",
+    "Pelajar al-Qarawiyyin|Fes"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Bint asy-Syathi' mengajar bertahun-tahun di Universiti al-Qarawiyyin di Fes, antara universiti tertua di dunia."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AT-TAFSIR AL-BAYANI",
+   "ar": "التفسير البياني للقرآن الكريم",
+   "tr": "\"Tafsir yang mentadabbur makna kata-kata al-Qur'an.\"",
+   "src": "Karya Bint asy-Syathi'"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "التفسير|البياني",
+     "At-Tafsir al-Bayani",
+     "Tafsir",
+     0
+    ],
+    [
+     "نساء|النبي",
+     "Nisa' an-Nabi",
+     "Sirah",
+     1
+    ],
+    [
+     "بنات|النبي",
+     "Banat an-Nabi",
+     "Sirah",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 88,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1331 – 1419 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Tadabbur bahasa al-Qur'an membuka makna",
+    "Gunakan pena untuk berkhidmat kepada al-Qur'an",
+    "Wanita boleh menjadi guru kepada umat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1331,
+  "end": 1419,
+  "unit": "H",
+  "markers": [
+   [
+    1331,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1419,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1331,
+   1381,
+   1415,
+   1419
+  ],
+  "keys": [
+   [
+    0,
+    1331
+   ],
+   [
+    21,
+    1331
+   ],
+   [
+    34,
+    1350
+   ],
+   [
+    43.6,
+    1381
+   ],
+   [
+    61.8,
+    1400
+   ],
+   [
+    80.5,
+    1415
+   ],
+   [
+    94.5,
+    1419
+   ],
+   [
+    120,
+    1419
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ن ۚ وَالْقَلَمِ وَمَا يَسْطُرُونَ"
+  ],
+  "tr": [
+   "\"Nun.",
+   "Demi pena",
+   "dan apa yang mereka tulis.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Qalam, ayat 1",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 27",
+   "lines": [
+    "Sepuluh wanita berilmu,",
+    "dari Madinah hingga Kaherah"
+   ],
+   "q": false,
+   "cta": "Musim 28: Bintang-bintang Negeri Syam. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nMentadabbur bahasa al-Qur'an."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh tujuh, episod dua ratus tujuh puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Bint asy-Syathi'**, rahimahallah — pengarang at-Tafsir al-Bayani."
+  ],
+  [
+   "Anak dumyat",
+   "0:21–0:42",
+   "Beliau lahir di Dumyat, Mesir, pada tahun seribu tiga ratus tiga puluh satu Hijrah. Bapanya seorang guru lulusan al-Azhar, dan beliau menghafal al-Qur'an sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1331 H: Lahir di Dumyat. 1381 H: Jilid pertama at-Tafsir al-Bayani. 1415 H: Hadiah Raja Faisal. 1419 H: Bint asy-Syathi' wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar di rumah dan di sekolah, lulus dari Universiti Kaherah, dan menulis dengan nama Bint asy-Syathi'."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Bapanya, Amin al-Khuli. Antara murid beliau: Pelajar 'Ain Syams, Pelajar al-Qarawiyyin."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "At-tafsir al-bayani",
+   "1:00–1:20",
+   "Beliau mengarang at-Tafsir al-Bayani yang mentadabbur makna kata dalam al-Qur'an, dan menulis juga tentang isteri dan puteri Nabi ﷺ."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Bint asy-Syathi' mengajar bertahun-tahun di Universiti al-Qarawiyyin di Fes, antara universiti tertua di dunia."
+  ],
+  [
+   "Pensyarah",
+   "1:20–1:34",
+   "Beliau menjadi pensyarah di Universiti 'Ain Syams, dan mengajar bertahun-tahun di al-Qarawiyyin, Fes."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menerima Hadiah Raja Faisal, lalu wafat di Kaherah pada tahun seribu empat ratus sembilan belas Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Tadabbur bahasa al-Qur'an membuka makna 2. Gunakan pena untuk berkhidmat kepada al-Qur'an 3. Wanita boleh menjadi guru kepada umat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Nun. Demi pena dan apa yang mereka tulis.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 27: sepuluh wanita berilmu, dari Madinah hingga Kaherah. Musim 28: Bintang-bintang Negeri Syam."
+  ]
+ ],
+ "pron": "**Bint asy-Syathi'** (Bint asy-Sya-thi'), **Dumyat** (Dum-yat), **al-Qarawiyyin** (al-Qa-ra-wiy-yin).",
+ "notes": [
+  "Dr. 'Aisyah 'Abdurrahman (Bint asy-Syathi'); lahir 1913 M (1331 H) di Dumyat; wafat 1998 M (1419 H) di Kaherah.",
+  "Hadiah Raja Faisal 1994 M (1415 H).",
+  "Ayat al-Qalam 1."
+ ],
+ "refs": "Bint asy-Syathi', *at-Tafsir al-Bayani lil-Qur'an al-Karim*; kajian tentang tafsir bayani moden.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nSarjana Mesir yang mengarang at-Tafsir al-Bayani, mentadabbur makna kata dalam al-Qur'an, dan mengajar bertahun-tahun di al-Qarawiyyin, Fes.\n\nInilah Bint asy-Syathi' rahimahallah.\n\n\"Nun. Demi pena dan apa yang mereka tulis.\"\n\nMengenal Ulama Dunia · Musim 27 · Episod 273 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#bintasysyathi #tafsir #mesir #wanitaberilmu #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Puteri Tepian Pantai yang Mentadabbur Bahasa al-Qur'an: Bint asy-Syathi' rahimahallah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Dumyat lahirlah 'Aisyah 'Abdurrahman, yang masyhur bernama Bint asy-Syathi'.\n\nSyahdan dikarangnya tafsir yang mentadabbur makna kata-kata al-Qur'an.\n\nHatta mengajarlah ia di Kaherah dan di al-Qarawiyyin, hingga dikenang umat.\n\nMaka tamatlah Musim 27. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 27 · Episod 273\n#bintasysyathi #hikayatulama #mengenalulama #tafsir #mesir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 273",
+  "ar": "عائشة عبد الرحمن بنت الشاطئ",
+  "t1": "",
+  "t2": "Bint asy-Syathi'",
+  "tag": "Pengarang tafsir",
+  "years": "1331 – 1419 H",
+  "doa": "rahimahallah",
+  "cam": [
+   13.4,
+   31.73,
+   669
+  ],
+  "hl": [
+   "818",
+   "504"
+  ],
+  "pts": {
+   "Dumyat": [
+    31.81,
+    31.42
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Fes": [
+    -5.0,
+    34.03
+   ]
+  },
+  "route": [
+   "Dumyat",
+   "Kaherah",
+   "Fes"
+  ],
+  "star": "Fes",
+  "off": {
+   "Dumyat": [
+    16,
+    8,
+    "left"
+   ],
+   "Kaherah": [
+    -14,
+    8,
+    "right"
+   ],
+   "Fes": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
