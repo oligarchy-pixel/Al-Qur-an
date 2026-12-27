@@ -1,0 +1,642 @@
+{
+ "v": 2,
+ "n": 276,
+ "slug": "ep276-syeikh-yusuf-an-nabhani",
+ "epLabel": "MUSIM 28 · EPISOD 276",
+ "epTitle": "Episod 276",
+ "seriesSub": "Musim kedua puluh lapan · bintang-bintang Negeri Syam",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Yusuf an-Nabhani",
+  "sub": "rahimahullah · Pengarang kitab selawat dan sirah",
+  "medal": "يوسف النبهاني",
+  "bioAr": "يوسف بن إسماعيل النبهاني"
+ },
+ "fullname": "Yusuf bin Isma'il an-Nabhani",
+ "bio": [
+  [
+   "Nama",
+   "Yusuf an-Nabhani"
+  ],
+  [
+   "Lahir",
+   "1265 H · Ijzim"
+  ],
+  [
+   "Wafat",
+   "1350 H · Beirut"
+  ],
+  [
+   "Pengajian",
+   "Al-Azhar"
+  ],
+  [
+   "Jawatan",
+   "Qadhi Beirut"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Penanya penuh",
+   "dengan cinta",
+   "kepada Rasulullah ﷺ."
+  ],
+  "globe": [
+   45.0,
+   27.6
+  ],
+  "points": [
+   [
+    34.95,
+    32.62
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    34.95,
+    32.62
+   ],
+   "label": "Ijzim, Palestin · tempat lahir",
+   "hl": "275"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · al-Azhar",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    35.5,
+    33.89
+   ],
+   "label": "Beirut · qadhi",
+   "hl": "422"
+  },
+  "d": {
+   "ll": [
+    35.5,
+    33.89
+   ],
+   "label": "Beirut · 1350 H",
+   "hl": "422"
+  }
+ },
+ "cams": [
+  [
+   0,
+   45.0,
+   27.6,
+   330
+  ],
+  [
+   12.2,
+   39.98,
+   30.11,
+   330
+  ],
+  [
+   13.6,
+   34.95,
+   33.07,
+   330
+  ],
+  [
+   14.8,
+   34.95,
+   33.07,
+   5600
+  ],
+  [
+   41.4,
+   34.95,
+   33.07,
+   5700
+  ],
+  [
+   42.4,
+   33.09,
+   31.33,
+   2301
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   33.37,
+   31.96,
+   1937
+  ],
+  [
+   61.8,
+   35.5,
+   34.34,
+   5600
+  ],
+  [
+   94,
+   35.5,
+   34.34,
+   6000
+  ],
+  [
+   120,
+   35.5,
+   34.34,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK PALESTIN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Ijzim, Palestin, 1265 H"
+    ],
+    [
+     29.9,
+     "Belajar al-Qur'an daripada bapanya"
+    ],
+    [
+     38.4,
+     "Menghafal al-Qur'an sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "AL-AZHAR",
+   "items": [
+    [
+     43.6,
+     "Berangkat ke al-Azhar ketika muda"
+    ],
+    [
+     48.2,
+     "Belajar beberapa tahun di Kaherah"
+    ],
+    [
+     52.8,
+     "Berguru kepada ulama besar Mesir"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI",
+   "items": [
+    [
+     61.8,
+     "Menjadi qadhi di beberapa negeri"
+    ],
+    [
+     69.1,
+     "★ Mengetuai mahkamah di Beirut bertahun-tahun"
+    ],
+    [
+     76.4,
+     "Dikenali adil dan warak"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KITAB CINTA",
+   "items": [
+    [
+     80.5,
+     "★ Mengarang Afdhal ash-Shalawat"
+    ],
+    [
+     83.8,
+     "Al-Anwar al-Muhammadiyyah, ringkasan sirah"
+    ],
+    [
+     87.1,
+     "Jami' Karamat al-Auliya'"
+    ],
+    [
+     90.4,
+     "Banyak syair pujian Nabi ﷺ"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Pulang menetap di kampungnya"
+    ],
+    [
+     98.8,
+     "Wafat pada tahun 1350 H"
+    ],
+    [
+     103.2,
+     "★ Kitab selawatnya dibaca hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1265 H",
+     "Lahir di Ijzim",
+     1
+    ],
+    [
+     "1283 H",
+     "Belajar di al-Azhar"
+    ],
+    [
+     "±1305 H",
+     "Qadhi di Beirut",
+     1
+    ],
+    [
+     "1350 H",
+     "Syeikh an-Nabhani wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibrahim as-Saqqa|al-Azhar",
+    "Ulama al-Azhar|Kaherah"
+   ],
+   "murid": [
+    "Pembaca kitabnya|seluruh dunia",
+    "Ulama Syam|selepasnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh Yusuf an-Nabhani mengarang banyak kitab selawat dan pujian kepada Rasulullah ﷺ, antaranya Afdhal ash-Shalawat 'ala Sayyid as-Sadat."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AFDHAL ASH-SHALAWAT",
+   "ar": "أفضل الصلوات على سيد السادات",
+   "tr": "\"Selawat-selawat terbaik ke atas penghulu segala penghulu ﷺ.\"",
+   "src": "Karya Syeikh Yusuf an-Nabhani"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أفضل|الصلوات",
+     "Afdhal ash-Shalawat",
+     "Selawat",
+     0
+    ],
+    [
+     "الأنوار|المحمدية",
+     "Al-Anwar al-Muhammadiyyah",
+     "Sirah",
+     1
+    ],
+    [
+     "جامع|كرامات الأولياء",
+     "Jami' Karamat al-Auliya'",
+     "Riwayat orang soleh",
+     2
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 85,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1265 – 1350 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Cinta Rasulullah ﷺ dizahirkan dengan amal dan pena",
+    "Keadilan ialah amanah seorang qadhi",
+    "Perbanyakkan selawat kepada Nabi ﷺ"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1265,
+  "end": 1350,
+  "unit": "H",
+  "markers": [
+   [
+    1265,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1350,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1265,
+   1283,
+   1350
+  ],
+  "keys": [
+   [
+    0,
+    1265
+   ],
+   [
+    21,
+    1265
+   ],
+   [
+    34,
+    1283
+   ],
+   [
+    43.6,
+    1295
+   ],
+   [
+    61.8,
+    1305
+   ],
+   [
+    80.5,
+    1330
+   ],
+   [
+    94.5,
+    1350
+   ],
+   [
+    120,
+    1350
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "Rasulullah ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ"
+  ],
+  "tr": [
+   "\"Dan tidaklah Kami mengutusmu",
+   "melainkan sebagai rahmat",
+   "bagi sekalian alam.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Anbiya', ayat 107",
+  "next": {
+   "label": "EPISOD 277",
+   "lines": [
+    "Pengarang",
+    "Mahasin at-Ta'wil"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nPenanya penuh dengan cinta kepada Rasulullah ﷺ."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lapan, episod dua ratus tujuh puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Yusuf an-Nabhani**, rahimahullah — pengarang kitab selawat dan sirah."
+  ],
+  [
+   "Anak palestin",
+   "0:21–0:42",
+   "Beliau lahir di Ijzim, Palestin, pada tahun seribu dua ratus enam puluh lima Hijrah, belajar al-Qur'an daripada bapanya, dan menghafalnya sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1265 H: Lahir di Ijzim. 1283 H: Belajar di al-Azhar. ±1305 H: Qadhi di Beirut. 1350 H: Syeikh an-Nabhani wafat."
+  ],
+  [
+   "Al-azhar",
+   "0:42–0:56",
+   "Ketika muda beliau berangkat ke al-Azhar, belajar beberapa tahun di Kaherah, dan berguru kepada ulama besar Mesir."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibrahim as-Saqqa, Ulama al-Azhar. Antara murid beliau: Pembaca kitabnya, Ulama Syam."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta Rasulullah ﷺ."
+  ],
+  [
+   "Qadhi",
+   "1:00–1:20",
+   "Beliau menjadi qadhi di beberapa negeri, lalu mengetuai mahkamah di Beirut bertahun-tahun. Beliau dikenali adil dan warak."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh Yusuf an-Nabhani mengarang banyak kitab selawat dan pujian kepada Rasulullah ﷺ, antaranya Afdhal ash-Shalawat 'ala Sayyid as-Sadat."
+  ],
+  [
+   "Kitab cinta",
+   "1:20–1:34",
+   "Beliau mengarang Afdhal ash-Shalawat, al-Anwar al-Muhammadiyyah, Jami' Karamat al-Auliya', dan banyak syair pujian Nabi ﷺ."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat pada tahun seribu tiga ratus lima puluh Hijrah. Kitab selawatnya dibaca hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Cinta Rasulullah ﷺ dizahirkan dengan amal dan pena 2. Keadilan ialah amanah seorang qadhi 3. Perbanyakkan selawat kepada Nabi ﷺ"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"* / /\nEpisod seterusnya: pengarang Mahasin at-Ta'wil."
+  ]
+ ],
+ "pron": "**an-Nabhani** (an-Nab-ha-ni), **Ijzim** (Ij-zim).",
+ "notes": [
+  "Syeikh Yusuf bin Isma'il an-Nabhani; lahir 1265 H (1849 M) di Ijzim, Palestin; wafat 1350 H (1932 M); terdapat perbezaan riwayat tentang tempat wafatnya.",
+  "Belajar di al-Azhar sekitar 1866–1873 M.",
+  "Ayat al-Anbiya' 107."
+ ],
+ "refs": "Az-Zirikli, *al-A'lam*; mukadimah cetakan *Afdhal ash-Shalawat*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUlama Palestin lulusan al-Azhar yang menjadi qadhi di Beirut, dan mengarang banyak kitab selawat serta pujian kepada Rasulullah ﷺ.\n\nInilah Syeikh Yusuf an-Nabhani rahimahullah.\n\n\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 276\nIkuti untuk episod seterusnya.\n\n#yusufannabhani #selawat #palestin #ulamasyam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Qadhi Beirut Pencinta Rasulullah: Syeikh Yusuf an-Nabhani rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Ijzim di Palestin lahirlah Yusuf an-Nabhani, lalu menuntut ia ke al-Azhar.\n\nSyahdan menjadilah ia qadhi di Beirut, adil lagi warak.\n\nHatta dikarangnya kitab-kitab selawat dan pujian, dibaca umat hingga kini.\n\n\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 276\n#nabhani #hikayatulama #mengenalulama #palestin #selawat"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 276",
+  "ar": "يوسف بن إسماعيل النبهاني",
+  "t1": "Syeikh ",
+  "t2": "Yusuf an-Nabhani",
+  "tag": "Pengarang kitab selawat",
+  "years": "1265 – 1350 H",
+  "doa": "rahimahullah",
+  "cam": [
+   33.37,
+   31.66,
+   2306
+  ],
+  "hl": [
+   "275",
+   "818",
+   "422"
+  ],
+  "pts": {
+   "Ijzim": [
+    34.95,
+    32.62
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Beirut": [
+    35.5,
+    33.89
+   ]
+  },
+  "route": [
+   "Ijzim",
+   "Kaherah",
+   "Beirut"
+  ],
+  "star": "Beirut",
+  "off": {
+   "Ijzim": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ],
+   "Beirut": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
