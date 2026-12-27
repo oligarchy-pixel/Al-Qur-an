@@ -1,0 +1,666 @@
+{
+ "v": 2,
+ "n": 281,
+ "slug": "ep281-syeikh-abdul-fattah-abu-ghuddah",
+ "epLabel": "MUSIM 28 · EPISOD 281",
+ "epTitle": "Episod 281",
+ "seriesSub": "Musim kedua puluh lapan · bintang-bintang Negeri Syam",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Abdul Fattah Abu Ghuddah",
+  "sub": "rahimahullah · Pencinta ilmu dan waktu",
+  "medal": "عبد الفتاح أبو غدة",
+  "bioAr": "عبد الفتاح أبو غدة الحلبي",
+  "hsize": 38
+ },
+ "fullname": "'Abdul Fattah bin Muhammad Abu Ghuddah al-Halabi",
+ "bio": [
+  [
+   "Nama",
+   "'Abdul Fattah Abu Ghuddah"
+  ],
+  [
+   "Lahir",
+   "1336 H · Halab"
+  ],
+  [
+   "Wafat",
+   "1417 H · Riyadh"
+  ],
+  [
+   "Pengajian",
+   "Al-Azhar"
+  ],
+  [
+   "Makam",
+   "Baqi', Madinah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Betapa berharganya",
+   "waktu",
+   "di sisi ulama."
+  ],
+  "globe": [
+   47.2,
+   31.2
+  ],
+  "points": [
+   [
+    37.16,
+    36.2
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    37.16,
+    36.2
+   ],
+   "label": "Halab · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · al-Azhar",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    46.72,
+    24.71
+   ],
+   "label": "Riyadh · mengajar",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · Baqi', 1417 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   47.2,
+   31.2,
+   330
+  ],
+  [
+   12.2,
+   42.18,
+   33.7,
+   330
+  ],
+  [
+   13.6,
+   37.16,
+   36.65,
+   330
+  ],
+  [
+   14.8,
+   37.16,
+   36.65,
+   5600
+  ],
+  [
+   41.4,
+   37.16,
+   36.65,
+   5700
+  ],
+  [
+   42.4,
+   34.2,
+   33.12,
+   1422
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   38.98,
+   27.38,
+   816
+  ],
+  [
+   61.8,
+   46.72,
+   25.16,
+   5600
+  ],
+  [
+   94,
+   46.72,
+   25.16,
+   6000
+  ],
+  [
+   94.8,
+   43.16,
+   24.59,
+   1645
+  ],
+  [
+   95.6,
+   39.61,
+   24.92,
+   5400
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK HALAB",
+   "items": [
+    [
+     21.5,
+     "Lahir di Halab, 1336 H"
+    ],
+    [
+     29.9,
+     "Keluarga peniaga kain"
+    ],
+    [
+     38.4,
+     "Belajar di madrasah syariah Halab"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DUA GURU",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Raghib at-Tabbakh"
+    ],
+    [
+     48.2,
+     "Belajar di al-Azhar"
+    ],
+    [
+     52.8,
+     "Berguru kepada al-Kautsari di Kaherah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PENTAHQIQ",
+   "items": [
+    [
+     61.8,
+     "Menyunting puluhan kitab ulama"
+    ],
+    [
+     66.7,
+     "★ Menulis Qimat az-Zaman 'inda al-'Ulama'"
+    ],
+    [
+     71.5,
+     "Shafahat min Shabr al-'Ulama'"
+    ],
+    [
+     76.4,
+     "Nota kakinya penuh faedah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "GURU BANYAK NEGERI",
+   "items": [
+    [
+     80.5,
+     "Mengajar di Halab"
+    ],
+    [
+     85.5,
+     "Mengajar di universiti di Riyadh"
+    ],
+    [
+     90.4,
+     "Menziarahi banyak negeri untuk mengajar"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Riyadh, 1417 H"
+    ],
+    [
+     98.8,
+     "★ Dikebumikan di Baqi', Madinah"
+    ],
+    [
+     103.2,
+     "Kitabnya terus dibaca penuntut ilmu"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1336 H",
+     "Lahir di Halab",
+     1
+    ],
+    [
+     "1363 H",
+     "Belajar di al-Azhar",
+     1
+    ],
+    [
+     "1385 H",
+     "Mula mengajar di Riyadh"
+    ],
+    [
+     "1417 H",
+     "Syeikh Abu Ghuddah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Raghib at-Tabbakh|Halab",
+    "Zahid al-Kautsari|Kaherah"
+   ],
+   "murid": [
+    "Pelajar Halab|dan Riyadh",
+    "Pembaca kitabnya|seluruh dunia"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh 'Abdul Fattah Abu Ghuddah menulis Qimat az-Zaman 'inda al-'Ulama', kitab tentang betapa ulama menjaga dan menghargai waktu."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "QIMAT AZ-ZAMAN",
+   "ar": "قيمة الزمن عند العلماء",
+   "tr": "\"Nilai waktu di sisi para ulama.\"",
+   "src": "Karya Syeikh 'Abdul Fattah Abu Ghuddah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "قيمة الزمن|عند العلماء",
+     "Qimat az-Zaman",
+     "Nilai waktu",
+     0
+    ],
+    [
+     "صفحات من|صبر العلماء",
+     "Shafahat min Shabr al-'Ulama'",
+     "Sabar ulama",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 81,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1336 – 1417 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Waktu ialah modal penuntut ilmu",
+    "Sabar dalam menuntut ilmu",
+    "Menyunting kitab ulama menghidupkan warisan"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1336,
+  "end": 1417,
+  "unit": "H",
+  "markers": [
+   [
+    1336,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1417,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1336,
+   1363,
+   1385,
+   1417
+  ],
+  "keys": [
+   [
+    0,
+    1336
+   ],
+   [
+    21,
+    1336
+   ],
+   [
+    34,
+    1355
+   ],
+   [
+    43.6,
+    1363
+   ],
+   [
+    61.8,
+    1385
+   ],
+   [
+    80.5,
+    1400
+   ],
+   [
+    94.5,
+    1417
+   ],
+   [
+    120,
+    1417
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Syam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Adakah sama",
+   "orang yang mengetahui",
+   "dengan orang yang tidak mengetahui?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah az-Zumar, ayat 9",
+  "next": {
+   "label": "EPISOD 282",
+   "lines": [
+    "Pengarang",
+    "al-Fiqh al-Islami wa Adillatuh"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nBetapa berharganya waktu di sisi ulama."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh lapan, episod dua ratus lapan puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Abdul Fattah Abu Ghuddah**, rahimahullah — pencinta ilmu dan waktu."
+  ],
+  [
+   "Anak halab",
+   "0:21–0:42",
+   "Beliau lahir di Halab pada tahun seribu tiga ratus tiga puluh enam Hijrah, dalam keluarga peniaga kain, dan belajar di madrasah syariah Halab."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1336 H: Lahir di Halab. 1363 H: Belajar di al-Azhar. 1385 H: Mula mengajar di Riyadh. 1417 H: Syeikh Abu Ghuddah wafat."
+  ],
+  [
+   "Dua guru",
+   "0:42–0:56",
+   "Beliau berguru kepada Syeikh Raghib at-Tabbakh, kemudian belajar di al-Azhar dan berguru kepada Syeikh Zahid al-Kautsari di Kaherah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Raghib at-Tabbakh, Zahid al-Kautsari. Antara murid beliau: Pelajar Halab, Pembaca kitabnya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Syam."
+  ],
+  [
+   "Pentahqiq",
+   "1:00–1:20",
+   "Beliau menyunting puluhan kitab ulama, dan menulis Qimat az-Zaman 'inda al-'Ulama' serta Shafahat min Shabr al-'Ulama'."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh 'Abdul Fattah Abu Ghuddah menulis Qimat az-Zaman 'inda al-'Ulama', kitab tentang betapa ulama menjaga dan menghargai waktu."
+  ],
+  [
+   "Guru banyak negeri",
+   "1:20–1:34",
+   "Beliau mengajar di Halab, di universiti di Riyadh, dan menziarahi banyak negeri untuk mengajar."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Riyadh pada tahun seribu empat ratus tujuh belas Hijrah, dan dikebumikan di Baqi', Madinah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Waktu ialah modal penuntut ilmu 2. Sabar dalam menuntut ilmu 3. Menyunting kitab ulama menghidupkan warisan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"* / /\nEpisod seterusnya: pengarang al-Fiqh al-Islami wa Adillatuh."
+  ]
+ ],
+ "pron": "**Abu Ghuddah** (A-bu Ghud-dah), **Qimat az-Zaman** (Qi-mat az-Za-man).",
+ "notes": [
+  "Syeikh 'Abdul Fattah Abu Ghuddah; lahir 1336 H (1917 M) di Halab; wafat 1417 H (1997 M) di Riyadh; dikebumikan di Baqi'.",
+  "Murid Raghib at-Tabbakh (Ep 279) dan Zahid al-Kautsari (Ep 243).",
+  "Ayat az-Zumar 9."
+ ],
+ "refs": "Muhammad Ali al-Hasyimi, *'Abdul Fattah Abu Ghuddah kama 'Araftuhu*; az-Zirikli (lanjutan *al-A'lam*).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama Halab, murid Raghib at-Tabbakh dan Zahid al-Kautsari, yang menulis Qimat az-Zaman 'inda al-'Ulama' dan dikebumikan di Baqi'.\n\nInilah Syeikh 'Abdul Fattah Abu Ghuddah rahimahullah.\n\n\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 281\nIkuti untuk episod seterusnya.\n\n#abdulfattahabughuddah #halab #ulamasyam #nilaiwaktu #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Halab yang Mengajar Nilai Waktu: Syeikh 'Abdul Fattah Abu Ghuddah rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Halab lahirlah 'Abdul Fattah Abu Ghuddah, berguru ia kepada Raghib at-Tabbakh.\n\nSyahdan menuntutlah ia ke al-Azhar, berguru kepada al-Kautsari.\n\nHatta dikarangnya kitab tentang nilai waktu, lalu dikebumikan di Baqi' yang mulia.\n\n\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"\n\nMengenal Ulama Dunia · Musim 28 · Episod 281\n#abughuddah #hikayatulama #mengenalulama #halab #syam"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 281",
+  "ar": "عبد الفتاح أبو غدة الحلبي",
+  "t1": "Syeikh ",
+  "t2": "'Abdul Fattah Abu Ghuddah",
+  "tag": "Pencinta ilmu dan waktu",
+  "years": "1336 – 1417 H",
+  "doa": "rahimahullah",
+  "cam": [
+   38.98,
+   30.04,
+   1277
+  ],
+  "hl": [
+   "760",
+   "818",
+   "682"
+  ],
+  "pts": {
+   "Halab": [
+    37.16,
+    36.2
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Riyadh": [
+    46.72,
+    24.71
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Halab",
+   "Kaherah",
+   "Riyadh",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Halab": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ],
+   "Riyadh": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
