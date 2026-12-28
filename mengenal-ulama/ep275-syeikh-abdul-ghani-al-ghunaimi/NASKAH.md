@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 275: Syeikh 'Abdul Ghani al-Ghunaimi rahimahullah
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±228
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±230
 
 ## Cara merakam
 
@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui."* / /
-> Episod seterusnya: muhaddith negeri Syam. / /
+> Episod seterusnya: pencinta Rasulullah ﷺ dari Palestin. / /
 
 ---
 
