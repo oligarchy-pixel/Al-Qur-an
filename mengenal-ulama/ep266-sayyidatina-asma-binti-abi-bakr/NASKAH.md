@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 266: Sayyidatina Asma' radhiyallahu 'anha
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±239
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±240
 
 ## Cara merakam
 
@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami."* / /
-> Episod seterusnya: hafizah dari Basrah. / /
+> Episod seterusnya: murid 'Aisyah, guru az-Zuhri. / /
 
 ---
 
