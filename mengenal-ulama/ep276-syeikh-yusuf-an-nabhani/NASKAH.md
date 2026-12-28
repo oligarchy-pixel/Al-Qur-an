@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam."* / /
-> Episod seterusnya: pengarang Mahasin at-Ta'wil. / /
+> Episod seterusnya: muhaddith negeri Syam. / /
 
 ---
 
