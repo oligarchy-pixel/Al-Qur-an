@@ -1,0 +1,650 @@
+{
+ "v": 2,
+ "n": 299,
+ "slug": "ep299-sayyid-muhammad-utsman-al-mirghani",
+ "epLabel": "MUSIM 30 · EPISOD 299",
+ "epTitle": "Episod 299",
+ "seriesSub": "Musim ketiga puluh · cahaya Afrika II",
+ "name": {
+  "t1": "Sayyid ",
+  "t2": "Muhammad 'Utsman al-Mirghani",
+  "sub": "rahimahullah · Pendakwah Sudan",
+  "medal": "محمد عثمان الميرغني",
+  "bioAr": "محمد عثمان الميرغني الختم",
+  "hsize": 34
+ },
+ "fullname": "Muhammad 'Utsman bin Muhammad Abi Bakr al-Mirghani al-Khatim",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad 'Utsman al-Mirghani"
+  ],
+  [
+   "Lahir",
+   "1208 H · Taif"
+  ],
+  [
+   "Wafat",
+   "1268 H · Taif"
+  ],
+  [
+   "Guru",
+   "Ahmad bin Idris"
+  ],
+  [
+   "Jasa",
+   "Dakwah di Sudan"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Dari Taif",
+   "berdakwah",
+   "hingga ke Sudan."
+  ],
+  "globe": [
+   50.4,
+   16.3
+  ],
+  "points": [
+   [
+    40.42,
+    21.27
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    40.42,
+    21.27
+   ],
+   "label": "Taif · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · berguru",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    30.2,
+    13.2
+   ],
+   "label": "Kordofan · berdakwah",
+   "hl": "729"
+  },
+  "d": {
+   "ll": [
+    40.42,
+    21.27
+   ],
+   "label": "Taif · 1268 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   50.4,
+   16.3,
+   330
+  ],
+  [
+   12.2,
+   45.41,
+   18.79,
+   330
+  ],
+  [
+   13.6,
+   40.42,
+   21.72,
+   330
+  ],
+  [
+   14.8,
+   40.42,
+   21.72,
+   5600
+  ],
+  [
+   41.4,
+   40.42,
+   21.72,
+   5700
+  ],
+  [
+   42.4,
+   40.12,
+   21.34,
+   4800
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   35.02,
+   17.31,
+   1023
+  ],
+  [
+   61.8,
+   30.2,
+   13.65,
+   5600
+  ],
+  [
+   94,
+   30.2,
+   13.65,
+   6000
+  ],
+  [
+   94.8,
+   35.31,
+   17.23,
+   998
+  ],
+  [
+   95.6,
+   40.42,
+   21.72,
+   5400
+  ],
+  [
+   120,
+   40.42,
+   21.72,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK TAIF",
+   "items": [
+    [
+     21.5,
+     "Lahir di Taif, 1208 H"
+    ],
+    [
+     29.9,
+     "Keluarga berketurunan Rasulullah ﷺ"
+    ],
+    [
+     38.4,
+     "Menghafal al-Qur'an sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERGURU DI MAKKAH",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Syeikh Ahmad bin Idris"
+    ],
+    [
+     48.2,
+     "Mendalami hadith dan tasawuf"
+    ],
+    [
+     52.8,
+     "Diutus gurunya berdakwah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KE SUDAN",
+   "items": [
+    [
+     61.8,
+     "Belayar ke Mesir dan Sudan"
+    ],
+    [
+     69.1,
+     "Berdakwah di Kordofan dan Sennar"
+    ],
+    [
+     76.4,
+     "★ Ramai yang memeluk Islam dan bertaubat"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KHATMIYYAH",
+   "items": [
+    [
+     80.5,
+     "Mengasaskan Tarekat Khatmiyyah"
+    ],
+    [
+     85.5,
+     "Mengarang kitab selawat dan tafsir"
+    ],
+    [
+     90.4,
+     "Puteranya, al-Hasan, meneruskan di Kassala"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Pulang ke Hijaz"
+    ],
+    [
+     98.8,
+     "Wafat di Taif, 1268 H"
+    ],
+    [
+     103.2,
+     "Pengikutnya ramai di Sudan dan Eritrea"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1208 H",
+     "Lahir di Taif",
+     1
+    ],
+    [
+     "±1232 H",
+     "Berdakwah di Sudan",
+     1
+    ],
+    [
+     "1253 H",
+     "Gurunya, Ahmad bin Idris, wafat"
+    ],
+    [
+     "1268 H",
+     "Wafat di Taif",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ahmad bin Idris|Makkah"
+   ],
+   "murid": [
+    "Al-Hasan al-Mirghani|puteranya",
+    "Pengikut di Sudan|ramai"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Sayyid Muhammad 'Utsman al-Mirghani diutus gurunya, Syeikh Ahmad bin Idris, berdakwah di Sudan, dan ramai yang menerima dakwahnya di Kordofan dan Sennar."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "TAJ AT-TAFASIR",
+   "ar": "تاج التفاسير",
+   "tr": "\"Tafsir al-Qur'an karya Sayyid al-Mirghani.\"",
+   "src": "Sayyid Muhammad 'Utsman al-Mirghani"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "تاج|التفاسير",
+     "Taj at-Tafasir",
+     "Tafsir",
+     0
+    ],
+    [
+     "مجموع|الأوراد",
+     "Majmu' al-Awrad",
+     "Zikir dan selawat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 60,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1208 – 1268 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Taat kepada guru dalam dakwah",
+    "Dakwah merentasi laut",
+    "Zikir dan selawat menghidupkan hati"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1208,
+  "end": 1268,
+  "unit": "H",
+  "markers": [
+   [
+    1208,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1268,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1208,
+   1232,
+   1253,
+   1268
+  ],
+  "keys": [
+   [
+    0,
+    1208
+   ],
+   [
+    21,
+    1208
+   ],
+   [
+    34,
+    1225
+   ],
+   [
+    43.6,
+    1232
+   ],
+   [
+    61.8,
+    1253
+   ],
+   [
+    80.5,
+    1260
+   ],
+   [
+    94.5,
+    1268
+   ],
+   [
+    120,
+    1268
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Afrika"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَنْ أَحْسَنُ قَوْلًا مِّمَّن دَعَا إِلَى اللَّهِ"
+  ],
+  "tr": [
+   "\"Siapakah yang lebih baik perkataannya",
+   "daripada orang yang",
+   "menyeru kepada Allah?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Fussilat, ayat 33",
+  "next": {
+   "label": "EPISOD 300",
+   "lines": [
+    "Pendakwah",
+    "dari Somalia"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nDari Taif berdakwah hingga ke Sudan."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh, episod dua ratus sembilan puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Sayyid Muhammad 'Utsman al-Mirghani**, rahimahullah — pendakwah Sudan."
+  ],
+  [
+   "Anak taif",
+   "0:21–0:42",
+   "Beliau lahir di Taif pada tahun seribu dua ratus lapan Hijrah, dalam keluarga berketurunan Rasulullah ﷺ, dan menghafal al-Qur'an sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1208 H: Lahir di Taif. ±1232 H: Berdakwah di Sudan. 1253 H: Gurunya, Ahmad bin Idris, wafat. 1268 H: Wafat di Taif."
+  ],
+  [
+   "Berguru di makkah",
+   "0:42–0:56",
+   "Beliau berguru kepada Syeikh Ahmad bin Idris di Makkah, mendalami hadith dan tasawuf, lalu diutus gurunya berdakwah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ahmad bin Idris. Antara murid beliau: Al-Hasan al-Mirghani, Pengikut di Sudan."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Afrika."
+  ],
+  [
+   "Ke sudan",
+   "1:00–1:20",
+   "Beliau belayar ke Mesir dan Sudan, berdakwah di Kordofan dan Sennar, dan ramai yang menerima dakwahnya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Sayyid Muhammad 'Utsman al-Mirghani diutus gurunya, Syeikh Ahmad bin Idris, berdakwah di Sudan, dan ramai yang menerima dakwahnya di Kordofan dan Sennar."
+  ],
+  [
+   "Khatmiyyah",
+   "1:20–1:34",
+   "Beliau mengasaskan Tarekat Khatmiyyah, mengarang kitab selawat dan tafsir Taj at-Tafasir. Puteranya, al-Hasan, meneruskan usahanya di Kassala."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau pulang ke Hijaz dan wafat di Taif pada tahun seribu dua ratus enam puluh lapan Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Taat kepada guru dalam dakwah 2. Dakwah merentasi laut 3. Zikir dan selawat menghidupkan hati"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Siapakah yang lebih baik perkataannya daripada orang yang menyeru kepada Allah?\"* / /\nEpisod seterusnya: pendakwah dari Somalia."
+  ]
+ ],
+ "pron": "**al-Mirghani** (al-Mir-gha-ni), **Kordofan** (Kor-do-fan).",
+ "notes": [
+  "Sayyid Muhammad 'Utsman al-Mirghani; lahir 1208 H (1793 M) di Taif; wafat 1268 H (1852 M) di Taif.",
+  "Murid Syeikh Ahmad bin Idris; dakwah ke Sudan sekitar 1230-an H.",
+  "Ayat Fussilat 33."
+ ],
+ "refs": "R. S. O'Fahey, *Enigmatic Saint: Ahmad ibn Idris*; J. Spencer Trimingham, *Islam in the Sudan*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUlama dari Taif, murid Syeikh Ahmad bin Idris, yang diutus berdakwah di Sudan dan mengarang tafsir Taj at-Tafasir.\n\nInilah Sayyid Muhammad 'Utsman al-Mirghani rahimahullah.\n\n\"Siapakah yang lebih baik perkataannya daripada orang yang menyeru kepada Allah?\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 299\nIkuti untuk episod seterusnya.\n\n#mirghani #sudan #khatmiyyah #ulamaafrika #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pendakwah dari Taif ke Negeri Sudan: Sayyid Muhammad 'Utsman al-Mirghani rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Taif lahirlah Muhammad 'Utsman al-Mirghani, zuriat Rasulullah ﷺ.\n\nSyahdan diutuslah ia oleh gurunya belayar ke Sudan, menyeru manusia kepada Allah.\n\nHatta pulanglah ia ke Taif, dan pengikutnya ramai di Sudan hingga kini.\n\n\"Siapakah yang lebih baik perkataannya daripada orang yang menyeru kepada Allah?\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 299\n#mirghani #hikayatulama #mengenalulama #sudan #afrika"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 299",
+  "ar": "محمد عثمان الميرغني الختم",
+  "t1": "Sayyid ",
+  "t2": "Muhammad 'Utsman al-Mirghani",
+  "tag": "Pendakwah Sudan",
+  "years": "1208 – 1268 H",
+  "doa": "rahimahullah",
+  "cam": [
+   35.31,
+   17.01,
+   1605
+  ],
+  "hl": [
+   "682",
+   "729"
+  ],
+  "pts": {
+   "Taif": [
+    40.42,
+    21.27
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Kordofan": [
+    30.2,
+    13.2
+   ]
+  },
+  "route": [
+   "Taif",
+   "Makkah",
+   "Kordofan"
+  ],
+  "star": "Kordofan",
+  "off": {
+   "Taif": [
+    16,
+    8,
+    "left"
+   ],
+   "Makkah": [
+    -14,
+    8,
+    "right"
+   ],
+   "Kordofan": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

@@ -1,0 +1,587 @@
+{
+ "v": 2,
+ "n": 291,
+ "slug": "ep291-syeikh-hasanain-makhluf",
+ "epLabel": "MUSIM 29 · EPISOD 291",
+ "epTitle": "Episod 291",
+ "seriesSub": "Musim kedua puluh sembilan · bintang-bintang al-Azhar",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Hasanain Makhluf",
+  "sub": "rahimahullah · Mufti Mesir, pengarang Kalimat al-Qur'an",
+  "medal": "حسنين مخلوف",
+  "bioAr": "حسنين محمد مخلوف"
+ },
+ "fullname": "Hasanain bin Muhammad Hasanain Makhluf al-'Adawi",
+ "bio": [
+  [
+   "Nama",
+   "Hasanain Makhluf"
+  ],
+  [
+   "Lahir",
+   "1307 H · Kaherah"
+  ],
+  [
+   "Wafat",
+   "1410 H · Kaherah"
+  ],
+  [
+   "Jawatan",
+   "Mufti Mesir"
+  ],
+  [
+   "Karya",
+   "Kalimat al-Qur'an"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Kitab kecil",
+   "yang menjelaskan",
+   "kalimah al-Qur'an."
+  ],
+  "globe": [
+   41.2,
+   25.0
+  ],
+  "points": [
+   [
+    31.24,
+    30.04
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Al-Azhar · menuntut ilmu",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · Mufti Mesir",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 1410 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   25.0,
+   330
+  ],
+  [
+   12.2,
+   36.22,
+   27.52,
+   330
+  ],
+  [
+   13.6,
+   31.24,
+   30.49,
+   330
+  ],
+  [
+   14.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   41.4,
+   31.24,
+   30.49,
+   5700
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ULAMA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kaherah, 1307 H"
+    ],
+    [
+     29.9,
+     "Putera Syeikh Muhammad Hasanain Makhluf"
+    ],
+    [
+     38.4,
+     "Menghafal al-Qur'an sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "AL-AZHAR",
+   "items": [
+    [
+     43.6,
+     "Belajar di al-Azhar"
+    ],
+    [
+     48.2,
+     "Belajar juga di sekolah kehakiman"
+    ],
+    [
+     52.8,
+     "Menjadi qadhi syariah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUFTI MESIR",
+   "items": [
+    [
+     61.8,
+     "★ Menjadi Mufti Mesir, 1365 H"
+    ],
+    [
+     69.1,
+     "Kali kedua, 1371 H"
+    ],
+    [
+     76.4,
+     "Ribuan fatwa dikeluarkan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KITAB-KITABNYA",
+   "items": [
+    [
+     80.5,
+     "★ Kalimat al-Qur'an: Tafsir wa Bayan"
+    ],
+    [
+     85.5,
+     "Shafwat al-Bayan li Ma'ani al-Qur'an"
+    ],
+    [
+     90.4,
+     "Kitab kecil yang dibawa ramai pelajar"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Hidup hingga usia seratus tahun"
+    ],
+    [
+     98.8,
+     "Wafat di Kaherah, 1410 H"
+    ],
+    [
+     103.2,
+     "Menerima Hadiah Raja Faisal"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1307 H",
+     "Lahir di Kaherah",
+     1
+    ],
+    [
+     "1365 H",
+     "Mufti Mesir kali pertama",
+     1
+    ],
+    [
+     "1371 H",
+     "Mufti Mesir kali kedua"
+    ],
+    [
+     "1410 H",
+     "Syeikh Hasanain Makhluf wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Muhammad Hasanain Makhluf|bapanya",
+    "Ulama al-Azhar|Kaherah"
+   ],
+   "murid": [
+    "Pelajar al-Azhar|ramai muridnya",
+    "Pembaca kitabnya|seluruh dunia"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Kitab Kalimat al-Qur'an: Tafsir wa Bayan karya Syeikh Hasanain Makhluf menjelaskan makna kalimah-kalimah al-Qur'an secara ringkas, dan dibawa ramai pelajar di tepi mushaf."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KALIMAT AL-QUR'AN",
+   "ar": "كلمات القرآن تفسير وبيان",
+   "tr": "\"Penjelasan ringkas makna kalimah-kalimah al-Qur'an.\"",
+   "src": "Karya Syeikh Hasanain Makhluf"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "كلمات|القرآن",
+     "Kalimat al-Qur'an",
+     "Makna kalimah",
+     0
+    ],
+    [
+     "صفوة|البيان",
+     "Shafwat al-Bayan",
+     "Tafsir",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 103,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1307 – 1410 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Fahami makna kalimah al-Qur'an",
+    "Kitab kecil boleh memberi manfaat besar",
+    "Umur panjang dalam khidmat ilmu"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1307,
+  "end": 1410,
+  "unit": "H",
+  "markers": [
+   [
+    1307,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1410,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1307,
+   1365,
+   1371,
+   1410
+  ],
+  "keys": [
+   [
+    0,
+    1307
+   ],
+   [
+    21,
+    1307
+   ],
+   [
+    34,
+    1330
+   ],
+   [
+    43.6,
+    1350
+   ],
+   [
+    61.8,
+    1365
+   ],
+   [
+    80.5,
+    1371
+   ],
+   [
+    94.5,
+    1410
+   ],
+   [
+    120,
+    1410
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ"
+  ],
+  "tr": [
+   "\"Dan sesungguhnya Kami",
+   "telah memudahkan al-Qur'an",
+   "untuk peringatan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Qamar, ayat 17",
+  "next": {
+   "label": "EPISOD 292",
+   "lines": [
+    "Qari",
+    "yang suaranya",
+    "dikenali dunia"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nKitab kecil yang menjelaskan kalimah al-Qur'an."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh sembilan, episod dua ratus sembilan puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Hasanain Makhluf**, rahimahullah — mufti Mesir, pengarang Kalimat al-Qur'an."
+  ],
+  [
+   "Anak ulama",
+   "0:21–0:42",
+   "Beliau lahir di Kaherah pada tahun seribu tiga ratus tujuh Hijrah, putera Syeikh Muhammad Hasanain Makhluf, dan menghafal al-Qur'an sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1307 H: Lahir di Kaherah. 1365 H: Mufti Mesir kali pertama. 1371 H: Mufti Mesir kali kedua. 1410 H: Syeikh Hasanain Makhluf wafat."
+  ],
+  [
+   "Al-azhar",
+   "0:42–0:56",
+   "Beliau belajar di al-Azhar dan di sekolah kehakiman, lalu menjadi qadhi syariah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Muhammad Hasanain Makhluf, Ulama al-Azhar. Antara murid beliau: Pelajar al-Azhar, Pembaca kitabnya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Mufti mesir",
+   "1:00–1:20",
+   "Beliau menjadi Mufti Mesir pada tahun seribu tiga ratus enam puluh lima Hijrah, dan kali kedua pada tahun seribu tiga ratus tujuh puluh satu Hijrah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Kitab Kalimat al-Qur'an: Tafsir wa Bayan karya Syeikh Hasanain Makhluf menjelaskan makna kalimah-kalimah al-Qur'an secara ringkas, dan dibawa ramai pelajar di tepi mushaf."
+  ],
+  [
+   "Kitab-kitabnya",
+   "1:20–1:34",
+   "Beliau mengarang Kalimat al-Qur'an: Tafsir wa Bayan dan Shafwat al-Bayan li Ma'ani al-Qur'an. Kitab kecilnya dibawa ramai pelajar."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau hidup hingga usia seratus tahun, lalu wafat di Kaherah pada tahun seribu empat ratus sepuluh Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Fahami makna kalimah al-Qur'an 2. Kitab kecil boleh memberi manfaat besar 3. Umur panjang dalam khidmat ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"* / /\nEpisod seterusnya: qari yang suaranya dikenali dunia."
+  ]
+ ],
+ "pron": "**Hasanain** (Ha-sa-nain), **Makhluf** (Makh-luf).",
+ "notes": [
+  "Syeikh Hasanain Muhammad Makhluf; lahir 1307 H (1890 M) di Kaherah; wafat 1410 H (1990 M).",
+  "Mufti Mesir 1946–1950 M dan 1952–1954 M.",
+  "Ayat al-Qamar 17."
+ ],
+ "refs": "Senarai Mufti Mesir (Dar al-Ifta'); mukadimah cetakan *Kalimat al-Qur'an*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nMufti Mesir dua kali yang mengarang Kalimat al-Qur'an: Tafsir wa Bayan, kitab kecil yang menjelaskan makna kalimah al-Qur'an.\n\nInilah Syeikh Hasanain Makhluf rahimahullah.\n\n\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 291\nIkuti untuk episod seterusnya.\n\n#hasanainmakhluf #kalimatalquran #muftimesir #ulamamesir #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Mufti Mesir Penjelas Kalimah al-Qur'an: Syeikh Hasanain Makhluf rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Kaherah lahirlah Hasanain Makhluf, putera seorang alim besar.\n\nSyahdan menjadilah ia Mufti Mesir dua kali, mengeluarkan ribuan fatwa.\n\nHatta dikarangnya kitab kecil menjelaskan kalimah al-Qur'an, dibawa penuntut di tepi mushaf.\n\n\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 291\n#makhluf #hikayatulama #mengenalulama #mesir #alquran"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 291",
+  "ar": "حسنين محمد مخلوف",
+  "t1": "Syeikh ",
+  "t2": "Hasanain Makhluf",
+  "tag": "Mufti Mesir",
+  "years": "1307 – 1410 H",
+  "doa": "rahimahullah",
+  "cam": [
+   31.0,
+   28.6,
+   2400
+  ],
+  "hl": [
+   "818"
+  ],
+  "pts": {
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

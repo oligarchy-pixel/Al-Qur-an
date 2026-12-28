@@ -1,0 +1,625 @@
+{
+ "v": 2,
+ "n": 294,
+ "slug": "ep294-syeikh-sidiya-al-kabir",
+ "epLabel": "MUSIM 30 · EPISOD 294",
+ "epTitle": "Episod 294",
+ "seriesSub": "Musim ketiga puluh · cahaya Afrika II",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Sidiya al-Kabir",
+  "sub": "rahimahullah · Alim besar Mauritania",
+  "medal": "سيديا الكبير",
+  "bioAr": "سيديا بن المختار بن الهيبة"
+ },
+ "fullname": "Sidiya bin al-Mukhtar bin al-Haibah al-Intisya'i",
+ "bio": [
+  [
+   "Nama",
+   "Sidiya al-Kabir"
+  ],
+  [
+   "Lahir",
+   "±1189 H · Trarza"
+  ],
+  [
+   "Wafat",
+   "1284 H · Boutilimit"
+  ],
+  [
+   "Negeri",
+   "Mauritania"
+  ],
+  [
+   "Guru",
+   "Al-Mukhtar al-Kunti"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Belajar",
+   "bertahun-tahun",
+   "di padang Sahara."
+  ],
+  "globe": [
+   -5.5,
+   12.3
+  ],
+  "points": [
+   [
+    -15.5,
+    17.3
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -15.5,
+    17.3
+   ],
+   "label": "Trarza · tempat lahir",
+   "hl": "478"
+  },
+  "b": {
+   "ll": [
+    0.8,
+    18.3
+   ],
+   "label": "Azawad · berguru",
+   "hl": "466"
+  },
+  "c": {
+   "ll": [
+    -14.69,
+    17.55
+   ],
+   "label": "Boutilimit · zawiyah",
+   "hl": "478"
+  },
+  "d": {
+   "ll": [
+    -14.69,
+    17.55
+   ],
+   "label": "Boutilimit · 1284 H",
+   "hl": "478"
+  }
+ },
+ "cams": [
+  [
+   0,
+   -5.5,
+   12.3,
+   330
+  ],
+  [
+   12.2,
+   -10.5,
+   14.8,
+   330
+  ],
+  [
+   13.6,
+   -15.5,
+   17.75,
+   330
+  ],
+  [
+   14.8,
+   -15.5,
+   17.75,
+   5600
+  ],
+  [
+   41.4,
+   -15.5,
+   17.75,
+   5700
+  ],
+  [
+   42.4,
+   -7.35,
+   17.8,
+   818
+  ],
+  [
+   43.6,
+   0.8,
+   18.75,
+   5500
+  ],
+  [
+   59.4,
+   0.8,
+   18.75,
+   5600
+  ],
+  [
+   60.2,
+   -6.94,
+   17.93,
+   856
+  ],
+  [
+   61.8,
+   -14.69,
+   18.0,
+   5600
+  ],
+  [
+   94,
+   -14.69,
+   18.0,
+   6000
+  ],
+  [
+   120,
+   -14.69,
+   18.0,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SAHARA",
+   "items": [
+    [
+     21.5,
+     "Lahir di wilayah Trarza, ±1189 H"
+    ],
+    [
+     29.9,
+     "Belajar al-Qur'an di khemah ilmu (mahzarah)"
+    ],
+    [
+     38.4,
+     "Menghafal matan fiqh dan bahasa"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENGEMBARA KE AZAWAD",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Syeikh al-Mukhtar al-Kunti"
+    ],
+    [
+     48.2,
+     "Tinggal bertahun-tahun di Azawad"
+    ],
+    [
+     52.8,
+     "Berguru juga kepada puteranya, Muhammad"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PULANG KE NEGERI",
+   "items": [
+    [
+     61.8,
+     "Membina zawiyah dekat Boutilimit"
+    ],
+    [
+     69.1,
+     "Pelajar datang dari serata Sahara"
+    ],
+    [
+     76.4,
+     "Menghimpun perpustakaan besar"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PENDAMAI KABILAH",
+   "items": [
+    [
+     80.5,
+     "Mendamaikan kabilah yang bertelagah"
+    ],
+    [
+     85.5,
+     "Dihormati para amir"
+    ],
+    [
+     90.4,
+     "Menyeru kepada keamanan dan ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat dekat Boutilimit, 1284 H"
+    ],
+    [
+     98.8,
+     "Keturunannya meneruskan zawiyah"
+    ],
+    [
+     103.2,
+     "★ Perpustakaannya masih wujud"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±1189 H",
+     "Lahir di Trarza",
+     1
+    ],
+    [
+     "±1225 H",
+     "Berguru di Azawad"
+    ],
+    [
+     "±1245 H",
+     "Membina zawiyah",
+     1
+    ],
+    [
+     "1284 H",
+     "Syeikh Sidiya wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Al-Mukhtar al-Kunti|Azawad",
+    "Muhammad al-Kunti|Azawad"
+   ],
+   "murid": [
+    "Pelajar Sahara|ramai muridnya",
+    "Keturunannya|Boutilimit"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh Sidiya al-Kabir berguru bertahun-tahun kepada Syeikh al-Mukhtar al-Kunti (Ep 216) di Azawad, lalu pulang membina zawiyah dan perpustakaan besar dekat Boutilimit."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "ZAWIYAH BOUTILIMIT",
+   "ar": "سيديا الكبير",
+   "tr": "\"Ilmu dan perdamaian di padang Sahara.\"",
+   "src": "Syeikh Sidiya al-Kabir"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مكتبة|أهل الشيخ سيديا",
+     "Perpustakaan Ahl Syeikh Sidiya",
+     "Manuskrip",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 95,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1189 – 1284 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Sanggup mengembara jauh untuk guru",
+    "Ulama mendamaikan manusia",
+    "Perpustakaan ialah warisan berharga"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1189,
+  "end": 1284,
+  "unit": "H",
+  "markers": [
+   [
+    1189,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1284,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1189,
+   1245,
+   1284
+  ],
+  "keys": [
+   [
+    0,
+    1189
+   ],
+   [
+    21,
+    1189
+   ],
+   [
+    34,
+    1210
+   ],
+   [
+    43.6,
+    1225
+   ],
+   [
+    61.8,
+    1245
+   ],
+   [
+    80.5,
+    1265
+   ],
+   [
+    94.5,
+    1284
+   ],
+   [
+    120,
+    1284
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Afrika"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ"
+  ],
+  "tr": [
+   "\"Sesungguhnya yang paling mulia",
+   "di antara kamu di sisi Allah",
+   "ialah yang paling bertakwa.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hujurat, ayat 13",
+  "next": {
+   "label": "EPISOD 295",
+   "lines": [
+    "Pakar bahasa",
+    "dari Syinqith"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nBelajar bertahun-tahun di padang Sahara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh — Cahaya Afrika II — episod dua ratus sembilan puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Sidiya al-Kabir**, rahimahullah — alim besar Mauritania."
+  ],
+  [
+   "Anak sahara",
+   "0:21–0:42",
+   "Beliau lahir di wilayah Trarza, Mauritania, sekitar tahun seribu seratus lapan puluh sembilan Hijrah, belajar di khemah ilmu, dan menghafal matan fiqh dan bahasa."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±1189 H: Lahir di Trarza. ±1225 H: Berguru di Azawad. ±1245 H: Membina zawiyah. 1284 H: Syeikh Sidiya wafat."
+  ],
+  [
+   "Mengembara ke azawad",
+   "0:42–0:56",
+   "Beliau mengembara ke Azawad, berguru bertahun-tahun kepada Syeikh al-Mukhtar al-Kunti, dan kepada puteranya, Muhammad."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Al-Mukhtar al-Kunti, Muhammad al-Kunti. Antara murid beliau: Pelajar Sahara, Keturunannya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Afrika."
+  ],
+  [
+   "Pulang ke negeri",
+   "1:00–1:20",
+   "Beliau pulang lalu membina zawiyah dekat Boutilimit. Pelajar datang dari serata Sahara, dan beliau menghimpun perpustakaan besar."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh Sidiya al-Kabir berguru bertahun-tahun kepada Syeikh al-Mukhtar al-Kunti (Ep 216) di Azawad, lalu pulang membina zawiyah dan perpustakaan besar dekat Boutilimit."
+  ],
+  [
+   "Pendamai kabilah",
+   "1:20–1:34",
+   "Beliau mendamaikan kabilah yang bertelagah, dihormati para amir, dan menyeru kepada keamanan dan ilmu."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat dekat Boutilimit pada tahun seribu dua ratus lapan puluh empat Hijrah. Perpustakaannya masih wujud."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Sanggup mengembara jauh untuk guru 2. Ulama mendamaikan manusia 3. Perpustakaan ialah warisan berharga"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"* / /\nEpisod seterusnya: pakar bahasa dari Syinqith."
+  ]
+ ],
+ "pron": "**Sidiya** (Si-di-ya), **Boutilimit** (Bu-ti-li-mit).",
+ "notes": [
+  "Syeikh Sidiya al-Kabir; lahir ±1189 H (±1775 M); wafat 1284 H (1868 M) dekat Boutilimit, Mauritania.",
+  "Murid Syeikh al-Mukhtar al-Kunti (Ep 216).",
+  "Ayat al-Hujurat 13."
+ ],
+ "refs": "Ahmad bin al-Amin asy-Syinqithi, *al-Wasith*; C. C. Stewart, *Islam and Social Order in Mauritania*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nAlim besar Mauritania yang berguru kepada Syeikh al-Mukhtar al-Kunti di Azawad, lalu membina zawiyah dan perpustakaan di Boutilimit.\n\nInilah Syeikh Sidiya al-Kabir rahimahullah.\n\n\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 294\nIkuti untuk episod seterusnya.\n\n#sidiyaalkabir #mauritania #syinqith #ulamaafrika #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Negeri Syinqith Pendamai Kabilah: Syeikh Sidiya al-Kabir rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di padang Trarza lahirlah Sidiya, lalu mengembara ia ke Azawad berguru kepada al-Kunti.\n\nSyahdan pulanglah ia membina zawiyah dan perpustakaan di Boutilimit.\n\nHatta didamaikannya kabilah yang bertelagah, dan ilmunya diwarisi anak cucu.\n\n\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 294\n#sidiya #hikayatulama #mengenalulama #mauritania #afrika"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 294",
+  "ar": "سيديا بن المختار بن الهيبة",
+  "t1": "Syeikh ",
+  "t2": "Sidiya al-Kabir",
+  "tag": "Alim besar Mauritania",
+  "years": "±1189 – 1284 H",
+  "doa": "rahimahullah",
+  "cam": [
+   -7.35,
+   17.5,
+   1234
+  ],
+  "hl": [
+   "478",
+   "466"
+  ],
+  "pts": {
+   "Trarza": [
+    -15.5,
+    17.3
+   ],
+   "Azawad": [
+    0.8,
+    18.3
+   ],
+   "Boutilimit": [
+    -14.69,
+    17.55
+   ]
+  },
+  "route": [
+   "Trarza",
+   "Azawad",
+   "Boutilimit"
+  ],
+  "star": "Boutilimit",
+  "off": {
+   "Trarza": [
+    -14,
+    8,
+    "right"
+   ],
+   "Azawad": [
+    0,
+    30,
+    "center"
+   ],
+   "Boutilimit": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}

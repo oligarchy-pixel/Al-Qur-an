@@ -1,0 +1,630 @@
+{
+ "v": 2,
+ "n": 296,
+ "slug": "ep296-syeikh-ahmad-bin-al-amin-asy-syinqithi",
+ "epLabel": "MUSIM 30 · EPISOD 296",
+ "epTitle": "Episod 296",
+ "seriesSub": "Musim ketiga puluh · cahaya Afrika II",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ahmad bin al-Amin",
+  "sub": "rahimahullah · Pengarang al-Wasith",
+  "medal": "أحمد بن الأمين الشنقيطي",
+  "bioAr": "أحمد بن الأمين الشنقيطي"
+ },
+ "fullname": "Ahmad bin al-Amin al-'Alawi asy-Syinqithi",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin al-Amin asy-Syinqithi"
+  ],
+  [
+   "Lahir",
+   "±1289 H · Syinqith"
+  ],
+  [
+   "Wafat",
+   "1331 H · Kaherah"
+  ],
+  [
+   "Bidang",
+   "Sastera dan sejarah"
+  ],
+  [
+   "Karya",
+   "Al-Wasith"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Sejarah ulama",
+   "Syinqith",
+   "dicatat penanya."
+  ],
+  "globe": [
+   -2.5,
+   14.0
+  ],
+  "points": [
+   [
+    -12.5,
+    19.0
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -12.5,
+    19.0
+   ],
+   "label": "Syinqith · tempat lahir",
+   "hl": "478"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · menulis",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 1331 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   -2.5,
+   14.0,
+   330
+  ],
+  [
+   12.2,
+   -7.5,
+   16.5,
+   330
+  ],
+  [
+   13.6,
+   -12.5,
+   19.45,
+   330
+  ],
+  [
+   14.8,
+   -12.5,
+   19.45,
+   5600
+  ],
+  [
+   41.4,
+   -12.5,
+   19.45,
+   5700
+  ],
+  [
+   42.4,
+   13.66,
+   20.21,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   35.53,
+   25.73,
+   1058
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SYINQITH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Syinqith, ±1289 H"
+    ],
+    [
+     29.9,
+     "Belajar di khemah-khemah ilmu"
+    ],
+    [
+     38.4,
+     "Menghafal syair dan matan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE TIMUR",
+   "items": [
+    [
+     43.6,
+     "Berangkat menunaikan haji"
+    ],
+    [
+     48.2,
+     "Singgah di beberapa negeri"
+    ],
+    [
+     52.8,
+     "Lalu menetap di Kaherah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AL-WASITH",
+   "items": [
+    [
+     61.8,
+     "★ Mengarang al-Wasith"
+    ],
+    [
+     69.1,
+     "Biografi ulama dan sasterawan Syinqith"
+    ],
+    [
+     76.4,
+     "Memperkenalkan negerinya kepada dunia Arab"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SYARAH SYAIR",
+   "items": [
+    [
+     80.5,
+     "Mensyarah al-Mu'allaqat"
+    ],
+    [
+     85.5,
+     "Menyunting kitab-kitab sastera"
+    ],
+    [
+     90.4,
+     "Dihormati ulama Kaherah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah, 1331 H"
+    ],
+    [
+     98.8,
+     "Wafat dalam usia muda"
+    ],
+    [
+     103.2,
+     "★ Al-Wasith menjadi rujukan sejarah Mauritania"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±1289 H",
+     "Lahir di Syinqith",
+     1
+    ],
+    [
+     "±1315 H",
+     "Berangkat ke Timur"
+    ],
+    [
+     "1329 H",
+     "Al-Wasith dicetak",
+     1
+    ],
+    [
+     "1331 H",
+     "Syeikh Ahmad wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Syinqith|khemah ilmu"
+   ],
+   "murid": [
+    "Pembaca al-Wasith|dunia Arab"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Kitab al-Wasith fi Tarajim Udaba' Syinqith karya Syeikh Ahmad bin al-Amin menjadi rujukan utama tentang ulama dan sasterawan Mauritania."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-WASITH",
+   "ar": "الوسيط في تراجم أدباء شنقيط",
+   "tr": "\"Biografi sasterawan dan ulama Syinqith.\"",
+   "src": "Karya Syeikh Ahmad bin al-Amin"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الوسيط|",
+     "Al-Wasith",
+     "Biografi",
+     0
+    ],
+    [
+     "شرح|المعلقات",
+     "Syarah al-Mu'allaqat",
+     "Sastera",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 42,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1289 – 1331 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Catat sejarah ulama negerimu",
+    "Pena memperkenalkan bangsa",
+    "Ilmu tidak terhad oleh jarak"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1289,
+  "end": 1331,
+  "unit": "H",
+  "markers": [
+   [
+    1289,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1331,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1289,
+   1329,
+   1331
+  ],
+  "keys": [
+   [
+    0,
+    1289
+   ],
+   [
+    21,
+    1289
+   ],
+   [
+    34,
+    1300
+   ],
+   [
+    43.6,
+    1315
+   ],
+   [
+    61.8,
+    1325
+   ],
+   [
+    80.5,
+    1329
+   ],
+   [
+    94.5,
+    1331
+   ],
+   [
+    120,
+    1331
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Afrika"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ن ۚ وَالْقَلَمِ وَمَا يَسْطُرُونَ"
+  ],
+  "tr": [
+   "\"Nun.",
+   "Demi pena",
+   "dan apa yang mereka tulis.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Qalam, ayat 1",
+  "next": {
+   "label": "EPISOD 297",
+   "lines": [
+    "Pengasas",
+    "zawiyah Sanusiyah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nSejarah ulama Syinqith dicatat penanya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh, episod dua ratus sembilan puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ahmad bin al-Amin**, rahimahullah — pengarang al-Wasith."
+  ],
+  [
+   "Anak syinqith",
+   "0:21–0:42",
+   "Beliau lahir di Syinqith sekitar tahun seribu dua ratus lapan puluh sembilan Hijrah, belajar di khemah-khemah ilmu, dan menghafal syair dan matan."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±1289 H: Lahir di Syinqith. ±1315 H: Berangkat ke Timur. 1329 H: Al-Wasith dicetak. 1331 H: Syeikh Ahmad wafat."
+  ],
+  [
+   "Ke timur",
+   "0:42–0:56",
+   "Beliau berangkat menunaikan haji, singgah di beberapa negeri, lalu menetap di Kaherah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Syinqith. Antara murid beliau: Pembaca al-Wasith."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Afrika."
+  ],
+  [
+   "Al-wasith",
+   "1:00–1:20",
+   "Beliau mengarang al-Wasith, biografi ulama dan sasterawan Syinqith, yang memperkenalkan negerinya kepada dunia Arab."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Kitab al-Wasith fi Tarajim Udaba' Syinqith karya Syeikh Ahmad bin al-Amin menjadi rujukan utama tentang ulama dan sasterawan Mauritania."
+  ],
+  [
+   "Syarah syair",
+   "1:20–1:34",
+   "Beliau mensyarah al-Mu'allaqat, menyunting kitab-kitab sastera, dan dihormati ulama Kaherah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah pada tahun seribu tiga ratus tiga puluh satu Hijrah. Al-Wasith menjadi rujukan sejarah Mauritania."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Catat sejarah ulama negerimu 2. Pena memperkenalkan bangsa 3. Ilmu tidak terhad oleh jarak"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Nun. Demi pena dan apa yang mereka tulis.\"* / /\nEpisod seterusnya: pengasas zawiyah Sanusiyah."
+  ]
+ ],
+ "pron": "**asy-Syinqithi** (asy-Syin-qi-thi), **al-Wasith** (al-Wa-sith).",
+ "notes": [
+  "Syeikh Ahmad bin al-Amin asy-Syinqithi; lahir ±1289 H (±1872 M); wafat 1331 H (1913 M) di Kaherah.",
+  "*Al-Wasith* dicetak di Kaherah sekitar 1329 H (1911 M).",
+  "Ayat al-Qalam 1."
+ ],
+ "refs": "Mukadimah cetakan *al-Wasith*; az-Zirikli, *al-A'lam*.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nUlama Syinqith yang menetap di Kaherah dan mengarang al-Wasith, rujukan utama tentang ulama dan sasterawan Mauritania.\n\nInilah Syeikh Ahmad bin al-Amin rahimahullah.\n\n\"Nun. Demi pena dan apa yang mereka tulis.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 296\nIkuti untuk episod seterusnya.\n\n#ahmadbinalamin #alwasith #syinqith #ulamaafrika #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pencatat Sejarah Ulama Syinqith: Syeikh Ahmad bin al-Amin asy-Syinqithi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di negeri Syinqith lahirlah Ahmad bin al-Amin, lalu berangkat ia ke Timur.\n\nSyahdan menetaplah ia di Kaherah, dikarangnya kitab al-Wasith.\n\nHatta dikenallah ulama Syinqith oleh dunia Arab melalui penanya.\n\n\"Nun. Demi pena dan apa yang mereka tulis.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 296\n#syinqithi #hikayatulama #mengenalulama #mauritania #sejarah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 296",
+  "ar": "أحمد بن الأمين الشنقيطي",
+  "t1": "Syeikh ",
+  "t2": "Ahmad bin al-Amin",
+  "tag": "Pengarang al-Wasith",
+  "years": "±1289 – 1331 H",
+  "doa": "rahimahullah",
+  "cam": [
+   13.66,
+   24.22,
+   497
+  ],
+  "hl": [
+   "478",
+   "682",
+   "818"
+  ],
+  "pts": {
+   "Syinqith": [
+    -12.5,
+    19.0
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Syinqith",
+   "Makkah",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Syinqith": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

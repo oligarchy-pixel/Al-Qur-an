@@ -1,0 +1,667 @@
+{
+ "v": 2,
+ "n": 297,
+ "slug": "ep297-sayyid-muhammad-bin-ali-as-sanusi",
+ "epLabel": "MUSIM 30 · EPISOD 297",
+ "epTitle": "Episod 297",
+ "seriesSub": "Musim ketiga puluh · cahaya Afrika II",
+ "name": {
+  "t1": "Sayyid ",
+  "t2": "Muhammad bin 'Ali as-Sanusi",
+  "sub": "rahimahullah · Pengasas zawiyah Sanusiyah",
+  "medal": "محمد بن علي السنوسي",
+  "bioAr": "محمد بن علي السنوسي",
+  "hsize": 36
+ },
+ "fullname": "Muhammad bin 'Ali as-Sanusi al-Khaththabi al-Hasani",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin 'Ali as-Sanusi"
+  ],
+  [
+   "Lahir",
+   "1202 H · Mostaganem"
+  ],
+  [
+   "Wafat",
+   "1276 H · Jaghbub"
+  ],
+  [
+   "Guru",
+   "Ahmad bin Idris"
+  ],
+  [
+   "Jasa",
+   "Zawiyah Sanusiyah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Zawiyahnya",
+   "tersebar",
+   "di padang Sahara."
+  ],
+  "globe": [
+   10.1,
+   30.9
+  ],
+  "points": [
+   [
+    0.09,
+    35.93
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    0.09,
+    35.93
+   ],
+   "label": "Mostaganem · tempat lahir",
+   "hl": "012"
+  },
+  "b": {
+   "ll": [
+    -5.0,
+    34.03
+   ],
+   "label": "Fes · al-Qarawiyyin",
+   "hl": "504"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · zawiyah pertama",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    24.53,
+    29.75
+   ],
+   "label": "Jaghbub · 1276 H",
+   "hl": "434"
+  }
+ },
+ "cams": [
+  [
+   0,
+   10.1,
+   30.9,
+   330
+  ],
+  [
+   12.2,
+   5.09,
+   33.41,
+   330
+  ],
+  [
+   13.6,
+   0.09,
+   36.38,
+   330
+  ],
+  [
+   14.8,
+   0.09,
+   36.38,
+   5600
+  ],
+  [
+   41.4,
+   0.09,
+   36.38,
+   5700
+  ],
+  [
+   42.4,
+   -2.46,
+   34.98,
+   2018
+  ],
+  [
+   43.6,
+   -5.0,
+   34.48,
+   5500
+  ],
+  [
+   59.4,
+   -5.0,
+   34.48,
+   5600
+  ],
+  [
+   60.2,
+   17.41,
+   27.73,
+   380
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   32.18,
+   25.59,
+   772
+  ],
+  [
+   95.6,
+   24.53,
+   30.2,
+   5400
+  ],
+  [
+   120,
+   24.53,
+   30.2,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ALGERIA",
+   "items": [
+    [
+     21.5,
+     "Lahir dekat Mostaganem, 1202 H"
+    ],
+    [
+     29.9,
+     "Keluarga berketurunan Rasulullah ﷺ"
+    ],
+    [
+     38.4,
+     "Menghafal al-Qur'an sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar di al-Qarawiyyin, Fes"
+    ],
+    [
+     48.2,
+     "Lalu ke al-Azhar, Kaherah"
+    ],
+    [
+     52.8,
+     "★ Berguru kepada Syeikh Ahmad bin Idris di Makkah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "ZAWIYAH PERTAMA",
+   "items": [
+    [
+     61.8,
+     "Membina zawiyah di Jabal Abu Qubais, Makkah"
+    ],
+    [
+     69.1,
+     "Pelajar dari banyak negeri"
+    ],
+    [
+     76.4,
+     "Mengarang kitab fiqh dan hadith"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KE BARQAH",
+   "items": [
+    [
+     80.5,
+     "Berpindah ke Barqah, Libya"
+    ],
+    [
+     83.8,
+     "Membina Zawiyah al-Baida'"
+    ],
+    [
+     87.1,
+     "★ Memindahkan pusat ke Jaghbub"
+    ],
+    [
+     90.4,
+     "Zawiyah menjadi pusat ilmu dan pertanian"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Jaghbub, 1276 H"
+    ],
+    [
+     98.8,
+     "Puteranya, al-Mahdi, meneruskan"
+    ],
+    [
+     103.2,
+     "Zawiyahnya tersebar di Sahara"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1202 H",
+     "Lahir dekat Mostaganem",
+     1
+    ],
+    [
+     "1253 H",
+     "Zawiyah di Makkah"
+    ],
+    [
+     "1258 H",
+     "Zawiyah al-Baida', Libya",
+     1
+    ],
+    [
+     "1276 H",
+     "Wafat di Jaghbub",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ahmad bin Idris|Makkah",
+    "Ulama al-Qarawiyyin|Fes"
+   ],
+   "murid": [
+    "Al-Mahdi as-Sanusi|puteranya",
+    "Ikhwan Sanusiyah|Sahara"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Zawiyah-zawiyah yang dibina Sayyid Muhammad bin 'Ali as-Sanusi menjadi pusat ilmu, ibadah dan pertanian di padang pasir Libya dan Sahara."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "ZAWIYAH SANUSIYAH",
+   "ar": "محمد بن علي السنوسي",
+   "tr": "\"Pusat ilmu, ibadah dan pertanian di padang pasir.\"",
+   "src": "Sayyid Muhammad bin 'Ali as-Sanusi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "السلسبيل|المعين",
+     "As-Salsabil al-Ma'in",
+     "Tarekat",
+     0
+    ],
+    [
+     "إيقاظ|الوسنان",
+     "Iqazh al-Wasnan",
+     "Hadith",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 74,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1202 – 1276 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu dan kerja tangan berjalan bersama",
+    "Zawiyah membina masyarakat",
+    "Pengembara ilmu dari barat ke timur"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1202,
+  "end": 1276,
+  "unit": "H",
+  "markers": [
+   [
+    1202,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1276,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1202,
+   1253,
+   1258,
+   1276
+  ],
+  "keys": [
+   [
+    0,
+    1202
+   ],
+   [
+    21,
+    1202
+   ],
+   [
+    34,
+    1225
+   ],
+   [
+    43.6,
+    1253
+   ],
+   [
+    61.8,
+    1258
+   ],
+   [
+    80.5,
+    1270
+   ],
+   [
+    94.5,
+    1276
+   ],
+   [
+    120,
+    1276
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Afrika"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ"
+  ],
+  "tr": [
+   "\"Hendaklah ada di antara kamu",
+   "segolongan yang menyeru",
+   "kepada kebaikan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Ali 'Imran, ayat 104",
+  "next": {
+   "label": "EPISOD 298",
+   "lines": [
+    "Pemimpin zawiyah Sahara,",
+    "guru 'Umar al-Mukhtar"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nZawiyahnya tersebar di padang Sahara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh, episod dua ratus sembilan puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Sayyid Muhammad bin 'Ali as-Sanusi**, rahimahullah — pengasas zawiyah Sanusiyah."
+  ],
+  [
+   "Anak algeria",
+   "0:21–0:42",
+   "Beliau lahir dekat Mostaganem, Algeria, pada tahun seribu dua ratus dua Hijrah, dalam keluarga berketurunan Rasulullah ﷺ, dan menghafal al-Qur'an sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1202 H: Lahir dekat Mostaganem. 1253 H: Zawiyah di Makkah. 1258 H: Zawiyah al-Baida', Libya. 1276 H: Wafat di Jaghbub."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar di al-Qarawiyyin, Fes, lalu ke al-Azhar, dan berguru kepada Syeikh Ahmad bin Idris di Makkah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ahmad bin Idris, Ulama al-Qarawiyyin. Antara murid beliau: Al-Mahdi as-Sanusi, Ikhwan Sanusiyah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Afrika."
+  ],
+  [
+   "Zawiyah pertama",
+   "1:00–1:20",
+   "Beliau membina zawiyah pertamanya di Jabal Abu Qubais, Makkah, dan mengarang kitab fiqh dan hadith."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Zawiyah-zawiyah yang dibina Sayyid Muhammad bin 'Ali as-Sanusi menjadi pusat ilmu, ibadah dan pertanian di padang pasir Libya dan Sahara."
+  ],
+  [
+   "Ke barqah",
+   "1:20–1:34",
+   "Beliau berpindah ke Barqah, Libya, membina Zawiyah al-Baida', lalu memindahkan pusatnya ke Jaghbub. Zawiyahnya menjadi pusat ilmu dan pertanian."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Jaghbub pada tahun seribu dua ratus tujuh puluh enam Hijrah. Puteranya, al-Mahdi, meneruskan usahanya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ilmu dan kerja tangan berjalan bersama 2. Zawiyah membina masyarakat 3. Pengembara ilmu dari barat ke timur"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"* / /\nEpisod seterusnya: pemimpin zawiyah Sahara, guru 'Umar al-Mukhtar."
+  ]
+ ],
+ "pron": "**as-Sanusi** (as-Sa-nu-si), **Jaghbub** (Jagh-bub).",
+ "notes": [
+  "Sayyid Muhammad bin 'Ali as-Sanusi; lahir 1202 H (1787 M) dekat Mostaganem; wafat 1276 H (1859 M) di Jaghbub, Libya.",
+  "Zawiyah Abu Qubais ±1253 H; Zawiyah al-Baida' ±1258 H.",
+  "Ayat Ali 'Imran 104."
+ ],
+ "refs": "Knut Vikør, *Sufi and Scholar on the Desert Edge*; E. E. Evans-Pritchard, *The Sanusi of Cyrenaica*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nUlama dari Algeria yang berguru di Fes, Kaherah dan Makkah, lalu membina zawiyah Sanusiyah yang tersebar di padang pasir Libya.\n\nInilah Sayyid Muhammad bin 'Ali as-Sanusi rahimahullah.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 297\nIkuti untuk episod seterusnya.\n\n#sanusi #libya #zawiyah #ulamaafrika #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pembina Zawiyah di Padang Pasir Libya: Sayyid Muhammad bin 'Ali as-Sanusi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Mostaganem lahirlah Muhammad bin 'Ali as-Sanusi, zuriat Rasulullah ﷺ.\n\nSyahdan menuntutlah ia di Fes, Kaherah dan Makkah, berguru kepada Ahmad bin Idris.\n\nHatta dibinanya zawiyah di padang pasir Libya, menjadi pusat ilmu dan pertanian.\n\n\"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 297\n#sanusi #hikayatulama #mengenalulama #libya #afrika"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 297",
+  "ar": "محمد بن علي السنوسي",
+  "t1": "Sayyid ",
+  "t2": "Muhammad bin 'Ali as-Sanusi",
+  "tag": "Pengasas zawiyah Sanusiyah",
+  "years": "1202 – 1276 H",
+  "doa": "rahimahullah",
+  "cam": [
+   17.41,
+   28.38,
+   567
+  ],
+  "hl": [
+   "012",
+   "504",
+   "682",
+   "434"
+  ],
+  "pts": {
+   "Mostaganem": [
+    0.09,
+    35.93
+   ],
+   "Fes": [
+    -5.0,
+    34.03
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Jaghbub": [
+    24.53,
+    29.75
+   ]
+  },
+  "route": [
+   "Mostaganem",
+   "Fes",
+   "Makkah",
+   "Jaghbub"
+  ],
+  "star": "Jaghbub",
+  "off": {
+   "Mostaganem": [
+    0,
+    -24,
+    "center"
+   ],
+   "Fes": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Jaghbub": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

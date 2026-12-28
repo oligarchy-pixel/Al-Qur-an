@@ -1,0 +1,654 @@
+{
+ "v": 2,
+ "n": 300,
+ "slug": "ep300-syeikh-uways-al-barawi",
+ "epLabel": "MUSIM 30 · EPISOD 300",
+ "epTitle": "Episod 300",
+ "seriesSub": "Musim ketiga puluh · cahaya Afrika II",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Uways al-Barawi",
+  "sub": "rahimahullah · Pendakwah pantai Afrika Timur",
+  "medal": "أويس البراوي",
+  "bioAr": "أويس بن محمد البراوي"
+ },
+ "fullname": "'Uways bin Muhammad al-Barawi as-Sumali",
+ "bio": [
+  [
+   "Nama",
+   "'Uways al-Barawi"
+  ],
+  [
+   "Lahir",
+   "1263 H · Barawa"
+  ],
+  [
+   "Wafat",
+   "1327 H · Biyoley"
+  ],
+  [
+   "Negeri",
+   "Somalia"
+  ],
+  [
+   "Pengajian",
+   "Baghdad"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Syahid",
+   "di tanah",
+   "Somalia."
+  ],
+  "globe": [
+   54.1,
+   -3.9
+  ],
+  "points": [
+   [
+    44.06,
+    1.11
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.06,
+    1.11
+   ],
+   "label": "Barawa · tempat lahir",
+   "hl": "706"
+  },
+  "b": {
+   "ll": [
+    44.4,
+    33.34
+   ],
+   "label": "Baghdad · menuntut ilmu",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    39.19,
+    -6.16
+   ],
+   "label": "Zanzibar · berdakwah",
+   "hl": "834"
+  },
+  "d": {
+   "ll": [
+    43.9,
+    3.2
+   ],
+   "label": "Biyoley · 1327 H",
+   "hl": "706"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.1,
+   -3.9,
+   330
+  ],
+  [
+   12.2,
+   49.08,
+   -1.4,
+   330
+  ],
+  [
+   13.6,
+   44.06,
+   1.56,
+   330
+  ],
+  [
+   14.8,
+   44.06,
+   1.56,
+   5600
+  ],
+  [
+   41.4,
+   44.06,
+   1.56,
+   5700
+  ],
+  [
+   42.4,
+   44.23,
+   17.23,
+   438
+  ],
+  [
+   43.6,
+   44.4,
+   33.79,
+   5500
+  ],
+  [
+   59.4,
+   44.4,
+   33.79,
+   5600
+  ],
+  [
+   60.2,
+   41.8,
+   13.59,
+   380
+  ],
+  [
+   61.8,
+   39.19,
+   -5.71,
+   5600
+  ],
+  [
+   94,
+   39.19,
+   -5.71,
+   6000
+  ],
+  [
+   94.8,
+   41.55,
+   -1.48,
+   1202
+  ],
+  [
+   95.6,
+   43.9,
+   3.65,
+   5400
+  ],
+  [
+   120,
+   43.9,
+   3.65,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BARAWA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Barawa, Somalia, 1263 H"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an di kota pantai"
+    ],
+    [
+     38.4,
+     "Belajar fiqh Syafi'i"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE BAGHDAD",
+   "items": [
+    [
+     43.6,
+     "★ Mengembara ke Baghdad"
+    ],
+    [
+     48.2,
+     "Belajar di zawiyah Syeikh 'Abdul Qadir al-Jilani"
+    ],
+    [
+     52.8,
+     "Tinggal beberapa tahun di sana"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PULANG BERDAKWAH",
+   "items": [
+    [
+     61.8,
+     "Pulang ke Somalia, ±1298 H"
+    ],
+    [
+     69.1,
+     "Berdakwah dari kampung ke kampung"
+    ],
+    [
+     76.4,
+     "Menggubah qasidah dalam bahasa Somali"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PANTAI AFRIKA TIMUR",
+   "items": [
+    [
+     80.5,
+     "Dakwahnya sampai ke Zanzibar"
+    ],
+    [
+     85.5,
+     "Hingga ke Tanganyika dan Congo"
+    ],
+    [
+     90.4,
+     "★ Ramai yang memeluk Islam"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Syahid di Biyoley, 1327 H"
+    ],
+    [
+     98.8,
+     "Makamnya diziarahi"
+    ],
+    [
+     103.2,
+     "Muridnya meneruskan dakwah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1263 H",
+     "Lahir di Barawa",
+     1
+    ],
+    [
+     "±1287 H",
+     "Ke Baghdad"
+    ],
+    [
+     "±1298 H",
+     "Pulang ke Somalia",
+     1
+    ],
+    [
+     "1327 H",
+     "Syahid di Biyoley",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Barawa|fiqh Syafi'i",
+    "Ulama Baghdad|zawiyah al-Jilani"
+   ],
+   "murid": [
+    "Pendakwah Afrika Timur|ramai muridnya",
+    "Penduduk Zanzibar|Tanganyika"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Dakwah Syeikh 'Uways al-Barawi tersebar dari Somalia hingga Zanzibar, Tanganyika dan Congo. Beliau juga menggubah qasidah dalam bahasa Somali."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "QASIDAH SOMALI",
+   "ar": "أويس البراوي",
+   "tr": "\"Qasidah dakwah dalam bahasa Somali.\"",
+   "src": "Syeikh 'Uways al-Barawi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "قصائد|أويس",
+     "Qasidah-qasidah",
+     "Syair dakwah",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 64,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1263 – 1327 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Dakwah dengan bahasa kaum",
+    "Mengembara mencari ilmu",
+    "Teguh hingga ke akhir hayat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1263,
+  "end": 1327,
+  "unit": "H",
+  "markers": [
+   [
+    1263,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1327,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1263,
+   1298,
+   1327
+  ],
+  "keys": [
+   [
+    0,
+    1263
+   ],
+   [
+    21,
+    1263
+   ],
+   [
+    34,
+    1287
+   ],
+   [
+    43.6,
+    1298
+   ],
+   [
+    61.8,
+    1310
+   ],
+   [
+    80.5,
+    1320
+   ],
+   [
+    94.5,
+    1327
+   ],
+   [
+    120,
+    1327
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Afrika"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ"
+  ],
+  "tr": [
+   "\"Serulah ke jalan Tuhanmu",
+   "dengan hikmah",
+   "dan nasihat yang baik.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 125",
+  "next": {
+   "label": "EPISOD 301",
+   "lines": [
+    "Ketua Qadhi Kenya,",
+    "pena Swahili"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nSyahid di tanah Somalia."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh, episod tiga ratus. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Uways al-Barawi**, rahimahullah — pendakwah pantai Afrika Timur."
+  ],
+  [
+   "Anak barawa",
+   "0:21–0:42",
+   "Beliau lahir di Barawa, Somalia, pada tahun seribu dua ratus enam puluh tiga Hijrah, menghafal al-Qur'an di kota pantai itu, dan belajar fiqh Syafi'i."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1263 H: Lahir di Barawa. ±1287 H: Ke Baghdad. ±1298 H: Pulang ke Somalia. 1327 H: Syahid di Biyoley."
+  ],
+  [
+   "Ke baghdad",
+   "0:42–0:56",
+   "Beliau mengembara ke Baghdad, belajar di zawiyah Syeikh 'Abdul Qadir al-Jilani, dan tinggal beberapa tahun di sana."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Barawa, Ulama Baghdad. Antara murid beliau: Pendakwah Afrika Timur, Penduduk Zanzibar."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Afrika."
+  ],
+  [
+   "Pulang berdakwah",
+   "1:00–1:20",
+   "Beliau pulang ke Somalia, berdakwah dari kampung ke kampung, dan menggubah qasidah dalam bahasa Somali."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Dakwah Syeikh 'Uways al-Barawi tersebar dari Somalia hingga Zanzibar, Tanganyika dan Congo. Beliau juga menggubah qasidah dalam bahasa Somali."
+  ],
+  [
+   "Pantai afrika timur",
+   "1:20–1:34",
+   "Dakwahnya sampai ke Zanzibar, hingga ke Tanganyika dan Congo, dan ramai yang memeluk Islam."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau syahid di Biyoley pada tahun seribu tiga ratus dua puluh tujuh Hijrah, dan muridnya meneruskan dakwah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Dakwah dengan bahasa kaum 2. Mengembara mencari ilmu 3. Teguh hingga ke akhir hayat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"* / /\nEpisod seterusnya: ketua Qadhi Kenya, pena Swahili."
+  ]
+ ],
+ "pron": "**'Uways** ('U-ways), **Barawa** (Ba-ra-wa), **Biyoley** (Bi-yo-ley).",
+ "notes": [
+  "Syeikh 'Uways bin Muhammad al-Barawi; lahir 1263 H (1847 M) di Barawa; syahid 1327 H (1909 M) di Biyoley, Somalia.",
+  "Tarikh ke Baghdad dan pulang ialah anggaran.",
+  "Ayat an-Nahl 125."
+ ],
+ "refs": "B. G. Martin, *Muslim Brotherhoods in Nineteenth-Century Africa*; Scott Reese, *Renewers of the Age*.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nPendakwah dari Barawa yang menuntut ilmu di Baghdad, lalu menyebarkan Islam dari Somalia hingga Zanzibar dan Congo.\n\nInilah Syeikh 'Uways al-Barawi rahimahullah.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 300\nIkuti untuk episod seterusnya.\n\n#uwaysalbarawi #somalia #zanzibar #ulamaafrika #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pendakwah Pantai Afrika Timur yang Syahid: Syeikh 'Uways al-Barawi rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Barawa lahirlah 'Uways, lalu mengembara ia menuntut ilmu ke Baghdad.\n\nSyahdan pulanglah ia berdakwah, digubahnya qasidah dalam bahasa kaumnya.\n\nHatta tersebarlah dakwahnya hingga Zanzibar, lalu syahidlah ia di Biyoley.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 300\n#uways #hikayatulama #mengenalulama #somalia #afrika"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 300",
+  "ar": "أويس بن محمد البراوي",
+  "t1": "Syeikh ",
+  "t2": "'Uways al-Barawi",
+  "tag": "Pendakwah Afrika Timur",
+  "years": "1263 – 1327 H",
+  "doa": "rahimahullah",
+  "cam": [
+   41.8,
+   13.29,
+   505
+  ],
+  "hl": [
+   "706",
+   "368",
+   "834"
+  ],
+  "pts": {
+   "Barawa": [
+    44.06,
+    1.11
+   ],
+   "Baghdad": [
+    44.4,
+    33.34
+   ],
+   "Zanzibar": [
+    39.19,
+    -6.16
+   ],
+   "Biyoley": [
+    43.9,
+    3.2
+   ]
+  },
+  "route": [
+   "Barawa",
+   "Baghdad",
+   "Zanzibar",
+   "Biyoley"
+  ],
+  "star": "Biyoley",
+  "off": {
+   "Barawa": [
+    16,
+    8,
+    "left"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Zanzibar": [
+    0,
+    -24,
+    "center"
+   ],
+   "Biyoley": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}

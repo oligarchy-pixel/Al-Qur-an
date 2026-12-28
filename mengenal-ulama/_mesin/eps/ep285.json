@@ -1,0 +1,604 @@
+{
+ "v": 2,
+ "n": 285,
+ "slug": "ep285-syeikh-abdullah-asy-syarqawi",
+ "epLabel": "MUSIM 29 · EPISOD 285",
+ "epTitle": "Episod 285",
+ "seriesSub": "Musim kedua puluh sembilan · bintang-bintang al-Azhar",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Abdullah asy-Syarqawi",
+  "sub": "rahimahullah · Syaikh al-Azhar",
+  "medal": "عبد الله الشرقاوي",
+  "bioAr": "عبد الله بن حجازي الشرقاوي",
+  "hsize": 40
+ },
+ "fullname": "'Abdullah bin Hijazi bin Ibrahim asy-Syarqawi",
+ "bio": [
+  [
+   "Nama",
+   "'Abdullah asy-Syarqawi"
+  ],
+  [
+   "Lahir",
+   "1150 H · Syarqiyyah"
+  ],
+  [
+   "Wafat",
+   "1227 H · Kaherah"
+  ],
+  [
+   "Jawatan",
+   "Syaikh al-Azhar"
+  ],
+  [
+   "Karya",
+   "Hasyiyah at-Tahrir"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Hasyiyahnya",
+   "dibaca",
+   "hingga ke Nusantara."
+  ],
+  "globe": [
+   41.6,
+   25.6
+  ],
+  "points": [
+   [
+    31.6,
+    30.6
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.6,
+    30.6
+   ],
+   "label": "Syarqiyyah · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Al-Azhar · menuntut ilmu",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Al-Azhar · Syaikh al-Azhar",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 1227 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.6,
+   25.6,
+   330
+  ],
+  [
+   12.2,
+   36.6,
+   28.1,
+   330
+  ],
+  [
+   13.6,
+   31.6,
+   31.05,
+   330
+  ],
+  [
+   14.8,
+   31.6,
+   31.05,
+   5600
+  ],
+  [
+   41.4,
+   31.6,
+   31.05,
+   5700
+  ],
+  [
+   42.4,
+   31.42,
+   30.32,
+   4800
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SYARQIYYAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di wilayah Syarqiyyah, 1150 H"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an di kampungnya"
+    ],
+    [
+     38.4,
+     "Berangkat ke al-Azhar"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar fiqh Syafi'i"
+    ],
+    [
+     48.2,
+     "Belajar hadith dan bahasa"
+    ],
+    [
+     52.8,
+     "Mendalami tasawuf"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SYAIKH AL-AZHAR",
+   "items": [
+    [
+     61.8,
+     "★ Menjadi Syaikh al-Azhar, 1208 H"
+    ],
+    [
+     69.1,
+     "Memimpin ulama ketika Mesir diserang Perancis"
+    ],
+    [
+     76.4,
+     "Menjaga kehormatan al-Azhar"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "HASYIYAH ASY-SYARQAWI",
+   "items": [
+    [
+     80.5,
+     "★ Hasyiyah atas Tuhfat ath-Thullab"
+    ],
+    [
+     85.5,
+     "Syarah Tahrir karya Zakariyya al-Anshari"
+    ],
+    [
+     90.4,
+     "Dibaca di pondok-pondok Nusantara"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah, 1227 H"
+    ],
+    [
+     98.8,
+     "Ramai muridnya menjadi ulama"
+    ],
+    [
+     103.2,
+     "Hasyiyahnya dibaca hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1150 H",
+     "Lahir di Syarqiyyah",
+     1
+    ],
+    [
+     "1208 H",
+     "Menjadi Syaikh al-Azhar",
+     1
+    ],
+    [
+     "1213 H",
+     "Perancis menyerang Mesir"
+    ],
+    [
+     "1227 H",
+     "Syeikh asy-Syarqawi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama al-Azhar|Kaherah",
+    "Ahmad ad-Dardir|sezaman"
+   ],
+   "murid": [
+    "Ulama al-Azhar|ramai muridnya",
+    "Pelajar Nusantara|melalui kitabnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Hasyiyah asy-Syarqawi atas Tuhfat ath-Thullab, syarah Tahrir karya Syaikhul Islam Zakariyya al-Anshari, dibaca di banyak pondok dan madrasah di Nusantara."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "HASYIYAH ASY-SYARQAWI",
+   "ar": "حاشية الشرقاوي على التحرير",
+   "tr": "\"Hasyiyah atas Tuhfat ath-Thullab, syarah Tahrir.\"",
+   "src": "Karya Syeikh 'Abdullah asy-Syarqawi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حاشية|الشرقاوي",
+     "Hasyiyah asy-Syarqawi",
+     "Fiqh Syafi'i",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 77,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1150 – 1227 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Teguh menjaga institusi ilmu ketika diuji",
+    "Hasyiyah menghuraikan yang sukar",
+    "Ilmu ulama Mesir sampai ke Nusantara"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1150,
+  "end": 1227,
+  "unit": "H",
+  "markers": [
+   [
+    1150,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1227,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1150,
+   1208,
+   1213,
+   1227
+  ],
+  "keys": [
+   [
+    0,
+    1150
+   ],
+   [
+    21,
+    1150
+   ],
+   [
+    34,
+    1170
+   ],
+   [
+    43.6,
+    1190
+   ],
+   [
+    61.8,
+    1208
+   ],
+   [
+    80.5,
+    1213
+   ],
+   [
+    94.5,
+    1227
+   ],
+   [
+    120,
+    1227
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Mesir"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Maka bertanyalah",
+   "kepada ahli ilmu",
+   "jika kamu tidak mengetahui.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 43",
+  "next": {
+   "label": "EPISOD 286",
+   "lines": [
+    "Syaikh al-Azhar",
+    "yang mengembara"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nHasyiyahnya dibaca hingga ke Nusantara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh sembilan, episod dua ratus lapan puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Abdullah asy-Syarqawi**, rahimahullah — syaikh al-Azhar."
+  ],
+  [
+   "Anak syarqiyyah",
+   "0:21–0:42",
+   "Beliau lahir di wilayah Syarqiyyah pada tahun seribu seratus lima puluh Hijrah, menghafal al-Qur'an di kampungnya, lalu berangkat ke al-Azhar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1150 H: Lahir di Syarqiyyah. 1208 H: Menjadi Syaikh al-Azhar. 1213 H: Perancis menyerang Mesir. 1227 H: Syeikh asy-Syarqawi wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar fiqh Syafi'i, hadith dan bahasa, serta mendalami tasawuf."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama al-Azhar, Ahmad ad-Dardir. Antara murid beliau: Ulama al-Azhar, Pelajar Nusantara."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Mesir."
+  ],
+  [
+   "Syaikh al-azhar",
+   "1:00–1:20",
+   "Beliau menjadi Syaikh al-Azhar pada tahun seribu dua ratus lapan Hijrah, dan memimpin ulama ketika Mesir diserang Perancis."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Hasyiyah asy-Syarqawi atas Tuhfat ath-Thullab, syarah Tahrir karya Syaikhul Islam Zakariyya al-Anshari, dibaca di banyak pondok dan madrasah di Nusantara."
+  ],
+  [
+   "Hasyiyah asy-syarqawi",
+   "1:20–1:34",
+   "Beliau mengarang Hasyiyah atas Tuhfat ath-Thullab, syarah Tahrir karya Zakariyya al-Anshari, yang dibaca di pondok-pondok Nusantara."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah pada tahun seribu dua ratus dua puluh tujuh Hijrah. Hasyiyahnya dibaca hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Teguh menjaga institusi ilmu ketika diuji 2. Hasyiyah menghuraikan yang sukar 3. Ilmu ulama Mesir sampai ke Nusantara"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"* / /\nEpisod seterusnya: syaikh al-Azhar yang mengembara."
+  ]
+ ],
+ "pron": "**asy-Syarqawi** (asy-Syar-qa-wi), **Tuhfat ath-Thullab** (Tuh-fat ath-Thul-lab).",
+ "notes": [
+  "Syeikh 'Abdullah asy-Syarqawi; lahir 1150 H (1737 M); wafat 1227 H (1812 M) di Kaherah.",
+  "Syaikh al-Azhar dari 1208 H; serangan Perancis ke Mesir 1213 H (1798 M).",
+  "Ayat an-Nahl 43."
+ ],
+ "refs": "Al-Jabarti, *'Aja'ib al-Atsar*; senarai Syaikh al-Azhar.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nSyaikh al-Azhar ketika Mesir diserang Perancis, dan pengarang Hasyiyah asy-Syarqawi yang dibaca di pondok-pondok Nusantara.\n\nInilah Syeikh 'Abdullah asy-Syarqawi rahimahullah.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 285\nIkuti untuk episod seterusnya.\n\n#abdullahasysyarqawi #alazhar #fiqhsyafii #ulamamesir #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Syaikh al-Azhar Pengarang Hasyiyah Tahrir: Syeikh 'Abdullah asy-Syarqawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Syarqiyyah lahirlah 'Abdullah asy-Syarqawi, lalu menuntut ia ke al-Azhar.\n\nSyahdan menjadilah ia Syaikh al-Azhar tatkala Mesir diserang Perancis.\n\nHatta dikarangnya hasyiyah atas Tahrir, dibaca orang hingga ke Nusantara.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 285\n#syarqawi #hikayatulama #mengenalulama #alazhar #mesir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 285",
+  "ar": "عبد الله بن حجازي الشرقاوي",
+  "t1": "Syeikh ",
+  "t2": "'Abdullah asy-Syarqawi",
+  "tag": "Syaikh al-Azhar",
+  "years": "1150 – 1227 H",
+  "doa": "rahimahullah",
+  "cam": [
+   31.0,
+   28.6,
+   2400
+  ],
+  "hl": [
+   "818"
+  ],
+  "pts": {
+   "Syarqiyyah": [
+    31.6,
+    30.6
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Syarqiyyah",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Syarqiyyah": [
+    16,
+    8,
+    "left"
+   ],
+   "Kaherah": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}

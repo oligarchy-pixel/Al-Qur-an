@@ -1,0 +1,667 @@
+{
+ "v": 2,
+ "n": 303,
+ "slug": "ep303-prof-abdullah-at-tayyib",
+ "epLabel": "MUSIM 30 · EPISOD 303",
+ "epTitle": "Episod 303",
+ "seriesSub": "Musim ketiga puluh · cahaya Afrika II",
+ "name": {
+  "t1": "Prof. ",
+  "t2": "'Abdullah at-Tayyib",
+  "sub": "rahimahullah · Pakar bahasa Arab Sudan",
+  "medal": "عبد الله الطيب",
+  "bioAr": "عبد الله الطيب المجذوب"
+ },
+ "fullname": "'Abdullah at-Tayyib 'Abdullah al-Majdzub",
+ "bio": [
+  [
+   "Nama",
+   "'Abdullah at-Tayyib"
+  ],
+  [
+   "Lahir",
+   "1339 H · Ad-Damer"
+  ],
+  [
+   "Wafat",
+   "1424 H · Khartoum"
+  ],
+  [
+   "Pengajian",
+   "Khartoum, London"
+  ],
+  [
+   "Karya",
+   "Al-Murshid"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Tafsir di radio",
+   "dengan bahasa",
+   "orang kampung."
+  ],
+  "globe": [
+   44.0,
+   12.6
+  ],
+  "points": [
+   [
+    33.97,
+    17.59
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    33.97,
+    17.59
+   ],
+   "label": "Ad-Damer · tempat lahir",
+   "hl": "729"
+  },
+  "b": {
+   "ll": [
+    -0.13,
+    51.51
+   ],
+   "label": "London · doktor falsafah",
+   "hl": "826"
+  },
+  "c": {
+   "ll": [
+    -5.0,
+    34.03
+   ],
+   "label": "Fes · mengajar",
+   "hl": "504"
+  },
+  "d": {
+   "ll": [
+    32.53,
+    15.59
+   ],
+   "label": "Khartoum · 1424 H",
+   "hl": "729"
+  }
+ },
+ "cams": [
+  [
+   0,
+   44.0,
+   12.6,
+   330
+  ],
+  [
+   12.2,
+   38.98,
+   15.09,
+   330
+  ],
+  [
+   13.6,
+   33.97,
+   18.04,
+   330
+  ],
+  [
+   14.8,
+   33.97,
+   18.04,
+   5600
+  ],
+  [
+   41.4,
+   33.97,
+   18.04,
+   5700
+  ],
+  [
+   42.4,
+   16.92,
+   34.55,
+   380
+  ],
+  [
+   43.6,
+   -0.13,
+   51.96,
+   5500
+  ],
+  [
+   59.4,
+   -0.13,
+   51.96,
+   5600
+  ],
+  [
+   60.2,
+   -2.56,
+   42.77,
+   744
+  ],
+  [
+   61.8,
+   -5.0,
+   34.48,
+   5600
+  ],
+  [
+   94,
+   -5.0,
+   34.48,
+   6000
+  ],
+  [
+   94.8,
+   13.77,
+   24.81,
+   380
+  ],
+  [
+   95.6,
+   32.53,
+   16.04,
+   5400
+  ],
+  [
+   120,
+   32.53,
+   16.04,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SUNGAI NIL",
+   "items": [
+    [
+     21.5,
+     "Lahir dekat ad-Damer, Sudan, 1339 H"
+    ],
+    [
+     29.9,
+     "Keluarga ulama al-Majadzib"
+    ],
+    [
+     38.4,
+     "Menghafal al-Qur'an sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar di Kolej Gordon, Khartoum"
+    ],
+    [
+     48.2,
+     "★ Doktor falsafah di London"
+    ],
+    [
+     52.8,
+     "Pulang mengajar bahasa Arab"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "TAFSIR DI RADIO",
+   "items": [
+    [
+     61.8,
+     "★ Mentafsir al-Qur'an di radio Omdurman"
+    ],
+    [
+     69.1,
+     "Dalam bahasa Arab Sudan yang mudah"
+    ],
+    [
+     76.4,
+     "Didengar orang kampung dan kota"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-MURSHID",
+   "items": [
+    [
+     80.5,
+     "Mengarang al-Murshid tentang syair Arab"
+    ],
+    [
+     83.8,
+     "Pengetua Universiti Khartoum"
+    ],
+    [
+     87.1,
+     "Mengajar juga di Fes, Maghribi"
+    ],
+    [
+     90.4,
+     "Menerima Hadiah Raja Faisal"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Khartoum, 1424 H"
+    ],
+    [
+     98.8,
+     "★ Rakaman tafsirnya masih didengar"
+    ],
+    [
+     103.2,
+     "Dikenang sebagai guru bahasa Arab"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1339 H",
+     "Lahir dekat ad-Damer",
+     1
+    ],
+    [
+     "1369 H",
+     "Doktor falsafah di London"
+    ],
+    [
+     "±1378 H",
+     "Tafsir di radio Omdurman",
+     1
+    ],
+    [
+     "1424 H",
+     "Wafat di Khartoum",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Keluarga al-Majadzib|ad-Damer",
+    "Kolej Gordon|Khartoum"
+   ],
+   "murid": [
+    "Pelajar Khartoum|ramai muridnya",
+    "Pendengar tafsirnya|serata Sudan"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Prof. 'Abdullah at-Tayyib mentafsir seluruh al-Qur'an di radio Omdurman dalam bahasa Arab Sudan yang mudah, sehingga difahami orang kampung dan kota."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-MURSHID",
+   "ar": "المرشد إلى فهم أشعار العرب",
+   "tr": "\"Panduan memahami syair Arab dan seninya.\"",
+   "src": "Karya Prof. 'Abdullah at-Tayyib"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "المرشد|",
+     "Al-Murshid",
+     "Syair Arab",
+     0
+    ],
+    [
+     "تفسير|إذاعي",
+     "Tafsir di radio",
+     "Tafsir",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 85,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1339 – 1424 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Tafsir dengan bahasa yang difahami",
+    "Ilmu tinggi untuk orang awam",
+    "Teknologi boleh menyebarkan al-Qur'an"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1339,
+  "end": 1424,
+  "unit": "H",
+  "markers": [
+   [
+    1339,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1424,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1339,
+   1369,
+   1424
+  ],
+  "keys": [
+   [
+    0,
+    1339
+   ],
+   [
+    21,
+    1339
+   ],
+   [
+    34,
+    1369
+   ],
+   [
+    43.6,
+    1378
+   ],
+   [
+    61.8,
+    1394
+   ],
+   [
+    80.5,
+    1421
+   ],
+   [
+    94.5,
+    1424
+   ],
+   [
+    120,
+    1424
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kami menurunkannya",
+   "sebagai al-Qur'an berbahasa Arab",
+   "agar kamu memahaminya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Yusuf, ayat 2",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 30",
+   "lines": [
+    "Sepuluh ulama,",
+    "dari Boutilimit hingga Khartoum"
+   ],
+   "q": false,
+   "cta": "Musim 31: Imam-imam Qiraat. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nTafsir di radio dengan bahasa orang kampung."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh, episod tiga ratus tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Prof. 'Abdullah at-Tayyib**, rahimahullah — pakar bahasa Arab Sudan."
+  ],
+  [
+   "Anak sungai nil",
+   "0:21–0:42",
+   "Beliau lahir dekat ad-Damer, Sudan, pada tahun seribu tiga ratus tiga puluh sembilan Hijrah, dalam keluarga ulama al-Majadzib, dan menghafal al-Qur'an sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1339 H: Lahir dekat ad-Damer. 1369 H: Doktor falsafah di London. ±1378 H: Tafsir di radio Omdurman. 1424 H: Wafat di Khartoum."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar di Kolej Gordon, Khartoum, meraih doktor falsafah di London, lalu pulang mengajar bahasa Arab."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Keluarga al-Majadzib, Kolej Gordon. Antara murid beliau: Pelajar Khartoum, Pendengar tafsirnya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Tafsir di radio",
+   "1:00–1:20",
+   "Beliau mentafsir al-Qur'an di radio Omdurman dalam bahasa Arab Sudan yang mudah, didengar orang kampung dan kota."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Prof. 'Abdullah at-Tayyib mentafsir seluruh al-Qur'an di radio Omdurman dalam bahasa Arab Sudan yang mudah, sehingga difahami orang kampung dan kota."
+  ],
+  [
+   "Al-murshid",
+   "1:20–1:34",
+   "Beliau mengarang al-Murshid tentang syair Arab, menjadi pengetua Universiti Khartoum, mengajar juga di Fes, dan menerima Hadiah Raja Faisal."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Khartoum pada tahun seribu empat ratus dua puluh empat Hijrah. Rakaman tafsirnya masih didengar."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Tafsir dengan bahasa yang difahami 2. Ilmu tinggi untuk orang awam 3. Teknologi boleh menyebarkan al-Qur'an"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 30: sepuluh ulama, dari Boutilimit hingga Khartoum. Musim 31: Imam-imam Qiraat."
+  ]
+ ],
+ "pron": "**at-Tayyib** (at-Tay-yib), **ad-Damer** (ad-Da-mer), **Omdurman** (Om-dur-man).",
+ "notes": [
+  "Prof. 'Abdullah at-Tayyib; lahir 1339 H (1921 M) dekat ad-Damer; wafat 1424 H (2003 M) di Khartoum.",
+  "Doktor falsafah, Universiti London (SOAS), ±1950 M; tafsir radio Omdurman sekitar 1958–1969 M.",
+  "Ayat Yusuf 2."
+ ],
+ "refs": "Biografi dalam mukadimah *al-Murshid ila Fahm Asy'ar al-'Arab*; laman Hadiah Raja Faisal.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nPakar bahasa Arab Sudan yang mentafsir al-Qur'an di radio dengan bahasa mudah, dan mengarang al-Murshid tentang syair Arab.\n\nInilah Prof. 'Abdullah at-Tayyib rahimahullah.\n\n\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 303 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#abdullahattayyib #sudan #tafsir #ulamaafrika #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Guru Bahasa yang Mentafsir al-Qur'an di Udara: Prof. 'Abdullah at-Tayyib rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di tebing Sungai Nil lahirlah 'Abdullah at-Tayyib, zuriat keluarga ulama.\n\nSyahdan menuntutlah ia hingga ke London, lalu pulang mengajar bahasa Arab.\n\nHatta ditafsirkannya al-Qur'an di radio, didengar orang kampung dan kota.\n\nMaka tamatlah Musim 30. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 30 · Episod 303\n#abdullahattayyib #hikayatulama #mengenalulama #sudan #tafsir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 303",
+  "ar": "عبد الله الطيب المجذوب",
+  "t1": "Prof. ",
+  "t2": "'Abdullah at-Tayyib",
+  "tag": "Pakar bahasa Arab Sudan",
+  "years": "1339 – 1424 H",
+  "doa": "rahimahullah",
+  "cam": [
+   14.48,
+   33.25,
+   548
+  ],
+  "hl": [
+   "729",
+   "826",
+   "504"
+  ],
+  "pts": {
+   "Ad-Damer": [
+    33.97,
+    17.59
+   ],
+   "London": [
+    -0.13,
+    51.51
+   ],
+   "Fes": [
+    -5.0,
+    34.03
+   ],
+   "Khartoum": [
+    32.53,
+    15.59
+   ]
+  },
+  "route": [
+   "Ad-Damer",
+   "London",
+   "Fes",
+   "Khartoum"
+  ],
+  "star": "Khartoum",
+  "off": {
+   "Ad-Damer": [
+    16,
+    8,
+    "left"
+   ],
+   "London": [
+    0,
+    30,
+    "center"
+   ],
+   "Fes": [
+    0,
+    -24,
+    "center"
+   ],
+   "Khartoum": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}

@@ -1,0 +1,651 @@
+{
+ "v": 2,
+ "n": 293,
+ "slug": "ep293-syeikh-abdul-basith-abdush-shamad",
+ "epLabel": "MUSIM 29 · EPISOD 293",
+ "epTitle": "Episod 293",
+ "seriesSub": "Musim kedua puluh sembilan · bintang-bintang al-Azhar",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Abdul Basith",
+  "sub": "rahimahullah · Qari yang suaranya dikenali dunia",
+  "medal": "عبد الباسط عبد الصمد",
+  "bioAr": "عبد الباسط محمد عبد الصمد"
+ },
+ "fullname": "'Abdul Basith Muhammad 'Abdush Shamad",
+ "bio": [
+  [
+   "Nama",
+   "'Abdul Basith 'Abdush Shamad"
+  ],
+  [
+   "Lahir",
+   "1346 H · Armant"
+  ],
+  [
+   "Wafat",
+   "1409 H · Kaherah"
+  ],
+  [
+   "Negeri",
+   "Mesir"
+  ],
+  [
+   "Jasa",
+   "Qari al-Qur'an"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Suaranya",
+   "membaca al-Qur'an",
+   "didengar di serata dunia."
+  ],
+  "globe": [
+   42.5,
+   20.6
+  ],
+  "points": [
+   [
+    32.53,
+    25.62
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    32.53,
+    25.62
+   ],
+   "label": "Armant, Qena · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · radio",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · tilawah",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 1409 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   42.5,
+   20.6,
+   330
+  ],
+  [
+   12.2,
+   37.52,
+   23.11,
+   330
+  ],
+  [
+   13.6,
+   32.53,
+   26.07,
+   330
+  ],
+  [
+   14.8,
+   32.53,
+   26.07,
+   5600
+  ],
+  [
+   41.4,
+   32.53,
+   26.07,
+   5700
+  ],
+  [
+   42.4,
+   31.88,
+   27.83,
+   2271
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   35.53,
+   25.73,
+   1058
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   35.53,
+   25.73,
+   1058
+  ],
+  [
+   95.6,
+   31.24,
+   30.49,
+   5400
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK QENA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Armant, Mesir Hulu, 1346 H"
+    ],
+    [
+     29.9,
+     "Keluarga penghafal al-Qur'an"
+    ],
+    [
+     38.4,
+     "Menghafal al-Qur'an ketika kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BELAJAR QIRAAT",
+   "items": [
+    [
+     43.6,
+     "Belajar tajwid dan qiraat"
+    ],
+    [
+     48.2,
+     "Mula membaca di majlis-majlis kampung"
+    ],
+    [
+     52.8,
+     "Suaranya menarik perhatian ramai"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KE KAHERAH",
+   "items": [
+    [
+     61.8,
+     "Membaca di Kaherah ketika muda"
+    ],
+    [
+     69.1,
+     "★ Mula dirakam di radio Mesir"
+    ],
+    [
+     76.4,
+     "Bacaannya tersebar ke seluruh dunia"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MENGEMBARA",
+   "items": [
+    [
+     80.5,
+     "Diundang ke banyak negeri"
+    ],
+    [
+     85.5,
+     "Membaca di masjid-masjid besar dunia"
+    ],
+    [
+     90.4,
+     "★ Rakaman mushaf murattal dan mujawwad"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Ketua pertama persatuan qari Mesir"
+    ],
+    [
+     98.8,
+     "Wafat di Kaherah, 1409 H"
+    ],
+    [
+     103.2,
+     "★ Suaranya masih didengar hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1346 H",
+     "Lahir di Armant",
+     1
+    ],
+    [
+     "±1370 H",
+     "Mula dirakam di radio",
+     1
+    ],
+    [
+     "±1400 H",
+     "Ketua persatuan qari"
+    ],
+    [
+     "1409 H",
+     "Syeikh 'Abdul Basith wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Guru al-Qur'an|kampungnya",
+    "Ulama qiraat|Qena"
+   ],
+   "murid": [
+    "Qari-qari muda|Mesir",
+    "Pendengar bacaannya|seluruh dunia"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Bacaan al-Qur'an Syeikh 'Abdul Basith 'Abdush Shamad dirakam dalam mushaf murattal dan mujawwad, dan masih didengar di serata dunia hingga kini."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MUSHAF MURATTAL",
+   "ar": "عبد الباسط عبد الصمد",
+   "tr": "\"Bacaan al-Qur'an yang didengar di serata dunia.\"",
+   "src": "Syeikh 'Abdul Basith 'Abdush Shamad"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "المصحف|المرتل",
+     "Mushaf murattal",
+     "Rakaman",
+     0
+    ],
+    [
+     "المصحف|المجود",
+     "Mushaf mujawwad",
+     "Rakaman",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 63,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1346 – 1409 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Hiasi al-Qur'an dengan suara yang indah",
+    "Bakat ialah amanah untuk agama",
+    "Amal yang baik terus mengalir selepas wafat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1346,
+  "end": 1409,
+  "unit": "H",
+  "markers": [
+   [
+    1346,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1409,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1346,
+   1370,
+   1409
+  ],
+  "keys": [
+   [
+    0,
+    1346
+   ],
+   [
+    21,
+    1346
+   ],
+   [
+    34,
+    1360
+   ],
+   [
+    43.6,
+    1370
+   ],
+   [
+    61.8,
+    1385
+   ],
+   [
+    80.5,
+    1400
+   ],
+   [
+    94.5,
+    1409
+   ],
+   [
+    120,
+    1409
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا"
+  ],
+  "tr": [
+   "\"Dan bacalah al-Qur'an",
+   "dengan tartil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Muzzammil, ayat 4",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 29",
+   "lines": [
+    "Sepuluh ulama,",
+    "dari Bani 'Adi hingga Armant"
+   ],
+   "q": false,
+   "cta": "Musim 30: Cahaya Afrika II. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nSuaranya membaca al-Qur'an didengar di serata dunia."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh sembilan, episod dua ratus sembilan puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Abdul Basith**, rahimahullah — qari yang suaranya dikenali dunia."
+  ],
+  [
+   "Anak qena",
+   "0:21–0:42",
+   "Beliau lahir di Armant, Mesir Hulu, pada tahun seribu tiga ratus empat puluh enam Hijrah, dalam keluarga penghafal al-Qur'an, dan menghafal al-Qur'an ketika kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1346 H: Lahir di Armant. ±1370 H: Mula dirakam di radio. ±1400 H: Ketua persatuan qari. 1409 H: Syeikh 'Abdul Basith wafat."
+  ],
+  [
+   "Belajar qiraat",
+   "0:42–0:56",
+   "Beliau belajar tajwid dan qiraat, mula membaca di majlis-majlis kampung, dan suaranya menarik perhatian ramai."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Guru al-Qur'an, Ulama qiraat. Antara murid beliau: Qari-qari muda, Pendengar bacaannya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Ke kaherah",
+   "1:00–1:20",
+   "Beliau membaca di Kaherah ketika muda, lalu mula dirakam di radio Mesir. Bacaannya tersebar ke seluruh dunia."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Bacaan al-Qur'an Syeikh 'Abdul Basith 'Abdush Shamad dirakam dalam mushaf murattal dan mujawwad, dan masih didengar di serata dunia hingga kini."
+  ],
+  [
+   "Mengembara",
+   "1:20–1:34",
+   "Beliau diundang ke banyak negeri, membaca di masjid-masjid besar dunia, dan merakam mushaf murattal dan mujawwad."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menjadi ketua pertama persatuan qari Mesir, lalu wafat di Kaherah pada tahun seribu empat ratus sembilan Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Hiasi al-Qur'an dengan suara yang indah 2. Bakat ialah amanah untuk agama 3. Amal yang baik terus mengalir selepas wafat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan bacalah al-Qur'an dengan tartil.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 29: sepuluh ulama, dari Bani 'Adi hingga Armant. Musim 30: Cahaya Afrika II."
+  ]
+ ],
+ "pron": "**'Abdul Basith** ('Ab-dul Ba-sith), **Armant** (Ar-mant).",
+ "notes": [
+  "Syeikh 'Abdul Basith 'Abdush Shamad; lahir 1346 H (1927 M) di Armant, Qena; wafat 1409 H (1988 M) di Kaherah.",
+  "Ketua pertama persatuan qari Mesir.",
+  "Ayat al-Muzzammil 4."
+ ],
+ "refs": "Biografi qari Mesir abad ke-20; Kristina Nelson, *The Art of Reciting the Qur'an*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nQari dari Mesir Hulu yang suaranya membaca al-Qur'an didengar di serata dunia melalui mushaf murattal dan mujawwad.\n\nInilah Syeikh 'Abdul Basith rahimahullah.\n\n\"Dan bacalah al-Qur'an dengan tartil.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 293 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#abdulbasith #qari #alquran #ulamamesir #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Qari Negeri Mesir yang Suaranya Didengar Dunia: Syeikh 'Abdul Basith 'Abdush Shamad rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di negeri Armant lahirlah 'Abdul Basith, dihafalnya al-Qur'an tatkala kecil.\n\nSyahdan dirakamlah bacaannya di radio, tersebar ke serata dunia.\n\nHatta diundanglah ia ke banyak negeri, dan suaranya didengar orang hingga kini.\n\nMaka tamatlah Musim 29. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 29 · Episod 293\n#abdulbasith #hikayatulama #mengenalulama #qari #mesir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 293",
+  "ar": "عبد الباسط محمد عبد الصمد",
+  "t1": "Syeikh ",
+  "t2": "'Abdul Basith",
+  "tag": "Qari dunia",
+  "years": "1346 – 1409 H",
+  "doa": "rahimahullah",
+  "cam": [
+   35.53,
+   25.43,
+   1562
+  ],
+  "hl": [
+   "818",
+   "682"
+  ],
+  "pts": {
+   "Armant": [
+    32.53,
+    25.62
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Armant",
+   "Kaherah",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Armant": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

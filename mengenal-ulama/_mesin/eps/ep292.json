@@ -1,0 +1,650 @@
+{
+ "v": 2,
+ "n": 292,
+ "slug": "ep292-syeikh-abdul-halim-mahmud",
+ "epLabel": "MUSIM 29 · EPISOD 292",
+ "epTitle": "Episod 292",
+ "seriesSub": "Musim kedua puluh sembilan · bintang-bintang al-Azhar",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Abdul Halim Mahmud",
+  "sub": "rahimahullah · Syaikh al-Azhar",
+  "medal": "عبد الحليم محمود",
+  "bioAr": "عبد الحليم محمود",
+  "hsize": 40
+ },
+ "fullname": "'Abdul Halim Mahmud",
+ "bio": [
+  [
+   "Nama",
+   "'Abdul Halim Mahmud"
+  ],
+  [
+   "Lahir",
+   "1328 H · Syarqiyyah"
+  ],
+  [
+   "Wafat",
+   "1398 H · Kaherah"
+  ],
+  [
+   "Pengajian",
+   "Al-Azhar, Paris"
+  ],
+  [
+   "Jawatan",
+   "Syaikh al-Azhar"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Digelar",
+   "al-Ghazali",
+   "abad ini."
+  ],
+  "globe": [
+   41.6,
+   25.4
+  ],
+  "points": [
+   [
+    31.56,
+    30.42
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.56,
+    30.42
+   ],
+   "label": "Syarqiyyah · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Al-Azhar · menuntut ilmu",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    2.35,
+    48.86
+   ],
+   "label": "Paris · doktor falsafah",
+   "hl": "250"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 1398 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.6,
+   25.4,
+   330
+  ],
+  [
+   12.2,
+   36.58,
+   27.91,
+   330
+  ],
+  [
+   13.6,
+   31.56,
+   30.87,
+   330
+  ],
+  [
+   14.8,
+   31.56,
+   30.87,
+   5600
+  ],
+  [
+   41.4,
+   31.56,
+   30.87,
+   5700
+  ],
+  [
+   42.4,
+   31.4,
+   30.23,
+   4800
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   60.2,
+   16.79,
+   39.45,
+   411
+  ],
+  [
+   61.8,
+   2.35,
+   49.31,
+   5600
+  ],
+  [
+   94,
+   2.35,
+   49.31,
+   6000
+  ],
+  [
+   94.8,
+   16.79,
+   39.45,
+   411
+  ],
+  [
+   95.6,
+   31.24,
+   30.49,
+   5400
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SYARQIYYAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di wilayah Syarqiyyah, 1328 H"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     38.4,
+     "Masuk al-Azhar"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE PARIS",
+   "items": [
+    [
+     43.6,
+     "Lulus dari al-Azhar"
+    ],
+    [
+     48.2,
+     "Berangkat ke Paris"
+    ],
+    [
+     52.8,
+     "★ Doktor falsafah tentang Imam al-Harits al-Muhasibi"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PENSYARAH",
+   "items": [
+    [
+     61.8,
+     "Pulang mengajar di al-Azhar"
+    ],
+    [
+     69.1,
+     "Dekan Fakulti Usuluddin"
+    ],
+    [
+     76.4,
+     "Menulis banyak kitab tasawuf dan akidah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SYAIKH AL-AZHAR",
+   "items": [
+    [
+     80.5,
+     "★ Menjadi Syaikh al-Azhar, 1393 H"
+    ],
+    [
+     85.5,
+     "Membuka banyak institut al-Azhar"
+    ],
+    [
+     90.4,
+     "Digelar al-Ghazali abad ini"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah, 1398 H"
+    ],
+    [
+     98.8,
+     "Ramai yang menangisi pemergiannya"
+    ],
+    [
+     103.2,
+     "Kitabnya dibaca hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1328 H",
+     "Lahir di Syarqiyyah",
+     1
+    ],
+    [
+     "1359 H",
+     "Doktor falsafah di Paris",
+     1
+    ],
+    [
+     "1393 H",
+     "Menjadi Syaikh al-Azhar",
+     1
+    ],
+    [
+     "1398 H",
+     "Syeikh 'Abdul Halim Mahmud wafat"
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama al-Azhar|Kaherah"
+   ],
+   "murid": [
+    "Pelajar al-Azhar|ramai muridnya",
+    "Pembaca kitabnya|serata dunia"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh 'Abdul Halim Mahmud menulis tesis doktor falsafah di Paris tentang Imam al-Harits al-Muhasibi, lalu menjadi Syaikh al-Azhar."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SYAIKH AL-AZHAR",
+   "ar": "عبد الحليم محمود",
+   "tr": "\"Digelar al-Ghazali abad ini.\"",
+   "src": "Syeikh 'Abdul Halim Mahmud"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "قضية|التصوف",
+     "Qadhiyyat at-Tasawwuf",
+     "Tasawuf",
+     0
+    ],
+    [
+     "الإسلام|والعقل",
+     "Al-Islam wa al-'Aql",
+     "Akidah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 70,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1328 – 1398 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu Barat tidak menggugat jati diri",
+    "Tasawuf yang berpandukan syariat",
+    "Pemimpin ilmu membina institusi"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1328,
+  "end": 1398,
+  "unit": "H",
+  "markers": [
+   [
+    1328,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1398,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1328,
+   1359,
+   1393,
+   1398
+  ],
+  "keys": [
+   [
+    0,
+    1328
+   ],
+   [
+    21,
+    1328
+   ],
+   [
+    34,
+    1345
+   ],
+   [
+    43.6,
+    1359
+   ],
+   [
+    61.8,
+    1375
+   ],
+   [
+    80.5,
+    1393
+   ],
+   [
+    94.5,
+    1398
+   ],
+   [
+    120,
+    1398
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Mesir"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ"
+  ],
+  "tr": [
+   "\"Ingatlah,",
+   "dengan mengingati Allah",
+   "hati menjadi tenteram.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah ar-Ra'd, ayat 28",
+  "next": {
+   "label": "EPISOD 293",
+   "lines": [
+    "Musim baharu:",
+    "Cahaya Afrika II"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nDigelar al-Ghazali abad ini."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh sembilan, episod dua ratus sembilan puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Abdul Halim Mahmud**, rahimahullah — syaikh al-Azhar."
+  ],
+  [
+   "Anak syarqiyyah",
+   "0:21–0:42",
+   "Beliau lahir di wilayah Syarqiyyah pada tahun seribu tiga ratus dua puluh lapan Hijrah, menghafal al-Qur'an sejak kecil, lalu masuk al-Azhar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1328 H: Lahir di Syarqiyyah. 1359 H: Doktor falsafah di Paris. 1393 H: Menjadi Syaikh al-Azhar. 1398 H: Syeikh 'Abdul Halim Mahmud wafat."
+  ],
+  [
+   "Ke paris",
+   "0:42–0:56",
+   "Beliau lulus dari al-Azhar, berangkat ke Paris, dan meraih doktor falsafah tentang Imam al-Harits al-Muhasibi."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama al-Azhar. Antara murid beliau: Pelajar al-Azhar, Pembaca kitabnya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Mesir."
+  ],
+  [
+   "Pensyarah",
+   "1:00–1:20",
+   "Beliau pulang mengajar di al-Azhar, menjadi Dekan Fakulti Usuluddin, dan menulis banyak kitab tasawuf dan akidah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh 'Abdul Halim Mahmud menulis tesis doktor falsafah di Paris tentang Imam al-Harits al-Muhasibi, lalu menjadi Syaikh al-Azhar."
+  ],
+  [
+   "Syaikh al-azhar",
+   "1:20–1:34",
+   "Beliau menjadi Syaikh al-Azhar pada tahun seribu tiga ratus sembilan puluh tiga Hijrah, membuka banyak institut, dan digelar al-Ghazali abad ini."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah pada tahun seribu tiga ratus sembilan puluh lapan Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ilmu Barat tidak menggugat jati diri 2. Tasawuf yang berpandukan syariat 3. Pemimpin ilmu membina institusi"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"* / /\nEpisod seterusnya: musim baharu: Cahaya Afrika II."
+  ]
+ ],
+ "pron": "**'Abdul Halim** ('Ab-dul Ha-lim), **al-Muhasibi** (al-Mu-ha-si-bi).",
+ "notes": [
+  "Syeikh 'Abdul Halim Mahmud; lahir 1328 H (1910 M) di Syarqiyyah; wafat 1398 H (1978 M).",
+  "Doktor falsafah di Universiti Sorbonne, Paris, 1940 M; Syaikh al-Azhar 1973–1978 M.",
+  "Ayat ar-Ra'd 28."
+ ],
+ "refs": "Senarai Syaikh al-Azhar; biografi dalam mukadimah kitab-kitab beliau.",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nSyaikh al-Azhar lulusan Paris yang menulis tentang Imam al-Muhasibi, dan digelar al-Ghazali abad ini.\n\nInilah Syeikh 'Abdul Halim Mahmud rahimahullah.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 292\nIkuti untuk episod seterusnya.\n\n#abdulhalimmahmud #alazhar #tasawuf #ulamamesir #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Syaikh al-Azhar yang Digelar al-Ghazali Abad Ini: Syeikh 'Abdul Halim Mahmud rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula di negeri Syarqiyyah lahirlah 'Abdul Halim Mahmud, lalu menuntut ia ke al-Azhar.\n\nSyahdan berangkatlah ia ke Paris, menulis tentang Imam al-Muhasibi.\n\nHatta menjadilah ia Syaikh al-Azhar, digelar orang al-Ghazali abad ini.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 292\n#abdulhalim #hikayatulama #mengenalulama #alazhar #mesir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 292",
+  "ar": "عبد الحليم محمود",
+  "t1": "Syeikh ",
+  "t2": "'Abdul Halim Mahmud",
+  "tag": "Syaikh al-Azhar",
+  "years": "1328 – 1398 H",
+  "doa": "rahimahullah",
+  "cam": [
+   16.95,
+   39.15,
+   806
+  ],
+  "hl": [
+   "818",
+   "250"
+  ],
+  "pts": {
+   "Syarqiyyah": [
+    31.56,
+    30.42
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Paris": [
+    2.35,
+    48.86
+   ]
+  },
+  "route": [
+   "Syarqiyyah",
+   "Kaherah",
+   "Paris"
+  ],
+  "star": "Paris",
+  "off": {
+   "Syarqiyyah": [
+    16,
+    8,
+    "left"
+   ],
+   "Kaherah": [
+    -14,
+    8,
+    "right"
+   ],
+   "Paris": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

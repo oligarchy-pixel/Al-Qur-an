@@ -1,0 +1,585 @@
+{
+ "v": 2,
+ "n": 289,
+ "slug": "ep289-syeikh-muhammad-ilisy",
+ "epLabel": "MUSIM 29 · EPISOD 289",
+ "epTitle": "Episod 289",
+ "seriesSub": "Musim kedua puluh sembilan · bintang-bintang al-Azhar",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Muhammad 'Ilisy",
+  "sub": "rahimahullah · Mufti Maliki Mesir",
+  "medal": "محمد عليش",
+  "bioAr": "محمد بن أحمد عليش"
+ },
+ "fullname": "Muhammad bin Ahmad 'Ilisy al-Maliki",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad 'Ilisy"
+  ],
+  [
+   "Lahir",
+   "1217 H · Kaherah"
+  ],
+  [
+   "Wafat",
+   "1299 H · Kaherah"
+  ],
+  [
+   "Mazhab",
+   "Maliki"
+  ],
+  [
+   "Karya",
+   "Minah al-Jalil"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Fatwanya",
+   "dihimpun",
+   "dalam dua jilid besar."
+  ],
+  "globe": [
+   41.2,
+   25.0
+  ],
+  "points": [
+   [
+    31.24,
+    30.04
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Al-Azhar · menuntut ilmu",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · mufti Maliki",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 1299 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   25.0,
+   330
+  ],
+  [
+   12.2,
+   36.22,
+   27.52,
+   330
+  ],
+  [
+   13.6,
+   31.24,
+   30.49,
+   330
+  ],
+  [
+   14.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   41.4,
+   31.24,
+   30.49,
+   5700
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KAHERAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kaherah, 1217 H"
+    ],
+    [
+     29.9,
+     "Keluarga asal Maghribi"
+    ],
+    [
+     38.4,
+     "Masuk al-Azhar ketika muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar fiqh Maliki"
+    ],
+    [
+     48.2,
+     "Belajar daripada ulama besar al-Azhar"
+    ],
+    [
+     52.8,
+     "Mula mengajar ketika muda"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUFTI MALIKI",
+   "items": [
+    [
+     61.8,
+     "★ Menjadi mufti Maliki di Mesir"
+    ],
+    [
+     69.1,
+     "Fatwanya dihimpun dalam Fath al-'Ali al-Malik"
+    ],
+    [
+     76.4,
+     "Dikenali tegas dalam kebenaran"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MINAH AL-JALIL",
+   "items": [
+    [
+     80.5,
+     "★ Mengarang Minah al-Jalil"
+    ],
+    [
+     85.5,
+     "Syarah Mukhtasar Khalil"
+    ],
+    [
+     90.4,
+     "Banyak hasyiyah dan risalah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Diuji pada akhir hayatnya"
+    ],
+    [
+     98.8,
+     "Wafat di Kaherah, 1299 H"
+    ],
+    [
+     103.2,
+     "Kitabnya dipelajari di Afrika hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1217 H",
+     "Lahir di Kaherah",
+     1
+    ],
+    [
+     "1241 H",
+     "Mula mengajar di al-Azhar"
+    ],
+    [
+     "1270 H",
+     "Mufti Maliki Mesir",
+     1
+    ],
+    [
+     "1299 H",
+     "Syeikh 'Ilisy wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama al-Azhar|Kaherah"
+   ],
+   "murid": [
+    "Pelajar Maliki|Mesir dan Afrika",
+    "Pembaca fatwanya|banyak negeri"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Fatwa Syeikh Muhammad 'Ilisy dihimpun dalam Fath al-'Ali al-Malik, dan syarahnya atas Mukhtasar Khalil, Minah al-Jalil, dipelajari di Afrika hingga kini."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "FATH AL-'ALI AL-MALIK",
+   "ar": "فتح العلي المالك",
+   "tr": "\"Himpunan fatwa mazhab Maliki.\"",
+   "src": "Karya Syeikh Muhammad 'Ilisy"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "منح|الجليل",
+     "Minah al-Jalil",
+     "Fiqh Maliki",
+     0
+    ],
+    [
+     "فتح العلي|المالك",
+     "Fath al-'Ali al-Malik",
+     "Fatwa",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 82,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1217 – 1299 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Fatwa ialah amanah yang berat",
+    "Tegas dalam kebenaran walau diuji",
+    "Ilmu Mesir sampai ke Afrika"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1217,
+  "end": 1299,
+  "unit": "H",
+  "markers": [
+   [
+    1217,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1299,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1217,
+   1241,
+   1270,
+   1299
+  ],
+  "keys": [
+   [
+    0,
+    1217
+   ],
+   [
+    21,
+    1217
+   ],
+   [
+    34,
+    1230
+   ],
+   [
+    43.6,
+    1241
+   ],
+   [
+    61.8,
+    1260
+   ],
+   [
+    80.5,
+    1270
+   ],
+   [
+    94.5,
+    1299
+   ],
+   [
+    120,
+    1299
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Mesir"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ"
+  ],
+  "tr": [
+   "\"Apabila kamu menghukum",
+   "di antara manusia, hendaklah",
+   "kamu menghukum dengan adil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nisa', ayat 58",
+  "next": {
+   "label": "EPISOD 290",
+   "lines": [
+    "Mufti Mesir,",
+    "pengarang Kalimat al-Qur'an"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nFatwanya dihimpun dalam dua jilid besar."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh sembilan, episod dua ratus lapan puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Muhammad 'Ilisy**, rahimahullah — mufti Maliki Mesir."
+  ],
+  [
+   "Anak kaherah",
+   "0:21–0:42",
+   "Beliau lahir di Kaherah pada tahun seribu dua ratus tujuh belas Hijrah, dalam keluarga asal Maghribi, dan masuk al-Azhar ketika muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1217 H: Lahir di Kaherah. 1241 H: Mula mengajar di al-Azhar. 1270 H: Mufti Maliki Mesir. 1299 H: Syeikh 'Ilisy wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar fiqh Maliki daripada ulama besar al-Azhar, dan mula mengajar ketika muda."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama al-Azhar. Antara murid beliau: Pelajar Maliki, Pembaca fatwanya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Mesir."
+  ],
+  [
+   "Mufti maliki",
+   "1:00–1:20",
+   "Beliau menjadi mufti Maliki di Mesir. Fatwanya dihimpun dalam Fath al-'Ali al-Malik, dan beliau dikenali tegas dalam kebenaran."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Fatwa Syeikh Muhammad 'Ilisy dihimpun dalam Fath al-'Ali al-Malik, dan syarahnya atas Mukhtasar Khalil, Minah al-Jalil, dipelajari di Afrika hingga kini."
+  ],
+  [
+   "Minah al-jalil",
+   "1:20–1:34",
+   "Beliau mengarang Minah al-Jalil, syarah Mukhtasar Khalil, serta banyak hasyiyah dan risalah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau diuji pada akhir hayatnya, lalu wafat di Kaherah pada tahun seribu dua ratus sembilan puluh sembilan Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Fatwa ialah amanah yang berat 2. Tegas dalam kebenaran walau diuji 3. Ilmu Mesir sampai ke Afrika"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"* / /\nEpisod seterusnya: mufti Mesir, pengarang Kalimat al-Qur'an."
+  ]
+ ],
+ "pron": "**'Ilisy** ('I-lisy), **Minah al-Jalil** (Mi-nah al-Ja-lil).",
+ "notes": [
+  "Syeikh Muhammad 'Ilisy; lahir 1217 H (1802 M) di Kaherah; wafat 1299 H (1882 M).",
+  "*Minah al-Jalil* mensyarah *Mukhtasar Khalil*.",
+  "Ayat an-Nisa' 58."
+ ],
+ "refs": "Az-Zirikli, *al-A'lam*; mukadimah cetakan *Fath al-'Ali al-Malik*.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nMufti Maliki Mesir yang mengarang Minah al-Jalil dan Fath al-'Ali al-Malik, dan dikenali tegas dalam kebenaran.\n\nInilah Syeikh Muhammad 'Ilisy rahimahullah.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 289\nIkuti untuk episod seterusnya.\n\n#muhammadilisy #fiqhmaliki #alazhar #ulamamesir #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Mufti Maliki yang Tegas dalam Kebenaran: Syeikh Muhammad 'Ilisy rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Kaherah lahirlah Muhammad 'Ilisy, zuriat keluarga dari Maghribi.\n\nSyahdan menjadilah ia mufti Maliki, dan fatwanya dihimpun dalam kitab yang besar.\n\nHatta diuji ia pada akhir hayatnya, namun tetap teguh hingga wafat.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 289\n#ilisy #hikayatulama #mengenalulama #mesir #maliki"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 289",
+  "ar": "محمد بن أحمد عليش",
+  "t1": "Syeikh ",
+  "t2": "Muhammad 'Ilisy",
+  "tag": "Mufti Maliki",
+  "years": "1217 – 1299 H",
+  "doa": "rahimahullah",
+  "cam": [
+   31.0,
+   28.6,
+   2400
+  ],
+  "hl": [
+   "818"
+  ],
+  "pts": {
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

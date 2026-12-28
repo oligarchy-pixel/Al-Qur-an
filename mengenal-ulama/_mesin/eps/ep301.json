@@ -1,0 +1,586 @@
+{
+ "v": 2,
+ "n": 301,
+ "slug": "ep301-syeikh-al-amin-bin-ali-al-mazrui",
+ "epLabel": "MUSIM 30 · EPISOD 301",
+ "epTitle": "Episod 301",
+ "seriesSub": "Musim ketiga puluh · cahaya Afrika II",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Al-Amin bin 'Ali al-Mazrui",
+  "sub": "rahimahullah · Ketua Qadhi Kenya",
+  "medal": "الأمين بن علي المزروعي",
+  "bioAr": "الأمين بن علي المزروعي",
+  "hsize": 36
+ },
+ "fullname": "Al-Amin bin 'Ali bin 'Abdullah al-Mazrui",
+ "bio": [
+  [
+   "Nama",
+   "Al-Amin bin 'Ali al-Mazrui"
+  ],
+  [
+   "Lahir",
+   "1308 H · Mombasa"
+  ],
+  [
+   "Wafat",
+   "1366 H · Mombasa"
+  ],
+  [
+   "Negeri",
+   "Kenya"
+  ],
+  [
+   "Jawatan",
+   "Ketua Qadhi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Menulis",
+   "untuk umat",
+   "dalam bahasa Swahili."
+  ],
+  "globe": [
+   49.7,
+   -9.1
+  ],
+  "points": [
+   [
+    39.66,
+    -4.05
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.66,
+    -4.05
+   ],
+   "label": "Mombasa · tempat lahir",
+   "hl": "404"
+  },
+  "b": {
+   "ll": [
+    39.66,
+    -4.05
+   ],
+   "label": "Mombasa · mengajar",
+   "hl": "404"
+  },
+  "c": {
+   "ll": [
+    39.66,
+    -4.05
+   ],
+   "label": "Mombasa · menerbit akhbar",
+   "hl": "404"
+  },
+  "d": {
+   "ll": [
+    39.66,
+    -4.05
+   ],
+   "label": "Mombasa · 1366 H",
+   "hl": "404"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.7,
+   -9.1,
+   330
+  ],
+  [
+   12.2,
+   44.68,
+   -6.57,
+   330
+  ],
+  [
+   13.6,
+   39.66,
+   -3.6,
+   330
+  ],
+  [
+   14.8,
+   39.66,
+   -3.6,
+   5600
+  ],
+  [
+   41.4,
+   39.66,
+   -3.6,
+   5700
+  ],
+  [
+   43.6,
+   39.66,
+   -3.6,
+   5500
+  ],
+  [
+   59.4,
+   39.66,
+   -3.6,
+   5600
+  ],
+  [
+   61.8,
+   39.66,
+   -3.6,
+   5600
+  ],
+  [
+   94,
+   39.66,
+   -3.6,
+   6000
+  ],
+  [
+   120,
+   39.66,
+   -3.6,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MOMBASA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Mombasa, 1308 H"
+    ],
+    [
+     29.9,
+     "Keluarga ulama dan qadhi"
+    ],
+    [
+     38.4,
+     "Belajar daripada ayahnya"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar fiqh, bahasa dan tafsir"
+    ],
+    [
+     48.2,
+     "Berguru kepada ulama Mombasa"
+    ],
+    [
+     52.8,
+     "Mula mengajar ketika muda"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PENA SWAHILI",
+   "items": [
+    [
+     61.8,
+     "★ Menerbitkan akhbar Islam"
+    ],
+    [
+     69.1,
+     "Menulis dalam bahasa Swahili dan Arab"
+    ],
+    [
+     76.4,
+     "Menyeru kepada ilmu dan pendidikan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KETUA QADHI",
+   "items": [
+    [
+     80.5,
+     "★ Menjadi Ketua Qadhi Kenya"
+    ],
+    [
+     85.5,
+     "Menyusun kitab untuk orang awam"
+    ],
+    [
+     90.4,
+     "Memulakan tafsir berbahasa Swahili"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Mombasa, 1366 H"
+    ],
+    [
+     98.8,
+     "Muridnya meneruskan usahanya"
+    ],
+    [
+     103.2,
+     "Penulisannya dibaca hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1308 H",
+     "Lahir di Mombasa",
+     1
+    ],
+    [
+     "±1349 H",
+     "Menerbitkan akhbar Islam"
+    ],
+    [
+     "1356 H",
+     "Menjadi Ketua Qadhi",
+     1
+    ],
+    [
+     "1366 H",
+     "Syeikh al-Amin wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Ali al-Mazrui|ayahnya",
+    "Ulama Mombasa|guru-gurunya"
+   ],
+   "murid": [
+    "Ulama Kenya|ramai muridnya",
+    "Pembaca tulisannya|Afrika Timur"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh al-Amin bin 'Ali al-Mazrui menerbitkan akhbar Islam dan menulis kitab dalam bahasa Swahili supaya orang awam Afrika Timur memahami agama."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "PENA SWAHILI",
+   "ar": "الأمين بن علي المزروعي",
+   "tr": "\"Ilmu agama dalam bahasa orang awam.\"",
+   "src": "Syeikh al-Amin bin 'Ali al-Mazrui"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أخبار|الإصلاح",
+     "Akhbar al-Islah",
+     "Akhbar Islam",
+     0
+    ],
+    [
+     "التفسير|السواحلي",
+     "Tafsir Swahili",
+     "Tafsir",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 58,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1308 – 1366 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Sampaikan ilmu dalam bahasa umat",
+    "Akhbar boleh menjadi alat dakwah",
+    "Qadhi memikul amanah keadilan"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1308,
+  "end": 1366,
+  "unit": "H",
+  "markers": [
+   [
+    1308,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1366,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1308,
+   1356,
+   1366
+  ],
+  "keys": [
+   [
+    0,
+    1308
+   ],
+   [
+    21,
+    1308
+   ],
+   [
+    34,
+    1330
+   ],
+   [
+    43.6,
+    1349
+   ],
+   [
+    61.8,
+    1356
+   ],
+   [
+    80.5,
+    1360
+   ],
+   [
+    94.5,
+    1366
+   ],
+   [
+    120,
+    1366
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Afrika"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ"
+  ],
+  "tr": [
+   "\"Apabila kamu menghukum",
+   "di antara manusia, hendaklah",
+   "kamu menghukum dengan adil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nisa', ayat 58",
+  "next": {
+   "label": "EPISOD 302",
+   "lines": [
+    "Penterjemah al-Qur'an",
+    "ke bahasa Hausa"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nMenulis untuk umat dalam bahasa Swahili."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh, episod tiga ratus satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Al-Amin bin 'Ali al-Mazrui**, rahimahullah — ketua Qadhi Kenya."
+  ],
+  [
+   "Anak mombasa",
+   "0:21–0:42",
+   "Beliau lahir di Mombasa pada tahun seribu tiga ratus lapan Hijrah, dalam keluarga ulama dan qadhi, dan belajar daripada ayahnya."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1308 H: Lahir di Mombasa. ±1349 H: Menerbitkan akhbar Islam. 1356 H: Menjadi Ketua Qadhi. 1366 H: Syeikh al-Amin wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar fiqh, bahasa dan tafsir, berguru kepada ulama Mombasa, dan mula mengajar ketika muda."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Ali al-Mazrui, Ulama Mombasa. Antara murid beliau: Ulama Kenya, Pembaca tulisannya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Afrika."
+  ],
+  [
+   "Pena swahili",
+   "1:00–1:20",
+   "Beliau menerbitkan akhbar Islam, menulis dalam bahasa Swahili dan Arab, dan menyeru kepada ilmu dan pendidikan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh al-Amin bin 'Ali al-Mazrui menerbitkan akhbar Islam dan menulis kitab dalam bahasa Swahili supaya orang awam Afrika Timur memahami agama."
+  ],
+  [
+   "Ketua qadhi",
+   "1:20–1:34",
+   "Beliau menjadi Ketua Qadhi Kenya, menyusun kitab untuk orang awam, dan memulakan tafsir berbahasa Swahili."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Mombasa pada tahun seribu tiga ratus enam puluh enam Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Sampaikan ilmu dalam bahasa umat 2. Akhbar boleh menjadi alat dakwah 3. Qadhi memikul amanah keadilan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"* / /\nEpisod seterusnya: penterjemah al-Qur'an ke bahasa Hausa."
+  ]
+ ],
+ "pron": "**al-Mazrui** (al-Maz-ru-i), **Mombasa** (Mom-ba-sa).",
+ "notes": [
+  "Syeikh al-Amin bin 'Ali al-Mazrui; lahir 1308 H (1891 M) di Mombasa; wafat 1366 H (1947 M).",
+  "Ketua Qadhi Kenya dari ±1356 H (1937 M). Syeikh 'Abdullah Saleh al-Farsy (Ep 223) kemudian juga menjadi Ketua Qadhi Kenya.",
+  "Ayat an-Nisa' 58."
+ ],
+ "refs": "Randall Pouwels, *Horn and Crescent*; Kai Kresse, *Philosophising in Mombasa*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nUlama Mombasa yang menjadi Ketua Qadhi Kenya, menerbitkan akhbar Islam dan menulis untuk umat dalam bahasa Swahili.\n\nInilah Syeikh Al-Amin bin 'Ali al-Mazrui rahimahullah.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 301\nIkuti untuk episod seterusnya.\n\n#alaminmazrui #kenya #mombasa #ulamaafrika #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ketua Qadhi Negeri Kenya Berpena Swahili: Syeikh al-Amin bin 'Ali al-Mazrui rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Mombasa lahirlah al-Amin al-Mazrui, zuriat keluarga ulama dan qadhi.\n\nSyahdan diterbitkannya akhbar Islam, ditulisnya kitab dalam bahasa Swahili.\n\nHatta menjadilah ia Ketua Qadhi Kenya, memimpin umat dengan ilmu dan keadilan.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 301\n#mazrui #hikayatulama #mengenalulama #kenya #afrika"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 301",
+  "ar": "الأمين بن علي المزروعي",
+  "t1": "Syeikh ",
+  "t2": "Al-Amin bin 'Ali al-Mazrui",
+  "tag": "Ketua Qadhi Kenya",
+  "years": "1308 – 1366 H",
+  "doa": "rahimahullah",
+  "cam": [
+   39.66,
+   -4.35,
+   12000
+  ],
+  "hl": [
+   "404"
+  ],
+  "pts": {
+   "Mombasa": [
+    39.66,
+    -4.05
+   ]
+  },
+  "route": [
+   "Mombasa"
+  ],
+  "star": "Mombasa",
+  "off": {
+   "Mombasa": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

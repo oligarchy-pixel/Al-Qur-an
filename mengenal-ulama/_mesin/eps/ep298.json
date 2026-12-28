@@ -1,0 +1,654 @@
+{
+ "v": 2,
+ "n": 298,
+ "slug": "ep298-sayyid-muhammad-al-mahdi-as-sanusi",
+ "epLabel": "MUSIM 30 · EPISOD 298",
+ "epTitle": "Episod 298",
+ "seriesSub": "Musim ketiga puluh · cahaya Afrika II",
+ "name": {
+  "t1": "Sayyid ",
+  "t2": "Al-Mahdi as-Sanusi",
+  "sub": "rahimahullah · Pemimpin zawiyah Sahara",
+  "medal": "محمد المهدي السنوسي",
+  "bioAr": "محمد المهدي بن محمد السنوسي"
+ },
+ "fullname": "Muhammad al-Mahdi bin Muhammad bin 'Ali as-Sanusi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad al-Mahdi as-Sanusi"
+  ],
+  [
+   "Lahir",
+   "1260 H · Barqah"
+  ],
+  [
+   "Wafat",
+   "1320 H · Gouro, Chad"
+  ],
+  [
+   "Ayah",
+   "Muhammad as-Sanusi"
+  ],
+  [
+   "Murid",
+   "'Umar al-Mukhtar"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Memimpin",
+   "sejak usia",
+   "enam belas tahun."
+  ],
+  "globe": [
+   31.8,
+   27.8
+  ],
+  "points": [
+   [
+    21.75,
+    32.76
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    21.75,
+    32.76
+   ],
+   "label": "Barqah · tempat lahir",
+   "hl": "434"
+  },
+  "b": {
+   "ll": [
+    24.53,
+    29.75
+   ],
+   "label": "Jaghbub · pusat zawiyah",
+   "hl": "434"
+  },
+  "c": {
+   "ll": [
+    23.28,
+    24.2
+   ],
+   "label": "Kufrah · berpindah",
+   "hl": "434"
+  },
+  "d": {
+   "ll": [
+    18.6,
+    19.6
+   ],
+   "label": "Gouro · 1320 H",
+   "hl": "148"
+  }
+ },
+ "cams": [
+  [
+   0,
+   31.8,
+   27.8,
+   330
+  ],
+  [
+   12.2,
+   26.77,
+   30.28,
+   330
+  ],
+  [
+   13.6,
+   21.75,
+   33.21,
+   330
+  ],
+  [
+   14.8,
+   21.75,
+   33.21,
+   5600
+  ],
+  [
+   41.4,
+   21.75,
+   33.21,
+   5700
+  ],
+  [
+   42.4,
+   23.14,
+   31.25,
+   2460
+  ],
+  [
+   43.6,
+   24.53,
+   30.2,
+   5500
+  ],
+  [
+   59.4,
+   24.53,
+   30.2,
+   5600
+  ],
+  [
+   60.2,
+   23.91,
+   26.98,
+   1950
+  ],
+  [
+   61.8,
+   23.28,
+   24.65,
+   5600
+  ],
+  [
+   94,
+   23.28,
+   24.65,
+   6000
+  ],
+  [
+   94.8,
+   20.94,
+   21.9,
+   1751
+  ],
+  [
+   95.6,
+   18.6,
+   20.05,
+   5400
+  ],
+  [
+   120,
+   18.6,
+   20.05,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "PUTERA SANG GURU",
+   "items": [
+    [
+     21.5,
+     "Lahir di Barqah, Libya, 1260 H"
+    ],
+    [
+     29.9,
+     "Dididik oleh ayahnya"
+    ],
+    [
+     38.4,
+     "Menghafal al-Qur'an dan belajar di Jaghbub"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MEMIMPIN MUDA",
+   "items": [
+    [
+     43.6,
+     "Ayahnya wafat, 1276 H"
+    ],
+    [
+     48.2,
+     "★ Memimpin zawiyah pada usia muda"
+    ],
+    [
+     52.8,
+     "Dibantu para murid kanan ayahnya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "ZAWIYAH TERSEBAR",
+   "items": [
+    [
+     61.8,
+     "Zawiyah bertambah hingga ratusan"
+    ],
+    [
+     69.1,
+     "Dari Libya ke Chad dan Sudan"
+    ],
+    [
+     76.4,
+     "Membuka jalan dagang dan dakwah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "BERPINDAH KE SELATAN",
+   "items": [
+    [
+     80.5,
+     "Memindahkan pusat ke Kufrah, 1312 H"
+    ],
+    [
+     85.5,
+     "Lalu ke Gouro, Chad"
+    ],
+    [
+     90.4,
+     "Menentang kemaraan Perancis"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Gouro, 1320 H"
+    ],
+    [
+     98.8,
+     "★ Antara muridnya, 'Umar al-Mukhtar"
+    ],
+    [
+     103.2,
+     "Zawiyahnya menjadi benteng umat"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1260 H",
+     "Lahir di Barqah",
+     1
+    ],
+    [
+     "1276 H",
+     "Memimpin zawiyah",
+     1
+    ],
+    [
+     "1312 H",
+     "Berpindah ke Kufrah"
+    ],
+    [
+     "1320 H",
+     "Wafat di Gouro, Chad",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Muhammad as-Sanusi|ayahnya",
+    "Murid kanan ayahnya|Jaghbub"
+   ],
+   "murid": [
+    "'Umar al-Mukhtar|Libya",
+    "Ikhwan Sanusiyah|Sahara"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh 'Umar al-Mukhtar (Ep 59), pejuang Libya yang masyhur, ialah antara murid dan pengikut Sayyid Muhammad al-Mahdi as-Sanusi."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "ZAWIYAH SAHARA",
+   "ar": "محمد المهدي السنوسي",
+   "tr": "\"Dari Jaghbub hingga Kufrah dan Gouro.\"",
+   "src": "Sayyid Muhammad al-Mahdi as-Sanusi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الزوايا|السنوسية",
+     "Zawiyah Sanusiyah",
+     "Ilmu dan dakwah",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 60,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1260 – 1320 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Amanah besar boleh dipikul orang muda",
+    "Dakwah merentasi padang pasir",
+    "Guru yang baik melahirkan pejuang"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1260,
+  "end": 1320,
+  "unit": "H",
+  "markers": [
+   [
+    1260,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1320,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1260,
+   1276,
+   1312,
+   1320
+  ],
+  "keys": [
+   [
+    0,
+    1260
+   ],
+   [
+    21,
+    1260
+   ],
+   [
+    34,
+    1276
+   ],
+   [
+    43.6,
+    1290
+   ],
+   [
+    61.8,
+    1312
+   ],
+   [
+    80.5,
+    1317
+   ],
+   [
+    94.5,
+    1320
+   ],
+   [
+    120,
+    1320
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Afrika"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا"
+  ],
+  "tr": [
+   "\"Orang yang bersungguh-sungguh",
+   "pada jalan Kami, pasti Kami",
+   "tunjukkan jalan-jalan Kami.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-'Ankabut, ayat 69",
+  "next": {
+   "label": "EPISOD 299",
+   "lines": [
+    "Dari Taif",
+    "berdakwah ke Sudan"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nMemimpin sejak usia enam belas tahun."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh, episod dua ratus sembilan puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Sayyid Al-Mahdi as-Sanusi**, rahimahullah — pemimpin zawiyah Sahara."
+  ],
+  [
+   "Putera sang guru",
+   "0:21–0:42",
+   "Beliau lahir di Barqah, Libya, pada tahun seribu dua ratus enam puluh Hijrah, dididik oleh ayahnya, dan belajar di Jaghbub."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1260 H: Lahir di Barqah. 1276 H: Memimpin zawiyah. 1312 H: Berpindah ke Kufrah. 1320 H: Wafat di Gouro, Chad."
+  ],
+  [
+   "Memimpin muda",
+   "0:42–0:56",
+   "Ayahnya wafat pada tahun seribu dua ratus tujuh puluh enam Hijrah, lalu beliau memimpin zawiyah pada usia muda, dibantu murid kanan ayahnya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Muhammad as-Sanusi, Murid kanan ayahnya. Antara murid beliau: 'Umar al-Mukhtar, Ikhwan Sanusiyah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Afrika."
+  ],
+  [
+   "Zawiyah tersebar",
+   "1:00–1:20",
+   "Zawiyahnya bertambah hingga ratusan, dari Libya ke Chad dan Sudan, membuka jalan dagang dan dakwah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh 'Umar al-Mukhtar (Ep 59), pejuang Libya yang masyhur, ialah antara murid dan pengikut Sayyid Muhammad al-Mahdi as-Sanusi."
+  ],
+  [
+   "Berpindah ke selatan",
+   "1:20–1:34",
+   "Beliau memindahkan pusatnya ke Kufrah, lalu ke Gouro di Chad, dan menentang kemaraan Perancis."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Gouro pada tahun seribu tiga ratus dua puluh Hijrah. Antara muridnya ialah 'Umar al-Mukhtar."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Amanah besar boleh dipikul orang muda 2. Dakwah merentasi padang pasir 3. Guru yang baik melahirkan pejuang"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"* / /\nEpisod seterusnya: dari Taif berdakwah ke Sudan."
+  ]
+ ],
+ "pron": "**al-Mahdi** (al-Mah-di), **Kufrah** (Kuf-rah), **Gouro** (Gu-ro).",
+ "notes": [
+  "Sayyid Muhammad al-Mahdi as-Sanusi; lahir 1260 H (1844 M); wafat 1320 H (1902 M) di Gouro, Chad.",
+  "Pusat Sanusiyah berpindah ke Kufrah ±1312 H (1895 M), lalu ke Gouro ±1317 H (1899 M).",
+  "Murid: Syeikh 'Umar al-Mukhtar (Ep 59). Ayat al-'Ankabut 69."
+ ],
+ "refs": "Knut Vikør, *Sufi and Scholar on the Desert Edge*; E. E. Evans-Pritchard, *The Sanusi of Cyrenaica*.",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nPutera Sayyid as-Sanusi yang memimpin zawiyah sejak muda, menyebarkannya dari Libya ke Chad, dan antara gurunya 'Umar al-Mukhtar.\n\nInilah Sayyid Al-Mahdi as-Sanusi rahimahullah.\n\n\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 298\nIkuti untuk episod seterusnya.\n\n#almahdisanusi #libya #chad #ulamaafrika #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pemimpin Zawiyah Padang Sahara: Sayyid Muhammad al-Mahdi as-Sanusi rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di negeri Barqah lahirlah al-Mahdi, putera Sayyid as-Sanusi.\n\nSyahdan dipimpinnyalah zawiyah sejak muda, tersebar dari Libya hingga Chad.\n\nHatta wafatlah ia di Gouro, dan muridnya 'Umar al-Mukhtar menjadi pejuang masyhur.\n\n\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 298\n#almahdi #hikayatulama #mengenalulama #libya #chad"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 298",
+  "ar": "محمد المهدي بن محمد السنوسي",
+  "t1": "Sayyid ",
+  "t2": "Al-Mahdi as-Sanusi",
+  "tag": "Pemimpin zawiyah Sahara",
+  "years": "1260 – 1320 H",
+  "doa": "rahimahullah",
+  "cam": [
+   21.57,
+   25.88,
+   1194
+  ],
+  "hl": [
+   "434",
+   "148"
+  ],
+  "pts": {
+   "Barqah": [
+    21.75,
+    32.76
+   ],
+   "Jaghbub": [
+    24.53,
+    29.75
+   ],
+   "Kufrah": [
+    23.28,
+    24.2
+   ],
+   "Gouro": [
+    18.6,
+    19.6
+   ]
+  },
+  "route": [
+   "Barqah",
+   "Jaghbub",
+   "Kufrah",
+   "Gouro"
+  ],
+  "star": "Gouro",
+  "off": {
+   "Barqah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Jaghbub": [
+    0,
+    30,
+    "center"
+   ],
+   "Kufrah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Gouro": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

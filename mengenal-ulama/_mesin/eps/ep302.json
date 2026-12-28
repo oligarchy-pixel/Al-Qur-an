@@ -1,0 +1,660 @@
+{
+ "v": 2,
+ "n": 302,
+ "slug": "ep302-syeikh-abubakar-gumi",
+ "epLabel": "MUSIM 30 · EPISOD 302",
+ "epTitle": "Episod 302",
+ "seriesSub": "Musim ketiga puluh · cahaya Afrika II",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Abubakar Gumi",
+  "sub": "rahimahullah · Penterjemah al-Qur'an ke bahasa Hausa",
+  "medal": "أبو بكر محمود غومي",
+  "bioAr": "أبو بكر محمود غومي"
+ },
+ "fullname": "Abubakar Mahmud Gumi",
+ "bio": [
+  [
+   "Nama",
+   "Abubakar Mahmud Gumi"
+  ],
+  [
+   "Lahir",
+   "1340 H · Gumi"
+  ],
+  [
+   "Wafat",
+   "1413 H"
+  ],
+  [
+   "Negeri",
+   "Nigeria"
+  ],
+  [
+   "Jasa",
+   "Terjemahan Hausa"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Al-Qur'an",
+   "difahami",
+   "dalam bahasa Hausa."
+  ],
+  "globe": [
+   15.2,
+   7.2
+  ],
+  "points": [
+   [
+    5.15,
+    12.15
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    5.15,
+    12.15
+   ],
+   "label": "Gumi · tempat lahir",
+   "hl": "566"
+  },
+  "b": {
+   "ll": [
+    8.52,
+    12.0
+   ],
+   "label": "Kano · menuntut ilmu",
+   "hl": "566"
+  },
+  "c": {
+   "ll": [
+    32.6,
+    13.9
+   ],
+   "label": "Sudan · melanjutkan pengajian",
+   "hl": "729"
+  },
+  "d": {
+   "ll": [
+    7.44,
+    10.52
+   ],
+   "label": "Kaduna · 1413 H",
+   "hl": "566"
+  }
+ },
+ "cams": [
+  [
+   0,
+   15.2,
+   7.2,
+   330
+  ],
+  [
+   12.2,
+   10.18,
+   9.68,
+   330
+  ],
+  [
+   13.6,
+   5.15,
+   12.6,
+   330
+  ],
+  [
+   14.8,
+   5.15,
+   12.6,
+   5600
+  ],
+  [
+   41.4,
+   5.15,
+   12.6,
+   5700
+  ],
+  [
+   42.4,
+   6.83,
+   12.07,
+   2791
+  ],
+  [
+   43.6,
+   8.52,
+   12.45,
+   5500
+  ],
+  [
+   59.4,
+   8.52,
+   12.45,
+   5600
+  ],
+  [
+   60.2,
+   20.56,
+   12.95,
+   573
+  ],
+  [
+   61.8,
+   32.6,
+   14.35,
+   5600
+  ],
+  [
+   94,
+   32.6,
+   14.35,
+   6000
+  ],
+  [
+   94.8,
+   20.02,
+   12.21,
+   547
+  ],
+  [
+   95.6,
+   7.44,
+   10.97,
+   5400
+  ],
+  [
+   120,
+   7.44,
+   10.97,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK GUMI",
+   "items": [
+    [
+     21.5,
+     "Lahir di Gumi, utara Nigeria, 1340 H"
+    ],
+    [
+     29.9,
+     "Ayahnya seorang qadhi"
+    ],
+    [
+     38.4,
+     "Menghafal al-Qur'an sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar di Sokoto"
+    ],
+    [
+     48.2,
+     "Lalu di sekolah pengajian Arab di Kano"
+    ],
+    [
+     52.8,
+     "Melanjutkan pengajian di Sudan"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI BESAR",
+   "items": [
+    [
+     61.8,
+     "★ Menjadi Qadhi Besar Utara Nigeria"
+    ],
+    [
+     69.1,
+     "Menasihati para pemimpin"
+    ],
+    [
+     76.4,
+     "Mengajar tafsir di masjid"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TERJEMAHAN HAUSA",
+   "items": [
+    [
+     80.5,
+     "★ Menterjemah al-Qur'an ke bahasa Hausa"
+    ],
+    [
+     85.5,
+     "Jutaan orang memahami al-Qur'an"
+    ],
+    [
+     90.4,
+     "Menerima Hadiah Raja Faisal"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat pada tahun 1413 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di Kaduna"
+    ],
+    [
+     103.2,
+     "Terjemahannya dibaca hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1340 H",
+     "Lahir di Gumi",
+     1
+    ],
+    [
+     "1382 H",
+     "Qadhi Besar Utara Nigeria",
+     1
+    ],
+    [
+     "1399 H",
+     "Terjemahan Hausa siap"
+    ],
+    [
+     "1413 H",
+     "Syeikh Gumi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ayahnya|qadhi Gumi",
+    "Ulama Kano dan Sudan|guru-gurunya"
+   ],
+   "murid": [
+    "Ulama Nigeria|ramai muridnya",
+    "Pembaca terjemahannya|berjuta-juta"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Terjemahan al-Qur'an ke bahasa Hausa oleh Syeikh Abubakar Gumi membolehkan berjuta-juta orang di Afrika Barat memahami makna al-Qur'an."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "TERJEMAHAN HAUSA",
+   "ar": "أبو بكر محمود غومي",
+   "tr": "\"Makna al-Qur'an dalam bahasa Hausa.\"",
+   "src": "Syeikh Abubakar Gumi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "ترجمة|القرآن بالهوسا",
+     "Terjemahan al-Qur'an Hausa",
+     "Tafsir",
+     0
+    ],
+    [
+     "العقيدة|الصحيحة",
+     "Al-'Aqidah ash-Shahihah",
+     "Akidah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 73,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1340 – 1413 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Al-Qur'an perlu difahami, bukan sekadar dibaca",
+    "Terjemahan membuka pintu hidayah",
+    "Ilmu untuk berkhidmat kepada umat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1340,
+  "end": 1413,
+  "unit": "H",
+  "markers": [
+   [
+    1340,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1413,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1340,
+   1382,
+   1407,
+   1413
+  ],
+  "keys": [
+   [
+    0,
+    1340
+   ],
+   [
+    21,
+    1340
+   ],
+   [
+    34,
+    1374
+   ],
+   [
+    43.6,
+    1382
+   ],
+   [
+    61.8,
+    1399
+   ],
+   [
+    80.5,
+    1407
+   ],
+   [
+    94.5,
+    1413
+   ],
+   [
+    120,
+    1413
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ"
+  ],
+  "tr": [
+   "\"Dan sesungguhnya Kami",
+   "telah memudahkan al-Qur'an",
+   "untuk peringatan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Qamar, ayat 17",
+  "next": {
+   "label": "EPISOD 303",
+   "lines": [
+    "Tafsir di radio",
+    "dari Sudan"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nAl-Qur'an difahami dalam bahasa Hausa."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh, episod tiga ratus dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Abubakar Gumi**, rahimahullah — penterjemah al-Qur'an ke bahasa Hausa."
+  ],
+  [
+   "Anak gumi",
+   "0:21–0:42",
+   "Beliau lahir di Gumi, utara Nigeria, pada tahun seribu tiga ratus empat puluh Hijrah. Ayahnya seorang qadhi, dan beliau menghafal al-Qur'an sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1340 H: Lahir di Gumi. 1382 H: Qadhi Besar Utara Nigeria. 1399 H: Terjemahan Hausa siap. 1413 H: Syeikh Gumi wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar di Sokoto, lalu di sekolah pengajian Arab di Kano, dan melanjutkan pengajian di Sudan."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ayahnya, Ulama Kano dan Sudan. Antara murid beliau: Ulama Nigeria, Pembaca terjemahannya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Qadhi besar",
+   "1:00–1:20",
+   "Beliau menjadi Qadhi Besar Utara Nigeria, menasihati para pemimpin, dan mengajar tafsir di masjid."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Terjemahan al-Qur'an ke bahasa Hausa oleh Syeikh Abubakar Gumi membolehkan berjuta-juta orang di Afrika Barat memahami makna al-Qur'an."
+  ],
+  [
+   "Terjemahan hausa",
+   "1:20–1:34",
+   "Beliau menterjemah al-Qur'an ke bahasa Hausa, sehingga jutaan orang memahaminya, dan menerima Hadiah Raja Faisal."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat pada tahun seribu empat ratus tiga belas Hijrah dan dikebumikan di Kaduna."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Al-Qur'an perlu difahami, bukan sekadar dibaca 2. Terjemahan membuka pintu hidayah 3. Ilmu untuk berkhidmat kepada umat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"* / /\nEpisod seterusnya: tafsir di radio dari Sudan."
+  ]
+ ],
+ "pron": "**Gumi** (Gu-mi), **Hausa** (Hau-sa), **Kaduna** (Ka-du-na).",
+ "notes": [
+  "Syeikh Abubakar Mahmud Gumi; lahir 1340 H (1922 M) di Gumi; wafat 1413 H (1992 M).",
+  "Qadhi Besar Utara Nigeria ±1382 H (1962 M); Hadiah Raja Faisal 1407 H (1987 M).",
+  "Ayat al-Qamar 17."
+ ],
+ "refs": "Abubakar Gumi dan Ismaila Tsiga, *Where I Stand* (autobiografi); Roman Loimeier, *Islamic Reform and Political Change in Northern Nigeria*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nQadhi Besar Utara Nigeria yang menterjemah al-Qur'an ke bahasa Hausa, sehingga berjuta-juta orang memahami maknanya.\n\nInilah Syeikh Abubakar Gumi rahimahullah.\n\n\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 302\nIkuti untuk episod seterusnya.\n\n#abubakargumi #nigeria #hausa #ulamaafrika #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penterjemah al-Qur'an ke Bahasa Hausa: Syeikh Abubakar Gumi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Gumi lahirlah Abubakar, anak seorang qadhi.\n\nSyahdan menuntutlah ia di Sokoto, Kano dan Sudan, lalu menjadi Qadhi Besar.\n\nHatta diterjemahkannya al-Qur'an ke bahasa Hausa, difahami berjuta-juta orang.\n\n\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"\n\nMengenal Ulama Dunia · Musim 30 · Episod 302\n#gumi #hikayatulama #mengenalulama #nigeria #alquran"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 302",
+  "ar": "أبو بكر محمود غومي",
+  "t1": "Syeikh ",
+  "t2": "Abubakar Gumi",
+  "tag": "Penterjemah al-Qur'an Hausa",
+  "years": "1340 – 1413 H",
+  "doa": "rahimahullah",
+  "cam": [
+   18.88,
+   11.91,
+   846
+  ],
+  "hl": [
+   "566",
+   "729"
+  ],
+  "pts": {
+   "Gumi": [
+    5.15,
+    12.15
+   ],
+   "Kano": [
+    8.52,
+    12.0
+   ],
+   "Sudan": [
+    32.6,
+    13.9
+   ],
+   "Kaduna": [
+    7.44,
+    10.52
+   ]
+  },
+  "route": [
+   "Gumi",
+   "Kano",
+   "Sudan",
+   "Kaduna"
+  ],
+  "star": "Kaduna",
+  "off": {
+   "Gumi": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kano": [
+    16,
+    8,
+    "left"
+   ],
+   "Sudan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaduna": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}

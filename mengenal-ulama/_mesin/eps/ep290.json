@@ -1,0 +1,603 @@
+{
+ "v": 2,
+ "n": 290,
+ "slug": "ep290-syeikh-muhammad-bakhit-al-muthii",
+ "epLabel": "MUSIM 29 · EPISOD 290",
+ "epTitle": "Episod 290",
+ "seriesSub": "Musim kedua puluh sembilan · bintang-bintang al-Azhar",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Muhammad Bakhit al-Muthi'i",
+  "sub": "rahimahullah · Mufti Mesir",
+  "medal": "محمد بخيت المطيعي",
+  "bioAr": "محمد بخيت المطيعي",
+  "hsize": 38
+ },
+ "fullname": "Muhammad Bakhit bin Husain al-Muthi'i al-Hanafi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad Bakhit al-Muthi'i"
+  ],
+  [
+   "Lahir",
+   "1271 H · Asyut"
+  ],
+  [
+   "Wafat",
+   "1354 H · Kaherah"
+  ],
+  [
+   "Mazhab",
+   "Hanafi"
+  ],
+  [
+   "Jawatan",
+   "Mufti Mesir"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Mufti Mesir",
+   "yang alim",
+   "dalam ushul."
+  ],
+  "globe": [
+   41.2,
+   22.1
+  ],
+  "points": [
+   [
+    31.25,
+    27.1
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.25,
+    27.1
+   ],
+   "label": "Muthi'ah, Asyut · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Al-Azhar · menuntut ilmu",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · Mufti Mesir",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · 1354 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   22.1,
+   330
+  ],
+  [
+   12.2,
+   36.23,
+   24.6,
+   330
+  ],
+  [
+   13.6,
+   31.25,
+   27.55,
+   330
+  ],
+  [
+   14.8,
+   31.25,
+   27.55,
+   5600
+  ],
+  [
+   41.4,
+   31.25,
+   27.55,
+   5700
+  ],
+  [
+   42.4,
+   31.24,
+   28.57,
+   3036
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   120,
+   31.24,
+   30.49,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ASYUT",
+   "items": [
+    [
+     21.5,
+     "Lahir di al-Muthi'ah, Asyut, 1271 H"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     38.4,
+     "Berangkat ke al-Azhar"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "AL-AZHAR",
+   "items": [
+    [
+     43.6,
+     "Belajar fiqh Hanafi dan ushul"
+    ],
+    [
+     48.2,
+     "Lulus dengan cemerlang"
+    ],
+    [
+     52.8,
+     "Mengajar di al-Azhar"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI",
+   "items": [
+    [
+     61.8,
+     "Menjadi qadhi di beberapa wilayah"
+    ],
+    [
+     69.1,
+     "Mengetuai mahkamah syariah"
+    ],
+    [
+     76.4,
+     "Dikenali adil dan teliti"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MUFTI MESIR",
+   "items": [
+    [
+     80.5,
+     "★ Menjadi Mufti Mesir, 1333 H"
+    ],
+    [
+     85.5,
+     "Mengarang kitab ushul dan akidah"
+    ],
+    [
+     90.4,
+     "★ Sullam al-Wushul, syarah Nihayat as-Sul"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah, 1354 H"
+    ],
+    [
+     98.8,
+     "Ramai muridnya menjadi ulama"
+    ],
+    [
+     103.2,
+     "Kitabnya dibaca penuntut ushul"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1271 H",
+     "Lahir di Asyut",
+     1
+    ],
+    [
+     "1294 H",
+     "Lulus dari al-Azhar"
+    ],
+    [
+     "1333 H",
+     "Menjadi Mufti Mesir",
+     1
+    ],
+    [
+     "1354 H",
+     "Syeikh al-Muthi'i wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama al-Azhar|Kaherah"
+   ],
+   "murid": [
+    "Ulama al-Azhar|ramai muridnya",
+    "Pembaca kitabnya|banyak negeri"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syeikh Muhammad Bakhit al-Muthi'i menjadi Mufti Mesir dan mengarang Sullam al-Wushul, syarah Nihayat as-Sul dalam ushul fiqh."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SULLAM AL-WUSHUL",
+   "ar": "سلم الوصول",
+   "tr": "\"Syarah Nihayat as-Sul dalam ushul fiqh.\"",
+   "src": "Karya Syeikh Muhammad Bakhit al-Muthi'i"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "سلم|الوصول",
+     "Sullam al-Wushul",
+     "Ushul fiqh",
+     0
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 83,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1271 – 1354 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ushul fiqh ialah asas fatwa",
+    "Qadhi dan mufti memikul amanah besar",
+    "Ilmu yang dalam dibina sejak muda"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1271,
+  "end": 1354,
+  "unit": "H",
+  "markers": [
+   [
+    1271,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1354,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1271,
+   1294,
+   1333,
+   1354
+  ],
+  "keys": [
+   [
+    0,
+    1271
+   ],
+   [
+    21,
+    1271
+   ],
+   [
+    34,
+    1294
+   ],
+   [
+    43.6,
+    1310
+   ],
+   [
+    61.8,
+    1333
+   ],
+   [
+    80.5,
+    1345
+   ],
+   [
+    94.5,
+    1354
+   ],
+   [
+    120,
+    1354
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Mesir"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Maka bertanyalah",
+   "kepada ahli ilmu",
+   "jika kamu tidak mengetahui.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 43",
+  "next": {
+   "label": "EPISOD 291",
+   "lines": [
+    "Syaikh al-Azhar,",
+    "al-Ghazali abad ini"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nMufti Mesir yang alim dalam ushul."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh sembilan, episod dua ratus sembilan puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Muhammad Bakhit al-Muthi'i**, rahimahullah — mufti Mesir."
+  ],
+  [
+   "Anak asyut",
+   "0:21–0:42",
+   "Beliau lahir di al-Muthi'ah, Asyut, pada tahun seribu dua ratus tujuh puluh satu Hijrah, menghafal al-Qur'an sejak kecil, lalu berangkat ke al-Azhar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1271 H: Lahir di Asyut. 1294 H: Lulus dari al-Azhar. 1333 H: Menjadi Mufti Mesir. 1354 H: Syeikh al-Muthi'i wafat."
+  ],
+  [
+   "Al-azhar",
+   "0:42–0:56",
+   "Beliau belajar fiqh Hanafi dan ushul, lulus dengan cemerlang, dan mengajar di al-Azhar."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama al-Azhar. Antara murid beliau: Ulama al-Azhar, Pembaca kitabnya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Mesir."
+  ],
+  [
+   "Qadhi",
+   "1:00–1:20",
+   "Beliau menjadi qadhi di beberapa wilayah dan mengetuai mahkamah syariah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syeikh Muhammad Bakhit al-Muthi'i menjadi Mufti Mesir dan mengarang Sullam al-Wushul, syarah Nihayat as-Sul dalam ushul fiqh."
+  ],
+  [
+   "Mufti mesir",
+   "1:20–1:34",
+   "Beliau menjadi Mufti Mesir pada tahun seribu tiga ratus tiga puluh tiga Hijrah, dan mengarang Sullam al-Wushul, syarah Nihayat as-Sul."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah pada tahun seribu tiga ratus lima puluh empat Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ushul fiqh ialah asas fatwa 2. Qadhi dan mufti memikul amanah besar 3. Ilmu yang dalam dibina sejak muda"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"* / /\nEpisod seterusnya: syaikh al-Azhar, al-Ghazali abad ini."
+  ]
+ ],
+ "pron": "**al-Muthi'i** (al-Mu-thi-'i), **Sullam al-Wushul** (Sul-lam al-Wu-shul).",
+ "notes": [
+  "Syeikh Muhammad Bakhit al-Muthi'i; lahir 1271 H (1854 M) di Asyut; wafat 1354 H (1935 M).",
+  "Mufti Mesir 1333–1339 H (1914–1920 M).",
+  "Ayat an-Nahl 43."
+ ],
+ "refs": "Az-Zirikli, *al-A'lam*; senarai Mufti Mesir (Dar al-Ifta').",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nUlama Asyut yang menjadi qadhi dan Mufti Mesir, dan mengarang Sullam al-Wushul dalam ushul fiqh.\n\nInilah Syeikh Muhammad Bakhit al-Muthi'i rahimahullah.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 290\nIkuti untuk episod seterusnya.\n\n#muhammadbakhit #muftimesir #alazhar #ulamamesir #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Mufti Mesir dari Negeri Asyut: Syeikh Muhammad Bakhit al-Muthi'i rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Asyut lahirlah Muhammad Bakhit, lalu menuntut ia ke al-Azhar.\n\nSyahdan menjadilah ia qadhi, lalu Mufti negeri Mesir.\n\nHatta dikarangnya kitab ushul yang dalam, dibaca penuntut hingga kini.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 290\n#muthii #hikayatulama #mengenalulama #mesir #mufti"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 290",
+  "ar": "محمد بخيت المطيعي",
+  "t1": "Syeikh ",
+  "t2": "Muhammad Bakhit al-Muthi'i",
+  "tag": "Mufti Mesir",
+  "years": "1271 – 1354 H",
+  "doa": "rahimahullah",
+  "cam": [
+   31.0,
+   28.6,
+   2400
+  ],
+  "hl": [
+   "818"
+  ],
+  "pts": {
+   "Asyut": [
+    31.25,
+    27.1
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ]
+  },
+  "route": [
+   "Asyut",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Asyut": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

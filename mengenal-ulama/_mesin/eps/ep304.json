@@ -1,0 +1,609 @@
+{
+ "v": 2,
+ "n": 304,
+ "slug": "ep304-imam-ibnu-amir-asy-syami",
+ "epLabel": "MUSIM 31 · EPISOD 304",
+ "epTitle": "Episod 304",
+ "seriesSub": "Musim ketiga puluh satu · imam-imam Qiraat",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu 'Amir asy-Syami",
+  "sub": "rahimahullah · Imam qiraat negeri Syam",
+  "medal": "عبد الله بن عامر",
+  "bioAr": "عبد الله بن عامر اليحصبي"
+ },
+ "fullname": "Abu 'Imran 'Abdullah bin 'Amir al-Yahshubi asy-Syami",
+ "bio": [
+  [
+   "Nama",
+   "'Abdullah bin 'Amir"
+  ],
+  [
+   "Lahir",
+   "±8 H · Syam"
+  ],
+  [
+   "Wafat",
+   "118 H · Damsyik"
+  ],
+  [
+   "Jawatan",
+   "Qadhi Damsyik"
+  ],
+  [
+   "Perawi",
+   "Hisyam, Ibnu Dzakwan"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Imam",
+   "Masjid Umawi",
+   "dan qari negeri Syam."
+  ],
+  "globe": [
+   46.0,
+   27.2
+  ],
+  "points": [
+   [
+    35.95,
+    32.2
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    35.95,
+    32.2
+   ],
+   "label": "Balqa' · tempat lahir",
+   "hl": "400"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · berguru",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Masjid Umawi · imam",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · 118 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.0,
+   27.2,
+   330
+  ],
+  [
+   12.2,
+   40.98,
+   29.7,
+   330
+  ],
+  [
+   13.6,
+   35.95,
+   32.65,
+   330
+  ],
+  [
+   14.8,
+   35.95,
+   32.65,
+   5600
+  ],
+  [
+   41.4,
+   35.95,
+   32.65,
+   5700
+  ],
+  [
+   42.4,
+   36.12,
+   32.86,
+   4473
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   61.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   94,
+   36.29,
+   33.96,
+   6000
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SYAM",
+   "items": [
+    [
+     21.5,
+     "Lahir di wilayah Syam, ±8 H"
+    ],
+    [
+     29.9,
+     "Dari kabilah Yahshub"
+    ],
+    [
+     38.4,
+     "Paling tua antara tujuh imam qiraat"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERGURU",
+   "items": [
+    [
+     43.6,
+     "★ Belajar al-Qur'an daripada Abu ad-Darda'"
+    ],
+    [
+     48.2,
+     "Dan daripada al-Mughirah bin Abi Syihab"
+    ],
+    [
+     52.8,
+     "Sanadnya bersambung kepada 'Utsman bin 'Affan"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "IMAM MASJID UMAWI",
+   "items": [
+    [
+     61.8,
+     "Menjadi imam Masjid Umawi"
+    ],
+    [
+     69.1,
+     "Mengetuai para qari Damsyik"
+    ],
+    [
+     76.4,
+     "Penduduk Syam membaca dengan qiraatnya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "QADHI DAMSYIK",
+   "items": [
+    [
+     80.5,
+     "Menjadi qadhi Damsyik"
+    ],
+    [
+     85.5,
+     "Dikenali adil dan berilmu"
+    ],
+    [
+     90.4,
+     "Dua perawinya: Hisyam dan Ibnu Dzakwan"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Damsyik, 118 H"
+    ],
+    [
+     98.8,
+     "★ Qiraatnya kekal hingga kini"
+    ],
+    [
+     103.2,
+     "Termasuk tujuh qiraat yang mutawatir"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±8 H",
+     "Lahir di Syam",
+     1
+    ],
+    [
+     "±50 H",
+     "Berguru kepada sahabat"
+    ],
+    [
+     "±90 H",
+     "Imam Masjid Umawi",
+     1
+    ],
+    [
+     "118 H",
+     "Imam Ibnu 'Amir wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu ad-Darda'|sahabat Nabi ﷺ",
+    "Al-Mughirah bin Abi Syihab|murid 'Utsman"
+   ],
+   "murid": [
+    "Hisyam|perawi",
+    "Ibnu Dzakwan|perawi"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam Ibnu 'Amir ialah yang paling tua antara tujuh imam qiraat, dan sanad bacaannya bersambung kepada Sayyidina 'Utsman bin 'Affan."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "QIRAAT IBNU 'AMIR",
+   "ar": "قراءة ابن عامر",
+   "tr": "\"Qiraat penduduk negeri Syam.\"",
+   "src": "Imam 'Abdullah bin 'Amir"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "رواية|هشام",
+     "Riwayat Hisyam",
+     "Qiraat",
+     0
+    ],
+    [
+     "رواية|ابن ذكوان",
+     "Riwayat Ibnu Dzakwan",
+     "Qiraat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 110,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "8 – 118 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Al-Qur'an dipelihara dengan sanad",
+    "Imam masjid memikul amanah besar",
+    "Ilmu warisan sahabat terus hidup"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 8,
+  "end": 118,
+  "unit": "H",
+  "markers": [
+   [
+    8,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    118,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   8,
+   90,
+   118
+  ],
+  "keys": [
+   [
+    0,
+    8
+   ],
+   [
+    21,
+    8
+   ],
+   [
+    34,
+    30
+   ],
+   [
+    43.6,
+    50
+   ],
+   [
+    61.8,
+    90
+   ],
+   [
+    80.5,
+    100
+   ],
+   [
+    94.5,
+    118
+   ],
+   [
+    120,
+    118
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kamilah yang menurunkan",
+   "az-Zikr, dan Kamilah",
+   "yang memeliharanya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hijr, ayat 9",
+  "next": {
+   "label": "EPISOD 305",
+   "lines": [
+    "Imam qiraat",
+    "Makkah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nImam Masjid Umawi dan qari negeri Syam."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh satu — Imam-imam Qiraat — episod tiga ratus empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu 'Amir asy-Syami**, rahimahullah — imam qiraat negeri Syam."
+  ],
+  [
+   "Anak syam",
+   "0:21–0:42",
+   "Beliau lahir di wilayah Syam sekitar tahun lapan Hijrah, dari kabilah Yahshub. Beliau yang paling tua antara tujuh imam qiraat."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±8 H: Lahir di Syam. ±50 H: Berguru kepada sahabat. ±90 H: Imam Masjid Umawi. 118 H: Imam Ibnu 'Amir wafat."
+  ],
+  [
+   "Berguru",
+   "0:42–0:56",
+   "Beliau belajar al-Qur'an daripada Abu ad-Darda' dan al-Mughirah bin Abi Syihab. Sanadnya bersambung kepada 'Utsman bin 'Affan."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu ad-Darda', Al-Mughirah bin Abi Syihab. Antara murid beliau: Hisyam, Ibnu Dzakwan."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Imam masjid umawi",
+   "1:00–1:20",
+   "Beliau menjadi imam Masjid Umawi dan mengetuai para qari Damsyik. Penduduk Syam membaca dengan qiraatnya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam Ibnu 'Amir ialah yang paling tua antara tujuh imam qiraat, dan sanad bacaannya bersambung kepada Sayyidina 'Utsman bin 'Affan."
+  ],
+  [
+   "Qadhi damsyik",
+   "1:20–1:34",
+   "Beliau menjadi qadhi Damsyik, dikenali adil dan berilmu. Dua perawinya ialah Hisyam dan Ibnu Dzakwan."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Damsyik pada tahun seratus lapan belas Hijrah. Qiraatnya termasuk tujuh qiraat yang mutawatir."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Al-Qur'an dipelihara dengan sanad 2. Imam masjid memikul amanah besar 3. Ilmu warisan sahabat terus hidup"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"* / /\nEpisod seterusnya: imam qiraat Makkah."
+  ]
+ ],
+ "pron": "**Ibnu 'Amir** (Ib-nu 'A-mir), **Yahshub** (Yah-shub), **Ibnu Dzakwan** (Ib-nu Dzak-wan).",
+ "notes": [
+  "Imam 'Abdullah bin 'Amir al-Yahshubi; lahir ±8 H (ada riwayat 21 H); wafat 118 H di Damsyik.",
+  "Tempat lahir disebut di Balqa' (Jordan); perlu disemak.",
+  "Ayat al-Hijr 9."
+ ],
+ "refs": "Ibnu al-Jazari, *Ghayat an-Nihayah*; adz-Dzahabi, *Ma'rifat al-Qurra' al-Kibar*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nImam qiraat negeri Syam, imam Masjid Umawi dan qadhi Damsyik, yang sanad bacaannya bersambung kepada Sayyidina 'Utsman.\n\nInilah Imam Ibnu 'Amir asy-Syami rahimahullah.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"\n\nMengenal Ulama Dunia · Musim 31 · Episod 304\nIkuti untuk episod seterusnya.\n\n#ibnuamir #qiraat #damsyik #imamqiraat #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Qiraat Negeri Syam: Imam 'Abdullah bin 'Amir rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di negeri Syam lahirlah 'Abdullah bin 'Amir, lalu belajar ia al-Qur'an daripada Abu ad-Darda'.\n\nSyahdan menjadilah ia imam Masjid Umawi dan qadhi Damsyik.\n\nHatta qiraatnya dibaca penduduk Syam, kekal mutawatir hingga kini.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"\n\nMengenal Ulama Dunia · Musim 31 · Episod 304\n#ibnuamir #hikayatulama #mengenalulama #qiraat #syam"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 304",
+  "ar": "عبد الله بن عامر اليحصبي",
+  "t1": "Imam ",
+  "t2": "Ibnu 'Amir asy-Syami",
+  "tag": "Imam qiraat Syam",
+  "years": "±8 – 118 H",
+  "doa": "rahimahullah",
+  "cam": [
+   36.12,
+   32.56,
+   12000
+  ],
+  "hl": [
+   "400",
+   "760"
+  ],
+  "pts": {
+   "Balqa'": [
+    35.95,
+    32.2
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ]
+  },
+  "route": [
+   "Balqa'",
+   "Damsyik"
+  ],
+  "star": "Damsyik",
+  "off": {
+   "Balqa'": [
+    0,
+    -24,
+    "center"
+   ],
+   "Damsyik": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

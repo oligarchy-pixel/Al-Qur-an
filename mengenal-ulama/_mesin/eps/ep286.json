@@ -1,0 +1,636 @@
+{
+ "v": 2,
+ "n": 286,
+ "slug": "ep286-syeikh-ahmad-ash-shawi",
+ "epLabel": "MUSIM 29 · EPISOD 286",
+ "epTitle": "Episod 286",
+ "seriesSub": "Musim kedua puluh sembilan · bintang-bintang al-Azhar",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Ahmad ash-Shawi",
+  "sub": "rahimahullah · Pengarang Hasyiyah ash-Shawi",
+  "medal": "أحمد الصاوي",
+  "bioAr": "أحمد بن محمد الصاوي"
+ },
+ "fullname": "Ahmad bin Muhammad ash-Shawi al-Khalwati al-Maliki",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad ash-Shawi"
+  ],
+  [
+   "Lahir",
+   "1175 H · Sa al-Hajar"
+  ],
+  [
+   "Wafat",
+   "1241 H · Madinah"
+  ],
+  [
+   "Guru",
+   "Ahmad ad-Dardir"
+  ],
+  [
+   "Karya",
+   "Hasyiyah al-Jalalain"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Hasyiyah tafsirnya",
+   "dibaca",
+   "di serata dunia."
+  ],
+  "globe": [
+   40.8,
+   26.0
+  ],
+  "points": [
+   [
+    30.77,
+    30.97
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    30.77,
+    30.97
+   ],
+   "label": "Sa al-Hajar · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Al-Azhar · menuntut ilmu",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    31.24,
+    30.04
+   ],
+   "label": "Kaherah · mengajar",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 1241 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   40.8,
+   26.0,
+   330
+  ],
+  [
+   12.2,
+   35.78,
+   28.48,
+   330
+  ],
+  [
+   13.6,
+   30.77,
+   31.42,
+   330
+  ],
+  [
+   14.8,
+   30.77,
+   31.42,
+   5600
+  ],
+  [
+   41.4,
+   30.77,
+   31.42,
+   5700
+  ],
+  [
+   42.4,
+   31.0,
+   30.5,
+   4800
+  ],
+  [
+   43.6,
+   31.24,
+   30.49,
+   5500
+  ],
+  [
+   59.4,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   61.8,
+   31.24,
+   30.49,
+   5600
+  ],
+  [
+   94,
+   31.24,
+   30.49,
+   6000
+  ],
+  [
+   94.8,
+   35.42,
+   27.25,
+   1244
+  ],
+  [
+   95.6,
+   39.61,
+   24.92,
+   5400
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK GHARBIYYAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Sa al-Hajar, Mesir, 1175 H"
+    ],
+    [
+     29.9,
+     "Menghafal al-Qur'an sejak kecil"
+    ],
+    [
+     38.4,
+     "Berangkat ke al-Azhar"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AD-DARDIR",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Syeikh Ahmad ad-Dardir"
+    ],
+    [
+     48.2,
+     "Mendalami fiqh Maliki"
+    ],
+    [
+     52.8,
+     "Belajar tasawuf daripadanya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HASYIYAH TAFSIR",
+   "items": [
+    [
+     61.8,
+     "★ Hasyiyah ash-Shawi atas Tafsir al-Jalalain"
+    ],
+    [
+     69.1,
+     "Menghuraikan makna dan faedah ayat"
+    ],
+    [
+     76.4,
+     "Hasyiyah atas asy-Syarh ash-Shaghir"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "GURU AL-AZHAR",
+   "items": [
+    [
+     80.5,
+     "Mengajar di al-Azhar"
+    ],
+    [
+     85.5,
+     "Ramai pelajar dari banyak negeri"
+    ],
+    [
+     90.4,
+     "Dikenali zuhud dan warak"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Menunaikan haji"
+    ],
+    [
+     98.8,
+     "★ Wafat di Madinah, 1241 H"
+    ],
+    [
+     103.2,
+     "Dikebumikan di Baqi'"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1175 H",
+     "Lahir di Sa al-Hajar",
+     1
+    ],
+    [
+     "1201 H",
+     "Gurunya, ad-Dardir, wafat"
+    ],
+    [
+     "±1220 H",
+     "Mengajar di al-Azhar"
+    ],
+    [
+     "1241 H",
+     "Syeikh ash-Shawi wafat di Madinah",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ahmad ad-Dardir|Kaherah",
+    "Ulama al-Azhar|Kaherah"
+   ],
+   "murid": [
+    "Pelajar al-Azhar|ramai muridnya",
+    "Pembaca hasyiyahnya|serata dunia"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Hasyiyah ash-Shawi atas Tafsir al-Jalalain antara hasyiyah tafsir yang paling banyak dibaca, termasuk di pondok-pondok Nusantara."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "HASYIYAH ASH-SHAWI",
+   "ar": "حاشية الصاوي على تفسير الجلالين",
+   "tr": "\"Hasyiyah atas Tafsir al-Jalalain.\"",
+   "src": "Karya Syeikh Ahmad ash-Shawi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حاشية|الصاوي",
+     "Hasyiyah ash-Shawi",
+     "Tafsir",
+     0
+    ],
+    [
+     "بلغة|السالك",
+     "Bulghat as-Salik",
+     "Fiqh Maliki",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 66,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "1175 – 1241 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Berkhidmat kepada kitab guru",
+    "Tafsir yang ringkas boleh dihuraikan untuk semua",
+    "Akhir hayat yang indah di bumi Nabi ﷺ"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1175,
+  "end": 1241,
+  "unit": "H",
+  "markers": [
+   [
+    1175,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1241,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1175,
+   1201,
+   1241
+  ],
+  "keys": [
+   [
+    0,
+    1175
+   ],
+   [
+    21,
+    1175
+   ],
+   [
+    34,
+    1190
+   ],
+   [
+    43.6,
+    1201
+   ],
+   [
+    61.8,
+    1220
+   ],
+   [
+    80.5,
+    1235
+   ],
+   [
+    94.5,
+    1241
+   ],
+   [
+    120,
+    1241
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَن يُؤْتَ الْحِكْمَةَ فَقَدْ أُوتِيَ خَيْرًا كَثِيرًا"
+  ],
+  "tr": [
+   "\"Sesiapa yang diberi hikmah,",
+   "sungguh dia telah diberi",
+   "kebaikan yang banyak.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Baqarah, ayat 269",
+  "next": {
+   "label": "EPISOD 287",
+   "lines": [
+    "Pengarang",
+    "Hasyiyah al-Bajuri"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nHasyiyah tafsirnya dibaca di serata dunia."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim kedua puluh sembilan, episod dua ratus lapan puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Ahmad ash-Shawi**, rahimahullah — pengarang Hasyiyah ash-Shawi."
+  ],
+  [
+   "Anak gharbiyyah",
+   "0:21–0:42",
+   "Beliau lahir di Sa al-Hajar, Mesir, pada tahun seribu seratus tujuh puluh lima Hijrah, menghafal al-Qur'an sejak kecil, lalu berangkat ke al-Azhar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1175 H: Lahir di Sa al-Hajar. 1201 H: Gurunya, ad-Dardir, wafat. ±1220 H: Mengajar di al-Azhar. 1241 H: Syeikh ash-Shawi wafat di Madinah."
+  ],
+  [
+   "Murid ad-dardir",
+   "0:42–0:56",
+   "Beliau berguru kepada Syeikh Ahmad ad-Dardir, mendalami fiqh Maliki, dan belajar tasawuf daripadanya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ahmad ad-Dardir, Ulama al-Azhar. Antara murid beliau: Pelajar al-Azhar, Pembaca hasyiyahnya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Hasyiyah tafsir",
+   "1:00–1:20",
+   "Beliau mengarang Hasyiyah ash-Shawi atas Tafsir al-Jalalain, serta hasyiyah atas asy-Syarh ash-Shaghir."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Hasyiyah ash-Shawi atas Tafsir al-Jalalain antara hasyiyah tafsir yang paling banyak dibaca, termasuk di pondok-pondok Nusantara."
+  ],
+  [
+   "Guru al-azhar",
+   "1:20–1:34",
+   "Beliau mengajar di al-Azhar, pelajarnya datang dari banyak negeri, dan beliau dikenali zuhud dan warak."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menunaikan haji, lalu wafat di Madinah pada tahun seribu dua ratus empat puluh satu Hijrah, dan dikebumikan di Baqi'."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Berkhidmat kepada kitab guru 2. Tafsir yang ringkas boleh dihuraikan untuk semua 3. Akhir hayat yang indah di bumi Nabi ﷺ"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"* / /\nEpisod seterusnya: pengarang Hasyiyah al-Bajuri."
+  ]
+ ],
+ "pron": "**ash-Shawi** (ash-Sha-wi), **al-Jalalain** (al-Ja-la-lain).",
+ "notes": [
+  "Syeikh Ahmad ash-Shawi; lahir 1175 H (1761 M) di Sa al-Hajar; wafat 1241 H (1825 M) di Madinah.",
+  "Murid Syeikh Ahmad ad-Dardir (Ep 284).",
+  "Ayat al-Baqarah 269."
+ ],
+ "refs": "Mukadimah cetakan *Hasyiyah ash-Shawi 'ala al-Jalalain*; az-Zirikli, *al-A'lam*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nMurid Syeikh ad-Dardir yang mengarang Hasyiyah ash-Shawi atas Tafsir al-Jalalain, lalu wafat di Madinah.\n\nInilah Syeikh Ahmad ash-Shawi rahimahullah.\n\n\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 286\nIkuti untuk episod seterusnya.\n\n#ahmadashshawi #tafsirjalalain #alazhar #ulamamesir #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Murid ad-Dardir yang Wafat di Bumi Nabi: Syeikh Ahmad ash-Shawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di negeri Sa al-Hajar lahirlah Ahmad ash-Shawi, berguru ia kepada Syeikh ad-Dardir.\n\nSyahdan dikarangnya hasyiyah atas Tafsir al-Jalalain, dibaca orang di serata dunia.\n\nHatta berangkatlah ia ke Tanah Suci, lalu wafat di Madinah yang mulia.\n\n\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"\n\nMengenal Ulama Dunia · Musim 29 · Episod 286\n#shawi #hikayatulama #mengenalulama #mesir #tafsir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 286",
+  "ar": "أحمد بن محمد الصاوي",
+  "t1": "Syeikh ",
+  "t2": "Ahmad ash-Shawi",
+  "tag": "Pengarang Hasyiyah ash-Shawi",
+  "years": "1175 – 1241 H",
+  "doa": "rahimahullah",
+  "cam": [
+   35.19,
+   27.42,
+   1781
+  ],
+  "hl": [
+   "818",
+   "682"
+  ],
+  "pts": {
+   "Sa al-Hajar": [
+    30.77,
+    30.97
+   ],
+   "Kaherah": [
+    31.24,
+    30.04
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Sa al-Hajar",
+   "Kaherah",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Sa al-Hajar": [
+    -14,
+    8,
+    "right"
+   ],
+   "Kaherah": [
+    16,
+    8,
+    "left"
+   ],
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
