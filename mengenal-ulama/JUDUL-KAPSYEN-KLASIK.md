@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 283. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 308. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -291,6 +291,31 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 281 | Hikayat Alim Halab yang Mengajar Nilai Waktu: Syeikh 'Abdul Fattah Abu Ghuddah rahimahullah |
 | 282 | Hikayat Alim Halab yang Memperkenalkan Rasulullah: Syeikh 'Abdullah Sirajuddin rahimahullah |
 | 283 | Hikayat Faqih Syam Penghimpun Fiqh Empat Mazhab: Syeikh Wahbah az-Zuhaili rahimahullah |
+| 284 | Hikayat Mufti Maliki Negeri Mesir Pembela Orang Lemah: Syeikh Ahmad ad-Dardir rahimahullah |
+| 285 | Hikayat Syaikh al-Azhar Pengarang Hasyiyah Tahrir: Syeikh 'Abdullah asy-Syarqawi rahimahullah |
+| 286 | Hikayat Murid ad-Dardir yang Wafat di Bumi Nabi: Syeikh Ahmad ash-Shawi rahimahullah |
+| 287 | Hikayat Anak Penjual Minyak Wangi yang Menjadi Syaikh al-Azhar: Syeikh Hasan al-'Aththar rahimahullah |
+| 288 | Hikayat Syaikh al-Azhar yang Kitabnya Dibaca di Pondok Nusantara: Imam Ibrahim al-Bajuri rahimahullah |
+| 289 | Hikayat Mufti Maliki yang Tegas dalam Kebenaran: Syeikh Muhammad 'Ilisy rahimahullah |
+| 290 | Hikayat Mufti Mesir dari Negeri Asyut: Syeikh Muhammad Bakhit al-Muthi'i rahimahullah |
+| 291 | Hikayat Mufti Mesir Penjelas Kalimah al-Qur'an: Syeikh Hasanain Makhluf rahimahullah |
+| 292 | Hikayat Syaikh al-Azhar yang Digelar al-Ghazali Abad Ini: Syeikh 'Abdul Halim Mahmud rahimahullah |
+| 293 | Hikayat Qari Negeri Mesir yang Suaranya Didengar Dunia: Syeikh 'Abdul Basith 'Abdush Shamad rahimahullah |
+| 294 | Hikayat Alim Negeri Syinqith Pendamai Kabilah: Syeikh Sidiya al-Kabir rahimahullah |
+| 295 | Hikayat Lautan Bahasa dari Negeri Syinqith: Syeikh Muhammad Mahmud at-Tarkuzi rahimahullah |
+| 296 | Hikayat Pencatat Sejarah Ulama Syinqith: Syeikh Ahmad bin al-Amin asy-Syinqithi rahimahullah |
+| 297 | Hikayat Pembina Zawiyah di Padang Pasir Libya: Sayyid Muhammad bin 'Ali as-Sanusi rahimahullah |
+| 298 | Hikayat Pemimpin Zawiyah Padang Sahara: Sayyid Muhammad al-Mahdi as-Sanusi rahimahullah |
+| 299 | Hikayat Pendakwah dari Taif ke Negeri Sudan: Sayyid Muhammad 'Utsman al-Mirghani rahimahullah |
+| 300 | Hikayat Pendakwah Pantai Afrika Timur yang Syahid: Syeikh 'Uways al-Barawi rahimahullah |
+| 301 | Hikayat Ketua Qadhi Negeri Kenya Berpena Swahili: Syeikh al-Amin bin 'Ali al-Mazrui rahimahullah |
+| 302 | Hikayat Penterjemah al-Qur'an ke Bahasa Hausa: Syeikh Abubakar Gumi rahimahullah |
+| 303 | Hikayat Guru Bahasa yang Mentafsir al-Qur'an di Udara: Prof. 'Abdullah at-Tayyib rahimahullah |
+| 304 | Hikayat Imam Qiraat Negeri Syam: Imam 'Abdullah bin 'Amir rahimahullah |
+| 305 | Hikayat Imam Qiraat Tanah Haram: Imam 'Abdullah bin Katsir al-Makki rahimahullah |
+| 306 | Hikayat Imam Qiraat dan Bahasa Negeri Basrah: Imam Abu 'Amr bin al-'Ala' rahimahullah |
+| 307 | Hikayat Imam Qiraat yang Mengajar Tanpa Upah: Imam Hamzah az-Zayyat rahimahullah |
+| 308 | Hikayat Imam Qiraat dan Nahu Guru Putera Khalifah: Imam 'Ali bin Hamzah al-Kisa'i rahimahullah |
 
 ---
 
@@ -6251,4 +6276,529 @@ Maka tamatlah Musim 28. Semoga Allah merahmati mereka semua.
 
 Mengenal Ulama Dunia · Musim 28 · Episod 283
 #wahbahzuhaili #hikayatulama #mengenalulama #syam #fiqh
+```
+
+## Episod 284: Syeikh Ahmad ad-Dardir
+
+**Judul:** Hikayat Mufti Maliki Negeri Mesir Pembela Orang Lemah: Syeikh Ahmad ad-Dardir rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Bani 'Adi di Mesir Hulu lahirlah Ahmad ad-Dardir, lalu menuntut ia ke al-Azhar.
+
+Syahdan dikarangnya syarah fiqh Maliki yang dipelajari orang hingga kini.
+
+Hatta menjadilah ia mufti yang tegas, membela segala orang yang lemah.
+
+"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?"
+
+Mengenal Ulama Dunia · Musim 29 · Episod 284
+#dardir #hikayatulama #mengenalulama #mesir #maliki
+```
+
+## Episod 285: Syeikh 'Abdullah asy-Syarqawi
+
+**Judul:** Hikayat Syaikh al-Azhar Pengarang Hasyiyah Tahrir: Syeikh 'Abdullah asy-Syarqawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Syarqiyyah lahirlah 'Abdullah asy-Syarqawi, lalu menuntut ia ke al-Azhar.
+
+Syahdan menjadilah ia Syaikh al-Azhar tatkala Mesir diserang Perancis.
+
+Hatta dikarangnya hasyiyah atas Tahrir, dibaca orang hingga ke Nusantara.
+
+"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui."
+
+Mengenal Ulama Dunia · Musim 29 · Episod 285
+#syarqawi #hikayatulama #mengenalulama #alazhar #mesir
+```
+
+## Episod 286: Syeikh Ahmad ash-Shawi
+
+**Judul:** Hikayat Murid ad-Dardir yang Wafat di Bumi Nabi: Syeikh Ahmad ash-Shawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di negeri Sa al-Hajar lahirlah Ahmad ash-Shawi, berguru ia kepada Syeikh ad-Dardir.
+
+Syahdan dikarangnya hasyiyah atas Tafsir al-Jalalain, dibaca orang di serata dunia.
+
+Hatta berangkatlah ia ke Tanah Suci, lalu wafat di Madinah yang mulia.
+
+"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak."
+
+Mengenal Ulama Dunia · Musim 29 · Episod 286
+#shawi #hikayatulama #mengenalulama #mesir #tafsir
+```
+
+## Episod 287: Syeikh Hasan al-'Aththar
+
+**Judul:** Hikayat Anak Penjual Minyak Wangi yang Menjadi Syaikh al-Azhar: Syeikh Hasan al-'Aththar rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Kaherah lahirlah Hasan al-'Aththar, anak seorang penjual minyak wangi.
+
+Syahdan mengembaralah ia ke Syam dan Istanbul, menambah ilmu dan pengalaman.
+
+Hatta pulanglah ia lalu menjadi Syaikh al-Azhar, mendidik murid yang besar.
+
+"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku."
+
+Mengenal Ulama Dunia · Musim 29 · Episod 287
+#aththar #hikayatulama #mengenalulama #alazhar #mesir
+```
+
+## Episod 288: Imam Ibrahim al-Bajuri
+
+**Judul:** Hikayat Syaikh al-Azhar yang Kitabnya Dibaca di Pondok Nusantara: Imam Ibrahim al-Bajuri rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri al-Bajur lahirlah Ibrahim al-Bajuri, lalu menuntut ia ke al-Azhar.
+
+Syahdan dikarangnya hasyiyah fiqh dan tauhid yang dibaca di pondok-pondok.
+
+Hatta menjadilah ia Syaikh al-Azhar, dan kitabnya kekal menjadi rujukan.
+
+"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama."
+
+Mengenal Ulama Dunia · Musim 29 · Episod 288
+#bajuri #hikayatulama #mengenalulama #alazhar #nusantara
+```
+
+## Episod 289: Syeikh Muhammad 'Ilisy
+
+**Judul:** Hikayat Mufti Maliki yang Tegas dalam Kebenaran: Syeikh Muhammad 'Ilisy rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Kaherah lahirlah Muhammad 'Ilisy, zuriat keluarga dari Maghribi.
+
+Syahdan menjadilah ia mufti Maliki, dan fatwanya dihimpun dalam kitab yang besar.
+
+Hatta diuji ia pada akhir hayatnya, namun tetap teguh hingga wafat.
+
+"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil."
+
+Mengenal Ulama Dunia · Musim 29 · Episod 289
+#ilisy #hikayatulama #mengenalulama #mesir #maliki
+```
+
+## Episod 290: Syeikh Muhammad Bakhit al-Muthi'i
+
+**Judul:** Hikayat Mufti Mesir dari Negeri Asyut: Syeikh Muhammad Bakhit al-Muthi'i rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Asyut lahirlah Muhammad Bakhit, lalu menuntut ia ke al-Azhar.
+
+Syahdan menjadilah ia qadhi, lalu Mufti negeri Mesir.
+
+Hatta dikarangnya kitab ushul yang dalam, dibaca penuntut hingga kini.
+
+"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui."
+
+Mengenal Ulama Dunia · Musim 29 · Episod 290
+#muthii #hikayatulama #mengenalulama #mesir #mufti
+```
+
+## Episod 291: Syeikh Hasanain Makhluf
+
+**Judul:** Hikayat Mufti Mesir Penjelas Kalimah al-Qur'an: Syeikh Hasanain Makhluf rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Kaherah lahirlah Hasanain Makhluf, putera seorang alim besar.
+
+Syahdan menjadilah ia Mufti Mesir dua kali, mengeluarkan ribuan fatwa.
+
+Hatta dikarangnya kitab kecil menjelaskan kalimah al-Qur'an, dibawa penuntut di tepi mushaf.
+
+"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan."
+
+Mengenal Ulama Dunia · Musim 29 · Episod 291
+#makhluf #hikayatulama #mengenalulama #mesir #alquran
+```
+
+## Episod 292: Syeikh 'Abdul Halim Mahmud
+
+**Judul:** Hikayat Syaikh al-Azhar yang Digelar al-Ghazali Abad Ini: Syeikh 'Abdul Halim Mahmud rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di negeri Syarqiyyah lahirlah 'Abdul Halim Mahmud, lalu menuntut ia ke al-Azhar.
+
+Syahdan berangkatlah ia ke Paris, menulis tentang Imam al-Muhasibi.
+
+Hatta menjadilah ia Syaikh al-Azhar, digelar orang al-Ghazali abad ini.
+
+"Ingatlah, dengan mengingati Allah hati menjadi tenteram."
+
+Mengenal Ulama Dunia · Musim 29 · Episod 292
+#abdulhalim #hikayatulama #mengenalulama #alazhar #mesir
+```
+
+## Episod 293: Syeikh 'Abdul Basith 'Abdush Shamad
+
+**Judul:** Hikayat Qari Negeri Mesir yang Suaranya Didengar Dunia: Syeikh 'Abdul Basith 'Abdush Shamad rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di negeri Armant lahirlah 'Abdul Basith, dihafalnya al-Qur'an tatkala kecil.
+
+Syahdan dirakamlah bacaannya di radio, tersebar ke serata dunia.
+
+Hatta diundanglah ia ke banyak negeri, dan suaranya didengar orang hingga kini.
+
+Maka tamatlah Musim 29. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 29 · Episod 293
+#abdulbasith #hikayatulama #mengenalulama #qari #mesir
+```
+
+## Episod 294: Syeikh Sidiya al-Kabir
+
+**Judul:** Hikayat Alim Negeri Syinqith Pendamai Kabilah: Syeikh Sidiya al-Kabir rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di padang Trarza lahirlah Sidiya, lalu mengembara ia ke Azawad berguru kepada al-Kunti.
+
+Syahdan pulanglah ia membina zawiyah dan perpustakaan di Boutilimit.
+
+Hatta didamaikannya kabilah yang bertelagah, dan ilmunya diwarisi anak cucu.
+
+"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa."
+
+Mengenal Ulama Dunia · Musim 30 · Episod 294
+#sidiya #hikayatulama #mengenalulama #mauritania #afrika
+```
+
+## Episod 295: Syeikh Muhammad Mahmud at-Tarkuzi
+
+**Judul:** Hikayat Lautan Bahasa dari Negeri Syinqith: Syeikh Muhammad Mahmud at-Tarkuzi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Syinqith lahirlah Muhammad Mahmud, dihafalnya kamus dan syair Arab.
+
+Syahdan diutuslah ia ke Eropah mencari kitab-kitab Arab yang hilang.
+
+Hatta menetaplah ia di Kaherah, menjadi guru bahasa bagi ulama Mesir.
+
+"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya."
+
+Mengenal Ulama Dunia · Musim 30 · Episod 295
+#tarkuzi #hikayatulama #mengenalulama #syinqith #bahasa
+```
+
+## Episod 296: Syeikh Ahmad bin al-Amin asy-Syinqithi
+
+**Judul:** Hikayat Pencatat Sejarah Ulama Syinqith: Syeikh Ahmad bin al-Amin asy-Syinqithi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di negeri Syinqith lahirlah Ahmad bin al-Amin, lalu berangkat ia ke Timur.
+
+Syahdan menetaplah ia di Kaherah, dikarangnya kitab al-Wasith.
+
+Hatta dikenallah ulama Syinqith oleh dunia Arab melalui penanya.
+
+"Nun. Demi pena dan apa yang mereka tulis."
+
+Mengenal Ulama Dunia · Musim 30 · Episod 296
+#syinqithi #hikayatulama #mengenalulama #mauritania #sejarah
+```
+
+## Episod 297: Sayyid Muhammad bin 'Ali as-Sanusi
+
+**Judul:** Hikayat Pembina Zawiyah di Padang Pasir Libya: Sayyid Muhammad bin 'Ali as-Sanusi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Mostaganem lahirlah Muhammad bin 'Ali as-Sanusi, zuriat Rasulullah ﷺ.
+
+Syahdan menuntutlah ia di Fes, Kaherah dan Makkah, berguru kepada Ahmad bin Idris.
+
+Hatta dibinanya zawiyah di padang pasir Libya, menjadi pusat ilmu dan pertanian.
+
+"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan."
+
+Mengenal Ulama Dunia · Musim 30 · Episod 297
+#sanusi #hikayatulama #mengenalulama #libya #afrika
+```
+
+## Episod 298: Sayyid Muhammad al-Mahdi as-Sanusi
+
+**Judul:** Hikayat Pemimpin Zawiyah Padang Sahara: Sayyid Muhammad al-Mahdi as-Sanusi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di negeri Barqah lahirlah al-Mahdi, putera Sayyid as-Sanusi.
+
+Syahdan dipimpinnyalah zawiyah sejak muda, tersebar dari Libya hingga Chad.
+
+Hatta wafatlah ia di Gouro, dan muridnya 'Umar al-Mukhtar menjadi pejuang masyhur.
+
+"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami."
+
+Mengenal Ulama Dunia · Musim 30 · Episod 298
+#almahdi #hikayatulama #mengenalulama #libya #chad
+```
+
+## Episod 299: Sayyid Muhammad 'Utsman al-Mirghani
+
+**Judul:** Hikayat Pendakwah dari Taif ke Negeri Sudan: Sayyid Muhammad 'Utsman al-Mirghani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Taif lahirlah Muhammad 'Utsman al-Mirghani, zuriat Rasulullah ﷺ.
+
+Syahdan diutuslah ia oleh gurunya belayar ke Sudan, menyeru manusia kepada Allah.
+
+Hatta pulanglah ia ke Taif, dan pengikutnya ramai di Sudan hingga kini.
+
+"Siapakah yang lebih baik perkataannya daripada orang yang menyeru kepada Allah?"
+
+Mengenal Ulama Dunia · Musim 30 · Episod 299
+#mirghani #hikayatulama #mengenalulama #sudan #afrika
+```
+
+## Episod 300: Syeikh 'Uways al-Barawi
+
+**Judul:** Hikayat Pendakwah Pantai Afrika Timur yang Syahid: Syeikh 'Uways al-Barawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Barawa lahirlah 'Uways, lalu mengembara ia menuntut ilmu ke Baghdad.
+
+Syahdan pulanglah ia berdakwah, digubahnya qasidah dalam bahasa kaumnya.
+
+Hatta tersebarlah dakwahnya hingga Zanzibar, lalu syahidlah ia di Biyoley.
+
+"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik."
+
+Mengenal Ulama Dunia · Musim 30 · Episod 300
+#uways #hikayatulama #mengenalulama #somalia #afrika
+```
+
+## Episod 301: Syeikh al-Amin bin 'Ali al-Mazrui
+
+**Judul:** Hikayat Ketua Qadhi Negeri Kenya Berpena Swahili: Syeikh al-Amin bin 'Ali al-Mazrui rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Mombasa lahirlah al-Amin al-Mazrui, zuriat keluarga ulama dan qadhi.
+
+Syahdan diterbitkannya akhbar Islam, ditulisnya kitab dalam bahasa Swahili.
+
+Hatta menjadilah ia Ketua Qadhi Kenya, memimpin umat dengan ilmu dan keadilan.
+
+"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil."
+
+Mengenal Ulama Dunia · Musim 30 · Episod 301
+#mazrui #hikayatulama #mengenalulama #kenya #afrika
+```
+
+## Episod 302: Syeikh Abubakar Gumi
+
+**Judul:** Hikayat Penterjemah al-Qur'an ke Bahasa Hausa: Syeikh Abubakar Gumi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Gumi lahirlah Abubakar, anak seorang qadhi.
+
+Syahdan menuntutlah ia di Sokoto, Kano dan Sudan, lalu menjadi Qadhi Besar.
+
+Hatta diterjemahkannya al-Qur'an ke bahasa Hausa, difahami berjuta-juta orang.
+
+"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan."
+
+Mengenal Ulama Dunia · Musim 30 · Episod 302
+#gumi #hikayatulama #mengenalulama #nigeria #alquran
+```
+
+## Episod 303: Prof. 'Abdullah at-Tayyib
+
+**Judul:** Hikayat Guru Bahasa yang Mentafsir al-Qur'an di Udara: Prof. 'Abdullah at-Tayyib rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di tebing Sungai Nil lahirlah 'Abdullah at-Tayyib, zuriat keluarga ulama.
+
+Syahdan menuntutlah ia hingga ke London, lalu pulang mengajar bahasa Arab.
+
+Hatta ditafsirkannya al-Qur'an di radio, didengar orang kampung dan kota.
+
+Maka tamatlah Musim 30. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 30 · Episod 303
+#abdullahattayyib #hikayatulama #mengenalulama #sudan #tafsir
+```
+
+## Episod 304: Imam 'Abdullah bin 'Amir
+
+**Judul:** Hikayat Imam Qiraat Negeri Syam: Imam 'Abdullah bin 'Amir rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di negeri Syam lahirlah 'Abdullah bin 'Amir, lalu belajar ia al-Qur'an daripada Abu ad-Darda'.
+
+Syahdan menjadilah ia imam Masjid Umawi dan qadhi Damsyik.
+
+Hatta qiraatnya dibaca penduduk Syam, kekal mutawatir hingga kini.
+
+"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya."
+
+Mengenal Ulama Dunia · Musim 31 · Episod 304
+#ibnuamir #hikayatulama #mengenalulama #qiraat #syam
+```
+
+## Episod 305: Imam 'Abdullah bin Katsir al-Makki
+
+**Judul:** Hikayat Imam Qiraat Tanah Haram: Imam 'Abdullah bin Katsir al-Makki rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Makkah lahirlah 'Abdullah bin Katsir, seorang penjual minyak wangi.
+
+Syahdan bertemulah ia dengan para sahabat, dan belajar al-Qur'an daripada Mujahid.
+
+Hatta menjadilah ia imam qari Makkah, dan qiraatnya kekal mutawatir.
+
+"Dan bacalah al-Qur'an dengan tartil."
+
+Mengenal Ulama Dunia · Musim 31 · Episod 305
+#ibnukatsir #hikayatulama #mengenalulama #qiraat #makkah
+```
+
+## Episod 306: Imam Abu 'Amr bin al-'Ala'
+
+**Judul:** Hikayat Imam Qiraat dan Bahasa Negeri Basrah: Imam Abu 'Amr bin al-'Ala' rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Makkah lahirlah Abu 'Amr, lalu membesar ia di Basrah.
+
+Syahdan berguru ia kepada ramai ulama, dan kitabnya memenuhi rumah.
+
+Hatta ditumpukannya usia kepada al-Qur'an, dan qiraatnya dibaca hingga kini.
+
+"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?"
+
+Mengenal Ulama Dunia · Musim 31 · Episod 306
+#abuamr #hikayatulama #mengenalulama #qiraat #basrah
+```
+
+## Episod 307: Imam Hamzah az-Zayyat
+
+**Judul:** Hikayat Imam Qiraat yang Mengajar Tanpa Upah: Imam Hamzah az-Zayyat rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di negeri Kufah lahirlah Hamzah, seorang penjual minyak yang jujur.
+
+Syahdan belajar ia al-Qur'an daripada al-A'masy, lalu menjadi imam qari Kufah.
+
+Hatta diajarnya al-Qur'an tanpa upah, dan muridnya al-Kisa'i menjadi imam.
+
+"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama."
+
+Mengenal Ulama Dunia · Musim 31 · Episod 307
+#hamzah #hikayatulama #mengenalulama #qiraat #kufah
+```
+
+## Episod 308: Imam al-Kisa'i
+
+**Judul:** Hikayat Imam Qiraat dan Nahu Guru Putera Khalifah: Imam 'Ali bin Hamzah al-Kisa'i rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Kufah lahirlah 'Ali bin Hamzah, digelar al-Kisa'i kerana kain ihramnya.
+
+Syahdan membaca ia al-Qur'an kepada Imam Hamzah, dan belajar nahu daripada al-Khalil.
+
+Hatta mendidiklah ia putera khalifah, lalu wafat di Rayy sehari dengan Imam Muhammad.
+
+"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku."
+
+Mengenal Ulama Dunia · Musim 31 · Episod 308
+#kisai #hikayatulama #mengenalulama #qiraat #nahu
 ```
