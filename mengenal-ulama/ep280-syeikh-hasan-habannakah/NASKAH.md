@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?"* / /
-> Episod seterusnya: guru Madrasah Sya'baniyyah Halab. / /
+> Episod seterusnya: pencinta ilmu dan waktu. / /
 
 ---
 
