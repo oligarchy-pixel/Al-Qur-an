@@ -75,7 +75,7 @@ def frame(t):
     g = (1 - ease(P)) ** 1.3 * (0.4 + 0.6 * pulse)
     if cov: g = 0.05
     img = base.copy()
-    rng = np.random.default_rng(int(tt * 12))
+    rng = np.random.default_rng(int(tt * 3))
     if g > 0.02:
         nb = int(3 + 14 * g)
         for _ in range(nb):
@@ -85,8 +85,6 @@ def frame(t):
         off = int(18 * g)
         r = np.roll(img[..., 0], off, axis=1); b = np.roll(img[..., 2], -off, axis=1)
         img = np.stack([r, img[..., 1], b], -1)
-        noise = rng.integers(0, int(60 * g) + 1, (SH, SW, 1))
-        img = np.clip(img.astype(int) + noise - 20 * g, 0, 255).astype(np.uint8)
     # garis pindai CRT
     img = img.astype(np.float32); img[::4] *= 0.86
     scr = Image.fromarray(img.astype(np.uint8)).convert("RGBA")

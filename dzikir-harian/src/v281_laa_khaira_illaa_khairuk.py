@@ -32,7 +32,7 @@ E = dict(no=281, title="Tak Ada Pertanda Selain Takdir-Mu", sub="Penawar rasa si
          panel=(54, 40, 62, 240), dot_y=720, tip_y=1770, ph_y=330)
 SEQ, T = plan2(3, 5, [rlen(p[0], base=2.6) for p in PH] * REPS, 1.0, 2, 3, 3)
 DUR = T["DUR"]
-NB = 900
+NB = 520
 _c = {}
 
 
@@ -74,7 +74,7 @@ def frame(t):
     d = ImageDraw.Draw(c)
     col = (34, 26, 40)
     for i in range(NB):
-        r = 2.6 if i % 3 else 3.4
+        r = 3.0 if i % 3 else 3.8
         d.ellipse((x[i] - r, y[i] - r * 0.6, x[i] + r, y[i] + r * 0.6), fill=col)
     c.alpha_composite(A["land"])
     top = vgrad(W, 780, [(0, BG + (255,)), (0.85, BG + (235,)), (1, BG + (0,))])
