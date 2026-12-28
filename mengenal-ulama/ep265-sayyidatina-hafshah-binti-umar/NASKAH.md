@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 265: Sayyidatina Hafshah radhiyallahu 'anha
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±235
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±233
 
 ## Cara merakam
 
@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya."* / /
-> Episod seterusnya: murid 'Aisyah, guru az-Zuhri. / /
+> Episod seterusnya: dzat an-Nithaqain. / /
 
 ---
 
