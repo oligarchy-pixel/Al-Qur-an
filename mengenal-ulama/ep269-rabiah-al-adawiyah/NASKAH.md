@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 269: Rabi'ah al-'Adawiyah rahimahallah
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±207
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±209
 
 ## Cara merakam
 
@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Ingatlah, dengan mengingati Allah hati menjadi tenteram."* / /
-> Episod seterusnya: penyair dan sufi dari Damsyik. / /
+> Episod seterusnya: guru Sahih al-Bukhari di Damsyik dan Kaherah. / /
 
 ---
 
