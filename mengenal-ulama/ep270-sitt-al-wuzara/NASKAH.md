@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 270: Sitt al-Wuzara' rahimahallah
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±242
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±243
 
 ## Cara merakam
 
@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah."* / /
-> Episod seterusnya: guru hadith di Kaherah. / /
+> Episod seterusnya: penyair dan sufi dari Damsyik. / /
 
 ---
 
