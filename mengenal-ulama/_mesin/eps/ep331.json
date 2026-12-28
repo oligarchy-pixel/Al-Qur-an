@@ -1,0 +1,647 @@
+{
+ "v": 2,
+ "n": 331,
+ "slug": "ep331-kh-arwani-amin-kudus",
+ "epLabel": "MUSIM 33 · EPISOD 331",
+ "epTitle": "Episod 331",
+ "seriesSub": "Musim ketiga puluh tiga · kiai-kiai Tanah Jawa",
+ "name": {
+  "t1": "KH ",
+  "t2": "Arwani Amin",
+  "sub": "rahimahullah · Guru qiraat tujuh dari Kudus",
+  "medal": "أرواني أمين",
+  "bioAr": "أرواني أمين القدسي"
+ },
+ "fullname": "KH Muhammad Arwani Amin Said",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad Arwani Amin"
+  ],
+  [
+   "Lahir",
+   "1905 M · Kudus"
+  ],
+  [
+   "Wafat",
+   "1994 M · Kudus"
+  ],
+  [
+   "Guru",
+   "KH Munawwir"
+  ],
+  [
+   "Karya",
+   "Faidh al-Barakat"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Qiraat tujuh",
+   "diajar di",
+   "kota Kudus."
+  ],
+  "globe": [
+   120.8,
+   -11.8
+  ],
+  "points": [
+   [
+    110.84,
+    -6.8
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    110.84,
+    -6.8
+   ],
+   "label": "Kudus · tempat lahir",
+   "hl": "360"
+  },
+  "b": {
+   "ll": [
+    112.23,
+    -7.55
+   ],
+   "label": "Tebuireng · belajar",
+   "hl": "360"
+  },
+  "c": {
+   "ll": [
+    110.35,
+    -7.83
+   ],
+   "label": "Krapyak · qiraat tujuh",
+   "hl": "360"
+  },
+  "d": {
+   "ll": [
+    110.84,
+    -6.8
+   ],
+   "label": "Kudus · Yanbu'ul Qur'an, 1994 M",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   120.8,
+   -11.8,
+   330
+  ],
+  [
+   12.2,
+   115.82,
+   -9.3,
+   330
+  ],
+  [
+   13.6,
+   110.84,
+   -6.35,
+   330
+  ],
+  [
+   14.8,
+   110.84,
+   -6.35,
+   5600
+  ],
+  [
+   41.4,
+   110.84,
+   -6.35,
+   5700
+  ],
+  [
+   42.4,
+   111.53,
+   -7.17,
+   4190
+  ],
+  [
+   43.6,
+   112.23,
+   -7.1,
+   5500
+  ],
+  [
+   59.4,
+   112.23,
+   -7.1,
+   5600
+  ],
+  [
+   60.2,
+   111.29,
+   -7.69,
+   3845
+  ],
+  [
+   61.8,
+   110.35,
+   -7.38,
+   5600
+  ],
+  [
+   94,
+   110.35,
+   -7.38,
+   6000
+  ],
+  [
+   94.8,
+   110.59,
+   -7.31,
+   4776
+  ],
+  [
+   95.6,
+   110.84,
+   -6.35,
+   5400
+  ],
+  [
+   120,
+   110.84,
+   -6.35,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KUDUS",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kudus, 1905 M"
+    ],
+    [
+     29.9,
+     "Keluarga pecinta al-Qur'an"
+    ],
+    [
+     38.4,
+     "Belajar sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERKELANA",
+   "items": [
+    [
+     43.6,
+     "Belajar di Jamsaren, Solo"
+    ],
+    [
+     48.2,
+     "Kemudian di Tebuireng, kepada KH Hasyim"
+    ],
+    [
+     52.8,
+     "Mendalami fiqh dan ilmu alat"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DI KRAPYAK",
+   "items": [
+    [
+     61.8,
+     "★ Berguru kepada KH Munawwir Krapyak"
+    ],
+    [
+     69.1,
+     "Menghafal al-Qur'an dan qiraat tujuh"
+    ],
+    [
+     76.4,
+     "Bertahun-tahun lamanya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "YANBU'UL QUR'AN",
+   "items": [
+    [
+     80.5,
+     "Mengajar al-Qur'an di Kudus"
+    ],
+    [
+     85.5,
+     "Mengasaskan Yanbu'ul Qur'an"
+    ],
+    [
+     90.4,
+     "★ Mengarang Faidh al-Barakat tentang qiraat tujuh"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Mursyid tarekat Naqsyabandiyah"
+    ],
+    [
+     98.8,
+     "Wafat di Kudus, 1994 M"
+    ],
+    [
+     103.2,
+     "★ Sanad qiraatnya tersebar di Jawa"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1905 M",
+     "Lahir di Kudus",
+     1
+    ],
+    [
+     "±1927 M",
+     "Berguru di Krapyak"
+    ],
+    [
+     "1973 M",
+     "Yanbu'ul Qur'an",
+     1
+    ],
+    [
+     "1994 M",
+     "KH Arwani wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "KH Munawwir|Krapyak",
+    "KH Hasyim Asy'ari|Tebuireng"
+   ],
+   "murid": [
+    "Huffaz Yanbu'ul Qur'an|Kudus",
+    "Guru-guru qiraat|seluruh Jawa"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "KH Arwani Amin mengarang Faidh al-Barakat fi Sab' al-Qira'at, kitab qiraat tujuh yang dipelajari di pesantren tahfiz di Indonesia."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "FAIDH AL-BARAKAT",
+   "ar": "فيض البركات في سبع القراءات",
+   "tr": "\"Limpahan keberkatan dalam qiraat tujuh.\"",
+   "src": "Karya KH Arwani Amin"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "فيض|البركات",
+     "Faidh al-Barakat",
+     "Qiraat tujuh",
+     0
+    ],
+    [
+     "ينبوع|القرآن",
+     "Yanbu'ul Qur'an",
+     "Pesantren",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 89,
+   "unit": "tahun",
+   "plain": true,
+   "sub": "1905 – 1994 M"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Sanad al-Qur'an diwarisi guru ke murid",
+    "Menghafal dan memahami bersama",
+    "Mengajar al-Qur'an hingga akhir hayat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1905,
+  "end": 1994,
+  "unit": "M",
+  "markers": [
+   [
+    1905,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1994,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1905,
+   1973,
+   1994
+  ],
+  "keys": [
+   [
+    0,
+    1905
+   ],
+   [
+    21,
+    1905
+   ],
+   [
+    34,
+    1920
+   ],
+   [
+    43.6,
+    1927
+   ],
+   [
+    61.8,
+    1973
+   ],
+   [
+    80.5,
+    1985
+   ],
+   [
+    94.5,
+    1994
+   ],
+   [
+    120,
+    1994
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا"
+  ],
+  "tr": [
+   "\"Dan bacalah al-Qur'an",
+   "dengan tartil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Muzzammil, ayat 4",
+  "next": {
+   "label": "EPISOD 332",
+   "lines": [
+    "Kiai yang tawaduk",
+    "dan pemurah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nQiraat tujuh diajar di kota Kudus."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tiga, episod tiga ratus tiga puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **KH Arwani Amin**, rahimahullah — guru qiraat tujuh dari Kudus."
+  ],
+  [
+   "Anak kudus",
+   "0:21–0:42",
+   "Beliau lahir di Kudus pada tahun seribu sembilan ratus lima, dalam keluarga pecinta al-Qur'an, dan belajar sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1905 M: Lahir di Kudus. ±1927 M: Berguru di Krapyak. 1973 M: Yanbu'ul Qur'an. 1994 M: KH Arwani wafat."
+  ],
+  [
+   "Berkelana",
+   "0:42–0:56",
+   "Beliau belajar di Jamsaren, Solo, kemudian di Tebuireng kepada KH Hasyim Asy'ari, mendalami fiqh dan ilmu alat."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: KH Munawwir, KH Hasyim Asy'ari. Antara murid beliau: Huffaz Yanbu'ul Qur'an, Guru-guru qiraat."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Di krapyak",
+   "1:00–1:20",
+   "Beliau berguru kepada KH Munawwir di Krapyak, menghafal al-Qur'an dan qiraat tujuh, bertahun-tahun lamanya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "KH Arwani Amin mengarang Faidh al-Barakat fi Sab' al-Qira'at, kitab qiraat tujuh yang dipelajari di pesantren tahfiz di Indonesia."
+  ],
+  [
+   "Yanbu'ul qur'an",
+   "1:20–1:34",
+   "Beliau mengajar al-Qur'an di Kudus, mengasaskan Yanbu'ul Qur'an, dan mengarang Faidh al-Barakat tentang qiraat tujuh."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau juga mursyid tarekat Naqsyabandiyah, dan wafat di Kudus pada tahun seribu sembilan ratus sembilan puluh empat. Sanad qiraatnya tersebar di Jawa."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Sanad al-Qur'an diwarisi guru ke murid 2. Menghafal dan memahami bersama 3. Mengajar al-Qur'an hingga akhir hayat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan bacalah al-Qur'an dengan tartil.\"* / /\nEpisod seterusnya: kiai yang tawaduk dan pemurah."
+  ]
+ ],
+ "pron": "**Arwani** (Ar-wa-ni), **Yanbu'ul Qur'an** (Yan-bu-'ul Qur-'an), **Jamsaren** (Jam-sa-ren).",
+ "notes": [
+  "KH Arwani Amin; lahir 1905 M di Kudus; wafat 1994 M di Kudus.",
+  "Tempoh di Krapyak dianggarkan (±1927–1935 M); tahun Yanbu'ul Qur'an 1973 M perlu disemak.",
+  "Ayat al-Muzzammil 4."
+ ],
+ "refs": "Sejarah Pondok Tahfiz Yanbu'ul Qur'an Kudus; tulisan sejarah pesantren al-Qur'an di Jawa.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nGuru qiraat tujuh dari Kudus, murid KH Munawwir Krapyak, pengasas Yanbu'ul Qur'an dan pengarang Faidh al-Barakat.\n\nInilah KH Arwani Amin rahimahullah.\n\n\"Dan bacalah al-Qur'an dengan tartil.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 331\nIkuti untuk episod seterusnya.\n\n#kiaiarwani #kudus #qiraat #ulamanusantara #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Guru Qiraat Tujuh dari Kudus: KH Arwani Amin rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di Kudus lahirlah Muhammad Arwani, lalu berkelana ia menuntut ilmu.\n\nSyahdan berguru ia kepada KH Munawwir di Krapyak, menghafal qiraat tujuh.\n\nHatta diasaskannya Yanbu'ul Qur'an, dan sanad qiraatnya tersebar di tanah Jawa.\n\n\"Dan bacalah al-Qur'an dengan tartil.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 331\n#arwaniamin #hikayatulama #mengenalulama #nusantara #qiraat"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 331",
+  "ar": "أرواني أمين القدسي",
+  "t1": "KH ",
+  "t2": "Arwani Amin",
+  "tag": "Guru qiraat Kudus",
+  "years": "1905 – 1994 M",
+  "doa": "rahimahullah",
+  "cam": [
+   111.29,
+   -7.61,
+   11688
+  ],
+  "hl": [
+   "360"
+  ],
+  "pts": {
+   "Kudus": [
+    110.84,
+    -6.8
+   ],
+   "Tebuireng": [
+    112.23,
+    -7.55
+   ],
+   "Krapyak": [
+    110.35,
+    -7.83
+   ]
+  },
+  "route": [
+   "Kudus",
+   "Tebuireng",
+   "Krapyak"
+  ],
+  "star": "Krapyak",
+  "off": {
+   "Kudus": [
+    16,
+    8,
+    "left"
+   ],
+   "Tebuireng": [
+    0,
+    30,
+    "center"
+   ],
+   "Krapyak": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}

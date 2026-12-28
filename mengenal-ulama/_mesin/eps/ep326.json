@@ -1,0 +1,661 @@
+{
+ "v": 2,
+ "n": 326,
+ "slug": "ep326-kh-bisri-syansuri",
+ "epLabel": "MUSIM 33 · EPISOD 326",
+ "epTitle": "Episod 326",
+ "seriesSub": "Musim ketiga puluh tiga · kiai-kiai Tanah Jawa",
+ "name": {
+  "t1": "KH ",
+  "t2": "Bisri Syansuri",
+  "sub": "rahimahullah · Faqih pengasas pesantren puteri",
+  "medal": "بشري شمسوري",
+  "bioAr": "بشري شمسوري"
+ },
+ "fullname": "KH Bisri Syansuri",
+ "bio": [
+  [
+   "Nama",
+   "Bisri Syansuri"
+  ],
+  [
+   "Lahir",
+   "1886 M · Tayu, Pati"
+  ],
+  [
+   "Wafat",
+   "1980 M · Jombang"
+  ],
+  [
+   "Jawatan",
+   "Rais 'Aam NU"
+  ],
+  [
+   "Pesantren",
+   "Denanyar"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Tegas",
+   "dalam hukum",
+   "fiqh."
+  ],
+  "globe": [
+   121.0,
+   -11.5
+  ],
+  "points": [
+   [
+    111.05,
+    -6.54
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    111.05,
+    -6.54
+   ],
+   "label": "Tayu, Pati · tempat lahir",
+   "hl": "360"
+  },
+  "b": {
+   "ll": [
+    112.73,
+    -7.03
+   ],
+   "label": "Bangkalan · berguru kepada Kholil",
+   "hl": "360"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · menuntut ilmu",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    112.21,
+    -7.53
+   ],
+   "label": "Denanyar, Jombang · 1980 M",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   121.0,
+   -11.5,
+   330
+  ],
+  [
+   12.2,
+   116.03,
+   -9.02,
+   330
+  ],
+  [
+   13.6,
+   111.05,
+   -6.09,
+   330
+  ],
+  [
+   14.8,
+   111.05,
+   -6.09,
+   5600
+  ],
+  [
+   41.4,
+   111.05,
+   -6.09,
+   5700
+  ],
+  [
+   42.4,
+   111.89,
+   -6.79,
+   3999
+  ],
+  [
+   43.6,
+   112.73,
+   -6.58,
+   5500
+  ],
+  [
+   59.4,
+   112.73,
+   -6.58,
+   5600
+  ],
+  [
+   60.2,
+   76.28,
+   7.2,
+   380
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   76.02,
+   6.95,
+   380
+  ],
+  [
+   95.6,
+   112.21,
+   -7.08,
+   5400
+  ],
+  [
+   120,
+   112.21,
+   -7.08,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK TAYU",
+   "items": [
+    [
+     21.5,
+     "Lahir di Tayu, Pati, 1886 M"
+    ],
+    [
+     29.9,
+     "Belajar di pesantren-pesantren sekitar"
+    ],
+    [
+     38.4,
+     "Kemudian ke Bangkalan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERGURU",
+   "items": [
+    [
+     43.6,
+     "Belajar kepada Syaikhona Kholil Bangkalan"
+    ],
+    [
+     48.2,
+     "Kemudian kepada KH Hasyim Asy'ari di Tebuireng"
+    ],
+    [
+     52.8,
+     "Ke Makkah bersama KH Wahab Hasbullah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PESANTREN DENANYAR",
+   "items": [
+    [
+     61.8,
+     "Mengasaskan pesantren di Denanyar, 1917 M"
+    ],
+    [
+     69.1,
+     "★ Membuka kelas untuk santri puteri"
+    ],
+    [
+     76.4,
+     "Antara yang terawal di Jawa"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "FAQIH NU",
+   "items": [
+    [
+     80.5,
+     "Pakar fiqh yang tegas"
+    ],
+    [
+     85.5,
+     "Antara pengasas Nahdlatul Ulama"
+    ],
+    [
+     90.4,
+     "★ Rais 'Aam NU hingga akhir hayat"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Denanyar, 1980 M"
+    ],
+    [
+     98.8,
+     "Datuk kepada KH 'Abdurrahman Wahid"
+    ],
+    [
+     103.2,
+     "Dikenang kukuh memegang hukum"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1886 M",
+     "Lahir di Tayu",
+     1
+    ],
+    [
+     "±1912 M",
+     "Ke Makkah bersama KH Wahab"
+    ],
+    [
+     "1917 M",
+     "Mengasaskan Pesantren Denanyar",
+     1
+    ],
+    [
+     "1980 M",
+     "KH Bisri wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Syaikhona Kholil|Bangkalan",
+    "KH Hasyim Asy'ari|Tebuireng"
+   ],
+   "murid": [
+    "Santri Denanyar|Jombang",
+    "Ulama NU|seluruh Jawa"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "KH Bisri Syansuri membuka kelas pengajian untuk santri puteri di Denanyar, antara langkah terawal pesantren puteri di tanah Jawa."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "TALABUL 'ILMI",
+   "ar": "طلب العلم فريضة على كل مسلم",
+   "tr": "\"Menuntut ilmu wajib atas setiap Muslim.\"",
+   "src": "Hadith riwayat Ibnu Majah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "معهد|دنانيار",
+     "Pesantren Denanyar",
+     "Jombang",
+     0
+    ],
+    [
+     "الفقه|",
+     "Fiqh",
+     "Pengajian",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 94,
+   "unit": "tahun",
+   "plain": true,
+   "sub": "1886 – 1980 M"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Pendidikan untuk lelaki dan perempuan",
+    "Tegas berpegang kepada hukum",
+    "Sahabat seperjuangan saling menguatkan"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1886,
+  "end": 1980,
+  "unit": "M",
+  "markers": [
+   [
+    1886,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1980,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1886,
+   1917,
+   1972,
+   1980
+  ],
+  "keys": [
+   [
+    0,
+    1886
+   ],
+   [
+    21,
+    1886
+   ],
+   [
+    34,
+    1906
+   ],
+   [
+    43.6,
+    1912
+   ],
+   [
+    61.8,
+    1917
+   ],
+   [
+    80.5,
+    1972
+   ],
+   [
+    94.5,
+    1980
+   ],
+   [
+    120,
+    1980
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ"
+  ],
+  "tr": [
+   "\"Mengapa tidak pergi",
+   "dari setiap golongan beberapa orang",
+   "untuk mendalami ilmu agama?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah at-Taubah, ayat 122",
+  "next": {
+   "label": "EPISOD 327",
+   "lines": [
+    "Penggerak",
+    "kelahiran NU"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nTegas dalam hukum fiqh."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tiga, episod tiga ratus dua puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **KH Bisri Syansuri**, rahimahullah — faqih pengasas pesantren puteri."
+  ],
+  [
+   "Anak tayu",
+   "0:21–0:42",
+   "Beliau lahir di Tayu, Pati, pada tahun seribu lapan ratus lapan puluh enam, dan belajar di pesantren-pesantren sekitar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1886 M: Lahir di Tayu. ±1912 M: Ke Makkah bersama KH Wahab. 1917 M: Mengasaskan Pesantren Denanyar. 1980 M: KH Bisri wafat."
+  ],
+  [
+   "Berguru",
+   "0:42–0:56",
+   "Beliau berguru kepada Syaikhona Kholil Bangkalan, kemudian kepada KH Hasyim Asy'ari di Tebuireng, lalu ke Makkah bersama KH Wahab Hasbullah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Syaikhona Kholil, KH Hasyim Asy'ari. Antara murid beliau: Santri Denanyar, Ulama NU."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Pesantren denanyar",
+   "1:00–1:20",
+   "Beliau mengasaskan pesantren di Denanyar, Jombang, pada tahun seribu sembilan ratus tujuh belas, dan membuka kelas untuk santri puteri."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "KH Bisri Syansuri membuka kelas pengajian untuk santri puteri di Denanyar, antara langkah terawal pesantren puteri di tanah Jawa."
+  ],
+  [
+   "Faqih nu",
+   "1:20–1:34",
+   "Beliau pakar fiqh yang tegas, antara pengasas Nahdlatul Ulama, dan menjadi Rais 'Aam NU hingga akhir hayat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Denanyar pada tahun seribu sembilan ratus lapan puluh. Beliau datuk kepada KH 'Abdurrahman Wahid."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Pendidikan untuk lelaki dan perempuan 2. Tegas berpegang kepada hukum 3. Sahabat seperjuangan saling menguatkan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"* / /\nEpisod seterusnya: penggerak kelahiran NU."
+  ]
+ ],
+ "pron": "**Bisri Syansuri** (Bis-ri Syan-su-ri), **Denanyar** (De-na-nyar), **Tayu** (Ta-yu).",
+ "notes": [
+  "KH Bisri Syansuri; lahir 1886 M di Tayu, Pati; wafat 1980 M di Jombang.",
+  "Rais 'Aam PBNU 1972–1980 M; tahun pembukaan kelas puteri (±1919 M) perlu disemak.",
+  "Ayat at-Taubah 122."
+ ],
+ "refs": "Sejarah Pondok Pesantren Mamba'ul Ma'arif Denanyar; tulisan sejarah Nahdlatul Ulama.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nFaqih dari Tayu, pengasas Pesantren Denanyar yang membuka kelas santri puteri, dan Rais 'Aam Nahdlatul Ulama.\n\nInilah KH Bisri Syansuri rahimahullah.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 326\nIkuti untuk episod seterusnya.\n\n#kiaibisri #denanyar #nahdlatululama #ulamanusantara #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Faqih Pengasas Pesantren Puteri: KH Bisri Syansuri rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Tayu lahirlah Bisri Syansuri, lalu berguru ia kepada Syaikhona Kholil dan KH Hasyim.\n\nSyahdan diasaskannya pesantren di Denanyar, dan dibukanya pengajian untuk santri puteri.\n\nHatta menjadilah ia Rais 'Aam NU, kukuh memegang hukum hingga akhir hayat.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 326\n#bisrisyansuri #hikayatulama #mengenalulama #nusantara #pesantren"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 326",
+  "ar": "بشري شمسوري",
+  "t1": "KH ",
+  "t2": "Bisri Syansuri",
+  "tag": "Faqih Denanyar",
+  "years": "1886 – 1980 M",
+  "doa": "rahimahullah",
+  "cam": [
+   76.28,
+   6.65,
+   370
+  ],
+  "hl": [
+   "360",
+   "682"
+  ],
+  "pts": {
+   "Tayu": [
+    111.05,
+    -6.54
+   ],
+   "Bangkalan": [
+    112.73,
+    -7.03
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Denanyar": [
+    112.21,
+    -7.53
+   ]
+  },
+  "route": [
+   "Tayu",
+   "Bangkalan",
+   "Makkah",
+   "Denanyar"
+  ],
+  "star": "Denanyar",
+  "off": {
+   "Tayu": [
+    -14,
+    8,
+    "right"
+   ],
+   "Bangkalan": [
+    16,
+    8,
+    "left"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Denanyar": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}

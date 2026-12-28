@@ -1,0 +1,623 @@
+{
+ "v": 2,
+ "n": 310,
+ "slug": "ep310-imam-warsy-al-mishri",
+ "epLabel": "MUSIM 31 · EPISOD 310",
+ "epTitle": "Episod 310",
+ "seriesSub": "Musim ketiga puluh satu · imam-imam Qiraat",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Warsy al-Mishri",
+  "sub": "rahimahullah · Perawi qiraat Imam Nafi'",
+  "medal": "ورش",
+  "bioAr": "عثمان بن سعيد المصري"
+ },
+ "fullname": "Abu Sa'id 'Utsman bin Sa'id al-Qibthi al-Mishri",
+ "bio": [
+  [
+   "Nama",
+   "'Utsman bin Sa'id"
+  ],
+  [
+   "Gelaran",
+   "Warsy"
+  ],
+  [
+   "Lahir",
+   "110 H · Mesir"
+  ],
+  [
+   "Wafat",
+   "197 H · Mesir"
+  ],
+  [
+   "Guru",
+   "Imam Nafi'"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Bacaannya",
+   "dibaca di",
+   "Afrika Utara dan Barat."
+  ],
+  "globe": [
+   41.2,
+   25.0
+  ],
+  "points": [
+   [
+    31.23,
+    30.0
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.23,
+    30.0
+   ],
+   "label": "Mesir · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · berguru kepada Nafi'",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    31.23,
+    30.0
+   ],
+   "label": "Mesir · syeikh qurra'",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.23,
+    30.0
+   ],
+   "label": "Mesir · 197 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   25.0,
+   330
+  ],
+  [
+   12.2,
+   36.22,
+   27.5,
+   330
+  ],
+  [
+   13.6,
+   31.23,
+   30.45,
+   330
+  ],
+  [
+   14.8,
+   31.23,
+   30.45,
+   5600
+  ],
+  [
+   41.4,
+   31.23,
+   30.45,
+   5700
+  ],
+  [
+   42.4,
+   35.42,
+   27.23,
+   1245
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   35.42,
+   27.23,
+   1245
+  ],
+  [
+   61.8,
+   31.23,
+   30.45,
+   5600
+  ],
+  [
+   94,
+   31.23,
+   30.45,
+   6000
+  ],
+  [
+   120,
+   31.23,
+   30.45,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MESIR",
+   "items": [
+    [
+     21.5,
+     "Lahir di Mesir, 110 H"
+    ],
+    [
+     29.9,
+     "Asal keluarganya dari Qairawan"
+    ],
+    [
+     38.4,
+     "Belajar al-Qur'an sejak muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE MADINAH",
+   "items": [
+    [
+     43.6,
+     "★ Berangkat ke Madinah menemui Imam Nafi'"
+    ],
+    [
+     48.2,
+     "Membaca seluruh al-Qur'an kepadanya"
+    ],
+    [
+     52.8,
+     "Berkali-kali khatam di hadapannya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GELARAN WARSY",
+   "items": [
+    [
+     61.8,
+     "Imam Nafi' memberinya gelaran Warsy"
+    ],
+    [
+     69.1,
+     "Kerana kulitnya yang sangat putih"
+    ],
+    [
+     76.4,
+     "Gelaran itu kekal hingga kini"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SYEIKH QURRA' MESIR",
+   "items": [
+    [
+     80.5,
+     "Pulang ke Mesir membawa qiraat Nafi'"
+    ],
+    [
+     83.8,
+     "Menjadi ketua para qari Mesir"
+    ],
+    [
+     87.1,
+     "Suaranya merdu dan bacaannya fasih"
+    ],
+    [
+     90.4,
+     "Pakar dalam ilmu bahasa Arab"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Mesir, 197 H"
+    ],
+    [
+     98.8,
+     "★ Riwayatnya dibaca di Afrika Utara dan Barat"
+    ],
+    [
+     103.2,
+     "Dari Maghribi hingga Senegal"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "110 H",
+     "Lahir di Mesir",
+     1
+    ],
+    [
+     "±155 H",
+     "Membaca kepada Nafi' di Madinah",
+     1
+    ],
+    [
+     "±160 H",
+     "Syeikh qurra' Mesir"
+    ],
+    [
+     "197 H",
+     "Imam Warsy wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Imam Nafi'|Madinah"
+   ],
+   "murid": [
+    "Abu Ya'qub al-Azraq|perawi",
+    "Ahmad bin Shalih|Mesir"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Gelaran Warsy diberikan oleh gurunya, Imam Nafi', kerana kulitnya yang sangat putih. Beliau menyukai gelaran itu kerana ia pemberian gurunya."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "RIWAYAT WARSY",
+   "ar": "رواية ورش عن نافع",
+   "tr": "\"Bacaan penduduk Afrika Utara dan Barat.\"",
+   "src": "Imam Warsy al-Mishri"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "رواية|ورش",
+     "Riwayat Warsy",
+     "Qiraat",
+     0
+    ],
+    [
+     "قراءة|نافع",
+     "Qiraat Nafi'",
+     "Qiraat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 87,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "110 – 197 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Mengembara jauh untuk sanad al-Qur'an",
+    "Menghormati pemberian guru",
+    "Ilmu yang dibawa pulang menyuburkan negeri"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 110,
+  "end": 197,
+  "unit": "H",
+  "markers": [
+   [
+    110,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    197,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   110,
+   155,
+   197
+  ],
+  "keys": [
+   [
+    0,
+    110
+   ],
+   [
+    21,
+    110
+   ],
+   [
+    34,
+    130
+   ],
+   [
+    43.6,
+    155
+   ],
+   [
+    61.8,
+    160
+   ],
+   [
+    80.5,
+    180
+   ],
+   [
+    94.5,
+    197
+   ],
+   [
+    120,
+    197
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا"
+  ],
+  "tr": [
+   "\"Dan bacalah al-Qur'an",
+   "dengan tartil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Muzzammil, ayat 4",
+  "next": {
+   "label": "EPISOD 311",
+   "lines": [
+    "Qari yang pekak,",
+    "membaca bibir muridnya"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nBacaannya dibaca di Afrika Utara dan Barat."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh satu, episod tiga ratus sepuluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Warsy al-Mishri**, rahimahullah — perawi qiraat Imam Nafi'."
+  ],
+  [
+   "Anak mesir",
+   "0:21–0:42",
+   "Beliau lahir di Mesir pada tahun seratus sepuluh Hijrah. Asal keluarganya dari Qairawan, dan beliau belajar al-Qur'an sejak muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "110 H: Lahir di Mesir. ±155 H: Membaca kepada Nafi' di Madinah. ±160 H: Syeikh qurra' Mesir. 197 H: Imam Warsy wafat."
+  ],
+  [
+   "Ke madinah",
+   "0:42–0:56",
+   "Beliau berangkat ke Madinah menemui Imam Nafi', lalu membaca seluruh al-Qur'an kepadanya, berkali-kali khatam di hadapannya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Imam Nafi'. Antara murid beliau: Abu Ya'qub al-Azraq, Ahmad bin Shalih."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Gelaran warsy",
+   "1:00–1:20",
+   "Imam Nafi' memberinya gelaran Warsy kerana kulitnya yang sangat putih. Gelaran itu kekal hingga kini."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Gelaran Warsy diberikan oleh gurunya, Imam Nafi', kerana kulitnya yang sangat putih. Beliau menyukai gelaran itu kerana ia pemberian gurunya."
+  ],
+  [
+   "Syeikh qurra' mesir",
+   "1:20–1:34",
+   "Beliau pulang ke Mesir membawa qiraat Nafi' dan menjadi ketua para qari Mesir. Suaranya merdu dan bacaannya fasih."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Mesir pada tahun seratus sembilan puluh tujuh Hijrah. Riwayatnya dibaca di Afrika Utara dan Barat."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Mengembara jauh untuk sanad al-Qur'an 2. Menghormati pemberian guru 3. Ilmu yang dibawa pulang menyuburkan negeri"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan bacalah al-Qur'an dengan tartil.\"* / /\nEpisod seterusnya: qari yang pekak, membaca bibir muridnya."
+  ]
+ ],
+ "pron": "**Warsy** (Warsy), **Qairawan** (Qai-ra-wan), **al-Azraq** (al-Az-raq).",
+ "notes": [
+  "Imam Warsy, 'Utsman bin Sa'id al-Mishri; lahir 110 H; wafat 197 H di Mesir.",
+  "Tahun beliau ke Madinah disebut sekitar 155 H; perlu disemak.",
+  "Ayat al-Muzzammil 4."
+ ],
+ "refs": "Ibnu al-Jazari, *Ghayat an-Nihayah*; adz-Dzahabi, *Ma'rifat al-Qurra' al-Kibar*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nPerawi qiraat Imam Nafi' dari Mesir, yang riwayatnya dibaca di Afrika Utara dan Barat hingga kini.\n\nInilah Imam Warsy al-Mishri rahimahullah.\n\n\"Dan bacalah al-Qur'an dengan tartil.\"\n\nMengenal Ulama Dunia · Musim 31 · Episod 310\nIkuti untuk episod seterusnya.\n\n#warsy #riwayatwarsy #qiraat #mesir #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Perawi dari Tanah Mesir: Imam Warsy rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di tanah Mesir lahirlah 'Utsman bin Sa'id, lalu berangkat ia ke Madinah menemui Imam Nafi'.\n\nSyahdan digelar gurunya akan dia Warsy, kerana putih kulitnya.\n\nHatta pulanglah ia ke Mesir, dan riwayatnya dibaca di seluruh Afrika Utara dan Barat.\n\n\"Dan bacalah al-Qur'an dengan tartil.\"\n\nMengenal Ulama Dunia · Musim 31 · Episod 310\n#warsy #hikayatulama #mengenalulama #qiraat #mesir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 310",
+  "ar": "عثمان بن سعيد المصري",
+  "t1": "Imam ",
+  "t2": "Warsy al-Mishri",
+  "tag": "Perawi qiraat Nafi'",
+  "years": "110 – 197 H",
+  "doa": "rahimahullah",
+  "cam": [
+   35.42,
+   26.93,
+   1831
+  ],
+  "hl": [
+   "818",
+   "682"
+  ],
+  "pts": {
+   "Mesir": [
+    31.23,
+    30.0
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Mesir",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Mesir": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

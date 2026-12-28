@@ -1,0 +1,664 @@
+{
+ "v": 2,
+ "n": 333,
+ "slug": "ep333-kh-ali-maksum-krapyak",
+ "epLabel": "MUSIM 33 · EPISOD 333",
+ "epTitle": "Episod 333",
+ "seriesSub": "Musim ketiga puluh tiga · kiai-kiai Tanah Jawa",
+ "name": {
+  "t1": "KH ",
+  "t2": "Ali Maksum",
+  "sub": "rahimahullah · Pengasuh Krapyak, Rais 'Aam NU",
+  "medal": "علي معصوم",
+  "bioAr": "علي معصوم اللاسمي"
+ },
+ "fullname": "KH 'Ali Maksum bin Ma'shum",
+ "bio": [
+  [
+   "Nama",
+   "'Ali Maksum"
+  ],
+  [
+   "Lahir",
+   "1915 M · Lasem"
+  ],
+  [
+   "Wafat",
+   "1989 M · Krapyak"
+  ],
+  [
+   "Jawatan",
+   "Rais 'Aam NU"
+  ],
+  [
+   "Pesantren",
+   "Krapyak"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Dari Lasem",
+   "pulang mengasuh",
+   "Krapyak."
+  ],
+  "globe": [
+   121.4,
+   -11.7
+  ],
+  "points": [
+   [
+    111.43,
+    -6.69
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    111.43,
+    -6.69
+   ],
+   "label": "Lasem · tempat lahir",
+   "hl": "360"
+  },
+  "b": {
+   "ll": [
+    111.15,
+    -8.05
+   ],
+   "label": "Termas · berguru",
+   "hl": "360"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · menuntut ilmu",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    110.35,
+    -7.83
+   ],
+   "label": "Krapyak · 1989 M",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   121.4,
+   -11.7,
+   330
+  ],
+  [
+   12.2,
+   116.42,
+   -9.2,
+   330
+  ],
+  [
+   13.6,
+   111.43,
+   -6.24,
+   330
+  ],
+  [
+   14.8,
+   111.43,
+   -6.24,
+   5600
+  ],
+  [
+   41.4,
+   111.43,
+   -6.24,
+   5700
+  ],
+  [
+   42.4,
+   111.29,
+   -7.37,
+   4426
+  ],
+  [
+   43.6,
+   111.15,
+   -7.6,
+   5500
+  ],
+  [
+   59.4,
+   111.15,
+   -7.6,
+   5600
+  ],
+  [
+   60.2,
+   75.49,
+   6.69,
+   380
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   75.09,
+   6.8,
+   380
+  ],
+  [
+   95.6,
+   110.35,
+   -7.38,
+   5400
+  ],
+  [
+   120,
+   110.35,
+   -7.38,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8,
+   "sea": true
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK LASEM",
+   "items": [
+    [
+     21.5,
+     "Lahir di Lasem, 1915 M"
+    ],
+    [
+     29.9,
+     "Anak KH Ma'shum Lasem"
+    ],
+    [
+     38.4,
+     "Belajar daripada ayahnya"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERGURU",
+   "items": [
+    [
+     43.6,
+     "Belajar di Termas kepada KH Dimyathi"
+    ],
+    [
+     48.2,
+     "Kemudian ke Makkah"
+    ],
+    [
+     52.8,
+     "Belajar daripada ulama Masjid al-Haram"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KE KRAPYAK",
+   "items": [
+    [
+     61.8,
+     "Berkahwin dengan puteri KH Munawwir"
+    ],
+    [
+     69.1,
+     "★ Mengasuh Pesantren Krapyak"
+    ],
+    [
+     76.4,
+     "Mengajar tafsir, nahu dan fiqh"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "RAIS 'AAM NU",
+   "items": [
+    [
+     80.5,
+     "Mengajar juga di IAIN Yogyakarta"
+    ],
+    [
+     85.5,
+     "★ Rais 'Aam NU, 1981 M"
+    ],
+    [
+     90.4,
+     "Mengarang Hujjah Ahlis Sunnah wal Jama'ah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Krapyak, 1989 M"
+    ],
+    [
+     98.8,
+     "Krapyak menjadi pusat ilmu"
+    ],
+    [
+     103.2,
+     "★ Ramai muridnya menjadi tokoh umat"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1915 M",
+     "Lahir di Lasem",
+     1
+    ],
+    [
+     "±1938 M",
+     "Berkahwin, ke Krapyak"
+    ],
+    [
+     "1981 M",
+     "Rais 'Aam NU",
+     1
+    ],
+    [
+     "1989 M",
+     "KH Ali Maksum wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "KH Ma'shum|Lasem",
+    "KH Dimyathi|Termas"
+   ],
+   "murid": [
+    "Santri Krapyak|Yogyakarta",
+    "Mahasiswa IAIN|Yogyakarta"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "KH Ali Maksum menantu KH Munawwir. Beliau meneruskan Pesantren Krapyak, menjadikannya pusat ilmu al-Qur'an, tafsir dan bahasa Arab di Yogyakarta."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "HUJJAH AHLIS SUNNAH",
+   "ar": "حجة أهل السنة والجماعة",
+   "tr": "\"Hujah Ahli Sunnah wal Jama'ah.\"",
+   "src": "Karya KH Ali Maksum"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حجة أهل|السنة والجماعة",
+     "Hujjah Ahlis Sunnah",
+     "Akidah",
+     0
+    ],
+    [
+     "معهد|كرابياك",
+     "Pesantren Krapyak",
+     "Yogyakarta",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 74,
+   "unit": "tahun",
+   "plain": true,
+   "sub": "1915 – 1989 M"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Meneruskan warisan guru",
+    "Pesantren dan universiti saling melengkapi",
+    "Memimpin umat dengan ilmu"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1915,
+  "end": 1989,
+  "unit": "M",
+  "markers": [
+   [
+    1915,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1989,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1915,
+   1981,
+   1989
+  ],
+  "keys": [
+   [
+    0,
+    1915
+   ],
+   [
+    21,
+    1915
+   ],
+   [
+    34,
+    1930
+   ],
+   [
+    43.6,
+    1938
+   ],
+   [
+    61.8,
+    1981
+   ],
+   [
+    80.5,
+    1984
+   ],
+   [
+    94.5,
+    1989
+   ],
+   [
+    120,
+    1989
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ"
+  ],
+  "tr": [
+   "\"Wahai Tuhan kami, ampunilah kami",
+   "dan saudara-saudara kami",
+   "yang mendahului kami dalam iman.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hasyr, ayat 10",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 33",
+   "lines": [
+    "Sepuluh kiai,",
+    "dari Krapyak kembali ke Krapyak"
+   ],
+   "q": false,
+   "cta": "Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nDari Lasem pulang mengasuh Krapyak."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tiga, episod tiga ratus tiga puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **KH Ali Maksum**, rahimahullah — pengasuh Krapyak, Rais 'Aam NU."
+  ],
+  [
+   "Anak lasem",
+   "0:21–0:42",
+   "Beliau lahir di Lasem pada tahun seribu sembilan ratus lima belas, anak KH Ma'shum Lasem, dan belajar daripada ayahnya."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1915 M: Lahir di Lasem. ±1938 M: Berkahwin, ke Krapyak. 1981 M: Rais 'Aam NU. 1989 M: KH Ali Maksum wafat."
+  ],
+  [
+   "Berguru",
+   "0:42–0:56",
+   "Beliau belajar di Termas kepada KH Dimyathi, kemudian ke Makkah, belajar daripada ulama Masjid al-Haram."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: KH Ma'shum, KH Dimyathi. Antara murid beliau: Santri Krapyak, Mahasiswa IAIN."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Ke krapyak",
+   "1:00–1:20",
+   "Beliau berkahwin dengan puteri KH Munawwir, lalu mengasuh Pesantren Krapyak, mengajar tafsir, nahu dan fiqh."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "KH Ali Maksum menantu KH Munawwir. Beliau meneruskan Pesantren Krapyak, menjadikannya pusat ilmu al-Qur'an, tafsir dan bahasa Arab di Yogyakarta."
+  ],
+  [
+   "Rais 'aam nu",
+   "1:20–1:34",
+   "Beliau mengajar juga di IAIN Yogyakarta, menjadi Rais 'Aam NU, dan mengarang Hujjah Ahlis Sunnah wal Jama'ah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Krapyak pada tahun seribu sembilan ratus lapan puluh sembilan. Ramai muridnya menjadi tokoh umat."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Meneruskan warisan guru 2. Pesantren dan universiti saling melengkapi 3. Memimpin umat dengan ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 33: sepuluh kiai, dari Krapyak kembali ke Krapyak."
+  ]
+ ],
+ "pron": "**Ali Maksum** (A-li Mak-sum), **Lasem** (La-sem), **Krapyak** (Kra-pyak).",
+ "notes": [
+  "KH Ali Maksum; lahir 1915 M di Lasem; wafat 1989 M di Krapyak, Yogyakarta.",
+  "Rais 'Aam PBNU 1981–1984 M.",
+  "Penamat Musim 33: Kiai-kiai Tanah Jawa (Ep324–333). Ayat al-Hasyr 10."
+ ],
+ "refs": "Sejarah Pondok Pesantren Krapyak Yogyakarta; sejarah Nahdlatul Ulama.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama dari Lasem, menantu KH Munawwir, yang mengasuh Pesantren Krapyak dan menjadi Rais 'Aam Nahdlatul Ulama.\n\nInilah KH Ali Maksum rahimahullah.\n\n\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 333 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#kiaialimaksum #krapyak #nahdlatululama #ulamanusantara #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengasuh Krapyak: KH Ali Maksum rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Lasem lahirlah 'Ali Maksum, lalu menuntut ia ilmu di Termas dan Makkah.\n\nSyahdan menjadilah ia menantu KH Munawwir, lalu mengasuh Pesantren Krapyak.\n\nHatta dipimpinnya umat sebagai Rais 'Aam, dan ramai muridnya menjadi tokoh umat.\n\nMaka tamatlah Musim 33. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 33 · Episod 333\n#alimaksum #hikayatulama #mengenalulama #nusantara #krapyak"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 333",
+  "ar": "علي معصوم اللاسمي",
+  "t1": "KH ",
+  "t2": "Ali Maksum",
+  "tag": "Pengasuh Krapyak",
+  "years": "1915 – 1989 M",
+  "doa": "rahimahullah",
+  "cam": [
+   75.63,
+   6.39,
+   376
+  ],
+  "hl": [
+   "360",
+   "682"
+  ],
+  "pts": {
+   "Lasem": [
+    111.43,
+    -6.69
+   ],
+   "Termas": [
+    111.15,
+    -8.05
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Krapyak": [
+    110.35,
+    -7.83
+   ]
+  },
+  "route": [
+   "Lasem",
+   "Termas",
+   "Makkah",
+   "Krapyak"
+  ],
+  "star": "Krapyak",
+  "off": {
+   "Lasem": [
+    16,
+    8,
+    "left"
+   ],
+   "Termas": [
+    -14,
+    8,
+    "right"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Krapyak": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}

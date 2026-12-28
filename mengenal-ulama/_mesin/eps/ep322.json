@@ -1,0 +1,650 @@
+{
+ "v": 2,
+ "n": 322,
+ "slug": "ep322-imam-ibnu-ajurrum",
+ "epLabel": "MUSIM 32 · EPISOD 322",
+ "epTitle": "Episod 322",
+ "seriesSub": "Musim ketiga puluh dua · pujangga Bahasa al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Ajurrum",
+  "sub": "rahimahullah · Pengarang al-Ajurrumiyyah",
+  "medal": "ابن آجروم",
+  "bioAr": "محمد بن محمد بن آجروم الصنهاجي"
+ },
+ "fullname": "Abu 'Abdillah Muhammad bin Muhammad bin Dawud ash-Shanhaji",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "672 H · Fes"
+  ],
+  [
+   "Wafat",
+   "723 H · Fes"
+  ],
+  [
+   "Kabilah",
+   "Shanhajah"
+  ],
+  [
+   "Karya",
+   "Al-Ajurrumiyyah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Kitab kecil",
+   "yang dipelajari",
+   "seluruh dunia."
+  ],
+  "globe": [
+   5.0,
+   29.0
+  ],
+  "points": [
+   [
+    -5.0,
+    34.03
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -5.0,
+    34.03
+   ],
+   "label": "Fes · tempat lahir",
+   "hl": "504"
+  },
+  "b": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · berguru kepada Abu Hayyan",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · mengarang",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    -5.0,
+    34.03
+   ],
+   "label": "Fes · 723 H",
+   "hl": "504"
+  }
+ },
+ "cams": [
+  [
+   0,
+   5.0,
+   29.0,
+   330
+  ],
+  [
+   12.2,
+   0.0,
+   31.52,
+   330
+  ],
+  [
+   13.6,
+   -5.0,
+   34.48,
+   330
+  ],
+  [
+   14.8,
+   -5.0,
+   34.48,
+   5600
+  ],
+  [
+   41.4,
+   -5.0,
+   34.48,
+   5700
+  ],
+  [
+   42.4,
+   13.12,
+   32.04,
+   389
+  ],
+  [
+   43.6,
+   31.25,
+   30.5,
+   5500
+  ],
+  [
+   59.4,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   60.2,
+   35.54,
+   25.73,
+   1058
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   17.41,
+   27.73,
+   380
+  ],
+  [
+   95.6,
+   -5.0,
+   34.48,
+   5400
+  ],
+  [
+   120,
+   -5.0,
+   34.48,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK FES",
+   "items": [
+    [
+     21.5,
+     "Lahir di Fes, 672 H"
+    ],
+    [
+     29.9,
+     "Dari kabilah Shanhajah"
+    ],
+    [
+     38.4,
+     "Ajurrum bermaksud: ahli sufi yang fakir"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERGURU",
+   "items": [
+    [
+     43.6,
+     "Berangkat haji ke timur"
+    ],
+    [
+     48.2,
+     "★ Belajar di Kaherah daripada Abu Hayyan"
+    ],
+    [
+     52.8,
+     "Mendalami nahu dan qiraat"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AL-AJURRUMIYYAH",
+   "items": [
+    [
+     61.8,
+     "★ Mengarang al-Ajurrumiyyah"
+    ],
+    [
+     69.1,
+     "Dikatakan dikarang di Makkah"
+    ],
+    [
+     76.4,
+     "Ringkas, padat dan mudah dihafal"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "GURU FES",
+   "items": [
+    [
+     80.5,
+     "Mengajar nahu dan qiraat di Fes"
+    ],
+    [
+     85.5,
+     "Dekat Masjid al-Andalus"
+    ],
+    [
+     90.4,
+     "Terkenal soleh dan zuhud"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Fes, 723 H"
+    ],
+    [
+     98.8,
+     "★ Kitabnya dipelajari di pondok-pondok"
+    ],
+    [
+     103.2,
+     "Dari Maghribi hingga Nusantara"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "672 H",
+     "Lahir di Fes",
+     1
+    ],
+    [
+     "±700 H",
+     "Haji dan belajar di Kaherah"
+    ],
+    [
+     "719 H",
+     "Mengarang al-Ajurrumiyyah",
+     1
+    ],
+    [
+     "723 H",
+     "Ibnu Ajurrum wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Hayyan al-Andalusi|Kaherah",
+    "Ulama Fes|Maghribi"
+   ],
+   "murid": [
+    "Muhammad bin Ibrahim|Fes",
+    "Penuntut Fes|Maghribi"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Ajurrumiyyah hanya beberapa halaman, tetapi ia antara kitab nahu yang paling banyak dipelajari di dunia, termasuk di pondok-pondok Nusantara."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-AJURRUMIYYAH",
+   "ar": "الكلام هو اللفظ المركب المفيد بالوضع",
+   "tr": "\"Kalam ialah lafaz yang tersusun, berfaedah, dengan bahasa Arab.\"",
+   "src": "Ayat pertama al-Ajurrumiyyah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "المقدمة|الآجرومية",
+     "Al-Ajurrumiyyah",
+     "Nahu",
+     0
+    ],
+    [
+     "فرائد|المعاني",
+     "Fara'id al-Ma'ani",
+     "Qiraat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 51,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "672 – 723 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Keikhlasan menjadikan karya diterima",
+    "Kitab kecil boleh memberi manfaat besar",
+    "Mulakan ilmu dengan asas yang kukuh"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 672,
+  "end": 723,
+  "unit": "H",
+  "markers": [
+   [
+    672,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    723,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   672,
+   719,
+   723
+  ],
+  "keys": [
+   [
+    0,
+    672
+   ],
+   [
+    21,
+    672
+   ],
+   [
+    34,
+    685
+   ],
+   [
+    43.6,
+    700
+   ],
+   [
+    61.8,
+    719
+   ],
+   [
+    80.5,
+    721
+   ],
+   [
+    94.5,
+    723
+   ],
+   [
+    120,
+    723
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "bahasa al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ"
+  ],
+  "tr": [
+   "\"Bacalah",
+   "dengan nama Tuhanmu",
+   "yang menciptakan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-'Alaq, ayat 1",
+  "next": {
+   "label": "EPISOD 323",
+   "lines": [
+    "Lebih ahli nahu",
+    "daripada Sibawaih"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nKitab kecil yang dipelajari seluruh dunia."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh dua, episod tiga ratus dua puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Ajurrum**, rahimahullah — pengarang al-Ajurrumiyyah."
+  ],
+  [
+   "Anak fes",
+   "0:21–0:42",
+   "Beliau lahir di Fes pada tahun enam ratus tujuh puluh dua Hijrah, dari kabilah Shanhajah. Ajurrum bermaksud ahli sufi yang fakir."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "672 H: Lahir di Fes. ±700 H: Haji dan belajar di Kaherah. 719 H: Mengarang al-Ajurrumiyyah. 723 H: Ibnu Ajurrum wafat."
+  ],
+  [
+   "Berguru",
+   "0:42–0:56",
+   "Beliau berangkat haji ke timur dan belajar di Kaherah daripada Abu Hayyan al-Andalusi, mendalami nahu dan qiraat."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Hayyan al-Andalusi, Ulama Fes. Antara murid beliau: Muhammad bin Ibrahim, Penuntut Fes."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta bahasa al-Qur'an."
+  ],
+  [
+   "Al-ajurrumiyyah",
+   "1:00–1:20",
+   "Beliau mengarang al-Ajurrumiyyah, dikatakan di Makkah. Kitab itu ringkas, padat dan mudah dihafal."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Ajurrumiyyah hanya beberapa halaman, tetapi ia antara kitab nahu yang paling banyak dipelajari di dunia, termasuk di pondok-pondok Nusantara."
+  ],
+  [
+   "Guru fes",
+   "1:20–1:34",
+   "Beliau mengajar nahu dan qiraat di Fes, dekat Masjid al-Andalus, dan terkenal soleh serta zuhud."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Fes pada tahun tujuh ratus dua puluh tiga Hijrah. Kitabnya dipelajari di pondok-pondok dari Maghribi hingga Nusantara."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Keikhlasan menjadikan karya diterima 2. Kitab kecil boleh memberi manfaat besar 3. Mulakan ilmu dengan asas yang kukuh"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Bacalah dengan nama Tuhanmu yang menciptakan.\"* / /\nEpisod seterusnya: lebih ahli nahu daripada Sibawaih."
+  ]
+ ],
+ "pron": "**Ibnu Ajurrum** (Ib-nu A-jur-rum), **Shanhajah** (Shan-ha-jah), **al-Ajurrumiyyah** (al-A-jur-ru-miy-yah).",
+ "notes": [
+  "Ibnu Ajurrum; lahir 672 H di Fes; wafat 723 H di Fes.",
+  "Tahun karangan 719 H dan tempat karangan di Makkah disebut sebahagian pensyarah; perlu disemak.",
+  "Ayat al-'Alaq 1."
+ ],
+ "refs": "As-Suyuthi, *Bughyat al-Wu'at*; Ibnu al-Jazari, *Ghayat an-Nihayah*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nImam nahu dari Fes, murid Abu Hayyan, pengarang al-Ajurrumiyyah yang dipelajari dari Maghribi hingga Nusantara.\n\nInilah Imam Ibnu Ajurrum rahimahullah.\n\n\"Bacalah dengan nama Tuhanmu yang menciptakan.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 322\nIkuti untuk episod seterusnya.\n\n#ibnuajurrum #ajurrumiyyah #nahu #pujanggabahasa #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengarang Kitab Nahu yang Dipelajari Dunia: Imam Ibnu Ajurrum rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Fes lahirlah Muhammad bin Ajurrum, lalu berangkat ia haji dan berguru di Kaherah.\n\nSyahdan dikarangnya kitab kecil al-Ajurrumiyyah, ringkas dan mudah dihafal.\n\nHatta kitab itu dipelajari di pondok-pondok dari Maghribi hingga Nusantara.\n\n\"Bacalah dengan nama Tuhanmu yang menciptakan.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 322\n#ibnuajurrum #hikayatulama #mengenalulama #nahu #fes"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 322",
+  "ar": "محمد بن محمد بن آجروم الصنهاجي",
+  "t1": "Imam ",
+  "t2": "Ibnu Ajurrum",
+  "tag": "Pengarang al-Ajurrumiyyah",
+  "years": "672 – 723 H",
+  "doa": "rahimahullah",
+  "cam": [
+   17.41,
+   27.43,
+   567
+  ],
+  "hl": [
+   "504",
+   "818",
+   "682"
+  ],
+  "pts": {
+   "Fes": [
+    -5.0,
+    34.03
+   ],
+   "Kaherah": [
+    31.25,
+    30.05
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Fes",
+   "Kaherah",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Fes": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

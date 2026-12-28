@@ -1,0 +1,661 @@
+{
+ "v": 2,
+ "n": 317,
+ "slug": "ep317-imam-ibnu-duraid",
+ "epLabel": "MUSIM 32 · EPISOD 317",
+ "epTitle": "Episod 317",
+ "seriesSub": "Musim ketiga puluh dua · pujangga Bahasa al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Duraid",
+  "sub": "rahimahullah · Pengarang Jamharat al-Lughah",
+  "medal": "ابن دريد",
+  "bioAr": "محمد بن الحسن بن دريد"
+ },
+ "fullname": "Abu Bakr Muhammad bin al-Hasan bin Duraid al-Azdi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin al-Hasan"
+  ],
+  [
+   "Lahir",
+   "223 H · Basrah"
+  ],
+  [
+   "Wafat",
+   "321 H · Baghdad"
+  ],
+  [
+   "Karya",
+   "Jamharat al-Lughah"
+  ],
+  [
+   "Syair",
+   "Al-Maqshurah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Bahasa dan kalam",
+   "dikebumikan",
+   "pada hari yang sama."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.78,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.78,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    57.5,
+    23.6
+   ],
+   "label": "Oman · berlindung",
+   "hl": "512"
+  },
+  "c": {
+   "ll": [
+    50.3,
+    30.6
+   ],
+   "label": "Parsi · mengarang Jamharah",
+   "hl": "364"
+  },
+  "d": {
+   "ll": [
+    44.4,
+    33.34
+   ],
+   "label": "Baghdad · 321 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.79,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.78,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.78,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.78,
+   30.95,
+   5700
+  ],
+  [
+   42.4,
+   52.64,
+   27.05,
+   1077
+  ],
+  [
+   43.6,
+   57.5,
+   24.05,
+   5500
+  ],
+  [
+   59.4,
+   57.5,
+   24.05,
+   5600
+  ],
+  [
+   60.2,
+   53.9,
+   27.1,
+   1245
+  ],
+  [
+   61.8,
+   50.3,
+   31.05,
+   5600
+  ],
+  [
+   94,
+   50.3,
+   31.05,
+   6000
+  ],
+  [
+   94.8,
+   47.35,
+   31.97,
+   1763
+  ],
+  [
+   95.6,
+   44.4,
+   33.79,
+   5400
+  ],
+  [
+   120,
+   44.4,
+   33.79,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, 223 H"
+    ],
+    [
+     29.9,
+     "Dari kabilah Azd yang berasal dari Oman"
+    ],
+    [
+     38.4,
+     "Belajar daripada ar-Riyasyi dan Abu Hatim"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE OMAN",
+   "items": [
+    [
+     43.6,
+     "Fitnah Zanj melanda Basrah"
+    ],
+    [
+     48.2,
+     "Berlindung di Oman"
+    ],
+    [
+     52.8,
+     "Tinggal di sana bertahun-tahun"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DI PARSI",
+   "items": [
+    [
+     61.8,
+     "Berpindah ke Parsi"
+    ],
+    [
+     69.1,
+     "★ Mengarang Jamharat al-Lughah"
+    ],
+    [
+     76.4,
+     "Menggubah al-Maqshurah yang masyhur"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "BAGHDAD",
+   "items": [
+    [
+     80.5,
+     "Menetap di Baghdad, 308 H"
+    ],
+    [
+     85.5,
+     "Dimuliakan khalifah"
+    ],
+    [
+     90.4,
+     "Penghafal syair Arab yang luar biasa"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Baghdad, 321 H"
+    ],
+    [
+     98.8,
+     "★ Sehari dengan Abu Hasyim al-Jubba'i"
+    ],
+    [
+     103.2,
+     "Orang berkata: mati bahasa dan kalam"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "223 H",
+     "Lahir di Basrah",
+     1
+    ],
+    [
+     "257 H",
+     "Fitnah Zanj, berlindung ke Oman"
+    ],
+    [
+     "±297 H",
+     "Mengarang Jamharah di Parsi",
+     1
+    ],
+    [
+     "321 H",
+     "Ibnu Duraid wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ar-Riyasyi|Basrah",
+    "Abu Hatim as-Sijistani|Basrah"
+   ],
+   "murid": [
+    "Abu Sa'id as-Sirafi|Baghdad",
+    "Abu 'Ali al-Qali|Andalus"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu Duraid wafat pada hari yang sama dengan Abu Hasyim al-Jubba'i, ahli kalam. Orang Baghdad berkata: Hari ini telah mati ilmu bahasa dan ilmu kalam."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "JAMHARAT AL-LUGHAH",
+   "ar": "جمهرة اللغة",
+   "tr": "\"Kamus bahasa Arab yang menghimpunkan kata-kata.\"",
+   "src": "Karya Ibnu Duraid"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "جمهرة|اللغة",
+     "Jamharat al-Lughah",
+     "Kamus",
+     0
+    ],
+    [
+     "المقصورة|",
+     "Al-Maqshurah",
+     "Syair",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 98,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "223 – 321 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Musibah bukan penghalang berkarya",
+    "Ilmu boleh tumbuh di mana-mana",
+    "Kematian ulama satu kehilangan besar"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 223,
+  "end": 321,
+  "unit": "H",
+  "markers": [
+   [
+    223,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    321,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   223,
+   257,
+   308,
+   321
+  ],
+  "keys": [
+   [
+    0,
+    223
+   ],
+   [
+    21,
+    223
+   ],
+   [
+    34,
+    240
+   ],
+   [
+    43.6,
+    257
+   ],
+   [
+    61.8,
+    297
+   ],
+   [
+    80.5,
+    308
+   ],
+   [
+    94.5,
+    321
+   ],
+   [
+    120,
+    321
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "bahasa al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ن ۚ وَالْقَلَمِ وَمَا يَسْطُرُونَ"
+  ],
+  "tr": [
+   "\"Nun.",
+   "Demi pena",
+   "dan apa yang mereka tulis.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Qalam, ayat 1",
+  "next": {
+   "label": "EPISOD 318",
+   "lines": [
+    "Murid yang setia",
+    "empat puluh tahun"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nBahasa dan kalam dikebumikan pada hari yang sama."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh dua, episod tiga ratus tujuh belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Duraid**, rahimahullah — pengarang Jamharat al-Lughah."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah pada tahun dua ratus dua puluh tiga Hijrah, dari kabilah Azd yang berasal dari Oman."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "223 H: Lahir di Basrah. 257 H: Fitnah Zanj, berlindung ke Oman. ±297 H: Mengarang Jamharah di Parsi. 321 H: Ibnu Duraid wafat."
+  ],
+  [
+   "Ke oman",
+   "0:42–0:56",
+   "Apabila fitnah Zanj melanda Basrah, beliau berlindung di Oman dan tinggal di sana bertahun-tahun."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ar-Riyasyi, Abu Hatim as-Sijistani. Antara murid beliau: Abu Sa'id as-Sirafi, Abu 'Ali al-Qali."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta bahasa al-Qur'an."
+  ],
+  [
+   "Di parsi",
+   "1:00–1:20",
+   "Beliau berpindah ke Parsi, lalu mengarang Jamharat al-Lughah dan menggubah al-Maqshurah yang masyhur."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu Duraid wafat pada hari yang sama dengan Abu Hasyim al-Jubba'i, ahli kalam. Orang Baghdad berkata: Hari ini telah mati ilmu bahasa dan ilmu kalam."
+  ],
+  [
+   "Baghdad",
+   "1:20–1:34",
+   "Beliau menetap di Baghdad pada tahun tiga ratus lapan Hijrah, dimuliakan khalifah, dan terkenal sebagai penghafal syair yang luar biasa."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Baghdad pada tahun tiga ratus dua puluh satu Hijrah, sehari dengan Abu Hasyim al-Jubba'i. Orang berkata: mati ilmu bahasa dan ilmu kalam."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Musibah bukan penghalang berkarya 2. Ilmu boleh tumbuh di mana-mana 3. Kematian ulama satu kehilangan besar"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Nun. Demi pena dan apa yang mereka tulis.\"* / /\nEpisod seterusnya: murid yang setia empat puluh tahun."
+  ]
+ ],
+ "pron": "**Ibnu Duraid** (Ib-nu Du-raid), **Jamharah** (Jam-ha-rah), **al-Maqshurah** (al-Maq-shu-rah).",
+ "notes": [
+  "Ibnu Duraid; lahir 223 H di Basrah; wafat 321 H di Baghdad.",
+  "Tahun dan tempat penulisan Jamharah (Parsi, di bawah keluarga Mikal) dianggarkan; perlu disemak.",
+  "Ayat al-Qalam 1."
+ ],
+ "refs": "Ibnu Khallikan, *Wafayat al-A'yan*; Yaqut, *Mu'jam al-Udaba'*.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nImam bahasa dari Basrah yang berlindung ke Oman, mengarang Jamharat al-Lughah di Parsi, dan wafat sehari dengan seorang imam kalam.\n\nInilah Imam Ibnu Duraid rahimahullah.\n\n\"Nun. Demi pena dan apa yang mereka tulis.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 317\nIkuti untuk episod seterusnya.\n\n#ibnuduraid #kamus #bahasaarab #pujanggabahasa #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengarang Jamharat al-Lughah: Imam Ibnu Duraid rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Basrah lahirlah Muhammad bin al-Hasan bin Duraid, lalu berlindung ia ke Oman ketika fitnah.\n\nSyahdan di negeri Parsi dikarangnya Jamharat al-Lughah.\n\nHatta wafatlah ia di Baghdad, sehari dengan imam kalam, maka berkatalah orang: matilah bahasa dan kalam.\n\n\"Nun. Demi pena dan apa yang mereka tulis.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 317\n#ibnuduraid #hikayatulama #mengenalulama #kamus #bahasaarab"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 317",
+  "ar": "محمد بن الحسن بن دريد",
+  "t1": "Imam ",
+  "t2": "Ibnu Duraid",
+  "tag": "Imam bahasa dan kamus",
+  "years": "223 – 321 H",
+  "doa": "rahimahullah",
+  "cam": [
+   50.95,
+   28.17,
+   1421
+  ],
+  "hl": [
+   "368",
+   "512",
+   "364"
+  ],
+  "pts": {
+   "Basrah": [
+    47.78,
+    30.5
+   ],
+   "Oman": [
+    57.5,
+    23.6
+   ],
+   "Parsi": [
+    50.3,
+    30.6
+   ],
+   "Baghdad": [
+    44.4,
+    33.34
+   ]
+  },
+  "route": [
+   "Basrah",
+   "Oman",
+   "Parsi",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Oman": [
+    0,
+    30,
+    "center"
+   ],
+   "Parsi": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

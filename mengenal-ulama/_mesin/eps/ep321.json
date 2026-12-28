@@ -1,0 +1,626 @@
+{
+ "v": 2,
+ "n": 321,
+ "slug": "ep321-imam-ibnu-manzhur",
+ "epLabel": "MUSIM 32 · EPISOD 321",
+ "epTitle": "Episod 321",
+ "seriesSub": "Musim ketiga puluh dua · pujangga Bahasa al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Manzhur",
+  "sub": "rahimahullah · Pengarang Lisan al-'Arab",
+  "medal": "ابن منظور",
+  "bioAr": "محمد بن مكرم بن منظور"
+ },
+ "fullname": "Jamaluddin Abu al-Fadhl Muhammad bin Mukarram bin Manzhur al-Anshari",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Mukarram"
+  ],
+  [
+   "Lahir",
+   "630 H"
+  ],
+  [
+   "Wafat",
+   "711 H · Kaherah"
+  ],
+  [
+   "Jawatan",
+   "Qadhi Tripoli"
+  ],
+  [
+   "Karya",
+   "Lisan al-'Arab"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Lima ratus jilid",
+   "ditulis dengan",
+   "tangannya sendiri."
+  ],
+  "globe": [
+   41.2,
+   25.1
+  ],
+  "points": [
+   [
+    31.25,
+    30.05
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · membesar",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · diwan al-insya'",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    13.18,
+    32.89
+   ],
+   "label": "Tripoli · qadhi",
+   "hl": "434"
+  },
+  "d": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · 711 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   25.1,
+   330
+  ],
+  [
+   12.2,
+   36.23,
+   27.58,
+   330
+  ],
+  [
+   13.6,
+   31.25,
+   30.5,
+   330
+  ],
+  [
+   14.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   41.4,
+   31.25,
+   30.5,
+   5700
+  ],
+  [
+   43.6,
+   31.25,
+   30.5,
+   5500
+  ],
+  [
+   59.4,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   60.2,
+   22.21,
+   31.47,
+   739
+  ],
+  [
+   61.8,
+   13.18,
+   33.34,
+   5600
+  ],
+  [
+   94,
+   13.18,
+   33.34,
+   6000
+  ],
+  [
+   94.8,
+   22.21,
+   31.47,
+   739
+  ],
+  [
+   95.6,
+   31.25,
+   30.5,
+   5400
+  ],
+  [
+   120,
+   31.25,
+   30.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "KETURUNAN ANSHAR",
+   "items": [
+    [
+     21.5,
+     "Lahir pada tahun 630 H"
+    ],
+    [
+     29.9,
+     "Keturunan sahabat Ruwaifi' bin Tsabit al-Anshari"
+    ],
+    [
+     38.4,
+     "Belajar hadith dan bahasa"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DIWAN AL-INSYA'",
+   "items": [
+    [
+     43.6,
+     "Bekerja di diwan al-insya' di Kaherah"
+    ],
+    [
+     48.2,
+     "Menulis surat-surat rasmi kerajaan"
+    ],
+    [
+     52.8,
+     "Tulisan tangannya indah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI TRIPOLI",
+   "items": [
+    [
+     61.8,
+     "Dilantik menjadi qadhi di Tripoli"
+    ],
+    [
+     69.1,
+     "Kemudian kembali ke Kaherah"
+    ],
+    [
+     76.4,
+     "Terkenal tekun menulis"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "LISAN AL-'ARAB",
+   "items": [
+    [
+     80.5,
+     "★ Mengarang Lisan al-'Arab"
+    ],
+    [
+     85.5,
+     "Menghimpunkan lima kitab bahasa terdahulu"
+    ],
+    [
+     90.4,
+     "Kamus bahasa Arab yang paling luas"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Buta pada akhir umurnya"
+    ],
+    [
+     98.8,
+     "Wafat di Kaherah, 711 H"
+    ],
+    [
+     103.2,
+     "★ Lisan al-'Arab dirujuk hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "630 H",
+     "Lahir",
+     1
+    ],
+    [
+     "±660 H",
+     "Diwan al-insya' Kaherah"
+    ],
+    [
+     "689 H",
+     "Siap Lisan al-'Arab",
+     1
+    ],
+    [
+     "711 H",
+     "Ibnu Manzhur wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu al-Muqayyar|hadith",
+    "Murtadha bin Hatim|Mesir"
+   ],
+   "murid": [
+    "Adz-Dzahabi|hadith",
+    "As-Subki|Kaherah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu Manzhur sangat suka meringkaskan kitab-kitab besar. Dikatakan beliau meninggalkan sekitar lima ratus jilid yang ditulis dengan tangannya sendiri."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "LISAN AL-'ARAB",
+   "ar": "لسان العرب",
+   "tr": "\"Kamus yang menghimpunkan bahasa Arab.\"",
+   "src": "Karya Imam Ibnu Manzhur"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "لسان|العرب",
+     "Lisan al-'Arab",
+     "Kamus",
+     0
+    ],
+    [
+     "مختار|الأغاني",
+     "Mukhtar al-Aghani",
+     "Ringkasan",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 81,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "630 – 711 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Menghimpunkan ilmu untuk generasi",
+    "Ketekunan menulis setiap hari",
+    "Bahasa al-Qur'an perlu dijaga daripada hilang"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 630,
+  "end": 711,
+  "unit": "H",
+  "markers": [
+   [
+    630,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    711,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   630,
+   689,
+   711
+  ],
+  "keys": [
+   [
+    0,
+    630
+   ],
+   [
+    21,
+    630
+   ],
+   [
+    34,
+    645
+   ],
+   [
+    43.6,
+    660
+   ],
+   [
+    61.8,
+    689
+   ],
+   [
+    80.5,
+    700
+   ],
+   [
+    94.5,
+    711
+   ],
+   [
+    120,
+    711
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "bahasa al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "بِلِسَانٍ عَرَبِيٍّ مُّبِينٍ"
+  ],
+  "tr": [
+   "\"Dengan bahasa Arab",
+   "yang jelas nyata.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah asy-Syu'ara', ayat 195",
+  "next": {
+   "label": "EPISOD 322",
+   "lines": [
+    "Kitab nahu kecil",
+    "yang dipelajari dunia"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nLima ratus jilid ditulis dengan tangannya sendiri."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh dua, episod tiga ratus dua puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Manzhur**, rahimahullah — pengarang Lisan al-'Arab."
+  ],
+  [
+   "Keturunan anshar",
+   "0:21–0:42",
+   "Beliau lahir pada tahun enam ratus tiga puluh Hijrah, keturunan sahabat Ruwaifi' bin Tsabit al-Anshari, lalu belajar hadith dan bahasa."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "630 H: Lahir. ±660 H: Diwan al-insya' Kaherah. 689 H: Siap Lisan al-'Arab. 711 H: Ibnu Manzhur wafat."
+  ],
+  [
+   "Diwan al-insya'",
+   "0:42–0:56",
+   "Beliau bekerja di diwan al-insya' di Kaherah, menulis surat-surat rasmi kerajaan dengan tulisan tangan yang indah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu al-Muqayyar, Murtadha bin Hatim. Antara murid beliau: Adz-Dzahabi, As-Subki."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta bahasa al-Qur'an."
+  ],
+  [
+   "Qadhi tripoli",
+   "1:00–1:20",
+   "Beliau dilantik menjadi qadhi di Tripoli, kemudian kembali ke Kaherah. Beliau terkenal sangat tekun menulis."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu Manzhur sangat suka meringkaskan kitab-kitab besar. Dikatakan beliau meninggalkan sekitar lima ratus jilid yang ditulis dengan tangannya sendiri."
+  ],
+  [
+   "Lisan al-'arab",
+   "1:20–1:34",
+   "Beliau mengarang Lisan al-'Arab, menghimpunkan lima kitab bahasa terdahulu, menjadi kamus bahasa Arab yang paling luas."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau buta pada akhir umurnya, dan wafat di Kaherah pada tahun tujuh ratus sebelas Hijrah. Lisan al-'Arab dirujuk hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Menghimpunkan ilmu untuk generasi 2. Ketekunan menulis setiap hari 3. Bahasa al-Qur'an perlu dijaga daripada hilang"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dengan bahasa Arab yang jelas nyata.\"* / /\nEpisod seterusnya: kitab nahu kecil yang dipelajari dunia."
+  ]
+ ],
+ "pron": "**Ibnu Manzhur** (Ib-nu Man-zhur), **Lisan al-'Arab** (Li-san al-'A-rab), **Ruwaifi'** (Ru-wai-fi').",
+ "notes": [
+  "Ibnu Manzhur; lahir 630 H (tempat lahir diperselisihkan: Mesir atau Tripoli); wafat 711 H di Kaherah.",
+  "Lisan al-'Arab siap 689 H; menghimpunkan at-Tahdzib, al-Muhkam, ash-Shihah, Hasyiah Ibnu Barri dan an-Nihayah.",
+  "Ayat asy-Syu'ara' 195."
+ ],
+ "refs": "Ibnu Hajar, *ad-Durar al-Kaminah*; as-Suyuthi, *Bughyat al-Wu'at*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nImam bahasa keturunan Anshar, qadhi Tripoli, yang mengarang Lisan al-'Arab, kamus bahasa Arab yang paling luas.\n\nInilah Imam Ibnu Manzhur rahimahullah.\n\n\"Dengan bahasa Arab yang jelas nyata.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 321\nIkuti untuk episod seterusnya.\n\n#ibnumanzhur #lisanalarab #kamus #pujanggabahasa #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengarang Lisan al-'Arab: Imam Ibnu Manzhur rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula lahirlah Muhammad bin Mukarram, keturunan sahabat Anshar, lalu bekerja ia di diwan Kaherah.\n\nSyahdan menjadi qadhi ia di Tripoli, tekun menulis siang dan malam.\n\nHatta dikarangnya Lisan al-'Arab, kamus yang paling luas hingga kini.\n\n\"Dengan bahasa Arab yang jelas nyata.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 321\n#ibnumanzhur #hikayatulama #mengenalulama #kamus #bahasaarab"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 321",
+  "ar": "محمد بن مكرم بن منظور",
+  "t1": "Imam ",
+  "t2": "Ibnu Manzhur",
+  "tag": "Pengarang Lisan al-'Arab",
+  "years": "630 – 711 H",
+  "doa": "rahimahullah",
+  "cam": [
+   22.21,
+   31.17,
+   1150
+  ],
+  "hl": [
+   "818",
+   "434"
+  ],
+  "pts": {
+   "Kaherah": [
+    31.25,
+    30.05
+   ],
+   "Tripoli": [
+    13.18,
+    32.89
+   ]
+  },
+  "route": [
+   "Kaherah",
+   "Tripoli"
+  ],
+  "star": "Tripoli",
+  "off": {
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Tripoli": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

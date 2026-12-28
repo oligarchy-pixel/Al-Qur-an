@@ -1,0 +1,637 @@
+{
+ "v": 2,
+ "n": 315,
+ "slug": "ep315-imam-al-farra",
+ "epLabel": "MUSIM 32 · EPISOD 315",
+ "epTitle": "Episod 315",
+ "seriesSub": "Musim ketiga puluh dua · pujangga Bahasa al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Al-Farra'",
+  "sub": "rahimahullah · Amirul Mukminin dalam nahu",
+  "medal": "الفراء",
+  "bioAr": "يحيى بن زياد الفراء"
+ },
+ "fullname": "Abu Zakariyya Yahya bin Ziyad ad-Dailami al-Farra'",
+ "bio": [
+  [
+   "Nama",
+   "Yahya bin Ziyad"
+  ],
+  [
+   "Lahir",
+   "144 H · Kufah"
+  ],
+  [
+   "Wafat",
+   "207 H"
+  ],
+  [
+   "Guru",
+   "Imam al-Kisa'i"
+  ],
+  [
+   "Karya",
+   "Ma'ani al-Qur'an"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Dua putera khalifah",
+   "berebut membawakan",
+   "seliparnya."
+  ],
+  "globe": [
+   54.4,
+   27.0
+  ],
+  "points": [
+   [
+    44.4,
+    32.03
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · berguru kepada al-Kisa'i",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    44.4,
+    33.34
+   ],
+   "label": "Baghdad · guru putera al-Ma'mun",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Jalan ke Makkah · 207 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   27.0,
+   330
+  ],
+  [
+   12.2,
+   49.4,
+   29.52,
+   330
+  ],
+  [
+   13.6,
+   44.4,
+   32.48,
+   330
+  ],
+  [
+   14.8,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   41.4,
+   44.4,
+   32.48,
+   5700
+  ],
+  [
+   43.6,
+   44.4,
+   32.48,
+   5500
+  ],
+  [
+   59.4,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   60.2,
+   44.4,
+   32.69,
+   4531
+  ],
+  [
+   61.8,
+   44.4,
+   33.79,
+   5600
+  ],
+  [
+   94,
+   44.4,
+   33.79,
+   6000
+  ],
+  [
+   94.8,
+   42.11,
+   27.38,
+   1015
+  ],
+  [
+   95.6,
+   39.83,
+   21.87,
+   5400
+  ],
+  [
+   120,
+   39.83,
+   21.87,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KUFAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kufah, 144 H"
+    ],
+    [
+     29.9,
+     "Digelar al-Farra' kerana memperhalusi kata"
+    ],
+    [
+     38.4,
+     "Belajar al-Qur'an dan bahasa"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AL-KISA'I",
+   "items": [
+    [
+     43.6,
+     "★ Murid utama Imam al-Kisa'i"
+    ],
+    [
+     48.2,
+     "Mewarisi nahu aliran Kufah"
+    ],
+    [
+     52.8,
+     "Juga mendengar hadith"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU PUTERA KHALIFAH",
+   "items": [
+    [
+     61.8,
+     "Al-Ma'mun melantiknya mendidik puteranya"
+    ],
+    [
+     69.1,
+     "★ Dua putera berebut membawakan seliparnya"
+    ],
+    [
+     76.4,
+     "Al-Ma'mun memuji adab mereka"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MA'ANI AL-QUR'AN",
+   "items": [
+    [
+     80.5,
+     "Mengimlakkan Ma'ani al-Qur'an"
+    ],
+    [
+     85.5,
+     "Menerangkan bahasa dan i'rab ayat"
+    ],
+    [
+     90.4,
+     "Digelar Amirul Mukminin dalam nahu"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat dalam perjalanan ke Makkah, 207 H"
+    ],
+    [
+     98.8,
+     "Dalam usia 63 tahun"
+    ],
+    [
+     103.2,
+     "★ Kitabnya masih dirujuk ahli tafsir"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "144 H",
+     "Lahir di Kufah",
+     1
+    ],
+    [
+     "189 H",
+     "Imam al-Kisa'i wafat"
+    ],
+    [
+     "±200 H",
+     "Guru putera al-Ma'mun",
+     1
+    ],
+    [
+     "207 H",
+     "Imam al-Farra' wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Imam al-Kisa'i|Kufah",
+    "Qais bin ar-Rabi'|hadith"
+   ],
+   "murid": [
+    "Salamah bin 'Ashim|Kufah",
+    "Putera-putera al-Ma'mun|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Suatu hari dua putera al-Ma'mun berebut untuk membawakan selipar al-Farra'. Akhirnya mereka sepakat, setiap seorang membawa sebelah."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "THA'LAB BERKATA",
+   "ar": "لولا الفراء لما كانت العربية",
+   "tr": "\"Kalaulah tidak kerana al-Farra', tiadalah bahasa Arab (yang terpelihara).\"",
+   "src": "Imam Tha'lab"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "معاني|القرآن",
+     "Ma'ani al-Qur'an",
+     "Tafsir bahasa",
+     0
+    ],
+    [
+     "الحدود|",
+     "Al-Hudud",
+     "Nahu",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 63,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "144 – 207 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Memuliakan guru tanda adab",
+    "Bahasa kunci memahami al-Qur'an",
+    "Ilmu mengangkat darjat manusia"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 144,
+  "end": 207,
+  "unit": "H",
+  "markers": [
+   [
+    144,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    207,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   144,
+   189,
+   200,
+   207
+  ],
+  "keys": [
+   [
+    0,
+    144
+   ],
+   [
+    21,
+    144
+   ],
+   [
+    34,
+    160
+   ],
+   [
+    43.6,
+    189
+   ],
+   [
+    61.8,
+    200
+   ],
+   [
+    80.5,
+    205
+   ],
+   [
+    94.5,
+    207
+   ],
+   [
+    120,
+    207
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "bahasa al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "بِلِسَانٍ عَرَبِيٍّ مُّبِينٍ"
+  ],
+  "tr": [
+   "\"Dengan bahasa Arab",
+   "yang jelas nyata.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah asy-Syu'ara', ayat 195",
+  "next": {
+   "label": "EPISOD 316",
+   "lines": [
+    "Imam nahu",
+    "aliran Basrah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nDua putera khalifah berebut membawakan seliparnya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh dua, episod tiga ratus lima belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Al-Farra'**, rahimahullah — amirul Mukminin dalam nahu."
+  ],
+  [
+   "Anak kufah",
+   "0:21–0:42",
+   "Beliau lahir di Kufah pada tahun seratus empat puluh empat Hijrah, dan digelar al-Farra' kerana memperhalusi kata."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "144 H: Lahir di Kufah. 189 H: Imam al-Kisa'i wafat. ±200 H: Guru putera al-Ma'mun. 207 H: Imam al-Farra' wafat."
+  ],
+  [
+   "Murid al-kisa'i",
+   "0:42–0:56",
+   "Beliau murid utama Imam al-Kisa'i, mewarisi nahu aliran Kufah, dan juga mendengar hadith."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Imam al-Kisa'i, Qais bin ar-Rabi'. Antara murid beliau: Salamah bin 'Ashim, Putera-putera al-Ma'mun."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta bahasa al-Qur'an."
+  ],
+  [
+   "Guru putera khalifah",
+   "1:00–1:20",
+   "Khalifah al-Ma'mun melantiknya mendidik puteranya. Suatu hari dua putera itu berebut membawakan seliparnya, dan al-Ma'mun memuji adab mereka."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Suatu hari dua putera al-Ma'mun berebut untuk membawakan selipar al-Farra'. Akhirnya mereka sepakat, setiap seorang membawa sebelah."
+  ],
+  [
+   "Ma'ani al-qur'an",
+   "1:20–1:34",
+   "Beliau mengimlakkan Ma'ani al-Qur'an, menerangkan bahasa dan i'rab ayat. Beliau digelar Amirul Mukminin dalam nahu."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat dalam perjalanan ke Makkah pada tahun dua ratus tujuh Hijrah. Kitabnya masih dirujuk ahli tafsir hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Memuliakan guru tanda adab 2. Bahasa kunci memahami al-Qur'an 3. Ilmu mengangkat darjat manusia"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dengan bahasa Arab yang jelas nyata.\"* / /\nEpisod seterusnya: imam nahu aliran Basrah."
+  ]
+ ],
+ "pron": "**al-Farra'** (al-Far-ra'), **Tha'lab** (Tsa'-lab), **Ma'ani** (Ma-'a-ni).",
+ "notes": [
+  "Imam al-Farra', Yahya bin Ziyad; lahir 144 H; wafat 207 H dalam perjalanan ke Makkah.",
+  "Kisah selipar dan kata-kata Tha'lab disebut al-Khathib al-Baghdadi dan Ibnu Khallikan.",
+  "Ayat asy-Syu'ara' 195."
+ ],
+ "refs": "Al-Khathib al-Baghdadi, *Tarikh Baghdad*; Ibnu Khallikan, *Wafayat al-A'yan*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nImam nahu aliran Kufah, murid al-Kisa'i, guru putera al-Ma'mun, yang mengarang Ma'ani al-Qur'an.\n\nInilah Imam Al-Farra' rahimahullah.\n\n\"Dengan bahasa Arab yang jelas nyata.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 315\nIkuti untuk episod seterusnya.\n\n#alfarra #nahu #kufah #pujanggabahasa #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Guru yang Seliparnya Direbut Putera Khalifah: Imam al-Farra' rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Kufah lahirlah Yahya bin Ziyad, murid utama Imam al-Kisa'i.\n\nSyahdan berebutlah dua putera al-Ma'mun membawakan seliparnya, kerana memuliakan guru.\n\nHatta dikarangnya Ma'ani al-Qur'an, dirujuk ahli tafsir hingga kini.\n\n\"Dengan bahasa Arab yang jelas nyata.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 315\n#alfarra #hikayatulama #mengenalulama #nahu #kufah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 315",
+  "ar": "يحيى بن زياد الفراء",
+  "t1": "Imam ",
+  "t2": "Al-Farra'",
+  "tag": "Imam nahu Kufah",
+  "years": "144 – 207 H",
+  "doa": "rahimahullah",
+  "cam": [
+   42.11,
+   27.08,
+   1276
+  ],
+  "hl": [
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Kufah": [
+    44.4,
+    32.03
+   ],
+   "Baghdad": [
+    44.4,
+    33.34
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Kufah",
+   "Baghdad",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Kufah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

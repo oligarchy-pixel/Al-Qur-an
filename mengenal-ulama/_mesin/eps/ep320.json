@@ -1,0 +1,620 @@
+{
+ "v": 2,
+ "n": 320,
+ "slug": "ep320-imam-ibnu-faris",
+ "epLabel": "MUSIM 32 · EPISOD 320",
+ "epTitle": "Episod 320",
+ "seriesSub": "Musim ketiga puluh dua · pujangga Bahasa al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Faris",
+  "sub": "rahimahullah · Pengarang Maqayis al-Lughah",
+  "medal": "ابن فارس",
+  "bioAr": "أحمد بن فارس الرازي"
+ },
+ "fullname": "Abu al-Husain Ahmad bin Faris bin Zakariyya ar-Razi",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Faris"
+  ],
+  [
+   "Asal",
+   "Qazwin"
+  ],
+  [
+   "Wafat",
+   "395 H · Rayy"
+  ],
+  [
+   "Karya",
+   "Maqayis al-Lughah"
+  ],
+  [
+   "Murid",
+   "Badi' az-Zaman"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Setiap akar kata",
+   "kembali kepada",
+   "satu makna asal."
+  ],
+  "globe": [
+   60.0,
+   31.3
+  ],
+  "points": [
+   [
+    50.0,
+    36.27
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    50.0,
+    36.27
+   ],
+   "label": "Qazwin · tanah asal",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    48.51,
+    34.8
+   ],
+   "label": "Hamadan · mengajar",
+   "hl": "364"
+  },
+  "c": {
+   "ll": [
+    51.43,
+    35.59
+   ],
+   "label": "Rayy · guru putera Buwaih",
+   "hl": "364"
+  },
+  "d": {
+   "ll": [
+    51.43,
+    35.59
+   ],
+   "label": "Rayy · 395 H",
+   "hl": "364"
+  }
+ },
+ "cams": [
+  [
+   0,
+   60.0,
+   31.3,
+   330
+  ],
+  [
+   12.2,
+   55.0,
+   33.79,
+   330
+  ],
+  [
+   13.6,
+   50.0,
+   36.72,
+   330
+  ],
+  [
+   14.8,
+   50.0,
+   36.72,
+   5600
+  ],
+  [
+   41.4,
+   50.0,
+   36.72,
+   5700
+  ],
+  [
+   42.4,
+   49.25,
+   35.53,
+   3664
+  ],
+  [
+   43.6,
+   48.51,
+   35.25,
+   5500
+  ],
+  [
+   59.4,
+   48.51,
+   35.25,
+   5600
+  ],
+  [
+   60.2,
+   49.97,
+   35.2,
+   2985
+  ],
+  [
+   61.8,
+   51.43,
+   36.04,
+   5600
+  ],
+  [
+   94,
+   51.43,
+   36.04,
+   6000
+  ],
+  [
+   120,
+   51.43,
+   36.04,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK QAZWIN",
+   "items": [
+    [
+     21.5,
+     "Berasal dari Qazwin"
+    ],
+    [
+     29.9,
+     "Belajar daripada ayahnya"
+    ],
+    [
+     38.4,
+     "Mengembara mencari ilmu bahasa"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DI HAMADAN",
+   "items": [
+    [
+     43.6,
+     "Menetap dan mengajar di Hamadan"
+    ],
+    [
+     48.2,
+     "★ Badi' az-Zaman al-Hamadzani antara muridnya"
+    ],
+    [
+     52.8,
+     "Terkenal fasih dan pemurah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KE RAYY",
+   "items": [
+    [
+     61.8,
+     "Dipanggil ke Rayy"
+    ],
+    [
+     69.1,
+     "Mendidik putera pemerintah Buwaih"
+    ],
+    [
+     76.4,
+     "Bersahabat dengan ash-Shahib bin 'Abbad"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MAQAYIS AL-LUGHAH",
+   "items": [
+    [
+     80.5,
+     "★ Mengarang Maqayis al-Lughah"
+    ],
+    [
+     85.5,
+     "Setiap akar kata kembali kepada makna asal"
+    ],
+    [
+     90.4,
+     "Juga al-Mujmal dan ash-Shahibi"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Rayy, 395 H"
+    ],
+    [
+     98.8,
+     "Bermazhab Syafi'i, kemudian Maliki"
+    ],
+    [
+     103.2,
+     "Kitabnya rujukan makna kata al-Qur'an"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "Abad ke-4 H",
+     "Lahir di Qazwin"
+    ],
+    [
+     "±360 H",
+     "Mengajar di Hamadan",
+     1
+    ],
+    [
+     "±375 H",
+     "Dipanggil ke Rayy",
+     1
+    ],
+    [
+     "395 H",
+     "Ibnu Faris wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ayahnya, Faris bin Zakariyya|Qazwin",
+    "Abu al-Hasan al-Qaththan|Qazwin"
+   ],
+   "murid": [
+    "Badi' az-Zaman al-Hamadzani|Hamadan",
+    "Ash-Shahib bin 'Abbad|Rayy"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Dalam Maqayis al-Lughah, Ibnu Faris menunjukkan bahawa setiap akar kata Arab kembali kepada satu atau beberapa makna asal, seperti akar ق-ر-أ yang bermakna menghimpun."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MAQAYIS AL-LUGHAH",
+   "ar": "مقاييس اللغة",
+   "tr": "\"Kaedah-kaedah yang menjadi asas makna kata-kata Arab.\"",
+   "src": "Karya Imam Ibnu Faris"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مقاييس|اللغة",
+     "Maqayis al-Lughah",
+     "Kamus",
+     0
+    ],
+    [
+     "الصاحبي|",
+     "Ash-Shahibi",
+     "Fiqh bahasa",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Memahami asal kata memperdalam faham al-Qur'an",
+    "Guru yang baik melahirkan murid hebat",
+    "Ilmu disusun dengan kaedah yang jelas"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 329,
+  "end": 395,
+  "unit": "H",
+  "markers": [
+   [
+    329,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    395,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   329,
+   360,
+   375,
+   395
+  ],
+  "keys": [
+   [
+    0,
+    329
+   ],
+   [
+    21,
+    329
+   ],
+   [
+    34,
+    345
+   ],
+   [
+    43.6,
+    360
+   ],
+   [
+    61.8,
+    375
+   ],
+   [
+    80.5,
+    390
+   ],
+   [
+    94.5,
+    395
+   ],
+   [
+    120,
+    395
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "bahasa al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kami menurunkannya",
+   "sebagai al-Qur'an berbahasa Arab",
+   "agar kamu memahaminya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Yusuf, ayat 2",
+  "next": {
+   "label": "EPISOD 321",
+   "lines": [
+    "Pengarang kamus",
+    "Lisan al-'Arab"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nSetiap akar kata kembali kepada satu makna asal."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh dua, episod tiga ratus dua puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Faris**, rahimahullah — pengarang Maqayis al-Lughah."
+  ],
+  [
+   "Anak qazwin",
+   "0:21–0:42",
+   "Beliau berasal dari Qazwin, belajar daripada ayahnya, lalu mengembara mencari ilmu bahasa."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "Abad ke-4 H: Lahir di Qazwin. ±360 H: Mengajar di Hamadan. ±375 H: Dipanggil ke Rayy. 395 H: Ibnu Faris wafat."
+  ],
+  [
+   "Di hamadan",
+   "0:42–0:56",
+   "Beliau menetap dan mengajar di Hamadan. Badi' az-Zaman al-Hamadzani antara muridnya. Beliau terkenal fasih dan pemurah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ayahnya, Faris bin Zakariyya, Abu al-Hasan al-Qaththan. Antara murid beliau: Badi' az-Zaman al-Hamadzani, Ash-Shahib bin 'Abbad."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta bahasa al-Qur'an."
+  ],
+  [
+   "Ke rayy",
+   "1:00–1:20",
+   "Beliau dipanggil ke Rayy untuk mendidik putera pemerintah Buwaih, dan bersahabat dengan ash-Shahib bin 'Abbad."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Dalam Maqayis al-Lughah, Ibnu Faris menunjukkan bahawa setiap akar kata Arab kembali kepada satu atau beberapa makna asal, seperti akar ق-ر-أ yang bermakna menghimpun."
+  ],
+  [
+   "Maqayis al-lughah",
+   "1:20–1:34",
+   "Beliau mengarang Maqayis al-Lughah, menunjukkan setiap akar kata kembali kepada makna asal. Beliau juga mengarang al-Mujmal dan ash-Shahibi."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Rayy pada tahun tiga ratus sembilan puluh lima Hijrah. Kitabnya menjadi rujukan makna kata al-Qur'an."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Memahami asal kata memperdalam faham al-Qur'an 2. Guru yang baik melahirkan murid hebat 3. Ilmu disusun dengan kaedah yang jelas"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"* / /\nEpisod seterusnya: pengarang kamus Lisan al-'Arab."
+  ]
+ ],
+ "pron": "**Ibnu Faris** (Ib-nu Fa-ris), **Maqayis** (Ma-qa-yis), **al-Hamadzani** (al-Ha-ma-dza-ni).",
+ "notes": [
+  "Imam Ibnu Faris; asal Qazwin (ada yang menyebut Rayy); lahir ±329 H (anggaran); wafat 395 H di Rayy.",
+  "Bermazhab Syafi'i, kemudian berpindah kepada mazhab Maliki.",
+  "Ayat Yusuf 2."
+ ],
+ "refs": "Yaqut, *Mu'jam al-Udaba'*; Ibnu Khallikan, *Wafayat al-A'yan*.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nImam bahasa dari Qazwin, guru Badi' az-Zaman, pengarang Maqayis al-Lughah yang mengembalikan setiap akar kata kepada makna asalnya.\n\nInilah Imam Ibnu Faris rahimahullah.\n\n\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 320\nIkuti untuk episod seterusnya.\n\n#ibnufaris #maqayis #bahasaarab #pujanggabahasa #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengarang Maqayis al-Lughah: Imam Ibnu Faris rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di negeri Qazwin lahirlah Ahmad bin Faris, lalu mengajar ia di Hamadan.\n\nSyahdan dipanggil ia ke Rayy mendidik putera raja.\n\nHatta dikarangnya Maqayis al-Lughah, mengembalikan setiap kata kepada makna asalnya.\n\n\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 320\n#ibnufaris #hikayatulama #mengenalulama #bahasaarab #kamus"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 320",
+  "ar": "أحمد بن فارس الرازي",
+  "t1": "Imam ",
+  "t2": "Ibnu Faris",
+  "tag": "Imam bahasa Qazwin",
+  "years": "±329 – 395 H",
+  "doa": "rahimahullah",
+  "cam": [
+   49.97,
+   35.23,
+   8737
+  ],
+  "hl": [
+   "364"
+  ],
+  "pts": {
+   "Qazwin": [
+    50.0,
+    36.27
+   ],
+   "Hamadan": [
+    48.51,
+    34.8
+   ],
+   "Rayy": [
+    51.43,
+    35.59
+   ]
+  },
+  "route": [
+   "Qazwin",
+   "Hamadan",
+   "Rayy"
+  ],
+  "star": "Rayy",
+  "off": {
+   "Qazwin": [
+    0,
+    -24,
+    "center"
+   ],
+   "Hamadan": [
+    0,
+    30,
+    "center"
+   ],
+   "Rayy": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

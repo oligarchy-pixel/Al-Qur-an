@@ -1,0 +1,652 @@
+{
+ "v": 2,
+ "n": 328,
+ "slug": "ep328-kh-ahmad-sanusi-sukabumi",
+ "epLabel": "MUSIM 33 · EPISOD 328",
+ "epTitle": "Episod 328",
+ "seriesSub": "Musim ketiga puluh tiga · kiai-kiai Tanah Jawa",
+ "name": {
+  "t1": "KH ",
+  "t2": "Ahmad Sanusi",
+  "sub": "rahimahullah · Mufassir bahasa Sunda",
+  "medal": "أحمد سنوسي",
+  "bioAr": "أحمد سنوسي السوكابومي"
+ },
+ "fullname": "KH Ahmad Sanusi bin 'Abdurrahim",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad Sanusi"
+  ],
+  [
+   "Lahir",
+   "1888 M · Sukabumi"
+  ],
+  [
+   "Wafat",
+   "1950 M · Sukabumi"
+  ],
+  [
+   "Karya",
+   "Raudhatul 'Irfan"
+  ],
+  [
+   "Pertubuhan",
+   "Persatuan Umat Islam"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Tafsir al-Qur'an",
+   "dalam bahasa",
+   "orang Sunda."
+  ],
+  "globe": [
+   116.9,
+   -11.9
+  ],
+  "points": [
+   [
+    106.93,
+    -6.92
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    106.93,
+    -6.92
+   ],
+   "label": "Cantayan, Sukabumi · lahir",
+   "hl": "360"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · menuntut ilmu",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    106.82,
+    -6.18
+   ],
+   "label": "Batavia · dibuang Belanda",
+   "hl": "360"
+  },
+  "d": {
+   "ll": [
+    106.93,
+    -6.92
+   ],
+   "label": "Gunung Puyuh, Sukabumi · 1950 M",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   116.9,
+   -11.9,
+   330
+  ],
+  [
+   12.2,
+   111.92,
+   -9.41,
+   330
+  ],
+  [
+   13.6,
+   106.93,
+   -6.47,
+   330
+  ],
+  [
+   14.8,
+   106.93,
+   -6.47,
+   5600
+  ],
+  [
+   41.4,
+   106.93,
+   -6.47,
+   5700
+  ],
+  [
+   42.4,
+   73.38,
+   7.25,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   73.32,
+   7.62,
+   380
+  ],
+  [
+   61.8,
+   106.82,
+   -5.73,
+   5600
+  ],
+  [
+   94,
+   106.82,
+   -5.73,
+   6000
+  ],
+  [
+   94.8,
+   106.88,
+   -6.55,
+   4800
+  ],
+  [
+   95.6,
+   106.93,
+   -6.47,
+   5400
+  ],
+  [
+   120,
+   106.93,
+   -6.47,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6,
+   "sea": true
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8,
+   "sea": true
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SUKABUMI",
+   "items": [
+    [
+     21.5,
+     "Lahir di Cantayan, Sukabumi, 1888 M"
+    ],
+    [
+     29.9,
+     "Anak KH 'Abdurrahim"
+    ],
+    [
+     38.4,
+     "Belajar di pesantren-pesantren Jawa Barat"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE MAKKAH",
+   "items": [
+    [
+     43.6,
+     "Menuntut ilmu di Makkah"
+    ],
+    [
+     48.2,
+     "Sekitar enam tahun lamanya"
+    ],
+    [
+     52.8,
+     "Pulang mengajar di Sukabumi"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DIBUANG BELANDA",
+   "items": [
+    [
+     61.8,
+     "Ditangkap Belanda, 1927 M"
+    ],
+    [
+     69.1,
+     "Dibuang ke Batavia"
+    ],
+    [
+     76.4,
+     "Terus menulis dalam tahanan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TAFSIR SUNDA",
+   "items": [
+    [
+     80.5,
+     "★ Mengarang tafsir Raudhatul 'Irfan"
+    ],
+    [
+     85.5,
+     "Dalam bahasa Sunda, tulisan pegon"
+    ],
+    [
+     90.4,
+     "Mengasaskan Persatuan Umat Islam"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Anggota BPUPKI, 1945 M"
+    ],
+    [
+     98.8,
+     "Wafat di Sukabumi, 1950 M"
+    ],
+    [
+     103.2,
+     "★ Pahlawan Nasional Indonesia"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1888 M",
+     "Lahir di Sukabumi",
+     1
+    ],
+    [
+     "1909 M",
+     "Berangkat ke Makkah"
+    ],
+    [
+     "1927 M",
+     "Dibuang ke Batavia",
+     1
+    ],
+    [
+     "1950 M",
+     "KH Ahmad Sanusi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ulama Makkah|Masjid al-Haram",
+    "Pesantren Jawa Barat|Sunda"
+   ],
+   "murid": [
+    "Santri Gunung Puyuh|Sukabumi",
+    "Pembaca tafsirnya|tanah Sunda"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Tafsir Raudhatul 'Irfan karya KH Ahmad Sanusi ditulis dalam bahasa Sunda dengan huruf pegon, dan masih dibaca dalam pengajian di Jawa Barat."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "RAUDHATUL 'IRFAN",
+   "ar": "روضة العرفان في معرفة القرآن",
+   "tr": "\"Taman makrifat dalam mengenal al-Qur'an.\"",
+   "src": "Tafsir KH Ahmad Sanusi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "روضة|العرفان",
+     "Raudhatul 'Irfan",
+     "Tafsir Sunda",
+     0
+    ],
+    [
+     "ملجأ|الطالبين",
+     "Malja' ath-Thalibin",
+     "Tafsir",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 62,
+   "unit": "tahun",
+   "plain": true,
+   "sub": "1888 – 1950 M"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Al-Qur'an diterangkan dengan bahasa kaum",
+    "Penjara tidak memenjarakan ilmu",
+    "Ulama turut membina negara"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1888,
+  "end": 1950,
+  "unit": "M",
+  "markers": [
+   [
+    1888,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1950,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1888,
+   1927,
+   1945,
+   1950
+  ],
+  "keys": [
+   [
+    0,
+    1888
+   ],
+   [
+    21,
+    1888
+   ],
+   [
+    34,
+    1909
+   ],
+   [
+    43.6,
+    1915
+   ],
+   [
+    61.8,
+    1927
+   ],
+   [
+    80.5,
+    1945
+   ],
+   [
+    94.5,
+    1950
+   ],
+   [
+    120,
+    1950
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِ لِيُبَيِّنَ لَهُمْ"
+  ],
+  "tr": [
+   "\"Dan Kami tidak mengutus seorang rasul",
+   "melainkan dengan bahasa kaumnya,",
+   "supaya dia menerangkan kepada mereka.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Ibrahim, ayat 4",
+  "next": {
+   "label": "EPISOD 329",
+   "lines": [
+    "Ulama Surabaya,",
+    "ketua Muhammadiyah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nTafsir al-Qur'an dalam bahasa orang Sunda."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tiga, episod tiga ratus dua puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **KH Ahmad Sanusi**, rahimahullah — mufassir bahasa Sunda."
+  ],
+  [
+   "Anak sukabumi",
+   "0:21–0:42",
+   "Beliau lahir di Cantayan, Sukabumi, pada tahun seribu lapan ratus lapan puluh lapan, anak KH 'Abdurrahim, dan belajar di pesantren-pesantren Jawa Barat."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1888 M: Lahir di Sukabumi. 1909 M: Berangkat ke Makkah. 1927 M: Dibuang ke Batavia. 1950 M: KH Ahmad Sanusi wafat."
+  ],
+  [
+   "Ke makkah",
+   "0:42–0:56",
+   "Beliau menuntut ilmu di Makkah sekitar enam tahun lamanya, kemudian pulang mengajar di Sukabumi."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ulama Makkah, Pesantren Jawa Barat. Antara murid beliau: Santri Gunung Puyuh, Pembaca tafsirnya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Dibuang belanda",
+   "1:00–1:20",
+   "Beliau ditangkap Belanda pada tahun seribu sembilan ratus dua puluh tujuh dan dibuang ke Batavia, namun terus menulis dalam tahanan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Tafsir Raudhatul 'Irfan karya KH Ahmad Sanusi ditulis dalam bahasa Sunda dengan huruf pegon, dan masih dibaca dalam pengajian di Jawa Barat."
+  ],
+  [
+   "Tafsir sunda",
+   "1:20–1:34",
+   "Beliau mengarang tafsir Raudhatul 'Irfan dalam bahasa Sunda dengan tulisan pegon, dan mengasaskan Persatuan Umat Islam."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menjadi anggota BPUPKI, lalu wafat di Sukabumi pada tahun seribu sembilan ratus lima puluh. Beliau Pahlawan Nasional Indonesia."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Al-Qur'an diterangkan dengan bahasa kaum 2. Penjara tidak memenjarakan ilmu 3. Ulama turut membina negara"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan Kami tidak mengutus seorang rasul melainkan dengan bahasa kaumnya, supaya dia menerangkan kepada mereka.\"* / /\nEpisod seterusnya: ulama Surabaya, ketua Muhammadiyah."
+  ]
+ ],
+ "pron": "**Sanusi** (Sa-nu-si), **Cantayan** (Can-ta-yan), **Raudhatul 'Irfan** (Rau-dha-tul 'Ir-fan).",
+ "notes": [
+  "KH Ahmad Sanusi; lahir 1888 M di Sukabumi; wafat 1950 M.",
+  "Di Makkah ±1909–1915 M; dibuang ke Batavia 1927 M; Pahlawan Nasional 2022 M.",
+  "Ayat Ibrahim 4."
+ ],
+ "refs": "Biografi Pahlawan Nasional Indonesia; sejarah Persatuan Umat Islam (PUI).",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nUlama Sukabumi yang mentafsir al-Qur'an dalam bahasa Sunda, dibuang Belanda, dan menjadi anggota BPUPKI.\n\nInilah KH Ahmad Sanusi rahimahullah.\n\n\"Dan Kami tidak mengutus seorang rasul melainkan dengan bahasa kaumnya, supaya dia menerangkan kepada mereka.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 328\nIkuti untuk episod seterusnya.\n\n#kiaiahmadsanusi #sukabumi #tafsirsunda #ulamanusantara #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Mufassir Bahasa Sunda: KH Ahmad Sanusi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di Sukabumi lahirlah Ahmad Sanusi, lalu menuntut ia ilmu di Makkah.\n\nSyahdan ditangkap Belanda akan dia, namun terus ia menulis dalam tahanan.\n\nHatta dikarangnya tafsir dalam bahasa Sunda, dibaca orang di tanah Pasundan.\n\n\"Dan Kami tidak mengutus seorang rasul melainkan dengan bahasa kaumnya, supaya dia menerangkan kepada mereka.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 328\n#ahmadsanusi #hikayatulama #mengenalulama #nusantara #tafsir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 328",
+  "ar": "أحمد سنوسي السوكابومي",
+  "t1": "KH ",
+  "t2": "Ahmad Sanusi",
+  "tag": "Mufassir bahasa Sunda",
+  "years": "1888 – 1950 M",
+  "doa": "rahimahullah",
+  "cam": [
+   73.38,
+   6.95,
+   399
+  ],
+  "hl": [
+   "360",
+   "682"
+  ],
+  "pts": {
+   "Sukabumi": [
+    106.93,
+    -6.92
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Batavia": [
+    106.82,
+    -6.18
+   ]
+  },
+  "route": [
+   "Sukabumi",
+   "Makkah",
+   "Batavia"
+  ],
+  "star": "Batavia",
+  "off": {
+   "Sukabumi": [
+    16,
+    8,
+    "left"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Batavia": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}

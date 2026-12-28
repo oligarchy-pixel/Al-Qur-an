@@ -1,0 +1,589 @@
+{
+ "v": 2,
+ "n": 313,
+ "slug": "ep313-imam-yaqub-al-hadhrami",
+ "epLabel": "MUSIM 31 · EPISOD 313",
+ "epTitle": "Episod 313",
+ "seriesSub": "Musim ketiga puluh satu · imam-imam Qiraat",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ya'qub al-Hadhrami",
+  "sub": "rahimahullah · Imam qiraat Basrah",
+  "medal": "يعقوب الحضرمي",
+  "bioAr": "يعقوب بن إسحاق الحضرمي"
+ },
+ "fullname": "Abu Muhammad Ya'qub bin Ishaq al-Hadhrami al-Basri",
+ "bio": [
+  [
+   "Nama",
+   "Ya'qub bin Ishaq"
+  ],
+  [
+   "Lahir",
+   "117 H · Basrah"
+  ],
+  [
+   "Wafat",
+   "205 H · Basrah"
+  ],
+  [
+   "Karya",
+   "Al-Jami'"
+  ],
+  [
+   "Perawi",
+   "Ruwais, Rauh"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Imam masjid Basrah",
+   "membaca dengan",
+   "qiraatnya."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.78,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.78,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    47.78,
+    30.5
+   ],
+   "label": "Basrah · berguru",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    47.78,
+    30.5
+   ],
+   "label": "Masjid Basrah · imam qiraat",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    47.78,
+    30.5
+   ],
+   "label": "Basrah · 205 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.79,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.78,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.78,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.78,
+   30.95,
+   5700
+  ],
+  [
+   43.6,
+   47.78,
+   30.95,
+   5500
+  ],
+  [
+   59.4,
+   47.78,
+   30.95,
+   5600
+  ],
+  [
+   61.8,
+   47.78,
+   30.95,
+   5600
+  ],
+  [
+   94,
+   47.78,
+   30.95,
+   6000
+  ],
+  [
+   120,
+   47.78,
+   30.95,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, 117 H"
+    ],
+    [
+     29.9,
+     "Dari keluarga ahli qiraat"
+    ],
+    [
+     38.4,
+     "Datuknya juga seorang qari"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERGURU",
+   "items": [
+    [
+     43.6,
+     "Membaca kepada Sallam ath-Thawil"
+    ],
+    [
+     48.2,
+     "Mendengar huruf daripada Abu 'Amr"
+    ],
+    [
+     52.8,
+     "Belajar hadith dan bahasa Arab"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "IMAM BASRAH",
+   "items": [
+    [
+     61.8,
+     "★ Imam qurra' Basrah selepas Abu 'Amr"
+    ],
+    [
+     69.1,
+     "Imam masjid jami' Basrah membaca dengan qiraatnya"
+    ],
+    [
+     76.4,
+     "Bertahun-tahun lamanya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-JAMI'",
+   "items": [
+    [
+     80.5,
+     "Mengarang kitab al-Jami' tentang qiraat"
+    ],
+    [
+     85.5,
+     "Dua perawinya: Ruwais dan Rauh"
+    ],
+    [
+     90.4,
+     "Termasuk sepuluh imam qiraat"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Basrah, 205 H"
+    ],
+    [
+     98.8,
+     "Dalam usia 88 tahun"
+    ],
+    [
+     103.2,
+     "★ Qiraatnya dibaca hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "117 H",
+     "Lahir di Basrah",
+     1
+    ],
+    [
+     "154 H",
+     "Imam Abu 'Amr wafat"
+    ],
+    [
+     "±160 H",
+     "Imam qurra' Basrah",
+     1
+    ],
+    [
+     "205 H",
+     "Imam Ya'qub wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Sallam ath-Thawil|Basrah",
+    "Abu 'Amr bin al-'Ala'|Basrah"
+   ],
+   "murid": [
+    "Ruwais|perawi",
+    "Rauh bin 'Abdil Mu'min|perawi"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Selepas Imam Abu 'Amr, imam masjid jami' Basrah membaca dengan qiraat Imam Ya'qub bertahun-tahun lamanya. Penduduk Basrah menjadikannya bacaan mereka."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-JAMI'",
+   "ar": "الجامع",
+   "tr": "\"Kitab yang menghimpunkan wajah-wajah qiraat.\"",
+   "src": "Karya Imam Ya'qub"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الجامع|",
+     "Al-Jami'",
+     "Qiraat",
+     0
+    ],
+    [
+     "رواية|رويس وروح",
+     "Riwayat Ruwais dan Rauh",
+     "Qiraat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 88,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "117 – 205 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu diwarisi turun-temurun dalam keluarga",
+    "Mengarang untuk menjaga ilmu",
+    "Negeri dimuliakan dengan al-Qur'an"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 117,
+  "end": 205,
+  "unit": "H",
+  "markers": [
+   [
+    117,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    205,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   117,
+   154,
+   160,
+   205
+  ],
+  "keys": [
+   [
+    0,
+    117
+   ],
+   [
+    21,
+    117
+   ],
+   [
+    34,
+    130
+   ],
+   [
+    43.6,
+    154
+   ],
+   [
+    61.8,
+    160
+   ],
+   [
+    80.5,
+    190
+   ],
+   [
+    94.5,
+    205
+   ],
+   [
+    120,
+    205
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ثُمَّ أَوْرَثْنَا الْكِتَابَ الَّذِينَ اصْطَفَيْنَا مِنْ عِبَادِنَا"
+  ],
+  "tr": [
+   "\"Kemudian Kami wariskan Kitab itu",
+   "kepada orang yang Kami pilih",
+   "di antara hamba-hamba Kami.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Fathir, ayat 32",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 31",
+   "lines": [
+    "Sepuluh imam dan perawi,",
+    "dari Damsyik hingga Basrah"
+   ],
+   "q": false,
+   "cta": "Musim 32: Pujangga Bahasa al-Qur'an. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nImam masjid Basrah membaca dengan qiraatnya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh satu, episod tiga ratus tiga belas — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ya'qub al-Hadhrami**, rahimahullah — imam qiraat Basrah."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah pada tahun seratus tujuh belas Hijrah, dari keluarga ahli qiraat. Datuknya juga seorang qari."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "117 H: Lahir di Basrah. 154 H: Imam Abu 'Amr wafat. ±160 H: Imam qurra' Basrah. 205 H: Imam Ya'qub wafat."
+  ],
+  [
+   "Berguru",
+   "0:42–0:56",
+   "Beliau membaca al-Qur'an kepada Sallam ath-Thawil, mendengar huruf-huruf daripada Abu 'Amr, dan belajar hadith serta bahasa Arab."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Sallam ath-Thawil, Abu 'Amr bin al-'Ala'. Antara murid beliau: Ruwais, Rauh bin 'Abdil Mu'min."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Imam basrah",
+   "1:00–1:20",
+   "Beliau menjadi imam qurra' Basrah selepas Abu 'Amr. Imam masjid jami' Basrah membaca dengan qiraatnya bertahun-tahun lamanya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Selepas Imam Abu 'Amr, imam masjid jami' Basrah membaca dengan qiraat Imam Ya'qub bertahun-tahun lamanya. Penduduk Basrah menjadikannya bacaan mereka."
+  ],
+  [
+   "Al-jami'",
+   "1:20–1:34",
+   "Beliau mengarang kitab al-Jami' tentang qiraat. Dua perawinya ialah Ruwais dan Rauh, dan beliau termasuk sepuluh imam qiraat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Basrah pada tahun dua ratus lima Hijrah dalam usia lapan puluh lapan tahun. Qiraatnya dibaca hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ilmu diwarisi turun-temurun dalam keluarga 2. Mengarang untuk menjaga ilmu 3. Negeri dimuliakan dengan al-Qur'an"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Kemudian Kami wariskan Kitab itu kepada orang yang Kami pilih di antara hamba-hamba Kami.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 31: sepuluh imam dan perawi, dari Damsyik hingga Basrah. Musim 32: Pujangga Bahasa al-Qur'an."
+  ]
+ ],
+ "pron": "**Ya'qub** (Ya'-qub), **al-Hadhrami** (al-Hadh-ra-mi), **Ruwais** (Ru-wais).",
+ "notes": [
+  "Imam Ya'qub bin Ishaq al-Hadhrami; lahir 117 H; wafat 205 H di Basrah.",
+  "Penamat Musim 31: Imam-imam Qiraat (Ep304–313).",
+  "Ayat Fathir 32."
+ ],
+ "refs": "Ibnu al-Jazari, *Ghayat an-Nihayah* dan *an-Nasyr*; adz-Dzahabi, *Ma'rifat al-Qurra' al-Kibar*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nImam qiraat Basrah, salah seorang sepuluh imam qiraat, yang bacaannya menjadi bacaan imam masjid jami' Basrah.\n\nInilah Imam Ya'qub al-Hadhrami rahimahullah.\n\n\"Kemudian Kami wariskan Kitab itu kepada orang yang Kami pilih di antara hamba-hamba Kami.\"\n\nMengenal Ulama Dunia · Musim 31 · Episod 313 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#yaqubalhadhrami #qiraat #basrah #imamqiraat #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Qiraat Negeri Basrah: Imam Ya'qub al-Hadhrami rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Basrah lahirlah Ya'qub bin Ishaq, dari keluarga ahli qiraat.\n\nSyahdan menjadilah ia imam para qari Basrah selepas Abu 'Amr.\n\nHatta imam masjid jami' Basrah membaca dengan qiraatnya bertahun-tahun lamanya.\n\nMaka tamatlah Musim 31. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 31 · Episod 313\n#yaqub #hikayatulama #mengenalulama #qiraat #basrah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 313",
+  "ar": "يعقوب بن إسحاق الحضرمي",
+  "t1": "Imam ",
+  "t2": "Ya'qub al-Hadhrami",
+  "tag": "Imam qiraat Basrah",
+  "years": "117 – 205 H",
+  "doa": "rahimahullah",
+  "cam": [
+   47.78,
+   30.2,
+   12000
+  ],
+  "hl": [
+   "368"
+  ],
+  "pts": {
+   "Basrah": [
+    47.78,
+    30.5
+   ]
+  },
+  "route": [
+   "Basrah"
+  ],
+  "star": "Basrah",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

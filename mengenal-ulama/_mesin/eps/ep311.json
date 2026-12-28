@@ -1,0 +1,585 @@
+{
+ "v": 2,
+ "n": 311,
+ "slug": "ep311-imam-qalun-al-madani",
+ "epLabel": "MUSIM 31 · EPISOD 311",
+ "epTitle": "Episod 311",
+ "seriesSub": "Musim ketiga puluh satu · imam-imam Qiraat",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Qalun al-Madani",
+  "sub": "rahimahullah · Qari Madinah yang pekak",
+  "medal": "قالون",
+  "bioAr": "عيسى بن مينا الزرقي"
+ },
+ "fullname": "Abu Musa 'Isa bin Mina az-Zuraqi al-Madani",
+ "bio": [
+  [
+   "Nama",
+   "'Isa bin Mina"
+  ],
+  [
+   "Gelaran",
+   "Qalun"
+  ],
+  [
+   "Lahir",
+   "120 H · Madinah"
+  ],
+  [
+   "Wafat",
+   "220 H · Madinah"
+  ],
+  [
+   "Guru",
+   "Imam Nafi'"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Pekak telinganya,",
+   "tetapi membetulkan bacaan",
+   "dengan melihat bibir."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Masjid Nabawi · berguru",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · qari dan guru",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 220 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MADINAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Madinah, 120 H"
+    ],
+    [
+     29.9,
+     "Anak tiri Imam Nafi'"
+    ],
+    [
+     38.4,
+     "Membesar dekat Masjid Nabawi"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID NAFI'",
+   "items": [
+    [
+     43.6,
+     "★ Membaca al-Qur'an kepada Imam Nafi'"
+    ],
+    [
+     48.2,
+     "Lama sekali bersama gurunya"
+    ],
+    [
+     52.8,
+     "Nafi' menggelarnya Qalun, bermaksud: bagus"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QARI YANG PEKAK",
+   "items": [
+    [
+     61.8,
+     "Telinganya pekak"
+    ],
+    [
+     69.1,
+     "★ Membetulkan bacaan murid dengan melihat bibir"
+    ],
+    [
+     76.4,
+     "Namun bacaannya tetap tepat"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "GURU MADINAH",
+   "items": [
+    [
+     80.5,
+     "Mengajar al-Qur'an di Madinah"
+    ],
+    [
+     85.5,
+     "Juga guru bahasa Arab"
+    ],
+    [
+     90.4,
+     "Riwayatnya kini dibaca di Libya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Madinah, 220 H"
+    ],
+    [
+     98.8,
+     "Dalam usia sekitar seratus tahun"
+    ],
+    [
+     103.2,
+     "★ Riwayat Qalun kekal hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "120 H",
+     "Lahir di Madinah",
+     1
+    ],
+    [
+     "±140 H",
+     "Membaca kepada Nafi'"
+    ],
+    [
+     "169 H",
+     "Imam Nafi' wafat",
+     1
+    ],
+    [
+     "220 H",
+     "Imam Qalun wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Imam Nafi'|Madinah",
+    "'Isa bin Wardan|Madinah"
+   ],
+   "murid": [
+    "Abu Nasyith|perawi",
+    "Al-Hulwani|perawi"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam Qalun pekak telinganya. Namun apabila seorang murid membaca di hadapannya, beliau melihat bibir murid itu lalu membetulkan kesalahannya."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "QALUN",
+   "ar": "قالون",
+   "tr": "\"Bagus! (gelaran yang diberi Imam Nafi')\"",
+   "src": "Imam Nafi' kepada muridnya"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "رواية|قالون",
+     "Riwayat Qalun",
+     "Qiraat",
+     0
+    ],
+    [
+     "قراءة|نافع",
+     "Qiraat Nafi'",
+     "Qiraat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 100,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "120 – 220 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Kekurangan tubuh bukan penghalang ilmu",
+    "Guru yang teliti menjaga bacaan murid",
+    "Kesungguhan mengatasi keuzuran"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 120,
+  "end": 220,
+  "unit": "H",
+  "markers": [
+   [
+    120,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    220,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   120,
+   169,
+   220
+  ],
+  "keys": [
+   [
+    0,
+    120
+   ],
+   [
+    21,
+    120
+   ],
+   [
+    34,
+    130
+   ],
+   [
+    43.6,
+    140
+   ],
+   [
+    61.8,
+    169
+   ],
+   [
+    80.5,
+    200
+   ],
+   [
+    94.5,
+    220
+   ],
+   [
+    120,
+    220
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ"
+  ],
+  "tr": [
+   "\"Dan sesungguhnya Kami",
+   "telah memudahkan al-Qur'an",
+   "untuk peringatan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Qamar, ayat 17",
+  "next": {
+   "label": "EPISOD 312",
+   "lines": [
+    "Imam qiraat Madinah",
+    "yang didoakan Ummu Salamah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nPekak telinganya, tetapi membetulkan bacaan dengan melihat bibir."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh satu, episod tiga ratus sebelas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Qalun al-Madani**, rahimahullah — qari Madinah yang pekak."
+  ],
+  [
+   "Anak madinah",
+   "0:21–0:42",
+   "Beliau lahir di Madinah pada tahun seratus dua puluh Hijrah. Beliau anak tiri Imam Nafi', dan membesar dekat Masjid Nabawi."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "120 H: Lahir di Madinah. ±140 H: Membaca kepada Nafi'. 169 H: Imam Nafi' wafat. 220 H: Imam Qalun wafat."
+  ],
+  [
+   "Murid nafi'",
+   "0:42–0:56",
+   "Beliau membaca al-Qur'an kepada Imam Nafi' dan lama sekali bersama gurunya. Imam Nafi' menggelarnya Qalun, yang bermaksud: bagus."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Imam Nafi', 'Isa bin Wardan. Antara murid beliau: Abu Nasyith, Al-Hulwani."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Qari yang pekak",
+   "1:00–1:20",
+   "Telinganya pekak. Namun beliau membetulkan bacaan murid dengan melihat bibir mereka, dan bacaannya tetap tepat."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam Qalun pekak telinganya. Namun apabila seorang murid membaca di hadapannya, beliau melihat bibir murid itu lalu membetulkan kesalahannya."
+  ],
+  [
+   "Guru madinah",
+   "1:20–1:34",
+   "Beliau mengajar al-Qur'an di Madinah, dan juga guru bahasa Arab. Riwayatnya kini dibaca di Libya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Madinah pada tahun dua ratus dua puluh Hijrah dalam usia sekitar seratus tahun. Riwayat Qalun kekal hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Kekurangan tubuh bukan penghalang ilmu 2. Guru yang teliti menjaga bacaan murid 3. Kesungguhan mengatasi keuzuran"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"* / /\nEpisod seterusnya: imam qiraat Madinah yang didoakan Ummu Salamah."
+  ]
+ ],
+ "pron": "**Qalun** (Qa-lun), **az-Zuraqi** (az-Zu-ra-qi), **al-Hulwani** (al-Hul-wa-ni).",
+ "notes": [
+  "Imam Qalun, 'Isa bin Mina; lahir 120 H; wafat 220 H di Madinah (ada riwayat lain tentang tahun wafat).",
+  "Qalun disebut kata Rom yang bermaksud 'bagus'.",
+  "Ayat al-Qamar 17."
+ ],
+ "refs": "Ibnu al-Jazari, *Ghayat an-Nihayah*; adz-Dzahabi, *Ma'rifat al-Qurra' al-Kibar*.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nPerawi qiraat Imam Nafi', anak tiri dan murid setianya, yang pekak telinganya tetapi membetulkan bacaan dengan melihat bibir.\n\nInilah Imam Qalun al-Madani rahimahullah.\n\n\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"\n\nMengenal Ulama Dunia · Musim 31 · Episod 311\nIkuti untuk episod seterusnya.\n\n#qalun #riwayatqalun #qiraat #madinah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Qari Madinah yang Membaca Bibir Muridnya: Imam Qalun rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di Madinah lahirlah 'Isa bin Mina, anak tiri Imam Nafi'.\n\nSyahdan digelar gurunya akan dia Qalun, yakni bagus, kerana elok bacaannya.\n\nHatta walau pekak telinganya, dibetulkannya bacaan murid dengan melihat bibir mereka.\n\n\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"\n\nMengenal Ulama Dunia · Musim 31 · Episod 311\n#qalun #hikayatulama #mengenalulama #qiraat #madinah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 311",
+  "ar": "عيسى بن مينا الزرقي",
+  "t1": "Imam ",
+  "t2": "Qalun al-Madani",
+  "tag": "Perawi qiraat Nafi'",
+  "years": "120 – 220 H",
+  "doa": "rahimahullah",
+  "cam": [
+   39.61,
+   24.17,
+   12000
+  ],
+  "hl": [
+   "682"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

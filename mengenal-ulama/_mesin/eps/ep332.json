@@ -1,0 +1,619 @@
+{
+ "v": 2,
+ "n": 332,
+ "slug": "ep332-kh-abdul-hamid-pasuruan",
+ "epLabel": "MUSIM 33 · EPISOD 332",
+ "epTitle": "Episod 332",
+ "seriesSub": "Musim ketiga puluh tiga · kiai-kiai Tanah Jawa",
+ "name": {
+  "t1": "KH ",
+  "t2": "'Abdul Hamid Pasuruan",
+  "sub": "rahimahullah · Kiai yang tawaduk dan pemurah",
+  "medal": "عبد الحميد",
+  "bioAr": "عبد الحميد الفاسوروواني"
+ },
+ "fullname": "KH 'Abdul Hamid bin 'Abdullah Umar",
+ "bio": [
+  [
+   "Nama",
+   "'Abdul Hamid"
+  ],
+  [
+   "Lahir",
+   "1914 M · Lasem"
+  ],
+  [
+   "Wafat",
+   "1982 M · Pasuruan"
+  ],
+  [
+   "Guru",
+   "KH Dimyathi Termas"
+  ],
+  [
+   "Pesantren",
+   "Salafiyah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Rendah hati",
+   "dan pemurah",
+   "kepada semua."
+  ],
+  "globe": [
+   121.4,
+   -11.7
+  ],
+  "points": [
+   [
+    111.43,
+    -6.69
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    111.43,
+    -6.69
+   ],
+   "label": "Lasem · tempat lahir",
+   "hl": "360"
+  },
+  "b": {
+   "ll": [
+    111.15,
+    -8.05
+   ],
+   "label": "Termas, Pacitan · berguru",
+   "hl": "360"
+  },
+  "c": {
+   "ll": [
+    112.9,
+    -7.64
+   ],
+   "label": "Pasuruan · mengasuh pesantren",
+   "hl": "360"
+  },
+  "d": {
+   "ll": [
+    112.9,
+    -7.64
+   ],
+   "label": "Pasuruan · 1982 M",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   121.4,
+   -11.7,
+   330
+  ],
+  [
+   12.2,
+   116.42,
+   -9.2,
+   330
+  ],
+  [
+   13.6,
+   111.43,
+   -6.24,
+   330
+  ],
+  [
+   14.8,
+   111.43,
+   -6.24,
+   5600
+  ],
+  [
+   41.4,
+   111.43,
+   -6.24,
+   5700
+  ],
+  [
+   42.4,
+   111.29,
+   -7.37,
+   4426
+  ],
+  [
+   43.6,
+   111.15,
+   -7.6,
+   5500
+  ],
+  [
+   59.4,
+   111.15,
+   -7.6,
+   5600
+  ],
+  [
+   60.2,
+   112.03,
+   -7.85,
+   3950
+  ],
+  [
+   61.8,
+   112.9,
+   -7.19,
+   5600
+  ],
+  [
+   94,
+   112.9,
+   -7.19,
+   6000
+  ],
+  [
+   120,
+   112.9,
+   -7.19,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK LASEM",
+   "items": [
+    [
+     21.5,
+     "Lahir di Lasem, 1914 M"
+    ],
+    [
+     29.9,
+     "Nama kecilnya 'Abdul Mu'thi"
+    ],
+    [
+     38.4,
+     "Keluarga ulama"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERGURU",
+   "items": [
+    [
+     43.6,
+     "Belajar di beberapa pesantren"
+    ],
+    [
+     48.2,
+     "★ Lama di Termas bersama KH Dimyathi"
+    ],
+    [
+     52.8,
+     "Mendalami fiqh dan tasawuf"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KE PASURUAN",
+   "items": [
+    [
+     61.8,
+     "Berkahwin dengan puteri KH Ahmad Qusyairi"
+    ],
+    [
+     69.1,
+     "Menetap di Pasuruan"
+    ],
+    [
+     76.4,
+     "Mengasuh Pesantren Salafiyah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AKHLAK",
+   "items": [
+    [
+     80.5,
+     "★ Terkenal tawaduk dan lemah lembut"
+    ],
+    [
+     85.5,
+     "Pemurah kepada tetamu dan fakir"
+    ],
+    [
+     90.4,
+     "Didatangi orang dari jauh untuk doa dan nasihat"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Pasuruan, 1982 M"
+    ],
+    [
+     98.8,
+     "Ribuan orang menghadiri jenazahnya"
+    ],
+    [
+     103.2,
+     "★ Makamnya diziarahi hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1914 M",
+     "Lahir di Lasem",
+     1
+    ],
+    [
+     "±1930 M",
+     "Berguru di Termas"
+    ],
+    [
+     "±1940 M",
+     "Menetap di Pasuruan",
+     1
+    ],
+    [
+     "1982 M",
+     "KH 'Abdul Hamid wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "KH Dimyathi|Termas",
+    "KH Ahmad Qusyairi|Pasuruan"
+   ],
+   "murid": [
+    "Santri Salafiyah|Pasuruan",
+    "Umat yang datang|seluruh Jawa"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "KH 'Abdul Hamid terkenal sangat tawaduk. Beliau melayan setiap tetamu dengan mesra, tanpa membezakan orang kaya dan orang miskin."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "TAWADUK",
+   "ar": "من تواضع لله رفعه",
+   "tr": "\"Sesiapa yang merendah diri kerana Allah, Allah mengangkatnya.\"",
+   "src": "Hadith riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "معهد|السلفية",
+     "Pesantren Salafiyah",
+     "Pasuruan",
+     0
+    ],
+    [
+     "الفقه|والتصوف",
+     "Fiqh dan tasawuf",
+     "Pengajian",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Tawaduk mengangkat darjat",
+    "Pemurah kepada semua orang",
+    "Akhlak ialah dakwah yang paling kuat"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 1914,
+  "end": 1982,
+  "unit": "M",
+  "markers": [
+   [
+    1914,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    1982,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1914,
+   1940,
+   1982
+  ],
+  "keys": [
+   [
+    0,
+    1914
+   ],
+   [
+    21,
+    1914
+   ],
+   [
+    34,
+    1925
+   ],
+   [
+    43.6,
+    1930
+   ],
+   [
+    61.8,
+    1940
+   ],
+   [
+    80.5,
+    1970
+   ],
+   [
+    94.5,
+    1982
+   ],
+   [
+    120,
+    1982
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ"
+  ],
+  "tr": [
+   "\"Dan tidaklah Kami mengutusmu",
+   "melainkan sebagai rahmat",
+   "bagi sekalian alam.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Anbiya', ayat 107",
+  "next": {
+   "label": "EPISOD 333",
+   "lines": [
+    "Pengasuh Krapyak,",
+    "Rais 'Aam NU"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nRendah hati dan pemurah kepada semua."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tiga, episod tiga ratus tiga puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **KH 'Abdul Hamid Pasuruan**, rahimahullah — kiai yang tawaduk dan pemurah."
+  ],
+  [
+   "Anak lasem",
+   "0:21–0:42",
+   "Beliau lahir di Lasem pada tahun seribu sembilan ratus empat belas. Nama kecilnya 'Abdul Mu'thi, dari keluarga ulama."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1914 M: Lahir di Lasem. ±1930 M: Berguru di Termas. ±1940 M: Menetap di Pasuruan. 1982 M: KH 'Abdul Hamid wafat."
+  ],
+  [
+   "Berguru",
+   "0:42–0:56",
+   "Beliau belajar di beberapa pesantren, dan lama di Termas bersama KH Dimyathi, mendalami fiqh dan tasawuf."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: KH Dimyathi, KH Ahmad Qusyairi. Antara murid beliau: Santri Salafiyah, Umat yang datang."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Ke pasuruan",
+   "1:00–1:20",
+   "Beliau berkahwin dengan puteri KH Ahmad Qusyairi, menetap di Pasuruan, dan mengasuh Pesantren Salafiyah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "KH 'Abdul Hamid terkenal sangat tawaduk. Beliau melayan setiap tetamu dengan mesra, tanpa membezakan orang kaya dan orang miskin."
+  ],
+  [
+   "Akhlak",
+   "1:20–1:34",
+   "Beliau terkenal tawaduk dan lemah lembut, pemurah kepada tetamu dan fakir. Orang datang dari jauh untuk doa dan nasihatnya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Pasuruan pada tahun seribu sembilan ratus lapan puluh dua. Ribuan orang menghadiri jenazahnya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Tawaduk mengangkat darjat 2. Pemurah kepada semua orang 3. Akhlak ialah dakwah yang paling kuat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"* / /\nEpisod seterusnya: pengasuh Krapyak, Rais 'Aam NU."
+  ]
+ ],
+ "pron": "**Pasuruan** (Pa-su-ru-an), **Termas** (Ter-mas), **Qusyairi** (Qu-syai-ri).",
+ "notes": [
+  "KH 'Abdul Hamid; lahir 1914 M (1333 H) di Lasem; wafat 1982 M (1403 H) di Pasuruan.",
+  "Tahun menetap di Pasuruan dianggarkan.",
+  "Ayat al-Anbiya' 107."
+ ],
+ "refs": "Biografi KH 'Abdul Hamid Pasuruan yang diterbitkan keluarga dan pesantren.",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nKiai dari Lasem yang menetap di Pasuruan, murid KH Dimyathi Termas, dikenang tawaduk dan pemurah kepada semua.\n\nInilah KH 'Abdul Hamid Pasuruan rahimahullah.\n\n\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 332\nIkuti untuk episod seterusnya.\n\n#kiaihamid #pasuruan #akhlak #ulamanusantara #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Kiai yang Tawaduk dan Pemurah: KH 'Abdul Hamid Pasuruan rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di Lasem lahirlah 'Abdul Mu'thi, lalu berguru ia lama di Termas.\n\nSyahdan menetaplah ia di Pasuruan, mengasuh pesantren.\n\nHatta masyhurlah ia tawaduk dan pemurah, didatangi orang dari jauh dan dekat.\n\n\"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 332\n#kiaihamid #hikayatulama #mengenalulama #nusantara #akhlak"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 332",
+  "ar": "عبد الحميد الفاسوروواني",
+  "t1": "KH ",
+  "t2": "'Abdul Hamid Pasuruan",
+  "tag": "Kiai Pasuruan",
+  "years": "1914 – 1982 M",
+  "doa": "rahimahullah",
+  "cam": [
+   112.03,
+   -7.67,
+   12000
+  ],
+  "hl": [
+   "360"
+  ],
+  "pts": {
+   "Lasem": [
+    111.43,
+    -6.69
+   ],
+   "Termas": [
+    111.15,
+    -8.05
+   ],
+   "Pasuruan": [
+    112.9,
+    -7.64
+   ]
+  },
+  "route": [
+   "Lasem",
+   "Termas",
+   "Pasuruan"
+  ],
+  "star": "Pasuruan",
+  "off": {
+   "Lasem": [
+    0,
+    -24,
+    "center"
+   ],
+   "Termas": [
+    0,
+    30,
+    "center"
+   ],
+   "Pasuruan": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

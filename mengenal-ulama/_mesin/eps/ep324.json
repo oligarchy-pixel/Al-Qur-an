@@ -1,0 +1,650 @@
+{
+ "v": 2,
+ "n": 324,
+ "slug": "ep324-kh-muhammad-munawwir-krapyak",
+ "epLabel": "MUSIM 33 · EPISOD 324",
+ "epTitle": "Episod 324",
+ "seriesSub": "Musim ketiga puluh tiga · kiai-kiai Tanah Jawa",
+ "name": {
+  "t1": "KH ",
+  "t2": "Muhammad Munawwir",
+  "sub": "rahimahullah · Guru al-Qur'an dari Krapyak",
+  "medal": "محمد منور",
+  "bioAr": "محمد منور الجوكجاوي"
+ },
+ "fullname": "KH Muhammad Munawwir bin 'Abdullah Rasyad",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad Munawwir"
+  ],
+  [
+   "Lahir",
+   "±1870 M · Yogyakarta"
+  ],
+  [
+   "Wafat",
+   "1942 M · Krapyak"
+  ],
+  [
+   "Bidang",
+   "Al-Qur'an, qiraat"
+  ],
+  [
+   "Pesantren",
+   "Krapyak"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Sanad al-Qur'an",
+   "tanah Jawa",
+   "bersambung kepadanya."
+  ],
+  "globe": [
+   120.4,
+   -12.8
+  ],
+  "points": [
+   [
+    110.36,
+    -7.8
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    110.36,
+    -7.8
+   ],
+   "label": "Kauman, Yogyakarta · tempat lahir",
+   "hl": "360"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · menghafal dan qiraat",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · sanad qiraat",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    110.35,
+    -7.83
+   ],
+   "label": "Krapyak · pesantren, 1942 M",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   120.4,
+   -12.8,
+   330
+  ],
+  [
+   12.2,
+   115.38,
+   -10.3,
+   330
+  ],
+  [
+   13.6,
+   110.36,
+   -7.35,
+   330
+  ],
+  [
+   14.8,
+   110.36,
+   -7.35,
+   5600
+  ],
+  [
+   41.4,
+   110.36,
+   -7.35,
+   5700
+  ],
+  [
+   42.4,
+   75.09,
+   6.81,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   94.8,
+   74.98,
+   8.32,
+   380
+  ],
+  [
+   95.6,
+   110.35,
+   -7.38,
+   5400
+  ],
+  [
+   120,
+   110.35,
+   -7.38,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6,
+   "sea": true
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KAUMAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kauman, Yogyakarta, ±1870 M"
+    ],
+    [
+     29.9,
+     "Ayahnya, KH 'Abdullah Rasyad, cintakan al-Qur'an"
+    ],
+    [
+     38.4,
+     "Belajar al-Qur'an sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE TANAH SUCI",
+   "items": [
+    [
+     43.6,
+     "Berangkat ke Makkah dan Madinah"
+    ],
+    [
+     48.2,
+     "Tinggal di sana bertahun-tahun"
+    ],
+    [
+     52.8,
+     "★ Menghafal al-Qur'an dan qiraat tujuh"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "RIYADHAH AL-QUR'AN",
+   "items": [
+    [
+     61.8,
+     "Dikisahkan khatam setiap tujuh hari selama tiga tahun"
+    ],
+    [
+     69.1,
+     "Kemudian setiap tiga hari"
+    ],
+    [
+     76.4,
+     "Kemudian setiap hari"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PESANTREN KRAPYAK",
+   "items": [
+    [
+     80.5,
+     "Mengasaskan pesantren di Krapyak, 1910 M"
+    ],
+    [
+     85.5,
+     "Pusat tahfiz dan qiraat di Jawa"
+    ],
+    [
+     90.4,
+     "★ Murid-muridnya menjadi guru al-Qur'an se-Nusantara"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Krapyak, 1942 M"
+    ],
+    [
+     98.8,
+     "Dimakamkan di Dongkelan"
+    ],
+    [
+     103.2,
+     "★ Sanadnya tersebar ke seluruh Indonesia"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±1870 M",
+     "Lahir di Yogyakarta",
+     1
+    ],
+    [
+     "±1890 M",
+     "Belajar di Makkah dan Madinah"
+    ],
+    [
+     "1910 M",
+     "Mengasaskan Pesantren Krapyak",
+     1
+    ],
+    [
+     "1942 M",
+     "KH Munawwir wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Syeikh 'Abdullah Sanqara|Makkah",
+    "Syeikh Yusuf Hajar|Madinah"
+   ],
+   "murid": [
+    "KH Arwani Amin|Kudus",
+    "KH 'Umar 'Abdul Mannan|Solo"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ramai penghafal al-Qur'an di Indonesia hari ini mempunyai sanad yang bersambung kepada KH Munawwir Krapyak, melalui murid-murid beliau."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KHAIRUKUM",
+   "ar": "خيركم من تعلم القرآن وعلمه",
+   "tr": "\"Sebaik-baik kamu ialah yang belajar al-Qur'an dan mengajarkannya.\"",
+   "src": "Hadith riwayat al-Bukhari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "سند|القراءات",
+     "Sanad qiraat",
+     "Al-Qur'an",
+     0
+    ],
+    [
+     "معهد|المنور",
+     "Pesantren al-Munawwir",
+     "Krapyak",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Al-Qur'an dijaga dengan sanad yang bersambung",
+    "Istiqamah membaca al-Qur'an setiap hari",
+    "Guru al-Qur'an pewaris yang mulia"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 1870,
+  "end": 1942,
+  "unit": "M",
+  "markers": [
+   [
+    1870,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    1942,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1870,
+   1910,
+   1942
+  ],
+  "keys": [
+   [
+    0,
+    1870
+   ],
+   [
+    21,
+    1870
+   ],
+   [
+    34,
+    1885
+   ],
+   [
+    43.6,
+    1890
+   ],
+   [
+    61.8,
+    1910
+   ],
+   [
+    80.5,
+    1930
+   ],
+   [
+    94.5,
+    1942
+   ],
+   [
+    120,
+    1942
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ثُمَّ أَوْرَثْنَا الْكِتَابَ الَّذِينَ اصْطَفَيْنَا مِنْ عِبَادِنَا"
+  ],
+  "tr": [
+   "\"Kemudian Kami wariskan Kitab itu",
+   "kepada orang yang Kami pilih",
+   "di antara hamba-hamba Kami.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Fathir, ayat 32",
+  "next": {
+   "label": "EPISOD 325",
+   "lines": [
+    "Pengasas",
+    "Pesantren Lirboyo"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nSanad al-Qur'an tanah Jawa bersambung kepadanya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tiga — Kiai-kiai Tanah Jawa — episod tiga ratus dua puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **KH Muhammad Munawwir**, rahimahullah — guru al-Qur'an dari Krapyak."
+  ],
+  [
+   "Anak kauman",
+   "0:21–0:42",
+   "Beliau lahir di Kauman, Yogyakarta, sekitar tahun seribu lapan ratus tujuh puluh. Ayahnya, KH 'Abdullah Rasyad, sangat cintakan al-Qur'an."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±1870 M: Lahir di Yogyakarta. ±1890 M: Belajar di Makkah dan Madinah. 1910 M: Mengasaskan Pesantren Krapyak. 1942 M: KH Munawwir wafat."
+  ],
+  [
+   "Ke tanah suci",
+   "0:42–0:56",
+   "Beliau berangkat ke Makkah dan Madinah, tinggal di sana bertahun-tahun, lalu menghafal al-Qur'an dan qiraat tujuh."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Syeikh 'Abdullah Sanqara, Syeikh Yusuf Hajar. Antara murid beliau: KH Arwani Amin, KH 'Umar 'Abdul Mannan."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Riyadhah al-qur'an",
+   "1:00–1:20",
+   "Dikisahkan beliau khatam al-Qur'an setiap tujuh hari selama tiga tahun, kemudian setiap tiga hari, kemudian setiap hari."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ramai penghafal al-Qur'an di Indonesia hari ini mempunyai sanad yang bersambung kepada KH Munawwir Krapyak, melalui murid-murid beliau."
+  ],
+  [
+   "Pesantren krapyak",
+   "1:20–1:34",
+   "Beliau mengasaskan pesantren di Krapyak pada tahun seribu sembilan ratus sepuluh. Murid-muridnya menjadi guru al-Qur'an di seluruh Nusantara."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Krapyak pada tahun seribu sembilan ratus empat puluh dua. Sanad al-Qur'annya tersebar ke seluruh Indonesia."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Al-Qur'an dijaga dengan sanad yang bersambung 2. Istiqamah membaca al-Qur'an setiap hari 3. Guru al-Qur'an pewaris yang mulia"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Kemudian Kami wariskan Kitab itu kepada orang yang Kami pilih di antara hamba-hamba Kami.\"* / /\nEpisod seterusnya: pengasas Pesantren Lirboyo."
+  ]
+ ],
+ "pron": "**Munawwir** (Mu-naw-wir), **Krapyak** (Kra-pyak), **Dongkelan** (Dong-ke-lan).",
+ "notes": [
+  "KH Muhammad Munawwir; tahun lahir tidak pasti (±1870 M anggaran); wafat 1942 M (1361 H) di Krapyak.",
+  "Kisah riyadhah khatam al-Qur'an diriwayatkan dalam biografi pesantren; perlu disemak.",
+  "Ayat Fathir 32."
+ ],
+ "refs": "Biografi rasmi Pondok Pesantren al-Munawwir Krapyak; tulisan sejarah pesantren di Yogyakarta.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nGuru al-Qur'an dari Krapyak yang menghafal qiraat tujuh di Tanah Suci, dan sanadnya tersebar ke seluruh Indonesia.\n\nInilah KH Muhammad Munawwir rahimahullah.\n\n\"Kemudian Kami wariskan Kitab itu kepada orang yang Kami pilih di antara hamba-hamba Kami.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 324\nIkuti untuk episod seterusnya.\n\n#kiaimunawwir #krapyak #alquran #ulamanusantara #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Guru al-Qur'an dari Krapyak: KH Muhammad Munawwir rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di Kauman Yogyakarta lahirlah Muhammad Munawwir, lalu berangkat ia ke Tanah Suci menghafal al-Qur'an.\n\nSyahdan pulanglah ia mengasaskan pesantren di Krapyak.\n\nHatta sanad al-Qur'annya tersebar ke seluruh tanah Jawa dan Nusantara.\n\n\"Kemudian Kami wariskan Kitab itu kepada orang yang Kami pilih di antara hamba-hamba Kami.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 324\n#munawwir #hikayatulama #mengenalulama #nusantara #alquran"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 324",
+  "ar": "محمد منور الجوكجاوي",
+  "t1": "KH ",
+  "t2": "Muhammad Munawwir",
+  "tag": "Guru al-Qur'an Krapyak",
+  "years": "±1870 – 1942 M",
+  "doa": "rahimahullah",
+  "cam": [
+   74.98,
+   8.02,
+   380
+  ],
+  "hl": [
+   "360",
+   "682"
+  ],
+  "pts": {
+   "Yogyakarta": [
+    110.36,
+    -7.8
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Krapyak": [
+    110.35,
+    -7.83
+   ]
+  },
+  "route": [
+   "Yogyakarta",
+   "Makkah",
+   "Madinah",
+   "Krapyak"
+  ],
+  "star": "Krapyak",
+  "off": {
+   "Yogyakarta": [
+    16,
+    8,
+    "left"
+   ],
+   "Makkah": [
+    16,
+    8,
+    "left"
+   ],
+   "Madinah": [
+    -14,
+    8,
+    "right"
+   ],
+   "Krapyak": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}

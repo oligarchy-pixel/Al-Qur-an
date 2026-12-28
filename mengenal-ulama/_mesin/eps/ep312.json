@@ -1,0 +1,585 @@
+{
+ "v": 2,
+ "n": 312,
+ "slug": "ep312-imam-abu-jafar-al-madani",
+ "epLabel": "MUSIM 31 · EPISOD 312",
+ "epTitle": "Episod 312",
+ "seriesSub": "Musim ketiga puluh satu · imam-imam Qiraat",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Abu Ja'far al-Madani",
+  "sub": "rahimahullah · Imam qiraat Madinah",
+  "medal": "أبو جعفر المدني",
+  "bioAr": "يزيد بن القعقاع المخزومي"
+ },
+ "fullname": "Abu Ja'far Yazid bin al-Qa'qa' al-Makhzumi al-Madani",
+ "bio": [
+  [
+   "Nama",
+   "Yazid bin al-Qa'qa'"
+  ],
+  [
+   "Lahir",
+   "Sebelum 60 H · Madinah"
+  ],
+  [
+   "Wafat",
+   "130 H · Madinah"
+  ],
+  [
+   "Jawatan",
+   "Imam Masjid Nabawi"
+  ],
+  [
+   "Perawi",
+   "Ibnu Wardan, Ibnu Jammaz"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Kepalanya diusap",
+   "dan didoakan",
+   "oleh Ummu Salamah."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · berguru kepada sahabat",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Masjid Nabawi · imam qiraat",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · 130 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MADINAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Madinah"
+    ],
+    [
+     29.9,
+     "Hamba yang dimerdekakan kabilah Makhzum"
+    ],
+    [
+     38.4,
+     "★ Diusap kepalanya dan didoakan Ummu Salamah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERGURU",
+   "items": [
+    [
+     43.6,
+     "Membaca kepada 'Abdullah bin 'Ayyasy"
+    ],
+    [
+     48.2,
+     "Dan kepada Ibnu 'Abbas"
+    ],
+    [
+     52.8,
+     "Serta Abu Hurairah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "IMAM MADINAH",
+   "items": [
+    [
+     61.8,
+     "Imam qiraat di Masjid Nabawi"
+    ],
+    [
+     69.1,
+     "★ Imam Nafi' antara muridnya"
+    ],
+    [
+     76.4,
+     "Mengajar sebelum Nafi'"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SALAH SEORANG SEPULUH",
+   "items": [
+    [
+     80.5,
+     "Termasuk sepuluh imam qiraat"
+    ],
+    [
+     85.5,
+     "Dua perawinya: Ibnu Wardan dan Ibnu Jammaz"
+    ],
+    [
+     90.4,
+     "Terkenal kuat beribadah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Madinah, 130 H"
+    ],
+    [
+     98.8,
+     "Dikebumikan di bumi Nabi ﷺ"
+    ],
+    [
+     103.2,
+     "★ Qiraatnya dibaca hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±50 H",
+     "Lahir di Madinah",
+     1
+    ],
+    [
+     "±60 H",
+     "Didoakan Ummu Salamah"
+    ],
+    [
+     "±100 H",
+     "Imam qiraat Masjid Nabawi",
+     1
+    ],
+    [
+     "130 H",
+     "Imam Abu Ja'far wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Abdullah bin 'Ayyasy|tabi'in",
+    "Ibnu 'Abbas, Abu Hurairah|sahabat"
+   ],
+   "murid": [
+    "Imam Nafi'|Madinah",
+    "Ibnu Wardan, Ibnu Jammaz|perawi"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ketika kecil, Abu Ja'far dibawa kepada Ummul Mukminin Ummu Salamah. Beliau mengusap kepalanya dan mendoakan keberkatan untuknya."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "IMAM MADINAH",
+   "ar": "إمام أهل المدينة في القراءة",
+   "tr": "\"Imam penduduk Madinah dalam qiraat.\"",
+   "src": "Gelaran ulama untuk Abu Ja'far"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "رواية|ابن وردان",
+     "Riwayat Ibnu Wardan",
+     "Qiraat",
+     0
+    ],
+    [
+     "رواية|ابن جماز",
+     "Riwayat Ibnu Jammaz",
+     "Qiraat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 80,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "50 – 130 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Doa orang soleh berkat untuk anak-anak",
+    "Belajar daripada generasi sahabat",
+    "Murid yang baik meneruskan ilmu guru"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 50,
+  "end": 130,
+  "unit": "H",
+  "markers": [
+   [
+    50,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    130,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   50,
+   100,
+   130
+  ],
+  "keys": [
+   [
+    0,
+    50
+   ],
+   [
+    21,
+    50
+   ],
+   [
+    34,
+    60
+   ],
+   [
+    43.6,
+    70
+   ],
+   [
+    61.8,
+    100
+   ],
+   [
+    80.5,
+    120
+   ],
+   [
+    94.5,
+    130
+   ],
+   [
+    120,
+    130
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kamilah yang menurunkan",
+   "az-Zikr, dan Kamilah",
+   "yang memeliharanya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hijr, ayat 9",
+  "next": {
+   "label": "EPISOD 313",
+   "lines": [
+    "Imam qiraat",
+    "negeri Basrah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nKepalanya diusap dan didoakan oleh Ummu Salamah."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh satu, episod tiga ratus dua belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Abu Ja'far al-Madani**, rahimahullah — imam qiraat Madinah."
+  ],
+  [
+   "Anak madinah",
+   "0:21–0:42",
+   "Beliau lahir di Madinah dan merupakan hamba yang dimerdekakan kabilah Makhzum. Ketika kecil, kepalanya diusap dan didoakan Ummu Salamah."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±50 H: Lahir di Madinah. ±60 H: Didoakan Ummu Salamah. ±100 H: Imam qiraat Masjid Nabawi. 130 H: Imam Abu Ja'far wafat."
+  ],
+  [
+   "Berguru",
+   "0:42–0:56",
+   "Beliau membaca al-Qur'an kepada 'Abdullah bin 'Ayyasy, kepada Ibnu 'Abbas, serta Abu Hurairah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Abdullah bin 'Ayyasy, Ibnu 'Abbas, Abu Hurairah. Antara murid beliau: Imam Nafi', Ibnu Wardan, Ibnu Jammaz."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Imam madinah",
+   "1:00–1:20",
+   "Beliau menjadi imam qiraat di Masjid Nabawi sebelum Imam Nafi', dan Imam Nafi' sendiri antara muridnya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ketika kecil, Abu Ja'far dibawa kepada Ummul Mukminin Ummu Salamah. Beliau mengusap kepalanya dan mendoakan keberkatan untuknya."
+  ],
+  [
+   "Salah seorang sepuluh",
+   "1:20–1:34",
+   "Beliau termasuk sepuluh imam qiraat. Dua perawinya ialah Ibnu Wardan dan Ibnu Jammaz. Beliau terkenal kuat beribadah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Madinah pada tahun seratus tiga puluh Hijrah. Qiraatnya dibaca hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Doa orang soleh berkat untuk anak-anak 2. Belajar daripada generasi sahabat 3. Murid yang baik meneruskan ilmu guru"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"* / /\nEpisod seterusnya: imam qiraat negeri Basrah."
+  ]
+ ],
+ "pron": "**Abu Ja'far** (A-bu Ja'-far), **al-Qa'qa'** (al-Qa'-qa'), **Ibnu Jammaz** (Ib-nu Jam-maz).",
+ "notes": [
+  "Imam Abu Ja'far Yazid bin al-Qa'qa'; tahun lahir tidak diketahui pasti (±50 H dipakai sebagai anggaran); wafat 130 H (ada riwayat 127/128 H).",
+  "Kisah Ummu Salamah mengusap kepalanya disebut Ibnu al-Jazari.",
+  "Ayat al-Hijr 9."
+ ],
+ "refs": "Ibnu al-Jazari, *Ghayat an-Nihayah* dan *an-Nasyr*; adz-Dzahabi, *Ma'rifat al-Qurra' al-Kibar*.",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nImam qiraat Madinah, salah seorang sepuluh imam qiraat dan guru Imam Nafi', yang ketika kecil didoakan Ummu Salamah.\n\nInilah Imam Abu Ja'far al-Madani rahimahullah.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"\n\nMengenal Ulama Dunia · Musim 31 · Episod 312\nIkuti untuk episod seterusnya.\n\n#abujafar #qiraat #madinah #imamqiraat #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Qiraat Madinah yang Didoakan Ummul Mukminin: Imam Abu Ja'far rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di Madinah lahirlah Yazid bin al-Qa'qa', diusap kepalanya dan didoakan Ummu Salamah.\n\nSyahdan belajarlah ia daripada Ibnu 'Abbas dan Abu Hurairah, lalu menjadi imam qiraat Masjid Nabawi.\n\nHatta Imam Nafi' pun berguru kepadanya, dan qiraatnya kekal hingga kini.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"\n\nMengenal Ulama Dunia · Musim 31 · Episod 312\n#abujafar #hikayatulama #mengenalulama #qiraat #madinah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 312",
+  "ar": "يزيد بن القعقاع المخزومي",
+  "t1": "Imam ",
+  "t2": "Abu Ja'far al-Madani",
+  "tag": "Imam qiraat Madinah",
+  "years": "±50 – 130 H",
+  "doa": "rahimahullah",
+  "cam": [
+   39.61,
+   24.17,
+   12000
+  ],
+  "hl": [
+   "682"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

@@ -1,0 +1,649 @@
+{
+ "v": 2,
+ "n": 314,
+ "slug": "ep314-imam-al-ashmai",
+ "epLabel": "MUSIM 32 · EPISOD 314",
+ "epTitle": "Episod 314",
+ "seriesSub": "Musim ketiga puluh dua · pujangga Bahasa al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Al-Ashma'i",
+  "sub": "rahimahullah · Penghafal bahasa Arab Badwi",
+  "medal": "الأصمعي",
+  "bioAr": "عبد الملك بن قريب الأصمعي"
+ },
+ "fullname": "Abu Sa'id 'Abdul Malik bin Quraib al-Bahili al-Ashma'i",
+ "bio": [
+  [
+   "Nama",
+   "'Abdul Malik bin Quraib"
+  ],
+  [
+   "Lahir",
+   "122 H · Basrah"
+  ],
+  [
+   "Wafat",
+   "216 H · Basrah"
+  ],
+  [
+   "Bidang",
+   "Bahasa dan syair"
+  ],
+  [
+   "Karya",
+   "Al-Ashma'iyyat"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Enggan mentafsir",
+   "al-Qur'an",
+   "kerana warak."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.78,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.78,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    45.0,
+    25.0
+   ],
+   "label": "Padang pasir Najd · belajar bahasa",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    44.4,
+    33.34
+   ],
+   "label": "Baghdad · istana ar-Rasyid",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    47.78,
+    30.5
+   ],
+   "label": "Basrah · 216 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.79,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.78,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.78,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.78,
+   30.95,
+   5700
+  ],
+  [
+   42.4,
+   46.39,
+   27.75,
+   1837
+  ],
+  [
+   43.6,
+   45.0,
+   25.45,
+   5500
+  ],
+  [
+   59.4,
+   45.0,
+   25.45,
+   5600
+  ],
+  [
+   60.2,
+   44.7,
+   29.17,
+   1447
+  ],
+  [
+   61.8,
+   44.4,
+   33.79,
+   5600
+  ],
+  [
+   94,
+   44.4,
+   33.79,
+   6000
+  ],
+  [
+   94.8,
+   46.09,
+   31.92,
+   2338
+  ],
+  [
+   95.6,
+   47.78,
+   30.95,
+   5400
+  ],
+  [
+   120,
+   47.78,
+   30.95,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, 122 H"
+    ],
+    [
+     29.9,
+     "Dari kabilah Bahilah"
+    ],
+    [
+     38.4,
+     "Belajar daripada Abu 'Amr bin al-'Ala'"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE PADANG PASIR",
+   "items": [
+    [
+     43.6,
+     "Tinggal bersama Arab Badwi"
+    ],
+    [
+     48.2,
+     "Mencatat bahasa mereka yang asli"
+    ],
+    [
+     52.8,
+     "★ Menghafal ribuan bait syair"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "ISTANA BAGHDAD",
+   "items": [
+    [
+     61.8,
+     "Dipanggil Harun ar-Rasyid ke Baghdad"
+    ],
+    [
+     69.1,
+     "Teman majlis khalifah"
+    ],
+    [
+     76.4,
+     "Menjawab soalan bahasa dan syair"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "WARAK",
+   "items": [
+    [
+     80.5,
+     "★ Enggan mentafsir lafaz al-Qur'an dengan bahasa"
+    ],
+    [
+     85.5,
+     "Takut tersalah dalam kalam Allah"
+    ],
+    [
+     90.4,
+     "Begitu juga dengan hadith Nabi ﷺ"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Pulang ke Basrah"
+    ],
+    [
+     98.8,
+     "Wafat di Basrah, 216 H"
+    ],
+    [
+     103.2,
+     "Meninggalkan al-Ashma'iyyat dan kitab-kitab bahasa"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "122 H",
+     "Lahir di Basrah",
+     1
+    ],
+    [
+     "±150 H",
+     "Belajar bersama Arab Badwi"
+    ],
+    [
+     "±180 H",
+     "Teman majlis Harun ar-Rasyid",
+     1
+    ],
+    [
+     "216 H",
+     "Imam al-Ashma'i wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu 'Amr bin al-'Ala'|Basrah",
+    "Arab Badwi|padang pasir"
+   ],
+   "murid": [
+    "Abu 'Ubaid al-Qasim|Baghdad",
+    "Ibnu Qutaibah|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Walaupun beliau imam bahasa Arab, al-Ashma'i enggan mentafsir lafaz al-Qur'an dan hadith dengan makna bahasa, kerana takut tersalah dalam kalam Allah."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-ASHMA'IYYAT",
+   "ar": "الأصمعيات",
+   "tr": "\"Himpunan syair Arab pilihan al-Ashma'i.\"",
+   "src": "Karya Imam al-Ashma'i"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الأصمعيات|",
+     "Al-Ashma'iyyat",
+     "Syair",
+     0
+    ],
+    [
+     "كتاب|الخيل",
+     "Kitab al-Khail",
+     "Bahasa",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 94,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "122 – 216 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Semakin tinggi ilmu, semakin warak",
+    "Bahasa al-Qur'an perlu dijaga",
+    "Mencari ilmu hingga ke sumbernya"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 122,
+  "end": 216,
+  "unit": "H",
+  "markers": [
+   [
+    122,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    216,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   122,
+   180,
+   216
+  ],
+  "keys": [
+   [
+    0,
+    122
+   ],
+   [
+    21,
+    122
+   ],
+   [
+    34,
+    140
+   ],
+   [
+    43.6,
+    150
+   ],
+   [
+    61.8,
+    180
+   ],
+   [
+    80.5,
+    200
+   ],
+   [
+    94.5,
+    216
+   ],
+   [
+    120,
+    216
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "bahasa al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kami menurunkannya",
+   "sebagai al-Qur'an berbahasa Arab",
+   "agar kamu memahaminya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Yusuf, ayat 2",
+  "next": {
+   "label": "EPISOD 315",
+   "lines": [
+    "Amirul Mukminin",
+    "dalam nahu"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nEnggan mentafsir al-Qur'an kerana warak."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh dua — Pujangga Bahasa al-Qur'an — episod tiga ratus empat belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Al-Ashma'i**, rahimahullah — penghafal bahasa Arab Badwi."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah pada tahun seratus dua puluh dua Hijrah, dari kabilah Bahilah, dan belajar daripada Abu 'Amr bin al-'Ala'."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "122 H: Lahir di Basrah. ±150 H: Belajar bersama Arab Badwi. ±180 H: Teman majlis Harun ar-Rasyid. 216 H: Imam al-Ashma'i wafat."
+  ],
+  [
+   "Ke padang pasir",
+   "0:42–0:56",
+   "Beliau tinggal bersama Arab Badwi di padang pasir, mencatat bahasa mereka yang asli, dan menghafal ribuan bait syair."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu 'Amr bin al-'Ala', Arab Badwi. Antara murid beliau: Abu 'Ubaid al-Qasim, Ibnu Qutaibah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta bahasa al-Qur'an."
+  ],
+  [
+   "Istana baghdad",
+   "1:00–1:20",
+   "Beliau dipanggil Harun ar-Rasyid ke Baghdad dan menjadi teman majlis khalifah, menjawab soalan bahasa dan syair."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Walaupun beliau imam bahasa Arab, al-Ashma'i enggan mentafsir lafaz al-Qur'an dan hadith dengan makna bahasa, kerana takut tersalah dalam kalam Allah."
+  ],
+  [
+   "Warak",
+   "1:20–1:34",
+   "Walaupun imam bahasa, beliau enggan mentafsir lafaz al-Qur'an dan hadith dengan makna bahasa, kerana takut tersalah dalam kalam Allah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau pulang ke Basrah dan wafat di sana pada tahun dua ratus enam belas Hijrah, meninggalkan al-Ashma'iyyat dan kitab-kitab bahasa."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Semakin tinggi ilmu, semakin warak 2. Bahasa al-Qur'an perlu dijaga 3. Mencari ilmu hingga ke sumbernya"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"* / /\nEpisod seterusnya: amirul Mukminin dalam nahu."
+  ]
+ ],
+ "pron": "**al-Ashma'i** (al-Ash-ma-'i), **Bahilah** (Ba-hi-lah), **Quraib** (Qu-raib).",
+ "notes": [
+  "Imam al-Ashma'i; lahir 122 H di Basrah; wafat 216 H (ada riwayat 213–215 H).",
+  "Sikap warak beliau dalam tafsir lafaz al-Qur'an disebut dalam kitab-kitab tabaqat.",
+  "Ayat Yusuf 2."
+ ],
+ "refs": "Ibnu Khallikan, *Wafayat al-A'yan*; as-Suyuthi, *Bughyat al-Wu'at*.",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nImam bahasa Arab dari Basrah yang mencatat bahasa Badwi, teman majlis Harun ar-Rasyid, namun warak daripada mentafsir lafaz al-Qur'an.\n\nInilah Imam Al-Ashma'i rahimahullah.\n\n\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 314\nIkuti untuk episod seterusnya.\n\n#alashmai #bahasaarab #basrah #pujanggabahasa #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penghafal Bahasa Arab Badwi: Imam al-Ashma'i rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Basrah lahirlah 'Abdul Malik al-Ashma'i, lalu tinggal ia bersama Arab Badwi.\n\nSyahdan dihafalnya ribuan bait syair, hingga dipanggil Harun ar-Rasyid ke Baghdad.\n\nHatta walau imam bahasa, enggan ia mentafsir lafaz al-Qur'an kerana warak.\n\n\"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 314\n#alashmai #hikayatulama #mengenalulama #bahasaarab #basrah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 314",
+  "ar": "عبد الملك بن قريب الأصمعي",
+  "t1": "Imam ",
+  "t2": "Al-Ashma'i",
+  "tag": "Imam bahasa Arab",
+  "years": "122 – 216 H",
+  "doa": "rahimahullah",
+  "cam": [
+   46.09,
+   28.87,
+   1592
+  ],
+  "hl": [
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Basrah": [
+    47.78,
+    30.5
+   ],
+   "Najd": [
+    45.0,
+    25.0
+   ],
+   "Baghdad": [
+    44.4,
+    33.34
+   ]
+  },
+  "route": [
+   "Basrah",
+   "Najd",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Najd": [
+    0,
+    30,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

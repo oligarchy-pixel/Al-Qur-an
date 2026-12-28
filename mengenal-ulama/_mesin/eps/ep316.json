@@ -1,0 +1,636 @@
+{
+ "v": 2,
+ "n": 316,
+ "slug": "ep316-imam-al-mubarrad",
+ "epLabel": "MUSIM 32 · EPISOD 316",
+ "epTitle": "Episod 316",
+ "seriesSub": "Musim ketiga puluh dua · pujangga Bahasa al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Al-Mubarrad",
+  "sub": "rahimahullah · Imam nahu aliran Basrah",
+  "medal": "المبرد",
+  "bioAr": "محمد بن يزيد المبرد"
+ },
+ "fullname": "Abu al-'Abbas Muhammad bin Yazid al-Azdi ats-Tsumali al-Mubarrad",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Yazid"
+  ],
+  [
+   "Lahir",
+   "210 H · Basrah"
+  ],
+  [
+   "Wafat",
+   "286 H · Baghdad"
+  ],
+  [
+   "Aliran",
+   "Nahu Basrah"
+  ],
+  [
+   "Karya",
+   "Al-Kamil"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Pewaris",
+   "Kitab Sibawaih",
+   "di Baghdad."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.78,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.78,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    47.78,
+    30.5
+   ],
+   "label": "Basrah · membaca Kitab Sibawaih",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    43.87,
+    34.2
+   ],
+   "label": "Samarra · diundang khalifah",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.4,
+    33.34
+   ],
+   "label": "Baghdad · 286 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.79,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.78,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.78,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.78,
+   30.95,
+   5700
+  ],
+  [
+   43.6,
+   47.78,
+   30.95,
+   5500
+  ],
+  [
+   59.4,
+   47.78,
+   30.95,
+   5600
+  ],
+  [
+   60.2,
+   45.83,
+   32.35,
+   2031
+  ],
+  [
+   61.8,
+   43.87,
+   34.65,
+   5600
+  ],
+  [
+   94,
+   43.87,
+   34.65,
+   6000
+  ],
+  [
+   94.8,
+   44.13,
+   33.77,
+   4800
+  ],
+  [
+   95.6,
+   44.4,
+   33.79,
+   5400
+  ],
+  [
+   120,
+   44.4,
+   33.79,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, 210 H"
+    ],
+    [
+     29.9,
+     "Dari kabilah Azd"
+    ],
+    [
+     38.4,
+     "Cerdas sejak muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KITAB SIBAWAIH",
+   "items": [
+    [
+     43.6,
+     "★ Membaca Kitab Sibawaih kepada al-Jarmi"
+    ],
+    [
+     48.2,
+     "Dan menyempurnakannya bersama al-Mazini"
+    ],
+    [
+     52.8,
+     "Menjadi pewaris nahu Basrah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KE SAMARRA",
+   "items": [
+    [
+     61.8,
+     "Diundang Khalifah al-Mutawakkil ke Samarra"
+    ],
+    [
+     69.1,
+     "Kemudian menetap di Baghdad"
+    ],
+    [
+     76.4,
+     "Majlisnya dipenuhi penuntut"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-KAMIL",
+   "items": [
+    [
+     80.5,
+     "Mengarang al-Kamil tentang bahasa dan adab"
+    ],
+    [
+     85.5,
+     "Dan al-Muqtadhab tentang nahu"
+    ],
+    [
+     90.4,
+     "Berdebat dengan Tha'lab, imam aliran Kufah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Baghdad, 286 H"
+    ],
+    [
+     98.8,
+     "★ Al-Kamil menjadi tiang ilmu adab"
+    ],
+    [
+     103.2,
+     "Dikebumikan di Baghdad"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "210 H",
+     "Lahir di Basrah",
+     1
+    ],
+    [
+     "±240 H",
+     "Pewaris nahu Basrah"
+    ],
+    [
+     "±246 H",
+     "Diundang ke Samarra",
+     1
+    ],
+    [
+     "286 H",
+     "Imam al-Mubarrad wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Al-Jarmi|Basrah",
+    "Al-Mazini|Basrah"
+   ],
+   "murid": [
+    "Az-Zajjaj|Baghdad",
+    "Ibnu as-Sarraj|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu Khaldun menyebut al-Kamil karya al-Mubarrad sebagai salah satu daripada empat tiang ilmu adab bahasa Arab."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AL-KAMIL",
+   "ar": "الكامل في اللغة والأدب",
+   "tr": "\"Kitab tentang bahasa, adab dan syair Arab.\"",
+   "src": "Karya Imam al-Mubarrad"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الكامل|",
+     "Al-Kamil",
+     "Bahasa dan adab",
+     0
+    ],
+    [
+     "المقتضب|",
+     "Al-Muqtadhab",
+     "Nahu",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 76,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "210 – 286 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Menyempurnakan ilmu di bawah lebih seorang guru",
+    "Berbeza pendapat dengan adab",
+    "Karya yang baik kekal berzaman"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 210,
+  "end": 286,
+  "unit": "H",
+  "markers": [
+   [
+    210,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    286,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   210,
+   246,
+   286
+  ],
+  "keys": [
+   [
+    0,
+    210
+   ],
+   [
+    21,
+    210
+   ],
+   [
+    34,
+    225
+   ],
+   [
+    43.6,
+    240
+   ],
+   [
+    61.8,
+    246
+   ],
+   [
+    80.5,
+    270
+   ],
+   [
+    94.5,
+    286
+   ],
+   [
+    120,
+    286
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "bahasa al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمِنْ آيَاتِهِ خَلْقُ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافُ أَلْسِنَتِكُمْ وَأَلْوَانِكُمْ"
+  ],
+  "tr": [
+   "\"Antara tanda kekuasaan-Nya: langit,",
+   "bumi, dan perbezaan",
+   "bahasa serta warna kulitmu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah ar-Rum, ayat 22",
+  "next": {
+   "label": "EPISOD 317",
+   "lines": [
+    "Pengarang kamus",
+    "Jamharat al-Lughah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nPewaris Kitab Sibawaih di Baghdad."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh dua, episod tiga ratus enam belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Al-Mubarrad**, rahimahullah — imam nahu aliran Basrah."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah pada tahun dua ratus sepuluh Hijrah, dari kabilah Azd, dan cerdas sejak muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "210 H: Lahir di Basrah. ±240 H: Pewaris nahu Basrah. ±246 H: Diundang ke Samarra. 286 H: Imam al-Mubarrad wafat."
+  ],
+  [
+   "Kitab sibawaih",
+   "0:42–0:56",
+   "Beliau membaca Kitab Sibawaih kepada al-Jarmi, lalu menyempurnakannya bersama al-Mazini, hingga menjadi pewaris nahu Basrah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Al-Jarmi, Al-Mazini. Antara murid beliau: Az-Zajjaj, Ibnu as-Sarraj."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta bahasa al-Qur'an."
+  ],
+  [
+   "Ke samarra",
+   "1:00–1:20",
+   "Beliau diundang Khalifah al-Mutawakkil ke Samarra, kemudian menetap di Baghdad. Majlisnya dipenuhi penuntut."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu Khaldun menyebut al-Kamil karya al-Mubarrad sebagai salah satu daripada empat tiang ilmu adab bahasa Arab."
+  ],
+  [
+   "Al-kamil",
+   "1:20–1:34",
+   "Beliau mengarang al-Kamil tentang bahasa dan adab, dan al-Muqtadhab tentang nahu. Beliau sering berdebat dengan Tha'lab, imam aliran Kufah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Baghdad pada tahun dua ratus lapan puluh enam Hijrah. Al-Kamil menjadi salah satu tiang ilmu adab."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Menyempurnakan ilmu di bawah lebih seorang guru 2. Berbeza pendapat dengan adab 3. Karya yang baik kekal berzaman"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Antara tanda kekuasaan-Nya: langit, bumi, dan perbezaan bahasa serta warna kulitmu.\"* / /\nEpisod seterusnya: pengarang kamus Jamharat al-Lughah."
+  ]
+ ],
+ "pron": "**al-Mubarrad** (al-Mu-bar-rad), **al-Mazini** (al-Ma-zi-ni), **al-Muqtadhab** (al-Muq-ta-dhab).",
+ "notes": [
+  "Imam al-Mubarrad; lahir 210 H di Basrah; wafat 286 H di Baghdad.",
+  "Ibnu Khaldun dalam Muqaddimah menyebut empat tiang adab: Adab al-Katib, al-Kamil, al-Bayan wa at-Tabyin, dan an-Nawadir.",
+  "Ayat ar-Rum 22."
+ ],
+ "refs": "Ibnu Khallikan, *Wafayat al-A'yan*; Ibnu Khaldun, *al-Muqaddimah*.",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nImam nahu aliran Basrah, pewaris Kitab Sibawaih di Baghdad, pengarang al-Kamil yang menjadi tiang ilmu adab.\n\nInilah Imam Al-Mubarrad rahimahullah.\n\n\"Antara tanda kekuasaan-Nya: langit, bumi, dan perbezaan bahasa serta warna kulitmu.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 316\nIkuti untuk episod seterusnya.\n\n#almubarrad #nahu #basrah #pujanggabahasa #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pewaris Kitab Sibawaih: Imam al-Mubarrad rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di negeri Basrah lahirlah Muhammad bin Yazid, lalu dibacanya Kitab Sibawaih kepada guru-gurunya.\n\nSyahdan diundang ia ke Samarra, lalu menetap di Baghdad mengajar nahu.\n\nHatta dikarangnya al-Kamil, menjadi tiang ilmu adab hingga kini.\n\n\"Antara tanda kekuasaan-Nya: langit, bumi, dan perbezaan bahasa serta warna kulitmu.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 316\n#almubarrad #hikayatulama #mengenalulama #nahu #basrah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 316",
+  "ar": "محمد بن يزيد المبرد",
+  "t1": "Imam ",
+  "t2": "Al-Mubarrad",
+  "tag": "Imam nahu Basrah",
+  "years": "210 – 286 H",
+  "doa": "rahimahullah",
+  "cam": [
+   45.83,
+   32.05,
+   5990
+  ],
+  "hl": [
+   "368"
+  ],
+  "pts": {
+   "Basrah": [
+    47.78,
+    30.5
+   ],
+   "Samarra": [
+    43.87,
+    34.2
+   ],
+   "Baghdad": [
+    44.4,
+    33.34
+   ]
+  },
+  "route": [
+   "Basrah",
+   "Samarra",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Samarra": [
+    -14,
+    8,
+    "right"
+   ],
+   "Baghdad": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}

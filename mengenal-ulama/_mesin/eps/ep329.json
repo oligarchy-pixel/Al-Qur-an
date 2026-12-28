@@ -1,0 +1,654 @@
+{
+ "v": 2,
+ "n": 329,
+ "slug": "ep329-kh-mas-mansur",
+ "epLabel": "MUSIM 33 · EPISOD 329",
+ "epTitle": "Episod 329",
+ "seriesSub": "Musim ketiga puluh tiga · kiai-kiai Tanah Jawa",
+ "name": {
+  "t1": "KH ",
+  "t2": "Mas Mansur",
+  "sub": "rahimahullah · Ulama Surabaya, ketua Muhammadiyah",
+  "medal": "مس منصور",
+  "bioAr": "مس منصور السورابايوي"
+ },
+ "fullname": "Kiai Haji Mas Mansur",
+ "bio": [
+  [
+   "Nama",
+   "Mas Mansur"
+  ],
+  [
+   "Lahir",
+   "1896 M · Surabaya"
+  ],
+  [
+   "Wafat",
+   "1946 M · Surabaya"
+  ],
+  [
+   "Pengajian",
+   "Makkah, al-Azhar"
+  ],
+  [
+   "Jawatan",
+   "Ketua Muhammadiyah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Dari pesantren",
+   "ke al-Azhar,",
+   "lalu memimpin umat."
+  ],
+  "globe": [
+   122.8,
+   -12.2
+  ],
+  "points": [
+   [
+    112.75,
+    -7.25
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    112.75,
+    -7.25
+   ],
+   "label": "Surabaya · tempat lahir",
+   "hl": "360"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · menuntut ilmu",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · al-Azhar",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    112.75,
+    -7.25
+   ],
+   "label": "Surabaya · 1946 M",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   122.8,
+   -12.2,
+   330
+  ],
+  [
+   12.2,
+   117.78,
+   -9.72,
+   330
+  ],
+  [
+   13.6,
+   112.75,
+   -6.8,
+   330
+  ],
+  [
+   14.8,
+   112.75,
+   -6.8,
+   5600
+  ],
+  [
+   41.4,
+   112.75,
+   -6.8,
+   5700
+  ],
+  [
+   42.4,
+   76.29,
+   7.09,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   35.54,
+   25.73,
+   1058
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   94.8,
+   72.0,
+   11.4,
+   380
+  ],
+  [
+   95.6,
+   112.75,
+   -6.8,
+   5400
+  ],
+  [
+   120,
+   112.75,
+   -6.8,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6,
+   "sea": true
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6,
+   "sea": true
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SURABAYA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Surabaya, 1896 M"
+    ],
+    [
+     29.9,
+     "Keluarga Masjid Ampel"
+    ],
+    [
+     38.4,
+     "Belajar kepada Syaikhona Kholil Bangkalan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE MAKKAH DAN AL-AZHAR",
+   "items": [
+    [
+     43.6,
+     "Menuntut ilmu di Makkah"
+    ],
+    [
+     48.2,
+     "★ Kemudian ke al-Azhar, Kaherah"
+    ],
+    [
+     52.8,
+     "Pulang ke Surabaya, 1915 M"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "TASWIRUL AFKAR",
+   "items": [
+    [
+     61.8,
+     "Bersama KH Wahab Hasbullah"
+    ],
+    [
+     69.1,
+     "Mengasaskan forum Taswirul Afkar"
+    ],
+    [
+     76.4,
+     "Kemudian menyertai Muhammadiyah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KETUA MUHAMMADIYAH",
+   "items": [
+    [
+     80.5,
+     "Ketua Pengurus Besar Muhammadiyah, 1937 M"
+    ],
+    [
+     85.5,
+     "★ Salah seorang Empat Serangkai"
+    ],
+    [
+     90.4,
+     "Bersama Soekarno, Hatta dan Ki Hajar Dewantara"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Ditahan ketika perang kemerdekaan"
+    ],
+    [
+     98.8,
+     "Wafat di Surabaya, 1946 M"
+    ],
+    [
+     103.2,
+     "★ Pahlawan Nasional Indonesia"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1896 M",
+     "Lahir di Surabaya",
+     1
+    ],
+    [
+     "1915 M",
+     "Pulang dari al-Azhar"
+    ],
+    [
+     "1937 M",
+     "Ketua Muhammadiyah",
+     1
+    ],
+    [
+     "1946 M",
+     "KH Mas Mansur wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Syaikhona Kholil|Bangkalan",
+    "Ulama al-Azhar|Kaherah"
+   ],
+   "murid": [
+    "Anggota Muhammadiyah|seluruh Jawa",
+    "Anak muda Surabaya|Taswirul Afkar"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "KH Mas Mansur dan KH Wahab Hasbullah pernah bersama-sama mengasaskan forum Taswirul Afkar di Surabaya, sebelum masing-masing memimpin Muhammadiyah dan Nahdlatul Ulama."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SYURA",
+   "ar": "وأمرهم شورى بينهم",
+   "tr": "\"Dan urusan mereka diputuskan dengan musyawarah.\"",
+   "src": "Surah asy-Syura, ayat 38"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "تصوير|الأفكار",
+     "Taswirul Afkar",
+     "Forum ilmu",
+     0
+    ],
+    [
+     "الهداية|",
+     "Risalah dakwah",
+     "Tulisan",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 50,
+   "unit": "tahun",
+   "plain": true,
+   "sub": "1896 – 1946 M"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Perbezaan wadah, satu tujuan",
+    "Ilmu dibawa pulang untuk umat",
+    "Ulama turut berjuang untuk tanah air"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1896,
+  "end": 1946,
+  "unit": "M",
+  "markers": [
+   [
+    1896,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1946,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1896,
+   1915,
+   1937,
+   1943,
+   1946
+  ],
+  "keys": [
+   [
+    0,
+    1896
+   ],
+   [
+    21,
+    1896
+   ],
+   [
+    34,
+    1908
+   ],
+   [
+    43.6,
+    1915
+   ],
+   [
+    61.8,
+    1937
+   ],
+   [
+    80.5,
+    1943
+   ],
+   [
+    94.5,
+    1946
+   ],
+   [
+    120,
+    1946
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ"
+  ],
+  "tr": [
+   "\"Dan urusan mereka",
+   "diputuskan dengan",
+   "musyawarah sesama mereka.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah asy-Syura, ayat 38",
+  "next": {
+   "label": "EPISOD 330",
+   "lines": [
+    "Utusan",
+    "Syaikhona Kholil"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nDari pesantren ke al-Azhar, lalu memimpin umat."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tiga, episod tiga ratus dua puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **KH Mas Mansur**, rahimahullah — ulama Surabaya, ketua Muhammadiyah."
+  ],
+  [
+   "Anak surabaya",
+   "0:21–0:42",
+   "Beliau lahir di Surabaya pada tahun seribu lapan ratus sembilan puluh enam, dari keluarga Masjid Ampel, dan belajar kepada Syaikhona Kholil Bangkalan."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1896 M: Lahir di Surabaya. 1915 M: Pulang dari al-Azhar. 1937 M: Ketua Muhammadiyah. 1946 M: KH Mas Mansur wafat."
+  ],
+  [
+   "Ke makkah dan al-azhar",
+   "0:42–0:56",
+   "Beliau menuntut ilmu di Makkah, kemudian ke al-Azhar di Kaherah, lalu pulang ke Surabaya pada tahun seribu sembilan ratus lima belas."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Syaikhona Kholil, Ulama al-Azhar. Antara murid beliau: Anggota Muhammadiyah, Anak muda Surabaya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Taswirul afkar",
+   "1:00–1:20",
+   "Bersama KH Wahab Hasbullah, beliau mengasaskan forum Taswirul Afkar, kemudian menyertai Muhammadiyah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "KH Mas Mansur dan KH Wahab Hasbullah pernah bersama-sama mengasaskan forum Taswirul Afkar di Surabaya, sebelum masing-masing memimpin Muhammadiyah dan Nahdlatul Ulama."
+  ],
+  [
+   "Ketua muhammadiyah",
+   "1:20–1:34",
+   "Beliau menjadi Ketua Pengurus Besar Muhammadiyah, dan salah seorang Empat Serangkai bersama Soekarno, Hatta dan Ki Hajar Dewantara."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau ditahan ketika perang kemerdekaan, dan wafat di Surabaya pada tahun seribu sembilan ratus empat puluh enam. Beliau Pahlawan Nasional Indonesia."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Perbezaan wadah, satu tujuan 2. Ilmu dibawa pulang untuk umat 3. Ulama turut berjuang untuk tanah air"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan urusan mereka diputuskan dengan musyawarah sesama mereka.\"* / /\nEpisod seterusnya: utusan Syaikhona Kholil."
+  ]
+ ],
+ "pron": "**Mas Mansur** (Mas Man-sur), **Ampel** (Am-pel), **Taswirul Afkar** (Tas-wi-rul Af-kar).",
+ "notes": [
+  "KH Mas Mansur; lahir 1896 M di Surabaya; wafat 1946 M di Surabaya.",
+  "Ketua PB Muhammadiyah 1937–1942 M; Empat Serangkai (PUTERA) 1943 M; Pahlawan Nasional 1964 M.",
+  "Ayat asy-Syura 38."
+ ],
+ "refs": "Biografi Pahlawan Nasional Indonesia; sejarah Muhammadiyah.",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nUlama Surabaya lulusan Makkah dan al-Azhar, pengasas bersama Taswirul Afkar, Ketua Muhammadiyah dan salah seorang Empat Serangkai.\n\nInilah KH Mas Mansur rahimahullah.\n\n\"Dan urusan mereka diputuskan dengan musyawarah sesama mereka.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 329\nIkuti untuk episod seterusnya.\n\n#kiaimasmansur #muhammadiyah #surabaya #ulamanusantara #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ulama Surabaya Pemimpin Umat: KH Mas Mansur rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula di Surabaya lahirlah Mas Mansur, lalu menuntut ia ilmu hingga ke al-Azhar.\n\nSyahdan bersama KH Wahab Hasbullah diasaskannya Taswirul Afkar.\n\nHatta memimpinlah ia Muhammadiyah, dan berjuang untuk tanah air hingga akhir hayat.\n\n\"Dan urusan mereka diputuskan dengan musyawarah sesama mereka.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 329\n#masmansur #hikayatulama #mengenalulama #nusantara #muhammadiyah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 329",
+  "ar": "مس منصور السورابايوي",
+  "t1": "KH ",
+  "t2": "Mas Mansur",
+  "tag": "Ketua Muhammadiyah",
+  "years": "1896 – 1946 M",
+  "doa": "rahimahullah",
+  "cam": [
+   72.0,
+   11.1,
+   335
+  ],
+  "hl": [
+   "360",
+   "682",
+   "818"
+  ],
+  "pts": {
+   "Surabaya": [
+    112.75,
+    -7.25
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Kaherah": [
+    31.25,
+    30.05
+   ]
+  },
+  "route": [
+   "Surabaya",
+   "Makkah",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Surabaya": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

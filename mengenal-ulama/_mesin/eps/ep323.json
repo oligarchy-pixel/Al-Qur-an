@@ -1,0 +1,631 @@
+{
+ "v": 2,
+ "n": 323,
+ "slug": "ep323-imam-ibnu-hisyam-al-anshari",
+ "epLabel": "MUSIM 32 · EPISOD 323",
+ "epTitle": "Episod 323",
+ "seriesSub": "Musim ketiga puluh dua · pujangga Bahasa al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Hisyam al-Anshari",
+  "sub": "rahimahullah · Lebih ahli nahu daripada Sibawaih",
+  "medal": "ابن هشام الأنصاري",
+  "bioAr": "عبد الله بن يوسف بن هشام"
+ },
+ "fullname": "Jamaluddin Abu Muhammad 'Abdullah bin Yusuf bin Hisyam al-Anshari",
+ "bio": [
+  [
+   "Nama",
+   "'Abdullah bin Yusuf"
+  ],
+  [
+   "Lahir",
+   "708 H · Kaherah"
+  ],
+  [
+   "Wafat",
+   "761 H · Kaherah"
+  ],
+  [
+   "Mazhab",
+   "Syafi'i, kemudian Hanbali"
+  ],
+  [
+   "Karya",
+   "Mughni al-Labib"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Kitab yang hilang",
+   "ditulis semula",
+   "dengan lebih sempurna."
+  ],
+  "globe": [
+   41.2,
+   25.1
+  ],
+  "points": [
+   [
+    31.25,
+    30.05
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · berguru",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · mengarang Mughni",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · 761 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   25.1,
+   330
+  ],
+  [
+   12.2,
+   36.23,
+   27.58,
+   330
+  ],
+  [
+   13.6,
+   31.25,
+   30.5,
+   330
+  ],
+  [
+   14.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   41.4,
+   31.25,
+   30.5,
+   5700
+  ],
+  [
+   43.6,
+   31.25,
+   30.5,
+   5500
+  ],
+  [
+   59.4,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   60.2,
+   35.54,
+   25.73,
+   1058
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   35.54,
+   25.73,
+   1058
+  ],
+  [
+   95.6,
+   31.25,
+   30.5,
+   5400
+  ],
+  [
+   120,
+   31.25,
+   30.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KAHERAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kaherah, 708 H"
+    ],
+    [
+     29.9,
+     "Belajar nahu, fiqh dan tafsir"
+    ],
+    [
+     38.4,
+     "Membaca kepada guru-guru Mesir"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MUGHNI AL-LABIB",
+   "items": [
+    [
+     43.6,
+     "Mengarang Mughni al-Labib di Makkah"
+    ],
+    [
+     48.2,
+     "Naskhahnya hilang dalam perjalanan pulang"
+    ],
+    [
+     52.8,
+     "★ Lalu ditulis semula dengan lebih sempurna"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KITAB-KITAB NAHU",
+   "items": [
+    [
+     61.8,
+     "Qathr an-Nada dan Syudzur adz-Dzahab"
+    ],
+    [
+     69.1,
+     "Audhah al-Masalik syarah Alfiyyah"
+    ],
+    [
+     76.4,
+     "Dipelajari di pondok hingga kini"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PUJIAN IBNU KHALDUN",
+   "items": [
+    [
+     80.5,
+     "★ Ibnu Khaldun mendengar namanya di Maghribi"
+    ],
+    [
+     85.5,
+     "Katanya: lebih ahli nahu daripada Sibawaih"
+    ],
+    [
+     90.4,
+     "Terkenal tawaduk dan berbudi"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah, 761 H"
+    ],
+    [
+     98.8,
+     "Dalam usia 53 tahun"
+    ],
+    [
+     103.2,
+     "★ Mughni menjadi puncak kitab nahu"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "708 H",
+     "Lahir di Kaherah",
+     1
+    ],
+    [
+     "749 H",
+     "Mughni dikarang di Makkah"
+    ],
+    [
+     "756 H",
+     "Mughni ditulis semula",
+     1
+    ],
+    [
+     "761 H",
+     "Ibnu Hisyam wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Hayyan al-Andalusi|Kaherah",
+    "Asy-Syihab 'Abdul Lathif|Kaherah"
+   ],
+   "murid": [
+    "Anaknya, Muhibbuddin|Kaherah",
+    "Penuntut Kaherah|ramai muridnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu Khaldun berkata: Ketika kami di Maghribi, sampai kepada kami bahawa di Mesir muncul seorang alim bahasa Arab bernama Ibnu Hisyam, yang lebih ahli nahu daripada Sibawaih."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "IBNU KHALDUN BERKATA",
+   "ar": "أنحى من سيبويه",
+   "tr": "\"Dia lebih ahli nahu daripada Sibawaih.\"",
+   "src": "Ibnu Khaldun tentang Ibnu Hisyam"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مغني|اللبيب",
+     "Mughni al-Labib",
+     "Nahu",
+     0
+    ],
+    [
+     "قطر|الندى",
+     "Qathr an-Nada",
+     "Nahu",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 53,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "708 – 761 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Jangan putus asa apabila usaha hilang",
+    "Ulama dikenal hingga ke negeri jauh",
+    "Ilmu disertai tawaduk"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 708,
+  "end": 761,
+  "unit": "H",
+  "markers": [
+   [
+    708,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    761,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   708,
+   749,
+   756,
+   761
+  ],
+  "keys": [
+   [
+    0,
+    708
+   ],
+   [
+    21,
+    708
+   ],
+   [
+    34,
+    725
+   ],
+   [
+    43.6,
+    749
+   ],
+   [
+    61.8,
+    756
+   ],
+   [
+    80.5,
+    758
+   ],
+   [
+    94.5,
+    761
+   ],
+   [
+    120,
+    761
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "bahasa al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَقُل رَّبِّ زِدْنِي عِلْمًا"
+  ],
+  "tr": [
+   "\"Dan katakanlah:",
+   "Wahai Tuhanku,",
+   "tambahkanlah ilmuku.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Taha, ayat 114",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 32",
+   "lines": [
+    "Sepuluh pujangga,",
+    "dari Basrah hingga Kaherah"
+   ],
+   "q": false,
+   "cta": "Musim 33: Kiai-kiai Tanah Jawa. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nKitab yang hilang ditulis semula dengan lebih sempurna."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh dua, episod tiga ratus dua puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Hisyam al-Anshari**, rahimahullah — lebih ahli nahu daripada Sibawaih."
+  ],
+  [
+   "Anak kaherah",
+   "0:21–0:42",
+   "Beliau lahir di Kaherah pada tahun tujuh ratus lapan Hijrah, lalu belajar nahu, fiqh dan tafsir daripada guru-guru Mesir."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "708 H: Lahir di Kaherah. 749 H: Mughni dikarang di Makkah. 756 H: Mughni ditulis semula. 761 H: Ibnu Hisyam wafat."
+  ],
+  [
+   "Mughni al-labib",
+   "0:42–0:56",
+   "Beliau mengarang Mughni al-Labib di Makkah, tetapi naskhahnya hilang dalam perjalanan pulang. Lalu beliau menulisnya semula dengan lebih sempurna."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Hayyan al-Andalusi, Asy-Syihab 'Abdul Lathif. Antara murid beliau: Anaknya, Muhibbuddin, Penuntut Kaherah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta bahasa al-Qur'an."
+  ],
+  [
+   "Kitab-kitab nahu",
+   "1:00–1:20",
+   "Beliau mengarang Qathr an-Nada, Syudzur adz-Dzahab dan Audhah al-Masalik, yang dipelajari di pondok hingga kini."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu Khaldun berkata: Ketika kami di Maghribi, sampai kepada kami bahawa di Mesir muncul seorang alim bahasa Arab bernama Ibnu Hisyam, yang lebih ahli nahu daripada Sibawaih."
+  ],
+  [
+   "Pujian ibnu khaldun",
+   "1:20–1:34",
+   "Ibnu Khaldun mendengar namanya di Maghribi, lalu berkata: dia lebih ahli nahu daripada Sibawaih. Beliau terkenal tawaduk dan berbudi."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah pada tahun tujuh ratus enam puluh satu Hijrah dalam usia lima puluh tiga tahun. Mughni menjadi puncak kitab nahu."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Jangan putus asa apabila usaha hilang 2. Ulama dikenal hingga ke negeri jauh 3. Ilmu disertai tawaduk"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 32: sepuluh pujangga, dari Basrah hingga Kaherah. Musim 33: Kiai-kiai Tanah Jawa."
+  ]
+ ],
+ "pron": "**Ibnu Hisyam** (Ib-nu Hi-syam), **Mughni al-Labib** (Mugh-ni al-La-bib), **Qathr an-Nada** (Qathr an-Na-da).",
+ "notes": [
+  "Ibnu Hisyam al-Anshari; lahir 708 H; wafat 761 H di Kaherah.",
+  "Kisah Mughni dikarang di Makkah 749 H, hilang, dan ditulis semula 756 H disebut dalam mukadimahnya.",
+  "Penamat Musim 32: Pujangga Bahasa al-Qur'an (Ep314–323). Ayat Taha 114."
+ ],
+ "refs": "Ibnu Hajar, *ad-Durar al-Kaminah*; Ibnu Khaldun, *al-Muqaddimah*.",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nImam nahu dari Kaherah, pengarang Mughni al-Labib dan Qathr an-Nada, yang dipuji Ibnu Khaldun lebih ahli nahu daripada Sibawaih.\n\nInilah Imam Ibnu Hisyam al-Anshari rahimahullah.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 323 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#ibnuhisyam #mughnilabib #nahu #pujanggabahasa #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim yang Lebih Ahli Nahu daripada Sibawaih: Imam Ibnu Hisyam al-Anshari rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Kaherah lahirlah 'Abdullah bin Yusuf bin Hisyam, lalu menuntut ia nahu dan fiqh.\n\nSyahdan hilanglah kitabnya Mughni al-Labib, maka ditulisnya semula lebih sempurna.\n\nHatta masyhurlah namanya hingga ke Maghribi, dipuji lebih ahli nahu daripada Sibawaih.\n\nMaka tamatlah Musim 32. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 32 · Episod 323\n#ibnuhisyam #hikayatulama #mengenalulama #nahu #kaherah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 323",
+  "ar": "عبد الله بن يوسف بن هشام",
+  "t1": "Imam ",
+  "t2": "Ibnu Hisyam al-Anshari",
+  "tag": "Imam nahu Kaherah",
+  "years": "708 – 761 H",
+  "doa": "rahimahullah",
+  "cam": [
+   35.54,
+   25.43,
+   1560
+  ],
+  "hl": [
+   "818",
+   "682"
+  ],
+  "pts": {
+   "Kaherah": [
+    31.25,
+    30.05
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Kaherah",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

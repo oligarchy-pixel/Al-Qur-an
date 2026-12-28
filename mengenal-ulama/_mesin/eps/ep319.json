@@ -1,0 +1,651 @@
+{
+ "v": 2,
+ "n": 319,
+ "slug": "ep319-imam-al-jauhari",
+ "epLabel": "MUSIM 32 · EPISOD 319",
+ "epTitle": "Episod 319",
+ "seriesSub": "Musim ketiga puluh dua · pujangga Bahasa al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Al-Jauhari",
+  "sub": "rahimahullah · Pengarang kamus ash-Shihah",
+  "medal": "الجوهري",
+  "bioAr": "إسماعيل بن حماد الجوهري"
+ },
+ "fullname": "Abu Nashr Isma'il bin Hammad al-Jauhari al-Farabi",
+ "bio": [
+  [
+   "Nama",
+   "Isma'il bin Hammad"
+  ],
+  [
+   "Asal",
+   "Farab, Asia Tengah"
+  ],
+  [
+   "Wafat",
+   "±393 H · Naisabur"
+  ],
+  [
+   "Karya",
+   "Ash-Shihah"
+  ],
+  [
+   "Keahlian",
+   "Bahasa dan khat"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Dari Asia Tengah",
+   "mengembara",
+   "mencari bahasa Arab."
+  ],
+  "globe": [
+   78.3,
+   37.9
+  ],
+  "points": [
+   [
+    68.3,
+    42.85
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    68.3,
+    42.85
+   ],
+   "label": "Farab · tanah asal",
+   "hl": "398"
+  },
+  "b": {
+   "ll": [
+    44.4,
+    33.34
+   ],
+   "label": "Iraq · berguru",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    40.5,
+    23.5
+   ],
+   "label": "Padang pasir Hijaz · bahasa Badwi",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    58.8,
+    36.2
+   ],
+   "label": "Naisabur · ±393 H",
+   "hl": "364"
+  }
+ },
+ "cams": [
+  [
+   0,
+   78.3,
+   37.9,
+   330
+  ],
+  [
+   12.2,
+   73.3,
+   40.38,
+   330
+  ],
+  [
+   13.6,
+   68.3,
+   43.3,
+   330
+  ],
+  [
+   14.8,
+   68.3,
+   43.3,
+   5600
+  ],
+  [
+   41.4,
+   68.3,
+   43.3,
+   5700
+  ],
+  [
+   42.4,
+   56.35,
+   38.09,
+   541
+  ],
+  [
+   43.6,
+   44.4,
+   33.79,
+   5500
+  ],
+  [
+   59.4,
+   44.4,
+   33.79,
+   5600
+  ],
+  [
+   60.2,
+   42.45,
+   28.42,
+   1191
+  ],
+  [
+   61.8,
+   40.5,
+   23.95,
+   5600
+  ],
+  [
+   94,
+   40.5,
+   23.95,
+   6000
+  ],
+  [
+   94.8,
+   49.65,
+   29.85,
+   617
+  ],
+  [
+   95.6,
+   58.8,
+   36.65,
+   5400
+  ],
+  [
+   120,
+   58.8,
+   36.65,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK FARAB",
+   "items": [
+    [
+     21.5,
+     "Berasal dari Farab di Asia Tengah"
+    ],
+    [
+     29.9,
+     "Anak saudara Abu Ibrahim al-Farabi"
+    ],
+    [
+     38.4,
+     "Cintakan bahasa Arab sejak muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE IRAQ",
+   "items": [
+    [
+     43.6,
+     "Mengembara ke Iraq"
+    ],
+    [
+     48.2,
+     "Belajar daripada Abu 'Ali al-Farisi"
+    ],
+    [
+     52.8,
+     "Dan Abu Sa'id as-Sirafi"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KE PADANG PASIR",
+   "items": [
+    [
+     61.8,
+     "Tinggal bersama Arab Badwi di Hijaz"
+    ],
+    [
+     69.1,
+     "Mendengar bahasa daripada lidah mereka"
+    ],
+    [
+     76.4,
+     "Mencatat kata-kata yang sahih"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "ASH-SHIHAH",
+   "items": [
+    [
+     80.5,
+     "★ Mengarang kamus ash-Shihah"
+    ],
+    [
+     85.5,
+     "Disusun mengikut huruf akhir kata"
+    ],
+    [
+     90.4,
+     "Juga seorang ahli khat yang indah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Menetap di Naisabur"
+    ],
+    [
+     98.8,
+     "Wafat sekitar 393 H"
+    ],
+    [
+     103.2,
+     "★ Ash-Shihah menjadi asas kamus selepasnya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "Abad ke-4 H",
+     "Lahir di Farab"
+    ],
+    [
+     "±360 H",
+     "Belajar di Iraq dan Hijaz",
+     1
+    ],
+    [
+     "±390 H",
+     "Mengarang ash-Shihah",
+     1
+    ],
+    [
+     "±393 H",
+     "Imam al-Jauhari wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu 'Ali al-Farisi|Iraq",
+    "Abu Sa'id as-Sirafi|Baghdad"
+   ],
+   "murid": [
+    "Abu Ishaq al-Warraq|Naisabur",
+    "Ismail bin Muhammad|Naisabur"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Kamus ash-Shihah disusun mengikut huruf akhir kata, supaya mudah bagi penyair mencari rima. Kaedah ini diikuti oleh kamus Lisan al-'Arab dan al-Qamus al-Muhith."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "ASH-SHIHAH",
+   "ar": "تاج اللغة وصحاح العربية",
+   "tr": "\"Mahkota bahasa dan yang sahih dalam bahasa Arab.\"",
+   "src": "Karya Imam al-Jauhari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الصحاح|",
+     "Ash-Shihah",
+     "Kamus",
+     0
+    ],
+    [
+     "تاج|اللغة",
+     "Taj al-Lughah",
+     "Nama penuh kamus",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Bahasa al-Qur'an dicintai seluruh bangsa",
+    "Mengembara untuk mendapat ilmu yang sahih",
+    "Karya yang tersusun memudahkan generasi"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 330,
+  "end": 393,
+  "unit": "H",
+  "markers": [
+   [
+    330,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    393,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   330,
+   360,
+   390,
+   393
+  ],
+  "keys": [
+   [
+    0,
+    330
+   ],
+   [
+    21,
+    330
+   ],
+   [
+    34,
+    345
+   ],
+   [
+    43.6,
+    360
+   ],
+   [
+    61.8,
+    375
+   ],
+   [
+    80.5,
+    390
+   ],
+   [
+    94.5,
+    393
+   ],
+   [
+    120,
+    393
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "bahasa al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِ لِيُبَيِّنَ لَهُمْ"
+  ],
+  "tr": [
+   "\"Dan Kami tidak mengutus seorang rasul",
+   "melainkan dengan bahasa kaumnya,",
+   "supaya dia menerangkan kepada mereka.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Ibrahim, ayat 4",
+  "next": {
+   "label": "EPISOD 320",
+   "lines": [
+    "Setiap akar kata,",
+    "satu makna asal"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nDari Asia Tengah mengembara mencari bahasa Arab."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh dua, episod tiga ratus sembilan belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Al-Jauhari**, rahimahullah — pengarang kamus ash-Shihah."
+  ],
+  [
+   "Anak farab",
+   "0:21–0:42",
+   "Beliau berasal dari Farab di Asia Tengah, anak saudara Abu Ibrahim al-Farabi, dan cintakan bahasa Arab sejak muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "Abad ke-4 H: Lahir di Farab. ±360 H: Belajar di Iraq dan Hijaz. ±390 H: Mengarang ash-Shihah. ±393 H: Imam al-Jauhari wafat."
+  ],
+  [
+   "Ke iraq",
+   "0:42–0:56",
+   "Beliau mengembara ke Iraq dan belajar daripada Abu 'Ali al-Farisi dan Abu Sa'id as-Sirafi."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu 'Ali al-Farisi, Abu Sa'id as-Sirafi. Antara murid beliau: Abu Ishaq al-Warraq, Ismail bin Muhammad."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta bahasa al-Qur'an."
+  ],
+  [
+   "Ke padang pasir",
+   "1:00–1:20",
+   "Beliau tinggal bersama Arab Badwi di Hijaz, mendengar bahasa daripada lidah mereka, dan mencatat kata-kata yang sahih."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Kamus ash-Shihah disusun mengikut huruf akhir kata, supaya mudah bagi penyair mencari rima. Kaedah ini diikuti oleh kamus Lisan al-'Arab dan al-Qamus al-Muhith."
+  ],
+  [
+   "Ash-shihah",
+   "1:20–1:34",
+   "Beliau mengarang kamus ash-Shihah yang disusun mengikut huruf akhir kata. Beliau juga seorang ahli khat yang indah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menetap di Naisabur dan wafat sekitar tahun tiga ratus sembilan puluh tiga Hijrah. Ash-Shihah menjadi asas kamus selepasnya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Bahasa al-Qur'an dicintai seluruh bangsa 2. Mengembara untuk mendapat ilmu yang sahih 3. Karya yang tersusun memudahkan generasi"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan Kami tidak mengutus seorang rasul melainkan dengan bahasa kaumnya, supaya dia menerangkan kepada mereka.\"* / /\nEpisod seterusnya: setiap akar kata, satu makna asal."
+  ]
+ ],
+ "pron": "**al-Jauhari** (al-Jau-ha-ri), **Farab** (Fa-rab), **ash-Shihah** (ash-Shi-hah).",
+ "notes": [
+  "Imam al-Jauhari; asal Farab (Otrar, Kazakhstan kini); tahun lahir tidak diketahui (±330 H anggaran); wafat ±393 H di Naisabur (ada riwayat ±398 H).",
+  "Kisah masyhur beliau cuba terbang dengan sayap kayu tidak dimasukkan kerana diperselisihkan.",
+  "Ayat Ibrahim 4."
+ ],
+ "refs": "Yaqut, *Mu'jam al-Udaba'*; as-Suyuthi, *Bughyat al-Wu'at*.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nImam bahasa dari Asia Tengah yang mengembara ke Iraq dan Hijaz, lalu mengarang kamus ash-Shihah.\n\nInilah Imam Al-Jauhari rahimahullah.\n\n\"Dan Kami tidak mengutus seorang rasul melainkan dengan bahasa kaumnya, supaya dia menerangkan kepada mereka.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 319\nIkuti untuk episod seterusnya.\n\n#aljauhari #kamus #bahasaarab #pujanggabahasa #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengarang Kamus dari Asia Tengah: Imam al-Jauhari rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Farab lahirlah Isma'il bin Hammad, lalu mengembara ia ke Iraq menuntut bahasa.\n\nSyahdan tinggallah ia bersama Arab Badwi di Hijaz, mencatat kata-kata yang sahih.\n\nHatta dikarangnya kamus ash-Shihah, menjadi asas segala kamus sesudahnya.\n\n\"Dan Kami tidak mengutus seorang rasul melainkan dengan bahasa kaumnya, supaya dia menerangkan kepada mereka.\"\n\nMengenal Ulama Dunia · Musim 32 · Episod 319\n#aljauhari #hikayatulama #mengenalulama #kamus #bahasaarab"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 319",
+  "ar": "إسماعيل بن حماد الجوهري",
+  "t1": "Imam ",
+  "t2": "Al-Jauhari",
+  "tag": "Pengarang kamus",
+  "years": "W. ±393 H",
+  "doa": "rahimahullah",
+  "cam": [
+   54.4,
+   32.88,
+   837
+  ],
+  "hl": [
+   "398",
+   "368",
+   "682",
+   "364"
+  ],
+  "pts": {
+   "Farab": [
+    68.3,
+    42.85
+   ],
+   "Iraq": [
+    44.4,
+    33.34
+   ],
+   "Hijaz": [
+    40.5,
+    23.5
+   ],
+   "Naisabur": [
+    58.8,
+    36.2
+   ]
+  },
+  "route": [
+   "Farab",
+   "Iraq",
+   "Hijaz",
+   "Naisabur"
+  ],
+  "star": "Naisabur",
+  "off": {
+   "Farab": [
+    0,
+    -24,
+    "center"
+   ],
+   "Iraq": [
+    0,
+    30,
+    "center"
+   ],
+   "Hijaz": [
+    0,
+    -24,
+    "center"
+   ],
+   "Naisabur": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

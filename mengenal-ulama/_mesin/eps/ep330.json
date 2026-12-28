@@ -1,0 +1,662 @@
+{
+ "v": 2,
+ "n": 330,
+ "slug": "ep330-kh-asad-syamsul-arifin",
+ "epLabel": "MUSIM 33 · EPISOD 330",
+ "epTitle": "Episod 330",
+ "seriesSub": "Musim ketiga puluh tiga · kiai-kiai Tanah Jawa",
+ "name": {
+  "t1": "KH ",
+  "t2": "As'ad Syamsul Arifin",
+  "sub": "rahimahullah · Utusan Syaikhona Kholil",
+  "medal": "أسعد شمس العارفين",
+  "bioAr": "أسعد شمس العارفين"
+ },
+ "fullname": "KHR As'ad Syamsul Arifin",
+ "bio": [
+  [
+   "Nama",
+   "As'ad Syamsul Arifin"
+  ],
+  [
+   "Lahir",
+   "1897 M · Makkah"
+  ],
+  [
+   "Wafat",
+   "1990 M · Situbondo"
+  ],
+  [
+   "Guru",
+   "Syaikhona Kholil"
+  ],
+  [
+   "Pesantren",
+   "Sukorejo"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Membawa tongkat",
+   "dan tasbih",
+   "daripada gurunya."
+  ],
+  "globe": [
+   49.8,
+   16.4
+  ],
+  "points": [
+   [
+    39.83,
+    21.42
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    113.48,
+    -7.16
+   ],
+   "label": "Pamekasan, Madura · belajar",
+   "hl": "360"
+  },
+  "c": {
+   "ll": [
+    112.73,
+    -7.03
+   ],
+   "label": "Bangkalan · utusan Kholil",
+   "hl": "360"
+  },
+  "d": {
+   "ll": [
+    114.03,
+    -7.71
+   ],
+   "label": "Sukorejo, Situbondo · 1990 M",
+   "hl": "360"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.8,
+   16.4,
+   330
+  ],
+  [
+   12.2,
+   44.81,
+   18.91,
+   330
+  ],
+  [
+   13.6,
+   39.83,
+   21.87,
+   330
+  ],
+  [
+   14.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   41.4,
+   39.83,
+   21.87,
+   5700
+  ],
+  [
+   42.4,
+   76.66,
+   7.13,
+   380
+  ],
+  [
+   43.6,
+   113.48,
+   -6.71,
+   5500
+  ],
+  [
+   59.4,
+   113.48,
+   -6.71,
+   5600
+  ],
+  [
+   60.2,
+   113.11,
+   -7.1,
+   4800
+  ],
+  [
+   61.8,
+   112.73,
+   -6.58,
+   5600
+  ],
+  [
+   94,
+   112.73,
+   -6.58,
+   6000
+  ],
+  [
+   94.8,
+   113.38,
+   -7.37,
+   4326
+  ],
+  [
+   95.6,
+   114.03,
+   -7.26,
+   5400
+  ],
+  [
+   120,
+   114.03,
+   -7.26,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6,
+   "sea": true
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "LAHIR DI MAKKAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Makkah, 1897 M"
+    ],
+    [
+     29.9,
+     "Anak KH Syamsul Arifin"
+    ],
+    [
+     38.4,
+     "Dibawa pulang ke Madura ketika kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "SUKOREJO",
+   "items": [
+    [
+     43.6,
+     "Bersama ayahnya membuka hutan di Sukorejo"
+    ],
+    [
+     48.2,
+     "Lalu berdirilah pesantren, 1914 M"
+    ],
+    [
+     52.8,
+     "Kini Pesantren Salafiyah Syafi'iyah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "UTUSAN KHOLIL",
+   "items": [
+    [
+     61.8,
+     "Belajar kepada Syaikhona Kholil Bangkalan"
+    ],
+    [
+     69.1,
+     "★ Diutus membawa tongkat kepada KH Hasyim"
+    ],
+    [
+     76.4,
+     "Kemudian membawa tasbih, isyarat lahirnya NU"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PEJUANG",
+   "items": [
+    [
+     80.5,
+     "Memimpin santri dalam perang kemerdekaan"
+    ],
+    [
+     85.5,
+     "Mengasuh ribuan santri"
+    ],
+    [
+     90.4,
+     "Tuan rumah Muktamar NU, 1984 M"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Situbondo, 1990 M"
+    ],
+    [
+     98.8,
+     "Dalam usia 93 tahun"
+    ],
+    [
+     103.2,
+     "★ Pahlawan Nasional Indonesia"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1897 M",
+     "Lahir di Makkah",
+     1
+    ],
+    [
+     "1914 M",
+     "Pesantren Sukorejo berdiri"
+    ],
+    [
+     "1924 M",
+     "Membawa tongkat kepada KH Hasyim",
+     1
+    ],
+    [
+     "1990 M",
+     "KH As'ad wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Syaikhona Kholil|Bangkalan",
+    "KH Syamsul Arifin|ayahnya"
+   ],
+   "murid": [
+    "Santri Sukorejo|ribuan",
+    "Ulama Jawa Timur|Tapal Kuda"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "KH As'ad diutus Syaikhona Kholil membawa sebatang tongkat dan kemudian seutas tasbih kepada KH Hasyim Asy'ari. Ia difahami sebagai isyarat restu untuk melahirkan Nahdlatul Ulama."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "TONGKAT MUSA",
+   "ar": "وما تلك بيمينك يا موسى",
+   "tr": "\"Apakah itu di tangan kananmu, wahai Musa?\" (ayat yang dibawa bersama tongkat)",
+   "src": "Surah Taha, ayat 17"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "معهد|سوكوريجو",
+     "Pesantren Sukorejo",
+     "Situbondo",
+     0
+    ],
+    [
+     "العصا|والسبحة",
+     "Tongkat dan tasbih",
+     "Kisah utusan",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 93,
+   "unit": "tahun",
+   "plain": true,
+   "sub": "1897 – 1990 M"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Amanah guru disampaikan dengan taat",
+    "Isyarat ulama membawa keberkatan",
+    "Pesantren lahir daripada kerja keras"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 1897,
+  "end": 1990,
+  "unit": "M",
+  "markers": [
+   [
+    1897,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1990,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1897,
+   1914,
+   1924,
+   1984,
+   1990
+  ],
+  "keys": [
+   [
+    0,
+    1897
+   ],
+   [
+    21,
+    1897
+   ],
+   [
+    34,
+    1908
+   ],
+   [
+    43.6,
+    1914
+   ],
+   [
+    61.8,
+    1924
+   ],
+   [
+    80.5,
+    1984
+   ],
+   [
+    94.5,
+    1990
+   ],
+   [
+    120,
+    1990
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "مِنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللَّهَ عَلَيْهِ"
+  ],
+  "tr": [
+   "\"Di antara orang mukmin",
+   "ada lelaki yang menepati",
+   "janji mereka kepada Allah.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Ahzab, ayat 23",
+  "next": {
+   "label": "EPISOD 331",
+   "lines": [
+    "Guru qiraat tujuh",
+    "dari Kudus"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nMembawa tongkat dan tasbih daripada gurunya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tiga, episod tiga ratus tiga puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **KH As'ad Syamsul Arifin**, rahimahullah — utusan Syaikhona Kholil."
+  ],
+  [
+   "Lahir di makkah",
+   "0:21–0:42",
+   "Beliau lahir di Makkah pada tahun seribu lapan ratus sembilan puluh tujuh, anak KH Syamsul Arifin, lalu dibawa pulang ke Madura ketika kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1897 M: Lahir di Makkah. 1914 M: Pesantren Sukorejo berdiri. 1924 M: Membawa tongkat kepada KH Hasyim. 1990 M: KH As'ad wafat."
+  ],
+  [
+   "Sukorejo",
+   "0:42–0:56",
+   "Bersama ayahnya, beliau membuka hutan di Sukorejo, Situbondo, lalu berdirilah pesantren yang kini dikenali Salafiyah Syafi'iyah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Syaikhona Kholil, KH Syamsul Arifin. Antara murid beliau: Santri Sukorejo, Ulama Jawa Timur."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Utusan kholil",
+   "1:00–1:20",
+   "Beliau belajar kepada Syaikhona Kholil Bangkalan, lalu diutus membawa tongkat dan kemudian tasbih kepada KH Hasyim, isyarat lahirnya NU."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "KH As'ad diutus Syaikhona Kholil membawa sebatang tongkat dan kemudian seutas tasbih kepada KH Hasyim Asy'ari. Ia difahami sebagai isyarat restu untuk melahirkan Nahdlatul Ulama."
+  ],
+  [
+   "Pejuang",
+   "1:20–1:34",
+   "Beliau memimpin santri dalam perang kemerdekaan, mengasuh ribuan santri, dan menjadi tuan rumah Muktamar NU pada tahun seribu sembilan ratus lapan puluh empat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Situbondo pada tahun seribu sembilan ratus sembilan puluh, dalam usia sembilan puluh tiga tahun. Beliau Pahlawan Nasional Indonesia."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Amanah guru disampaikan dengan taat 2. Isyarat ulama membawa keberkatan 3. Pesantren lahir daripada kerja keras"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"* / /\nEpisod seterusnya: guru qiraat tujuh dari Kudus."
+  ]
+ ],
+ "pron": "**As'ad** (As-'ad), **Sukorejo** (Su-ko-re-jo), **Situbondo** (Si-tu-bon-do).",
+ "notes": [
+  "KHR As'ad Syamsul Arifin; lahir 1897 M di Makkah; wafat 1990 M di Situbondo.",
+  "Kisah tongkat (±1924 M) dan tasbih (±1925 M) diriwayatkan dalam sejarah NU; Pahlawan Nasional 2016 M.",
+  "Ayat al-Ahzab 23."
+ ],
+ "refs": "Sejarah Pondok Pesantren Salafiyah Syafi'iyah Sukorejo; sejarah Nahdlatul Ulama.",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nUlama Situbondo kelahiran Makkah, utusan Syaikhona Kholil yang membawa tongkat dan tasbih kepada KH Hasyim sebelum lahirnya NU.\n\nInilah KH As'ad Syamsul Arifin rahimahullah.\n\n\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 330\nIkuti untuk episod seterusnya.\n\n#kiaiasad #sukorejo #situbondo #ulamanusantara #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Utusan yang Membawa Tongkat dan Tasbih: KHR As'ad Syamsul Arifin rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di Makkah lahirlah As'ad, lalu dibawa pulang ke Madura ketika kecil.\n\nSyahdan diutus Syaikhona Kholil akan dia membawa tongkat dan tasbih kepada KH Hasyim.\n\nHatta lahirlah Nahdlatul Ulama, dan diasuhnya ribuan santri di Sukorejo.\n\n\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"\n\nMengenal Ulama Dunia · Musim 33 · Episod 330\n#asadsyamsularifin #hikayatulama #mengenalulama #nusantara #nu"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 330",
+  "ar": "أسعد شمس العارفين",
+  "t1": "KH ",
+  "t2": "As'ad Syamsul Arifin",
+  "tag": "Utusan Syaikhona Kholil",
+  "years": "1897 – 1990 M",
+  "doa": "rahimahullah",
+  "cam": [
+   76.93,
+   6.56,
+   364
+  ],
+  "hl": [
+   "682",
+   "360"
+  ],
+  "pts": {
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Pamekasan": [
+    113.48,
+    -7.16
+   ],
+   "Bangkalan": [
+    112.73,
+    -7.03
+   ],
+   "Situbondo": [
+    114.03,
+    -7.71
+   ]
+  },
+  "route": [
+   "Makkah",
+   "Pamekasan",
+   "Bangkalan",
+   "Situbondo"
+  ],
+  "star": "Situbondo",
+  "off": {
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Pamekasan": [
+    16,
+    8,
+    "left"
+   ],
+   "Bangkalan": [
+    -14,
+    8,
+    "right"
+   ],
+   "Situbondo": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
