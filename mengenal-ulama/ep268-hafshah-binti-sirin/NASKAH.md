@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 268: Hafshah binti Sirin rahimahallah
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±204
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±201
 
 ## Cara merakam
 
@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?"* / /
-> Episod seterusnya: guru Sahih al-Bukhari di Damsyik dan Kaherah. / /
+> Episod seterusnya: ahli zuhud dari Basrah. / /
 
 ---
 
