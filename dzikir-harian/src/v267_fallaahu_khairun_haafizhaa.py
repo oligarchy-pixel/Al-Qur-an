@@ -116,7 +116,7 @@ CAPTION = make_caption2(E, "🕊️", PH,
 
 
 def cover(im):
-    std_cover(im, BG, 267, "Sebaik-baik", "Penjaga", "fallaahu khairun haafizhaa", INK, ACC, 150, 160)
+    std_cover(im, BG, 267, "Sebaik-baik", "Penjaga", "fallaahu khairun haafizhaa", INK, ACC, 112, 116)
 
 
 if __name__ == "__main__":
