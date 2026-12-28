@@ -1,0 +1,637 @@
+{
+ "v": 2,
+ "n": 309,
+ "slug": "ep309-imam-hafsh-al-kufi",
+ "epLabel": "MUSIM 31 · EPISOD 309",
+ "epTitle": "Episod 309",
+ "seriesSub": "Musim ketiga puluh satu · imam-imam Qiraat",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Hafsh al-Kufi",
+  "sub": "rahimahullah · Perawi qiraat Imam 'Ashim",
+  "medal": "حفص بن سليمان",
+  "bioAr": "حفص بن سليمان الأسدي"
+ },
+ "fullname": "Abu 'Umar Hafsh bin Sulaiman al-Asadi al-Kufi",
+ "bio": [
+  [
+   "Nama",
+   "Hafsh bin Sulaiman"
+  ],
+  [
+   "Lahir",
+   "90 H · Kufah"
+  ],
+  [
+   "Wafat",
+   "180 H"
+  ],
+  [
+   "Guru",
+   "Imam 'Ashim"
+  ],
+  [
+   "Riwayat",
+   "Hafsh 'an 'Ashim"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Riwayat",
+   "yang dibaca",
+   "kebanyakan umat hari ini."
+  ],
+  "globe": [
+   54.4,
+   27.0
+  ],
+  "points": [
+   [
+    44.4,
+    32.03
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · berguru kepada 'Ashim",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    44.4,
+    33.34
+   ],
+   "label": "Baghdad · mengajar",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · mengajar",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   27.0,
+   330
+  ],
+  [
+   12.2,
+   49.4,
+   29.52,
+   330
+  ],
+  [
+   13.6,
+   44.4,
+   32.48,
+   330
+  ],
+  [
+   14.8,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   41.4,
+   44.4,
+   32.48,
+   5700
+  ],
+  [
+   43.6,
+   44.4,
+   32.48,
+   5500
+  ],
+  [
+   59.4,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   60.2,
+   44.4,
+   32.69,
+   4531
+  ],
+  [
+   61.8,
+   44.4,
+   33.79,
+   5600
+  ],
+  [
+   94,
+   44.4,
+   33.79,
+   6000
+  ],
+  [
+   94.8,
+   42.11,
+   27.38,
+   1015
+  ],
+  [
+   95.6,
+   39.83,
+   21.87,
+   5400
+  ],
+  [
+   120,
+   39.83,
+   21.87,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KUFAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kufah, 90 H"
+    ],
+    [
+     29.9,
+     "Anak tiri Imam 'Ashim"
+    ],
+    [
+     38.4,
+     "Membesar di rumah gurunya sendiri"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID 'ASHIM",
+   "items": [
+    [
+     43.6,
+     "★ Membaca al-Qur'an kepada Imam 'Ashim"
+    ],
+    [
+     48.2,
+     "Berulang kali hingga mantap"
+    ],
+    [
+     52.8,
+     "Sanadnya melalui as-Sulami kepada 'Ali"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MENGAJAR",
+   "items": [
+    [
+     61.8,
+     "Mengajar al-Qur'an di Baghdad"
+    ],
+    [
+     69.1,
+     "Kemudian di Makkah"
+    ],
+    [
+     76.4,
+     "Ramai qari belajar daripadanya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "RIWAYAT HAFSH",
+   "items": [
+    [
+     80.5,
+     "Paling arif tentang qiraat 'Ashim"
+    ],
+    [
+     85.5,
+     "★ Riwayatnya kini dibaca di kebanyakan negeri"
+    ],
+    [
+     90.4,
+     "Mushaf kita hari ini ditulis menurutnya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat pada tahun 180 H"
+    ],
+    [
+     98.8,
+     "Dalam usia sekitar 90 tahun"
+    ],
+    [
+     103.2,
+     "★ Bacaannya hidup di lidah jutaan umat"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "90 H",
+     "Lahir di Kufah",
+     1
+    ],
+    [
+     "±110 H",
+     "Membaca kepada 'Ashim"
+    ],
+    [
+     "±150 H",
+     "Mengajar di Baghdad dan Makkah",
+     1
+    ],
+    [
+     "180 H",
+     "Imam Hafsh wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Imam 'Ashim|Kufah"
+   ],
+   "murid": [
+    "'Ubaid bin ash-Shabbah|perawi",
+    "'Amr bin ash-Shabbah|perawi"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam Hafsh berkata, beliau tidak menyalahi bacaan Imam 'Ashim kecuali pada satu kalimah sahaja: ضعف dalam Surah ar-Rum, yang dibacanya dengan baris hadapan."
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "RIWAYAT HAFSH",
+   "ar": "رواية حفص عن عاصم",
+   "tr": "\"Bacaan yang ditulis dalam kebanyakan mushaf hari ini.\"",
+   "src": "Imam Hafsh bin Sulaiman"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "رواية|حفص",
+     "Riwayat Hafsh",
+     "Qiraat",
+     0
+    ],
+    [
+     "قراءة|عاصم",
+     "Qiraat 'Ashim",
+     "Qiraat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 90,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "90 – 180 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Belajar dengan tekun daripada seorang guru",
+    "Amanah menyampaikan bacaan sebagaimana diterima",
+    "Amal kecil boleh sampai kepada jutaan manusia"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 90,
+  "end": 180,
+  "unit": "H",
+  "markers": [
+   [
+    90,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    180,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   90,
+   110,
+   150,
+   180
+  ],
+  "keys": [
+   [
+    0,
+    90
+   ],
+   [
+    21,
+    90
+   ],
+   [
+    34,
+    100
+   ],
+   [
+    43.6,
+    110
+   ],
+   [
+    61.8,
+    150
+   ],
+   [
+    80.5,
+    170
+   ],
+   [
+    94.5,
+    180
+   ],
+   [
+    120,
+    180
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ"
+  ],
+  "tr": [
+   "\"Dan sesungguhnya Kami",
+   "telah memudahkan al-Qur'an",
+   "untuk peringatan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Qamar, ayat 17",
+  "next": {
+   "label": "EPISOD 310",
+   "lines": [
+    "Perawi qiraat",
+    "dari tanah Mesir"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nRiwayat yang dibaca kebanyakan umat hari ini."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh satu, episod tiga ratus sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Hafsh al-Kufi**, rahimahullah — perawi qiraat Imam 'Ashim."
+  ],
+  [
+   "Anak kufah",
+   "0:21–0:42",
+   "Beliau lahir di Kufah pada tahun sembilan puluh Hijrah. Beliau anak tiri Imam 'Ashim, dan membesar di rumah gurunya sendiri."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "90 H: Lahir di Kufah. ±110 H: Membaca kepada 'Ashim. ±150 H: Mengajar di Baghdad dan Makkah. 180 H: Imam Hafsh wafat."
+  ],
+  [
+   "Murid 'ashim",
+   "0:42–0:56",
+   "Beliau membaca al-Qur'an kepada Imam 'Ashim berulang kali hingga mantap. Sanadnya melalui Abu 'Abdirrahman as-Sulami kepada Sayyidina 'Ali."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Imam 'Ashim. Antara murid beliau: 'Ubaid bin ash-Shabbah, 'Amr bin ash-Shabbah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Mengajar",
+   "1:00–1:20",
+   "Beliau mengajar al-Qur'an di Baghdad, kemudian di Makkah. Ramai qari belajar daripadanya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam Hafsh berkata, beliau tidak menyalahi bacaan Imam 'Ashim kecuali pada satu kalimah sahaja: ضعف dalam Surah ar-Rum, yang dibacanya dengan baris hadapan."
+  ],
+  [
+   "Riwayat hafsh",
+   "1:20–1:34",
+   "Beliau yang paling arif tentang qiraat 'Ashim. Riwayatnya kini dibaca di kebanyakan negeri, dan mushaf kita hari ini ditulis menurutnya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat pada tahun seratus lapan puluh Hijrah dalam usia sekitar sembilan puluh tahun. Bacaannya hidup di lidah jutaan umat."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Belajar dengan tekun daripada seorang guru 2. Amanah menyampaikan bacaan sebagaimana diterima 3. Amal kecil boleh sampai kepada jutaan manusia"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"* / /\nEpisod seterusnya: perawi qiraat dari tanah Mesir."
+  ]
+ ],
+ "pron": "**Hafsh** (Hafsh), **'Ashim** (' A-shim), **as-Sulami** (as-Su-la-mi).",
+ "notes": [
+  "Imam Hafsh bin Sulaiman al-Asadi; lahir 90 H; wafat 180 H.",
+  "Kalimah ضعف (ar-Rum 54) dibaca dengan dhammah dalam riwayatnya; fathah juga diriwayatkan daripadanya melalui jalur lain.",
+  "Ayat al-Qamar 17."
+ ],
+ "refs": "Ibnu al-Jazari, *Ghayat an-Nihayah*; adz-Dzahabi, *Ma'rifat al-Qurra' al-Kibar*.",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nPerawi qiraat Imam 'Ashim, anak tiri dan murid setianya, yang riwayatnya kini dibaca di kebanyakan negeri Islam.\n\nInilah Imam Hafsh al-Kufi rahimahullah.\n\n\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"\n\nMengenal Ulama Dunia · Musim 31 · Episod 309\nIkuti untuk episod seterusnya.\n\n#hafsh #riwayathafsh #qiraat #imamqiraat #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Perawi yang Bacaannya Dibaca Dunia: Imam Hafsh bin Sulaiman rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Kufah lahirlah Hafsh bin Sulaiman, membesar di rumah Imam 'Ashim.\n\nSyahdan membaca ia al-Qur'an kepada gurunya berulang kali, lalu mengajar di Baghdad dan Makkah.\n\nHatta riwayatnya dibaca kebanyakan umat, ditulis dalam mushaf hingga kini.\n\n\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"\n\nMengenal Ulama Dunia · Musim 31 · Episod 309\n#hafsh #hikayatulama #mengenalulama #qiraat #kufah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 309",
+  "ar": "حفص بن سليمان الأسدي",
+  "t1": "Imam ",
+  "t2": "Hafsh al-Kufi",
+  "tag": "Perawi qiraat 'Ashim",
+  "years": "90 – 180 H",
+  "doa": "rahimahullah",
+  "cam": [
+   42.11,
+   27.08,
+   1276
+  ],
+  "hl": [
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Kufah": [
+    44.4,
+    32.03
+   ],
+   "Baghdad": [
+    44.4,
+    33.34
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Kufah",
+   "Baghdad",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Kufah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
