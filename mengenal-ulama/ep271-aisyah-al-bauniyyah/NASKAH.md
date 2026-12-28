@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 271: 'Aisyah al-Ba'uniyyah rahimahallah
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±213
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±214
 
 ## Cara merakam
 
@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam."* / /
-> Episod seterusnya: pengarang at-Tafsir al-Bayani. / /
+> Episod seterusnya: guru hadith di Kaherah. / /
 
 ---
 
