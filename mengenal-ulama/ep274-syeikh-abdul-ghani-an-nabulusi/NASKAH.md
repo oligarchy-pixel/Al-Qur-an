@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 274: Syeikh 'Abdul Ghani an-Nabulusi rahimahullah
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±234
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±231
 
 ## Cara merakam
 
@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman."* / /
-> Episod seterusnya: pencinta Rasulullah ﷺ dari Palestin. / /
+> Episod seterusnya: pengarang al-Lubab. / /
 
 ---
 
