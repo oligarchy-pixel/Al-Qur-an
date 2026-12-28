@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 279: Syeikh Raghib at-Tabbakh rahimahullah
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±225
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±224
 
 ## Cara merakam
 
@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui."* / /
-> Episod seterusnya: pencinta ilmu dan waktu. / /
+> Episod seterusnya: pengasas Ma'had at-Taujih. / /
 
 ---
 
