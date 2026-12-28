@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 264: Sayyidatina Ummu Salamah radhiyallahu 'anha
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±247
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±249
 
 ## Cara merakam
 
@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu."* / /
-> Episod seterusnya: dzat an-Nithaqain. / /
+> Episod seterusnya: ummul Mukminin, penjaga mushaf. / /
 
 ---
 
