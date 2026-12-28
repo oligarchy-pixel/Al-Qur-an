@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 267: 'Amrah binti 'Abdirrahman rahimahallah
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±207
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±206
 
 ## Cara merakam
 
@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui."* / /
-> Episod seterusnya: ahli zuhud dari Basrah. / /
+> Episod seterusnya: hafizah dari Basrah. / /
 
 ---
 
