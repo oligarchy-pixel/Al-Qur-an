@@ -1,6 +1,6 @@
 # Mengenal Ulama Dunia — Episod 281: Syeikh 'Abdul Fattah Abu Ghuddah rahimahullah
 
-**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±226
+**Durasi:** 2 minit (120 saat) · **Format:** 9:16 · **Bahasa:** Melayu Malaysia · **Jumlah kata narasi:** ±225
 
 ## Cara merakam
 
@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?"* / /
-> Episod seterusnya: pengarang al-Fiqh al-Islami wa Adillatuh. / /
+> Episod seterusnya: guru Madrasah Sya'baniyyah Halab. / /
 
 ---
 
