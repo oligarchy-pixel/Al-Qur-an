@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah."* / /
-> Episod seterusnya: sejarawan negeri Halab. / /
+> Episod seterusnya: pengarang Mahasin at-Ta'wil. / /
 
 ---
 
