@@ -56,7 +56,7 @@
 
 ### 14. Penutup — 1:47–2:00
 > Allah berfirman: *"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak."* / /
-> Episod seterusnya: pengasas Ma'had at-Taujih. / /
+> Episod seterusnya: sejarawan negeri Halab. / /
 
 ---
 
