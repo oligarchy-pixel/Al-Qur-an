@@ -13925,7 +13925,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Nasihat yang bijak membuka jalan keluar 2. Sabar ketika berpisah demi agama 3. Wanita juga guru kepada umat
 
-**Penutup.** Allah berfirman: "Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu." Episod seterusnya: dzat an-Nithaqain.
+**Penutup.** Allah berfirman: "Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu." Episod seterusnya: ummul Mukminin, penjaga mushaf.
 
 ### Catatan data
 
@@ -13980,7 +13980,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Amanah yang kecil di mata boleh menjadi besar di sisi Allah 2. Wanita turut menjaga warisan al-Qur'an 3. Ilmu membaca dan menulis membuka jalan khidmat
 
-**Penutup.** Allah berfirman: "Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya." Episod seterusnya: murid 'Aisyah, guru az-Zuhri.
+**Penutup.** Allah berfirman: "Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya." Episod seterusnya: dzat an-Nithaqain.
 
 ### Catatan data
 
@@ -14035,7 +14035,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Berkorban untuk agama walau dengan yang sedikit 2. Wanita turut berjasa dalam sejarah hijrah 3. Keberanian tidak hilang walau usia lanjut
 
-**Penutup.** Allah berfirman: "Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami." Episod seterusnya: hafizah dari Basrah.
+**Penutup.** Allah berfirman: "Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami." Episod seterusnya: murid 'Aisyah, guru az-Zuhri.
 
 ### Catatan data
 
@@ -14090,7 +14090,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Belajar dekat dengan guru yang alim 2. Ilmu wanita dihormati para khalifah 3. Tulis ilmu supaya tidak hilang
 
-**Penutup.** Allah berfirman: "Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui." Episod seterusnya: ahli zuhud dari Basrah.
+**Penutup.** Allah berfirman: "Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui." Episod seterusnya: hafizah dari Basrah.
 
 ### Catatan data
 
@@ -14145,7 +14145,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Mulakan hafazan sejak kecil 2. Ilmu dan ibadah berjalan bersama 3. Saudara saling menghormati ilmu
 
-**Penutup.** Allah berfirman: "Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?" Episod seterusnya: guru Sahih al-Bukhari di Damsyik dan Kaherah.
+**Penutup.** Allah berfirman: "Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?" Episod seterusnya: ahli zuhud dari Basrah.
 
 ### Catatan data
 
@@ -14200,7 +14200,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Ibadah yang ikhlas lahir daripada cinta 2. Kesederhanaan membebaskan hati 3. Nasihat orang soleh dicari ulama
 
-**Penutup.** Allah berfirman: "Ingatlah, dengan mengingati Allah hati menjadi tenteram." Episod seterusnya: penyair dan sufi dari Damsyik.
+**Penutup.** Allah berfirman: "Ingatlah, dengan mengingati Allah hati menjadi tenteram." Episod seterusnya: guru Sahih al-Bukhari di Damsyik dan Kaherah.
 
 ### Catatan data
 
@@ -14255,7 +14255,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Bawa anak ke majlis ilmu sejak kecil 2. Umur panjang dalam ketaatan memberi manfaat 3. Wanita turut menjadi mata rantai sanad
 
-**Penutup.** Allah berfirman: "Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah." Episod seterusnya: guru hadith di Kaherah.
+**Penutup.** Allah berfirman: "Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah." Episod seterusnya: penyair dan sufi dari Damsyik.
 
 ### Catatan data
 
@@ -14310,7 +14310,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Gunakan bakat untuk memuji Rasulullah ﷺ 2. Hafazan awal menjadi asas ilmu 3. Ilmu dan seni boleh berjalan bersama
 
-**Penutup.** Allah berfirman: "Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam." Episod seterusnya: pengarang at-Tafsir al-Bayani.
+**Penutup.** Allah berfirman: "Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam." Episod seterusnya: guru hadith di Kaherah.
 
 ### Catatan data
 
@@ -14475,7 +14475,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Isi umur dengan menulis ilmu 2. Pengembaraan menambah ilmu dan pengalaman 3. Warisan pena kekal selepas wafat
 
-**Penutup.** Allah berfirman: "Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman." Episod seterusnya: pencinta Rasulullah ﷺ dari Palestin.
+**Penutup.** Allah berfirman: "Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman." Episod seterusnya: pengarang al-Lubab.
 
 ### Catatan data
 
@@ -14530,7 +14530,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Murid yang baik meneruskan ilmu gurunya 2. Syarah yang jelas memudahkan pelajar 3. Kitab ringkas boleh memberi manfaat panjang
 
-**Penutup.** Allah berfirman: "Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui." Episod seterusnya: muhaddith negeri Syam.
+**Penutup.** Allah berfirman: "Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui." Episod seterusnya: pencinta Rasulullah ﷺ dari Palestin.
 
 ### Catatan data
 
@@ -14585,7 +14585,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Cinta Rasulullah ﷺ dizahirkan dengan amal dan pena 2. Keadilan ialah amanah seorang qadhi 3. Perbanyakkan selawat kepada Nabi ﷺ
 
-**Penutup.** Allah berfirman: "Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam." Episod seterusnya: pengarang Mahasin at-Ta'wil.
+**Penutup.** Allah berfirman: "Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam." Episod seterusnya: muhaddith negeri Syam.
 
 ### Catatan data
 
@@ -14640,7 +14640,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Tekun menelaah membina ilmu yang kukuh 2. Zuhud menambah wibawa ulama 3. Guru yang baik melahirkan barisan ulama
 
-**Penutup.** Allah berfirman: "Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah." Episod seterusnya: sejarawan negeri Halab.
+**Penutup.** Allah berfirman: "Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah." Episod seterusnya: pengarang Mahasin at-Ta'wil.
 
 ### Catatan data
 
@@ -14695,7 +14695,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Umur yang berkat diukur dengan amal 2. Imam masjid juga pengajar umat 3. Himpunan pendapat ulama memudahkan pembaca
 
-**Penutup.** Allah berfirman: "Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak." Episod seterusnya: pengasas Ma'had at-Taujih.
+**Penutup.** Allah berfirman: "Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak." Episod seterusnya: sejarawan negeri Halab.
 
 ### Catatan data
 
@@ -14750,7 +14750,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Catat sejarah ulama supaya tidak dilupakan 2. Berniaga tidak menghalang menuntut ilmu 3. Jaga manuskrip warisan umat
 
-**Penutup.** Allah berfirman: "Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui." Episod seterusnya: pencinta ilmu dan waktu.
+**Penutup.** Allah berfirman: "Dan di atas setiap yang berilmu ada lagi yang lebih mengetahui." Episod seterusnya: pengasas Ma'had at-Taujih.
 
 ### Catatan data
 
@@ -14805,7 +14805,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Bina madrasah untuk generasi akan datang 2. Murid meneruskan jalan gurunya 3. Ulama menjadi suara kebenaran
 
-**Penutup.** Allah berfirman: "Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?" Episod seterusnya: guru Madrasah Sya'baniyyah Halab.
+**Penutup.** Allah berfirman: "Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?" Episod seterusnya: pencinta ilmu dan waktu.
 
 ### Catatan data
 
@@ -14860,7 +14860,7 @@ Judul bergaya hikayat dan kapsyen bahasa Melayu klasik untuk setiap episod ada d
 
 **Ibrah untuk kita.** 1. Waktu ialah modal penuntut ilmu 2. Sabar dalam menuntut ilmu 3. Menyunting kitab ulama menghidupkan warisan
 
-**Penutup.** Allah berfirman: "Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?" Episod seterusnya: pengarang al-Fiqh al-Islami wa Adillatuh.
+**Penutup.** Allah berfirman: "Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?" Episod seterusnya: guru Madrasah Sya'baniyyah Halab.
 
 ### Catatan data
 
