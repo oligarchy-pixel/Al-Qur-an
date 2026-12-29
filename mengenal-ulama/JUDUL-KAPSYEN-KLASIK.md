@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 308. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 333. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -316,6 +316,31 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 306 | Hikayat Imam Qiraat dan Bahasa Negeri Basrah: Imam Abu 'Amr bin al-'Ala' rahimahullah |
 | 307 | Hikayat Imam Qiraat yang Mengajar Tanpa Upah: Imam Hamzah az-Zayyat rahimahullah |
 | 308 | Hikayat Imam Qiraat dan Nahu Guru Putera Khalifah: Imam 'Ali bin Hamzah al-Kisa'i rahimahullah |
+| 309 | Hikayat Perawi yang Bacaannya Dibaca Dunia: Imam Hafsh bin Sulaiman rahimahullah |
+| 310 | Hikayat Perawi dari Tanah Mesir: Imam Warsy rahimahullah |
+| 311 | Hikayat Qari Madinah yang Membaca Bibir Muridnya: Imam Qalun rahimahullah |
+| 312 | Hikayat Imam Qiraat Madinah yang Didoakan Ummul Mukminin: Imam Abu Ja'far rahimahullah |
+| 313 | Hikayat Imam Qiraat Negeri Basrah: Imam Ya'qub al-Hadhrami rahimahullah |
+| 314 | Hikayat Penghafal Bahasa Arab Badwi: Imam al-Ashma'i rahimahullah |
+| 315 | Hikayat Guru yang Seliparnya Direbut Putera Khalifah: Imam al-Farra' rahimahullah |
+| 316 | Hikayat Pewaris Kitab Sibawaih: Imam al-Mubarrad rahimahullah |
+| 317 | Hikayat Pengarang Jamharat al-Lughah: Imam Ibnu Duraid rahimahullah |
+| 318 | Hikayat Murid yang Menemani Gurunya Empat Puluh Tahun: Imam Ibnu Jinni rahimahullah |
+| 319 | Hikayat Pengarang Kamus dari Asia Tengah: Imam al-Jauhari rahimahullah |
+| 320 | Hikayat Pengarang Maqayis al-Lughah: Imam Ibnu Faris rahimahullah |
+| 321 | Hikayat Pengarang Lisan al-'Arab: Imam Ibnu Manzhur rahimahullah |
+| 322 | Hikayat Pengarang Kitab Nahu yang Dipelajari Dunia: Imam Ibnu Ajurrum rahimahullah |
+| 323 | Hikayat Alim yang Lebih Ahli Nahu daripada Sibawaih: Imam Ibnu Hisyam al-Anshari rahimahullah |
+| 324 | Hikayat Guru al-Qur'an dari Krapyak: KH Muhammad Munawwir rahimahullah |
+| 325 | Hikayat Pengasas Pesantren Lirboyo: KH 'Abdul Karim rahimahullah |
+| 326 | Hikayat Faqih Pengasas Pesantren Puteri: KH Bisri Syansuri rahimahullah |
+| 327 | Hikayat Penggerak Kelahiran Nahdlatul Ulama: KH 'Abdul Wahab Hasbullah rahimahullah |
+| 328 | Hikayat Mufassir Bahasa Sunda: KH Ahmad Sanusi rahimahullah |
+| 329 | Hikayat Ulama Surabaya Pemimpin Umat: KH Mas Mansur rahimahullah |
+| 330 | Hikayat Utusan yang Membawa Tongkat dan Tasbih: KHR As'ad Syamsul Arifin rahimahullah |
+| 331 | Hikayat Guru Qiraat Tujuh dari Kudus: KH Arwani Amin rahimahullah |
+| 332 | Hikayat Kiai yang Tawaduk dan Pemurah: KH 'Abdul Hamid Pasuruan rahimahullah |
+| 333 | Hikayat Pengasuh Krapyak: KH Ali Maksum rahimahullah |
 
 ---
 
@@ -6801,4 +6826,529 @@ Hatta mendidiklah ia putera khalifah, lalu wafat di Rayy sehari dengan Imam Muha
 
 Mengenal Ulama Dunia · Musim 31 · Episod 308
 #kisai #hikayatulama #mengenalulama #qiraat #nahu
+```
+
+## Episod 309: Imam Hafsh al-Kufi
+
+**Judul:** Hikayat Perawi yang Bacaannya Dibaca Dunia: Imam Hafsh bin Sulaiman rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Kufah lahirlah Hafsh bin Sulaiman, membesar di rumah Imam 'Ashim.
+
+Syahdan membaca ia al-Qur'an kepada gurunya berulang kali, lalu mengajar di Baghdad dan Makkah.
+
+Hatta riwayatnya dibaca kebanyakan umat, ditulis dalam mushaf hingga kini.
+
+"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan."
+
+Mengenal Ulama Dunia · Musim 31 · Episod 309
+#hafsh #hikayatulama #mengenalulama #qiraat #kufah
+```
+
+## Episod 310: Imam Warsy al-Mishri
+
+**Judul:** Hikayat Perawi dari Tanah Mesir: Imam Warsy rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di tanah Mesir lahirlah 'Utsman bin Sa'id, lalu berangkat ia ke Madinah menemui Imam Nafi'.
+
+Syahdan digelar gurunya akan dia Warsy, kerana putih kulitnya.
+
+Hatta pulanglah ia ke Mesir, dan riwayatnya dibaca di seluruh Afrika Utara dan Barat.
+
+"Dan bacalah al-Qur'an dengan tartil."
+
+Mengenal Ulama Dunia · Musim 31 · Episod 310
+#warsy #hikayatulama #mengenalulama #qiraat #mesir
+```
+
+## Episod 311: Imam Qalun al-Madani
+
+**Judul:** Hikayat Qari Madinah yang Membaca Bibir Muridnya: Imam Qalun rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di Madinah lahirlah 'Isa bin Mina, anak tiri Imam Nafi'.
+
+Syahdan digelar gurunya akan dia Qalun, yakni bagus, kerana elok bacaannya.
+
+Hatta walau pekak telinganya, dibetulkannya bacaan murid dengan melihat bibir mereka.
+
+"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan."
+
+Mengenal Ulama Dunia · Musim 31 · Episod 311
+#qalun #hikayatulama #mengenalulama #qiraat #madinah
+```
+
+## Episod 312: Imam Abu Ja'far al-Madani
+
+**Judul:** Hikayat Imam Qiraat Madinah yang Didoakan Ummul Mukminin: Imam Abu Ja'far rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di Madinah lahirlah Yazid bin al-Qa'qa', diusap kepalanya dan didoakan Ummu Salamah.
+
+Syahdan belajarlah ia daripada Ibnu 'Abbas dan Abu Hurairah, lalu menjadi imam qiraat Masjid Nabawi.
+
+Hatta Imam Nafi' pun berguru kepadanya, dan qiraatnya kekal hingga kini.
+
+"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya."
+
+Mengenal Ulama Dunia · Musim 31 · Episod 312
+#abujafar #hikayatulama #mengenalulama #qiraat #madinah
+```
+
+## Episod 313: Imam Ya'qub al-Hadhrami
+
+**Judul:** Hikayat Imam Qiraat Negeri Basrah: Imam Ya'qub al-Hadhrami rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Basrah lahirlah Ya'qub bin Ishaq, dari keluarga ahli qiraat.
+
+Syahdan menjadilah ia imam para qari Basrah selepas Abu 'Amr.
+
+Hatta imam masjid jami' Basrah membaca dengan qiraatnya bertahun-tahun lamanya.
+
+Maka tamatlah Musim 31. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 31 · Episod 313
+#yaqub #hikayatulama #mengenalulama #qiraat #basrah
+```
+
+## Episod 314: Imam al-Ashma'i
+
+**Judul:** Hikayat Penghafal Bahasa Arab Badwi: Imam al-Ashma'i rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Basrah lahirlah 'Abdul Malik al-Ashma'i, lalu tinggal ia bersama Arab Badwi.
+
+Syahdan dihafalnya ribuan bait syair, hingga dipanggil Harun ar-Rasyid ke Baghdad.
+
+Hatta walau imam bahasa, enggan ia mentafsir lafaz al-Qur'an kerana warak.
+
+"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya."
+
+Mengenal Ulama Dunia · Musim 32 · Episod 314
+#alashmai #hikayatulama #mengenalulama #bahasaarab #basrah
+```
+
+## Episod 315: Imam al-Farra'
+
+**Judul:** Hikayat Guru yang Seliparnya Direbut Putera Khalifah: Imam al-Farra' rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Kufah lahirlah Yahya bin Ziyad, murid utama Imam al-Kisa'i.
+
+Syahdan berebutlah dua putera al-Ma'mun membawakan seliparnya, kerana memuliakan guru.
+
+Hatta dikarangnya Ma'ani al-Qur'an, dirujuk ahli tafsir hingga kini.
+
+"Dengan bahasa Arab yang jelas nyata."
+
+Mengenal Ulama Dunia · Musim 32 · Episod 315
+#alfarra #hikayatulama #mengenalulama #nahu #kufah
+```
+
+## Episod 316: Imam al-Mubarrad
+
+**Judul:** Hikayat Pewaris Kitab Sibawaih: Imam al-Mubarrad rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di negeri Basrah lahirlah Muhammad bin Yazid, lalu dibacanya Kitab Sibawaih kepada guru-gurunya.
+
+Syahdan diundang ia ke Samarra, lalu menetap di Baghdad mengajar nahu.
+
+Hatta dikarangnya al-Kamil, menjadi tiang ilmu adab hingga kini.
+
+"Antara tanda kekuasaan-Nya: langit, bumi, dan perbezaan bahasa serta warna kulitmu."
+
+Mengenal Ulama Dunia · Musim 32 · Episod 316
+#almubarrad #hikayatulama #mengenalulama #nahu #basrah
+```
+
+## Episod 317: Imam Ibnu Duraid
+
+**Judul:** Hikayat Pengarang Jamharat al-Lughah: Imam Ibnu Duraid rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Basrah lahirlah Muhammad bin al-Hasan bin Duraid, lalu berlindung ia ke Oman ketika fitnah.
+
+Syahdan di negeri Parsi dikarangnya Jamharat al-Lughah.
+
+Hatta wafatlah ia di Baghdad, sehari dengan imam kalam, maka berkatalah orang: matilah bahasa dan kalam.
+
+"Nun. Demi pena dan apa yang mereka tulis."
+
+Mengenal Ulama Dunia · Musim 32 · Episod 317
+#ibnuduraid #hikayatulama #mengenalulama #kamus #bahasaarab
+```
+
+## Episod 318: Imam Ibnu Jinni
+
+**Judul:** Hikayat Murid yang Menemani Gurunya Empat Puluh Tahun: Imam Ibnu Jinni rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Mosul lahirlah 'Utsman bin Jinni, lalu mengajar ia nahu ketika masih muda.
+
+Syahdan ditegur Abu 'Ali al-Farisi, lalu ditemaninya gurunya empat puluh tahun.
+
+Hatta dikarangnya al-Khasha'ish, menjadi asas ilmu fiqh bahasa.
+
+"Antara tanda kekuasaan-Nya: langit, bumi, dan perbezaan bahasa serta warna kulitmu."
+
+Mengenal Ulama Dunia · Musim 32 · Episod 318
+#ibnujinni #hikayatulama #mengenalulama #bahasaarab #mosul
+```
+
+## Episod 319: Imam al-Jauhari
+
+**Judul:** Hikayat Pengarang Kamus dari Asia Tengah: Imam al-Jauhari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Farab lahirlah Isma'il bin Hammad, lalu mengembara ia ke Iraq menuntut bahasa.
+
+Syahdan tinggallah ia bersama Arab Badwi di Hijaz, mencatat kata-kata yang sahih.
+
+Hatta dikarangnya kamus ash-Shihah, menjadi asas segala kamus sesudahnya.
+
+"Dan Kami tidak mengutus seorang rasul melainkan dengan bahasa kaumnya, supaya dia menerangkan kepada mereka."
+
+Mengenal Ulama Dunia · Musim 32 · Episod 319
+#aljauhari #hikayatulama #mengenalulama #kamus #bahasaarab
+```
+
+## Episod 320: Imam Ibnu Faris
+
+**Judul:** Hikayat Pengarang Maqayis al-Lughah: Imam Ibnu Faris rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di negeri Qazwin lahirlah Ahmad bin Faris, lalu mengajar ia di Hamadan.
+
+Syahdan dipanggil ia ke Rayy mendidik putera raja.
+
+Hatta dikarangnya Maqayis al-Lughah, mengembalikan setiap kata kepada makna asalnya.
+
+"Sesungguhnya Kami menurunkannya sebagai al-Qur'an berbahasa Arab agar kamu memahaminya."
+
+Mengenal Ulama Dunia · Musim 32 · Episod 320
+#ibnufaris #hikayatulama #mengenalulama #bahasaarab #kamus
+```
+
+## Episod 321: Imam Ibnu Manzhur
+
+**Judul:** Hikayat Pengarang Lisan al-'Arab: Imam Ibnu Manzhur rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula lahirlah Muhammad bin Mukarram, keturunan sahabat Anshar, lalu bekerja ia di diwan Kaherah.
+
+Syahdan menjadi qadhi ia di Tripoli, tekun menulis siang dan malam.
+
+Hatta dikarangnya Lisan al-'Arab, kamus yang paling luas hingga kini.
+
+"Dengan bahasa Arab yang jelas nyata."
+
+Mengenal Ulama Dunia · Musim 32 · Episod 321
+#ibnumanzhur #hikayatulama #mengenalulama #kamus #bahasaarab
+```
+
+## Episod 322: Imam Ibnu Ajurrum
+
+**Judul:** Hikayat Pengarang Kitab Nahu yang Dipelajari Dunia: Imam Ibnu Ajurrum rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Fes lahirlah Muhammad bin Ajurrum, lalu berangkat ia haji dan berguru di Kaherah.
+
+Syahdan dikarangnya kitab kecil al-Ajurrumiyyah, ringkas dan mudah dihafal.
+
+Hatta kitab itu dipelajari di pondok-pondok dari Maghribi hingga Nusantara.
+
+"Bacalah dengan nama Tuhanmu yang menciptakan."
+
+Mengenal Ulama Dunia · Musim 32 · Episod 322
+#ibnuajurrum #hikayatulama #mengenalulama #nahu #fes
+```
+
+## Episod 323: Imam Ibnu Hisyam al-Anshari
+
+**Judul:** Hikayat Alim yang Lebih Ahli Nahu daripada Sibawaih: Imam Ibnu Hisyam al-Anshari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Kaherah lahirlah 'Abdullah bin Yusuf bin Hisyam, lalu menuntut ia nahu dan fiqh.
+
+Syahdan hilanglah kitabnya Mughni al-Labib, maka ditulisnya semula lebih sempurna.
+
+Hatta masyhurlah namanya hingga ke Maghribi, dipuji lebih ahli nahu daripada Sibawaih.
+
+Maka tamatlah Musim 32. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 32 · Episod 323
+#ibnuhisyam #hikayatulama #mengenalulama #nahu #kaherah
+```
+
+## Episod 324: KH Muhammad Munawwir
+
+**Judul:** Hikayat Guru al-Qur'an dari Krapyak: KH Muhammad Munawwir rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di Kauman Yogyakarta lahirlah Muhammad Munawwir, lalu berangkat ia ke Tanah Suci menghafal al-Qur'an.
+
+Syahdan pulanglah ia mengasaskan pesantren di Krapyak.
+
+Hatta sanad al-Qur'annya tersebar ke seluruh tanah Jawa dan Nusantara.
+
+"Kemudian Kami wariskan Kitab itu kepada orang yang Kami pilih di antara hamba-hamba Kami."
+
+Mengenal Ulama Dunia · Musim 33 · Episod 324
+#munawwir #hikayatulama #mengenalulama #nusantara #alquran
+```
+
+## Episod 325: KH 'Abdul Karim Lirboyo
+
+**Judul:** Hikayat Pengasas Pesantren Lirboyo: KH 'Abdul Karim rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di Magelang lahirlah Manab, lalu berguru ia kepada Syaikhona Kholil bertahun-tahun lamanya.
+
+Syahdan bersahabatlah ia dengan KH Hasyim Asy'ari di Tebuireng.
+
+Hatta diasaskannya Pesantren Lirboyo, yang kini antara terbesar di tanah Jawa.
+
+"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?"
+
+Mengenal Ulama Dunia · Musim 33 · Episod 325
+#lirboyo #hikayatulama #mengenalulama #nusantara #pesantren
+```
+
+## Episod 326: KH Bisri Syansuri
+
+**Judul:** Hikayat Faqih Pengasas Pesantren Puteri: KH Bisri Syansuri rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Tayu lahirlah Bisri Syansuri, lalu berguru ia kepada Syaikhona Kholil dan KH Hasyim.
+
+Syahdan diasaskannya pesantren di Denanyar, dan dibukanya pengajian untuk santri puteri.
+
+Hatta menjadilah ia Rais 'Aam NU, kukuh memegang hukum hingga akhir hayat.
+
+"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?"
+
+Mengenal Ulama Dunia · Musim 33 · Episod 326
+#bisrisyansuri #hikayatulama #mengenalulama #nusantara #pesantren
+```
+
+## Episod 327: KH Abdul Wahab Hasbullah
+
+**Judul:** Hikayat Penggerak Kelahiran Nahdlatul Ulama: KH 'Abdul Wahab Hasbullah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di Tambakberas lahirlah 'Abdul Wahab, lalu berguru ia hingga ke Makkah.
+
+Syahdan dihimpunkannya anak muda dalam Nahdlatul Wathan dan Taswirul Afkar.
+
+Hatta lahirlah Nahdlatul Ulama, dan digubahnya lagu cinta tanah air Ya Lal Wathan.
+
+"Hendaklah ada di antara kamu segolongan yang menyeru kepada kebaikan."
+
+Mengenal Ulama Dunia · Musim 33 · Episod 327
+#wahabhasbullah #hikayatulama #mengenalulama #nusantara #nu
+```
+
+## Episod 328: KH Ahmad Sanusi
+
+**Judul:** Hikayat Mufassir Bahasa Sunda: KH Ahmad Sanusi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di Sukabumi lahirlah Ahmad Sanusi, lalu menuntut ia ilmu di Makkah.
+
+Syahdan ditangkap Belanda akan dia, namun terus ia menulis dalam tahanan.
+
+Hatta dikarangnya tafsir dalam bahasa Sunda, dibaca orang di tanah Pasundan.
+
+"Dan Kami tidak mengutus seorang rasul melainkan dengan bahasa kaumnya, supaya dia menerangkan kepada mereka."
+
+Mengenal Ulama Dunia · Musim 33 · Episod 328
+#ahmadsanusi #hikayatulama #mengenalulama #nusantara #tafsir
+```
+
+## Episod 329: KH Mas Mansur
+
+**Judul:** Hikayat Ulama Surabaya Pemimpin Umat: KH Mas Mansur rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di Surabaya lahirlah Mas Mansur, lalu menuntut ia ilmu hingga ke al-Azhar.
+
+Syahdan bersama KH Wahab Hasbullah diasaskannya Taswirul Afkar.
+
+Hatta memimpinlah ia Muhammadiyah, dan berjuang untuk tanah air hingga akhir hayat.
+
+"Dan urusan mereka diputuskan dengan musyawarah sesama mereka."
+
+Mengenal Ulama Dunia · Musim 33 · Episod 329
+#masmansur #hikayatulama #mengenalulama #nusantara #muhammadiyah
+```
+
+## Episod 330: KH As'ad Syamsul Arifin
+
+**Judul:** Hikayat Utusan yang Membawa Tongkat dan Tasbih: KHR As'ad Syamsul Arifin rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di Makkah lahirlah As'ad, lalu dibawa pulang ke Madura ketika kecil.
+
+Syahdan diutus Syaikhona Kholil akan dia membawa tongkat dan tasbih kepada KH Hasyim.
+
+Hatta lahirlah Nahdlatul Ulama, dan diasuhnya ribuan santri di Sukorejo.
+
+"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah."
+
+Mengenal Ulama Dunia · Musim 33 · Episod 330
+#asadsyamsularifin #hikayatulama #mengenalulama #nusantara #nu
+```
+
+## Episod 331: KH Arwani Amin
+
+**Judul:** Hikayat Guru Qiraat Tujuh dari Kudus: KH Arwani Amin rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di Kudus lahirlah Muhammad Arwani, lalu berkelana ia menuntut ilmu.
+
+Syahdan berguru ia kepada KH Munawwir di Krapyak, menghafal qiraat tujuh.
+
+Hatta diasaskannya Yanbu'ul Qur'an, dan sanad qiraatnya tersebar di tanah Jawa.
+
+"Dan bacalah al-Qur'an dengan tartil."
+
+Mengenal Ulama Dunia · Musim 33 · Episod 331
+#arwaniamin #hikayatulama #mengenalulama #nusantara #qiraat
+```
+
+## Episod 332: KH 'Abdul Hamid Pasuruan
+
+**Judul:** Hikayat Kiai yang Tawaduk dan Pemurah: KH 'Abdul Hamid Pasuruan rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di Lasem lahirlah 'Abdul Mu'thi, lalu berguru ia lama di Termas.
+
+Syahdan menetaplah ia di Pasuruan, mengasuh pesantren.
+
+Hatta masyhurlah ia tawaduk dan pemurah, didatangi orang dari jauh dan dekat.
+
+"Dan tidaklah Kami mengutusmu melainkan sebagai rahmat bagi sekalian alam."
+
+Mengenal Ulama Dunia · Musim 33 · Episod 332
+#kiaihamid #hikayatulama #mengenalulama #nusantara #akhlak
+```
+
+## Episod 333: KH Ali Maksum
+
+**Judul:** Hikayat Pengasuh Krapyak: KH Ali Maksum rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Lasem lahirlah 'Ali Maksum, lalu menuntut ia ilmu di Termas dan Makkah.
+
+Syahdan menjadilah ia menantu KH Munawwir, lalu mengasuh Pesantren Krapyak.
+
+Hatta dipimpinnya umat sebagai Rais 'Aam, dan ramai muridnya menjadi tokoh umat.
+
+Maka tamatlah Musim 33. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 33 · Episod 333
+#alimaksum #hikayatulama #mengenalulama #nusantara #krapyak
 ```
