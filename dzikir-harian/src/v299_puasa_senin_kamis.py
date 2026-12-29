@@ -5,7 +5,7 @@ from rich3 import *
 NAME = "299_puasa_senin_kamis"
 INK = (60, 48, 40); ACC = (200, 90, 70); BG = (238, 226, 206)
 PH = [("ذَاكَ يَوْمٌ وُلِدْتُ فِيهِ", "Dzaaka yaumun wulidtu fiih", "Itu adalah hari aku dilahirkan (Senin)", 116),
-      ("فَأُحِبُّ أَنْ يُعْرَضَ عَمَلِي وَأَنَا صَائِمٌ", "fa uhibbu an yu‘radha ‘amalii wa ana shaa-im", "maka aku suka amalku diperlihatkan sementara aku berpuasa", 90)]
+      ("فَأُحِبُّ أَنْ يُعْرَضَ عَمَلِي وَأَنَا صَائِمٌ", "fa uhibbu an yu‘radha ‘amalii wa ana shaa-im", "maka aku suka amalku diperlihatkan saat aku berpuasa", 70)]
 REPS = 6
 E = dict(no=299, title="Puasa Senin dan Kamis", sub="Kebiasaan puasa Rasulullah",
          story=[("Nabi shallallahu ‘alaihi wa sallam ditanya", "tentang puasa pada hari Senin."),
