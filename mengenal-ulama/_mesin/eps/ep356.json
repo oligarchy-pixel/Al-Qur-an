@@ -1,0 +1,636 @@
+{
+ "v": 2,
+ "n": 356,
+ "slug": "ep356-ibnu-hisyam-al-himyari",
+ "epLabel": "MUSIM 36 · EPISOD 356",
+ "epTitle": "Episod 356",
+ "seriesSub": "Musim ketiga puluh enam · penulis Sirah dan Sejarah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Hisyam al-Himyari",
+  "sub": "rahimahullah · Penyusun Sirah Ibnu Hisyam",
+  "medal": "ابن هشام",
+  "bioAr": "عبد الملك بن هشام الحميري"
+ },
+ "fullname": "Abu Muhammad 'Abdul Malik bin Hisyam al-Himyari al-Ma'afiri",
+ "bio": [
+  [
+   "Nama",
+   "'Abdul Malik bin Hisyam"
+  ],
+  [
+   "Asal",
+   "Basrah"
+  ],
+  [
+   "Wafat",
+   "218 H · Fusthath"
+  ],
+  [
+   "Kitab",
+   "As-Sirah an-Nabawiyyah"
+  ],
+  [
+   "Bidang",
+   "Sirah, nasab, bahasa"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Sirah yang",
+   "dibaca dunia",
+   "hari ini."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.8,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · riwayat al-Bakka'i",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Fusthath · menetap",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Fusthath · wafat 218 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.8,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.8,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.8,
+   30.95,
+   5700
+  ],
+  [
+   42.4,
+   46.1,
+   31.27,
+   2618
+  ],
+  [
+   43.6,
+   44.4,
+   32.48,
+   5500
+  ],
+  [
+   59.4,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   60.2,
+   37.83,
+   31.04,
+   980
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   120,
+   31.25,
+   30.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir dan membesar di Basrah"
+    ],
+    [
+     29.9,
+     "Berketurunan Himyar dari Yaman"
+    ],
+    [
+     38.4,
+     "Pakar bahasa dan nasab Arab"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "SIRAH IBNU ISHAQ",
+   "items": [
+    [
+     43.6,
+     "Mendengar sirah Ibnu Ishaq melalui al-Bakka'i"
+    ],
+    [
+     48.2,
+     "Murid utama Ibnu Ishaq"
+    ],
+    [
+     52.8,
+     "★ Meneliti setiap riwayat"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MENYUSUN SEMULA",
+   "items": [
+    [
+     61.8,
+     "★ Membuang syair yang tidak sahih"
+    ],
+    [
+     69.1,
+     "Meringkaskan yang tidak berkaitan"
+    ],
+    [
+     76.4,
+     "Menambah huraian bahasa dan nasab"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DI MESIR",
+   "items": [
+    [
+     80.5,
+     "Berpindah ke Fusthath, Mesir"
+    ],
+    [
+     85.5,
+     "★ Bertemu Imam asy-Syafi'i dan bersyair bersama"
+    ],
+    [
+     90.4,
+     "Juga mengarang at-Tijan"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Fusthath, 218 H"
+    ],
+    [
+     98.8,
+     "★ Sirahnya dikenali sebagai Sirah Ibnu Hisyam"
+    ],
+    [
+     103.2,
+     "Dibaca dan disyarah hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "151 H",
+     "Wafat Ibnu Ishaq"
+    ],
+    [
+     "199 H",
+     "Asy-Syafi'i tiba di Mesir"
+    ],
+    [
+     "204 H",
+     "Asy-Syafi'i wafat"
+    ],
+    [
+     "218 H",
+     "Ibnu Hisyam wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ziyad al-Bakka'i|Kufah",
+    "Ulama bahasa|Basrah"
+   ],
+   "murid": [
+    "'Abdurrahim al-Barqi|Mesir",
+    "Perawi sirah|Mesir"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Sirah Ibnu Ishaq yang asal banyak hilang. Yang sampai kepada kita hari ini ialah susunan Ibnu Hisyam, yang dikenali sebagai Sirah Ibnu Hisyam.",
+   "src": "— Mukadimah as-Sirah an-Nabawiyyah"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IBNU HISYAM",
+   "ar": "تارك بعض ما ذكره ابن إسحاق مما ليس لرسول الله فيه ذكر",
+   "tr": "\"Aku tinggalkan sebahagian yang disebut Ibnu Ishaq, yang tiada sebutan Rasulullah ﷺ padanya.\"",
+   "src": "Mukadimah Sirah Ibnu Hisyam (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا|فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ",
+   "tr": "\"Sesiapa berdusta atas namaku dengan sengaja, maka bersedialah tempat duduknya di neraka.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "السيرة|النبوية",
+     "As-Sirah an-Nabawiyyah",
+     "Sirah Ibnu Hisyam",
+     0
+    ],
+    [
+     "التيجان",
+     "At-Tijan",
+     "Raja-raja Himyar",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Menyaring sebelum menyampaikan",
+    "Menyempurnakan kerja guru",
+    "Sejarah perlu jujur dan tepat"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 150,
+  "end": 218,
+  "unit": "H",
+  "markers": [
+   [
+    150,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    218,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   150,
+   199,
+   204,
+   218
+  ],
+  "keys": [
+   [
+    0,
+    150
+   ],
+   [
+    21,
+    150
+   ],
+   [
+    34,
+    165
+   ],
+   [
+    43.6,
+    180
+   ],
+   [
+    61.8,
+    199
+   ],
+   [
+    80.5,
+    204
+   ],
+   [
+    94.5,
+    218
+   ],
+   [
+    120,
+    218
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "sirah Nabi ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ن ۚ وَالْقَلَمِ وَمَا يَسْطُرُونَ"
+  ],
+  "tr": [
+   "\"Nun.",
+   "Demi pena",
+   "dan apa yang mereka tulis.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Qalam, ayat 1",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); al-A'lam (az-Zirikli); Mu'jam al-Udaba' (Yaqut al-Hamawi). Wafayat al-A'yan (Ibnu Khallikan).",
+  "next": {
+   "label": "EPISOD 357",
+   "lines": [
+    "Penulis",
+    "ath-Thabaqat al-Kubra"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nSirah yang dibaca dunia hari ini."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh enam, episod tiga ratus lima puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Hisyam al-Himyari**, rahimahullah — penyusun Sirah Ibnu Hisyam."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir dan membesar di Basrah, berketurunan Himyar dari Yaman, dan pakar dalam bahasa serta nasab Arab."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "151 H: Wafat Ibnu Ishaq. 199 H: Asy-Syafi'i tiba di Mesir. 204 H: Asy-Syafi'i wafat. 218 H: Ibnu Hisyam wafat."
+  ],
+  [
+   "Sirah ibnu ishaq",
+   "0:42–0:56",
+   "Beliau mendengar sirah Ibnu Ishaq melalui muridnya, Ziyad al-Bakka'i, dan meneliti setiap riwayat."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ziyad al-Bakka'i, Ulama bahasa. Antara murid beliau: 'Abdurrahim al-Barqi, Perawi sirah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta sirah Nabi ﷺ."
+  ],
+  [
+   "Menyusun semula",
+   "1:00–1:20",
+   "Beliau menyusun semula sirah itu, membuang syair yang tidak sahih, meringkaskan yang tidak berkaitan, dan menambah huraian bahasa dan nasab."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Sirah Ibnu Ishaq yang asal banyak hilang. Yang sampai kepada kita hari ini ialah susunan Ibnu Hisyam, yang dikenali sebagai Sirah Ibnu Hisyam."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa berdusta atas namaku dengan sengaja, maka bersedialah tempat duduknya di neraka.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Di mesir",
+   "1:20–1:34",
+   "Beliau berpindah ke Fusthath, Mesir, bertemu Imam asy-Syafi'i dan bersyair bersamanya. Beliau juga mengarang at-Tijan."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Fusthath pada tahun dua ratus lapan belas Hijrah. Sirahnya dikenali sebagai Sirah Ibnu Hisyam, dibaca hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Menyaring sebelum menyampaikan 2. Menyempurnakan kerja guru 3. Sejarah perlu jujur dan tepat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Nun. Demi pena dan apa yang mereka tulis.\"* / /\nEpisod seterusnya: penulis ath-Thabaqat al-Kubra."
+  ]
+ ],
+ "pron": "**al-Himyari** (al-Him-ya-ri), **al-Bakka'i** (al-Bak-ka-'i), **at-Tijan** (at-Ti-jan).",
+ "notes": [
+  "Ibnu Hisyam al-Himyari; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 218 H di Fusthath (ada yang menyebut 213 H).",
+  "Bukan Ibnu Hisyam al-Anshari, ahli nahu (Episod 323).",
+  "Kisah pertemuan dengan asy-Syafi'i dinukil dalam Wafayat al-A'yan.",
+  "Hadis 'Sesiapa berdusta atas namaku…' riwayat al-Bukhari dan Muslim. Ayat al-Qalam 1."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); al-A'lam (az-Zirikli); Mu'jam al-Udaba' (Yaqut al-Hamawi).",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nPenyusun Sirah Ibnu Hisyam, kitab sirah Nabi ﷺ yang dibaca dunia hingga hari ini.\n\nInilah Imam Ibnu Hisyam al-Himyari rahimahullah.\n\n\"Nun. Demi pena dan apa yang mereka tulis.\" (Surah al-Qalam, ayat 1)\n\nSabda Rasulullah ﷺ: \"Sesiapa berdusta atas namaku dengan sengaja, maka bersedialah tempat duduknya di neraka.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); al-A'lam (az-Zirikli); Mu'jam al-Udaba' (Yaqut al-Hamawi). Wafayat al-A'yan (Ibnu Khallikan).\n\n💬 Tulis \"Shallallahu 'alaihi wasallam\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 36 · Episod 356\nIkuti untuk episod seterusnya.\n\n#ibnuhisyam #sirahnabi #sirahibnuhisyam #sejarahislam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penyusun Sirah: Ibnu Hisyam al-Himyari rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di Basrah lahirlah 'Abdul Malik bin Hisyam, keturunan Himyar.\n\nSyahdan disaringnya sirah Ibnu Ishaq, dibuang yang tiada sahih.\n\nHatta dikenallah sirah itu dengan namanya hingga akhir zaman.\n\n\"Nun. Demi pena dan apa yang mereka tulis.\"\n\nMengenal Ulama Dunia · Musim 36 · Episod 356\n#ibnuhisyam #hikayatulama #mengenalulama #sirah #sejarah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 356",
+  "ar": "عبد الملك بن هشام الحميري",
+  "t1": "Imam ",
+  "t2": "Ibnu Hisyam al-Himyari",
+  "tag": "Penyusun Sirah",
+  "years": "W. 218 H",
+  "doa": "rahimahullah",
+  "cam": [
+   39.52,
+   30.74,
+   1221
+  ],
+  "hl": [
+   "368",
+   "818"
+  ],
+  "pts": {
+   "Basrah": [
+    47.8,
+    30.5
+   ],
+   "Kufah": [
+    44.4,
+    32.03
+   ],
+   "Fusthath": [
+    31.25,
+    30.05
+   ]
+  },
+  "route": [
+   "Basrah",
+   "Kufah",
+   "Fusthath"
+  ],
+  "star": "Fusthath",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kufah": [
+    0,
+    30,
+    "center"
+   ],
+   "Fusthath": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

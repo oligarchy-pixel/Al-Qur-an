@@ -1,0 +1,654 @@
+{
+ "v": 2,
+ "n": 358,
+ "slug": "ep358-imam-al-baladzuri",
+ "epLabel": "MUSIM 36 · EPISOD 358",
+ "epTitle": "Episod 358",
+ "seriesSub": "Musim ketiga puluh enam · penulis Sirah dan Sejarah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Baladzuri",
+  "sub": "rahimahullah · Penulis Futuh al-Buldan",
+  "medal": "البلاذري",
+  "bioAr": "أحمد بن يحيى البلاذري"
+ },
+ "fullname": "Abu al-Hasan Ahmad bin Yahya bin Jabir al-Baladzuri al-Baghdadi",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Yahya"
+  ],
+  [
+   "Asal",
+   "Baghdad"
+  ],
+  [
+   "Wafat",
+   "279 H · Baghdad"
+  ],
+  [
+   "Kitab",
+   "Futuh al-Buldan"
+  ],
+  [
+   "Bidang",
+   "Sejarah, nasab"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Sejarah pembukaan",
+   "negeri-negeri",
+   "Islam."
+  ],
+  "globe": [
+   54.4,
+   28.3
+  ],
+  "points": [
+   [
+    44.36,
+    33.31
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · tempat membesar",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · mengumpul riwayat",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    42.6,
+    36.2
+   ],
+   "label": "Utara Iraq · menjejak sejarah",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 279 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   28.3,
+   330
+  ],
+  [
+   12.2,
+   49.38,
+   30.8,
+   330
+  ],
+  [
+   13.6,
+   44.36,
+   33.76,
+   330
+  ],
+  [
+   14.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   41.4,
+   44.36,
+   33.76,
+   5700
+  ],
+  [
+   42.4,
+   40.33,
+   33.41,
+   1489
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   60.2,
+   39.45,
+   34.86,
+   1693
+  ],
+  [
+   61.8,
+   42.6,
+   36.65,
+   5600
+  ],
+  [
+   94,
+   42.6,
+   36.65,
+   6000
+  ],
+  [
+   94.8,
+   43.48,
+   34.76,
+   2786
+  ],
+  [
+   95.6,
+   44.36,
+   33.76,
+   5400
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BAGHDAD",
+   "items": [
+    [
+     21.5,
+     "Membesar di Baghdad"
+    ],
+    [
+     29.9,
+     "Tahun lahirnya tidak tercatat"
+    ],
+    [
+     38.4,
+     "Mahir bahasa Arab dan Parsi"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "GURU-GURU",
+   "items": [
+    [
+     43.6,
+     "★ Murid Ibnu Sa'd"
+    ],
+    [
+     48.2,
+     "Dan al-Mada'ini, pakar sejarah"
+    ],
+    [
+     52.8,
+     "Mengembara ke Damsyik dan Hims"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "FUTUH AL-BULDAN",
+   "items": [
+    [
+     61.8,
+     "★ Menulis sejarah pembukaan negeri-negeri"
+    ],
+    [
+     69.1,
+     "Dari Hijaz hingga Sind"
+    ],
+    [
+     76.4,
+     "Menyebut tarikh, cukai dan pembinaan kota"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "ANSAB AL-ASYRAF",
+   "items": [
+    [
+     80.5,
+     "Kitab nasab dan sejarah tokoh"
+    ],
+    [
+     85.5,
+     "Sahabat istana khalifah al-Mutawakkil"
+    ],
+    [
+     90.4,
+     "Guru kepada Ibnu al-Mu'tazz"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Baghdad, 279 H"
+    ],
+    [
+     98.8,
+     "Namanya dikaitkan dengan buah balazur"
+    ],
+    [
+     103.2,
+     "★ Rujukan utama sejarah pembukaan Islam"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "230 H",
+     "Wafat Ibnu Sa'd, gurunya"
+    ],
+    [
+     "232 H",
+     "Al-Mutawakkil menjadi khalifah"
+    ],
+    [
+     "±255 H",
+     "Menulis Futuh al-Buldan",
+     1
+    ],
+    [
+     "279 H",
+     "Al-Baladzuri wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Muhammad bin Sa'd|Baghdad",
+    "'Ali al-Mada'ini|Baghdad"
+   ],
+   "murid": [
+    "'Abdullah bin al-Mu'tazz|Baghdad",
+    "Perawi sejarah|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Nama al-Baladzuri dikaitkan dengan buah balazur, yang dahulu dipercayai dapat menguatkan ingatan.",
+   "src": "— Mu'jam al-Udaba' (Yaqut al-Hamawi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "فتوح البلدان",
+   "tr": "\"Pembukaan negeri-negeri\" — sejarah perluasan Islam dari Hijaz hingga Sind.",
+   "src": "Al-Baladzuri"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ|صَدَقَةٍ جَارِيَةٍ أَوْ عِلْمٍ يُنْتَفَعُ بِهِ|أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
+   "tr": "\"Apabila manusia mati, terputuslah amalnya kecuali tiga: sedekah jariah, ilmu yang dimanfaatkan, atau anak soleh yang mendoakannya.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "فتوح|البلدان",
+     "Futuh al-Buldan",
+     "Pembukaan negeri",
+     0
+    ],
+    [
+     "أنساب|الأشراف",
+     "Ansab al-Asyraf",
+     "Nasab dan tokoh",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Sejarah ialah pengajaran",
+    "Kenali nasab untuk saling mengenal",
+    "Ilmu sejarah dikumpul dengan kembara"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 200,
+  "end": 279,
+  "unit": "H",
+  "markers": [
+   [
+    200,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    279,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   200,
+   232,
+   279
+  ],
+  "keys": [
+   [
+    0,
+    200
+   ],
+   [
+    21,
+    200
+   ],
+   [
+    34,
+    225
+   ],
+   [
+    43.6,
+    232
+   ],
+   [
+    61.8,
+    255
+   ],
+   [
+    80.5,
+    265
+   ],
+   [
+    94.5,
+    279
+   ],
+   [
+    120,
+    279
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "sirah Nabi ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ"
+  ],
+  "tr": [
+   "\"Sesungguhnya yang paling mulia",
+   "di antara kamu di sisi Allah",
+   "ialah yang paling bertakwa.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hujurat, ayat 13",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); al-A'lam (az-Zirikli); Mu'jam al-Udaba' (Yaqut al-Hamawi).",
+  "next": {
+   "label": "EPISOD 359",
+   "lines": [
+    "Ahli sejarah",
+    "dari Mosul"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nSejarah pembukaan negeri-negeri Islam."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh enam, episod tiga ratus lima puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Baladzuri**, rahimahullah — penulis Futuh al-Buldan."
+  ],
+  [
+   "Anak baghdad",
+   "0:21–0:42",
+   "Beliau membesar di Baghdad. Tahun lahirnya tidak tercatat. Beliau mahir dalam bahasa Arab dan Parsi."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "230 H: Wafat Ibnu Sa'd, gurunya. 232 H: Al-Mutawakkil menjadi khalifah. ±255 H: Menulis Futuh al-Buldan. 279 H: Al-Baladzuri wafat."
+  ],
+  [
+   "Guru-guru",
+   "0:42–0:56",
+   "Beliau murid Ibnu Sa'd dan al-Mada'ini, pakar sejarah, dan mengembara ke Damsyik dan Hims mengumpul riwayat."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Muhammad bin Sa'd, 'Ali al-Mada'ini. Antara murid beliau: 'Abdullah bin al-Mu'tazz, Perawi sejarah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta sirah Nabi ﷺ."
+  ],
+  [
+   "Futuh al-buldan",
+   "1:00–1:20",
+   "Beliau menulis Futuh al-Buldan, sejarah pembukaan negeri-negeri dari Hijaz hingga Sind, menyebut tarikh, cukai dan pembinaan kota."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Nama al-Baladzuri dikaitkan dengan buah balazur, yang dahulu dipercayai dapat menguatkan ingatan."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Apabila manusia mati, terputuslah amalnya kecuali tiga: sedekah jariah, ilmu yang dimanfaatkan, atau anak soleh yang mendoakannya.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Ansab al-asyraf",
+   "1:20–1:34",
+   "Beliau juga menulis Ansab al-Asyraf, kitab nasab dan sejarah tokoh. Beliau sahabat istana khalifah al-Mutawakkil dan guru kepada Ibnu al-Mu'tazz."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Baghdad pada tahun dua ratus tujuh puluh sembilan Hijrah. Kitabnya rujukan utama sejarah pembukaan Islam."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Sejarah ialah pengajaran 2. Kenali nasab untuk saling mengenal 3. Ilmu sejarah dikumpul dengan kembara"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"* / /\nEpisod seterusnya: ahli sejarah dari Mosul."
+  ]
+ ],
+ "pron": "**al-Baladzuri** (al-Ba-la-dzu-ri), **Futuh al-Buldan** (Fu-tuh al-Bul-dan), **balazur** (ba-la-zur).",
+ "notes": [
+  "Al-Baladzuri; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 279 H di Baghdad.",
+  "Kaitan nama dengan buah balazur dinukil dalam Mu'jam al-Udaba'; ada riwayat yang mengaitkannya dengan datuknya.",
+  "Tahun penulisan Futuh al-Buldan dalam garis masa ialah anggaran.",
+  "Hadis 'Apabila manusia mati…' riwayat Muslim. Ayat al-Hujurat 13."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); al-A'lam (az-Zirikli); Mu'jam al-Udaba' (Yaqut al-Hamawi).",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nPenulis Futuh al-Buldan, sejarah pembukaan negeri-negeri Islam dari Hijaz hingga Sind.\n\nInilah Imam al-Baladzuri rahimahullah.\n\n\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\" (Surah al-Hujurat, ayat 13)\n\nSabda Rasulullah ﷺ: \"Apabila manusia mati, terputuslah amalnya kecuali tiga: sedekah jariah, ilmu yang dimanfaatkan, atau anak soleh yang mendoakannya.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); al-A'lam (az-Zirikli); Mu'jam al-Udaba' (Yaqut al-Hamawi).\n\n💬 Tulis \"Shallallahu 'alaihi wasallam\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 36 · Episod 358\nIkuti untuk episod seterusnya.\n\n#albaladzuri #futuhalbuldan #sejarahislam #baghdad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penulis Futuh al-Buldan: Imam al-Baladzuri rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di Baghdad ada seorang alim bernama Ahmad bin Yahya, murid Ibnu Sa'd.\n\nSyahdan ditulisnya sejarah pembukaan negeri-negeri dari Hijaz hingga Sind.\n\nHatta kitabnya menjadi rujukan sekalian ahli sejarah.\n\n\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"\n\nMengenal Ulama Dunia · Musim 36 · Episod 358\n#baladzuri #hikayatulama #mengenalulama #sejarah #baghdad"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 358",
+  "ar": "أحمد بن يحيى البلاذري",
+  "t1": "Imam ",
+  "t2": "al-Baladzuri",
+  "tag": "Penulis Futuh al-Buldan",
+  "years": "W. 279 H",
+  "doa": "rahimahullah",
+  "cam": [
+   40.33,
+   34.46,
+   1866
+  ],
+  "hl": [
+   "368",
+   "760"
+  ],
+  "pts": {
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Iraq": [
+    42.6,
+    36.2
+   ]
+  },
+  "route": [
+   "Baghdad",
+   "Damsyik",
+   "Iraq"
+  ],
+  "star": "Iraq",
+  "off": {
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ],
+   "Damsyik": [
+    0,
+    30,
+    "center"
+   ],
+   "Iraq": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

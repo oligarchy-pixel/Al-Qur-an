@@ -1,0 +1,625 @@
+{
+ "v": 2,
+ "n": 348,
+ "slug": "ep348-imam-abu-hamid-al-isfarayini",
+ "epLabel": "MUSIM 35 · EPISOD 348",
+ "epTitle": "Episod 348",
+ "seriesSub": "Musim ketiga puluh lima · penjaga Mazhab Syafi'i",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Abu Hamid al-Isfarayini",
+  "sub": "rahimahullah · Imam Syafi'iyyah di Baghdad",
+  "medal": "أبو حامد",
+  "bioAr": "أبو حامد الإسفراييني"
+ },
+ "fullname": "Abu Hamid Ahmad bin Muhammad bin Ahmad al-Isfarayini",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "344 H · Isfarayin"
+  ],
+  [
+   "Wafat",
+   "406 H · Baghdad"
+  ],
+  [
+   "Kitab",
+   "At-Ta'liqah al-Kubra"
+  ],
+  [
+   "Murid",
+   "Al-Mawardi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Belajar",
+   "di bawah lampu",
+   "pengawal malam."
+  ],
+  "globe": [
+   67.5,
+   32.1
+  ],
+  "points": [
+   [
+    57.51,
+    37.07
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    57.51,
+    37.07
+   ],
+   "label": "Isfarayin, Khurasan · tempat lahir",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · tiba 364 H",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · memimpin halaqah",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 406 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   67.5,
+   32.1,
+   330
+  ],
+  [
+   12.2,
+   62.5,
+   34.59,
+   330
+  ],
+  [
+   13.6,
+   57.51,
+   37.52,
+   330
+  ],
+  [
+   14.8,
+   57.51,
+   37.52,
+   5600
+  ],
+  [
+   41.4,
+   57.51,
+   37.52,
+   5700
+  ],
+  [
+   42.4,
+   50.94,
+   35.19,
+   956
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   61.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   94,
+   44.36,
+   33.76,
+   6000
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ISFARAYIN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Isfarayin, Khurasan, 344 H"
+    ],
+    [
+     29.9,
+     "Datang ke Baghdad pada usia muda, 364 H"
+    ],
+    [
+     38.4,
+     "Miskin tetapi bersemangat"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "PENGAWAL MALAM",
+   "items": [
+    [
+     43.6,
+     "★ Bekerja sebagai pengawal lorong"
+    ],
+    [
+     48.2,
+     "Mengulang kaji di bawah lampu pengawal"
+    ],
+    [
+     52.8,
+     "Berguru kepada ad-Dariki"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "IMAM BAGHDAD",
+   "items": [
+    [
+     61.8,
+     "Memimpin Syafi'iyyah di Baghdad"
+    ],
+    [
+     69.1,
+     "★ Halaqahnya dihadiri ratusan faqih"
+    ],
+    [
+     76.4,
+     "Dihormati khalifah dan rakyat"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TA'LIQAH AGUNG",
+   "items": [
+    [
+     80.5,
+     "Menulis at-Ta'liqah al-Kubra"
+    ],
+    [
+     85.5,
+     "Syarah Mukhtashar al-Muzani"
+    ],
+    [
+     90.4,
+     "Al-Mawardi antara muridnya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Baghdad, 406 H"
+    ],
+    [
+     98.8,
+     "Dalam usia 62 tahun"
+    ],
+    [
+     103.2,
+     "★ Imam jalur ulama Iraq"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "344 H",
+     "Lahir di Isfarayin",
+     1
+    ],
+    [
+     "364 H",
+     "Tiba di Baghdad"
+    ],
+    [
+     "±390 H",
+     "Memimpin Syafi'iyyah Iraq",
+     1
+    ],
+    [
+     "406 H",
+     "Abu Hamid wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu al-Qasim ad-Dariki|Baghdad",
+    "Ibnu al-Marzuban|Baghdad"
+   ],
+   "murid": [
+    "Al-Mawardi|Baghdad",
+    "Sulaim ar-Razi|Syam"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ketika muda dan miskin di Baghdad, Abu Hamid bekerja sebagai pengawal lorong, dan mengulang kaji pelajarannya di bawah cahaya lampu pengawal.",
+   "src": "— Thabaqat asy-Syafi'iyyah al-Kubra; Tarikh Baghdad"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA PARA ULAMA",
+   "ar": "انتهت إليه رياسة الدنيا والدين ببغداد",
+   "tr": "\"Kepimpinan dunia dan agama di Baghdad berakhir kepadanya.\"",
+   "src": "Thabaqat asy-Syafi'iyyah"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "فَضْلُ الْعَالِمِ عَلَى الْعَابِدِ|كَفَضْلِي عَلَى أَدْنَاكُمْ",
+   "tr": "\"Kelebihan orang berilmu atas ahli ibadah seperti kelebihanku atas orang yang paling rendah di antara kamu.\"",
+   "src": "— Hadis riwayat at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "التعليقة|الكبرى",
+     "At-Ta'liqah al-Kubra",
+     "Syarah al-Muzani",
+     0
+    ],
+    [
+     "الرونق",
+     "Ar-Raunaq",
+     "Fiqh",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 62,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "344 – 406 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Kemiskinan bukan alasan berhenti belajar",
+    "Gunakan setiap peluang untuk ilmu",
+    "Dari pengawal lorong menjadi imam"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 344,
+  "end": 406,
+  "unit": "H",
+  "markers": [
+   [
+    344,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    406,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   344,
+   364,
+   406
+  ],
+  "keys": [
+   [
+    0,
+    344
+   ],
+   [
+    21,
+    344
+   ],
+   [
+    34,
+    355
+   ],
+   [
+    43.6,
+    364
+   ],
+   [
+    61.8,
+    390
+   ],
+   [
+    80.5,
+    400
+   ],
+   [
+    94.5,
+    406
+   ],
+   [
+    120,
+    406
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ"
+  ],
+  "tr": [
+   "\"Allah meninggikan",
+   "orang beriman dan orang berilmu",
+   "beberapa darjat.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Mujadilah, ayat 11",
+  "ruj": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi). Tarikh Baghdad (al-Khathib).",
+  "next": {
+   "label": "EPISOD 349",
+   "lines": [
+    "Tukang kunci",
+    "yang menjadi imam"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nBelajar di bawah lampu pengawal malam."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lima, episod tiga ratus empat puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Abu Hamid al-Isfarayini**, rahimahullah — imam Syafi'iyyah di Baghdad."
+  ],
+  [
+   "Anak isfarayin",
+   "0:21–0:42",
+   "Beliau lahir di Isfarayin, Khurasan, pada tahun tiga ratus empat puluh empat Hijrah, lalu datang ke Baghdad pada usia muda. Beliau miskin tetapi bersemangat."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "344 H: Lahir di Isfarayin. 364 H: Tiba di Baghdad. ±390 H: Memimpin Syafi'iyyah Iraq. 406 H: Abu Hamid wafat."
+  ],
+  [
+   "Pengawal malam",
+   "0:42–0:56",
+   "Beliau bekerja sebagai pengawal lorong dan mengulang kaji di bawah lampu pengawal, sambil berguru kepada ad-Dariki."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu al-Qasim ad-Dariki, Ibnu al-Marzuban. Antara murid beliau: Al-Mawardi, Sulaim ar-Razi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Imam baghdad",
+   "1:00–1:20",
+   "Beliau kemudian memimpin ulama Syafi'iyyah di Baghdad. Halaqahnya dihadiri ratusan faqih, dan beliau dihormati khalifah dan rakyat."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ketika muda dan miskin di Baghdad, Abu Hamid bekerja sebagai pengawal lorong, dan mengulang kaji pelajarannya di bawah cahaya lampu pengawal."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Kelebihan orang berilmu atas ahli ibadah seperti kelebihanku atas orang yang paling rendah di antara kamu.\" (Hadis riwayat at-Tirmizi)"
+  ],
+  [
+   "Ta'liqah agung",
+   "1:20–1:34",
+   "Beliau menulis at-Ta'liqah al-Kubra, syarah Mukhtashar al-Muzani. Al-Mawardi antara muridnya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Baghdad pada tahun empat ratus enam Hijrah. Beliaulah imam jalur ulama Iraq dalam mazhab Syafi'i."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Kemiskinan bukan alasan berhenti belajar 2. Gunakan setiap peluang untuk ilmu 3. Dari pengawal lorong menjadi imam"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"* / /\nEpisod seterusnya: tukang kunci yang menjadi imam."
+  ]
+ ],
+ "pron": "**Isfarayin** (Is-fa-ra-yin), **at-Ta'liqah** (at-Ta'-li-qah), **ad-Dariki** (ad-Da-ri-ki).",
+ "notes": [
+  "Abu Hamid al-Isfarayini; lahir 344 H; wafat 406 H di Baghdad.",
+  "Kisah pengawal lorong dinukil dalam Thabaqat as-Subki; jumlah faqih dalam halaqahnya disebut 300 hingga 700.",
+  "Hadis kelebihan orang alim riwayat at-Tirmizi. Ayat al-Mujadilah 11."
+ ],
+ "refs": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nDari pengawal lorong yang belajar di bawah lampu jalan, menjadi imam Syafi'iyyah di Baghdad.\n\nInilah Imam Abu Hamid al-Isfarayini rahimahullah.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\" (Surah al-Mujadilah, ayat 11)\n\nSabda Rasulullah ﷺ: \"Kelebihan orang berilmu atas ahli ibadah seperti kelebihanku atas orang yang paling rendah di antara kamu.\" (Hadis riwayat at-Tirmizi)\n\n📚 Rujukan: Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi). Tarikh Baghdad (al-Khathib).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 35 · Episod 348\nIkuti untuk episod seterusnya.\n\n#abuhamid #isfarayini #mazhabsyafii #baghdad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Syafi'iyyah di Baghdad: Abu Hamid al-Isfarayini rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula datanglah Ahmad dari Isfarayin ke Baghdad dalam keadaan miskin.\n\nSyahdan menjadi pengawal lorong ia, mengulang kaji di bawah pelita pengawal.\n\nHatta jadilah ia imam sekalian Syafi'iyyah di Baghdad.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 35 · Episod 348\n#abuhamid #hikayatulama #mengenalulama #syafii #baghdad"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 348",
+  "ar": "أبو حامد الإسفراييني",
+  "t1": "Imam ",
+  "t2": "Abu Hamid al-Isfarayini",
+  "tag": "Imam Syafi'iyyah Baghdad",
+  "years": "344 – 406 H",
+  "doa": "rahimahullah",
+  "cam": [
+   50.94,
+   34.89,
+   1418
+  ],
+  "hl": [
+   "364",
+   "368"
+  ],
+  "pts": {
+   "Isfarayin": [
+    57.51,
+    37.07
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ]
+  },
+  "route": [
+   "Isfarayin",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Isfarayin": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

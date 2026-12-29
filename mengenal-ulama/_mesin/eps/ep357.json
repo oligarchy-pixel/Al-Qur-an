@@ -1,0 +1,648 @@
+{
+ "v": 2,
+ "n": 357,
+ "slug": "ep357-imam-ibnu-sad",
+ "epLabel": "MUSIM 36 · EPISOD 357",
+ "epTitle": "Episod 357",
+ "seriesSub": "Musim ketiga puluh enam · penulis Sirah dan Sejarah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Sa'd",
+  "sub": "rahimahullah · Penulis ath-Thabaqat al-Kubra",
+  "medal": "ابن سعد",
+  "bioAr": "محمد بن سعد بن منيع"
+ },
+ "fullname": "Abu 'Abdillah Muhammad bin Sa'd bin Mani' al-Hasyimi al-Basri",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Sa'd"
+  ],
+  [
+   "Lahir",
+   "168 H · Basrah"
+  ],
+  [
+   "Wafat",
+   "230 H · Baghdad"
+  ],
+  [
+   "Gelaran",
+   "Katib al-Waqidi"
+  ],
+  [
+   "Kitab",
+   "Ath-Thabaqat al-Kubra"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Ribuan sahabat",
+   "dan tabi'in",
+   "dalam satu kitab."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.8,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · mengumpul riwayat",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · menulis ath-Thabaqat",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 230 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.8,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.8,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.8,
+   30.95,
+   5700
+  ],
+  [
+   42.4,
+   43.7,
+   27.48,
+   1232
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   41.98,
+   28.89,
+   1246
+  ],
+  [
+   61.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   94,
+   44.36,
+   33.76,
+   6000
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, 168 H"
+    ],
+    [
+     29.9,
+     "Maula Bani Hasyim"
+    ],
+    [
+     38.4,
+     "Menuntut hadis sejak muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KATIB AL-WAQIDI",
+   "items": [
+    [
+     43.6,
+     "★ Menjadi penulis kepada al-Waqidi"
+    ],
+    [
+     48.2,
+     "Digelar Katib al-Waqidi"
+    ],
+    [
+     52.8,
+     "Belajar juga daripada Ibnu 'Uyainah dan Waki'"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "ATH-THABAQAT",
+   "items": [
+    [
+     61.8,
+     "★ Menulis ath-Thabaqat al-Kubra"
+    ],
+    [
+     69.1,
+     "Biografi sahabat dan tabi'in mengikut generasi"
+    ],
+    [
+     76.4,
+     "Dari Madinah hingga Khurasan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "JILID PARA WANITA",
+   "items": [
+    [
+     80.5,
+     "Satu jilid khusus tentang para sahabiyyah"
+    ],
+    [
+     85.5,
+     "★ Rujukan utama sejarah wanita Islam"
+    ],
+    [
+     90.4,
+     "Dinilai thiqah oleh ulama"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Baghdad, 230 H"
+    ],
+    [
+     98.8,
+     "Dalam usia 62 tahun"
+    ],
+    [
+     103.2,
+     "★ Ensiklopedia generasi awal Islam"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "168 H",
+     "Lahir di Basrah",
+     1
+    ],
+    [
+     "207 H",
+     "Wafat al-Waqidi, gurunya"
+    ],
+    [
+     "218 H",
+     "Bermula fitnah mihnah"
+    ],
+    [
+     "230 H",
+     "Ibnu Sa'd wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Muhammad bin 'Umar al-Waqidi|Baghdad",
+    "Sufyan bin 'Uyainah|Makkah"
+   ],
+   "murid": [
+    "Ibnu Abi ad-Dunya|Baghdad",
+    "Al-Baladzuri|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ath-Thabaqat al-Kubra karya Ibnu Sa'd mengandungi satu jilid khusus tentang para sahabiyyah dan wanita tabi'in, antara rujukan terawal sejarah wanita Islam.",
+   "src": "— Ath-Thabaqat al-Kubra"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "PENILAIAN ULAMA",
+   "ar": "كان من أهل العلم والفضل والفهم",
+   "tr": "\"Beliau termasuk ahli ilmu, kelebihan dan kefahaman.\"",
+   "src": "Al-Khathib al-Baghdadi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِنَّ الْعُلَمَاءَ وَرَثَةُ الْأَنْبِيَاءِ",
+   "tr": "\"Sesungguhnya para ulama ialah pewaris para nabi.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الطبقات|الكبرى",
+     "Ath-Thabaqat al-Kubra",
+     "Biografi generasi",
+     0
+    ],
+    [
+     "الطبقات|الصغرى",
+     "Ath-Thabaqat ash-Shughra",
+     "Ringkasan",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 62,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "168 – 230 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Mengenang generasi terdahulu",
+    "Wanita juga pewaris ilmu",
+    "Menyusun ilmu dengan tertib"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 168,
+  "end": 230,
+  "unit": "H",
+  "markers": [
+   [
+    168,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    230,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   168,
+   207,
+   218,
+   230
+  ],
+  "keys": [
+   [
+    0,
+    168
+   ],
+   [
+    21,
+    168
+   ],
+   [
+    34,
+    185
+   ],
+   [
+    43.6,
+    200
+   ],
+   [
+    61.8,
+    207
+   ],
+   [
+    80.5,
+    218
+   ],
+   [
+    94.5,
+    230
+   ],
+   [
+    120,
+    230
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "sirah Nabi ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ"
+  ],
+  "tr": [
+   "\"Wahai Tuhan kami, ampunilah kami",
+   "dan saudara-saudara kami",
+   "yang mendahului kami dalam iman.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hasyr, ayat 10",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); al-A'lam (az-Zirikli); Mu'jam al-Udaba' (Yaqut al-Hamawi). Tarikh Baghdad (al-Khathib).",
+  "next": {
+   "label": "EPISOD 358",
+   "lines": [
+    "Penulis",
+    "Futuh al-Buldan"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nRibuan sahabat dan tabi'in dalam satu kitab."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh enam, episod tiga ratus lima puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Sa'd**, rahimahullah — penulis ath-Thabaqat al-Kubra."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah pada tahun seratus enam puluh lapan Hijrah, maula Bani Hasyim, dan menuntut hadis sejak muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "168 H: Lahir di Basrah. 207 H: Wafat al-Waqidi, gurunya. 218 H: Bermula fitnah mihnah. 230 H: Ibnu Sa'd wafat."
+  ],
+  [
+   "Katib al-waqidi",
+   "0:42–0:56",
+   "Beliau menjadi penulis kepada al-Waqidi hingga digelar Katib al-Waqidi, dan belajar juga daripada Ibnu 'Uyainah dan Waki'."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Muhammad bin 'Umar al-Waqidi, Sufyan bin 'Uyainah. Antara murid beliau: Ibnu Abi ad-Dunya, Al-Baladzuri."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta sirah Nabi ﷺ."
+  ],
+  [
+   "Ath-thabaqat",
+   "1:00–1:20",
+   "Beliau menulis ath-Thabaqat al-Kubra, biografi sahabat dan tabi'in mengikut generasi, dari Madinah hingga Khurasan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ath-Thabaqat al-Kubra karya Ibnu Sa'd mengandungi satu jilid khusus tentang para sahabiyyah dan wanita tabi'in, antara rujukan terawal sejarah wanita Islam."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya para ulama ialah pewaris para nabi.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Jilid para wanita",
+   "1:20–1:34",
+   "Satu jilid khusus beliau tuliskan tentang para sahabiyyah, menjadi rujukan utama sejarah wanita Islam. Ulama menilainya thiqah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Baghdad pada tahun dua ratus tiga puluh Hijrah. Kitabnya menjadi ensiklopedia generasi awal Islam."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Mengenang generasi terdahulu 2. Wanita juga pewaris ilmu 3. Menyusun ilmu dengan tertib"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\"* / /\nEpisod seterusnya: penulis Futuh al-Buldan."
+  ]
+ ],
+ "pron": "**Ibnu Sa'd** (Ib-nu Sa'd), **ath-Thabaqat** (ath-Tha-ba-qat), **al-Waqidi** (al-Wa-qi-di).",
+ "notes": [
+  "Ibnu Sa'd; lahir 168 H di Basrah; wafat 230 H di Baghdad.",
+  "Penilaian al-Khathib dinukil dalam Tarikh Baghdad.",
+  "Al-Waqidi dikritik ulama hadis dalam periwayatan, tetapi Ibnu Sa'd sendiri dinilai thiqah.",
+  "Hadis 'Ulama pewaris para nabi' riwayat Abu Dawud dan at-Tirmizi. Ayat al-Hasyr 10."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); al-A'lam (az-Zirikli); Mu'jam al-Udaba' (Yaqut al-Hamawi).",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nPenulis ath-Thabaqat al-Kubra, ensiklopedia sahabat, tabi'in dan para sahabiyyah.\n\nInilah Imam Ibnu Sa'd rahimahullah.\n\n\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\" (Surah al-Hasyr, ayat 10)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya para ulama ialah pewaris para nabi.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); al-A'lam (az-Zirikli); Mu'jam al-Udaba' (Yaqut al-Hamawi). Tarikh Baghdad (al-Khathib).\n\n💬 Tulis \"Shallallahu 'alaihi wasallam\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 36 · Episod 357\nIkuti untuk episod seterusnya.\n\n#ibnusad #thabaqat #sahabat #sejarahislam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penulis ath-Thabaqat: Muhammad bin Sa'd rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di Basrah lahirlah Muhammad bin Sa'd, lalu menjadi penulis kepada al-Waqidi.\n\nSyahdan dihimpunnya riwayat ribuan sahabat dan tabi'in mengikut tingkatan.\n\nHatta kitabnya menjadi khazanah generasi awal Islam.\n\n\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\"\n\nMengenal Ulama Dunia · Musim 36 · Episod 357\n#ibnusad #hikayatulama #mengenalulama #sejarah #sahabat"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 357",
+  "ar": "محمد بن سعد بن منيع",
+  "t1": "Imam ",
+  "t2": "Ibnu Sa'd",
+  "tag": "Penulis ath-Thabaqat",
+  "years": "168 – 230 H",
+  "doa": "rahimahullah",
+  "cam": [
+   43.7,
+   28.59,
+   1539
+  ],
+  "hl": [
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Basrah": [
+    47.8,
+    30.5
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ]
+  },
+  "route": [
+   "Basrah",
+   "Madinah",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

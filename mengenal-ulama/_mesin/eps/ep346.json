@@ -1,0 +1,631 @@
+{
+ "v": 2,
+ "n": 346,
+ "slug": "ep346-imam-ibnu-suraij",
+ "epLabel": "MUSIM 35 · EPISOD 346",
+ "epTitle": "Episod 346",
+ "seriesSub": "Musim ketiga puluh lima · penjaga Mazhab Syafi'i",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Suraij",
+  "sub": "rahimahullah · Helang putih mazhab Syafi'i",
+  "medal": "ابن سريج",
+  "bioAr": "أحمد بن عمر بن سريج"
+ },
+ "fullname": "Abu al-'Abbas Ahmad bin 'Umar bin Suraij al-Baghdadi",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin 'Umar"
+  ],
+  [
+   "Lahir",
+   "±249 H · Baghdad"
+  ],
+  [
+   "Wafat",
+   "306 H · Baghdad"
+  ],
+  [
+   "Gelaran",
+   "Al-Baz al-Asyhab"
+  ],
+  [
+   "Jawatan",
+   "Qadhi Syiraz"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Disebut",
+   "mujaddid",
+   "kurun ketiga."
+  ],
+  "globe": [
+   54.4,
+   28.3
+  ],
+  "points": [
+   [
+    44.36,
+    33.31
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · berguru kepada al-Anmathi",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    52.53,
+    29.61
+   ],
+   "label": "Syiraz · qadhi",
+   "hl": "364"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 306 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   28.3,
+   330
+  ],
+  [
+   12.2,
+   49.38,
+   30.8,
+   330
+  ],
+  [
+   13.6,
+   44.36,
+   33.76,
+   330
+  ],
+  [
+   14.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   41.4,
+   44.36,
+   33.76,
+   5700
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   60.2,
+   48.45,
+   31.46,
+   1367
+  ],
+  [
+   61.8,
+   52.53,
+   30.06,
+   5600
+  ],
+  [
+   94,
+   52.53,
+   30.06,
+   6000
+  ],
+  [
+   94.8,
+   48.45,
+   31.46,
+   1367
+  ],
+  [
+   95.6,
+   44.36,
+   33.76,
+   5400
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BAGHDAD",
+   "items": [
+    [
+     21.5,
+     "Lahir di Baghdad, sekitar 249 H"
+    ],
+    [
+     29.9,
+     "Menuntut ilmu sejak kecil"
+    ],
+    [
+     38.4,
+     "Cerdas dan petah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "GURU-GURU",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada Abu al-Qasim al-Anmathi"
+    ],
+    [
+     48.2,
+     "Murid kepada murid al-Muzani"
+    ],
+    [
+     52.8,
+     "Belajar hadis daripada az-Za'farani"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HELANG PUTIH",
+   "items": [
+    [
+     61.8,
+     "★ Digelar al-Baz al-Asyhab, helang putih"
+    ],
+    [
+     69.1,
+     "Berdebat dengan Muhammad bin Dawud azh-Zhahiri"
+    ],
+    [
+     76.4,
+     "Hujahnya tajam dan sopan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "QADHI DAN PENGARANG",
+   "items": [
+    [
+     80.5,
+     "Menjadi qadhi di Syiraz"
+    ],
+    [
+     85.5,
+     "Dikisahkan mengarang sekitar empat ratus karya"
+    ],
+    [
+     90.4,
+     "Menyebarkan mazhab ke seluruh dunia"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Baghdad, 306 H"
+    ],
+    [
+     98.8,
+     "Dalam usia sekitar 57 tahun"
+    ],
+    [
+     103.2,
+     "★ Disebut mujaddid kurun ketiga"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±249 H",
+     "Lahir di Baghdad",
+     1
+    ],
+    [
+     "264 H",
+     "Wafat al-Muzani"
+    ],
+    [
+     "±290 H",
+     "Qadhi di Syiraz"
+    ],
+    [
+     "306 H",
+     "Ibnu Suraij wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu al-Qasim al-Anmathi|Baghdad",
+    "Al-Hasan az-Za'farani|Baghdad"
+   ],
+   "murid": [
+    "Abu Ishaq al-Marwazi|Baghdad",
+    "Al-Qaffal asy-Syasyi|Syasy"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Sebahagian ulama menyebut Ibnu Suraij sebagai mujaddid kurun ketiga Hijrah, sebagaimana 'Umar bin 'Abdul 'Aziz pada kurun pertama dan asy-Syafi'i pada kurun kedua.",
+   "src": "— Thabaqat asy-Syafi'iyyah al-Kubra"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "GELARAN BELIAU",
+   "ar": "الباز الأشهب",
+   "tr": "\"Helang putih\" — gelaran kerana ketajaman hujahnya.",
+   "src": "Thabaqat asy-Syafi'iyyah"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِنَّ اللَّهَ يَبْعَثُ لِهَذِهِ الْأُمَّةِ عَلَى رَأْسِ كُلِّ مِائَةِ سَنَةٍ|مَنْ يُجَدِّدُ لَهَا دِينَهَا",
+   "tr": "\"Sesungguhnya Allah mengutus bagi umat ini pada setiap penghujung seratus tahun, orang yang memperbaharui agamanya.\"",
+   "src": "— Hadis riwayat Abu Dawud"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الودائع",
+     "Al-Wada'i'",
+     "Fiqh",
+     0
+    ],
+    [
+     "الرد على|ابن داود",
+     "Jawapan kepada Ibnu Dawud",
+     "Munazarah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Berdebat dengan ilmu dan adab",
+    "Memperbaharui kefahaman agama",
+    "Karya yang banyak lahir daripada usia yang pendek"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 249,
+  "end": 306,
+  "unit": "H",
+  "markers": [
+   [
+    249,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    306,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   249,
+   264,
+   306
+  ],
+  "keys": [
+   [
+    0,
+    249
+   ],
+   [
+    21,
+    249
+   ],
+   [
+    34,
+    260
+   ],
+   [
+    43.6,
+    264
+   ],
+   [
+    61.8,
+    290
+   ],
+   [
+    80.5,
+    300
+   ],
+   [
+    94.5,
+    306
+   ],
+   [
+    120,
+    306
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ"
+  ],
+  "tr": [
+   "\"Serulah ke jalan Tuhanmu",
+   "dengan hikmah",
+   "dan nasihat yang baik.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 125",
+  "ruj": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 347",
+   "lines": [
+    "Penyebar mazhab",
+    "di Asia Tengah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nDisebut mujaddid kurun ketiga."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lima, episod tiga ratus empat puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Suraij**, rahimahullah — helang putih mazhab Syafi'i."
+  ],
+  [
+   "Anak baghdad",
+   "0:21–0:42",
+   "Beliau lahir di Baghdad sekitar tahun dua ratus empat puluh sembilan Hijrah, menuntut ilmu sejak kecil, cerdas dan petah."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±249 H: Lahir di Baghdad. 264 H: Wafat al-Muzani. ±290 H: Qadhi di Syiraz. 306 H: Ibnu Suraij wafat."
+  ],
+  [
+   "Guru-guru",
+   "0:42–0:56",
+   "Beliau berguru kepada Abu al-Qasim al-Anmathi, murid kepada murid al-Muzani, dan belajar hadis daripada az-Za'farani."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu al-Qasim al-Anmathi, Al-Hasan az-Za'farani. Antara murid beliau: Abu Ishaq al-Marwazi, Al-Qaffal asy-Syasyi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Helang putih",
+   "1:00–1:20",
+   "Beliau digelar al-Baz al-Asyhab, helang putih. Beliau berdebat dengan Muhammad bin Dawud azh-Zhahiri dengan hujah yang tajam dan sopan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Sebahagian ulama menyebut Ibnu Suraij sebagai mujaddid kurun ketiga Hijrah, sebagaimana 'Umar bin 'Abdul 'Aziz pada kurun pertama dan asy-Syafi'i pada kurun kedua."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya Allah mengutus bagi umat ini pada setiap penghujung seratus tahun, orang yang memperbaharui agamanya.\" (Hadis riwayat Abu Dawud)"
+  ],
+  [
+   "Qadhi dan pengarang",
+   "1:20–1:34",
+   "Beliau menjadi qadhi di Syiraz, dan dikisahkan mengarang sekitar empat ratus karya, menyebarkan mazhab ke seluruh dunia."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Baghdad pada tahun tiga ratus enam Hijrah. Sebahagian ulama menyebutnya mujaddid kurun ketiga."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Berdebat dengan ilmu dan adab 2. Memperbaharui kefahaman agama 3. Karya yang banyak lahir daripada usia yang pendek"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"* / /\nEpisod seterusnya: penyebar mazhab di Asia Tengah."
+  ]
+ ],
+ "pron": "**Suraij** (Su-raij), **al-Baz al-Asyhab** (al-Baz al-Asy-hab), **al-Anmathi** (al-An-ma-thi).",
+ "notes": [
+  "Ibnu Suraij; lahir sekitar 249 H (anggaran); wafat 306 H di Baghdad.",
+  "Gelaran al-Baz al-Asyhab dan bilangan karya sekitar 400 dinukil dalam Thabaqat as-Subki.",
+  "Hadis mujaddid riwayat Abu Dawud. Ayat an-Nahl 125."
+ ],
+ "refs": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nHelang putih mazhab Syafi'i, qadhi Syiraz yang disebut mujaddid kurun ketiga.\n\nInilah Imam Ibnu Suraij rahimahullah.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\" (Surah an-Nahl, ayat 125)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya Allah mengutus bagi umat ini pada setiap penghujung seratus tahun, orang yang memperbaharui agamanya.\" (Hadis riwayat Abu Dawud)\n\n📚 Rujukan: Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 35 · Episod 346\nIkuti untuk episod seterusnya.\n\n#ibnusuraij #mazhabsyafii #mujaddid #baghdad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Helang Putih Mazhab Syafi'i: Imam Ibnu Suraij rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Baghdad lahirlah Ahmad bin 'Umar, yang tajam hujahnya.\n\nSyahdan digelar orang akan dia helang putih, lalu menjadi qadhi di Syiraz.\n\nHatta disebut ulama akan dia mujaddid kurun yang ketiga.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 35 · Episod 346\n#ibnusuraij #hikayatulama #mengenalulama #syafii #baghdad"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 346",
+  "ar": "أحمد بن عمر بن سريج",
+  "t1": "Imam ",
+  "t2": "Ibnu Suraij",
+  "tag": "Helang Putih Mazhab",
+  "years": "±249 – 306 H",
+  "doa": "rahimahullah",
+  "cam": [
+   48.45,
+   31.16,
+   1855
+  ],
+  "hl": [
+   "368",
+   "364"
+  ],
+  "pts": {
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Syiraz": [
+    52.53,
+    29.61
+   ]
+  },
+  "route": [
+   "Baghdad",
+   "Syiraz"
+  ],
+  "star": "Syiraz",
+  "off": {
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ],
+   "Syiraz": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

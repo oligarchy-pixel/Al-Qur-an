@@ -1,0 +1,643 @@
+{
+ "v": 2,
+ "n": 344,
+ "slug": "ep344-imam-al-buwaithi",
+ "epLabel": "MUSIM 35 · EPISOD 344",
+ "epTitle": "Episod 344",
+ "seriesSub": "Musim ketiga puluh lima · penjaga Mazhab Syafi'i",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Buwaithi",
+  "sub": "rahimahullah · Pengganti majlis asy-Syafi'i",
+  "medal": "البويطي",
+  "bioAr": "يوسف بن يحيى البويطي"
+ },
+ "fullname": "Abu Ya'qub Yusuf bin Yahya al-Buwaithi al-Mishri",
+ "bio": [
+  [
+   "Nama",
+   "Yusuf bin Yahya"
+  ],
+  [
+   "Asal",
+   "Buwaith, Mesir"
+  ],
+  [
+   "Wafat",
+   "231 H · Baghdad"
+  ],
+  [
+   "Guru",
+   "Imam asy-Syafi'i"
+  ],
+  [
+   "Kitab",
+   "Mukhtashar al-Buwaithi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Wafat dalam rantai,",
+   "teguh di atas",
+   "kebenaran."
+  ],
+  "globe": [
+   41.0,
+   22.2
+  ],
+  "points": [
+   [
+    31.0,
+    27.2
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.0,
+    27.2
+   ],
+   "label": "Buwaith, Sa'id Mesir · asal beliau",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Fusthath · berguru kepada asy-Syafi'i",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Fusthath · memimpin halaqah",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat dalam penjara, 231 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.0,
+   22.2,
+   330
+  ],
+  [
+   12.2,
+   36.0,
+   24.7,
+   330
+  ],
+  [
+   13.6,
+   31.0,
+   27.65,
+   330
+  ],
+  [
+   14.8,
+   31.0,
+   27.65,
+   5600
+  ],
+  [
+   41.4,
+   31.0,
+   27.65,
+   5700
+  ],
+  [
+   42.4,
+   31.12,
+   28.62,
+   3085
+  ],
+  [
+   43.6,
+   31.25,
+   30.5,
+   5500
+  ],
+  [
+   59.4,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   94.8,
+   37.8,
+   31.68,
+   967
+  ],
+  [
+   95.6,
+   44.36,
+   33.76,
+   5400
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SA'ID MESIR",
+   "items": [
+    [
+     21.5,
+     "Berasal dari Buwaith di Sa'id Mesir"
+    ],
+    [
+     29.9,
+     "Datang ke Fusthath menuntut ilmu"
+    ],
+    [
+     38.4,
+     "Tahun lahirnya tidak tercatat"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID KANAN",
+   "items": [
+    [
+     43.6,
+     "★ Murid paling alim Imam asy-Syafi'i"
+    ],
+    [
+     48.2,
+     "Asy-Syafi'i berkata: tiada yang lebih berhak dengan majlisku"
+    ],
+    [
+     52.8,
+     "Diserahkan menjawab fatwa"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PENGGANTI MAJLIS",
+   "items": [
+    [
+     61.8,
+     "Memimpin halaqah selepas asy-Syafi'i wafat, 204 H"
+    ],
+    [
+     69.1,
+     "Menulis Mukhtashar al-Buwaithi"
+    ],
+    [
+     76.4,
+     "Ahli ibadah yang banyak berzikir"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "FITNAH MIHNAH",
+   "items": [
+    [
+     80.5,
+     "Dipaksa mengaku al-Qur'an makhluk"
+    ],
+    [
+     85.5,
+     "★ Menolak, lalu dirantai ke Baghdad"
+    ],
+    [
+     90.4,
+     "Setiap Jumaat berjalan ke pintu penjara"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat dalam penjara Baghdad, 231 H"
+    ],
+    [
+     98.8,
+     "Masih dalam rantai besinya"
+    ],
+    [
+     103.2,
+     "★ Saksi keteguhan Ahli Sunnah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "204 H",
+     "Asy-Syafi'i wafat; al-Buwaithi menggantikan",
+     1
+    ],
+    [
+     "218 H",
+     "Bermula fitnah mihnah"
+    ],
+    [
+     "±230 H",
+     "Dirantai ke Baghdad",
+     1
+    ],
+    [
+     "231 H",
+     "Al-Buwaithi wafat dalam penjara",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Imam asy-Syafi'i|Fusthath",
+    "'Abdullah bin Wahb|Mesir"
+   ],
+   "murid": [
+    "Para fuqaha Mesir|halaqah Fusthath",
+    "Mukhtasharnya|diwarisi mazhab"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Dalam penjara, setiap kali azan Jumaat kedengaran, al-Buwaithi mandi, berwangi-wangian dan berjalan ke pintu penjara, lalu berdoa: Ya Allah, aku telah menyahut seruan-Mu, tetapi mereka menghalangku.",
+   "src": "— Thabaqat asy-Syafi'iyyah al-Kubra"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA ASY-SYAFI'I",
+   "ar": "ليس أحد أحق بمجلسي من يوسف بن يحيى",
+   "tr": "\"Tiada seorang pun yang lebih berhak dengan majlisku daripada Yusuf bin Yahya.\"",
+   "src": "Imam asy-Syafi'i"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "وَمَا أُعْطِيَ أَحَدٌ عَطَاءً|خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ",
+   "tr": "\"Tidaklah seseorang diberi pemberian yang lebih baik dan lebih luas daripada kesabaran.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مختصر|البويطي",
+     "Mukhtashar al-Buwaithi",
+     "Fiqh Syafi'i",
+     0
+    ],
+    [
+     "رواية|كتب الشافعي",
+     "Riwayat kitab asy-Syafi'i",
+     "Mazhab lama dan baru",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Teguh walau dirantai",
+    "Jumaat tetap dirindui",
+    "Murid setia memelihara ilmu guru"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 170,
+  "end": 231,
+  "unit": "H",
+  "markers": [
+   [
+    170,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    231,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   170,
+   204,
+   218,
+   231
+  ],
+  "keys": [
+   [
+    0,
+    170
+   ],
+   [
+    21,
+    170
+   ],
+   [
+    34,
+    195
+   ],
+   [
+    43.6,
+    204
+   ],
+   [
+    61.8,
+    218
+   ],
+   [
+    80.5,
+    229
+   ],
+   [
+    94.5,
+    231
+   ],
+   [
+    120,
+    231
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "مِنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللَّهَ عَلَيْهِ"
+  ],
+  "tr": [
+   "\"Di antara orang mukmin",
+   "ada lelaki yang menepati",
+   "janji mereka kepada Allah.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Ahzab, ayat 23",
+  "ruj": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 345",
+   "lines": [
+    "Perawi",
+    "kitab al-Umm"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nWafat dalam rantai, teguh di atas kebenaran."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lima — Penjaga Mazhab Syafi'i — episod tiga ratus empat puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Buwaithi**, rahimahullah — pengganti majlis asy-Syafi'i."
+  ],
+  [
+   "Anak sa'id mesir",
+   "0:21–0:42",
+   "Beliau berasal dari Buwaith di Sa'id Mesir, lalu datang ke Fusthath menuntut ilmu. Tahun lahirnya tidak tercatat."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "204 H: Asy-Syafi'i wafat; al-Buwaithi menggantikan. 218 H: Bermula fitnah mihnah. ±230 H: Dirantai ke Baghdad. 231 H: Al-Buwaithi wafat dalam penjara."
+  ],
+  [
+   "Murid kanan",
+   "0:42–0:56",
+   "Beliau murid paling alim Imam asy-Syafi'i. Asy-Syafi'i berkata, tiada yang lebih berhak dengan majlisku daripadanya, dan menyerahkan fatwa kepadanya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Imam asy-Syafi'i, 'Abdullah bin Wahb. Antara murid beliau: Para fuqaha Mesir, Mukhtasharnya."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Pengganti majlis",
+   "1:00–1:20",
+   "Selepas asy-Syafi'i wafat pada tahun dua ratus empat Hijrah, beliau memimpin halaqah dan menulis Mukhtashar al-Buwaithi."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Dalam penjara, setiap kali azan Jumaat kedengaran, al-Buwaithi mandi, berwangi-wangian dan berjalan ke pintu penjara, lalu berdoa: Ya Allah, aku telah menyahut seruan-Mu, tetapi mereka menghalangku."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Tidaklah seseorang diberi pemberian yang lebih baik dan lebih luas daripada kesabaran.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Fitnah mihnah",
+   "1:20–1:34",
+   "Ketika fitnah mihnah, beliau dipaksa mengaku al-Qur'an makhluk. Beliau menolak, lalu dirantai dan dibawa ke Baghdad. Setiap Jumaat beliau berjalan ke pintu penjara."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat dalam penjara Baghdad pada tahun dua ratus tiga puluh satu Hijrah, masih dalam rantai besinya, menjadi saksi keteguhan Ahli Sunnah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Teguh walau dirantai 2. Jumaat tetap dirindui 3. Murid setia memelihara ilmu guru"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"* / /\nEpisod seterusnya: perawi kitab al-Umm."
+  ]
+ ],
+ "pron": "**al-Buwaithi** (al-Bu-wai-thi), **Fusthath** (Fus-thath), **mihnah** (mih-nah).",
+ "notes": [
+  "Al-Buwaithi; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 231 H dalam penjara Baghdad.",
+  "Kata-kata asy-Syafi'i dan kisah Jumaat di penjara dinukil dalam Thabaqat as-Subki.",
+  "Hadis kesabaran riwayat al-Bukhari dan Muslim. Ayat al-Ahzab 23."
+ ],
+ "refs": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nMurid paling alim Imam asy-Syafi'i yang wafat dalam rantai kerana teguh di atas kebenaran.\n\nInilah Imam al-Buwaithi rahimahullah.\n\n\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\" (Surah al-Ahzab, ayat 23)\n\nSabda Rasulullah ﷺ: \"Tidaklah seseorang diberi pemberian yang lebih baik dan lebih luas daripada kesabaran.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 35 · Episod 344\nIkuti untuk episod seterusnya.\n\n#albuwaithi #mazhabsyafii #mihnah #ulamamesir #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengganti Majlis asy-Syafi'i: Imam al-Buwaithi rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula datanglah Yusuf dari Buwaith ke Fusthath, lalu menjadi murid kanan Imam asy-Syafi'i.\n\nSyahdan dirantai ia ke Baghdad kerana enggan mengaku al-Qur'an makhluk.\n\nHatta wafatlah ia dalam penjara, masih berantai besi, teguh di atas kebenaran.\n\n\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"\n\nMengenal Ulama Dunia · Musim 35 · Episod 344\n#buwaithi #hikayatulama #mengenalulama #syafii #mihnah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 344",
+  "ar": "يوسف بن يحيى البويطي",
+  "t1": "Imam ",
+  "t2": "al-Buwaithi",
+  "tag": "Pengganti Majlis asy-Syafi'i",
+  "years": "W. 231 H",
+  "doa": "rahimahullah",
+  "cam": [
+   37.68,
+   29.96,
+   1404
+  ],
+  "hl": [
+   "818",
+   "368"
+  ],
+  "pts": {
+   "Buwaith": [
+    31.0,
+    27.2
+   ],
+   "Fusthath": [
+    31.25,
+    30.05
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ]
+  },
+  "route": [
+   "Buwaith",
+   "Fusthath",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Buwaith": [
+    0,
+    -24,
+    "center"
+   ],
+   "Fusthath": [
+    0,
+    30,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

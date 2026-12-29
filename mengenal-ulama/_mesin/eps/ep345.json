@@ -1,0 +1,611 @@
+{
+ "v": 2,
+ "n": 345,
+ "slug": "ep345-imam-ar-rabi-al-muradi",
+ "epLabel": "MUSIM 35 · EPISOD 345",
+ "epTitle": "Episod 345",
+ "seriesSub": "Musim ketiga puluh lima · penjaga Mazhab Syafi'i",
+ "name": {
+  "t1": "Imam ",
+  "t2": "ar-Rabi' al-Muradi",
+  "sub": "rahimahullah · Perawi kitab al-Umm",
+  "medal": "الربيع",
+  "bioAr": "الربيع بن سليمان المرادي"
+ },
+ "fullname": "Abu Muhammad ar-Rabi' bin Sulaiman bin 'Abdil Jabbar al-Muradi",
+ "bio": [
+  [
+   "Nama",
+   "Ar-Rabi' bin Sulaiman"
+  ],
+  [
+   "Lahir",
+   "174 H · Mesir"
+  ],
+  [
+   "Wafat",
+   "270 H · Fusthath"
+  ],
+  [
+   "Tugas",
+   "Muazzin Masjid 'Amr"
+  ],
+  [
+   "Riwayat",
+   "Al-Umm, ar-Risalah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Diajar",
+   "empat puluh kali,",
+   "lalu faham."
+  ],
+  "globe": [
+   41.2,
+   25.1
+  ],
+  "points": [
+   [
+    31.25,
+    30.05
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Mesir · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Masjid 'Amr bin al-'Ash · muazzin",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Fusthath · berguru kepada asy-Syafi'i",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Fusthath · wafat 270 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   25.1,
+   330
+  ],
+  [
+   12.2,
+   36.23,
+   27.58,
+   330
+  ],
+  [
+   13.6,
+   31.25,
+   30.5,
+   330
+  ],
+  [
+   14.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   41.4,
+   31.25,
+   30.5,
+   5700
+  ],
+  [
+   43.6,
+   31.25,
+   30.5,
+   5500
+  ],
+  [
+   59.4,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   120,
+   31.25,
+   30.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MESIR",
+   "items": [
+    [
+     21.5,
+     "Lahir di Mesir, 174 H"
+    ],
+    [
+     29.9,
+     "Muazzin di Masjid 'Amr bin al-'Ash"
+    ],
+    [
+     38.4,
+     "Hidup sederhana"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID YANG LAMBAT",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada asy-Syafi'i di Fusthath"
+    ],
+    [
+     48.2,
+     "★ Satu masalah diulang empat puluh kali"
+    ],
+    [
+     52.8,
+     "Asy-Syafi'i sabar mengajarnya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PERAWI ASY-SYAFI'I",
+   "items": [
+    [
+     61.8,
+     "Asy-Syafi'i berkata: ar-Rabi' perawiku"
+    ],
+    [
+     69.1,
+     "★ Meriwayatkan al-Umm dan ar-Risalah"
+    ],
+    [
+     76.4,
+     "Mazhab baru sampai melalui beliau"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TUMPUAN PENUNTUT",
+   "items": [
+    [
+     80.5,
+     "Penuntut dari timur dan barat datang kepadanya"
+    ],
+    [
+     85.5,
+     "Abu Dawud dan an-Nasa'i meriwayatkan"
+    ],
+    [
+     90.4,
+     "Mengajar puluhan tahun"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Fusthath, 270 H"
+    ],
+    [
+     98.8,
+     "Dalam usia 96 tahun"
+    ],
+    [
+     103.2,
+     "★ Al-Umm sampai kepada kita melaluinya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "174 H",
+     "Lahir di Mesir",
+     1
+    ],
+    [
+     "199 H",
+     "Asy-Syafi'i tiba di Mesir"
+    ],
+    [
+     "204 H",
+     "Asy-Syafi'i wafat"
+    ],
+    [
+     "270 H",
+     "Ar-Rabi' wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Imam asy-Syafi'i|Fusthath",
+    "'Abdullah bin Wahb|Mesir"
+   ],
+   "murid": [
+    "Abu Dawud|Basrah",
+    "An-Nasa'i|Mesir"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Asy-Syafi'i pernah mengulang satu masalah kepada ar-Rabi' sebanyak empat puluh kali, lalu berkata: Wahai Rabi', kalaulah aku mampu menyuapkan ilmu kepadamu, nescaya aku suapkan.",
+   "src": "— Thabaqat asy-Syafi'iyyah al-Kubra"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA ASY-SYAFI'I",
+   "ar": "يا ربيع لو أمكنني أن أطعمك العلم لأطعمتك",
+   "tr": "\"Wahai Rabi', kalaulah aku mampu menyuapkan ilmu kepadamu, nescaya aku suapkan.\"",
+   "src": "Imam asy-Syafi'i"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "نَضَّرَ اللَّهُ امْرَأً سَمِعَ مِنَّا حَدِيثًا|فَحَفِظَهُ حَتَّى يُبَلِّغَهُ",
+   "tr": "\"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الأم",
+     "Al-Umm",
+     "Riwayat ar-Rabi'",
+     0
+    ],
+    [
+     "الرسالة",
+     "Ar-Risalah",
+     "Riwayat ar-Rabi'",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 96,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "174 – 270 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Lambat faham bukan penghalang",
+    "Guru yang sabar melahirkan perawi agung",
+    "Ulang kaji hingga faham"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 174,
+  "end": 270,
+  "unit": "H",
+  "markers": [
+   [
+    174,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    270,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   174,
+   199,
+   204,
+   270
+  ],
+  "keys": [
+   [
+    0,
+    174
+   ],
+   [
+    21,
+    174
+   ],
+   [
+    34,
+    190
+   ],
+   [
+    43.6,
+    199
+   ],
+   [
+    61.8,
+    204
+   ],
+   [
+    80.5,
+    230
+   ],
+   [
+    94.5,
+    270
+   ],
+   [
+    120,
+    270
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَقُل رَّبِّ زِدْنِي عِلْمًا"
+  ],
+  "tr": [
+   "\"Dan katakanlah:",
+   "Wahai Tuhanku,",
+   "tambahkanlah ilmuku.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Taha, ayat 114",
+  "ruj": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 346",
+   "lines": [
+    "Helang putih",
+    "mazhab Syafi'i"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nDiajar empat puluh kali, lalu faham."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lima, episod tiga ratus empat puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam ar-Rabi' al-Muradi**, rahimahullah — perawi kitab al-Umm."
+  ],
+  [
+   "Anak mesir",
+   "0:21–0:42",
+   "Beliau lahir di Mesir pada tahun seratus tujuh puluh empat Hijrah, dan menjadi muazzin di Masjid 'Amr bin al-'Ash."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "174 H: Lahir di Mesir. 199 H: Asy-Syafi'i tiba di Mesir. 204 H: Asy-Syafi'i wafat. 270 H: Ar-Rabi' wafat."
+  ],
+  [
+   "Murid yang lambat",
+   "0:42–0:56",
+   "Beliau berguru kepada Imam asy-Syafi'i di Fusthath. Satu masalah pernah diulang kepadanya empat puluh kali, dan asy-Syafi'i sabar mengajarnya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Imam asy-Syafi'i, 'Abdullah bin Wahb. Antara murid beliau: Abu Dawud, An-Nasa'i."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Perawi asy-syafi'i",
+   "1:00–1:20",
+   "Asy-Syafi'i berkata, ar-Rabi' ialah perawiku. Beliau meriwayatkan kitab al-Umm dan ar-Risalah, dan mazhab baru sampai melalui beliau."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Asy-Syafi'i pernah mengulang satu masalah kepada ar-Rabi' sebanyak empat puluh kali, lalu berkata: Wahai Rabi', kalaulah aku mampu menyuapkan ilmu kepadamu, nescaya aku suapkan."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Tumpuan penuntut",
+   "1:20–1:34",
+   "Penuntut dari timur dan barat datang kepadanya. Abu Dawud dan an-Nasa'i meriwayatkan daripadanya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Fusthath pada tahun dua ratus tujuh puluh Hijrah, dalam usia sembilan puluh enam tahun. Kitab al-Umm sampai kepada kita melaluinya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Lambat faham bukan penghalang 2. Guru yang sabar melahirkan perawi agung 3. Ulang kaji hingga faham"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"* / /\nEpisod seterusnya: helang putih mazhab Syafi'i."
+  ]
+ ],
+ "pron": "**ar-Rabi'** (ar-Ra-bi'), **al-Muradi** (al-Mu-ra-di), **al-Umm** (al-Umm).",
+ "notes": [
+  "Ar-Rabi' bin Sulaiman al-Muradi; lahir 174 H; wafat 270 H di Fusthath.",
+  "Kisah empat puluh kali dan kata-kata asy-Syafi'i dinukil dalam Thabaqat as-Subki.",
+  "Hadis 'Semoga Allah menceriakan wajah…' riwayat Abu Dawud dan at-Tirmizi. Ayat Taha 114."
+ ],
+ "refs": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nMurid yang lambat faham, tetapi menjadi perawi kitab al-Umm Imam asy-Syafi'i.\n\nInilah Imam ar-Rabi' al-Muradi rahimahullah.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\" (Surah Taha, ayat 114)\n\nSabda Rasulullah ﷺ: \"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 35 · Episod 345\nIkuti untuk episod seterusnya.\n\n#arrabi #alumm #mazhabsyafii #ulamamesir #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Perawi Kitab al-Umm: Imam ar-Rabi' al-Muradi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula ar-Rabi' muazzin Masjid 'Amr, lalu berguru ia kepada asy-Syafi'i.\n\nSyahdan diulang oleh gurunya satu masalah empat puluh kali hingga faham.\n\nHatta kitab al-Umm sampai kepada sekalian umat melaluinya.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 35 · Episod 345\n#arrabi #hikayatulama #mengenalulama #syafii #alumm"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 345",
+  "ar": "الربيع بن سليمان المرادي",
+  "t1": "Imam ",
+  "t2": "ar-Rabi' al-Muradi",
+  "tag": "Perawi al-Umm",
+  "years": "174 – 270 H",
+  "doa": "rahimahullah",
+  "cam": [
+   31.25,
+   29.75,
+   12000
+  ],
+  "hl": [
+   "818"
+  ],
+  "pts": {
+   "Mesir": [
+    31.25,
+    30.05
+   ],
+   "Fusthath": [
+    31.25,
+    30.05
+   ]
+  },
+  "route": [
+   "Mesir",
+   "Fusthath"
+  ],
+  "star": "Fusthath",
+  "off": {
+   "Mesir": [
+    16,
+    8,
+    "left"
+   ],
+   "Fusthath": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}

@@ -1,0 +1,665 @@
+{
+ "v": 2,
+ "n": 351,
+ "slug": "ep351-imam-al-imrani-al-yamani",
+ "epLabel": "MUSIM 35 · EPISOD 351",
+ "epTitle": "Episod 351",
+ "seriesSub": "Musim ketiga puluh lima · penjaga Mazhab Syafi'i",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-'Imrani al-Yamani",
+  "sub": "rahimahullah · Pengarang kitab al-Bayan",
+  "medal": "العمراني",
+  "bioAr": "يحيى بن أبي الخير العمراني"
+ },
+ "fullname": "Abu al-Husain Yahya bin Abi al-Khair bin Salim al-'Imrani al-Yamani",
+ "bio": [
+  [
+   "Nama",
+   "Yahya bin Abi al-Khair"
+  ],
+  [
+   "Lahir",
+   "489 H · Yaman"
+  ],
+  [
+   "Wafat",
+   "558 H · Yaman"
+  ],
+  [
+   "Kitab",
+   "Al-Bayan"
+  ],
+  [
+   "Gelaran",
+   "Syeikh Syafi'iyyah Yaman"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Menghafal",
+   "kitab al-Muhadzdzab",
+   "di luar kepala."
+  ],
+  "globe": [
+   54.2,
+   8.9
+  ],
+  "points": [
+   [
+    44.17,
+    13.9
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.17,
+    13.9
+   ],
+   "label": "Sir, Yaman · tempat lahir",
+   "hl": "887"
+  },
+  "b": {
+   "ll": [
+    43.32,
+    14.2
+   ],
+   "label": "Zabid · menuntut ilmu",
+   "hl": "887"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    44.17,
+    13.9
+   ],
+   "label": "Yaman · wafat 558 H",
+   "hl": "887"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.2,
+   8.9,
+   330
+  ],
+  [
+   12.2,
+   49.19,
+   11.4,
+   330
+  ],
+  [
+   13.6,
+   44.17,
+   14.35,
+   330
+  ],
+  [
+   14.8,
+   44.17,
+   14.35,
+   5600
+  ],
+  [
+   41.4,
+   44.17,
+   14.35,
+   5700
+  ],
+  [
+   42.4,
+   43.75,
+   14.05,
+   4800
+  ],
+  [
+   43.6,
+   43.32,
+   14.65,
+   5500
+  ],
+  [
+   59.4,
+   43.32,
+   14.65,
+   5600
+  ],
+  [
+   60.2,
+   41.58,
+   17.81,
+   1497
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   42.0,
+   17.66,
+   1404
+  ],
+  [
+   95.6,
+   44.17,
+   14.35,
+   5400
+  ],
+  [
+   120,
+   44.17,
+   14.35,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK YAMAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Yaman, 489 H"
+    ],
+    [
+     29.9,
+     "Di kawasan pergunungan Ibb"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "HAFIZ AL-MUHADZDZAB",
+   "items": [
+    [
+     43.6,
+     "★ Menghafal kitab al-Muhadzdzab"
+    ],
+    [
+     48.2,
+     "Karya Abu Ishaq asy-Syirazi"
+    ],
+    [
+     52.8,
+     "Membacanya berulang kali"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KITAB AL-BAYAN",
+   "items": [
+    [
+     61.8,
+     "★ Mengarang al-Bayan"
+    ],
+    [
+     69.1,
+     "Syarah besar al-Muhadzdzab"
+    ],
+    [
+     76.4,
+     "Menghimpun pendapat mazhab dengan dalil"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SYEIKH YAMAN",
+   "items": [
+    [
+     80.5,
+     "Menjadi rujukan Syafi'iyyah Yaman"
+    ],
+    [
+     85.5,
+     "Hidup zuhud dan sederhana"
+    ],
+    [
+     90.4,
+     "Menolak kemewahan dunia"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Yaman, 558 H"
+    ],
+    [
+     98.8,
+     "Dalam usia 69 tahun"
+    ],
+    [
+     103.2,
+     "★ Al-Bayan dicetak dan dikaji hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "476 H",
+     "Wafat Abu Ishaq asy-Syirazi"
+    ],
+    [
+     "489 H",
+     "Lahir di Yaman",
+     1
+    ],
+    [
+     "±528 H",
+     "Mengarang al-Bayan",
+     1
+    ],
+    [
+     "558 H",
+     "Al-'Imrani wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Zaid bin 'Abdullah al-Yafi'i|Yaman",
+    "Ulama Zabid|Yaman"
+   ],
+   "murid": [
+    "Thahir bin Yahya|anaknya",
+    "Ulama Syafi'i Yaman|Ibb"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-'Imrani menghafal kitab al-Muhadzdzab karya Abu Ishaq asy-Syirazi, lalu mensyarahnya dalam al-Bayan, yang dicetak dalam belasan jilid hari ini.",
+   "src": "— Thabaqat Fuqaha' al-Yaman (Ibnu Samurah)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "البيان في مذهب الإمام الشافعي",
+   "tr": "\"Al-Bayan fi Madzhab al-Imam asy-Syafi'i\" — syarah al-Muhadzdzab.",
+   "src": "Al-'Imrani"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِنَّمَا بُعِثْتُ لِأُتَمِّمَ صَالِحَ الْأَخْلَاقِ",
+   "tr": "\"Sesungguhnya aku diutus untuk menyempurnakan akhlak yang baik.\"",
+   "src": "— Hadis riwayat Ahmad; al-Bukhari dalam al-Adab al-Mufrad"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "البيان",
+     "Al-Bayan",
+     "Syarah al-Muhadzdzab",
+     0
+    ],
+    [
+     "الزوائد",
+     "Az-Zawa'id",
+     "Fiqh",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 69,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "489 – 558 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Hafalan kitab membuka pintu karya",
+    "Zuhud menambah keberkatan ilmu",
+    "Ilmu tersebar dari pergunungan Yaman"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 489,
+  "end": 558,
+  "unit": "H",
+  "markers": [
+   [
+    489,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    558,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   489,
+   528,
+   558
+  ],
+  "keys": [
+   [
+    0,
+    489
+   ],
+   [
+    21,
+    489
+   ],
+   [
+    34,
+    500
+   ],
+   [
+    43.6,
+    510
+   ],
+   [
+    61.8,
+    528
+   ],
+   [
+    80.5,
+    540
+   ],
+   [
+    94.5,
+    558
+   ],
+   [
+    120,
+    558
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ"
+  ],
+  "tr": [
+   "\"Sesungguhnya yang takut kepada Allah",
+   "di antara hamba-hamba-Nya",
+   "hanyalah para ulama.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Fathir, ayat 28",
+  "ruj": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi). Thabaqat Fuqaha' al-Yaman (Ibnu Samurah).",
+  "next": {
+   "label": "EPISOD 352",
+   "lines": [
+    "Faqih",
+    "zamannya"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nMenghafal kitab al-Muhadzdzab di luar kepala."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lima, episod tiga ratus lima puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-'Imrani al-Yamani**, rahimahullah — pengarang kitab al-Bayan."
+  ],
+  [
+   "Anak yaman",
+   "0:21–0:42",
+   "Beliau lahir di Yaman pada tahun empat ratus lapan puluh sembilan Hijrah, di kawasan pergunungan Ibb, dan menuntut ilmu sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "476 H: Wafat Abu Ishaq asy-Syirazi. 489 H: Lahir di Yaman. ±528 H: Mengarang al-Bayan. 558 H: Al-'Imrani wafat."
+  ],
+  [
+   "Hafiz al-muhadzdzab",
+   "0:42–0:56",
+   "Beliau menghafal kitab al-Muhadzdzab karya Abu Ishaq asy-Syirazi, dan membacanya berulang kali."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Zaid bin 'Abdullah al-Yafi'i, Ulama Zabid. Antara murid beliau: Thahir bin Yahya, Ulama Syafi'i Yaman."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Kitab al-bayan",
+   "1:00–1:20",
+   "Beliau mengarang al-Bayan, syarah besar al-Muhadzdzab, menghimpun pendapat mazhab bersama dalilnya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-'Imrani menghafal kitab al-Muhadzdzab karya Abu Ishaq asy-Syirazi, lalu mensyarahnya dalam al-Bayan, yang dicetak dalam belasan jilid hari ini."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya aku diutus untuk menyempurnakan akhlak yang baik.\" (Hadis riwayat Ahmad; al-Bukhari dalam al-Adab al-Mufrad)"
+  ],
+  [
+   "Syeikh yaman",
+   "1:20–1:34",
+   "Beliau menjadi rujukan ulama Syafi'iyyah di Yaman, hidup zuhud dan sederhana, menolak kemewahan dunia."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Yaman pada tahun lima ratus lima puluh lapan Hijrah. Kitab al-Bayan dicetak dan dikaji hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Hafalan kitab membuka pintu karya 2. Zuhud menambah keberkatan ilmu 3. Ilmu tersebar dari pergunungan Yaman"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama.\"* / /\nEpisod seterusnya: faqih zamannya."
+  ]
+ ],
+ "pron": "**al-'Imrani** (al-'Im-ra-ni), **al-Muhadzdzab** (al-Mu-hadz-dzab), **Zabid** (Za-bid).",
+ "notes": [
+  "Al-'Imrani; lahir 489 H; wafat 558 H di Yaman.",
+  "Tahun penulisan al-Bayan dalam garis masa ialah anggaran.",
+  "Hadis akhlak riwayat Ahmad dan al-Bukhari dalam al-Adab al-Mufrad. Ayat Fathir 28."
+ ],
+ "refs": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nUlama Yaman yang menghafal al-Muhadzdzab dan mengarang al-Bayan, syarah besar mazhab Syafi'i.\n\nInilah Imam al-'Imrani al-Yamani rahimahullah.\n\n\"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama.\" (Surah Fathir, ayat 28)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya aku diutus untuk menyempurnakan akhlak yang baik.\" (Hadis riwayat Ahmad; al-Bukhari dalam al-Adab al-Mufrad)\n\n📚 Rujukan: Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi). Thabaqat Fuqaha' al-Yaman (Ibnu Samurah).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 35 · Episod 351\nIkuti untuk episod seterusnya.\n\n#alimrani #albayan #mazhabsyafii #yaman #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengarang Kitab al-Bayan: Imam al-'Imrani rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di pergunungan Yaman lahirlah Yahya bin Abi al-Khair.\n\nSyahdan dihafalnya kitab al-Muhadzdzab di luar kepala.\n\nHatta dikarangnya al-Bayan, yang dikaji orang hingga kini.\n\n\"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama.\"\n\nMengenal Ulama Dunia · Musim 35 · Episod 351\n#imrani #hikayatulama #mengenalulama #syafii #yaman"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 351",
+  "ar": "يحيى بن أبي الخير العمراني",
+  "t1": "Imam ",
+  "t2": "al-'Imrani al-Yamani",
+  "tag": "Pengarang al-Bayan",
+  "years": "489 – 558 H",
+  "doa": "rahimahullah",
+  "cam": [
+   42.0,
+   17.36,
+   1687
+  ],
+  "hl": [
+   "887",
+   "682"
+  ],
+  "pts": {
+   "Yaman": [
+    44.17,
+    13.9
+   ],
+   "Zabid": [
+    43.32,
+    14.2
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Yaman",
+   "Zabid",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Yaman": [
+    16,
+    8,
+    "left"
+   ],
+   "Zabid": [
+    -14,
+    8,
+    "right"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

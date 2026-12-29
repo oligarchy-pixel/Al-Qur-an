@@ -1,0 +1,666 @@
+{
+ "v": 2,
+ "n": 347,
+ "slug": "ep347-imam-al-qaffal-asy-syasyi",
+ "epLabel": "MUSIM 35 · EPISOD 347",
+ "epTitle": "Episod 347",
+ "seriesSub": "Musim ketiga puluh lima · penjaga Mazhab Syafi'i",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Qaffal asy-Syasyi",
+  "sub": "rahimahullah · Penyebar mazhab di Ma Wara' an-Nahr",
+  "medal": "القفال الشاشي",
+  "bioAr": "القفال الشاشي الكبير"
+ },
+ "fullname": "Abu Bakr Muhammad bin 'Ali bin Isma'il al-Qaffal asy-Syasyi al-Kabir",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin 'Ali"
+  ],
+  [
+   "Lahir",
+   "291 H · Syasy"
+  ],
+  [
+   "Wafat",
+   "365 H · Syasy"
+  ],
+  [
+   "Bidang",
+   "Fiqh, usul, tafsir"
+  ],
+  [
+   "Kitab",
+   "Mahasin asy-Syari'ah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Dari Tashkent,",
+   "mazhab Syafi'i",
+   "tersebar ke timur."
+  ],
+  "globe": [
+   79.2,
+   36.3
+  ],
+  "points": [
+   [
+    69.24,
+    41.3
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    69.24,
+    41.3
+   ],
+   "label": "Syasy (Tashkent) · tempat lahir",
+   "hl": "860"
+  },
+  "b": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · berguru kepada Ibnu Khuzaimah",
+   "hl": "364"
+  },
+  "c": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · berguru kepada Ibnu Suraij",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    69.24,
+    41.3
+   ],
+   "label": "Syasy · wafat 365 H",
+   "hl": "860"
+  }
+ },
+ "cams": [
+  [
+   0,
+   79.2,
+   36.3,
+   330
+  ],
+  [
+   12.2,
+   74.22,
+   38.8,
+   330
+  ],
+  [
+   13.6,
+   69.24,
+   41.75,
+   330
+  ],
+  [
+   14.8,
+   69.24,
+   41.75,
+   5600
+  ],
+  [
+   41.4,
+   69.24,
+   41.75,
+   5700
+  ],
+  [
+   42.4,
+   64.02,
+   38.75,
+   1101
+  ],
+  [
+   43.6,
+   58.8,
+   36.66,
+   5500
+  ],
+  [
+   59.4,
+   58.8,
+   36.66,
+   5600
+  ],
+  [
+   60.2,
+   51.58,
+   34.76,
+   896
+  ],
+  [
+   61.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   94,
+   44.36,
+   33.76,
+   6000
+  ],
+  [
+   94.8,
+   56.8,
+   37.3,
+   533
+  ],
+  [
+   95.6,
+   69.24,
+   41.75,
+   5400
+  ],
+  [
+   120,
+   69.24,
+   41.75,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SYASY",
+   "items": [
+    [
+     21.5,
+     "Lahir di Syasy, Tashkent hari ini, 291 H"
+    ],
+    [
+     29.9,
+     "Di tanah Ma Wara' an-Nahr"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu sejak muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KEMBARA ILMU",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada Ibnu Khuzaimah di Naisabur"
+    ],
+    [
+     48.2,
+     "Dan Ibnu Jarir ath-Thabari"
+    ],
+    [
+     52.8,
+     "★ Belajar fiqh daripada Ibnu Suraij"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HIKMAH SYARIAT",
+   "items": [
+    [
+     61.8,
+     "★ Mengarang Mahasin asy-Syari'ah"
+    ],
+    [
+     69.1,
+     "Menerangkan hikmah di sebalik hukum"
+    ],
+    [
+     76.4,
+     "Antara kitab terawal dalam bidangnya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PENYEBAR MAZHAB",
+   "items": [
+    [
+     80.5,
+     "Membawa mazhab Syafi'i ke Ma Wara' an-Nahr"
+    ],
+    [
+     85.5,
+     "Mahir dalam usul, bahasa dan syair"
+    ],
+    [
+     90.4,
+     "Al-Hakim an-Naisaburi muridnya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Syasy, 365 H"
+    ],
+    [
+     98.8,
+     "Dalam usia 74 tahun"
+    ],
+    [
+     103.2,
+     "★ Mazhab Syafi'i hidup di Asia Tengah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "291 H",
+     "Lahir di Syasy",
+     1
+    ],
+    [
+     "306 H",
+     "Wafat Ibnu Suraij, gurunya"
+    ],
+    [
+     "311 H",
+     "Wafat Ibnu Khuzaimah, gurunya"
+    ],
+    [
+     "365 H",
+     "Al-Qaffal asy-Syasyi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu Suraij|Baghdad",
+    "Ibnu Khuzaimah|Naisabur"
+   ],
+   "murid": [
+    "Al-Hakim an-Naisaburi|Naisabur",
+    "Abu 'Abdillah al-Halimi|Bukhara"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Qaffal asy-Syasyi dikenali sebagai orang yang menyebarkan mazhab Syafi'i di Ma Wara' an-Nahr, wilayah Uzbekistan dan sekitarnya hari ini.",
+   "src": "— Thabaqat asy-Syafi'iyyah al-Kubra"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MAHASIN ASY-SYARI'AH",
+   "ar": "محاسن الشريعة",
+   "tr": "\"Keindahan-keindahan syariat\" — kitab tentang hikmah di sebalik hukum.",
+   "src": "Al-Qaffal asy-Syasyi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "يَسِّرُوا وَلَا تُعَسِّرُوا|وَبَشِّرُوا وَلَا تُنَفِّرُوا",
+   "tr": "\"Permudahkanlah dan jangan menyusahkan; gembirakanlah dan jangan menjauhkan.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "محاسن|الشريعة",
+     "Mahasin asy-Syari'ah",
+     "Hikmah hukum",
+     0
+    ],
+    [
+     "أصول|الفقه",
+     "Usul al-Fiqh",
+     "Usul",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 74,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "291 – 365 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Syariat penuh hikmah dan kemudahan",
+    "Ilmu dibawa pulang untuk kampung halaman",
+    "Belajar daripada ramai guru"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 291,
+  "end": 365,
+  "unit": "H",
+  "markers": [
+   [
+    291,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    365,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   291,
+   306,
+   311,
+   365
+  ],
+  "keys": [
+   [
+    0,
+    291
+   ],
+   [
+    21,
+    291
+   ],
+   [
+    34,
+    300
+   ],
+   [
+    43.6,
+    306
+   ],
+   [
+    61.8,
+    311
+   ],
+   [
+    80.5,
+    340
+   ],
+   [
+    94.5,
+    365
+   ],
+   [
+    120,
+    365
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ"
+  ],
+  "tr": [
+   "\"Allah menghendaki kemudahan bagimu",
+   "dan tidak menghendaki",
+   "kesukaran bagimu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Baqarah, ayat 185",
+  "ruj": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 348",
+   "lines": [
+    "Imam Syafi'iyyah",
+    "di Baghdad"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nDari Tashkent, mazhab Syafi'i tersebar ke timur."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lima, episod tiga ratus empat puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Qaffal asy-Syasyi**, rahimahullah — penyebar mazhab di Ma Wara' an-Nahr."
+  ],
+  [
+   "Anak syasy",
+   "0:21–0:42",
+   "Beliau lahir di Syasy, Tashkent hari ini, pada tahun dua ratus sembilan puluh satu Hijrah, di tanah Ma Wara' an-Nahr."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "291 H: Lahir di Syasy. 306 H: Wafat Ibnu Suraij, gurunya. 311 H: Wafat Ibnu Khuzaimah, gurunya. 365 H: Al-Qaffal asy-Syasyi wafat."
+  ],
+  [
+   "Kembara ilmu",
+   "0:42–0:56",
+   "Beliau mengembara, berguru kepada Ibnu Khuzaimah di Naisabur dan Ibnu Jarir ath-Thabari, dan belajar fiqh daripada Ibnu Suraij di Baghdad."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu Suraij, Ibnu Khuzaimah. Antara murid beliau: Al-Hakim an-Naisaburi, Abu 'Abdillah al-Halimi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Hikmah syariat",
+   "1:00–1:20",
+   "Beliau mengarang Mahasin asy-Syari'ah, kitab yang menerangkan hikmah di sebalik hukum, antara yang terawal dalam bidangnya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Qaffal asy-Syasyi dikenali sebagai orang yang menyebarkan mazhab Syafi'i di Ma Wara' an-Nahr, wilayah Uzbekistan dan sekitarnya hari ini."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Permudahkanlah dan jangan menyusahkan; gembirakanlah dan jangan menjauhkan.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Penyebar mazhab",
+   "1:20–1:34",
+   "Beliau membawa mazhab Syafi'i ke Ma Wara' an-Nahr. Beliau mahir dalam usul, bahasa dan syair, dan al-Hakim an-Naisaburi muridnya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Syasy pada tahun tiga ratus enam puluh lima Hijrah. Mazhab Syafi'i hidup di Asia Tengah melalui beliau."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Syariat penuh hikmah dan kemudahan 2. Ilmu dibawa pulang untuk kampung halaman 3. Belajar daripada ramai guru"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Allah menghendaki kemudahan bagimu dan tidak menghendaki kesukaran bagimu.\"* / /\nEpisod seterusnya: imam Syafi'iyyah di Baghdad."
+  ]
+ ],
+ "pron": "**al-Qaffal** (al-Qaf-fal), **asy-Syasyi** (asy-Sya-syi), **Ma Wara' an-Nahr** (Ma Wa-ra' an-Nahr).",
+ "notes": [
+  "Al-Qaffal asy-Syasyi al-Kabir; lahir 291 H; wafat 365 H di Syasy (Tashkent).",
+  "Jangan keliru dengan al-Qaffal al-Marwazi ash-Shaghir (w. 417 H).",
+  "Hadis 'Permudahkanlah…' riwayat al-Bukhari dan Muslim. Ayat al-Baqarah 185."
+ ],
+ "refs": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama Tashkent yang membawa mazhab Syafi'i ke Asia Tengah dan menulis tentang keindahan syariat.\n\nInilah Imam al-Qaffal asy-Syasyi rahimahullah.\n\n\"Allah menghendaki kemudahan bagimu dan tidak menghendaki kesukaran bagimu.\" (Surah al-Baqarah, ayat 185)\n\nSabda Rasulullah ﷺ: \"Permudahkanlah dan jangan menyusahkan; gembirakanlah dan jangan menjauhkan.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 35 · Episod 347\nIkuti untuk episod seterusnya.\n\n#alqaffal #tashkent #mazhabsyafii #asiatengah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penyebar Mazhab di Ma Wara' an-Nahr: al-Qaffal asy-Syasyi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Syasy lahirlah Muhammad bin 'Ali, lalu mengembara ia ke Naisabur dan Baghdad.\n\nSyahdan dikarangnya kitab tentang keindahan syariat.\n\nHatta tersebarlah mazhab Syafi'i di negeri seberang sungai.\n\n\"Allah menghendaki kemudahan bagimu dan tidak menghendaki kesukaran bagimu.\"\n\nMengenal Ulama Dunia · Musim 35 · Episod 347\n#qaffal #hikayatulama #mengenalulama #syafii #asiatengah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 347",
+  "ar": "القفال الشاشي الكبير",
+  "t1": "Imam ",
+  "t2": "al-Qaffal asy-Syasyi",
+  "tag": "Penyebar Mazhab Asia Tengah",
+  "years": "291 – 365 H",
+  "doa": "rahimahullah",
+  "cam": [
+   56.8,
+   37.01,
+   912
+  ],
+  "hl": [
+   "860",
+   "364",
+   "368"
+  ],
+  "pts": {
+   "Syasy": [
+    69.24,
+    41.3
+   ],
+   "Naisabur": [
+    58.8,
+    36.21
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ]
+  },
+  "route": [
+   "Syasy",
+   "Naisabur",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Syasy": [
+    0,
+    -24,
+    "center"
+   ],
+   "Naisabur": [
+    0,
+    30,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

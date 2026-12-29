@@ -1,0 +1,666 @@
+{
+ "v": 2,
+ "n": 355,
+ "slug": "ep355-imam-ibnu-ishaq",
+ "epLabel": "MUSIM 36 · EPISOD 355",
+ "epTitle": "Episod 355",
+ "seriesSub": "Musim ketiga puluh enam · penulis Sirah dan Sejarah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Ishaq",
+  "sub": "rahimahullah · Imam ahli sirah",
+  "medal": "ابن إسحاق",
+  "bioAr": "محمد بن إسحاق بن يسار"
+ },
+ "fullname": "Abu Bakr Muhammad bin Ishaq bin Yasar al-Muththalibi al-Madani",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Ishaq"
+  ],
+  [
+   "Lahir",
+   "±85 H · Madinah"
+  ],
+  [
+   "Wafat",
+   "151 H · Baghdad"
+  ],
+  [
+   "Kitab",
+   "As-Sirah"
+  ],
+  [
+   "Gelaran",
+   "Amir al-Maghazi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Semua ahli sirah",
+   "bergantung",
+   "kepadanya."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    29.92,
+    31.2
+   ],
+   "label": "Iskandariah · menuntut hadis, 115 H",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    44.37,
+    31.98
+   ],
+   "label": "Iraq · bersama khalifah",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 151 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   42.4,
+   34.77,
+   27.84,
+   1087
+  ],
+  [
+   43.6,
+   29.92,
+   31.65,
+   5500
+  ],
+  [
+   59.4,
+   29.92,
+   31.65,
+   5600
+  ],
+  [
+   60.2,
+   37.14,
+   31.59,
+   910
+  ],
+  [
+   61.8,
+   44.37,
+   32.43,
+   5600
+  ],
+  [
+   94,
+   44.37,
+   32.43,
+   6000
+  ],
+  [
+   94.8,
+   44.36,
+   32.65,
+   4504
+  ],
+  [
+   95.6,
+   44.36,
+   33.76,
+   5400
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MADINAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Madinah, sekitar 85 H"
+    ],
+    [
+     29.9,
+     "Datuknya Yasar, tawanan 'Ain at-Tamr"
+    ],
+    [
+     38.4,
+     "Membesar di kota Nabi ﷺ"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada az-Zuhri"
+    ],
+    [
+     48.2,
+     "Az-Zuhri: ilmu kekal di Madinah selagi dia ada"
+    ],
+    [
+     52.8,
+     "Ke Iskandariah, Mesir, 115 H"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KITAB SIRAH",
+   "items": [
+    [
+     61.8,
+     "★ Menulis sirah dari penciptaan hingga wafat Nabi ﷺ"
+    ],
+    [
+     69.1,
+     "Ditulis untuk khalifah al-Manshur"
+    ],
+    [
+     76.4,
+     "Kitab sirah paling lengkap zamannya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PUJIAN ULAMA",
+   "items": [
+    [
+     80.5,
+     "★ Asy-Syafi'i: semua ahli maghazi bergantung kepadanya"
+    ],
+    [
+     85.5,
+     "Riwayatnya disaring ulama hadis"
+    ],
+    [
+     90.4,
+     "Sirahnya diwarisi Ibnu Hisyam"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Baghdad, 151 H"
+    ],
+    [
+     98.8,
+     "Dimakamkan di perkuburan al-Khaizuran"
+    ],
+    [
+     103.2,
+     "★ Bapa penulisan sirah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±85 H",
+     "Lahir di Madinah",
+     1
+    ],
+    [
+     "115 H",
+     "Ke Iskandariah"
+    ],
+    [
+     "145 H",
+     "Baghdad dibina al-Manshur"
+    ],
+    [
+     "151 H",
+     "Ibnu Ishaq wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu Syihab az-Zuhri|Madinah",
+    "Nafi' maula Ibnu 'Umar|Madinah"
+   ],
+   "murid": [
+    "Ziyad al-Bakka'i|Kufah",
+    "Ibrahim bin Sa'd|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam asy-Syafi'i berkata: Sesiapa yang ingin mendalami ilmu maghazi, dia bergantung kepada Muhammad bin Ishaq.",
+   "src": "— Tarikh Baghdad; Siyar A'lam an-Nubala'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA ASY-SYAFI'I",
+   "ar": "من أراد أن يتبحر في المغازي فهو عيال على محمد بن إسحاق",
+   "tr": "\"Sesiapa ingin mendalami maghazi, dia bergantung kepada Muhammad bin Ishaq.\"",
+   "src": "Imam asy-Syafi'i"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "بَلِّغُوا عَنِّي وَلَوْ آيَةً",
+   "tr": "\"Sampaikanlah daripadaku walaupun satu ayat.\"",
+   "src": "— Hadis riwayat al-Bukhari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "السيرة|النبوية",
+     "As-Sirah an-Nabawiyyah",
+     "Al-Mubtada' wa al-Maghazi",
+     0
+    ],
+    [
+     "المغازي",
+     "Al-Maghazi",
+     "Peperangan Nabi ﷺ",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Mengenal Nabi ﷺ melalui sirahnya",
+    "Sejarah ditulis dengan sanad",
+    "Ilmu dikembangkan oleh generasi selepasnya"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 85,
+  "end": 151,
+  "unit": "H",
+  "markers": [
+   [
+    85,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    151,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   85,
+   115,
+   145,
+   151
+  ],
+  "keys": [
+   [
+    0,
+    85
+   ],
+   [
+    21,
+    85
+   ],
+   [
+    34,
+    100
+   ],
+   [
+    43.6,
+    115
+   ],
+   [
+    61.8,
+    140
+   ],
+   [
+    80.5,
+    145
+   ],
+   [
+    94.5,
+    151
+   ],
+   [
+    120,
+    151
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "sirah Nabi ﷺ"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "لَقَدْ كَانَ فِي قَصَصِهِمْ عِبْرَةٌ لِّأُولِي الْأَلْبَابِ"
+  ],
+  "tr": [
+   "\"Sungguh pada kisah-kisah mereka",
+   "terdapat pengajaran",
+   "bagi orang yang berakal.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Yusuf, ayat 111",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); al-A'lam (az-Zirikli); Mu'jam al-Udaba' (Yaqut al-Hamawi). Tarikh Baghdad (al-Khathib).",
+  "next": {
+   "label": "EPISOD 356",
+   "lines": [
+    "Penyusun",
+    "Sirah Ibnu Hisyam"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nSemua ahli sirah bergantung kepadanya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh enam, episod tiga ratus lima puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Ishaq**, rahimahullah — imam ahli sirah."
+  ],
+  [
+   "Anak madinah",
+   "0:21–0:42",
+   "Beliau lahir di Madinah sekitar tahun lapan puluh lima Hijrah. Datuknya, Yasar, ialah tawanan perang 'Ain at-Tamr yang kemudian memeluk Islam."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±85 H: Lahir di Madinah. 115 H: Ke Iskandariah. 145 H: Baghdad dibina al-Manshur. 151 H: Ibnu Ishaq wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau berguru kepada az-Zuhri, yang berkata ilmu akan kekal di Madinah selagi dia ada. Pada tahun seratus lima belas beliau ke Iskandariah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu Syihab az-Zuhri, Nafi' maula Ibnu 'Umar. Antara murid beliau: Ziyad al-Bakka'i, Ibrahim bin Sa'd."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta sirah Nabi ﷺ."
+  ],
+  [
+   "Kitab sirah",
+   "1:00–1:20",
+   "Beliau menulis sirah dari penciptaan hingga wafat Nabi, untuk khalifah al-Manshur. Ia kitab sirah paling lengkap pada zamannya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam asy-Syafi'i berkata: Sesiapa yang ingin mendalami ilmu maghazi, dia bergantung kepada Muhammad bin Ishaq."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sampaikanlah daripadaku walaupun satu ayat.\" (Hadis riwayat al-Bukhari)"
+  ],
+  [
+   "Pujian ulama",
+   "1:20–1:34",
+   "Imam asy-Syafi'i berkata, semua ahli maghazi bergantung kepadanya. Riwayatnya disaring ulama hadis, dan sirahnya diwarisi Ibnu Hisyam."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Baghdad pada tahun seratus lima puluh satu Hijrah. Beliaulah bapa penulisan sirah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Mengenal Nabi ﷺ melalui sirahnya 2. Sejarah ditulis dengan sanad 3. Ilmu dikembangkan oleh generasi selepasnya"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sungguh pada kisah-kisah mereka terdapat pengajaran bagi orang yang berakal.\"* / /\nEpisod seterusnya: penyusun Sirah Ibnu Hisyam."
+  ]
+ ],
+ "pron": "**Ishaq** (Is-haq), **Yasar** (Ya-sar), **'Ain at-Tamr** ('Ain at-Tamr).",
+ "notes": [
+  "Ibnu Ishaq; lahir sekitar 85 H (anggaran); wafat 151 H di Baghdad (ada yang menyebut 150 H).",
+  "Kata-kata asy-Syafi'i dan az-Zuhri dinukil dalam Tarikh Baghdad dan Siyar.",
+  "Sebahagian riwayat Ibnu Ishaq dikritik ulama hadis; dalam hadis hukum beliau dinilai saduq apabila menyatakan pendengaran.",
+  "Hadis 'Sampaikanlah daripadaku…' riwayat al-Bukhari. Ayat Yusuf 111."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); al-A'lam (az-Zirikli); Mu'jam al-Udaba' (Yaqut al-Hamawi).",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nBapa penulisan sirah: semua ahli maghazi bergantung kepadanya, kata Imam asy-Syafi'i.\n\nInilah Imam Ibnu Ishaq rahimahullah.\n\n\"Sungguh pada kisah-kisah mereka terdapat pengajaran bagi orang yang berakal.\" (Surah Yusuf, ayat 111)\n\nSabda Rasulullah ﷺ: \"Sampaikanlah daripadaku walaupun satu ayat.\" (Hadis riwayat al-Bukhari)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); al-A'lam (az-Zirikli); Mu'jam al-Udaba' (Yaqut al-Hamawi). Tarikh Baghdad (al-Khathib).\n\n💬 Tulis \"Shallallahu 'alaihi wasallam\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 36 · Episod 355\nIkuti untuk episod seterusnya.\n\n#ibnuishaq #sirahnabi #sejarahislam #madinah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Ahli Sirah: Muhammad bin Ishaq rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di Madinah lahirlah Muhammad bin Ishaq, cucu Yasar tawanan 'Ain at-Tamr.\n\nSyahdan ditulisnya sirah Nabi ﷺ dari awal penciptaan hingga wafat baginda.\n\nHatta berkatalah asy-Syafi'i: sekalian ahli maghazi bergantung kepadanya.\n\n\"Sungguh pada kisah-kisah mereka terdapat pengajaran bagi orang yang berakal.\"\n\nMengenal Ulama Dunia · Musim 36 · Episod 355\n#ibnuishaq #hikayatulama #mengenalulama #sirah #sejarah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 355",
+  "ar": "محمد بن إسحاق بن يسار",
+  "t1": "Imam ",
+  "t2": "Ibnu Ishaq",
+  "tag": "Imam Ahli Sirah",
+  "years": "±85 – 151 H",
+  "doa": "rahimahullah",
+  "cam": [
+   37.14,
+   28.59,
+   1336
+  ],
+  "hl": [
+   "682",
+   "818",
+   "368"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Iskandariah": [
+    29.92,
+    31.2
+   ],
+   "Iraq": [
+    44.37,
+    31.98
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ]
+  },
+  "route": [
+   "Madinah",
+   "Iskandariah",
+   "Iraq",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Iskandariah": [
+    0,
+    30,
+    "center"
+   ],
+   "Iraq": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

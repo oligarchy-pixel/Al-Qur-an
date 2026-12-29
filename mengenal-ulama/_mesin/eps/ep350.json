@@ -1,0 +1,625 @@
+{
+ "v": 2,
+ "n": 350,
+ "slug": "ep350-al-qadhi-husain-al-marwarrudzi",
+ "epLabel": "MUSIM 35 · EPISOD 350",
+ "epTitle": "Episod 350",
+ "seriesSub": "Musim ketiga puluh lima · penjaga Mazhab Syafi'i",
+ "name": {
+  "t1": "al-Qadhi ",
+  "t2": "Husain al-Marwarrudzi",
+  "sub": "rahimahullah · Hibr al-ummah",
+  "medal": "القاضي حسين",
+  "bioAr": "القاضي حسين المروروذي"
+ },
+ "fullname": "Abu 'Ali al-Husain bin Muhammad bin Ahmad al-Marwarrudzi",
+ "bio": [
+  [
+   "Nama",
+   "Al-Husain bin Muhammad"
+  ],
+  [
+   "Asal",
+   "Marwarrudz, Khurasan"
+  ],
+  [
+   "Wafat",
+   "462 H · Marwarrudz"
+  ],
+  [
+   "Kitab",
+   "At-Ta'liqah"
+  ],
+  [
+   "Murid",
+   "Al-Baghawi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Imam al-Haramain",
+   "menggelarnya",
+   "tinta umat."
+  ],
+  "globe": [
+   73.2,
+   30.6
+  ],
+  "points": [
+   [
+    63.15,
+    35.6
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    63.15,
+    35.6
+   ],
+   "label": "Marwarrudz · asal beliau",
+   "hl": "004"
+  },
+  "b": {
+   "ll": [
+    61.83,
+    37.6
+   ],
+   "label": "Marw · berguru kepada al-Qaffal",
+   "hl": "795"
+  },
+  "c": {
+   "ll": [
+    63.15,
+    35.6
+   ],
+   "label": "Marwarrudz · qadhi dan guru",
+   "hl": "004"
+  },
+  "d": {
+   "ll": [
+    63.15,
+    35.6
+   ],
+   "label": "Marwarrudz · wafat 462 H",
+   "hl": "004"
+  }
+ },
+ "cams": [
+  [
+   0,
+   73.2,
+   30.6,
+   330
+  ],
+  [
+   12.2,
+   68.17,
+   33.1,
+   330
+  ],
+  [
+   13.6,
+   63.15,
+   36.05,
+   330
+  ],
+  [
+   14.8,
+   63.15,
+   36.05,
+   5600
+  ],
+  [
+   41.4,
+   63.15,
+   36.05,
+   5700
+  ],
+  [
+   42.4,
+   62.49,
+   36.6,
+   3411
+  ],
+  [
+   43.6,
+   61.83,
+   38.05,
+   5500
+  ],
+  [
+   59.4,
+   61.83,
+   38.05,
+   5600
+  ],
+  [
+   60.2,
+   62.49,
+   36.6,
+   3411
+  ],
+  [
+   61.8,
+   63.15,
+   36.05,
+   5600
+  ],
+  [
+   94,
+   63.15,
+   36.05,
+   6000
+  ],
+  [
+   120,
+   63.15,
+   36.05,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MARWARRUDZ",
+   "items": [
+    [
+     21.5,
+     "Berasal dari Marwarrudz, Khurasan"
+    ],
+    [
+     29.9,
+     "Kini berhampiran Afghanistan"
+    ],
+    [
+     38.4,
+     "Tahun lahirnya tidak tercatat"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AL-QAFFAL",
+   "items": [
+    [
+     43.6,
+     "★ Murid utama al-Qaffal al-Marwazi"
+    ],
+    [
+     48.2,
+     "Mewarisi jalur ulama Khurasan"
+    ],
+    [
+     52.8,
+     "Tekun dan wara'"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI YANG ADIL",
+   "items": [
+    [
+     61.8,
+     "Menjadi qadhi di negerinya"
+    ],
+    [
+     69.1,
+     "Terkenal adil dan tegas"
+    ],
+    [
+     76.4,
+     "Menulis at-Ta'liqah dan al-Fatawa"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "HIBR AL-UMMAH",
+   "items": [
+    [
+     80.5,
+     "★ Imam al-Haramain menggelarnya Hibr al-Ummah"
+    ],
+    [
+     85.5,
+     "Al-Baghawi murid setianya"
+    ],
+    [
+     90.4,
+     "Al-Mutawalli juga muridnya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Marwarrudz, 462 H"
+    ],
+    [
+     98.8,
+     "Ilmunya diwarisi al-Baghawi"
+    ],
+    [
+     103.2,
+     "★ Pendapatnya dinukil dalam kitab-kitab mazhab"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "417 H",
+     "Wafat al-Qaffal, gurunya"
+    ],
+    [
+     "±430 H",
+     "Menjadi qadhi di Marwarrudz",
+     1
+    ],
+    [
+     "±450 H",
+     "Al-Baghawi berguru kepadanya"
+    ],
+    [
+     "462 H",
+     "Al-Qadhi Husain wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Al-Qaffal al-Marwazi|Marw",
+    "Ulama Khurasan|Marw"
+   ],
+   "murid": [
+    "Imam al-Baghawi|Khurasan",
+    "Imam al-Haramain|Naisabur"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam al-Haramain al-Juwaini menggelar al-Qadhi Husain sebagai Hibr al-Ummah, tinta umat, kerana keluasan ilmunya.",
+   "src": "— Thabaqat asy-Syafi'iyyah al-Kubra"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "GELARAN BELIAU",
+   "ar": "حبر الأمة",
+   "tr": "\"Tinta umat\" — gelaran daripada Imam al-Haramain.",
+   "src": "Thabaqat asy-Syafi'iyyah"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا|يُفَقِّهْهُ فِي الدِّينِ",
+   "tr": "\"Sesiapa yang Allah kehendaki kebaikan baginya, Allah fahamkan dia dalam agama.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "التعليقة",
+     "At-Ta'liqah",
+     "Fiqh Syafi'i",
+     0
+    ],
+    [
+     "الفتاوى",
+     "Al-Fatawa",
+     "Fatwa",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Adil dalam menghukum",
+    "Guru yang hebat melahirkan murid yang hebat",
+    "Ilmu diwariskan dari guru ke murid"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 390,
+  "end": 462,
+  "unit": "H",
+  "markers": [
+   [
+    390,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    462,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   390,
+   417,
+   462
+  ],
+  "keys": [
+   [
+    0,
+    390
+   ],
+   [
+    21,
+    390
+   ],
+   [
+    34,
+    417
+   ],
+   [
+    43.6,
+    420
+   ],
+   [
+    61.8,
+    430
+   ],
+   [
+    80.5,
+    450
+   ],
+   [
+    94.5,
+    462
+   ],
+   [
+    120,
+    462
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ"
+  ],
+  "tr": [
+   "\"Mengapa tidak pergi",
+   "dari setiap golongan beberapa orang",
+   "untuk mendalami ilmu agama?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah at-Taubah, ayat 122",
+  "ruj": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 351",
+   "lines": [
+    "Pengarang",
+    "kitab al-Bayan"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nImam al-Haramain menggelarnya tinta umat."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lima, episod tiga ratus lima puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **al-Qadhi Husain al-Marwarrudzi**, rahimahullah — hibr al-ummah."
+  ],
+  [
+   "Anak marwarrudz",
+   "0:21–0:42",
+   "Beliau berasal dari Marwarrudz di Khurasan, berhampiran Afghanistan hari ini. Tahun lahirnya tidak tercatat."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "417 H: Wafat al-Qaffal, gurunya. ±430 H: Menjadi qadhi di Marwarrudz. ±450 H: Al-Baghawi berguru kepadanya. 462 H: Al-Qadhi Husain wafat."
+  ],
+  [
+   "Murid al-qaffal",
+   "0:42–0:56",
+   "Beliau murid utama al-Qaffal al-Marwazi, mewarisi jalur ulama Khurasan, tekun dan wara'."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Al-Qaffal al-Marwazi, Ulama Khurasan. Antara murid beliau: Imam al-Baghawi, Imam al-Haramain."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Qadhi yang adil",
+   "1:00–1:20",
+   "Beliau menjadi qadhi di negerinya, terkenal adil dan tegas, dan menulis at-Ta'liqah serta al-Fatawa."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam al-Haramain al-Juwaini menggelar al-Qadhi Husain sebagai Hibr al-Ummah, tinta umat, kerana keluasan ilmunya."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa yang Allah kehendaki kebaikan baginya, Allah fahamkan dia dalam agama.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Hibr al-ummah",
+   "1:20–1:34",
+   "Imam al-Haramain menggelarnya Hibr al-Ummah, tinta umat. Al-Baghawi dan al-Mutawalli antara muridnya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Marwarrudz pada tahun empat ratus enam puluh dua Hijrah. Pendapatnya dinukil dalam kitab-kitab mazhab hingga hari ini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Adil dalam menghukum 2. Guru yang hebat melahirkan murid yang hebat 3. Ilmu diwariskan dari guru ke murid"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"* / /\nEpisod seterusnya: pengarang kitab al-Bayan."
+  ]
+ ],
+ "pron": "**Marwarrudz** (Mar-war-rudz), **Hibr al-Ummah** (Hibr al-Um-mah), **al-Mutawalli** (al-Mu-ta-wal-li).",
+ "notes": [
+  "Al-Qadhi Husain al-Marwarrudzi; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 462 H.",
+  "Gelaran Hibr al-Ummah daripada Imam al-Haramain dinukil dalam Thabaqat as-Subki.",
+  "Hadis 'Sesiapa yang Allah kehendaki kebaikan…' riwayat al-Bukhari dan Muslim. Ayat at-Taubah 122."
+ ],
+ "refs": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nQadhi Khurasan yang digelar Hibr al-Ummah, guru Imam al-Baghawi.\n\nInilah al-Qadhi Husain al-Marwarrudzi rahimahullah.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\" (Surah at-Taubah, ayat 122)\n\nSabda Rasulullah ﷺ: \"Sesiapa yang Allah kehendaki kebaikan baginya, Allah fahamkan dia dalam agama.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 35 · Episod 350\nIkuti untuk episod seterusnya.\n\n#alqadhihusain #khurasan #mazhabsyafii #albaghawi #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Tinta Umat: al-Qadhi Husain al-Marwarrudzi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di negeri Marwarrudz ada seorang alim bernama al-Husain, murid al-Qaffal.\n\nSyahdan menjadi qadhi ia, adil lagi tegas hukumnya.\n\nHatta digelar Imam al-Haramain akan dia tinta umat.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 35 · Episod 350\n#qadhihusain #hikayatulama #mengenalulama #syafii #khurasan"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 350",
+  "ar": "القاضي حسين المروروذي",
+  "t1": "al-Qadhi ",
+  "t2": "Husain al-Marwarrudzi",
+  "tag": "Hibr al-Ummah",
+  "years": "W. 462 H",
+  "doa": "rahimahullah",
+  "cam": [
+   62.49,
+   36.3,
+   9473
+  ],
+  "hl": [
+   "004",
+   "795"
+  ],
+  "pts": {
+   "Marwarrudz": [
+    63.15,
+    35.6
+   ],
+   "Marw": [
+    61.83,
+    37.6
+   ]
+  },
+  "route": [
+   "Marwarrudz",
+   "Marw"
+  ],
+  "star": "Marw",
+  "off": {
+   "Marwarrudz": [
+    0,
+    -24,
+    "center"
+   ],
+   "Marw": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

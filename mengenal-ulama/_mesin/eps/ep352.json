@@ -1,0 +1,621 @@
+{
+ "v": 2,
+ "n": 352,
+ "slug": "ep352-imam-ibnu-ar-rifah",
+ "epLabel": "MUSIM 35 · EPISOD 352",
+ "epTitle": "Episod 352",
+ "seriesSub": "Musim ketiga puluh lima · penjaga Mazhab Syafi'i",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu ar-Rif'ah",
+  "sub": "rahimahullah · Faqih zamannya",
+  "medal": "ابن الرفعة",
+  "bioAr": "ابن الرفعة"
+ },
+ "fullname": "Najmuddin Abu al-'Abbas Ahmad bin Muhammad bin 'Ali al-Anshari",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "645 H · Mesir"
+  ],
+  [
+   "Wafat",
+   "710 H · Kaherah"
+  ],
+  [
+   "Gelaran",
+   "Faqih az-Zaman"
+  ],
+  [
+   "Murid",
+   "Taqiyuddin as-Subki"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Syarah",
+   "empat puluh jilid",
+   "untuk satu kitab."
+  ],
+  "globe": [
+   41.2,
+   25.1
+  ],
+  "points": [
+   [
+    31.25,
+    30.05
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Mesir · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · berguru kepada Ibnu Daqiq al-'Id",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Fusthath · muhtasib",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · wafat 710 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   25.1,
+   330
+  ],
+  [
+   12.2,
+   36.23,
+   27.58,
+   330
+  ],
+  [
+   13.6,
+   31.25,
+   30.5,
+   330
+  ],
+  [
+   14.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   41.4,
+   31.25,
+   30.5,
+   5700
+  ],
+  [
+   43.6,
+   31.25,
+   30.5,
+   5500
+  ],
+  [
+   59.4,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   120,
+   31.25,
+   30.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MESIR",
+   "items": [
+    [
+     21.5,
+     "Lahir di Mesir, 645 H"
+    ],
+    [
+     29.9,
+     "Menuntut ilmu di Kaherah"
+    ],
+    [
+     38.4,
+     "Pada zaman kerajaan Mamluk"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "GURU-GURU",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada Ibnu Daqiq al-'Id"
+    ],
+    [
+     48.2,
+     "Dan ulama besar Kaherah"
+    ],
+    [
+     52.8,
+     "Mendalami fiqh dan usul"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUHTASIB",
+   "items": [
+    [
+     61.8,
+     "★ Menjadi muhtasib, pengawas pasar"
+    ],
+    [
+     69.1,
+     "Menjaga sukatan dan timbangan"
+    ],
+    [
+     76.4,
+     "Menulis kitab tentang sukatan dan timbangan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DUA SYARAH BESAR",
+   "items": [
+    [
+     80.5,
+     "Kifayat an-Nabih, syarah at-Tanbih"
+    ],
+    [
+     85.5,
+     "★ Al-Mathlab al-'Ali, syarah al-Wasith"
+    ],
+    [
+     90.4,
+     "Digelar Faqih az-Zaman"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah, 710 H"
+    ],
+    [
+     98.8,
+     "Taqiyuddin as-Subki muridnya"
+    ],
+    [
+     103.2,
+     "★ Syarahnya rujukan ulama selepasnya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "645 H",
+     "Lahir di Mesir",
+     1
+    ],
+    [
+     "658 H",
+     "Mamluk menahan Mongol di 'Ain Jalut"
+    ],
+    [
+     "702 H",
+     "Wafat Ibnu Daqiq al-'Id, gurunya"
+    ],
+    [
+     "710 H",
+     "Ibnu ar-Rif'ah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu Daqiq al-'Id|Kaherah",
+    "Ulama Kaherah|Mesir"
+   ],
+   "murid": [
+    "Taqiyuddin as-Subki|Kaherah",
+    "Ulama Syafi'i Mesir|Kaherah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu ar-Rif'ah pernah menjadi muhtasib, pengawas pasar, dan menulis kitab khusus tentang sukatan dan timbangan dalam syariat.",
+   "src": "— Thabaqat asy-Syafi'iyyah al-Kubra"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "GELARAN BELIAU",
+   "ar": "فقيه الزمان",
+   "tr": "\"Faqih zamannya\" — gelaran bagi Ibnu ar-Rif'ah.",
+   "src": "Thabaqat asy-Syafi'iyyah"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "خَيْرُ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ",
+   "tr": "\"Sebaik-baik manusia ialah yang paling bermanfaat bagi manusia.\"",
+   "src": "— Hadis riwayat ath-Thabarani"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "كفاية|النبيه",
+     "Kifayat an-Nabih",
+     "Syarah at-Tanbih",
+     0
+    ],
+    [
+     "المطلب|العالي",
+     "Al-Mathlab al-'Ali",
+     "Syarah al-Wasith",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 65,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "645 – 710 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu fiqh berkhidmat kepada masyarakat",
+    "Menjaga timbangan ialah amanah",
+    "Karya besar lahir daripada ketekunan"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 645,
+  "end": 710,
+  "unit": "H",
+  "markers": [
+   [
+    645,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    710,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   645,
+   658,
+   702,
+   710
+  ],
+  "keys": [
+   [
+    0,
+    645
+   ],
+   [
+    21,
+    645
+   ],
+   [
+    34,
+    658
+   ],
+   [
+    43.6,
+    670
+   ],
+   [
+    61.8,
+    690
+   ],
+   [
+    80.5,
+    702
+   ],
+   [
+    94.5,
+    710
+   ],
+   [
+    120,
+    710
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ"
+  ],
+  "tr": [
+   "\"Apabila kamu menghukum",
+   "di antara manusia, hendaklah",
+   "kamu menghukum dengan adil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nisa', ayat 58",
+  "ruj": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 353",
+   "lines": [
+    "Asy-Syafi'i",
+    "kecil"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nSyarah empat puluh jilid untuk satu kitab."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lima, episod tiga ratus lima puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu ar-Rif'ah**, rahimahullah — faqih zamannya."
+  ],
+  [
+   "Anak mesir",
+   "0:21–0:42",
+   "Beliau lahir di Mesir pada tahun enam ratus empat puluh lima Hijrah, dan menuntut ilmu di Kaherah pada zaman kerajaan Mamluk."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "645 H: Lahir di Mesir. 658 H: Mamluk menahan Mongol di 'Ain Jalut. 702 H: Wafat Ibnu Daqiq al-'Id, gurunya. 710 H: Ibnu ar-Rif'ah wafat."
+  ],
+  [
+   "Guru-guru",
+   "0:42–0:56",
+   "Beliau berguru kepada Ibnu Daqiq al-'Id dan ulama besar Kaherah, mendalami fiqh dan usul."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu Daqiq al-'Id, Ulama Kaherah. Antara murid beliau: Taqiyuddin as-Subki, Ulama Syafi'i Mesir."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Muhtasib",
+   "1:00–1:20",
+   "Beliau menjadi muhtasib, pengawas pasar, menjaga sukatan dan timbangan, dan menulis kitab khusus tentangnya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu ar-Rif'ah pernah menjadi muhtasib, pengawas pasar, dan menulis kitab khusus tentang sukatan dan timbangan dalam syariat."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sebaik-baik manusia ialah yang paling bermanfaat bagi manusia.\" (Hadis riwayat ath-Thabarani)"
+  ],
+  [
+   "Dua syarah besar",
+   "1:20–1:34",
+   "Beliau mengarang Kifayat an-Nabih, syarah at-Tanbih, dan al-Mathlab al-'Ali, syarah al-Wasith. Beliau digelar Faqih az-Zaman."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah pada tahun tujuh ratus sepuluh Hijrah. Taqiyuddin as-Subki muridnya, dan syarahnya menjadi rujukan ulama selepasnya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ilmu fiqh berkhidmat kepada masyarakat 2. Menjaga timbangan ialah amanah 3. Karya besar lahir daripada ketekunan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"* / /\nEpisod seterusnya: asy-Syafi'i kecil."
+  ]
+ ],
+ "pron": "**ar-Rif'ah** (ar-Rif-'ah), **muhtasib** (muh-ta-sib), **al-Mathlab** (al-Math-lab).",
+ "notes": [
+  "Ibnu ar-Rif'ah; lahir 645 H; wafat 710 H di Kaherah.",
+  "Kitab tentang sukatan dan timbangan: al-Idhah wa at-Tibyan fi Ma'rifat al-Mikyal wa al-Mizan.",
+  "Hadis 'Sebaik-baik manusia…' riwayat ath-Thabarani, dinilai hasan oleh sebahagian ulama. Ayat an-Nisa' 58."
+ ],
+ "refs": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nFaqih zamannya dari Kaherah: pengawas pasar yang menulis dua syarah besar mazhab Syafi'i.\n\nInilah Imam Ibnu ar-Rif'ah rahimahullah.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\" (Surah an-Nisa', ayat 58)\n\nSabda Rasulullah ﷺ: \"Sebaik-baik manusia ialah yang paling bermanfaat bagi manusia.\" (Hadis riwayat ath-Thabarani)\n\n📚 Rujukan: Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 35 · Episod 352\nIkuti untuk episod seterusnya.\n\n#ibnurrifah #kaherah #mazhabsyafii #mamluk #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Faqih Zamannya: Imam Ibnu ar-Rif'ah rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Mesir lahirlah Ahmad bin Muhammad, lalu berguru ia kepada Ibnu Daqiq al-'Id.\n\nSyahdan menjadi muhtasib ia, menjaga sukatan dan timbangan di pasar.\n\nHatta dikarangnya dua syarah besar, maka digelar orang akan dia faqih zamannya.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 35 · Episod 352\n#ibnurrifah #hikayatulama #mengenalulama #syafii #mesir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 352",
+  "ar": "ابن الرفعة",
+  "t1": "Imam ",
+  "t2": "Ibnu ar-Rif'ah",
+  "tag": "Faqih az-Zaman",
+  "years": "645 – 710 H",
+  "doa": "rahimahullah",
+  "cam": [
+   31.25,
+   29.75,
+   12000
+  ],
+  "hl": [
+   "818"
+  ],
+  "pts": {
+   "Mesir": [
+    31.25,
+    30.05
+   ],
+   "Kaherah": [
+    31.25,
+    30.05
+   ],
+   "Fusthath": [
+    31.25,
+    30.05
+   ]
+  },
+  "route": [
+   "Mesir",
+   "Kaherah",
+   "Fusthath"
+  ],
+  "star": "Fusthath",
+  "off": {
+   "Mesir": [
+    16,
+    8,
+    "left"
+   ],
+   "Kaherah": [
+    16,
+    8,
+    "left"
+   ],
+   "Fusthath": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}

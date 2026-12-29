@@ -1,0 +1,628 @@
+{
+ "v": 2,
+ "n": 353,
+ "slug": "ep353-imam-syamsuddin-ar-ramli",
+ "epLabel": "MUSIM 35 · EPISOD 353",
+ "epTitle": "Episod 353",
+ "seriesSub": "Musim ketiga puluh lima · penjaga Mazhab Syafi'i",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Syamsuddin ar-Ramli",
+  "sub": "rahimahullah · Asy-Syafi'i kecil",
+  "medal": "الرملي",
+  "bioAr": "شمس الدين الرملي"
+ },
+ "fullname": "Syamsuddin Muhammad bin Ahmad bin Hamzah ar-Ramli al-Anshari",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Ahmad"
+  ],
+  [
+   "Lahir",
+   "919 H · Kaherah"
+  ],
+  [
+   "Wafat",
+   "1004 H · Kaherah"
+  ],
+  [
+   "Gelaran",
+   "Asy-Syafi'i ash-Shaghir"
+  ],
+  [
+   "Kitab",
+   "Nihayat al-Muhtaj"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Kitabnya",
+   "dikaji di pondok",
+   "seluruh Nusantara."
+  ],
+  "globe": [
+   41.0,
+   25.6
+  ],
+  "points": [
+   [
+    30.98,
+    30.55
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    30.98,
+    30.55
+   ],
+   "label": "Ramlah, al-Manufiyyah · asal keluarga",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · lahir dan belajar",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Al-Azhar · mufti Syafi'iyyah",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · wafat 1004 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.0,
+   25.6,
+   330
+  ],
+  [
+   12.2,
+   35.99,
+   28.08,
+   330
+  ],
+  [
+   13.6,
+   30.98,
+   31.0,
+   330
+  ],
+  [
+   14.8,
+   30.98,
+   31.0,
+   5600
+  ],
+  [
+   41.4,
+   30.98,
+   31.0,
+   5700
+  ],
+  [
+   42.4,
+   31.12,
+   30.3,
+   4800
+  ],
+  [
+   43.6,
+   31.25,
+   30.5,
+   5500
+  ],
+  [
+   59.4,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   120,
+   31.25,
+   30.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KAHERAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kaherah, 919 H"
+    ],
+    [
+     29.9,
+     "Keluarganya dari Ramlah, al-Manufiyyah"
+    ],
+    [
+     38.4,
+     "Ayahnya, Syihabuddin ar-Ramli, faqih besar"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BELAJAR DARIPADA AYAH",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada ayahnya sendiri"
+    ],
+    [
+     48.2,
+     "Dan ulama besar al-Azhar"
+    ],
+    [
+     52.8,
+     "Mewarisi majlis ayahnya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUFTI MESIR",
+   "items": [
+    [
+     61.8,
+     "Menjadi mufti Syafi'iyyah di Mesir"
+    ],
+    [
+     69.1,
+     "Fatwanya dicari dari jauh"
+    ],
+    [
+     76.4,
+     "★ Digelar asy-Syafi'i ash-Shaghir"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "NIHAYAT AL-MUHTAJ",
+   "items": [
+    [
+     80.5,
+     "★ Mengarang Nihayat al-Muhtaj"
+    ],
+    [
+     85.5,
+     "Syarah Minhaj ath-Thalibin an-Nawawi"
+    ],
+    [
+     90.4,
+     "Bersama Tuhfah, rujukan utama mazhab"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah, 1004 H"
+    ],
+    [
+     98.8,
+     "Disebut mujaddid kurun kesepuluh"
+    ],
+    [
+     103.2,
+     "★ Kitabnya dikaji di pondok Nusantara"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "919 H",
+     "Lahir di Kaherah",
+     1
+    ],
+    [
+     "923 H",
+     "Uthmaniyyah menguasai Mesir"
+    ],
+    [
+     "957 H",
+     "Wafat ayahnya, Syihabuddin ar-Ramli"
+    ],
+    [
+     "1004 H",
+     "Syamsuddin ar-Ramli wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Syihabuddin ar-Ramli|ayahanda",
+    "Ulama al-Azhar|Kaherah"
+   ],
+   "murid": [
+    "Ulama Syafi'i Mesir|& Hijaz",
+    "Penuntut Nusantara|melalui kitabnya"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Dalam mazhab Syafi'i, Nihayat al-Muhtaj karya ar-Ramli dan Tuhfat al-Muhtaj karya Ibnu Hajar al-Haitami menjadi dua rujukan utama fatwa.",
+   "src": "— Al-Fawa'id al-Madaniyyah (al-Kurdi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "GELARAN BELIAU",
+   "ar": "الشافعي الصغير",
+   "tr": "\"Asy-Syafi'i kecil\" — gelaran bagi Syamsuddin ar-Ramli.",
+   "src": "Khulashat al-Atsar (al-Muhibbi)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "لَا تَزَالُ طَائِفَةٌ مِنْ أُمَّتِي ظَاهِرِينَ عَلَى الْحَقِّ",
+   "tr": "\"Akan sentiasa ada segolongan daripada umatku yang tetap teguh di atas kebenaran.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "نهاية|المحتاج",
+     "Nihayat al-Muhtaj",
+     "Syarah al-Minhaj",
+     0
+    ],
+    [
+     "غاية|البيان",
+     "Ghayat al-Bayan",
+     "Syarah Zubad",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 85,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "919 – 1004 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ayah ialah guru pertama",
+    "Ilmu diwariskan turun-temurun",
+    "Kitab yang ikhlas sampai ke negeri jauh"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 919,
+  "end": 1004,
+  "unit": "H",
+  "markers": [
+   [
+    919,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    1004,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   919,
+   923,
+   957,
+   1004
+  ],
+  "keys": [
+   [
+    0,
+    919
+   ],
+   [
+    21,
+    919
+   ],
+   [
+    34,
+    930
+   ],
+   [
+    43.6,
+    940
+   ],
+   [
+    61.8,
+    957
+   ],
+   [
+    80.5,
+    970
+   ],
+   [
+    94.5,
+    1004
+   ],
+   [
+    120,
+    1004
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَالرَّاسِخُونَ فِي الْعِلْمِ يَقُولُونَ آمَنَّا بِهِ"
+  ],
+  "tr": [
+   "\"Dan orang yang mendalam ilmunya",
+   "berkata: Kami beriman",
+   "kepadanya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Ali 'Imran, ayat 7",
+  "ruj": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Khulashat al-Atsar (al-Muhibbi); Al-Fawa'id al-Madaniyyah (Muhammad bin Sulaiman al-Kurdi).",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 35",
+   "lines": [
+    "Sepuluh penjaga mazhab,",
+    "dari Fusthath kembali ke Kaherah"
+   ],
+   "q": false,
+   "cta": "Musim 36: Penulis Sirah dan Sejarah. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nKitabnya dikaji di pondok seluruh Nusantara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lima, episod tiga ratus lima puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Syamsuddin ar-Ramli**, rahimahullah — asy-Syafi'i kecil."
+  ],
+  [
+   "Anak kaherah",
+   "0:21–0:42",
+   "Beliau lahir di Kaherah pada tahun sembilan ratus sembilan belas Hijrah. Keluarganya dari Ramlah, dan ayahnya, Syihabuddin ar-Ramli, seorang faqih besar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "919 H: Lahir di Kaherah. 923 H: Uthmaniyyah menguasai Mesir. 957 H: Wafat ayahnya, Syihabuddin ar-Ramli. 1004 H: Syamsuddin ar-Ramli wafat."
+  ],
+  [
+   "Belajar daripada ayah",
+   "0:42–0:56",
+   "Beliau berguru kepada ayahnya sendiri dan ulama besar al-Azhar, lalu mewarisi majlis ayahnya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Syihabuddin ar-Ramli, Ulama al-Azhar. Antara murid beliau: Ulama Syafi'i Mesir, Penuntut Nusantara."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Mufti mesir",
+   "1:00–1:20",
+   "Beliau menjadi mufti Syafi'iyyah di Mesir. Fatwanya dicari dari jauh, dan beliau digelar asy-Syafi'i ash-Shaghir."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Dalam mazhab Syafi'i, Nihayat al-Muhtaj karya ar-Ramli dan Tuhfat al-Muhtaj karya Ibnu Hajar al-Haitami menjadi dua rujukan utama fatwa."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Akan sentiasa ada segolongan daripada umatku yang tetap teguh di atas kebenaran.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Nihayat al-muhtaj",
+   "1:20–1:34",
+   "Beliau mengarang Nihayat al-Muhtaj, syarah Minhaj ath-Thalibin karya an-Nawawi. Bersama Tuhfah, ia menjadi rujukan utama mazhab."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah pada tahun seribu empat Hijrah, dan disebut mujaddid kurun kesepuluh. Kitabnya dikaji di pondok seluruh Nusantara."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ayah ialah guru pertama 2. Ilmu diwariskan turun-temurun 3. Kitab yang ikhlas sampai ke negeri jauh"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan orang yang mendalam ilmunya berkata: Kami beriman kepadanya.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 35: sepuluh penjaga mazhab, dari Fusthath kembali ke Kaherah. Musim 36: Penulis Sirah dan Sejarah."
+  ]
+ ],
+ "pron": "**ar-Ramli** (ar-Ram-li), **Nihayat al-Muhtaj** (Ni-ha-yat al-Muh-taj), **al-Manufiyyah** (al-Ma-nu-fiy-yah).",
+ "notes": [
+  "Syamsuddin ar-Ramli; lahir 919 H; wafat 1004 H di Kaherah.",
+  "Gelaran asy-Syafi'i ash-Shaghir dinukil dalam Khulashat al-Atsar.",
+  "Kedudukan Nihayah dan Tuhfah sebagai rujukan utama dinukil dalam al-Fawa'id al-Madaniyyah.",
+  "Hadis 'Akan sentiasa ada segolongan…' riwayat Muslim. Ayat Ali 'Imran 7."
+ ],
+ "refs": "Khulashat al-Atsar (al-Muhibbi); al-Fawa'id al-Madaniyyah (al-Kurdi).",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nAsy-Syafi'i kecil: pengarang Nihayat al-Muhtaj, kitab yang dikaji di pondok seluruh Nusantara.\n\nInilah Imam Syamsuddin ar-Ramli rahimahullah.\n\n\"Dan orang yang mendalam ilmunya berkata: Kami beriman kepadanya.\" (Surah Ali 'Imran, ayat 7)\n\nSabda Rasulullah ﷺ: \"Akan sentiasa ada segolongan daripada umatku yang tetap teguh di atas kebenaran.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Khulashat al-Atsar (al-Muhibbi); Al-Fawa'id al-Madaniyyah (Muhammad bin Sulaiman al-Kurdi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 35 · Episod 353 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#arramli #nihayatulmuhtaj #mazhabsyafii #pondok #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Asy-Syafi'i Kecil: Imam Syamsuddin ar-Ramli rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di Kaherah lahirlah Muhammad anak Syihabuddin ar-Ramli, lalu berguru ia kepada ayahandanya.\n\nSyahdan jadilah ia mufti, dan digelar orang asy-Syafi'i kecil.\n\nHatta kitab Nihayahnya dikaji di pondok-pondok sekalian Nusantara.\n\nMaka tamatlah Musim 35. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 35 · Episod 353\n#arramli #hikayatulama #mengenalulama #syafii #nusantara"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 353",
+  "ar": "شمس الدين الرملي",
+  "t1": "Imam ",
+  "t2": "Syamsuddin ar-Ramli",
+  "tag": "Asy-Syafi'i ash-Shaghir",
+  "years": "919 – 1004 H",
+  "doa": "rahimahullah",
+  "cam": [
+   31.12,
+   30.0,
+   12000
+  ],
+  "hl": [
+   "818"
+  ],
+  "pts": {
+   "Ramlah": [
+    30.98,
+    30.55
+   ],
+   "Kaherah": [
+    31.25,
+    30.05
+   ]
+  },
+  "route": [
+   "Ramlah",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Ramlah": [
+    -14,
+    8,
+    "right"
+   ],
+   "Kaherah": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}

@@ -1,0 +1,601 @@
+{
+ "v": 2,
+ "n": 349,
+ "slug": "ep349-imam-al-qaffal-al-marwazi",
+ "epLabel": "MUSIM 35 · EPISOD 349",
+ "epTitle": "Episod 349",
+ "seriesSub": "Musim ketiga puluh lima · penjaga Mazhab Syafi'i",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Qaffal al-Marwazi",
+  "sub": "rahimahullah · Tukang kunci yang menjadi imam",
+  "medal": "القفال المروزي",
+  "bioAr": "القفال المروزي الصغير"
+ },
+ "fullname": "Abu Bakr 'Abdullah bin Ahmad al-Qaffal al-Marwazi ash-Shaghir",
+ "bio": [
+  [
+   "Nama",
+   "'Abdullah bin Ahmad"
+  ],
+  [
+   "Lahir",
+   "327 H · Marw"
+  ],
+  [
+   "Wafat",
+   "417 H · Marw"
+  ],
+  [
+   "Kerja asal",
+   "Tukang kunci"
+  ],
+  [
+   "Gelaran",
+   "Syeikh Khurasan"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Mula belajar",
+   "pada usia",
+   "tiga puluh tahun."
+  ],
+  "globe": [
+   71.8,
+   32.6
+  ],
+  "points": [
+   [
+    61.83,
+    37.6
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    61.83,
+    37.6
+   ],
+   "label": "Marw · tempat lahir",
+   "hl": "795"
+  },
+  "b": {
+   "ll": [
+    61.83,
+    37.6
+   ],
+   "label": "Marw · kedai tukang kunci",
+   "hl": "795"
+  },
+  "c": {
+   "ll": [
+    61.83,
+    37.6
+   ],
+   "label": "Marw · berguru kepada Abu Zaid",
+   "hl": "795"
+  },
+  "d": {
+   "ll": [
+    61.83,
+    37.6
+   ],
+   "label": "Marw · wafat 417 H",
+   "hl": "795"
+  }
+ },
+ "cams": [
+  [
+   0,
+   71.8,
+   32.6,
+   330
+  ],
+  [
+   12.2,
+   66.81,
+   35.1,
+   330
+  ],
+  [
+   13.6,
+   61.83,
+   38.05,
+   330
+  ],
+  [
+   14.8,
+   61.83,
+   38.05,
+   5600
+  ],
+  [
+   41.4,
+   61.83,
+   38.05,
+   5700
+  ],
+  [
+   43.6,
+   61.83,
+   38.05,
+   5500
+  ],
+  [
+   59.4,
+   61.83,
+   38.05,
+   5600
+  ],
+  [
+   61.8,
+   61.83,
+   38.05,
+   5600
+  ],
+  [
+   94,
+   61.83,
+   38.05,
+   6000
+  ],
+  [
+   120,
+   61.83,
+   38.05,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MARW",
+   "items": [
+    [
+     21.5,
+     "Lahir di Marw, Khurasan, 327 H"
+    ],
+    [
+     29.9,
+     "Bekerja sebagai tukang kunci"
+    ],
+    [
+     38.4,
+     "Mahir membuat kunci yang halus"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "USIA TIGA PULUH",
+   "items": [
+    [
+     43.6,
+     "★ Mula menuntut ilmu pada usia tiga puluh"
+    ],
+    [
+     48.2,
+     "Berguru kepada Abu Zaid al-Marwazi"
+    ],
+    [
+     52.8,
+     "Tekun siang dan malam"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SYEIKH KHURASAN",
+   "items": [
+    [
+     61.8,
+     "Menjadi imam jalur ulama Khurasan"
+    ],
+    [
+     69.1,
+     "★ Digelar Syeikh al-Khurasaniyyin"
+    ],
+    [
+     76.4,
+     "Halaqahnya penuh penuntut"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MURID-MURID AGUNG",
+   "items": [
+    [
+     80.5,
+     "Al-Qadhi Husain muridnya"
+    ],
+    [
+     85.5,
+     "Abu Muhammad al-Juwaini juga"
+    ],
+    [
+     90.4,
+     "Fatwa dan syarahnya menjadi rujukan"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Marw, 417 H"
+    ],
+    [
+     98.8,
+     "Dalam usia 90 tahun"
+    ],
+    [
+     103.2,
+     "★ Bukti tiada kata terlambat"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "327 H",
+     "Lahir di Marw",
+     1
+    ],
+    [
+     "±357 H",
+     "Mula menuntut ilmu",
+     1
+    ],
+    [
+     "371 H",
+     "Wafat Abu Zaid, gurunya"
+    ],
+    [
+     "417 H",
+     "Al-Qaffal al-Marwazi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Zaid al-Marwazi|Marw",
+    "Ulama Marw|Khurasan"
+   ],
+   "murid": [
+    "Al-Qadhi Husain|Marwarrudz",
+    "Abu Muhammad al-Juwaini|Naisabur"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Qaffal al-Marwazi bekerja sebagai tukang kunci, dan baru mula menuntut ilmu pada usia sekitar tiga puluh tahun. Akhirnya beliau menjadi imam ulama Khurasan.",
+   "src": "— Thabaqat asy-Syafi'iyyah al-Kubra"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "GELARAN BELIAU",
+   "ar": "شيخ الخراسانيين",
+   "tr": "\"Syeikh ulama Khurasan\" — gelaran bagi imam jalur Khurasan.",
+   "src": "Thabaqat asy-Syafi'iyyah"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا|سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+   "tr": "\"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "شرح|التلخيص",
+     "Syarah at-Talkhish",
+     "Fiqh",
+     0
+    ],
+    [
+     "الفتاوى",
+     "Al-Fatawa",
+     "Fatwa",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 90,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "327 – 417 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Tiada kata terlambat untuk belajar",
+    "Kerja tangan tidak menghalang ilmu",
+    "Kesungguhan mengatasi usia"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 327,
+  "end": 417,
+  "unit": "H",
+  "markers": [
+   [
+    327,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    417,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   327,
+   371,
+   417
+  ],
+  "keys": [
+   [
+    0,
+    327
+   ],
+   [
+    21,
+    327
+   ],
+   [
+    34,
+    340
+   ],
+   [
+    43.6,
+    357
+   ],
+   [
+    61.8,
+    371
+   ],
+   [
+    80.5,
+    400
+   ],
+   [
+    94.5,
+    417
+   ],
+   [
+    120,
+    417
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ"
+  ],
+  "tr": [
+   "\"Bacalah",
+   "dengan nama Tuhanmu",
+   "yang menciptakan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-'Alaq, ayat 1",
+  "ruj": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 350",
+   "lines": [
+    "Hibr",
+    "al-ummah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nMula belajar pada usia tiga puluh tahun."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lima, episod tiga ratus empat puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Qaffal al-Marwazi**, rahimahullah — tukang kunci yang menjadi imam."
+  ],
+  [
+   "Anak marw",
+   "0:21–0:42",
+   "Beliau lahir di Marw, Khurasan, pada tahun tiga ratus dua puluh tujuh Hijrah, dan bekerja sebagai tukang kunci yang mahir."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "327 H: Lahir di Marw. ±357 H: Mula menuntut ilmu. 371 H: Wafat Abu Zaid, gurunya. 417 H: Al-Qaffal al-Marwazi wafat."
+  ],
+  [
+   "Usia tiga puluh",
+   "0:42–0:56",
+   "Beliau mula menuntut ilmu pada usia sekitar tiga puluh tahun, berguru kepada Abu Zaid al-Marwazi, tekun siang dan malam."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Zaid al-Marwazi, Ulama Marw. Antara murid beliau: Al-Qadhi Husain, Abu Muhammad al-Juwaini."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama."
+  ],
+  [
+   "Syeikh khurasan",
+   "1:00–1:20",
+   "Beliau menjadi imam jalur ulama Khurasan dan digelar Syeikh al-Khurasaniyyin. Halaqahnya penuh dengan penuntut."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Qaffal al-Marwazi bekerja sebagai tukang kunci, dan baru mula menuntut ilmu pada usia sekitar tiga puluh tahun. Akhirnya beliau menjadi imam ulama Khurasan."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Murid-murid agung",
+   "1:20–1:34",
+   "Al-Qadhi Husain dan Abu Muhammad al-Juwaini antara muridnya. Fatwa dan syarahnya menjadi rujukan."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Marw pada tahun empat ratus tujuh belas Hijrah, dalam usia sembilan puluh tahun. Kisahnya bukti bahawa tiada kata terlambat."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Tiada kata terlambat untuk belajar 2. Kerja tangan tidak menghalang ilmu 3. Kesungguhan mengatasi usia"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Bacalah dengan nama Tuhanmu yang menciptakan.\"* / /\nEpisod seterusnya: hibr al-ummah."
+  ]
+ ],
+ "pron": "**al-Qaffal** (al-Qaf-fal), **al-Marwazi** (al-Mar-wa-zi), **Khurasaniyyin** (Khu-ra-sa-niy-yin).",
+ "notes": [
+  "Al-Qaffal al-Marwazi ash-Shaghir; lahir 327 H; wafat 417 H di Marw.",
+  "Kisah tukang kunci dan mula belajar sekitar usia 30 dinukil dalam Thabaqat as-Subki.",
+  "Hadis menempuh jalan ilmu riwayat Muslim. Ayat al-'Alaq 1."
+ ],
+ "refs": "Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nTukang kunci yang mula belajar pada usia tiga puluh, lalu menjadi imam ulama Khurasan.\n\nInilah Imam al-Qaffal al-Marwazi rahimahullah.\n\n\"Bacalah dengan nama Tuhanmu yang menciptakan.\" (Surah al-'Alaq, ayat 1)\n\nSabda Rasulullah ﷺ: \"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Thabaqat asy-Syafi'iyyah al-Kubra (Tajuddin as-Subki); Thabaqat al-Fuqaha' (Abu Ishaq asy-Syirazi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 35 · Episod 349\nIkuti untuk episod seterusnya.\n\n#alqaffalalmarwazi #khurasan #mazhabsyafii #motivasi #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Tukang Kunci yang Menjadi Imam: al-Qaffal al-Marwazi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di negeri Marw ada seorang tukang kunci bernama 'Abdullah.\n\nSyahdan pada usia tiga puluh tahun barulah ia mula menuntut ilmu.\n\nHatta jadilah ia syeikh sekalian ulama Khurasan.\n\n\"Bacalah dengan nama Tuhanmu yang menciptakan.\"\n\nMengenal Ulama Dunia · Musim 35 · Episod 349\n#qaffal #hikayatulama #mengenalulama #syafii #khurasan"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 349",
+  "ar": "القفال المروزي الصغير",
+  "t1": "Imam ",
+  "t2": "al-Qaffal al-Marwazi",
+  "tag": "Tukang Kunci Menjadi Imam",
+  "years": "327 – 417 H",
+  "doa": "rahimahullah",
+  "cam": [
+   61.83,
+   37.3,
+   12000
+  ],
+  "hl": [
+   "795"
+  ],
+  "pts": {
+   "Marw": [
+    61.83,
+    37.6
+   ]
+  },
+  "route": [
+   "Marw"
+  ],
+  "star": "Marw",
+  "off": {
+   "Marw": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
