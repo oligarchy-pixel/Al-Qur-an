@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 333. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 358. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -341,6 +341,31 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 331 | Hikayat Guru Qiraat Tujuh dari Kudus: KH Arwani Amin rahimahullah |
 | 332 | Hikayat Kiai yang Tawaduk dan Pemurah: KH 'Abdul Hamid Pasuruan rahimahullah |
 | 333 | Hikayat Pengasuh Krapyak: KH Ali Maksum rahimahullah |
+| 334 | Hikayat Amirul Mukminin dalam Hadis: Imam Syu'bah bin al-Hajjaj rahimahullah |
+| 335 | Hikayat Muhaddith Tanah Haram: Imam Sufyan bin 'Uyainah rahimahullah |
+| 336 | Hikayat Imam Kritik Perawi: Yahya bin Sa'id al-Qaththan rahimahullah |
+| 337 | Hikayat Guru Imam asy-Syafi'i: Waki' bin al-Jarrah rahimahullah |
+| 338 | Hikayat Penggesa Kitab ar-Risalah: 'Abdurrahman bin Mahdi rahimahullah |
+| 339 | Hikayat Imam Jarh wa Ta'dil: Yahya bin Ma'in rahimahullah |
+| 340 | Hikayat Imam Ilmu 'Ilal: 'Ali bin al-Madini rahimahullah |
+| 341 | Hikayat Pencetus Sahih al-Bukhari: Ishaq bin Rahawaih rahimahullah |
+| 342 | Hikayat Hafiz Negeri Rayy: Abu Zur'ah ar-Razi rahimahullah |
+| 343 | Hikayat Pengembara Seribu Farsakh: Abu Hatim ar-Razi rahimahullah |
+| 344 | Hikayat Pengganti Majlis asy-Syafi'i: Imam al-Buwaithi rahimahullah |
+| 345 | Hikayat Perawi Kitab al-Umm: Imam ar-Rabi' al-Muradi rahimahullah |
+| 346 | Hikayat Helang Putih Mazhab Syafi'i: Imam Ibnu Suraij rahimahullah |
+| 347 | Hikayat Penyebar Mazhab di Ma Wara' an-Nahr: al-Qaffal asy-Syasyi rahimahullah |
+| 348 | Hikayat Imam Syafi'iyyah di Baghdad: Abu Hamid al-Isfarayini rahimahullah |
+| 349 | Hikayat Tukang Kunci yang Menjadi Imam: al-Qaffal al-Marwazi rahimahullah |
+| 350 | Hikayat Tinta Umat: al-Qadhi Husain al-Marwarrudzi rahimahullah |
+| 351 | Hikayat Pengarang Kitab al-Bayan: Imam al-'Imrani rahimahullah |
+| 352 | Hikayat Faqih Zamannya: Imam Ibnu ar-Rif'ah rahimahullah |
+| 353 | Hikayat Asy-Syafi'i Kecil: Imam Syamsuddin ar-Ramli rahimahullah |
+| 354 | Hikayat Penulis Maghazi Paling Sahih: Musa bin 'Uqbah rahimahullah |
+| 355 | Hikayat Imam Ahli Sirah: Muhammad bin Ishaq rahimahullah |
+| 356 | Hikayat Penyusun Sirah: Ibnu Hisyam al-Himyari rahimahullah |
+| 357 | Hikayat Penulis ath-Thabaqat: Muhammad bin Sa'd rahimahullah |
+| 358 | Hikayat Penulis Futuh al-Buldan: Imam al-Baladzuri rahimahullah |
 
 ---
 
@@ -7351,4 +7376,529 @@ Maka tamatlah Musim 33. Semoga Allah merahmati mereka semua.
 
 Mengenal Ulama Dunia · Musim 33 · Episod 333
 #alimaksum #hikayatulama #mengenalulama #nusantara #krapyak
+```
+
+## Episod 334: Imam Syu'bah bin al-Hajjaj
+
+**Judul:** Hikayat Amirul Mukminin dalam Hadis: Imam Syu'bah bin al-Hajjaj rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di negeri Wasith lahirlah Syu'bah, yang meninggalkan syair lalu menuntut hadis.
+
+Syahdan diperiksanya sekalian perawi dengan teliti, adakah benar mereka mendengar.
+
+Hatta digelar orang akan dia Amirul Mukminin dalam hadis.
+
+"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah."
+
+Mengenal Ulama Dunia · Musim 34 · Episod 334
+#syubah #hikayatulama #mengenalulama #hadis #sanad
+```
+
+## Episod 335: Imam Sufyan bin 'Uyainah
+
+**Judul:** Hikayat Muhaddith Tanah Haram: Imam Sufyan bin 'Uyainah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Kufah lahirlah Sufyan, lalu berpindah ia ke Makkah semasa muda.
+
+Syahdan mengajarlah ia hadis di Masjidil Haram, datang penuntut dari segenap penjuru.
+
+Hatta asy-Syafi'i dan Ahmad pun berguru kepadanya.
+
+"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya."
+
+Mengenal Ulama Dunia · Musim 34 · Episod 335
+#sufyan #hikayatulama #mengenalulama #hadis #makkah
+```
+
+## Episod 336: Imam Yahya al-Qaththan
+
+**Judul:** Hikayat Imam Kritik Perawi: Yahya bin Sa'id al-Qaththan rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di Basrah lahirlah Yahya anak peniaga kapas, lalu berguru ia kepada Syu'bah.
+
+Syahdan selepas 'Asar duduklah ia, dan berdirilah Ahmad serta Ibnu Ma'in di hadapannya bertanya hingga Maghrib.
+
+Hatta jadilah ia imam pertama dalam ilmu rijal.
+
+"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah."
+
+Mengenal Ulama Dunia · Musim 34 · Episod 336
+#qaththan #hikayatulama #mengenalulama #hadis #rijal
+```
+
+## Episod 337: Imam Waki' bin al-Jarrah
+
+**Judul:** Hikayat Guru Imam asy-Syafi'i: Waki' bin al-Jarrah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di Kufah lahirlah Waki', yang kuat hafalannya.
+
+Syahdan datanglah asy-Syafi'i mengadu lemah hafalan, lalu dinasihatinya supaya meninggalkan maksiat.
+
+Hatta wafatlah ia di Faid sepulang dari Tanah Suci.
+
+"Dan bertakwalah kepada Allah; Allah mengajarkan kepada kamu."
+
+Mengenal Ulama Dunia · Musim 34 · Episod 337
+#waki #hikayatulama #mengenalulama #syafii #hadis
+```
+
+## Episod 338: Imam 'Abdurrahman bin Mahdi
+
+**Judul:** Hikayat Penggesa Kitab ar-Risalah: 'Abdurrahman bin Mahdi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di Basrah lahirlah 'Abdurrahman, lalu berguru ia kepada Imam Malik.
+
+Syahdan diutusnya surat kepada asy-Syafi'i memohon ditulis kaedah memahami dalil.
+
+Hatta lahirlah kitab ar-Risalah, kitab usul yang pertama.
+
+"Dan Kami turunkan kepadamu al-Qur'an agar engkau menerangkan kepada manusia apa yang diturunkan kepada mereka."
+
+Mengenal Ulama Dunia · Musim 34 · Episod 338
+#ibnumahdi #hikayatulama #mengenalulama #hadis #arrisalah
+```
+
+## Episod 339: Imam Yahya bin Ma'in
+
+**Judul:** Hikayat Imam Jarh wa Ta'dil: Yahya bin Ma'in rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di Baghdad lahirlah Yahya, yang mewarisi harta yang banyak.
+
+Syahdan dibelanjakannya sekalian harta itu untuk hadis hingga tiada selipar pun tinggal.
+
+Hatta wafatlah ia di Madinah dan diusung di atas keranda Rasulullah ﷺ.
+
+"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah."
+
+Mengenal Ulama Dunia · Musim 34 · Episod 339
+#ibnumain #hikayatulama #mengenalulama #hadis #rijal
+```
+
+## Episod 340: Imam 'Ali bin al-Madini
+
+**Judul:** Hikayat Imam Ilmu 'Ilal: 'Ali bin al-Madini rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Basrah lahirlah 'Ali, yang berguru kepada Ibnu 'Uyainah dan al-Qaththan.
+
+Syahdan dikenalinya kecacatan halus hadis yang tersembunyi.
+
+Hatta berkatalah al-Bukhari: tiada aku merasa kecil melainkan di hadapannya.
+
+"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah."
+
+Mengenal Ulama Dunia · Musim 34 · Episod 340
+#ibnualmadini #hikayatulama #mengenalulama #hadis #bukhari
+```
+
+## Episod 341: Imam Ishaq bin Rahawaih
+
+**Judul:** Hikayat Pencetus Sahih al-Bukhari: Ishaq bin Rahawaih rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Marw lahirlah Ishaq, lalu mengembara ia ke Iraq, Hijaz dan Yaman.
+
+Syahdan berkatalah ia: kalaulah ada kitab ringkas hadis sahih.
+
+Hatta masuklah kata itu ke hati al-Bukhari, maka terhimpunlah Sahihnya.
+
+"Dan dia tidak bercakap menurut hawa nafsunya; ia hanyalah wahyu yang diwahyukan."
+
+Mengenal Ulama Dunia · Musim 34 · Episod 341
+#rahawaih #hikayatulama #mengenalulama #hadis #bukhari
+```
+
+## Episod 342: Imam Abu Zur'ah ar-Razi
+
+**Judul:** Hikayat Hafiz Negeri Rayy: Abu Zur'ah ar-Razi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di negeri Rayy lahirlah Abu Zur'ah, yang ajaib hafalannya.
+
+Syahdan berkatalah Imam Ahmad: tiada yang menyeberang jambatan lebih hafiz daripadanya.
+
+Hatta ketika nazak disambungnya sanad hadis hingga La ilaha illallah, lalu kembalilah ia.
+
+"Ingatlah, dengan mengingati Allah hati menjadi tenteram."
+
+Mengenal Ulama Dunia · Musim 34 · Episod 342
+#abuzurah #hikayatulama #mengenalulama #hadis #rayy
+```
+
+## Episod 343: Imam Abu Hatim ar-Razi
+
+**Judul:** Hikayat Pengembara Seribu Farsakh: Abu Hatim ar-Razi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Rayy lahirlah Abu Hatim, lalu berjalan kakilah ia lebih seribu farsakh menuntut hadis.
+
+Syahdan di Basrah dijualnya pakaiannya kerana lapar, namun tiada ditinggalkannya majlis ilmu.
+
+Hatta diwarisi ilmunya oleh anaknya, Ibnu Abi Hatim.
+
+Maka tamatlah Musim 34. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 34 · Episod 343
+#abuhatim #hikayatulama #mengenalulama #hadis #rayy
+```
+
+## Episod 344: Imam al-Buwaithi
+
+**Judul:** Hikayat Pengganti Majlis asy-Syafi'i: Imam al-Buwaithi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula datanglah Yusuf dari Buwaith ke Fusthath, lalu menjadi murid kanan Imam asy-Syafi'i.
+
+Syahdan dirantai ia ke Baghdad kerana enggan mengaku al-Qur'an makhluk.
+
+Hatta wafatlah ia dalam penjara, masih berantai besi, teguh di atas kebenaran.
+
+"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah."
+
+Mengenal Ulama Dunia · Musim 35 · Episod 344
+#buwaithi #hikayatulama #mengenalulama #syafii #mihnah
+```
+
+## Episod 345: Imam ar-Rabi' al-Muradi
+
+**Judul:** Hikayat Perawi Kitab al-Umm: Imam ar-Rabi' al-Muradi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula ar-Rabi' muazzin Masjid 'Amr, lalu berguru ia kepada asy-Syafi'i.
+
+Syahdan diulang oleh gurunya satu masalah empat puluh kali hingga faham.
+
+Hatta kitab al-Umm sampai kepada sekalian umat melaluinya.
+
+"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku."
+
+Mengenal Ulama Dunia · Musim 35 · Episod 345
+#arrabi #hikayatulama #mengenalulama #syafii #alumm
+```
+
+## Episod 346: Imam Ibnu Suraij
+
+**Judul:** Hikayat Helang Putih Mazhab Syafi'i: Imam Ibnu Suraij rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Baghdad lahirlah Ahmad bin 'Umar, yang tajam hujahnya.
+
+Syahdan digelar orang akan dia helang putih, lalu menjadi qadhi di Syiraz.
+
+Hatta disebut ulama akan dia mujaddid kurun yang ketiga.
+
+"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik."
+
+Mengenal Ulama Dunia · Musim 35 · Episod 346
+#ibnusuraij #hikayatulama #mengenalulama #syafii #baghdad
+```
+
+## Episod 347: Imam al-Qaffal asy-Syasyi
+
+**Judul:** Hikayat Penyebar Mazhab di Ma Wara' an-Nahr: al-Qaffal asy-Syasyi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Syasy lahirlah Muhammad bin 'Ali, lalu mengembara ia ke Naisabur dan Baghdad.
+
+Syahdan dikarangnya kitab tentang keindahan syariat.
+
+Hatta tersebarlah mazhab Syafi'i di negeri seberang sungai.
+
+"Allah menghendaki kemudahan bagimu dan tidak menghendaki kesukaran bagimu."
+
+Mengenal Ulama Dunia · Musim 35 · Episod 347
+#qaffal #hikayatulama #mengenalulama #syafii #asiatengah
+```
+
+## Episod 348: Imam Abu Hamid al-Isfarayini
+
+**Judul:** Hikayat Imam Syafi'iyyah di Baghdad: Abu Hamid al-Isfarayini rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula datanglah Ahmad dari Isfarayin ke Baghdad dalam keadaan miskin.
+
+Syahdan menjadi pengawal lorong ia, mengulang kaji di bawah pelita pengawal.
+
+Hatta jadilah ia imam sekalian Syafi'iyyah di Baghdad.
+
+"Allah meninggikan orang beriman dan orang berilmu beberapa darjat."
+
+Mengenal Ulama Dunia · Musim 35 · Episod 348
+#abuhamid #hikayatulama #mengenalulama #syafii #baghdad
+```
+
+## Episod 349: Imam al-Qaffal al-Marwazi
+
+**Judul:** Hikayat Tukang Kunci yang Menjadi Imam: al-Qaffal al-Marwazi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di negeri Marw ada seorang tukang kunci bernama 'Abdullah.
+
+Syahdan pada usia tiga puluh tahun barulah ia mula menuntut ilmu.
+
+Hatta jadilah ia syeikh sekalian ulama Khurasan.
+
+"Bacalah dengan nama Tuhanmu yang menciptakan."
+
+Mengenal Ulama Dunia · Musim 35 · Episod 349
+#qaffal #hikayatulama #mengenalulama #syafii #khurasan
+```
+
+## Episod 350: Al-Qadhi Husain al-Marwarrudzi
+
+**Judul:** Hikayat Tinta Umat: al-Qadhi Husain al-Marwarrudzi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Marwarrudz ada seorang alim bernama al-Husain, murid al-Qaffal.
+
+Syahdan menjadi qadhi ia, adil lagi tegas hukumnya.
+
+Hatta digelar Imam al-Haramain akan dia tinta umat.
+
+"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?"
+
+Mengenal Ulama Dunia · Musim 35 · Episod 350
+#qadhihusain #hikayatulama #mengenalulama #syafii #khurasan
+```
+
+## Episod 351: Imam al-'Imrani al-Yamani
+
+**Judul:** Hikayat Pengarang Kitab al-Bayan: Imam al-'Imrani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di pergunungan Yaman lahirlah Yahya bin Abi al-Khair.
+
+Syahdan dihafalnya kitab al-Muhadzdzab di luar kepala.
+
+Hatta dikarangnya al-Bayan, yang dikaji orang hingga kini.
+
+"Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama."
+
+Mengenal Ulama Dunia · Musim 35 · Episod 351
+#imrani #hikayatulama #mengenalulama #syafii #yaman
+```
+
+## Episod 352: Imam Ibnu ar-Rif'ah
+
+**Judul:** Hikayat Faqih Zamannya: Imam Ibnu ar-Rif'ah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Mesir lahirlah Ahmad bin Muhammad, lalu berguru ia kepada Ibnu Daqiq al-'Id.
+
+Syahdan menjadi muhtasib ia, menjaga sukatan dan timbangan di pasar.
+
+Hatta dikarangnya dua syarah besar, maka digelar orang akan dia faqih zamannya.
+
+"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil."
+
+Mengenal Ulama Dunia · Musim 35 · Episod 352
+#ibnurrifah #hikayatulama #mengenalulama #syafii #mesir
+```
+
+## Episod 353: Imam Syamsuddin ar-Ramli
+
+**Judul:** Hikayat Asy-Syafi'i Kecil: Imam Syamsuddin ar-Ramli rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di Kaherah lahirlah Muhammad anak Syihabuddin ar-Ramli, lalu berguru ia kepada ayahandanya.
+
+Syahdan jadilah ia mufti, dan digelar orang asy-Syafi'i kecil.
+
+Hatta kitab Nihayahnya dikaji di pondok-pondok sekalian Nusantara.
+
+Maka tamatlah Musim 35. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 35 · Episod 353
+#arramli #hikayatulama #mengenalulama #syafii #nusantara
+```
+
+## Episod 354: Imam Musa bin 'Uqbah
+
+**Judul:** Hikayat Penulis Maghazi Paling Sahih: Musa bin 'Uqbah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di Madinah lahirlah Musa bin 'Uqbah, yang sempat bertemu sahabiyyah.
+
+Syahdan dihimpunnya kisah peperangan Nabi ﷺ dengan ringkas lagi berhati-hati.
+
+Hatta berkatalah Imam Malik: maghazinya paling sahih.
+
+"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu."
+
+Mengenal Ulama Dunia · Musim 36 · Episod 354
+#musabinuqbah #hikayatulama #mengenalulama #sirah #madinah
+```
+
+## Episod 355: Imam Ibnu Ishaq
+
+**Judul:** Hikayat Imam Ahli Sirah: Muhammad bin Ishaq rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di Madinah lahirlah Muhammad bin Ishaq, cucu Yasar tawanan 'Ain at-Tamr.
+
+Syahdan ditulisnya sirah Nabi ﷺ dari awal penciptaan hingga wafat baginda.
+
+Hatta berkatalah asy-Syafi'i: sekalian ahli maghazi bergantung kepadanya.
+
+"Sungguh pada kisah-kisah mereka terdapat pengajaran bagi orang yang berakal."
+
+Mengenal Ulama Dunia · Musim 36 · Episod 355
+#ibnuishaq #hikayatulama #mengenalulama #sirah #sejarah
+```
+
+## Episod 356: Imam Ibnu Hisyam al-Himyari
+
+**Judul:** Hikayat Penyusun Sirah: Ibnu Hisyam al-Himyari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di Basrah lahirlah 'Abdul Malik bin Hisyam, keturunan Himyar.
+
+Syahdan disaringnya sirah Ibnu Ishaq, dibuang yang tiada sahih.
+
+Hatta dikenallah sirah itu dengan namanya hingga akhir zaman.
+
+"Nun. Demi pena dan apa yang mereka tulis."
+
+Mengenal Ulama Dunia · Musim 36 · Episod 356
+#ibnuhisyam #hikayatulama #mengenalulama #sirah #sejarah
+```
+
+## Episod 357: Imam Ibnu Sa'd
+
+**Judul:** Hikayat Penulis ath-Thabaqat: Muhammad bin Sa'd rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di Basrah lahirlah Muhammad bin Sa'd, lalu menjadi penulis kepada al-Waqidi.
+
+Syahdan dihimpunnya riwayat ribuan sahabat dan tabi'in mengikut tingkatan.
+
+Hatta kitabnya menjadi khazanah generasi awal Islam.
+
+"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman."
+
+Mengenal Ulama Dunia · Musim 36 · Episod 357
+#ibnusad #hikayatulama #mengenalulama #sejarah #sahabat
+```
+
+## Episod 358: Imam al-Baladzuri
+
+**Judul:** Hikayat Penulis Futuh al-Buldan: Imam al-Baladzuri rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di Baghdad ada seorang alim bernama Ahmad bin Yahya, murid Ibnu Sa'd.
+
+Syahdan ditulisnya sejarah pembukaan negeri-negeri dari Hijaz hingga Sind.
+
+Hatta kitabnya menjadi rujukan sekalian ahli sejarah.
+
+"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa."
+
+Mengenal Ulama Dunia · Musim 36 · Episod 358
+#baladzuri #hikayatulama #mengenalulama #sejarah #baghdad
 ```
