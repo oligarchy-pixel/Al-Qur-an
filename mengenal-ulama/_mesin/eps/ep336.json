@@ -1,0 +1,666 @@
+{
+ "v": 2,
+ "n": 336,
+ "slug": "ep336-imam-yahya-al-qaththan",
+ "epLabel": "MUSIM 34 · EPISOD 336",
+ "epTitle": "Episod 336",
+ "seriesSub": "Musim ketiga puluh empat · pengawal Sanad Hadis",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Yahya al-Qaththan",
+  "sub": "rahimahullah · Imam kritik perawi",
+  "medal": "يحيى القطان",
+  "bioAr": "يحيى بن سعيد القطان"
+ },
+ "fullname": "Abu Sa'id Yahya bin Sa'id bin Farrukh al-Qaththan al-Basri",
+ "bio": [
+  [
+   "Nama",
+   "Yahya bin Sa'id al-Qaththan"
+  ],
+  [
+   "Lahir",
+   "120 H · Basrah"
+  ],
+  [
+   "Wafat",
+   "198 H · Basrah"
+  ],
+  [
+   "Bidang",
+   "Hadis, rijal"
+  ],
+  [
+   "Murid",
+   "Ahmad, Ibnu Ma'in"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Imam Ahmad berkata:",
+   "Aku tidak pernah melihat",
+   "sepertinya."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.8,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · mendengar hadis",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · menuntut ilmu",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · wafat 198 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.8,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.8,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.8,
+   30.95,
+   5700
+  ],
+  [
+   42.4,
+   46.1,
+   31.27,
+   2618
+  ],
+  [
+   43.6,
+   44.4,
+   32.48,
+   5500
+  ],
+  [
+   59.4,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   60.2,
+   42.0,
+   28.25,
+   1369
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   94.8,
+   43.7,
+   27.48,
+   1232
+  ],
+  [
+   95.6,
+   47.8,
+   30.95,
+   5400
+  ],
+  [
+   120,
+   47.8,
+   30.95,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, 120 H"
+    ],
+    [
+     29.9,
+     "Ayahnya peniaga kapas"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu sejak muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID SYU'BAH",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Syu'bah bin al-Hajjaj"
+    ],
+    [
+     48.2,
+     "Dan Sufyan ats-Tsauri"
+    ],
+    [
+     52.8,
+     "Mendengar daripada Hisyam bin 'Urwah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MAJLIS SELEPAS 'ASAR",
+   "items": [
+    [
+     61.8,
+     "Duduk selepas 'Asar di menara masjid"
+    ],
+    [
+     69.1,
+     "Ahmad, Ibnu al-Madini, Ibnu Ma'in berdiri di hadapannya"
+    ],
+    [
+     76.4,
+     "★ Bertanya tentang perawi hingga Maghrib"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TELITI DAN TEGAS",
+   "items": [
+    [
+     80.5,
+     "Tidak meriwayatkan daripada perawi lemah"
+    ],
+    [
+     85.5,
+     "Tidak berkira dengan sahabat sendiri"
+    ],
+    [
+     90.4,
+     "Ukuran bagi ulama selepasnya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Basrah, 198 H"
+    ],
+    [
+     98.8,
+     "Tahun yang sama dengan Ibnu 'Uyainah"
+    ],
+    [
+     103.2,
+     "★ Imam pertama ilmu rijal"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "120 H",
+     "Lahir di Basrah",
+     1
+    ],
+    [
+     "160 H",
+     "Wafat Syu'bah, gurunya"
+    ],
+    [
+     "170 H",
+     "Harun ar-Rasyid menjadi khalifah"
+    ],
+    [
+     "198 H",
+     "Yahya al-Qaththan wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Syu'bah bin al-Hajjaj|Basrah",
+    "Sufyan ats-Tsauri|Kufah"
+   ],
+   "murid": [
+    "Ahmad bin Hanbal|Baghdad",
+    "Yahya bin Ma'in|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam Ahmad bin Hanbal berkata: Aku tidak pernah melihat dengan kedua-dua mataku orang seperti Yahya bin Sa'id al-Qaththan.",
+   "src": "— Tahdzib al-Kamal"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IMAM AHMAD",
+   "ar": "ما رأيت بعيني مثل يحيى بن سعيد القطان",
+   "tr": "\"Aku tidak pernah melihat dengan mataku orang seperti Yahya al-Qaththan.\"",
+   "src": "Imam Ahmad bin Hanbal"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "الدِّينُ النَّصِيحَةُ",
+   "tr": "\"Agama itu ialah nasihat.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "علم|الرجال",
+     "Asas ilmu rijal",
+     "Kritik perawi",
+     0
+    ],
+    [
+     "كلامه في|الرجال",
+     "Penilaian perawi",
+     "dinukil para imam",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 78,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "120 – 198 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Jujur walau terhadap sahabat sendiri",
+    "Murid hebat lahir daripada guru yang teliti",
+    "Masa selepas 'Asar diisi dengan ilmu"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 120,
+  "end": 198,
+  "unit": "H",
+  "markers": [
+   [
+    120,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    198,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   120,
+   160,
+   170,
+   198
+  ],
+  "keys": [
+   [
+    0,
+    120
+   ],
+   [
+    21,
+    120
+   ],
+   [
+    34,
+    135
+   ],
+   [
+    43.6,
+    160
+   ],
+   [
+    61.8,
+    170
+   ],
+   [
+    80.5,
+    185
+   ],
+   [
+    94.5,
+    198
+   ],
+   [
+    120,
+    198
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama hadis"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَا أَيُّهَا الَّذِينَ آمَنُوا إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا"
+  ],
+  "tr": [
+   "\"Wahai orang beriman, jika datang",
+   "kepadamu orang fasik membawa berita,",
+   "maka periksalah.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hujurat, ayat 6",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 337",
+   "lines": [
+    "Guru",
+    "Imam asy-Syafi'i"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nImam Ahmad berkata: Aku tidak pernah melihat sepertinya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh empat, episod tiga ratus tiga puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Yahya al-Qaththan**, rahimahullah — imam kritik perawi."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah pada tahun seratus dua puluh Hijrah. Ayahnya seorang peniaga kapas, dan beliau menuntut ilmu sejak muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "120 H: Lahir di Basrah. 160 H: Wafat Syu'bah, gurunya. 170 H: Harun ar-Rasyid menjadi khalifah. 198 H: Yahya al-Qaththan wafat."
+  ],
+  [
+   "Murid syu'bah",
+   "0:42–0:56",
+   "Beliau berguru kepada Syu'bah bin al-Hajjaj dan Sufyan ats-Tsauri, dan mendengar hadis daripada Hisyam bin 'Urwah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Syu'bah bin al-Hajjaj, Sufyan ats-Tsauri. Antara murid beliau: Ahmad bin Hanbal, Yahya bin Ma'in."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama hadis."
+  ],
+  [
+   "Majlis selepas 'asar",
+   "1:00–1:20",
+   "Selepas 'Asar beliau duduk di menara masjid. Ahmad, Ibnu al-Madini dan Ibnu Ma'in berdiri di hadapannya, bertanya tentang perawi hingga Maghrib."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam Ahmad bin Hanbal berkata: Aku tidak pernah melihat dengan kedua-dua mataku orang seperti Yahya bin Sa'id al-Qaththan."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Agama itu ialah nasihat.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Teliti dan tegas",
+   "1:20–1:34",
+   "Beliau sangat teliti dan tegas. Beliau tidak meriwayatkan daripada perawi lemah, walaupun sahabatnya sendiri."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Basrah pada tahun seratus sembilan puluh lapan Hijrah, tahun yang sama dengan Ibnu 'Uyainah. Beliaulah imam pertama ilmu rijal."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Jujur walau terhadap sahabat sendiri 2. Murid hebat lahir daripada guru yang teliti 3. Masa selepas 'Asar diisi dengan ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah.\"* / /\nEpisod seterusnya: guru Imam asy-Syafi'i."
+  ]
+ ],
+ "pron": "**al-Qaththan** (al-Qath-than), **rijal** (ri-jal), **Farrukh** (Far-rukh).",
+ "notes": [
+  "Yahya bin Sa'id al-Qaththan; lahir 120 H; wafat 198 H di Basrah.",
+  "Kisah majlis selepas 'Asar dinukil dalam Tahdzib al-Kamal dan Siyar.",
+  "Hadis 'Agama itu nasihat' riwayat Muslim.",
+  "Ayat al-Hujurat 6."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nImam kritik perawi dari Basrah: di hadapannya Imam Ahmad dan Ibnu Ma'in berdiri bertanya hingga Maghrib.\n\nInilah Imam Yahya al-Qaththan rahimahullah.\n\n\"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah.\" (Surah al-Hujurat, ayat 6)\n\nSabda Rasulullah ﷺ: \"Agama itu ialah nasihat.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 34 · Episod 336\nIkuti untuk episod seterusnya.\n\n#yahyaalqaththan #ulamahadis #ilmurijal #basrah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Kritik Perawi: Yahya bin Sa'id al-Qaththan rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di Basrah lahirlah Yahya anak peniaga kapas, lalu berguru ia kepada Syu'bah.\n\nSyahdan selepas 'Asar duduklah ia, dan berdirilah Ahmad serta Ibnu Ma'in di hadapannya bertanya hingga Maghrib.\n\nHatta jadilah ia imam pertama dalam ilmu rijal.\n\n\"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah.\"\n\nMengenal Ulama Dunia · Musim 34 · Episod 336\n#qaththan #hikayatulama #mengenalulama #hadis #rijal"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 336",
+  "ar": "يحيى بن سعيد القطان",
+  "t1": "Imam ",
+  "t2": "Yahya al-Qaththan",
+  "tag": "Imam Kritik Perawi",
+  "years": "120 – 198 H",
+  "doa": "rahimahullah",
+  "cam": [
+   43.7,
+   27.95,
+   1682
+  ],
+  "hl": [
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Basrah": [
+    47.8,
+    30.5
+   ],
+   "Kufah": [
+    44.4,
+    32.03
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Basrah",
+   "Kufah",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kufah": [
+    0,
+    30,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

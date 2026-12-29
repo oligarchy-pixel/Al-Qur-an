@@ -1,0 +1,665 @@
+{
+ "v": 2,
+ "n": 338,
+ "slug": "ep338-imam-abdurrahman-bin-mahdi",
+ "epLabel": "MUSIM 34 · EPISOD 338",
+ "epTitle": "Episod 338",
+ "seriesSub": "Musim ketiga puluh empat · pengawal Sanad Hadis",
+ "name": {
+  "t1": "Imam ",
+  "t2": "'Abdurrahman bin Mahdi",
+  "sub": "rahimahullah · Penggesa kitab ar-Risalah",
+  "medal": "ابن مهدي",
+  "bioAr": "عبد الرحمن بن مهدي"
+ },
+ "fullname": "Abu Sa'id 'Abdurrahman bin Mahdi al-'Anbari al-Basri",
+ "bio": [
+  [
+   "Nama",
+   "'Abdurrahman bin Mahdi"
+  ],
+  [
+   "Lahir",
+   "135 H · Basrah"
+  ],
+  [
+   "Wafat",
+   "198 H · Basrah"
+  ],
+  [
+   "Bidang",
+   "Hadis, rijal"
+  ],
+  [
+   "Guru",
+   "Malik, Syu'bah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Kerana permintaannya,",
+   "lahirlah kitab",
+   "usul fiqh pertama."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.8,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · berguru kepada Malik",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · mengajar",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · wafat 198 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.8,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.8,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.8,
+   30.95,
+   5700
+  ],
+  [
+   42.4,
+   43.7,
+   27.48,
+   1232
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   41.98,
+   28.89,
+   1246
+  ],
+  [
+   61.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   94,
+   44.36,
+   33.76,
+   6000
+  ],
+  [
+   94.8,
+   46.08,
+   31.91,
+   2328
+  ],
+  [
+   95.6,
+   47.8,
+   30.95,
+   5400
+  ],
+  [
+   120,
+   47.8,
+   30.95,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, 135 H"
+    ],
+    [
+     29.9,
+     "Menuntut hadis sejak muda"
+    ],
+    [
+     38.4,
+     "Rajin dan kuat ingatan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "GURU-GURU",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Imam Malik di Madinah"
+    ],
+    [
+     48.2,
+     "Dan Syu'bah serta Sufyan ats-Tsauri"
+    ],
+    [
+     52.8,
+     "Mahir mengenal 'illah hadis"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SURAT KEPADA ASY-SYAFI'I",
+   "items": [
+    [
+     61.8,
+     "Meminta asy-Syafi'i menulis kaedah memahami dalil"
+    ],
+    [
+     69.1,
+     "★ Lahirlah kitab ar-Risalah"
+    ],
+    [
+     76.4,
+     "Kitab usul fiqh pertama"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "HADIS NIAT",
+   "items": [
+    [
+     80.5,
+     "Berpesan: mulakan setiap kitab dengan hadis niat"
+    ],
+    [
+     85.5,
+     "Ibnu al-Madini memujinya"
+    ],
+    [
+     90.4,
+     "Imam paling alim tentang hadis"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Basrah, 198 H"
+    ],
+    [
+     98.8,
+     "Dalam usia 63 tahun"
+    ],
+    [
+     103.2,
+     "★ Namanya kekal bersama ar-Risalah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "135 H",
+     "Lahir di Basrah",
+     1
+    ],
+    [
+     "179 H",
+     "Wafat Imam Malik, gurunya"
+    ],
+    [
+     "±195 H",
+     "Asy-Syafi'i menulis ar-Risalah"
+    ],
+    [
+     "198 H",
+     "Ibnu Mahdi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Imam Malik bin Anas|Madinah",
+    "Syu'bah bin al-Hajjaj|Basrah"
+   ],
+   "murid": [
+    "Ahmad bin Hanbal|Baghdad",
+    "'Ali bin al-Madini|Basrah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam asy-Syafi'i menulis kitab ar-Risalah, kitab usul fiqh yang pertama, atas permintaan 'Abdurrahman bin Mahdi.",
+   "src": "— Tarikh Baghdad; Siyar A'lam an-Nubala'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "PESAN IBNU MAHDI",
+   "ar": "من أراد أن يصنف كتابا فليبدأ بحديث الأعمال بالنيات",
+   "tr": "\"Sesiapa hendak mengarang kitab, mulakanlah dengan hadis 'Amalan itu dengan niat'.\"",
+   "src": "'Abdurrahman bin Mahdi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ|وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+   "tr": "\"Sesungguhnya setiap amalan bergantung pada niat, dan setiap orang mendapat apa yang dia niatkan.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الرسالة",
+     "Ar-Risalah",
+     "Ditulis atas permintaannya",
+     0
+    ],
+    [
+     "علل|الحديث",
+     "Ilmu 'ilal hadis",
+     "Kritik riwayat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 63,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "135 – 198 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Satu permintaan boleh melahirkan kitab agung",
+    "Mulakan amal dengan niat",
+    "Hormati ilmu orang lain"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 135,
+  "end": 198,
+  "unit": "H",
+  "markers": [
+   [
+    135,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    198,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   135,
+   179,
+   198
+  ],
+  "keys": [
+   [
+    0,
+    135
+   ],
+   [
+    21,
+    135
+   ],
+   [
+    34,
+    150
+   ],
+   [
+    43.6,
+    179
+   ],
+   [
+    61.8,
+    195
+   ],
+   [
+    80.5,
+    196
+   ],
+   [
+    94.5,
+    198
+   ],
+   [
+    120,
+    198
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama hadis"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَأَنزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ"
+  ],
+  "tr": [
+   "\"Dan Kami turunkan kepadamu al-Qur'an",
+   "agar engkau menerangkan kepada manusia",
+   "apa yang diturunkan kepada mereka.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah an-Nahl, ayat 44",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 339",
+   "lines": [
+    "Imam",
+    "jarh wa ta'dil"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nKerana permintaannya, lahirlah kitab usul fiqh pertama."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh empat, episod tiga ratus tiga puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam 'Abdurrahman bin Mahdi**, rahimahullah — penggesa kitab ar-Risalah."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah pada tahun seratus tiga puluh lima Hijrah, menuntut hadis sejak muda dan kuat ingatan."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "135 H: Lahir di Basrah. 179 H: Wafat Imam Malik, gurunya. ±195 H: Asy-Syafi'i menulis ar-Risalah. 198 H: Ibnu Mahdi wafat."
+  ],
+  [
+   "Guru-guru",
+   "0:42–0:56",
+   "Beliau berguru kepada Imam Malik di Madinah, serta Syu'bah dan Sufyan ats-Tsauri, dan mahir mengenal kecacatan halus dalam hadis."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Imam Malik bin Anas, Syu'bah bin al-Hajjaj. Antara murid beliau: Ahmad bin Hanbal, 'Ali bin al-Madini."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama hadis."
+  ],
+  [
+   "Surat kepada asy-syafi'i",
+   "1:00–1:20",
+   "Beliau meminta Imam asy-Syafi'i menulis kaedah memahami dalil. Maka lahirlah kitab ar-Risalah, kitab usul fiqh yang pertama."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam asy-Syafi'i menulis kitab ar-Risalah, kitab usul fiqh yang pertama, atas permintaan 'Abdurrahman bin Mahdi."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya setiap amalan bergantung pada niat, dan setiap orang mendapat apa yang dia niatkan.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Hadis niat",
+   "1:20–1:34",
+   "Beliau berpesan, sesiapa mengarang kitab hendaklah memulakannya dengan hadis niat. 'Ali bin al-Madini memujinya sebagai orang paling alim tentang hadis."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Basrah pada tahun seratus sembilan puluh lapan Hijrah. Namanya kekal bersama kitab ar-Risalah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Satu permintaan boleh melahirkan kitab agung 2. Mulakan amal dengan niat 3. Hormati ilmu orang lain"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan Kami turunkan kepadamu al-Qur'an agar engkau menerangkan kepada manusia apa yang diturunkan kepada mereka.\"* / /\nEpisod seterusnya: imam jarh wa ta'dil."
+  ]
+ ],
+ "pron": "**Mahdi** (Mah-di), **al-'Anbari** (al-'An-ba-ri), **ar-Risalah** (ar-Ri-sa-lah).",
+ "notes": [
+  "'Abdurrahman bin Mahdi; lahir 135 H; wafat 198 H di Basrah.",
+  "Kisah permintaan kepada asy-Syafi'i menulis ar-Risalah dinukil dalam Tarikh Baghdad dan Siyar.",
+  "Pesan memulakan kitab dengan hadis niat dinukil oleh an-Nawawi dan Ibnu Rajab.",
+  "Hadis niat riwayat al-Bukhari dan Muslim. Ayat an-Nahl 44."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nImam hadis dari Basrah yang meminta Imam asy-Syafi'i menulis ar-Risalah, kitab usul fiqh pertama.\n\nInilah Imam 'Abdurrahman bin Mahdi rahimahullah.\n\n\"Dan Kami turunkan kepadamu al-Qur'an agar engkau menerangkan kepada manusia apa yang diturunkan kepada mereka.\" (Surah an-Nahl, ayat 44)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya setiap amalan bergantung pada niat, dan setiap orang mendapat apa yang dia niatkan.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 34 · Episod 338\nIkuti untuk episod seterusnya.\n\n#ibnumahdi #arrisalah #ulamahadis #usulfiqh #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penggesa Kitab ar-Risalah: 'Abdurrahman bin Mahdi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di Basrah lahirlah 'Abdurrahman, lalu berguru ia kepada Imam Malik.\n\nSyahdan diutusnya surat kepada asy-Syafi'i memohon ditulis kaedah memahami dalil.\n\nHatta lahirlah kitab ar-Risalah, kitab usul yang pertama.\n\n\"Dan Kami turunkan kepadamu al-Qur'an agar engkau menerangkan kepada manusia apa yang diturunkan kepada mereka.\"\n\nMengenal Ulama Dunia · Musim 34 · Episod 338\n#ibnumahdi #hikayatulama #mengenalulama #hadis #arrisalah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 338",
+  "ar": "عبد الرحمن بن مهدي",
+  "t1": "Imam ",
+  "t2": "'Abdurrahman bin Mahdi",
+  "tag": "Penggesa ar-Risalah",
+  "years": "135 – 198 H",
+  "doa": "rahimahullah",
+  "cam": [
+   43.7,
+   28.59,
+   1539
+  ],
+  "hl": [
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Basrah": [
+    47.8,
+    30.5
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ]
+  },
+  "route": [
+   "Basrah",
+   "Madinah",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

@@ -1,0 +1,646 @@
+{
+ "v": 2,
+ "n": 334,
+ "slug": "ep334-imam-syubah-bin-al-hajjaj",
+ "epLabel": "MUSIM 34 · EPISOD 334",
+ "epTitle": "Episod 334",
+ "seriesSub": "Musim ketiga puluh empat · pengawal Sanad Hadis",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Syu'bah bin al-Hajjaj",
+  "sub": "rahimahullah · Amirul Mukminin dalam hadis",
+  "medal": "شعبة",
+  "bioAr": "شعبة بن الحجاج"
+ },
+ "fullname": "Abu Bistham Syu'bah bin al-Hajjaj bin al-Ward al-'Ataki",
+ "bio": [
+  [
+   "Nama",
+   "Syu'bah bin al-Hajjaj"
+  ],
+  [
+   "Lahir",
+   "82 H · Wasith"
+  ],
+  [
+   "Wafat",
+   "160 H · Basrah"
+  ],
+  [
+   "Gelaran",
+   "Amirul Mukminin fil Hadis"
+  ],
+  [
+   "Bidang",
+   "Hadis, kritik perawi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Orang pertama",
+   "di Iraq yang",
+   "memeriksa perawi."
+  ],
+  "globe": [
+   56.3,
+   27.5
+  ],
+  "points": [
+   [
+    46.3,
+    32.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    46.3,
+    32.5
+   ],
+   "label": "Wasith · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · menuntut hadis",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · menetap dan mengajar",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · wafat 160 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   56.3,
+   27.5,
+   330
+  ],
+  [
+   12.2,
+   51.3,
+   30.0,
+   330
+  ],
+  [
+   13.6,
+   46.3,
+   32.95,
+   330
+  ],
+  [
+   14.8,
+   46.3,
+   32.95,
+   5600
+  ],
+  [
+   41.4,
+   46.3,
+   32.95,
+   5700
+  ],
+  [
+   42.4,
+   45.35,
+   32.27,
+   3790
+  ],
+  [
+   43.6,
+   44.4,
+   32.48,
+   5500
+  ],
+  [
+   59.4,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   60.2,
+   46.1,
+   31.27,
+   2618
+  ],
+  [
+   61.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   94,
+   47.8,
+   30.95,
+   6000
+  ],
+  [
+   120,
+   47.8,
+   30.95,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK WASITH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Wasith, Iraq, 82 H"
+    ],
+    [
+     29.9,
+     "Mula-mula cenderung kepada syair"
+    ],
+    [
+     38.4,
+     "Kemudian beralih kepada hadis"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT HADIS",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada Qatadah di Basrah"
+    ],
+    [
+     48.2,
+     "Belajar daripada Abu Ishaq as-Sabi'i"
+    ],
+    [
+     52.8,
+     "★ Mendengar hadis daripada ratusan tabi'in"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PEMERIKSA PERAWI",
+   "items": [
+    [
+     61.8,
+     "Orang pertama di Iraq memeriksa perawi"
+    ],
+    [
+     69.1,
+     "Bertanya: adakah dia benar-benar mendengar?"
+    ],
+    [
+     76.4,
+     "★ Menolak riwayat yang tidak jelas sanadnya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AMIRUL MUKMININ",
+   "items": [
+    [
+     80.5,
+     "Sufyan ats-Tsauri menggelarnya Amirul Mukminin fil Hadis"
+    ],
+    [
+     85.5,
+     "Hidup miskin, pemurah kepada fakir"
+    ],
+    [
+     90.4,
+     "Murid-muridnya menjadi imam hadis"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Basrah, 160 H"
+    ],
+    [
+     98.8,
+     "Dalam usia sekitar 78 tahun"
+    ],
+    [
+     103.2,
+     "★ Asas ilmu jarh wa ta'dil"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "82 H",
+     "Lahir di Wasith",
+     1
+    ],
+    [
+     "±120 H",
+     "Mendengar hadis di Basrah dan Kufah"
+    ],
+    [
+     "132 H",
+     "Bermula Daulah 'Abbasiyyah"
+    ],
+    [
+     "160 H",
+     "Syu'bah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Qatadah bin Di'amah|Basrah",
+    "Abu Ishaq as-Sabi'i|Kufah"
+   ],
+   "murid": [
+    "Yahya al-Qaththan|Basrah",
+    "'Abdurrahman bin Mahdi|Basrah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam asy-Syafi'i berkata: Kalaulah tidak kerana Syu'bah, hadis tidak akan dikenali di Iraq.",
+   "src": "— Siyar A'lam an-Nubala'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA ASY-SYAFI'I",
+   "ar": "لولا شعبة ما عرف الحديث بالعراق",
+   "tr": "\"Kalaulah tidak kerana Syu'bah, hadis tidak dikenali di Iraq.\"",
+   "src": "Imam asy-Syafi'i"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "كَفَى بِالْمَرْءِ كَذِبًا|أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ",
+   "tr": "\"Cukuplah seseorang dikira berdusta apabila dia menceritakan setiap apa yang dia dengar.\"",
+   "src": "— Hadis riwayat Muslim, dalam Muqaddimah Sahih"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الجرح|والتعديل",
+     "Asas jarh wa ta'dil",
+     "Kritik perawi",
+     0
+    ],
+    [
+     "رواياته في|الصحيحين",
+     "Riwayatnya",
+     "dalam Shahihain",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 78,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "82 – 160 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Periksa berita sebelum menyampaikan",
+    "Hidup sederhana tidak menghalang kemuliaan",
+    "Ilmu dijaga dengan ketelitian"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 82,
+  "end": 160,
+  "unit": "H",
+  "markers": [
+   [
+    82,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    160,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   82,
+   132,
+   160
+  ],
+  "keys": [
+   [
+    0,
+    82
+   ],
+   [
+    21,
+    82
+   ],
+   [
+    34,
+    100
+   ],
+   [
+    43.6,
+    120
+   ],
+   [
+    61.8,
+    132
+   ],
+   [
+    80.5,
+    150
+   ],
+   [
+    94.5,
+    160
+   ],
+   [
+    120,
+    160
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama hadis"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَا أَيُّهَا الَّذِينَ آمَنُوا إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا"
+  ],
+  "tr": [
+   "\"Wahai orang beriman, jika datang",
+   "kepadamu orang fasik membawa berita,",
+   "maka periksalah.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hujurat, ayat 6",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 335",
+   "lines": [
+    "Muhaddith",
+    "Tanah Haram"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nOrang pertama di Iraq yang memeriksa perawi."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh empat — Pengawal Sanad Hadis — episod tiga ratus tiga puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Syu'bah bin al-Hajjaj**, rahimahullah — amirul Mukminin dalam hadis."
+  ],
+  [
+   "Anak wasith",
+   "0:21–0:42",
+   "Beliau lahir di Wasith, Iraq, pada tahun lapan puluh dua Hijrah. Pada mulanya beliau cenderung kepada syair, kemudian beralih kepada hadis."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "82 H: Lahir di Wasith. ±120 H: Mendengar hadis di Basrah dan Kufah. 132 H: Bermula Daulah 'Abbasiyyah. 160 H: Syu'bah wafat."
+  ],
+  [
+   "Menuntut hadis",
+   "0:42–0:56",
+   "Beliau berguru kepada Qatadah di Basrah dan Abu Ishaq as-Sabi'i di Kufah, lalu mendengar hadis daripada ratusan tabi'in."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Qatadah bin Di'amah, Abu Ishaq as-Sabi'i. Antara murid beliau: Yahya al-Qaththan, 'Abdurrahman bin Mahdi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama hadis."
+  ],
+  [
+   "Pemeriksa perawi",
+   "1:00–1:20",
+   "Beliau orang pertama di Iraq yang memeriksa perawi dengan teliti. Beliau bertanya, adakah perawi itu benar-benar mendengar, dan menolak riwayat yang tidak jelas sanadnya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam asy-Syafi'i berkata: Kalaulah tidak kerana Syu'bah, hadis tidak akan dikenali di Iraq."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Cukuplah seseorang dikira berdusta apabila dia menceritakan setiap apa yang dia dengar.\" (Hadis riwayat Muslim, dalam Muqaddimah Sahih)"
+  ],
+  [
+   "Amirul mukminin",
+   "1:20–1:34",
+   "Sufyan ats-Tsauri menggelarnya Amirul Mukminin dalam hadis. Beliau hidup miskin tetapi pemurah kepada fakir, dan murid-muridnya menjadi imam hadis."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Basrah pada tahun seratus enam puluh Hijrah. Beliaulah antara peletak asas ilmu jarh wa ta'dil."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Periksa berita sebelum menyampaikan 2. Hidup sederhana tidak menghalang kemuliaan 3. Ilmu dijaga dengan ketelitian"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah.\"* / /\nEpisod seterusnya: muhaddith Tanah Haram."
+  ]
+ ],
+ "pron": "**Syu'bah** (Syu'-bah), **Wasith** (Wa-sith), **jarh wa ta'dil** (jarh wa ta'-dil).",
+ "notes": [
+  "Syu'bah bin al-Hajjaj; lahir 82 H (sebahagian menyebut 83 H) di Wasith; wafat 160 H di Basrah.",
+  "Kata-kata asy-Syafi'i dinukil dalam Siyar A'lam an-Nubala'.",
+  "Hadis 'Cukuplah seseorang dikira berdusta…' riwayat Muslim dalam Muqaddimah Sahihnya.",
+  "Ayat al-Hujurat 6."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nAmirul Mukminin dalam hadis: orang pertama di Iraq yang memeriksa perawi dengan teliti.\n\nInilah Imam Syu'bah bin al-Hajjaj rahimahullah.\n\n\"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah.\" (Surah al-Hujurat, ayat 6)\n\nSabda Rasulullah ﷺ: \"Cukuplah seseorang dikira berdusta apabila dia menceritakan setiap apa yang dia dengar.\" (Hadis riwayat Muslim, dalam Muqaddimah Sahih)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 34 · Episod 334\nIkuti untuk episod seterusnya.\n\n#syubah #ulamahadis #sanad #jarhwatadil #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Amirul Mukminin dalam Hadis: Imam Syu'bah bin al-Hajjaj rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di negeri Wasith lahirlah Syu'bah, yang meninggalkan syair lalu menuntut hadis.\n\nSyahdan diperiksanya sekalian perawi dengan teliti, adakah benar mereka mendengar.\n\nHatta digelar orang akan dia Amirul Mukminin dalam hadis.\n\n\"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah.\"\n\nMengenal Ulama Dunia · Musim 34 · Episod 334\n#syubah #hikayatulama #mengenalulama #hadis #sanad"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 334",
+  "ar": "شعبة بن الحجاج",
+  "t1": "Imam ",
+  "t2": "Syu'bah bin al-Hajjaj",
+  "tag": "Amirul Mukminin fil Hadis",
+  "years": "82 – 160 H",
+  "doa": "rahimahullah",
+  "cam": [
+   46.1,
+   31.2,
+   7826
+  ],
+  "hl": [
+   "368"
+  ],
+  "pts": {
+   "Wasith": [
+    46.3,
+    32.5
+   ],
+   "Kufah": [
+    44.4,
+    32.03
+   ],
+   "Basrah": [
+    47.8,
+    30.5
+   ]
+  },
+  "route": [
+   "Wasith",
+   "Kufah",
+   "Basrah"
+  ],
+  "star": "Basrah",
+  "off": {
+   "Wasith": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kufah": [
+    0,
+    30,
+    "center"
+   ],
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

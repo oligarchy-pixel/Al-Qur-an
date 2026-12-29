@@ -1,0 +1,667 @@
+{
+ "v": 2,
+ "n": 342,
+ "slug": "ep342-imam-abu-zurah-ar-razi",
+ "epLabel": "MUSIM 34 · EPISOD 342",
+ "epTitle": "Episod 342",
+ "seriesSub": "Musim ketiga puluh empat · pengawal Sanad Hadis",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Abu Zur'ah ar-Razi",
+  "sub": "rahimahullah · Hafiz dari negeri Rayy",
+  "medal": "أبو زرعة",
+  "bioAr": "أبو زرعة الرازي"
+ },
+ "fullname": "Abu Zur'ah 'Ubaidullah bin 'Abdil Karim ar-Razi",
+ "bio": [
+  [
+   "Nama",
+   "'Ubaidullah bin 'Abdil Karim"
+  ],
+  [
+   "Lahir",
+   "200 H · Rayy"
+  ],
+  [
+   "Wafat",
+   "264 H · Rayy"
+  ],
+  [
+   "Bidang",
+   "Hadis, 'ilal"
+  ],
+  [
+   "Murid",
+   "Muslim, at-Tirmizi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Wafat ketika",
+   "meriwayatkan hadis",
+   "La ilaha illallah."
+  ],
+  "globe": [
+   61.4,
+   30.6
+  ],
+  "points": [
+   [
+    51.43,
+    35.6
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    51.43,
+    35.6
+   ],
+   "label": "Rayy · tempat lahir",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · bersama Imam Ahmad",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · menuntut hadis",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    51.43,
+    35.6
+   ],
+   "label": "Rayy · wafat 264 H",
+   "hl": "364"
+  }
+ },
+ "cams": [
+  [
+   0,
+   61.4,
+   30.6,
+   330
+  ],
+  [
+   12.2,
+   56.41,
+   33.1,
+   330
+  ],
+  [
+   13.6,
+   51.43,
+   36.05,
+   330
+  ],
+  [
+   14.8,
+   51.43,
+   36.05,
+   5600
+  ],
+  [
+   41.4,
+   51.43,
+   36.05,
+   5700
+  ],
+  [
+   42.4,
+   47.89,
+   34.45,
+   1590
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   60.2,
+   40.33,
+   33.41,
+   1489
+  ],
+  [
+   61.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   94,
+   36.29,
+   33.96,
+   6000
+  ],
+  [
+   94.8,
+   43.86,
+   34.55,
+   867
+  ],
+  [
+   95.6,
+   51.43,
+   36.05,
+   5400
+  ],
+  [
+   120,
+   51.43,
+   36.05,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK RAYY",
+   "items": [
+    [
+     21.5,
+     "Lahir di Rayy, 200 H"
+    ],
+    [
+     29.9,
+     "Berhampiran Tehran hari ini"
+    ],
+    [
+     38.4,
+     "Menuntut hadis sejak muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KEMBARA HADIS",
+   "items": [
+    [
+     43.6,
+     "Ke Iraq, Hijaz, Syam dan Mesir"
+    ],
+    [
+     48.2,
+     "★ Berguru kepada Imam Ahmad"
+    ],
+    [
+     52.8,
+     "Imam Ahmad sangat memuliakannya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HAFALAN AJAIB",
+   "items": [
+    [
+     61.8,
+     "Dikisahkan menghafal ratusan ribu hadis"
+    ],
+    [
+     69.1,
+     "Imam Ahmad: tiada yang lebih hafiz menyeberangi jambatan"
+    ],
+    [
+     76.4,
+     "Pakar 'ilal dan perawi"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "GURU PARA IMAM",
+   "items": [
+    [
+     80.5,
+     "Imam Muslim membentangkan Sahihnya kepadanya"
+    ],
+    [
+     85.5,
+     "At-Tirmizi dan Ibnu Majah meriwayatkan"
+    ],
+    [
+     90.4,
+     "Abu Hatim sahabat karibnya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "SAAT TERAKHIR",
+   "items": [
+    [
+     94.5,
+     "Sakit tenat di Rayy, 264 H"
+    ],
+    [
+     98.8,
+     "Para ulama mengulang hadis talqin"
+    ],
+    [
+     103.2,
+     "★ Wafat ketika menyebut La ilaha illallah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "200 H",
+     "Lahir di Rayy",
+     1
+    ],
+    [
+     "241 H",
+     "Wafat Imam Ahmad, gurunya"
+    ],
+    [
+     "261 H",
+     "Wafat Imam Muslim, muridnya"
+    ],
+    [
+     "264 H",
+     "Abu Zur'ah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ahmad bin Hanbal|Baghdad",
+    "Abu Nu'aim al-Fadhl|Kufah"
+   ],
+   "murid": [
+    "Imam Muslim|Naisabur",
+    "At-Tirmizi|Tirmiz"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ketika Abu Zur'ah nazak, para ulama menyebut sanad hadis talqin. Beliau menyambung sanadnya hingga 'La ilaha illallah', lalu wafat.",
+   "src": "— Siyar A'lam an-Nubala'; al-Jarh wa at-Ta'dil"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IMAM AHMAD",
+   "ar": "ما جاوز الجسر أحفظ من أبي زرعة",
+   "tr": "\"Tiada yang menyeberangi jambatan Baghdad lebih hafiz daripada Abu Zur'ah.\"",
+   "src": "Imam Ahmad bin Hanbal"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ كَانَ آخِرُ كَلَامِهِ|لَا إِلَهَ إِلَّا اللَّهُ دَخَلَ الْجَنَّةَ",
+   "tr": "\"Sesiapa yang akhir kata-katanya 'La ilaha illallah', dia masuk syurga.\"",
+   "src": "— Hadis riwayat Abu Dawud"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "كتاب|الضعفاء",
+     "Kitab adh-Dhu'afa'",
+     "Perawi lemah",
+     0
+    ],
+    [
+     "سؤالات|البرذعي",
+     "Su'alat al-Bardza'i",
+     "Soal jawab rijal",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 64,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "200 – 264 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Hidup bersama hadis, mati bersama hadis",
+    "Akhir kata menentukan pengakhiran",
+    "Ilmu dihormati walau ketika sakit"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 200,
+  "end": 264,
+  "unit": "H",
+  "markers": [
+   [
+    200,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    264,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   200,
+   241,
+   261,
+   264
+  ],
+  "keys": [
+   [
+    0,
+    200
+   ],
+   [
+    21,
+    200
+   ],
+   [
+    34,
+    215
+   ],
+   [
+    43.6,
+    230
+   ],
+   [
+    61.8,
+    241
+   ],
+   [
+    80.5,
+    261
+   ],
+   [
+    94.5,
+    264
+   ],
+   [
+    120,
+    264
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama hadis"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ"
+  ],
+  "tr": [
+   "\"Ingatlah,",
+   "dengan mengingati Allah",
+   "hati menjadi tenteram.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah ar-Ra'd, ayat 28",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi). Al-Jarh wa at-Ta'dil (Ibnu Abi Hatim).",
+  "next": {
+   "label": "EPISOD 343",
+   "lines": [
+    "Pengembara",
+    "seribu farsakh"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nWafat ketika meriwayatkan hadis La ilaha illallah."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh empat, episod tiga ratus empat puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Abu Zur'ah ar-Razi**, rahimahullah — hafiz dari negeri Rayy."
+  ],
+  [
+   "Anak rayy",
+   "0:21–0:42",
+   "Beliau lahir di Rayy, berhampiran Tehran hari ini, pada tahun dua ratus Hijrah, dan menuntut hadis sejak muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "200 H: Lahir di Rayy. 241 H: Wafat Imam Ahmad, gurunya. 261 H: Wafat Imam Muslim, muridnya. 264 H: Abu Zur'ah wafat."
+  ],
+  [
+   "Kembara hadis",
+   "0:42–0:56",
+   "Beliau mengembara ke Iraq, Hijaz, Syam dan Mesir, lalu berguru kepada Imam Ahmad yang sangat memuliakannya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ahmad bin Hanbal, Abu Nu'aim al-Fadhl. Antara murid beliau: Imam Muslim, At-Tirmizi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama hadis."
+  ],
+  [
+   "Hafalan ajaib",
+   "1:00–1:20",
+   "Hafalannya ajaib. Imam Ahmad berkata, tiada yang menyeberangi jambatan Baghdad lebih hafiz daripada Abu Zur'ah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ketika Abu Zur'ah nazak, para ulama menyebut sanad hadis talqin. Beliau menyambung sanadnya hingga 'La ilaha illallah', lalu wafat."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa yang akhir kata-katanya 'La ilaha illallah', dia masuk syurga.\" (Hadis riwayat Abu Dawud)"
+  ],
+  [
+   "Guru para imam",
+   "1:20–1:34",
+   "Imam Muslim membentangkan Sahihnya kepada beliau. At-Tirmizi dan Ibnu Majah meriwayatkan daripadanya, dan Abu Hatim sahabat karibnya."
+  ],
+  [
+   "Saat terakhir",
+   "1:34–1:47",
+   "Ketika nazak, para ulama menyebut sanad hadis talqin. Beliau menyambung sanadnya hingga La ilaha illallah, lalu wafat, pada tahun dua ratus enam puluh empat Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Hidup bersama hadis, mati bersama hadis 2. Akhir kata menentukan pengakhiran 3. Ilmu dihormati walau ketika sakit"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"* / /\nEpisod seterusnya: pengembara seribu farsakh."
+  ]
+ ],
+ "pron": "**Zur'ah** (Zur-'ah), **ar-Razi** (ar-Ra-zi), **Rayy** (Rayy).",
+ "notes": [
+  "Abu Zur'ah ar-Razi; lahir 200 H; wafat 264 H di Rayy.",
+  "Kisah wafat ketika menyambung sanad hadis talqin dinukil dalam al-Jarh wa at-Ta'dil dan Siyar.",
+  "Kata-kata Imam Ahmad tentang jambatan dinukil dalam Tarikh Baghdad.",
+  "Hadis 'Sesiapa akhir kata-katanya…' riwayat Abu Dawud. Ayat ar-Ra'd 28."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nHafiz dari Rayy yang wafat ketika menyambung sanad hadis hingga 'La ilaha illallah'.\n\nInilah Imam Abu Zur'ah ar-Razi rahimahullah.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\" (Surah ar-Ra'd, ayat 28)\n\nSabda Rasulullah ﷺ: \"Sesiapa yang akhir kata-katanya 'La ilaha illallah', dia masuk syurga.\" (Hadis riwayat Abu Dawud)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi). Al-Jarh wa at-Ta'dil (Ibnu Abi Hatim).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 34 · Episod 342\nIkuti untuk episod seterusnya.\n\n#abuzurah #arrazi #ulamahadis #husnulkhatimah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Hafiz Negeri Rayy: Abu Zur'ah ar-Razi rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di negeri Rayy lahirlah Abu Zur'ah, yang ajaib hafalannya.\n\nSyahdan berkatalah Imam Ahmad: tiada yang menyeberang jambatan lebih hafiz daripadanya.\n\nHatta ketika nazak disambungnya sanad hadis hingga La ilaha illallah, lalu kembalilah ia.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 34 · Episod 342\n#abuzurah #hikayatulama #mengenalulama #hadis #rayy"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 342",
+  "ar": "أبو زرعة الرازي",
+  "t1": "Imam ",
+  "t2": "Abu Zur'ah ar-Razi",
+  "tag": "Hafiz Negeri Rayy",
+  "years": "200 – 264 H",
+  "doa": "rahimahullah",
+  "cam": [
+   43.86,
+   34.16,
+   1296
+  ],
+  "hl": [
+   "364",
+   "368",
+   "760"
+  ],
+  "pts": {
+   "Rayy": [
+    51.43,
+    35.6
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ]
+  },
+  "route": [
+   "Rayy",
+   "Baghdad",
+   "Damsyik"
+  ],
+  "star": "Damsyik",
+  "off": {
+   "Rayy": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Damsyik": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

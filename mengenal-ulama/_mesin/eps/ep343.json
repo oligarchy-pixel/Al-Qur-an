@@ -1,0 +1,669 @@
+{
+ "v": 2,
+ "n": 343,
+ "slug": "ep343-imam-abu-hatim-ar-razi",
+ "epLabel": "MUSIM 34 · EPISOD 343",
+ "epTitle": "Episod 343",
+ "seriesSub": "Musim ketiga puluh empat · pengawal Sanad Hadis",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Abu Hatim ar-Razi",
+  "sub": "rahimahullah · Pengembara seribu farsakh",
+  "medal": "أبو حاتم",
+  "bioAr": "أبو حاتم الرازي"
+ },
+ "fullname": "Abu Hatim Muhammad bin Idris bin al-Mundzir al-Hanzhali ar-Razi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Idris"
+  ],
+  [
+   "Lahir",
+   "195 H · Rayy"
+  ],
+  [
+   "Wafat",
+   "277 H · Rayy"
+  ],
+  [
+   "Bidang",
+   "Jarh wa ta'dil"
+  ],
+  [
+   "Anak",
+   "Ibnu Abi Hatim"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Seribu farsakh",
+   "berjalan kaki,",
+   "lalu berhenti mengira."
+  ],
+  "globe": [
+   61.4,
+   30.6
+  ],
+  "points": [
+   [
+    51.43,
+    35.6
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    51.43,
+    35.6
+   ],
+   "label": "Rayy · tempat lahir",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · lapar demi ilmu",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Mesir · menuntut hadis",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    51.43,
+    35.6
+   ],
+   "label": "Rayy · wafat 277 H",
+   "hl": "364"
+  }
+ },
+ "cams": [
+  [
+   0,
+   61.4,
+   30.6,
+   330
+  ],
+  [
+   12.2,
+   56.41,
+   33.1,
+   330
+  ],
+  [
+   13.6,
+   51.43,
+   36.05,
+   330
+  ],
+  [
+   14.8,
+   51.43,
+   36.05,
+   5600
+  ],
+  [
+   41.4,
+   51.43,
+   36.05,
+   5700
+  ],
+  [
+   42.4,
+   49.61,
+   33.05,
+   1815
+  ],
+  [
+   43.6,
+   47.8,
+   30.95,
+   5500
+  ],
+  [
+   59.4,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   60.2,
+   39.52,
+   30.27,
+   808
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   94.8,
+   41.34,
+   32.83,
+   654
+  ],
+  [
+   95.6,
+   51.43,
+   36.05,
+   5400
+  ],
+  [
+   120,
+   51.43,
+   36.05,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK RAYY",
+   "items": [
+    [
+     21.5,
+     "Lahir di Rayy, 195 H"
+    ],
+    [
+     29.9,
+     "Mula menulis hadis pada usia muda"
+    ],
+    [
+     38.4,
+     "Bersemangat mengembara"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "SERIBU FARSAKH",
+   "items": [
+    [
+     43.6,
+     "★ Berjalan kaki lebih seribu farsakh"
+    ],
+    [
+     48.2,
+     "Lalu berhenti mengira"
+    ],
+    [
+     52.8,
+     "Iraq, Syam, Mesir dan Hijaz"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "LAPAR DI BASRAH",
+   "items": [
+    [
+     61.8,
+     "Kehabisan bekal di Basrah"
+    ],
+    [
+     69.1,
+     "Menjual pakaiannya untuk makan"
+    ],
+    [
+     76.4,
+     "Tetap tidak meninggalkan majlis ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "IMAM JARH WA TA'DIL",
+   "items": [
+    [
+     80.5,
+     "Sahabat karib Abu Zur'ah"
+    ],
+    [
+     85.5,
+     "Penilaiannya terhadap perawi sangat teliti"
+    ],
+    [
+     90.4,
+     "★ Anaknya menghimpun al-Jarh wa at-Ta'dil"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Rayy, 277 H"
+    ],
+    [
+     98.8,
+     "Dalam usia 82 tahun"
+    ],
+    [
+     103.2,
+     "★ Ilmunya diwarisi anaknya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "195 H",
+     "Lahir di Rayy",
+     1
+    ],
+    [
+     "±213 H",
+     "Mula mengembara"
+    ],
+    [
+     "264 H",
+     "Wafat Abu Zur'ah, sahabatnya"
+    ],
+    [
+     "277 H",
+     "Abu Hatim wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Nu'aim al-Fadhl|Kufah",
+    "Ahmad bin Hanbal|Baghdad"
+   ],
+   "murid": [
+    "Ibnu Abi Hatim|anaknya",
+    "Abu Dawud|Basrah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Abu Hatim berkata: Kali pertama aku keluar menuntut hadis, aku berjalan kaki lebih seribu farsakh, kemudian aku berhenti mengira.",
+   "src": "— Taqdimat al-Jarh wa at-Ta'dil"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA ABU HATIM",
+   "ar": "مشيت على قدمي في طلب الحديث أكثر من ألف فرسخ",
+   "tr": "\"Aku berjalan kaki menuntut hadis lebih daripada seribu farsakh.\"",
+   "src": "Abu Hatim ar-Razi (maksud riwayat)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "وَإِنَّ الْمَلَائِكَةَ لَتَضَعُ أَجْنِحَتَهَا|رِضًا لِطَالِبِ الْعِلْمِ",
+   "tr": "\"Sesungguhnya para malaikat merendahkan sayapnya kerana redha kepada penuntut ilmu.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الجرح|والتعديل",
+     "Al-Jarh wa at-Ta'dil",
+     "Dihimpun anaknya",
+     0
+    ],
+    [
+     "العلل",
+     "Al-'Ilal",
+     "Kecacatan hadis",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 82,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "195 – 277 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Kesusahan tidak menghentikan penuntut ilmu",
+    "Anak yang soleh mewarisi ilmu ayahnya",
+    "Bersahabat dengan orang berilmu"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 195,
+  "end": 277,
+  "unit": "H",
+  "markers": [
+   [
+    195,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    277,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   195,
+   264,
+   277
+  ],
+  "keys": [
+   [
+    0,
+    195
+   ],
+   [
+    21,
+    195
+   ],
+   [
+    34,
+    205
+   ],
+   [
+    43.6,
+    213
+   ],
+   [
+    61.8,
+    230
+   ],
+   [
+    80.5,
+    264
+   ],
+   [
+    94.5,
+    277
+   ],
+   [
+    120,
+    277
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama hadis"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا"
+  ],
+  "tr": [
+   "\"Orang yang bersungguh-sungguh",
+   "pada jalan Kami, pasti Kami",
+   "tunjukkan jalan-jalan Kami.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-'Ankabut, ayat 69",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi). Taqdimat al-Jarh wa at-Ta'dil (Ibnu Abi Hatim).",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 34",
+   "lines": [
+    "Sepuluh pengawal sanad,",
+    "dari Wasith hingga Rayy"
+   ],
+   "q": false,
+   "cta": "Musim 35: Penjaga Mazhab Syafi'i. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nSeribu farsakh berjalan kaki, lalu berhenti mengira."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh empat, episod tiga ratus empat puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Abu Hatim ar-Razi**, rahimahullah — pengembara seribu farsakh."
+  ],
+  [
+   "Anak rayy",
+   "0:21–0:42",
+   "Beliau lahir di Rayy pada tahun seratus sembilan puluh lima Hijrah, mula menulis hadis pada usia muda dan bersemangat mengembara."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "195 H: Lahir di Rayy. ±213 H: Mula mengembara. 264 H: Wafat Abu Zur'ah, sahabatnya. 277 H: Abu Hatim wafat."
+  ],
+  [
+   "Seribu farsakh",
+   "0:42–0:56",
+   "Kali pertama keluar menuntut hadis, beliau berjalan kaki lebih seribu farsakh, lalu berhenti mengira, merentasi Iraq, Syam, Mesir dan Hijaz."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Nu'aim al-Fadhl, Ahmad bin Hanbal. Antara murid beliau: Ibnu Abi Hatim, Abu Dawud."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama hadis."
+  ],
+  [
+   "Lapar di basrah",
+   "1:00–1:20",
+   "Di Basrah beliau kehabisan bekal dan menjual pakaiannya untuk makan, namun tetap tidak meninggalkan majlis ilmu."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Abu Hatim berkata: Kali pertama aku keluar menuntut hadis, aku berjalan kaki lebih seribu farsakh, kemudian aku berhenti mengira."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya para malaikat merendahkan sayapnya kerana redha kepada penuntut ilmu.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Imam jarh wa ta'dil",
+   "1:20–1:34",
+   "Beliau sahabat karib Abu Zur'ah, sangat teliti menilai perawi. Anaknya, Ibnu Abi Hatim, menghimpun kitab al-Jarh wa at-Ta'dil daripada ilmunya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Rayy pada tahun dua ratus tujuh puluh tujuh Hijrah. Ilmunya diwarisi anaknya hingga hari ini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Kesusahan tidak menghentikan penuntut ilmu 2. Anak yang soleh mewarisi ilmu ayahnya 3. Bersahabat dengan orang berilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 34: sepuluh pengawal sanad, dari Wasith hingga Rayy. Musim 35: Penjaga Mazhab Syafi'i."
+  ]
+ ],
+ "pron": "**Hatim** (Ha-tim), **farsakh** (far-sakh), **Ibnu Abi Hatim** (Ib-nu A-bi Ha-tim).",
+ "notes": [
+  "Abu Hatim ar-Razi; lahir 195 H; wafat 277 H di Rayy.",
+  "Kata-kata seribu farsakh dan kisah lapar di Basrah dinukil dalam Taqdimat al-Jarh wa at-Ta'dil dan Siyar.",
+  "Satu farsakh lebih kurang 5 km.",
+  "Hadis malaikat merendahkan sayap riwayat Abu Dawud dan at-Tirmizi. Ayat al-'Ankabut 69."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nImam jarh wa ta'dil yang berjalan kaki lebih seribu farsakh menuntut hadis.\n\nInilah Imam Abu Hatim ar-Razi rahimahullah.\n\n\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\" (Surah al-'Ankabut, ayat 69)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya para malaikat merendahkan sayapnya kerana redha kepada penuntut ilmu.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi). Taqdimat al-Jarh wa at-Ta'dil (Ibnu Abi Hatim).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 34 · Episod 343 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#abuhatim #arrazi #jarhwatadil #ulamahadis #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengembara Seribu Farsakh: Abu Hatim ar-Razi rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Rayy lahirlah Abu Hatim, lalu berjalan kakilah ia lebih seribu farsakh menuntut hadis.\n\nSyahdan di Basrah dijualnya pakaiannya kerana lapar, namun tiada ditinggalkannya majlis ilmu.\n\nHatta diwarisi ilmunya oleh anaknya, Ibnu Abi Hatim.\n\nMaka tamatlah Musim 34. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 34 · Episod 343\n#abuhatim #hikayatulama #mengenalulama #hadis #rayy"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 343",
+  "ar": "أبو حاتم الرازي",
+  "t1": "Imam ",
+  "t2": "Abu Hatim ar-Razi",
+  "tag": "Pengembara Seribu Farsakh",
+  "years": "195 – 277 H",
+  "doa": "rahimahullah",
+  "cam": [
+   41.34,
+   32.53,
+   1064
+  ],
+  "hl": [
+   "364",
+   "368",
+   "818"
+  ],
+  "pts": {
+   "Rayy": [
+    51.43,
+    35.6
+   ],
+   "Basrah": [
+    47.8,
+    30.5
+   ],
+   "Mesir": [
+    31.25,
+    30.05
+   ]
+  },
+  "route": [
+   "Rayy",
+   "Basrah",
+   "Mesir"
+  ],
+  "star": "Mesir",
+  "off": {
+   "Rayy": [
+    0,
+    -24,
+    "center"
+   ],
+   "Basrah": [
+    0,
+    30,
+    "center"
+   ],
+   "Mesir": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

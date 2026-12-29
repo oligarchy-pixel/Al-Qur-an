@@ -117,6 +117,18 @@ function drawOverlay(o,t){
     ctx.font='italic 600 30px Playfair';ctx.fillStyle='#8a5f1d';wrap(o.tr,760).forEach((l,i)=>ctx.fillText(l,W/2,ty+22+i*40));
     if(o.src){ctx.font='500 20px Poppins';ctx.fillStyle='#8c7a50';ctx.fillText(o.src,W/2,718);}
     ctx.restore();
+  }else if(o.type==='hadis'){
+    const s=eOut(ramp(t,o.a,o.a+.6));ctx.save();ctx.translate(0,(1-s)*20);
+    rr(110,318,860,446,26);const hg=ctx.createLinearGradient(0,318,0,764);hg.addColorStop(0,'#21452f');hg.addColorStop(1,'#163222');ctx.fillStyle=hg;ctx.fill();ctx.lineWidth=3;ctx.strokeStyle='#d9b35e';ctx.stroke();
+    ctx.lineWidth=1.2;rr(124,332,832,418,20);ctx.strokeStyle='rgba(217,179,94,.5)';ctx.stroke();
+    ctx.font='500 22px Poppins';ctx.fillStyle='#e3b65a';spaced(o.head||'SABDA RASULULLAH',W/2,376,6);
+    ctx.font='700 40px Amiri';ctx.fillStyle='#f3cf7a';ctx.fillText('ﷺ',W/2,422);
+    ctx.direction='rtl';const al=o.ar.split('|');let fs=Math.min(50,Math.floor(150/(al.length*1.3)));ctx.font='700 '+fs+'px Amiri';while(Math.max(...al.map(l=>ctx.measureText(l).width))>760&&fs>26){fs-=2;ctx.font='700 '+fs+'px Amiri';}
+    const ap=eOut(ramp(t,o.a+.3,o.a+1.1));ctx.globalAlpha*=ap;ctx.fillStyle='#f6eedb';al.forEach((l,i)=>ctx.fillText(l,W/2,492+i*fs*1.3));ctx.direction='ltr';
+    const ty=492+(al.length-1)*fs*1.3+38;const bp=eOut(ramp(t,o.a+1,o.a+1.8));ctx.globalAlpha=a*bp;
+    let tz=29;ctx.font='italic 600 '+tz+'px Playfair';let TL=wrap(o.tr,740);while(ty+18+(TL.length-1)*tz*1.35>700&&tz>21){tz--;ctx.font='italic 600 '+tz+'px Playfair';TL=wrap(o.tr,760);}ctx.fillStyle='#f3cf7a';TL.forEach((l,i)=>ctx.fillText(l,W/2,ty+18+i*tz*1.35));
+    ctx.globalAlpha=a*eOut(ramp(t,o.a+1.8,o.a+2.4));ctx.font='600 21px Poppins';ctx.fillStyle='#cfc3a6';ctx.fillText(o.src,W/2,734);
+    ctx.restore();
   }else if(o.type==='era'){
     const s=eOut(ramp(t,o.a,o.a+.6));ctx.save();ctx.translate(0,(1-s)*20);
     rr(110,318,860,440,26);ctx.fillStyle='#fffaf0';ctx.fill();ctx.lineWidth=2;ctx.strokeStyle='#e0bf72';ctx.stroke();
@@ -224,7 +236,8 @@ function sceneOutro(t){
       ctx.fillStyle='#f6eedb';O.ar.forEach((l,i)=>ctx.fillText(l,W/2,y+i*fs*1.35));y+=O.ar.length*fs*1.35;ctx.direction='ltr';ctx.fillStyle='#d4a243';ctx.fillRect(W/2-50,y-30,100,2);y+=40;}
     const b=eOut(ramp(t,108,108.9));ctx.globalAlpha=a*b;ctx.font='italic 600 '+(O.trSize||50)+'px Playfair';ctx.fillStyle='#e3b65a';O.tr.forEach((l,i)=>ctx.fillText(l,W/2,y+i*66));y+=O.tr.length*66+10;
     if(O.src){ctx.font='500 26px Poppins';ctx.fillStyle='#cfc3a6';ctx.fillText(O.src,W/2,y);y+=80;}
-    const c=eOut(ramp(t,110.5,111.4));ctx.globalAlpha=a*c;ctx.font='italic 400 42px Playfair';ctx.fillStyle='#f4ecda';ctx.fillText(O.doa||'Semoga Allah merahmati beliau.',W/2,Math.max(y,1150));}
+    const c=eOut(ramp(t,110.5,111.4));ctx.globalAlpha=a*c;ctx.font='italic 400 42px Playfair';ctx.fillStyle='#f4ecda';ctx.fillText(O.doa||'Semoga Allah merahmati beliau.',W/2,Math.max(y,1150));
+    if(O.ruj){ctx.globalAlpha=a*eOut(ramp(t,111.2,112));ctx.font='500 21px Poppins';ctx.fillStyle='rgba(207,195,166,.85)';spaced('RUJUKAN',W/2,Math.max(y,1150)+110,5);ctx.font='italic 400 25px Playfair';ctx.fillStyle='#cfc3a6';wrap(O.ruj,860).slice(0,3).forEach((l,i)=>ctx.fillText(l,W/2,Math.max(y,1150)+150+i*34));}}
   a=win(t,113.4,117.6,.6);
   if(a>0){ctx.globalAlpha=a;ctx.font='500 26px Poppins';ctx.fillStyle='#d4a243';spaced('JANGAN TERLEPAS EPISOD SETERUSNYA',W/2,560,6);
     [['Ikuti',114.2,'#e3b65a'],['Like',115.1,'#e0525a'],['Langgan',116,'#e3b65a']].forEach(([l,s,c],k)=>{const pp=eBack(clamp(ramp(t,s-.5,s)));ctx.save();ctx.globalAlpha=a*clamp(pp);ctx.translate(W/2,720+k*140);ctx.scale(clamp(pp,0,1.2),clamp(pp,0,1.2));button(0,0,420,l,ramp(t,s+.3,s+.7),c);ctx.restore();tapHand(W/2+120,740+k*140,ramp(t,s+.2,s+1));});

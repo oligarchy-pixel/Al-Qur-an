@@ -1,0 +1,677 @@
+{
+ "v": 2,
+ "n": 341,
+ "slug": "ep341-imam-ishaq-bin-rahawaih",
+ "epLabel": "MUSIM 34 · EPISOD 341",
+ "epTitle": "Episod 341",
+ "seriesSub": "Musim ketiga puluh empat · pengawal Sanad Hadis",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ishaq bin Rahawaih",
+  "sub": "rahimahullah · Pencetus Sahih al-Bukhari",
+  "medal": "ابن راهويه",
+  "bioAr": "إسحاق بن راهويه"
+ },
+ "fullname": "Abu Ya'qub Ishaq bin Ibrahim al-Hanzhali al-Marwazi",
+ "bio": [
+  [
+   "Nama",
+   "Ishaq bin Rahawaih"
+  ],
+  [
+   "Lahir",
+   "161 H · Marw"
+  ],
+  [
+   "Wafat",
+   "238 H · Naisabur"
+  ],
+  [
+   "Bidang",
+   "Hadis, fiqh"
+  ],
+  [
+   "Murid",
+   "Al-Bukhari, Muslim"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Satu cadangan",
+   "melahirkan",
+   "Sahih al-Bukhari."
+  ],
+  "globe": [
+   71.8,
+   32.6
+  ],
+  "points": [
+   [
+    61.83,
+    37.6
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    61.83,
+    37.6
+   ],
+   "label": "Marw · tempat lahir",
+   "hl": "795"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · bersama Imam Ahmad",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · berguru kepada Ibnu 'Uyainah",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · wafat 238 H",
+   "hl": "364"
+  }
+ },
+ "cams": [
+  [
+   0,
+   71.8,
+   32.6,
+   330
+  ],
+  [
+   12.2,
+   66.81,
+   35.1,
+   330
+  ],
+  [
+   13.6,
+   61.83,
+   38.05,
+   330
+  ],
+  [
+   14.8,
+   61.83,
+   38.05,
+   5600
+  ],
+  [
+   41.4,
+   61.83,
+   38.05,
+   5700
+  ],
+  [
+   42.4,
+   53.09,
+   35.45,
+   750
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   60.2,
+   42.09,
+   27.37,
+   1018
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   49.31,
+   28.82,
+   575
+  ],
+  [
+   95.6,
+   58.8,
+   36.66,
+   5400
+  ],
+  [
+   120,
+   58.8,
+   36.66,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MARW",
+   "items": [
+    [
+     21.5,
+     "Lahir di Marw, Khurasan, 161 H"
+    ],
+    [
+     29.9,
+     "Gelaran Rahawaih: lahir di perjalanan"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENGEMBARA",
+   "items": [
+    [
+     43.6,
+     "Ke Iraq, Hijaz, Yaman dan Syam"
+    ],
+    [
+     48.2,
+     "Berguru kepada Ibnu 'Uyainah dan Waki'"
+    ],
+    [
+     52.8,
+     "★ Bersahabat dengan Imam Ahmad"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HAFIZ BESAR",
+   "items": [
+    [
+     61.8,
+     "Dikisahkan menghafal tujuh puluh ribu hadis"
+    ],
+    [
+     69.1,
+     "Musnad Ishaq bin Rahawaih"
+    ],
+    [
+     76.4,
+     "Imam penduduk Khurasan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "CADANGAN KEPADA AL-BUKHARI",
+   "items": [
+    [
+     80.5,
+     "Berkata: kalaulah ada kitab ringkas hadis sahih"
+    ],
+    [
+     85.5,
+     "★ Al-Bukhari mula menghimpun Sahihnya"
+    ],
+    [
+     90.4,
+     "Muslim dan at-Tirmizi juga muridnya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Naisabur, 238 H"
+    ],
+    [
+     98.8,
+     "Dalam usia sekitar 77 tahun"
+    ],
+    [
+     103.2,
+     "★ Sahih al-Bukhari pahala jariahnya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "161 H",
+     "Lahir di Marw",
+     1
+    ],
+    [
+     "±185 H",
+     "Mengembara menuntut hadis"
+    ],
+    [
+     "±217 H",
+     "Al-Bukhari mula menghimpun Sahih"
+    ],
+    [
+     "238 H",
+     "Ishaq bin Rahawaih wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Sufyan bin 'Uyainah|Makkah",
+    "Waki' bin al-Jarrah|Kufah"
+   ],
+   "murid": [
+    "Imam al-Bukhari|Bukhara",
+    "Imam Muslim|Naisabur"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Bukhari berkata: Kami di sisi Ishaq bin Rahawaih, lalu dia berkata: kalaulah kamu himpunkan kitab ringkas hadis-hadis sahih. Maka hal itu masuk ke hatiku.",
+   "src": "— Hadyu as-Sari (Ibnu Hajar)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA AL-BUKHARI",
+   "ar": "لو جمعتم كتابا مختصرا لصحيح سنة رسول الله",
+   "tr": "\"Kalaulah kamu himpunkan kitab ringkas hadis sahih Rasulullah ﷺ.\"",
+   "src": "Ishaq bin Rahawaih, dinukil al-Bukhari"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ سَنَّ فِي الْإِسْلَامِ سُنَّةً حَسَنَةً|فَلَهُ أَجْرُهَا وَأَجْرُ مَنْ عَمِلَ بِهَا بَعْدَهُ",
+   "tr": "\"Sesiapa memulakan dalam Islam satu sunnah yang baik, baginya pahalanya dan pahala orang yang mengamalkannya selepasnya.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مسند|إسحاق",
+     "Musnad Ishaq",
+     "Hadis",
+     0
+    ],
+    [
+     "التفسير",
+     "At-Tafsir",
+     "Tafsir al-Qur'an",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 77,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "161 – 238 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Satu cadangan baik menjadi amal jariah",
+    "Kembara ilmu membuka cakrawala",
+    "Persahabatan ulama saling menguatkan"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 161,
+  "end": 238,
+  "unit": "H",
+  "markers": [
+   [
+    161,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    238,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   161,
+   217,
+   238
+  ],
+  "keys": [
+   [
+    0,
+    161
+   ],
+   [
+    21,
+    161
+   ],
+   [
+    34,
+    175
+   ],
+   [
+    43.6,
+    185
+   ],
+   [
+    61.8,
+    210
+   ],
+   [
+    80.5,
+    217
+   ],
+   [
+    94.5,
+    238
+   ],
+   [
+    120,
+    238
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama hadis"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا يَنطِقُ عَنِ الْهَوَىٰ ۝ إِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ"
+  ],
+  "tr": [
+   "\"Dan dia tidak bercakap",
+   "menurut hawa nafsunya;",
+   "ia hanyalah wahyu yang diwahyukan.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah an-Najm, ayat 3-4",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi). Hadyu as-Sari (Ibnu Hajar).",
+  "next": {
+   "label": "EPISOD 342",
+   "lines": [
+    "Hafiz",
+    "dari negeri Rayy"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nSatu cadangan melahirkan Sahih al-Bukhari."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh empat, episod tiga ratus empat puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ishaq bin Rahawaih**, rahimahullah — pencetus Sahih al-Bukhari."
+  ],
+  [
+   "Anak marw",
+   "0:21–0:42",
+   "Beliau lahir di Marw, Khurasan, pada tahun seratus enam puluh satu Hijrah. Gelaran Rahawaih diberi kerana ayahnya lahir dalam perjalanan."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "161 H: Lahir di Marw. ±185 H: Mengembara menuntut hadis. ±217 H: Al-Bukhari mula menghimpun Sahih. 238 H: Ishaq bin Rahawaih wafat."
+  ],
+  [
+   "Mengembara",
+   "0:42–0:56",
+   "Beliau mengembara ke Iraq, Hijaz, Yaman dan Syam, berguru kepada Ibnu 'Uyainah dan Waki', dan bersahabat dengan Imam Ahmad."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Sufyan bin 'Uyainah, Waki' bin al-Jarrah. Antara murid beliau: Imam al-Bukhari, Imam Muslim."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama hadis."
+  ],
+  [
+   "Hafiz besar",
+   "1:00–1:20",
+   "Beliau dikisahkan menghafal tujuh puluh ribu hadis, menyusun Musnad, dan menjadi imam penduduk Khurasan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Bukhari berkata: Kami di sisi Ishaq bin Rahawaih, lalu dia berkata: kalaulah kamu himpunkan kitab ringkas hadis-hadis sahih. Maka hal itu masuk ke hatiku."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa memulakan dalam Islam satu sunnah yang baik, baginya pahalanya dan pahala orang yang mengamalkannya selepasnya.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Cadangan kepada al-bukhari",
+   "1:20–1:34",
+   "Beliau berkata kepada murid-muridnya, kalaulah ada kitab ringkas hadis sahih. Kata-kata itu masuk ke hati al-Bukhari, lalu beliau mula menghimpun Sahihnya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Naisabur pada tahun dua ratus tiga puluh lapan Hijrah. Sahih al-Bukhari menjadi pahala jariah baginya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Satu cadangan baik menjadi amal jariah 2. Kembara ilmu membuka cakrawala 3. Persahabatan ulama saling menguatkan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan dia tidak bercakap menurut hawa nafsunya; ia hanyalah wahyu yang diwahyukan.\"* / /\nEpisod seterusnya: hafiz dari negeri Rayy."
+  ]
+ ],
+ "pron": "**Rahawaih** (Ra-ha-waih), **al-Hanzhali** (al-Han-zha-li), **Marw** (Marw).",
+ "notes": [
+  "Ishaq bin Rahawaih; lahir 161 H (ada yang menyebut 166 H) di Marw; wafat 238 H di Naisabur.",
+  "Kisah cadangan kepada al-Bukhari dinukil oleh Ibnu Hajar dalam Hadyu as-Sari.",
+  "Gelaran 'Rahawaih' dikaitkan dengan ayahnya yang lahir di jalan (rah).",
+  "Hadis 'Sesiapa memulakan sunnah yang baik' riwayat Muslim. Ayat an-Najm 3-4."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nUlama Khurasan yang cadangannya membuat Imam al-Bukhari menghimpun Sahihnya.\n\nInilah Imam Ishaq bin Rahawaih rahimahullah.\n\n\"Dan dia tidak bercakap menurut hawa nafsunya; ia hanyalah wahyu yang diwahyukan.\" (Surah an-Najm, ayat 3-4)\n\nSabda Rasulullah ﷺ: \"Sesiapa memulakan dalam Islam satu sunnah yang baik, baginya pahalanya dan pahala orang yang mengamalkannya selepasnya.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi). Hadyu as-Sari (Ibnu Hajar).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 34 · Episod 341\nIkuti untuk episod seterusnya.\n\n#ishaqbinrahawaih #sahihbukhari #ulamahadis #khurasan #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pencetus Sahih al-Bukhari: Ishaq bin Rahawaih rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Marw lahirlah Ishaq, lalu mengembara ia ke Iraq, Hijaz dan Yaman.\n\nSyahdan berkatalah ia: kalaulah ada kitab ringkas hadis sahih.\n\nHatta masuklah kata itu ke hati al-Bukhari, maka terhimpunlah Sahihnya.\n\n\"Dan dia tidak bercakap menurut hawa nafsunya; ia hanyalah wahyu yang diwahyukan.\"\n\nMengenal Ulama Dunia · Musim 34 · Episod 341\n#rahawaih #hikayatulama #mengenalulama #hadis #bukhari"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 341",
+  "ar": "إسحاق بن راهويه",
+  "t1": "Imam ",
+  "t2": "Ishaq bin Rahawaih",
+  "tag": "Pencetus Sahih al-Bukhari",
+  "years": "161 – 238 H",
+  "doa": "rahimahullah",
+  "cam": [
+   50.83,
+   29.21,
+   1000
+  ],
+  "hl": [
+   "795",
+   "368",
+   "682",
+   "364"
+  ],
+  "pts": {
+   "Marw": [
+    61.83,
+    37.6
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Naisabur": [
+    58.8,
+    36.21
+   ]
+  },
+  "route": [
+   "Marw",
+   "Baghdad",
+   "Makkah",
+   "Naisabur"
+  ],
+  "star": "Naisabur",
+  "off": {
+   "Marw": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Naisabur": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

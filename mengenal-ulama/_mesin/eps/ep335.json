@@ -1,0 +1,666 @@
+{
+ "v": 2,
+ "n": 335,
+ "slug": "ep335-imam-sufyan-bin-uyainah",
+ "epLabel": "MUSIM 34 · EPISOD 335",
+ "epTitle": "Episod 335",
+ "seriesSub": "Musim ketiga puluh empat · pengawal Sanad Hadis",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Sufyan bin 'Uyainah",
+  "sub": "rahimahullah · Muhaddith Tanah Haram",
+  "medal": "سفيان",
+  "bioAr": "سفيان بن عيينة"
+ },
+ "fullname": "Abu Muhammad Sufyan bin 'Uyainah al-Hilali al-Kufi al-Makki",
+ "bio": [
+  [
+   "Nama",
+   "Sufyan bin 'Uyainah"
+  ],
+  [
+   "Lahir",
+   "107 H · Kufah"
+  ],
+  [
+   "Wafat",
+   "198 H · Makkah"
+  ],
+  [
+   "Bidang",
+   "Hadis, tafsir"
+  ],
+  [
+   "Murid",
+   "Asy-Syafi'i, Ahmad"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Tanpa beliau,",
+   "ilmu Hijaz",
+   "akan hilang."
+  ],
+  "globe": [
+   54.4,
+   27.0
+  ],
+  "points": [
+   [
+    44.4,
+    32.03
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · menetap sejak muda",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · mendengar hadis",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · wafat 198 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   27.0,
+   330
+  ],
+  [
+   12.2,
+   49.4,
+   29.52,
+   330
+  ],
+  [
+   13.6,
+   44.4,
+   32.48,
+   330
+  ],
+  [
+   14.8,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   41.4,
+   44.4,
+   32.48,
+   5700
+  ],
+  [
+   42.4,
+   42.11,
+   26.73,
+   1106
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   94.8,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   95.6,
+   39.83,
+   21.87,
+   5400
+  ],
+  [
+   120,
+   39.83,
+   21.87,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KUFAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kufah, 107 H"
+    ],
+    [
+     29.9,
+     "Berpindah ke Makkah ketika muda"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "GURU-GURU BESAR",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada az-Zuhri"
+    ],
+    [
+     48.2,
+     "Dan 'Amr bin Dinar di Makkah"
+    ],
+    [
+     52.8,
+     "★ Bertemu ramai tabi'in"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUHADDITH HARAM",
+   "items": [
+    [
+     61.8,
+     "Mengajar hadis di Masjidil Haram"
+    ],
+    [
+     69.1,
+     "Penuntut datang dari seluruh dunia"
+    ],
+    [
+     76.4,
+     "Mahir dalam tafsir al-Qur'an"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MURID-MURID AGUNG",
+   "items": [
+    [
+     80.5,
+     "★ Asy-Syafi'i belajar daripadanya"
+    ],
+    [
+     85.5,
+     "Ahmad bin Hanbal dan Ibnu al-Madini"
+    ],
+    [
+     90.4,
+     "Dikisahkan menunaikan haji puluhan kali"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Makkah, 198 H"
+    ],
+    [
+     98.8,
+     "Dimakamkan di al-Hajun"
+    ],
+    [
+     103.2,
+     "★ Riwayatnya memenuhi kitab-kitab hadis"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "107 H",
+     "Lahir di Kufah",
+     1
+    ],
+    [
+     "124 H",
+     "Wafat Imam az-Zuhri, gurunya"
+    ],
+    [
+     "179 H",
+     "Wafat Imam Malik"
+    ],
+    [
+     "198 H",
+     "Sufyan bin 'Uyainah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu Syihab az-Zuhri|Madinah",
+    "'Amr bin Dinar|Makkah"
+   ],
+   "murid": [
+    "Imam asy-Syafi'i|Makkah",
+    "Ahmad bin Hanbal|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam asy-Syafi'i berkata: Kalaulah tidak kerana Malik dan Sufyan bin 'Uyainah, nescaya hilanglah ilmu Hijaz.",
+   "src": "— Siyar A'lam an-Nubala'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA ASY-SYAFI'I",
+   "ar": "لولا مالك وسفيان لذهب علم الحجاز",
+   "tr": "\"Kalaulah tidak kerana Malik dan Sufyan, hilanglah ilmu Hijaz.\"",
+   "src": "Imam asy-Syafi'i"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "لَا تَسُبُّوا قُرَيْشًا فَإِنَّ عَالِمَهَا|يَمْلَأُ الْأَرْضَ عِلْمًا",
+   "tr": "\"Janganlah kamu mencela Quraisy, kerana orang alimnya akan memenuhi bumi dengan ilmu.\"",
+   "src": "— Hadis riwayat ath-Thayalisi dan Ahmad"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "تفسير|ابن عيينة",
+     "Tafsir Ibnu 'Uyainah",
+     "Tafsir",
+     0
+    ],
+    [
+     "جزء|ابن عيينة",
+     "Juz' Ibnu 'Uyainah",
+     "Hadis",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 91,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "107 – 198 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Berhijrah ke tempat ilmu",
+    "Duduk lama bersama guru",
+    "Mengajar hingga akhir hayat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 107,
+  "end": 198,
+  "unit": "H",
+  "markers": [
+   [
+    107,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    198,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   107,
+   124,
+   179,
+   198
+  ],
+  "keys": [
+   [
+    0,
+    107
+   ],
+   [
+    21,
+    107
+   ],
+   [
+    34,
+    120
+   ],
+   [
+    43.6,
+    124
+   ],
+   [
+    61.8,
+    150
+   ],
+   [
+    80.5,
+    179
+   ],
+   [
+    94.5,
+    198
+   ],
+   [
+    120,
+    198
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama hadis"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kamilah yang menurunkan",
+   "az-Zikr, dan Kamilah",
+   "yang memeliharanya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hijr, ayat 9",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 336",
+   "lines": [
+    "Imam",
+    "kritik perawi"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nTanpa beliau, ilmu Hijaz akan hilang."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh empat, episod tiga ratus tiga puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Sufyan bin 'Uyainah**, rahimahullah — muhaddith Tanah Haram."
+  ],
+  [
+   "Anak kufah",
+   "0:21–0:42",
+   "Beliau lahir di Kufah pada tahun seratus tujuh Hijrah, lalu berpindah ke Makkah ketika muda dan menuntut ilmu sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "107 H: Lahir di Kufah. 124 H: Wafat Imam az-Zuhri, gurunya. 179 H: Wafat Imam Malik. 198 H: Sufyan bin 'Uyainah wafat."
+  ],
+  [
+   "Guru-guru besar",
+   "0:42–0:56",
+   "Beliau berguru kepada Imam az-Zuhri dan 'Amr bin Dinar, dan bertemu ramai tabi'in."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu Syihab az-Zuhri, 'Amr bin Dinar. Antara murid beliau: Imam asy-Syafi'i, Ahmad bin Hanbal."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama hadis."
+  ],
+  [
+   "Muhaddith haram",
+   "1:00–1:20",
+   "Beliau mengajar hadis di Masjidil Haram. Penuntut datang dari seluruh dunia, dan beliau juga mahir dalam tafsir al-Qur'an."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam asy-Syafi'i berkata: Kalaulah tidak kerana Malik dan Sufyan bin 'Uyainah, nescaya hilanglah ilmu Hijaz."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Janganlah kamu mencela Quraisy, kerana orang alimnya akan memenuhi bumi dengan ilmu.\" (Hadis riwayat ath-Thayalisi dan Ahmad)"
+  ],
+  [
+   "Murid-murid agung",
+   "1:20–1:34",
+   "Imam asy-Syafi'i, Ahmad bin Hanbal dan Ibnu al-Madini belajar daripadanya. Dikisahkan beliau menunaikan haji puluhan kali."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Makkah pada tahun seratus sembilan puluh lapan Hijrah. Riwayatnya memenuhi kitab-kitab hadis."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Berhijrah ke tempat ilmu 2. Duduk lama bersama guru 3. Mengajar hingga akhir hayat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"* / /\nEpisod seterusnya: imam kritik perawi."
+  ]
+ ],
+ "pron": "**'Uyainah** ('U-yai-nah), **al-Hilali** (al-Hi-la-li), **al-Hajun** (al-Ha-jun).",
+ "notes": [
+  "Sufyan bin 'Uyainah; lahir 107 H di Kufah; wafat 198 H di Makkah.",
+  "Bilangan haji beliau disebut sekitar tujuh puluh kali dalam sebahagian riwayat; video menyebut 'puluhan kali'.",
+  "Hadis tentang alim Quraisy riwayat ath-Thayalisi dan Ahmad; sebahagian ulama mengaitkannya dengan asy-Syafi'i; sanadnya dipertikaikan oleh sebahagian muhaddith.",
+  "Ayat al-Hijr 9."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nMuhaddith Tanah Haram, guru Imam asy-Syafi'i dan Imam Ahmad.\n\nInilah Imam Sufyan bin 'Uyainah rahimahullah.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\" (Surah al-Hijr, ayat 9)\n\nSabda Rasulullah ﷺ: \"Janganlah kamu mencela Quraisy, kerana orang alimnya akan memenuhi bumi dengan ilmu.\" (Hadis riwayat ath-Thayalisi dan Ahmad)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 34 · Episod 335\nIkuti untuk episod seterusnya.\n\n#sufyanbinuyainah #ulamahadis #makkah #syafii #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Muhaddith Tanah Haram: Imam Sufyan bin 'Uyainah rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Kufah lahirlah Sufyan, lalu berpindah ia ke Makkah semasa muda.\n\nSyahdan mengajarlah ia hadis di Masjidil Haram, datang penuntut dari segenap penjuru.\n\nHatta asy-Syafi'i dan Ahmad pun berguru kepadanya.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"\n\nMengenal Ulama Dunia · Musim 34 · Episod 335\n#sufyan #hikayatulama #mengenalulama #hadis #makkah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 335",
+  "ar": "سفيان بن عيينة",
+  "t1": "Imam ",
+  "t2": "Sufyan bin 'Uyainah",
+  "tag": "Muhaddith Tanah Haram",
+  "years": "107 – 198 H",
+  "doa": "rahimahullah",
+  "cam": [
+   42.0,
+   26.43,
+   1376
+  ],
+  "hl": [
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Kufah": [
+    44.4,
+    32.03
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Kufah",
+   "Makkah",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Kufah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

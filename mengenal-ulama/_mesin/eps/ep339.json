@@ -1,0 +1,676 @@
+{
+ "v": 2,
+ "n": 339,
+ "slug": "ep339-imam-yahya-bin-main",
+ "epLabel": "MUSIM 34 · EPISOD 339",
+ "epTitle": "Episod 339",
+ "seriesSub": "Musim ketiga puluh empat · pengawal Sanad Hadis",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Yahya bin Ma'in",
+  "sub": "rahimahullah · Imam jarh wa ta'dil",
+  "medal": "ابن معين",
+  "bioAr": "يحيى بن معين"
+ },
+ "fullname": "Abu Zakariyya Yahya bin Ma'in al-Baghdadi",
+ "bio": [
+  [
+   "Nama",
+   "Yahya bin Ma'in"
+  ],
+  [
+   "Lahir",
+   "158 H · Baghdad"
+  ],
+  [
+   "Wafat",
+   "233 H · Madinah"
+  ],
+  [
+   "Bidang",
+   "Jarh wa ta'dil"
+  ],
+  [
+   "Murid",
+   "Al-Bukhari, Muslim"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Jenazahnya diusung",
+   "di atas keranda",
+   "Rasulullah ﷺ."
+  ],
+  "globe": [
+   54.4,
+   28.3
+  ],
+  "points": [
+   [
+    44.36,
+    33.31
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · berguru kepada al-Qaththan",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji terakhir",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · wafat 233 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   28.3,
+   330
+  ],
+  [
+   12.2,
+   49.38,
+   30.8,
+   330
+  ],
+  [
+   13.6,
+   44.36,
+   33.76,
+   330
+  ],
+  [
+   14.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   41.4,
+   44.36,
+   33.76,
+   5700
+  ],
+  [
+   42.4,
+   46.08,
+   31.91,
+   2328
+  ],
+  [
+   43.6,
+   47.8,
+   30.95,
+   5500
+  ],
+  [
+   59.4,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   60.2,
+   43.81,
+   25.96,
+   1065
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   95.6,
+   39.61,
+   24.92,
+   5400
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BAGHDAD",
+   "items": [
+    [
+     21.5,
+     "Lahir di Baghdad, 158 H"
+    ],
+    [
+     29.9,
+     "Ayahnya seorang setiausaha kerajaan"
+    ],
+    [
+     38.4,
+     "Mewarisi harta yang banyak"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "HARTA UNTUK HADIS",
+   "items": [
+    [
+     43.6,
+     "★ Membelanjakan warisannya untuk hadis"
+    ],
+    [
+     48.2,
+     "Hingga tiada sepasang selipar pun tinggal"
+    ],
+    [
+     52.8,
+     "Menulis hadis dengan tangannya sendiri"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "IMAM PERAWI",
+   "items": [
+    [
+     61.8,
+     "Murid Yahya al-Qaththan"
+    ],
+    [
+     69.1,
+     "★ Penilaiannya menjadi rujukan para imam"
+    ],
+    [
+     76.4,
+     "Sahabat karib Imam Ahmad"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "GURU PARA IMAM",
+   "items": [
+    [
+     80.5,
+     "Al-Bukhari dan Muslim belajar daripadanya"
+    ],
+    [
+     85.5,
+     "Abu Dawud meriwayatkan daripadanya"
+    ],
+    [
+     90.4,
+     "Kitab at-Tarikh tentang perawi"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Madinah ketika haji, 233 H"
+    ],
+    [
+     98.8,
+     "★ Diusung di atas keranda Rasulullah ﷺ"
+    ],
+    [
+     103.2,
+     "Dimakamkan di al-Baqi'"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "158 H",
+     "Lahir di Baghdad",
+     1
+    ],
+    [
+     "198 H",
+     "Wafat Yahya al-Qaththan, gurunya"
+    ],
+    [
+     "218 H",
+     "Bermula fitnah mihnah"
+    ],
+    [
+     "233 H",
+     "Yahya bin Ma'in wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Yahya al-Qaththan|Basrah",
+    "'Abdullah bin al-Mubarak|Khurasan"
+   ],
+   "murid": [
+    "Imam al-Bukhari|Bukhara",
+    "Imam Muslim|Naisabur"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ketika Yahya bin Ma'in wafat di Madinah, jenazahnya diusung di atas keranda yang pernah membawa Rasulullah ﷺ.",
+   "src": "— Tarikh Baghdad; Siyar A'lam an-Nubala'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IMAM AHMAD",
+   "ar": "كل حديث لا يعرفه يحيى بن معين فليس هو بحديث",
+   "tr": "\"Setiap hadis yang tidak dikenali Yahya bin Ma'in, ia bukan hadis.\"",
+   "src": "Imam Ahmad bin Hanbal"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "نَضَّرَ اللَّهُ امْرَأً سَمِعَ مِنَّا حَدِيثًا|فَحَفِظَهُ حَتَّى يُبَلِّغَهُ",
+   "tr": "\"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "التاريخ",
+     "At-Tarikh",
+     "Riwayat ad-Duri",
+     0
+    ],
+    [
+     "معرفة|الرجال",
+     "Ma'rifat ar-Rijal",
+     "Ilmu perawi",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 75,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "158 – 233 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Harta dibelanjakan untuk ilmu",
+    "Berlaku adil ketika menilai orang",
+    "Sahabat yang baik menguatkan agama"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 158,
+  "end": 233,
+  "unit": "H",
+  "markers": [
+   [
+    158,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    233,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   158,
+   198,
+   218,
+   233
+  ],
+  "keys": [
+   [
+    0,
+    158
+   ],
+   [
+    21,
+    158
+   ],
+   [
+    34,
+    175
+   ],
+   [
+    43.6,
+    190
+   ],
+   [
+    61.8,
+    198
+   ],
+   [
+    80.5,
+    218
+   ],
+   [
+    94.5,
+    233
+   ],
+   [
+    120,
+    233
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "para ulama hadis"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَا أَيُّهَا الَّذِينَ آمَنُوا إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا"
+  ],
+  "tr": [
+   "\"Wahai orang beriman, jika datang",
+   "kepadamu orang fasik membawa berita,",
+   "maka periksalah.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hujurat, ayat 6",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 340",
+   "lines": [
+    "Imam ilmu",
+    "'ilal hadis"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nJenazahnya diusung di atas keranda Rasulullah ﷺ."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh empat, episod tiga ratus tiga puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Yahya bin Ma'in**, rahimahullah — imam jarh wa ta'dil."
+  ],
+  [
+   "Anak baghdad",
+   "0:21–0:42",
+   "Beliau lahir di Baghdad pada tahun seratus lima puluh lapan Hijrah. Ayahnya seorang setiausaha kerajaan, dan beliau mewarisi harta yang banyak."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "158 H: Lahir di Baghdad. 198 H: Wafat Yahya al-Qaththan, gurunya. 218 H: Bermula fitnah mihnah. 233 H: Yahya bin Ma'in wafat."
+  ],
+  [
+   "Harta untuk hadis",
+   "0:42–0:56",
+   "Beliau membelanjakan seluruh warisannya untuk hadis, hingga tiada sepasang selipar pun yang tinggal, dan menulis hadis dengan tangannya sendiri."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Yahya al-Qaththan, 'Abdullah bin al-Mubarak. Antara murid beliau: Imam al-Bukhari, Imam Muslim."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta para ulama hadis."
+  ],
+  [
+   "Imam perawi",
+   "1:00–1:20",
+   "Beliau murid Yahya al-Qaththan. Penilaiannya terhadap perawi menjadi rujukan para imam, dan beliau sahabat karib Imam Ahmad."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ketika Yahya bin Ma'in wafat di Madinah, jenazahnya diusung di atas keranda yang pernah membawa Rasulullah ﷺ."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Guru para imam",
+   "1:20–1:34",
+   "Al-Bukhari, Muslim dan Abu Dawud belajar daripadanya. Kitab at-Tarikh beliau menghimpun penilaian tentang perawi."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Madinah ketika haji pada tahun dua ratus tiga puluh tiga Hijrah. Jenazahnya diusung di atas keranda Rasulullah, lalu dimakamkan di al-Baqi'."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Harta dibelanjakan untuk ilmu 2. Berlaku adil ketika menilai orang 3. Sahabat yang baik menguatkan agama"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah.\"* / /\nEpisod seterusnya: imam ilmu 'ilal hadis."
+  ]
+ ],
+ "pron": "**Ma'in** (Ma-'in), **ad-Duri** (ad-Du-ri), **al-Baqi'** (al-Ba-qi').",
+ "notes": [
+  "Yahya bin Ma'in; lahir 158 H di Baghdad; wafat 233 H di Madinah.",
+  "Kisah keranda Rasulullah ﷺ dinukil dalam Tarikh Baghdad dan Siyar.",
+  "Kata-kata Imam Ahmad tentang beliau dinukil dalam Tarikh Baghdad.",
+  "Hadis 'Semoga Allah menceriakan wajah…' riwayat Abu Dawud dan at-Tirmizi. Ayat al-Hujurat 6."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nImam jarh wa ta'dil yang membelanjakan seluruh warisannya untuk hadis, guru al-Bukhari dan Muslim.\n\nInilah Imam Yahya bin Ma'in rahimahullah.\n\n\"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah.\" (Surah al-Hujurat, ayat 6)\n\nSabda Rasulullah ﷺ: \"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tahdzib al-Kamal (al-Mizzi); Tadzkirat al-Huffazh (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen sebagai doa untuk beliau, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 34 · Episod 339\nIkuti untuk episod seterusnya.\n\n#yahyabinmain #jarhwatadil #ulamahadis #baghdad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Jarh wa Ta'dil: Yahya bin Ma'in rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di Baghdad lahirlah Yahya, yang mewarisi harta yang banyak.\n\nSyahdan dibelanjakannya sekalian harta itu untuk hadis hingga tiada selipar pun tinggal.\n\nHatta wafatlah ia di Madinah dan diusung di atas keranda Rasulullah ﷺ.\n\n\"Wahai orang beriman, jika datang kepadamu orang fasik membawa berita, maka periksalah.\"\n\nMengenal Ulama Dunia · Musim 34 · Episod 339\n#ibnumain #hikayatulama #mengenalulama #hadis #rijal"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 339",
+  "ar": "يحيى بن معين",
+  "t1": "Imam ",
+  "t2": "Yahya bin Ma'in",
+  "tag": "Imam Jarh wa Ta'dil",
+  "years": "158 – 233 H",
+  "doa": "rahimahullah",
+  "cam": [
+   43.7,
+   27.07,
+   1278
+  ],
+  "hl": [
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Basrah": [
+    47.8,
+    30.5
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Baghdad",
+   "Basrah",
+   "Makkah",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ],
+   "Basrah": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
