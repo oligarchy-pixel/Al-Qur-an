@@ -1,0 +1,668 @@
+{
+ "v": 2,
+ "n": 359,
+ "slug": "ep359-ibnu-al-athir-al-jazari",
+ "epLabel": "MUSIM 36 · EPISOD 359",
+ "epTitle": "Episod 359",
+ "seriesSub": "Musim ketiga puluh enam · penulis Sirah dan Sejarah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu al-Athir",
+  "sub": "rahimahullah · Penulis al-Kamil fi at-Tarikh",
+  "medal": "ابن الأثير",
+  "bioAr": "علي بن محمد ابن الأثير الجزري"
+ },
+ "fullname": "Abu al-Hasan 'Izzuddin 'Ali bin Muhammad Ibnu al-Athir al-Jazari",
+ "bio": [
+  [
+   "Nama",
+   "'Izzuddin 'Ali"
+  ],
+  [
+   "Lahir",
+   "555 H · Jazirah Ibnu 'Umar"
+  ],
+  [
+   "Wafat",
+   "630 H · Mosul"
+  ],
+  [
+   "Kitab",
+   "Al-Kamil fi at-Tarikh"
+  ],
+  [
+   "Bidang",
+   "Sejarah, sahabat, nasab"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Sejarah dunia",
+   "dari awal penciptaan",
+   "hingga zamannya."
+  ],
+  "globe": [
+   52.2,
+   32.3
+  ],
+  "points": [
+   [
+    42.19,
+    37.33
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    42.19,
+    37.33
+   ],
+   "label": "Jazirah Ibnu 'Umar · lahir 555 H",
+   "hl": "792"
+  },
+  "b": {
+   "ll": [
+    43.13,
+    36.34
+   ],
+   "label": "Mosul · menetap, 576 H",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Syam · bersama tentera Salahuddin",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    43.13,
+    36.34
+   ],
+   "label": "Mosul · wafat 630 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   52.2,
+   32.3,
+   330
+  ],
+  [
+   12.2,
+   47.2,
+   34.81,
+   330
+  ],
+  [
+   13.6,
+   42.19,
+   37.78,
+   330
+  ],
+  [
+   14.8,
+   42.19,
+   37.78,
+   5600
+  ],
+  [
+   41.4,
+   42.19,
+   37.78,
+   5700
+  ],
+  [
+   42.4,
+   42.66,
+   36.84,
+   4457
+  ],
+  [
+   43.6,
+   43.13,
+   36.79,
+   5500
+  ],
+  [
+   59.4,
+   43.13,
+   36.79,
+   5600
+  ],
+  [
+   60.2,
+   39.71,
+   34.92,
+   1595
+  ],
+  [
+   61.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   94,
+   36.29,
+   33.96,
+   6000
+  ],
+  [
+   94.8,
+   39.71,
+   34.92,
+   1595
+  ],
+  [
+   95.6,
+   43.13,
+   36.79,
+   5400
+  ],
+  [
+   120,
+   43.13,
+   36.79,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "TIGA BERSAUDARA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Jazirah Ibnu 'Umar, 555 H"
+    ],
+    [
+     29.9,
+     "★ Tiga saudara, semuanya ulama besar"
+    ],
+    [
+     38.4,
+     "Majduddin ahli hadis, Dhiya'uddin sasterawan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DI MOSUL",
+   "items": [
+    [
+     43.6,
+     "Keluarganya berpindah ke Mosul, 576 H"
+    ],
+    [
+     48.2,
+     "Menuntut hadis dan sejarah"
+    ],
+    [
+     52.8,
+     "Ke Baghdad dan Syam menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MENYAKSIKAN SEJARAH",
+   "items": [
+    [
+     61.8,
+     "Mengikuti tentera Salahuddin al-Ayyubi"
+    ],
+    [
+     69.1,
+     "Menyaksikan peperangan menentang tentera Salib"
+    ],
+    [
+     76.4,
+     "★ Mencatat peristiwa yang dilihatnya sendiri"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-KAMIL",
+   "items": [
+    [
+     80.5,
+     "★ Al-Kamil fi at-Tarikh: dari penciptaan hingga 628 H"
+    ],
+    [
+     85.5,
+     "Mencatat juga serangan Mongol"
+    ],
+    [
+     90.4,
+     "Usd al-Ghabah: biografi ±7,500 sahabat"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Mosul, 630 H"
+    ],
+    [
+     98.8,
+     "Rumahnya tempat ulama berhimpun"
+    ],
+    [
+     103.2,
+     "★ Rujukan utama sejarah Islam"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "555 H",
+     "Lahir di Jazirah",
+     1
+    ],
+    [
+     "583 H",
+     "Pembebasan Baitul Maqdis"
+    ],
+    [
+     "617 H",
+     "Serangan Mongol ke Khurasan"
+    ],
+    [
+     "630 H",
+     "Ibnu al-Athir wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu al-Faraj Ibnu al-Jauzi|Baghdad",
+    "Khathib Mosul|Mosul"
+   ],
+   "murid": [
+    "Ibnu Khallikan|Erbil",
+    "Al-Qasim bin al-Muzhaffar|Syam"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu al-Athir menulis tentang serangan Mongol dengan berat hati, dan berkata: Alangkah baiknya jika ibuku tidak melahirkanku sebelum peristiwa ini.",
+   "src": "— Al-Kamil fi at-Tarikh"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IBNU AL-ATHIR",
+   "ar": "يا ليت أمي لم تلدني ويا ليتني مت قبل هذا وكنت نسيا منسيا",
+   "tr": "\"Alangkah baiknya ibuku tidak melahirkanku, dan aku mati sebelum ini serta dilupakan.\"",
+   "src": "Al-Kamil, tentang serangan Mongol"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "بَلِّغُوا عَنِّي وَلَوْ آيَةً",
+   "tr": "\"Sampaikanlah daripadaku walaupun satu ayat.\"",
+   "src": "— Hadis riwayat al-Bukhari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الكامل|في التاريخ",
+     "Al-Kamil fi at-Tarikh",
+     "Sejarah sejagat",
+     0
+    ],
+    [
+     "أسد الغابة",
+     "Usd al-Ghabah",
+     "Biografi sahabat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 75,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "555 – 630 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Sejarah ialah cermin umat",
+    "Mencatat dengan jujur, walau pahit",
+    "Keluarga yang mencintai ilmu"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 555,
+  "end": 630,
+  "unit": "H",
+  "markers": [
+   [
+    555,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    630,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   555,
+   576,
+   583,
+   617,
+   630
+  ],
+  "keys": [
+   [
+    0,
+    555
+   ],
+   [
+    21,
+    555
+   ],
+   [
+    34,
+    576
+   ],
+   [
+    43.6,
+    583
+   ],
+   [
+    61.8,
+    600
+   ],
+   [
+    80.5,
+    617
+   ],
+   [
+    94.5,
+    630
+   ],
+   [
+    120,
+    630
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "sejarah Islam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَتِلْكَ الْأَيَّامُ نُدَاوِلُهَا بَيْنَ النَّاسِ"
+  ],
+  "tr": [
+   "\"Dan masa (kejayaan dan kehancuran)",
+   "itu Kami pergilirkan",
+   "di antara manusia.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Ali 'Imran, ayat 140",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli).",
+  "next": {
+   "label": "EPISOD 360",
+   "lines": [
+    "Dari hamba sahaya",
+    "menjadi pengarang"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nSejarah dunia dari awal penciptaan hingga zamannya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh enam, episod tiga ratus lima puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu al-Athir**, rahimahullah — penulis al-Kamil fi at-Tarikh."
+  ],
+  [
+   "Tiga bersaudara",
+   "0:21–0:42",
+   "Beliau lahir di Jazirah Ibnu 'Umar pada tahun lima ratus lima puluh lima Hijrah, dalam keluarga tiga bersaudara yang semuanya ulama besar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "555 H: Lahir di Jazirah. 583 H: Pembebasan Baitul Maqdis. 617 H: Serangan Mongol ke Khurasan. 630 H: Ibnu al-Athir wafat."
+  ],
+  [
+   "Di mosul",
+   "0:42–0:56",
+   "Keluarganya berpindah ke Mosul. Beliau menuntut hadis dan sejarah, lalu ke Baghdad dan Syam mencari ilmu."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu al-Faraj Ibnu al-Jauzi, Khathib Mosul. Antara murid beliau: Ibnu Khallikan, Al-Qasim bin al-Muzhaffar."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta sejarah Islam."
+  ],
+  [
+   "Menyaksikan sejarah",
+   "1:00–1:20",
+   "Beliau mengikuti tentera Salahuddin al-Ayyubi dan mencatat peperangan menentang tentera Salib yang dilihatnya sendiri."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu al-Athir menulis tentang serangan Mongol dengan berat hati, dan berkata: Alangkah baiknya jika ibuku tidak melahirkanku sebelum peristiwa ini."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sampaikanlah daripadaku walaupun satu ayat.\" (Hadis riwayat al-Bukhari)"
+  ],
+  [
+   "Al-kamil",
+   "1:20–1:34",
+   "Beliau menulis al-Kamil fi at-Tarikh, dari penciptaan hingga zamannya, dan Usd al-Ghabah, biografi ribuan sahabat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Mosul pada tahun enam ratus tiga puluh Hijrah. Kitabnya menjadi rujukan utama sejarah Islam."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Sejarah ialah cermin umat 2. Mencatat dengan jujur, walau pahit 3. Keluarga yang mencintai ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan masa (kejayaan dan kehancuran) itu Kami pergilirkan di antara manusia.\"* / /\nEpisod seterusnya: dari hamba sahaya menjadi pengarang."
+  ]
+ ],
+ "pron": "**al-Athir** (al-A-thir), **al-Kamil** (al-Ka-mil), **Usd al-Ghabah** (Usd al-Gha-bah).",
+ "notes": [
+  "Ibnu al-Athir 'Izzuddin; lahir 555 H di Jazirah Ibnu 'Umar (kini Cizre, Turki); wafat 630 H di Mosul.",
+  "Saudaranya Majduddin (an-Nihayah fi Gharib al-Hadits) dan Dhiya'uddin (al-Matsal as-Sa'ir).",
+  "Ucapan tentang serangan Mongol dinukil dalam al-Kamil, peristiwa tahun 617 H.",
+  "Bilangan sahabat dalam Usd al-Ghabah ialah anggaran. Hadis 'Sampaikanlah daripadaku…' riwayat al-Bukhari. Ayat Ali 'Imran 140."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nPenulis al-Kamil fi at-Tarikh dan Usd al-Ghabah, saksi zaman Salahuddin dan serangan Mongol.\n\nInilah Imam Ibnu al-Athir rahimahullah.\n\n\"Dan masa (kejayaan dan kehancuran) itu Kami pergilirkan di antara manusia.\" (Surah Ali 'Imran, ayat 140)\n\nSabda Rasulullah ﷺ: \"Sampaikanlah daripadaku walaupun satu ayat.\" (Hadis riwayat al-Bukhari)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 36 · Episod 359\nIkuti untuk episod seterusnya.\n\n#ibnualathir #alkamil #sejarahislam #mosul #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ahli Sejarah dari Mosul: Ibnu al-Athir rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Jazirah Ibnu 'Umar lahirlah 'Ali bin Muhammad, seorang daripada tiga bersaudara yang alim.\n\nSyahdan diikutinya tentera Salahuddin, dicatatnya segala yang dilihat.\n\nHatta ditulisnya al-Kamil, sejarah dari awal kejadian hingga zamannya.\n\n\"Dan masa (kejayaan dan kehancuran) itu Kami pergilirkan di antara manusia.\"\n\nMengenal Ulama Dunia · Musim 36 · Episod 359\n#ibnualathir #hikayatulama #mengenalulama #sejarah #mosul"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 359",
+  "ar": "علي بن محمد ابن الأثير الجزري",
+  "t1": "Imam ",
+  "t2": "Ibnu al-Athir",
+  "tag": "Ahli Sejarah dari Mosul",
+  "years": "555 – 630 H",
+  "doa": "rahimahullah",
+  "cam": [
+   39.71,
+   35.12,
+   2021
+  ],
+  "hl": [
+   "792",
+   "368",
+   "760"
+  ],
+  "pts": {
+   "Jazirah": [
+    42.19,
+    37.33
+   ],
+   "Mosul": [
+    43.13,
+    36.34
+   ],
+   "Syam": [
+    36.29,
+    33.51
+   ]
+  },
+  "route": [
+   "Jazirah",
+   "Mosul",
+   "Syam"
+  ],
+  "star": "Syam",
+  "off": {
+   "Jazirah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Mosul": [
+    0,
+    30,
+    "center"
+   ],
+   "Syam": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
