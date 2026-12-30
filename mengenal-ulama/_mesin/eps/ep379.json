@@ -1,0 +1,643 @@
+{
+ "v": 2,
+ "n": 379,
+ "slug": "ep379-hatim-al-asham",
+ "epLabel": "MUSIM 38 · EPISOD 379",
+ "epTitle": "Episod 379",
+ "seriesSub": "Musim ketiga puluh lapan · ahli Zuhud Generasi Salaf",
+ "name": {
+  "t1": "",
+  "t2": "Hatim al-Asham",
+  "sub": "rahimahullah · Berpura-pura pekak demi menjaga maruah",
+  "medal": "حاتم الأصم",
+  "bioAr": "حاتم بن عنوان الأصم"
+ },
+ "fullname": "Abu 'Abdirrahman Hatim bin 'Unwan al-Asham al-Balkhi",
+ "bio": [
+  [
+   "Nama",
+   "Hatim bin 'Unwan"
+  ],
+  [
+   "Asal",
+   "Balkh"
+  ],
+  [
+   "Wafat",
+   "237 H · Wasyjird"
+  ],
+  [
+   "Guru",
+   "Syaqiq al-Balkhi"
+  ],
+  [
+   "Gelaran",
+   "Al-Asham (yang pekak)"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Berpura-pura pekak",
+   "bertahun-tahun",
+   "demi maruah orang."
+  ],
+  "globe": [
+   76.9,
+   31.8
+  ],
+  "points": [
+   [
+    66.9,
+    36.76
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    66.9,
+    36.76
+   ],
+   "label": "Balkh · tempat lahir",
+   "hl": "004"
+  },
+  "b": {
+   "ll": [
+    66.9,
+    36.76
+   ],
+   "label": "Balkh · belajar dengan Syaqiq",
+   "hl": "004"
+  },
+  "c": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · bertemu ulama",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    67.28,
+    37.22
+   ],
+   "label": "Wasyjird · wafat 237 H",
+   "hl": "860"
+  }
+ },
+ "cams": [
+  [
+   0,
+   76.9,
+   31.8,
+   330
+  ],
+  [
+   12.2,
+   71.9,
+   34.28,
+   330
+  ],
+  [
+   13.6,
+   66.9,
+   37.21,
+   330
+  ],
+  [
+   14.8,
+   66.9,
+   37.21,
+   5600
+  ],
+  [
+   41.4,
+   66.9,
+   37.21,
+   5700
+  ],
+  [
+   43.6,
+   66.9,
+   37.21,
+   5500
+  ],
+  [
+   59.4,
+   66.9,
+   37.21,
+   5600
+  ],
+  [
+   60.2,
+   55.63,
+   35.03,
+   604
+  ],
+  [
+   61.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   94,
+   44.36,
+   33.76,
+   6000
+  ],
+  [
+   94.8,
+   55.82,
+   35.27,
+   594
+  ],
+  [
+   95.6,
+   67.28,
+   37.67,
+   5400
+  ],
+  [
+   120,
+   67.28,
+   37.67,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BALKH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Balkh"
+    ],
+    [
+     29.9,
+     "Pernah ikut berjihad"
+    ],
+    [
+     38.4,
+     "Hidup sederhana"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "AL-ASHAM",
+   "items": [
+    [
+     43.6,
+     "★ Seorang wanita terlepas angin ketika bertanya"
+    ],
+    [
+     48.2,
+     "Hatim berpura-pura pekak supaya dia tidak malu"
+    ],
+    [
+     52.8,
+     "Berterusan berpura-pura hingga wanita itu wafat"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "30 TAHUN BERSAMA SYAQIQ",
+   "items": [
+    [
+     61.8,
+     "Belajar dengan Syaqiq selama 30 tahun"
+    ],
+    [
+     69.1,
+     "★ Merumuskan lapan pelajaran"
+    ],
+    [
+     76.4,
+     "Antaranya: setiap jiwa ada rezekinya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KE BAGHDAD",
+   "items": [
+    [
+     80.5,
+     "Mengunjungi Baghdad"
+    ],
+    [
+     85.5,
+     "Menasihati ulama dan penuntut"
+    ],
+    [
+     90.4,
+     "Dihormati oleh Imam Ahmad"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Wasyjird, 237 H"
+    ],
+    [
+     98.8,
+     "Dekat Tirmidz"
+    ],
+    [
+     103.2,
+     "★ Digelar Luqman umat ini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±170 H",
+     "Lahir di Balkh",
+     1
+    ],
+    [
+     "194 H",
+     "Syaqiq syahid"
+    ],
+    [
+     "±220 H",
+     "Ke Baghdad"
+    ],
+    [
+     "237 H",
+     "Hatim wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Syaqiq al-Balkhi|Balkh",
+    "Syaddad bin Hakim|Balkh"
+   ],
+   "murid": [
+    "Ahmad bin Khidhrawaih|Balkh",
+    "Hamdan bin Dzi an-Nun|Balkh"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Seorang wanita datang bertanya kepada Hatim lalu terlepas angin. Hatim berkata: Kuatkan suaramu, aku pekak. Beliau berpura-pura pekak hingga wanita itu wafat, maka digelar al-Asham.",
+   "src": "— Shifah ash-Shafwah (Ibnu al-Jauzi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA HATIM AL-ASHAM",
+   "ar": "علمت أن رزقي لا يأكله غيري فاطمأنت به نفسي",
+   "tr": "\"Aku tahu rezekiku tidak dimakan orang lain, maka tenanglah jiwaku.\"",
+   "src": "Hatim al-Asham"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ سَتَرَ مُسْلِمًا|سَتَرَهُ اللَّهُ فِي الدُّنْيَا وَالْآخِرَةِ",
+   "tr": "\"Sesiapa menutup aib seorang Muslim, Allah menutup aibnya di dunia dan akhirat.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "ثمان مسائل",
+     "Lapan Pelajaran",
+     "Daripada Syaqiq",
+     0
+    ],
+    [
+     "أقواله",
+     "Kata-katanya",
+     "Dalam Hilyah al-Auliya'",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Menjaga maruah orang lain",
+    "Menutup aib saudara",
+    "Ilmu yang dihayati lebih baik daripada yang banyak"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 170,
+  "end": 237,
+  "unit": "H",
+  "markers": [
+   [
+    170,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    237,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   170,
+   194,
+   237
+  ],
+  "keys": [
+   [
+    0,
+    170
+   ],
+   [
+    21,
+    170
+   ],
+   [
+    34,
+    194
+   ],
+   [
+    43.6,
+    210
+   ],
+   [
+    61.8,
+    220
+   ],
+   [
+    80.5,
+    230
+   ],
+   [
+    94.5,
+    237
+   ],
+   [
+    120,
+    237
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika hati tuan-tuan",
+  "rindu kepada Allah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا"
+  ],
+  "tr": [
+   "\"Orang yang bersungguh-sungguh",
+   "pada jalan Kami, pasti Kami",
+   "tunjukkan jalan-jalan Kami.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-'Ankabut, ayat 69",
+  "ruj": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 380",
+   "lines": [
+    "Ahli hikmah",
+    "dari Daraya"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nBerpura-pura pekak bertahun-tahun demi maruah orang."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lapan, episod tiga ratus tujuh puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Hatim al-Asham**, rahimahullah — berpura-pura pekak demi menjaga maruah."
+  ],
+  [
+   "Anak balkh",
+   "0:21–0:42",
+   "Beliau lahir di Balkh, pernah ikut berjihad, dan hidup sederhana."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±170 H: Lahir di Balkh. 194 H: Syaqiq syahid. ±220 H: Ke Baghdad. 237 H: Hatim wafat."
+  ],
+  [
+   "Al-asham",
+   "0:42–0:56",
+   "Seorang wanita terlepas angin ketika bertanya kepadanya. Hatim berpura-pura pekak supaya dia tidak malu, dan berterusan begitu hingga wanita itu wafat."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Syaqiq al-Balkhi, Syaddad bin Hakim. Antara murid beliau: Ahmad bin Khidhrawaih, Hamdan bin Dzi an-Nun."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika hati tuan-tuan rindu kepada Allah."
+  ],
+  [
+   "30 tahun bersama syaqiq",
+   "1:00–1:20",
+   "Beliau belajar dengan Syaqiq al-Balkhi selama tiga puluh tahun, lalu merumuskan lapan pelajaran, antaranya setiap jiwa ada rezekinya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Seorang wanita datang bertanya kepada Hatim lalu terlepas angin. Hatim berkata: Kuatkan suaramu, aku pekak. Beliau berpura-pura pekak hingga wanita itu wafat, maka digelar al-Asham."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa menutup aib seorang Muslim, Allah menutup aibnya di dunia dan akhirat.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Ke baghdad",
+   "1:20–1:34",
+   "Beliau mengunjungi Baghdad, menasihati ulama dan penuntut ilmu, dan dihormati Imam Ahmad."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Wasyjird dekat Tirmidz pada tahun dua ratus tiga puluh tujuh Hijrah, digelar Luqman umat ini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Menjaga maruah orang lain 2. Menutup aib saudara 3. Ilmu yang dihayati lebih baik daripada yang banyak"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"* / /\nEpisod seterusnya: ahli hikmah dari Daraya."
+  ]
+ ],
+ "pron": "**Hatim** (Ha-tim), **al-Asham** (al-A-sham), **Wasyjird** (Wasy-jird).",
+ "notes": [
+  "Hatim al-Asham; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 237 H di Wasyjird (peta menggunakan anggaran).",
+  "Kisah gelaran al-Asham dinukil dalam Shifah ash-Shafwah; tempoh berpura-pura berbeza mengikut riwayat (ada yang menyebut 15 tahun).",
+  "Kisah pertemuan dengan Imam Ahmad mengikut catatan umum; mohon disemak.",
+  "Hadis 'Sesiapa menutup aib seorang Muslim…' riwayat Muslim. Ayat al-'Ankabut 69."
+ ],
+ "refs": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nBerpura-pura pekak bertahun-tahun demi menjaga maruah seorang wanita: Hatim al-Asham, Luqman umat ini.\n\nInilah Hatim al-Asham rahimahullah.\n\n\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\" (Surah al-'Ankabut, ayat 69)\n\nSabda Rasulullah ﷺ: \"Sesiapa menutup aib seorang Muslim, Allah menutup aibnya di dunia dan akhirat.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 38 · Episod 379\nIkuti untuk episod seterusnya.\n\n#hatimalasham #akhlak #zuhud #balkh #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Yang Berpura-pura Pekak: Hatim al-Asham rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula datanglah seorang wanita bertanya, lalu terlepas angin kerana malu.\n\nSyahdan berkatalah Hatim: kuatkan suaramu, aku pekak.\n\nHatta dipeliharanya maruah wanita itu hingga akhir hayatnya.\n\n\"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami.\"\n\nMengenal Ulama Dunia · Musim 38 · Episod 379\n#hatimalasham #hikayatulama #mengenalulama #akhlak #balkh"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 379",
+  "ar": "حاتم بن عنوان الأصم",
+  "t1": "",
+  "t2": "Hatim al-Asham",
+  "tag": "Yang Berpura-pura Pekak",
+  "years": "W. 237 H",
+  "doa": "rahimahullah",
+  "cam": [
+   55.82,
+   34.97,
+   970
+  ],
+  "hl": [
+   "004",
+   "368",
+   "860"
+  ],
+  "pts": {
+   "Balkh": [
+    66.9,
+    36.76
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Wasyjird": [
+    67.28,
+    37.22
+   ]
+  },
+  "route": [
+   "Balkh",
+   "Baghdad",
+   "Wasyjird"
+  ],
+  "star": "Wasyjird",
+  "off": {
+   "Balkh": [
+    -14,
+    8,
+    "right"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Wasyjird": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}

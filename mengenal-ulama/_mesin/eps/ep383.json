@@ -1,0 +1,638 @@
+{
+ "v": 2,
+ "n": 383,
+ "slug": "ep383-yahya-bin-muadz-ar-razi",
+ "epLabel": "MUSIM 38 · EPISOD 383",
+ "epTitle": "Episod 383",
+ "seriesSub": "Musim ketiga puluh lapan · ahli Zuhud Generasi Salaf",
+ "name": {
+  "t1": "",
+  "t2": "Yahya bin Mu'adz ar-Razi",
+  "sub": "rahimahullah · Pemidato harapan",
+  "medal": "يحيى بن معاذ",
+  "bioAr": "يحيى بن معاذ الرازي"
+ },
+ "fullname": "Abu Zakariyya Yahya bin Mu'adz bin Ja'far ar-Razi al-Wa'izh",
+ "bio": [
+  [
+   "Nama",
+   "Yahya bin Mu'adz"
+  ],
+  [
+   "Asal",
+   "Rayy"
+  ],
+  [
+   "Wafat",
+   "258 H · Naisabur"
+  ],
+  [
+   "Gelaran",
+   "Al-Wa'izh (pemidato)"
+  ],
+  [
+   "Tema",
+   "Raja' (harapan)"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Jangan putus asa",
+   "daripada rahmat",
+   "Allah."
+  ],
+  "globe": [
+   61.4,
+   30.6
+  ],
+  "points": [
+   [
+    51.43,
+    35.59
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    51.43,
+    35.59
+   ],
+   "label": "Rayy · tempat lahir",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    66.9,
+    36.76
+   ],
+   "label": "Balkh · berceramah",
+   "hl": "004"
+  },
+  "c": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · menetap",
+   "hl": "364"
+  },
+  "d": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · wafat 258 H",
+   "hl": "364"
+  }
+ },
+ "cams": [
+  [
+   0,
+   61.4,
+   30.6,
+   330
+  ],
+  [
+   12.2,
+   56.41,
+   33.09,
+   330
+  ],
+  [
+   13.6,
+   51.43,
+   36.04,
+   330
+  ],
+  [
+   14.8,
+   51.43,
+   36.04,
+   5600
+  ],
+  [
+   41.4,
+   51.43,
+   36.04,
+   5700
+  ],
+  [
+   42.4,
+   59.17,
+   36.17,
+   856
+  ],
+  [
+   43.6,
+   66.9,
+   37.21,
+   5500
+  ],
+  [
+   59.4,
+   66.9,
+   37.21,
+   5600
+  ],
+  [
+   60.2,
+   62.85,
+   36.48,
+   1482
+  ],
+  [
+   61.8,
+   58.8,
+   36.66,
+   5600
+  ],
+  [
+   94,
+   58.8,
+   36.66,
+   6000
+  ],
+  [
+   120,
+   58.8,
+   36.66,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK RAYY",
+   "items": [
+    [
+     21.5,
+     "Lahir di Rayy"
+    ],
+    [
+     29.9,
+     "Saudara-saudaranya juga ahli zuhud"
+    ],
+    [
+     38.4,
+     "Tahun lahirnya tidak tercatat"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "PEMIDATO",
+   "items": [
+    [
+     43.6,
+     "★ Digelar al-Wa'izh: pemidato"
+    ],
+    [
+     48.2,
+     "Kata-katanya menyentuh hati"
+    ],
+    [
+     52.8,
+     "Ramai bertaubat di majlisnya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HARAPAN",
+   "items": [
+    [
+     61.8,
+     "★ Menekankan raja': harapan kepada Allah"
+    ],
+    [
+     69.1,
+     "Tanpa meninggalkan rasa takut"
+    ],
+    [
+     76.4,
+     "Mengajak pendosa kembali kepada Allah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KE BALKH",
+   "items": [
+    [
+     80.5,
+     "Berceramah di Balkh"
+    ],
+    [
+     85.5,
+     "Kemudian menetap di Naisabur"
+    ],
+    [
+     90.4,
+     "Dihormati penduduknya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Naisabur, 258 H"
+    ],
+    [
+     98.8,
+     "★ Kata-katanya dinukil kitab tasawuf"
+    ],
+    [
+     103.2,
+     "Pemidato harapan Khurasan"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±200 H",
+     "Lahir di Rayy",
+     1
+    ],
+    [
+     "±240 H",
+     "Berceramah di Balkh"
+    ],
+    [
+     "±250 H",
+     "Menetap di Naisabur"
+    ],
+    [
+     "258 H",
+     "Yahya bin Mu'adz wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ishaq bin Sulaiman ar-Razi|Rayy",
+    "Ahli zuhud Rayy|Rayy"
+   ],
+   "murid": [
+    "Penduduk Naisabur|Naisabur",
+    "Ahli zuhud Khurasan|Khurasan"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Yahya bin Mu'adz berkata: Seorang hamba yang berdosa lalu takut, lebih baik daripada hamba yang taat lalu sombong.",
+   "src": "— Hilyah al-Auliya'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA YAHYA BIN MU'ADZ",
+   "ar": "الدنيا حانوت الشيطان فلا تسرق من حانوته شيئا",
+   "tr": "\"Dunia ialah kedai syaitan; jangan kamu curi apa-apa daripada kedainya.\"",
+   "src": "Yahya bin Mu'adz ar-Razi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "قَالَ اللَّهُ تَعَالَى|أَنَا عِنْدَ ظَنِّ عَبْدِي بِي",
+   "tr": "\"Allah Ta'ala berfirman: Aku menurut sangkaan hamba-Ku terhadap-Ku.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مواعظه",
+     "Nasihatnya",
+     "Dalam Hilyah al-Auliya'",
+     0
+    ],
+    [
+     "أقواله في|الرجاء",
+     "Kata-katanya",
+     "Tentang harapan",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Harapan membawa kepada taubat",
+    "Takut dan harap seiring",
+    "Kata-kata yang lembut menyentuh hati"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 200,
+  "end": 258,
+  "unit": "H",
+  "markers": [
+   [
+    200,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    258,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   200,
+   258
+  ],
+  "keys": [
+   [
+    0,
+    200
+   ],
+   [
+    21,
+    200
+   ],
+   [
+    34,
+    220
+   ],
+   [
+    43.6,
+    240
+   ],
+   [
+    61.8,
+    250
+   ],
+   [
+    80.5,
+    255
+   ],
+   [
+    94.5,
+    258
+   ],
+   [
+    120,
+    258
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika hati tuan-tuan",
+  "rindu kepada Allah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ"
+  ],
+  "tr": [
+   "\"Katakanlah: Wahai hamba-hamba-Ku yang melampaui",
+   "batas terhadap diri sendiri,",
+   "jangan berputus asa dari rahmat Allah.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah az-Zumar, ayat 53",
+  "ruj": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi). Ar-Risalah (al-Qusyairi).",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 38",
+   "lines": [
+    "Sepuluh ahli zuhud,",
+    "dari Qaran hingga Naisabur"
+   ],
+   "q": false,
+   "cta": "Musim 39: Penjaga Mazhab Hanbali. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nJangan putus asa daripada rahmat Allah."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lapan, episod tiga ratus lapan puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Yahya bin Mu'adz ar-Razi**, rahimahullah — pemidato harapan."
+  ],
+  [
+   "Anak rayy",
+   "0:21–0:42",
+   "Beliau lahir di Rayy. Saudara-saudaranya juga ahli zuhud. Tahun lahirnya tidak tercatat."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±200 H: Lahir di Rayy. ±240 H: Berceramah di Balkh. ±250 H: Menetap di Naisabur. 258 H: Yahya bin Mu'adz wafat."
+  ],
+  [
+   "Pemidato",
+   "0:42–0:56",
+   "Beliau digelar al-Wa'izh, pemidato. Kata-katanya menyentuh hati, dan ramai bertaubat di majlisnya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ishaq bin Sulaiman ar-Razi, Ahli zuhud Rayy. Antara murid beliau: Penduduk Naisabur, Ahli zuhud Khurasan."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika hati tuan-tuan rindu kepada Allah."
+  ],
+  [
+   "Harapan",
+   "1:00–1:20",
+   "Beliau menekankan harapan kepada Allah, tanpa meninggalkan rasa takut, dan mengajak pendosa kembali kepada-Nya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Yahya bin Mu'adz berkata: Seorang hamba yang berdosa lalu takut, lebih baik daripada hamba yang taat lalu sombong."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Allah Ta'ala berfirman: Aku menurut sangkaan hamba-Ku terhadap-Ku.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Ke balkh",
+   "1:20–1:34",
+   "Beliau berceramah di Balkh, kemudian menetap di Naisabur dan dihormati penduduknya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Naisabur pada tahun dua ratus lima puluh lapan Hijrah. Kata-katanya dinukil kitab-kitab tasawuf."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Harapan membawa kepada taubat 2. Takut dan harap seiring 3. Kata-kata yang lembut menyentuh hati"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Katakanlah: Wahai hamba-hamba-Ku yang melampaui batas terhadap diri sendiri, jangan berputus asa dari rahmat Allah.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 38: sepuluh ahli zuhud, dari Qaran hingga Naisabur. Musim 39: Penjaga Mazhab Hanbali."
+  ]
+ ],
+ "pron": "**Yahya bin Mu'adz** (Yah-ya bin Mu-'adz), **al-Wa'izh** (al-Wa-'izh), **raja'** (ra-ja').",
+ "notes": [
+  "Yahya bin Mu'adz ar-Razi; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 258 H di Naisabur.",
+  "Tahun di Balkh dan Naisabur dalam garis masa ialah anggaran.",
+  "Kata-kata beliau dinukil dalam Hilyah al-Auliya' dan ar-Risalah al-Qusyairiyyah.",
+  "Hadis qudsi 'Aku menurut sangkaan hamba-Ku…' riwayat al-Bukhari dan Muslim. Ayat az-Zumar 53."
+ ],
+ "refs": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nPemidato Rayy yang mengajak pendosa kembali: jangan berputus asa daripada rahmat Allah.\n\nInilah Yahya bin Mu'adz ar-Razi rahimahullah.\n\n\"Katakanlah: Wahai hamba-hamba-Ku yang melampaui batas terhadap diri sendiri, jangan berputus asa dari rahmat Allah.\" (Surah az-Zumar, ayat 53)\n\nSabda Rasulullah ﷺ: \"Allah Ta'ala berfirman: Aku menurut sangkaan hamba-Ku terhadap-Ku.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi). Ar-Risalah (al-Qusyairi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 38 · Episod 383 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#yahyabinmuadz #raja #taubat #naisabur #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pemidato Harapan: Yahya bin Mu'adz ar-Razi rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula di Rayy lahirlah Yahya bin Mu'adz, yang digelar pemidato.\n\nSyahdan diajaknya para pendosa kembali dengan harapan kepada rahmat Allah.\n\nHatta ramailah yang bertaubat di majlisnya di Naisabur.\n\nMaka tamatlah Musim 38. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 38 · Episod 383\n#yahyabinmuadz #hikayatulama #mengenalulama #zuhud #taubat"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 383",
+  "ar": "يحيى بن معاذ الرازي",
+  "t1": "",
+  "t2": "Yahya bin Mu'adz ar-Razi",
+  "tag": "Pemidato Harapan",
+  "years": "W. 258 H",
+  "doa": "rahimahullah",
+  "cam": [
+   59.17,
+   35.88,
+   1278
+  ],
+  "hl": [
+   "364",
+   "004"
+  ],
+  "pts": {
+   "Rayy": [
+    51.43,
+    35.59
+   ],
+   "Balkh": [
+    66.9,
+    36.76
+   ],
+   "Naisabur": [
+    58.8,
+    36.21
+   ]
+  },
+  "route": [
+   "Rayy",
+   "Balkh",
+   "Naisabur"
+  ],
+  "star": "Naisabur",
+  "off": {
+   "Rayy": [
+    0,
+    -24,
+    "center"
+   ],
+   "Balkh": [
+    0,
+    30,
+    "center"
+   ],
+   "Naisabur": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

@@ -1,0 +1,631 @@
+{
+ "v": 2,
+ "n": 377,
+ "slug": "ep377-dawud-ath-thai",
+ "epLabel": "MUSIM 38 · EPISOD 377",
+ "epTitle": "Episod 377",
+ "seriesSub": "Musim ketiga puluh lapan · ahli Zuhud Generasi Salaf",
+ "name": {
+  "t1": "",
+  "t2": "Dawud ath-Tha'i",
+  "sub": "rahimahullah · Murid Abu Hanifah yang zuhud",
+  "medal": "داود الطائي",
+  "bioAr": "داود بن نصير الطائي"
+ },
+ "fullname": "Abu Sulaiman Dawud bin Nushair ath-Tha'i al-Kufi",
+ "bio": [
+  [
+   "Nama",
+   "Dawud bin Nushair"
+  ],
+  [
+   "Asal",
+   "Kufah"
+  ],
+  [
+   "Wafat",
+   "165 H · Kufah"
+  ],
+  [
+   "Guru",
+   "Abu Hanifah"
+  ],
+  [
+   "Warisan",
+   "20 dinar, 20 tahun"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Antara mengunyah roti",
+   "dan membaca",
+   "lima puluh ayat."
+  ],
+  "globe": [
+   54.4,
+   27.0
+  ],
+  "points": [
+   [
+    44.4,
+    32.03
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · majlis Abu Hanifah",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    44.3,
+    32.5
+   ],
+   "label": "Furat · membuang kitabnya",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · wafat 165 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   27.0,
+   330
+  ],
+  [
+   12.2,
+   49.4,
+   29.52,
+   330
+  ],
+  [
+   13.6,
+   44.4,
+   32.48,
+   330
+  ],
+  [
+   14.8,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   41.4,
+   44.4,
+   32.48,
+   5700
+  ],
+  [
+   43.6,
+   44.4,
+   32.48,
+   5500
+  ],
+  [
+   59.4,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   60.2,
+   44.35,
+   32.27,
+   4800
+  ],
+  [
+   61.8,
+   44.3,
+   32.95,
+   5600
+  ],
+  [
+   94,
+   44.3,
+   32.95,
+   6000
+  ],
+  [
+   94.8,
+   44.35,
+   32.27,
+   4800
+  ],
+  [
+   95.6,
+   44.4,
+   32.48,
+   5400
+  ],
+  [
+   120,
+   44.4,
+   32.48,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "MURID ABU HANIFAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kufah"
+    ],
+    [
+     29.9,
+     "★ Murid Abu Hanifah dalam fiqh"
+    ],
+    [
+     38.4,
+     "Pakar bahasa dan syair"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MEMBUANG KITAB",
+   "items": [
+    [
+     43.6,
+     "★ Membuang kitab-kitabnya ke Sungai Furat"
+    ],
+    [
+     48.2,
+     "Bukan kerana benci ilmu"
+    ],
+    [
+     52.8,
+     "Tetapi untuk mengamalkan apa yang diketahui"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "WARISAN 20 DINAR",
+   "items": [
+    [
+     61.8,
+     "★ Hidup dengan warisan 20 dinar selama 20 tahun"
+    ],
+    [
+     69.1,
+     "Tinggal di rumah usang"
+    ],
+    [
+     76.4,
+     "Menolak hadiah khalifah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MENJAGA MASA",
+   "items": [
+    [
+     80.5,
+     "★ Memakan roti yang dicelup air"
+    ],
+    [
+     85.5,
+     "Masa mengunyah diganti membaca 50 ayat"
+    ],
+    [
+     90.4,
+     "Menyendiri untuk ibadah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kufah, 165 H"
+    ],
+    [
+     98.8,
+     "Ramai orang menghadiri jenazahnya"
+    ],
+    [
+     103.2,
+     "★ Teladan zuhud seorang faqih"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±100 H",
+     "Lahir di Kufah",
+     1
+    ],
+    [
+     "150 H",
+     "Wafat Abu Hanifah"
+    ],
+    [
+     "158 H",
+     "Al-Mahdi menjadi khalifah"
+    ],
+    [
+     "165 H",
+     "Dawud ath-Tha'i wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Hanifah|Kufah",
+    "Ibnu Abi Laila|Kufah"
+   ],
+   "murid": [
+    "Ibnu as-Sammak|Kufah",
+    "Ma'ruf al-Karkhi (melalui riwayat)|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Dawud ath-Tha'i memakan roti yang dicelup air dan tidak mengunyahnya lama. Katanya, antara mengunyah roti dan menelan bubur ada masa membaca lima puluh ayat.",
+   "src": "— Hilyah al-Auliya'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA DAWUD ATH-THA'I",
+   "ar": "بين مضغ الخبز وشرب الفتيت قراءة خمسين آية",
+   "tr": "\"Antara mengunyah roti dan meminum bubur, ada masa membaca lima puluh ayat.\"",
+   "src": "Dawud ath-Tha'i"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "ازْهَدْ فِي الدُّنْيَا يُحِبَّكَ اللَّهُ",
+   "tr": "\"Zuhudlah terhadap dunia, nescaya Allah mencintaimu.\"",
+   "src": "— Hadis riwayat Ibnu Majah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أقواله",
+     "Kata-katanya",
+     "Dalam Hilyah al-Auliya'",
+     0
+    ],
+    [
+     "فقه|أبي حنيفة",
+     "Fiqh",
+     "Murid Abu Hanifah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Masa lebih berharga daripada selera",
+    "Ilmu untuk diamalkan",
+    "Qana'ah dengan yang sedikit"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 100,
+  "end": 165,
+  "unit": "H",
+  "markers": [
+   [
+    100,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    165,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   100,
+   150,
+   158,
+   165
+  ],
+  "keys": [
+   [
+    0,
+    100
+   ],
+   [
+    21,
+    100
+   ],
+   [
+    34,
+    120
+   ],
+   [
+    43.6,
+    150
+   ],
+   [
+    61.8,
+    158
+   ],
+   [
+    80.5,
+    160
+   ],
+   [
+    94.5,
+    165
+   ],
+   [
+    120,
+    165
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika hati tuan-tuan",
+  "rindu kepada Allah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِ وَنَهَى النَّفْسَ عَنِ الْهَوَىٰ"
+  ],
+  "tr": [
+   "\"Adapun orang yang takut",
+   "akan kebesaran Tuhannya dan menahan",
+   "diri daripada hawa nafsu…\""
+  ],
+  "trSize": 38,
+  "src": "— Surah an-Nazi'at, ayat 40",
+  "ruj": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi). Tarikh Baghdad (al-Khathib).",
+  "next": {
+   "label": "EPISOD 378",
+   "lines": [
+    "Guru tawakal",
+    "dari Balkh"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nAntara mengunyah roti dan membaca lima puluh ayat."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lapan, episod tiga ratus tujuh puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Dawud ath-Tha'i**, rahimahullah — murid Abu Hanifah yang zuhud."
+  ],
+  [
+   "Murid abu hanifah",
+   "0:21–0:42",
+   "Beliau lahir di Kufah, murid Abu Hanifah dalam fiqh, dan pakar bahasa serta syair."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±100 H: Lahir di Kufah. 150 H: Wafat Abu Hanifah. 158 H: Al-Mahdi menjadi khalifah. 165 H: Dawud ath-Tha'i wafat."
+  ],
+  [
+   "Membuang kitab",
+   "0:42–0:56",
+   "Beliau membuang kitab-kitabnya ke Sungai Furat, bukan kerana benci ilmu, tetapi untuk mengamalkan apa yang sudah diketahui."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Hanifah, Ibnu Abi Laila. Antara murid beliau: Ibnu as-Sammak, Ma'ruf al-Karkhi (melalui riwayat)."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika hati tuan-tuan rindu kepada Allah."
+  ],
+  [
+   "Warisan 20 dinar",
+   "1:00–1:20",
+   "Beliau hidup dengan warisan dua puluh dinar selama dua puluh tahun, tinggal di rumah usang, dan menolak hadiah khalifah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Dawud ath-Tha'i memakan roti yang dicelup air dan tidak mengunyahnya lama. Katanya, antara mengunyah roti dan menelan bubur ada masa membaca lima puluh ayat."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Zuhudlah terhadap dunia, nescaya Allah mencintaimu.\" (Hadis riwayat Ibnu Majah)"
+  ],
+  [
+   "Menjaga masa",
+   "1:20–1:34",
+   "Beliau memakan roti yang dicelup air. Katanya, masa mengunyah itu cukup untuk membaca lima puluh ayat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kufah pada tahun seratus enam puluh lima Hijrah. Ramai orang menghadiri jenazahnya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Masa lebih berharga daripada selera 2. Ilmu untuk diamalkan 3. Qana'ah dengan yang sedikit"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Adapun orang yang takut akan kebesaran Tuhannya dan menahan diri daripada hawa nafsu…\"* / /\nEpisod seterusnya: guru tawakal dari Balkh."
+  ]
+ ],
+ "pron": "**Dawud** (Da-wud), **ath-Tha'i** (ath-Tha-'i), **Nushair** (Nu-shair).",
+ "notes": [
+  "Dawud ath-Tha'i; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 165 H di Kufah (ada yang menyebut 160 H).",
+  "Kisah membuang kitab ke Sungai Furat, warisan 20 dinar dan roti bercelup dinukil dalam Hilyah dan Tarikh Baghdad.",
+  "Hadis 'Zuhudlah terhadap dunia, nescaya Allah mencintaimu…' riwayat Ibnu Majah. Ayat an-Nazi'at 40."
+ ],
+ "refs": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nMurid Abu Hanifah yang menjaga masa: antara mengunyah roti dan menelan bubur, ada lima puluh ayat.\n\nInilah Dawud ath-Tha'i rahimahullah.\n\n\"Adapun orang yang takut akan kebesaran Tuhannya dan menahan diri daripada hawa nafsu…\" (Surah an-Nazi'at, ayat 40)\n\nSabda Rasulullah ﷺ: \"Zuhudlah terhadap dunia, nescaya Allah mencintaimu.\" (Hadis riwayat Ibnu Majah)\n\n📚 Rujukan: Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi). Tarikh Baghdad (al-Khathib).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 38 · Episod 377\nIkuti untuk episod seterusnya.\n\n#dawudaththai #zuhud #abuhanifah #kufah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penjaga Masa dari Kufah: Dawud ath-Tha'i rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di Kufah ada murid Abu Hanifah bernama Dawud ath-Tha'i.\n\nSyahdan hiduplah dia dua puluh tahun dengan dua puluh dinar warisan.\n\nHatta dijaganya masa hingga roti pun dicelup air, supaya sempat membaca al-Qur'an.\n\n\"Adapun orang yang takut akan kebesaran Tuhannya dan menahan diri daripada hawa nafsu…\"\n\nMengenal Ulama Dunia · Musim 38 · Episod 377\n#dawudaththai #hikayatulama #mengenalulama #zuhud #kufah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 377",
+  "ar": "داود بن نصير الطائي",
+  "t1": "",
+  "t2": "Dawud ath-Tha'i",
+  "tag": "Penjaga Masa dari Kufah",
+  "years": "W. 165 H",
+  "doa": "rahimahullah",
+  "cam": [
+   44.35,
+   31.96,
+   12000
+  ],
+  "hl": [
+   "368"
+  ],
+  "pts": {
+   "Kufah": [
+    44.4,
+    32.03
+   ],
+   "Furat": [
+    44.3,
+    32.5
+   ]
+  },
+  "route": [
+   "Kufah",
+   "Furat"
+  ],
+  "star": "Furat",
+  "off": {
+   "Kufah": [
+    16,
+    8,
+    "left"
+   ],
+   "Furat": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}

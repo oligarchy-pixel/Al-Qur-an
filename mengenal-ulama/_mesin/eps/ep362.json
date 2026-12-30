@@ -1,0 +1,657 @@
+{
+ "v": 2,
+ "n": 362,
+ "slug": "ep362-imam-al-maqrizi",
+ "epLabel": "MUSIM 36 · EPISOD 362",
+ "epTitle": "Episod 362",
+ "seriesSub": "Musim ketiga puluh enam · penulis Sirah dan Sejarah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Maqrizi",
+  "sub": "rahimahullah · Sejarawan Kota Kaherah",
+  "medal": "المقريزي",
+  "bioAr": "أحمد بن علي المقريزي"
+ },
+ "fullname": "Taqiyyuddin Abu al-'Abbas Ahmad bin 'Ali al-Maqrizi",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin 'Ali"
+  ],
+  [
+   "Lahir",
+   "766 H · Kaherah"
+  ],
+  [
+   "Wafat",
+   "845 H · Kaherah"
+  ],
+  [
+   "Jawatan",
+   "Muhtasib Kaherah"
+  ],
+  [
+   "Kitab",
+   "Al-Khithath"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Sejarah kota",
+   "dan harga",
+   "barang di pasar."
+  ],
+  "globe": [
+   41.2,
+   25.1
+  ],
+  "points": [
+   [
+    31.25,
+    30.05
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    36.2,
+    34.0
+   ],
+   "label": "Baalbek · asal keluarga",
+   "hl": "422"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · bermukim",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · wafat 845 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.2,
+   25.1,
+   330
+  ],
+  [
+   12.2,
+   36.23,
+   27.58,
+   330
+  ],
+  [
+   13.6,
+   31.25,
+   30.5,
+   330
+  ],
+  [
+   14.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   41.4,
+   31.25,
+   30.5,
+   5700
+  ],
+  [
+   42.4,
+   33.73,
+   32.02,
+   1800
+  ],
+  [
+   43.6,
+   36.2,
+   34.45,
+   5500
+  ],
+  [
+   59.4,
+   36.2,
+   34.45,
+   5600
+  ],
+  [
+   60.2,
+   38.02,
+   27.71,
+   993
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   35.54,
+   25.73,
+   1058
+  ],
+  [
+   95.6,
+   31.25,
+   30.5,
+   5400
+  ],
+  [
+   120,
+   31.25,
+   30.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KAHERAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kaherah, 766 H"
+    ],
+    [
+     29.9,
+     "Keluarga berasal dari Baalbek"
+    ],
+    [
+     38.4,
+     "Datuknya ahli hadis"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID IBNU KHALDUN",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Ibnu Khaldun"
+    ],
+    [
+     48.2,
+     "Belajar sejarah dan masyarakat"
+    ],
+    [
+     52.8,
+     "Sahabat Ibnu Hajar al-'Asqalani"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MUHTASIB",
+   "items": [
+    [
+     61.8,
+     "★ Muhtasib: pengawas pasar Kaherah"
+    ],
+    [
+     69.1,
+     "Melihat sendiri kenaikan harga"
+    ],
+    [
+     76.4,
+     "Menulis Ighatsat al-Ummah tentang krisis"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-KHITHATH",
+   "items": [
+    [
+     80.5,
+     "★ Al-Mawa'izh wal-I'tibar: sejarah kota Kaherah"
+    ],
+    [
+     85.5,
+     "Setiap masjid, jalan dan pasar"
+    ],
+    [
+     90.4,
+     "As-Suluk: sejarah kerajaan Mamluk"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Meninggalkan jawatan untuk menulis"
+    ],
+    [
+     98.8,
+     "Wafat di Kaherah, 845 H"
+    ],
+    [
+     103.2,
+     "★ Bapa sejarah kota Mesir"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "766 H",
+     "Lahir di Kaherah",
+     1
+    ],
+    [
+     "784 H",
+     "Ibnu Khaldun tiba di Kaherah"
+    ],
+    [
+     "808 H",
+     "Menulis Ighatsat al-Ummah",
+     1
+    ],
+    [
+     "845 H",
+     "Al-Maqrizi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu Khaldun|Kaherah",
+    "Al-Bulqini|Kaherah"
+   ],
+   "murid": [
+    "Ibnu Taghri Bardi|Kaherah",
+    "As-Sakhawi|Kaherah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Sebagai muhtasib Kaherah, al-Maqrizi melihat sendiri krisis harga, lalu menulis bahawa punca utamanya ialah rasuah, kezaliman dan wang tembaga yang berlebihan.",
+   "src": "— Ighatsat al-Ummah bi Kasyf al-Ghummah"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "المواعظ والاعتبار بذكر الخطط والآثار",
+   "tr": "\"Nasihat dan iktibar dengan menyebut kawasan dan kesan sejarah.\"",
+   "src": "Al-Maqrizi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "أَفْضَلُ الْجِهَادِ|كَلِمَةُ عَدْلٍ عِنْدَ سُلْطَانٍ جَائِرٍ",
+   "tr": "\"Jihad yang paling utama ialah kata-kata yang adil di hadapan pemerintah yang zalim.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "المواعظ|والاعتبار",
+     "Al-Khithath",
+     "Sejarah kota Kaherah",
+     0
+    ],
+    [
+     "إغاثة الأمة",
+     "Ighatsat al-Ummah",
+     "Krisis harga",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Keadilan dalam urusan pasar",
+    "Sejarah untuk mengambil iktibar",
+    "Jawatan ialah amanah"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 766,
+  "end": 845,
+  "unit": "H",
+  "markers": [
+   [
+    766,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    845,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   766,
+   784,
+   801,
+   845
+  ],
+  "keys": [
+   [
+    0,
+    766
+   ],
+   [
+    21,
+    766
+   ],
+   [
+    34,
+    784
+   ],
+   [
+    43.6,
+    801
+   ],
+   [
+    61.8,
+    808
+   ],
+   [
+    80.5,
+    820
+   ],
+   [
+    94.5,
+    845
+   ],
+   [
+    120,
+    845
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "sejarah Islam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلَا تَبْخَسُوا النَّاسَ أَشْيَاءَهُمْ"
+  ],
+  "tr": [
+   "\"Dan janganlah kamu",
+   "mengurangi hak-hak",
+   "manusia.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Hud, ayat 85",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli). Adh-Dhau' al-Lami' (as-Sakhawi).",
+  "next": {
+   "label": "EPISOD 363",
+   "lines": [
+    "Saksi zaman",
+    "di Kaherah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nSejarah kota dan harga barang di pasar."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh enam, episod tiga ratus enam puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Maqrizi**, rahimahullah — sejarawan Kota Kaherah."
+  ],
+  [
+   "Anak kaherah",
+   "0:21–0:42",
+   "Beliau lahir di Kaherah pada tahun tujuh ratus enam puluh enam Hijrah. Keluarganya berasal dari Baalbek, dan datuknya ahli hadis."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "766 H: Lahir di Kaherah. 784 H: Ibnu Khaldun tiba di Kaherah. 808 H: Menulis Ighatsat al-Ummah. 845 H: Al-Maqrizi wafat."
+  ],
+  [
+   "Murid ibnu khaldun",
+   "0:42–0:56",
+   "Beliau berguru kepada Ibnu Khaldun, belajar sejarah dan masyarakat, dan bersahabat dengan Ibnu Hajar al-'Asqalani."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu Khaldun, Al-Bulqini. Antara murid beliau: Ibnu Taghri Bardi, As-Sakhawi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta sejarah Islam."
+  ],
+  [
+   "Muhtasib",
+   "1:00–1:20",
+   "Beliau menjadi muhtasib, pengawas pasar Kaherah, melihat sendiri kenaikan harga, lalu menulis tentang punca krisis itu."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Sebagai muhtasib Kaherah, al-Maqrizi melihat sendiri krisis harga, lalu menulis bahawa punca utamanya ialah rasuah, kezaliman dan wang tembaga yang berlebihan."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Jihad yang paling utama ialah kata-kata yang adil di hadapan pemerintah yang zalim.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Al-khithath",
+   "1:20–1:34",
+   "Beliau menulis al-Khithath, sejarah setiap masjid, jalan dan pasar Kaherah, serta as-Suluk, sejarah kerajaan Mamluk."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau meninggalkan jawatan untuk menulis, dan wafat di Kaherah pada tahun lapan ratus empat puluh lima Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Keadilan dalam urusan pasar 2. Sejarah untuk mengambil iktibar 3. Jawatan ialah amanah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan janganlah kamu mengurangi hak-hak manusia.\"* / /\nEpisod seterusnya: saksi zaman di Kaherah."
+  ]
+ ],
+ "pron": "**al-Maqrizi** (al-Ma-qri-zi), **muhtasib** (muh-ta-sib), **al-Khithath** (al-Khi-thath).",
+ "notes": [
+  "Al-Maqrizi; lahir 766 H di Kaherah; wafat 845 H di Kaherah.",
+  "Nisbah al-Maqrizi kepada kawasan di Baalbek, asal keluarganya.",
+  "Tahun Ighatsat al-Ummah (808 H) dan jawatan muhtasib (801 H) mengikut catatan umum; mohon disemak.",
+  "Hadis tentang pemimpin yang adil riwayat al-Bukhari dan Muslim. Ayat Hud 85."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nMurid Ibnu Khaldun, pengawas pasar Kaherah, dan sejarawan kota Mesir yang paling masyhur.\n\nInilah Imam al-Maqrizi rahimahullah.\n\n\"Dan janganlah kamu mengurangi hak-hak manusia.\" (Surah Hud, ayat 85)\n\nSabda Rasulullah ﷺ: \"Jihad yang paling utama ialah kata-kata yang adil di hadapan pemerintah yang zalim.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli). Adh-Dhau' al-Lami' (as-Sakhawi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 36 · Episod 362\nIkuti untuk episod seterusnya.\n\n#almaqrizi #sejarahmesir #kaherah #ibnukhaldun #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Sejarawan Kota Kaherah: Imam al-Maqrizi rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula di Kaherah lahirlah Ahmad bin 'Ali, murid Ibnu Khaldun.\n\nSyahdan menjadilah dia pengawas pasar, dilihatnya sendiri harga yang melambung.\n\nHatta ditulisnya sejarah setiap lorong dan masjid kota Kaherah.\n\n\"Dan janganlah kamu mengurangi hak-hak manusia.\"\n\nMengenal Ulama Dunia · Musim 36 · Episod 362\n#maqrizi #hikayatulama #mengenalulama #sejarah #kaherah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 362",
+  "ar": "أحمد بن علي المقريزي",
+  "t1": "Imam ",
+  "t2": "al-Maqrizi",
+  "tag": "Sejarawan Kota Kaherah",
+  "years": "766 – 845 H",
+  "doa": "rahimahullah",
+  "cam": [
+   35.54,
+   27.41,
+   1231
+  ],
+  "hl": [
+   "818",
+   "422",
+   "682"
+  ],
+  "pts": {
+   "Kaherah": [
+    31.25,
+    30.05
+   ],
+   "Baalbek": [
+    36.2,
+    34.0
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Kaherah",
+   "Baalbek",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baalbek": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

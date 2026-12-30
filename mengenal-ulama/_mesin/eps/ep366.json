@@ -1,0 +1,668 @@
+{
+ "v": 2,
+ "n": 366,
+ "slug": "ep366-imam-ibnu-abi-hatim",
+ "epLabel": "MUSIM 37 · EPISOD 366",
+ "epTitle": "Episod 366",
+ "seriesSub": "Musim ketiga puluh tujuh · khazanah Tafsir al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Abi Hatim ar-Razi",
+  "sub": "rahimahullah · Penulis tafsir bil-ma'tsur",
+  "medal": "ابن أبي حاتم",
+  "bioAr": "عبد الرحمن بن أبي حاتم الرازي"
+ },
+ "fullname": "Abu Muhammad 'Abdurrahman bin Muhammad bin Idris ar-Razi",
+ "bio": [
+  [
+   "Nama",
+   "'Abdurrahman"
+  ],
+  [
+   "Lahir",
+   "240 H · Rayy"
+  ],
+  [
+   "Wafat",
+   "327 H · Rayy"
+  ],
+  [
+   "Ayah",
+   "Abu Hatim ar-Razi"
+  ],
+  [
+   "Kitab",
+   "Tafsir, al-Jarh wa at-Ta'dil"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Tujuh bulan",
+   "tidak sempat",
+   "makan masakan."
+  ],
+  "globe": [
+   61.4,
+   30.6
+  ],
+  "points": [
+   [
+    51.43,
+    35.59
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    51.43,
+    35.59
+   ],
+   "label": "Rayy · tempat lahir",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji bersama ayah, 255 H",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Mesir · menuntut hadis",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    51.43,
+    35.59
+   ],
+   "label": "Rayy · wafat 327 H",
+   "hl": "364"
+  }
+ },
+ "cams": [
+  [
+   0,
+   61.4,
+   30.6,
+   330
+  ],
+  [
+   12.2,
+   56.41,
+   33.09,
+   330
+  ],
+  [
+   13.6,
+   51.43,
+   36.04,
+   330
+  ],
+  [
+   14.8,
+   51.43,
+   36.04,
+   5600
+  ],
+  [
+   41.4,
+   51.43,
+   36.04,
+   5700
+  ],
+  [
+   42.4,
+   45.63,
+   28.51,
+   738
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   35.54,
+   25.73,
+   1058
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   94.8,
+   41.34,
+   32.82,
+   654
+  ],
+  [
+   95.6,
+   51.43,
+   36.04,
+   5400
+  ],
+  [
+   120,
+   51.43,
+   36.04,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ABU HATIM",
+   "items": [
+    [
+     21.5,
+     "Lahir di Rayy, 240 H"
+    ],
+    [
+     29.9,
+     "★ Anak Imam Abu Hatim ar-Razi (Episod 343)"
+    ],
+    [
+     38.4,
+     "Belajar daripada ayahnya dan Abu Zur'ah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KEMBARA ILMU",
+   "items": [
+    [
+     43.6,
+     "Haji bersama ayahnya, 255 H"
+    ],
+    [
+     48.2,
+     "Ke Syam dan Mesir"
+    ],
+    [
+     52.8,
+     "★ Tujuh bulan di Mesir tanpa makan masakan"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AL-JARH WA AT-TA'DIL",
+   "items": [
+    [
+     61.8,
+     "Kitab penilaian perawi hadis"
+    ],
+    [
+     69.1,
+     "Menghimpun penilaian ayahnya dan Abu Zur'ah"
+    ],
+    [
+     76.4,
+     "Rujukan utama ilmu rijal"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TAFSIR",
+   "items": [
+    [
+     80.5,
+     "★ Tafsir dengan sanad: Nabi ﷺ, sahabat, tabi'in"
+    ],
+    [
+     85.5,
+     "Ribuan riwayat tafsir"
+    ],
+    [
+     90.4,
+     "Rujukan Ibnu Katsir dan as-Suyuthi"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Terkenal dengan ibadah"
+    ],
+    [
+     98.8,
+     "Wafat di Rayy, 327 H"
+    ],
+    [
+     103.2,
+     "★ Imam tafsir bil-ma'tsur"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "240 H",
+     "Lahir di Rayy",
+     1
+    ],
+    [
+     "255 H",
+     "Haji bersama ayahnya"
+    ],
+    [
+     "277 H",
+     "Wafat ayahnya"
+    ],
+    [
+     "327 H",
+     "Ibnu Abi Hatim wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Hatim ar-Razi|Rayy",
+    "Abu Zur'ah ar-Razi|Rayy"
+   ],
+   "murid": [
+    "Abu asy-Syaikh al-Ashbahani|Ashbahan",
+    "Ibnu 'Adi|Jurjan"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu Abi Hatim berkata: Kami tinggal di Mesir tujuh bulan dan tidak pernah makan masakan berkuah, kerana masa kami habis untuk mendengar hadis.",
+   "src": "— Siyar A'lam an-Nubala'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IBNU ABI HATIM",
+   "ar": "أقمنا بمصر سبعة أشهر لم نأكل فيها مرقة",
+   "tr": "\"Kami tinggal di Mesir tujuh bulan, tidak pernah makan masakan berkuah.\"",
+   "src": "Ibnu Abi Hatim ar-Razi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "نَضَّرَ اللَّهُ امْرَأً سَمِعَ مِنَّا حَدِيثًا|فَحَفِظَهُ حَتَّى يُبَلِّغَهُ",
+   "tr": "\"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "تفسير القرآن|العظيم",
+     "Tafsir al-Qur'an al-'Azhim",
+     "Tafsir bil-ma'tsur",
+     0
+    ],
+    [
+     "الجرح|والتعديل",
+     "Al-Jarh wa at-Ta'dil",
+     "Penilaian perawi",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 87,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "240 – 327 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu lebih utama daripada selera",
+    "Ayah mendidik anak menjadi ulama",
+    "Tafsir dengan sanad yang jelas"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 240,
+  "end": 327,
+  "unit": "H",
+  "markers": [
+   [
+    240,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    327,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   240,
+   255,
+   264,
+   277,
+   327
+  ],
+  "keys": [
+   [
+    0,
+    240
+   ],
+   [
+    21,
+    240
+   ],
+   [
+    34,
+    255
+   ],
+   [
+    43.6,
+    264
+   ],
+   [
+    61.8,
+    277
+   ],
+   [
+    80.5,
+    300
+   ],
+   [
+    94.5,
+    327
+   ],
+   [
+    120,
+    327
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kamilah yang menurunkan",
+   "az-Zikr, dan Kamilah",
+   "yang memeliharanya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hijr, ayat 9",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Tadzkirah al-Huffazh (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 367",
+   "lines": [
+    "Mufassir",
+    "Naisabur"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nTujuh bulan tidak sempat makan masakan."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tujuh, episod tiga ratus enam puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Abi Hatim ar-Razi**, rahimahullah — penulis tafsir bil-ma'tsur."
+  ],
+  [
+   "Anak abu hatim",
+   "0:21–0:42",
+   "Beliau lahir di Rayy pada tahun dua ratus empat puluh Hijrah, anak Imam Abu Hatim ar-Razi, dan belajar daripada ayahnya serta Abu Zur'ah."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "240 H: Lahir di Rayy. 255 H: Haji bersama ayahnya. 277 H: Wafat ayahnya. 327 H: Ibnu Abi Hatim wafat."
+  ],
+  [
+   "Kembara ilmu",
+   "0:42–0:56",
+   "Beliau berhaji bersama ayahnya, lalu ke Syam dan Mesir. Tujuh bulan di Mesir, mereka tidak sempat makan masakan berkuah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Hatim ar-Razi, Abu Zur'ah ar-Razi. Antara murid beliau: Abu asy-Syaikh al-Ashbahani, Ibnu 'Adi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Al-jarh wa at-ta'dil",
+   "1:00–1:20",
+   "Beliau menulis al-Jarh wa at-Ta'dil, menghimpun penilaian ayahnya dan Abu Zur'ah terhadap para perawi."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu Abi Hatim berkata: Kami tinggal di Mesir tujuh bulan dan tidak pernah makan masakan berkuah, kerana masa kami habis untuk mendengar hadis."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Tafsir",
+   "1:20–1:34",
+   "Beliau menulis tafsir dengan sanad daripada Nabi, sahabat dan tabi'in, menjadi rujukan Ibnu Katsir dan as-Suyuthi."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Rayy pada tahun tiga ratus dua puluh tujuh Hijrah, imam tafsir bil-ma'tsur."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ilmu lebih utama daripada selera 2. Ayah mendidik anak menjadi ulama 3. Tafsir dengan sanad yang jelas"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"* / /\nEpisod seterusnya: mufassir Naisabur."
+  ]
+ ],
+ "pron": "**Ibnu Abi Hatim** (Ib-nu A-bi Ha-tim), **bil-ma'tsur** (bil-ma'-tsur), **Rayy** (Rai).",
+ "notes": [
+  "Ibnu Abi Hatim; lahir 240 H di Rayy; wafat 327 H di Rayy.",
+  "Kisah tujuh bulan di Mesir dinukil dalam Siyar.",
+  "Tafsir beliau tidak sampai lengkap; sebahagian besar dinukil dalam ad-Durr al-Mantsur dan Tafsir Ibnu Katsir.",
+  "Hadis 'Semoga Allah mencerahkan wajah orang yang mendengar hadisku…' riwayat at-Tirmizi. Ayat al-Hijr 9."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nAnak Abu Hatim ar-Razi dan penulis tafsir bil-ma'tsur yang menjadi rujukan Ibnu Katsir.\n\nInilah Imam Ibnu Abi Hatim ar-Razi rahimahullah.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\" (Surah al-Hijr, ayat 9)\n\nSabda Rasulullah ﷺ: \"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Tadzkirah al-Huffazh (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 37 · Episod 366\nIkuti untuk episod seterusnya.\n\n#ibnuabihatim #tafsir #rayy #ilmuhadis #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penulis Tafsir Bersanad: Imam Ibnu Abi Hatim rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Rayy lahirlah 'Abdurrahman, anak Imam Abu Hatim.\n\nSyahdan tujuh bulan di Mesir tiada sempat dia makan masakan, sibuk mendengar hadis.\n\nHatta ditulisnya tafsir yang bersanad hingga kepada Nabi ﷺ.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"\n\nMengenal Ulama Dunia · Musim 37 · Episod 366\n#ibnuabihatim #hikayatulama #mengenalulama #tafsir #rayy"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 366",
+  "ar": "عبد الرحمن بن أبي حاتم الرازي",
+  "t1": "Imam ",
+  "t2": "Ibnu Abi Hatim ar-Razi",
+  "tag": "Penulis Tafsir Bersanad",
+  "years": "240 – 327 H",
+  "doa": "rahimahullah",
+  "cam": [
+   41.34,
+   28.21,
+   1064
+  ],
+  "hl": [
+   "364",
+   "682",
+   "818"
+  ],
+  "pts": {
+   "Rayy": [
+    51.43,
+    35.59
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Mesir": [
+    31.25,
+    30.05
+   ]
+  },
+  "route": [
+   "Rayy",
+   "Makkah",
+   "Mesir"
+  ],
+  "star": "Mesir",
+  "off": {
+   "Rayy": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Mesir": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

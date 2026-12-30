@@ -1,0 +1,665 @@
+{
+ "v": 2,
+ "n": 374,
+ "slug": "ep374-uwais-al-qarni",
+ "epLabel": "MUSIM 38 · EPISOD 374",
+ "epTitle": "Episod 374",
+ "seriesSub": "Musim ketiga puluh lapan · ahli Zuhud Generasi Salaf",
+ "name": {
+  "t1": "",
+  "t2": "Uwais al-Qarni",
+  "sub": "rahimahullah · Sebaik-baik tabi'in",
+  "medal": "أويس القرني",
+  "bioAr": "أويس بن عامر القرني"
+ },
+ "fullname": "Uwais bin 'Amir al-Qarni al-Muradi al-Yamani",
+ "bio": [
+  [
+   "Nama",
+   "Uwais bin 'Amir"
+  ],
+  [
+   "Asal",
+   "Qaran, Yaman"
+  ],
+  [
+   "Wafat",
+   "±37 H · Shiffin"
+  ],
+  [
+   "Gelaran",
+   "Khairut Tabi'in"
+  ],
+  [
+   "Amalan",
+   "Berbakti kepada ibu"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Tidak pernah",
+   "melihat Nabi ﷺ,",
+   "tetapi dikenali baginda."
+  ],
+  "globe": [
+   54.2,
+   10.3
+  ],
+  "points": [
+   [
+    44.2,
+    15.35
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.2,
+    15.35
+   ],
+   "label": "Qaran, Yaman · tempat lahir",
+   "hl": "887"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · bertemu 'Umar ketika haji",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · menetap",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    38.6,
+    35.95
+   ],
+   "label": "Shiffin · wafat",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.2,
+   10.3,
+   330
+  ],
+  [
+   12.2,
+   49.2,
+   12.82,
+   330
+  ],
+  [
+   13.6,
+   44.2,
+   15.8,
+   330
+  ],
+  [
+   14.8,
+   44.2,
+   15.8,
+   5600
+  ],
+  [
+   41.4,
+   44.2,
+   15.8,
+   5700
+  ],
+  [
+   42.4,
+   42.02,
+   18.39,
+   1582
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   42.11,
+   26.73,
+   1106
+  ],
+  [
+   61.8,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   94,
+   44.4,
+   32.48,
+   6000
+  ],
+  [
+   94.8,
+   41.5,
+   33.99,
+   1666
+  ],
+  [
+   95.6,
+   38.6,
+   36.4,
+   5400
+  ],
+  [
+   120,
+   38.6,
+   36.4,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "DARI QARAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Qaran, Yaman"
+    ],
+    [
+     29.9,
+     "Hidup di zaman Nabi ﷺ"
+    ],
+    [
+     38.4,
+     "★ Tidak sempat bertemu baginda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERBAKTI KEPADA IBU",
+   "items": [
+    [
+     43.6,
+     "★ Menjaga ibunya yang uzur"
+    ],
+    [
+     48.2,
+     "Kerana itu tidak berhijrah ke Madinah"
+    ],
+    [
+     52.8,
+     "Hidup miskin dan sederhana"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DISEBUT NABI ﷺ",
+   "items": [
+    [
+     61.8,
+     "★ Nabi ﷺ menyebutnya sebaik-baik tabi'in"
+    ],
+    [
+     69.1,
+     "Pernah sakit sopak, lalu sembuh"
+    ],
+    [
+     76.4,
+     "Nabi ﷺ menyuruh sahabat memintanya beristighfar"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "BERTEMU 'UMAR",
+   "items": [
+    [
+     80.5,
+     "'Umar mencarinya setiap musim haji"
+    ],
+    [
+     85.5,
+     "★ Akhirnya bertemu dan meminta doanya"
+    ],
+    [
+     90.4,
+     "Uwais memilih hidup tidak dikenali"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Menetap di Kufah"
+    ],
+    [
+     98.8,
+     "Dikatakan syahid di Shiffin, 37 H"
+    ],
+    [
+     103.2,
+     "★ Kemuliaan kerana bakti dan ikhlas"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±10 SH",
+     "Lahir di Qaran",
+     1
+    ],
+    [
+     "11 H",
+     "Wafat Nabi ﷺ"
+    ],
+    [
+     "±20 H",
+     "Bertemu 'Umar"
+    ],
+    [
+     "±37 H",
+     "Uwais wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Umar bin al-Khaththab|Madinah",
+    "'Ali bin Abi Thalib|Kufah"
+   ],
+   "murid": [
+    "Usair bin Jabir|Kufah",
+    "Penduduk Kufah|Kufah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Nabi ﷺ bersabda kepada 'Umar tentang Uwais: Dia mempunyai ibu yang dia berbakti kepadanya. Jika dia bersumpah dengan nama Allah, Allah akan memperkenankannya.",
+   "src": "— Shahih Muslim"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SABDA NABI ﷺ",
+   "ar": "له والدة هو بها بر لو أقسم على الله لأبره",
+   "tr": "\"Dia mempunyai ibu yang dia berbakti kepadanya; jika dia bersumpah dengan nama Allah, nescaya Allah memperkenankannya.\"",
+   "src": "Riwayat Muslim"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِنَّ خَيْرَ التَّابِعِينَ رَجُلٌ يُقَالُ لَهُ أُوَيْسٌ|فَمُرُوهُ فَلْيَسْتَغْفِرْ لَكُمْ",
+   "tr": "\"Sesungguhnya sebaik-baik tabi'in ialah seorang lelaki bernama Uwais… maka mintalah dia memohonkan ampun untuk kamu.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "وصاياه",
+     "Pesanan Uwais",
+     "Dalam Hilyah al-Auliya'",
+     0
+    ],
+    [
+     "قصته في|صحيح مسلم",
+     "Kisahnya",
+     "Dalam Shahih Muslim",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Berbakti kepada ibu membawa kemuliaan",
+    "Ikhlas walaupun tidak dikenali manusia",
+    "Kenal di langit lebih utama"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 594,
+  "end": 657,
+  "unit": "M",
+  "markers": [
+   [
+    594,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    657,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   594,
+   632,
+   657
+  ],
+  "keys": [
+   [
+    0,
+    594
+   ],
+   [
+    21,
+    594
+   ],
+   [
+    34,
+    610
+   ],
+   [
+    43.6,
+    632
+   ],
+   [
+    61.8,
+    640
+   ],
+   [
+    80.5,
+    650
+   ],
+   [
+    94.5,
+    657
+   ],
+   [
+    120,
+    657
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika hati tuan-tuan",
+  "rindu kepada Allah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَن تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللَّهِ"
+  ],
+  "tr": [
+   "\"Belum tibakah waktunya",
+   "bagi orang beriman untuk",
+   "khusyuk hati mereka mengingati Allah?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hadid, ayat 16",
+  "ruj": "Shahih Muslim (Kitab Fadha'il ash-Shahabah); Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 375",
+   "lines": [
+    "Ahli zuhud",
+    "dari Basrah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nTidak pernah melihat Nabi ﷺ, tetapi dikenali baginda."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lapan — Ahli Zuhud Generasi Salaf — episod tiga ratus tujuh puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Uwais al-Qarni**, rahimahullah — sebaik-baik tabi'in."
+  ],
+  [
+   "Dari qaran",
+   "0:21–0:42",
+   "Beliau lahir di Qaran, Yaman, dan hidup di zaman Nabi, tetapi tidak sempat bertemu baginda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±10 SH: Lahir di Qaran. 11 H: Wafat Nabi ﷺ. ±20 H: Bertemu 'Umar. ±37 H: Uwais wafat."
+  ],
+  [
+   "Berbakti kepada ibu",
+   "0:42–0:56",
+   "Beliau menjaga ibunya yang uzur, kerana itu tidak berhijrah ke Madinah, dan hidup miskin serta sederhana."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Umar bin al-Khaththab, 'Ali bin Abi Thalib. Antara murid beliau: Usair bin Jabir, Penduduk Kufah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika hati tuan-tuan rindu kepada Allah."
+  ],
+  [
+   "Disebut nabi ﷺ",
+   "1:00–1:20",
+   "Nabi menyebutnya sebaik-baik tabi'in, dan menyuruh para sahabat memintanya memohonkan ampun untuk mereka."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Nabi ﷺ bersabda kepada 'Umar tentang Uwais: Dia mempunyai ibu yang dia berbakti kepadanya. Jika dia bersumpah dengan nama Allah, Allah akan memperkenankannya."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya sebaik-baik tabi'in ialah seorang lelaki bernama Uwais… maka mintalah dia memohonkan ampun untuk kamu.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Bertemu 'umar",
+   "1:20–1:34",
+   "'Umar mencarinya setiap musim haji, hingga akhirnya bertemu dan meminta doanya. Uwais memilih hidup tidak dikenali."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menetap di Kufah, dan dikatakan syahid di Shiffin. Kemuliaannya kerana bakti kepada ibu dan keikhlasan."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Berbakti kepada ibu membawa kemuliaan 2. Ikhlas walaupun tidak dikenali manusia 3. Kenal di langit lebih utama"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Belum tibakah waktunya bagi orang beriman untuk khusyuk hati mereka mengingati Allah?\"* / /\nEpisod seterusnya: ahli zuhud dari Basrah."
+  ]
+ ],
+ "pron": "**Uwais** (U-wais), **al-Qarni** (al-Qar-ni), **Shiffin** (Shif-fin).",
+ "notes": [
+  "Uwais al-Qarni; tahun lahir tidak diketahui (garis masa menggunakan anggaran dalam tahun Masihi); wafat sekitar 37 H — ada khilaf tentang tempat dan cara wafatnya.",
+  "Hadis tentang Uwais dan pertemuannya dengan 'Umar riwayat Muslim.",
+  "Ayat al-Hadid 16."
+ ],
+ "refs": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nTidak pernah melihat Nabi ﷺ, tetapi disebut baginda sebaik-baik tabi'in kerana baktinya kepada ibu.\n\nInilah Uwais al-Qarni rahimahullah.\n\n\"Belum tibakah waktunya bagi orang beriman untuk khusyuk hati mereka mengingati Allah?\" (Surah al-Hadid, ayat 16)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya sebaik-baik tabi'in ialah seorang lelaki bernama Uwais… maka mintalah dia memohonkan ampun untuk kamu.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Shahih Muslim (Kitab Fadha'il ash-Shahabah); Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 38 · Episod 374\nIkuti untuk episod seterusnya.\n\n#uwaisalqarni #tabiin #birrulwalidain #zuhud #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Anak yang Berbakti kepada Ibunya: Uwais al-Qarni rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula di negeri Qaran ada seorang anak yang menjaga ibunya yang uzur.\n\nSyahdan disebutlah namanya oleh Rasulullah ﷺ sebagai sebaik-baik tabi'in.\n\nHatta dicarilah dia oleh 'Umar untuk meminta doa.\n\n\"Belum tibakah waktunya bagi orang beriman untuk khusyuk hati mereka mengingati Allah?\"\n\nMengenal Ulama Dunia · Musim 38 · Episod 374\n#uwais #hikayatulama #mengenalulama #zuhud #tabiin"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 374",
+  "ar": "أويس بن عامر القرني",
+  "t1": "",
+  "t2": "Uwais al-Qarni",
+  "tag": "Sebaik-baik Tabi'in",
+  "years": "W. ±37 H",
+  "doa": "rahimahullah",
+  "cam": [
+   41.5,
+   25.35,
+   862
+  ],
+  "hl": [
+   "887",
+   "682",
+   "368",
+   "760"
+  ],
+  "pts": {
+   "Qaran": [
+    44.2,
+    15.35
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Kufah": [
+    44.4,
+    32.03
+   ],
+   "Shiffin": [
+    38.6,
+    35.95
+   ]
+  },
+  "route": [
+   "Qaran",
+   "Makkah",
+   "Kufah",
+   "Shiffin"
+  ],
+  "star": "Shiffin",
+  "off": {
+   "Qaran": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Kufah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Shiffin": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

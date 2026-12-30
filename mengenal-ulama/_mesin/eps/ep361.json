@@ -1,0 +1,677 @@
+{
+ "v": 2,
+ "n": 361,
+ "slug": "ep361-ibnu-khallikan",
+ "epLabel": "MUSIM 36 · EPISOD 361",
+ "epTitle": "Episod 361",
+ "seriesSub": "Musim ketiga puluh enam · penulis Sirah dan Sejarah",
+ "name": {
+  "t1": "Qadhi ",
+  "t2": "Ibnu Khallikan",
+  "sub": "rahimahullah · Penulis Wafayat al-A'yan",
+  "medal": "ابن خلكان",
+  "bioAr": "أحمد بن محمد ابن خلكان"
+ },
+ "fullname": "Abu al-'Abbas Syamsuddin Ahmad bin Muhammad Ibnu Khallikan al-Barmaki al-Irbili",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "608 H · Erbil"
+  ],
+  [
+   "Wafat",
+   "681 H · Damsyik"
+  ],
+  [
+   "Jawatan",
+   "Qadhi al-Qudhat Syam"
+  ],
+  [
+   "Kitab",
+   "Wafayat al-A'yan"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Biografi",
+   "seribu tokoh",
+   "dengan adab."
+  ],
+  "globe": [
+   54.0,
+   31.2
+  ],
+  "points": [
+   [
+    44.01,
+    36.19
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.01,
+    36.19
+   ],
+   "label": "Erbil · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    43.13,
+    36.34
+   ],
+   "label": "Mosul · menuntut ilmu",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · menulis Wafayat",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · qadhi dan wafat",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.0,
+   31.2,
+   330
+  ],
+  [
+   12.2,
+   49.0,
+   33.7,
+   330
+  ],
+  [
+   13.6,
+   44.01,
+   36.64,
+   330
+  ],
+  [
+   14.8,
+   44.01,
+   36.64,
+   5600
+  ],
+  [
+   41.4,
+   44.01,
+   36.64,
+   5700
+  ],
+  [
+   42.4,
+   43.57,
+   36.27,
+   4800
+  ],
+  [
+   43.6,
+   43.13,
+   36.79,
+   5500
+  ],
+  [
+   59.4,
+   43.13,
+   36.79,
+   5600
+  ],
+  [
+   60.2,
+   37.19,
+   33.2,
+   971
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   94.8,
+   33.77,
+   31.78,
+   1848
+  ],
+  [
+   95.6,
+   36.29,
+   33.96,
+   5400
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ERBIL",
+   "items": [
+    [
+     21.5,
+     "Lahir di Erbil, 608 H"
+    ],
+    [
+     29.9,
+     "Keturunan keluarga al-Baramikah"
+    ],
+    [
+     38.4,
+     "Ayahnya guru di madrasah Erbil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar di Mosul dan Halab"
+    ],
+    [
+     48.2,
+     "★ Bertemu Ibnu al-Athir dan Yaqut"
+    ],
+    [
+     52.8,
+     "Fiqh mazhab Syafi'i"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI AL-QUDHAT",
+   "items": [
+    [
+     61.8,
+     "Menjadi qadhi di Mesir"
+    ],
+    [
+     69.1,
+     "★ Qadhi al-Qudhat Syam di Damsyik"
+    ],
+    [
+     76.4,
+     "Dipecat dan dilantik semula"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "WAFAYAT AL-A'YAN",
+   "items": [
+    [
+     80.5,
+     "★ Biografi ±850 tokoh"
+    ],
+    [
+     85.5,
+     "Ditulis mengikut huruf"
+    ],
+    [
+     90.4,
+     "Hanya tokoh yang diketahui tarikh wafatnya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Mengajar di Madrasah Aminiyyah"
+    ],
+    [
+     98.8,
+     "Wafat di Damsyik, 681 H"
+    ],
+    [
+     103.2,
+     "★ Karyanya rujukan biografi utama"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "608 H",
+     "Lahir di Erbil",
+     1
+    ],
+    [
+     "654 H",
+     "Mula menulis Wafayat"
+    ],
+    [
+     "659 H",
+     "Qadhi al-Qudhat Syam"
+    ],
+    [
+     "681 H",
+     "Ibnu Khallikan wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu al-Athir|Mosul",
+    "Ibnu Syaddad|Halab"
+   ],
+   "murid": [
+    "Adz-Dzahabi (melalui kitabnya)|Damsyik",
+    "Ulama Madrasah Aminiyyah|Damsyik"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu Khallikan hanya memasukkan tokoh yang diketahui tarikh wafatnya ke dalam Wafayat al-A'yan, dan tidak memasukkan para sahabat dan khalifah kerana sudah banyak ditulis.",
+   "src": "— Mukadimah Wafayat al-A'yan"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "وفيات الأعيان وأنباء أبناء الزمان",
+   "tr": "\"Wafat tokoh-tokoh terkemuka dan khabar anak-anak zaman.\"",
+   "src": "Ibnu Khallikan"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِنَّمَا بُعِثْتُ لِأُتَمِّمَ صَالِحَ الْأَخْلَاقِ",
+   "tr": "\"Sesungguhnya aku diutus untuk menyempurnakan akhlak yang baik.\"",
+   "src": "— Hadis riwayat Ahmad; al-Bukhari dalam al-Adab al-Mufrad"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "وفيات|الأعيان",
+     "Wafayat al-A'yan",
+     "Biografi tokoh",
+     0
+    ],
+    [
+     "تدريس|الأمينية",
+     "Pengajaran",
+     "Madrasah Aminiyyah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 73,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "608 – 681 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Menulis dengan teliti dan beradab",
+    "Hormati jasa orang terdahulu",
+    "Ilmu dan jawatan dengan amanah"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 608,
+  "end": 681,
+  "unit": "H",
+  "markers": [
+   [
+    608,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    681,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   608,
+   654,
+   659,
+   681
+  ],
+  "keys": [
+   [
+    0,
+    608
+   ],
+   [
+    21,
+    608
+   ],
+   [
+    34,
+    630
+   ],
+   [
+    43.6,
+    654
+   ],
+   [
+    61.8,
+    659
+   ],
+   [
+    80.5,
+    670
+   ],
+   [
+    94.5,
+    681
+   ],
+   [
+    120,
+    681
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "sejarah Islam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَاعْتَبِرُوا يَا أُولِي الْأَبْصَارِ"
+  ],
+  "tr": [
+   "\"Maka ambillah pengajaran,",
+   "wahai orang-orang",
+   "yang mempunyai pandangan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Hasyr, ayat 2",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli).",
+  "next": {
+   "label": "EPISOD 362",
+   "lines": [
+    "Sejarawan",
+    "kota Kaherah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nBiografi seribu tokoh dengan adab."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh enam, episod tiga ratus enam puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Qadhi Ibnu Khallikan**, rahimahullah — penulis Wafayat al-A'yan."
+  ],
+  [
+   "Anak erbil",
+   "0:21–0:42",
+   "Beliau lahir di Erbil pada tahun enam ratus lapan Hijrah, keturunan keluarga al-Baramikah. Ayahnya guru di madrasah Erbil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "608 H: Lahir di Erbil. 654 H: Mula menulis Wafayat. 659 H: Qadhi al-Qudhat Syam. 681 H: Ibnu Khallikan wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar di Mosul dan Halab, bertemu Ibnu al-Athir dan Yaqut, dan mendalami fiqh mazhab Syafi'i."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu al-Athir, Ibnu Syaddad. Antara murid beliau: Adz-Dzahabi (melalui kitabnya), Ulama Madrasah Aminiyyah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta sejarah Islam."
+  ],
+  [
+   "Qadhi al-qudhat",
+   "1:00–1:20",
+   "Beliau menjadi qadhi di Mesir, kemudian Qadhi al-Qudhat Syam di Damsyik. Beliau pernah dipecat, lalu dilantik semula."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu Khallikan hanya memasukkan tokoh yang diketahui tarikh wafatnya ke dalam Wafayat al-A'yan, dan tidak memasukkan para sahabat dan khalifah kerana sudah banyak ditulis."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya aku diutus untuk menyempurnakan akhlak yang baik.\" (Hadis riwayat Ahmad; al-Bukhari dalam al-Adab al-Mufrad)"
+  ],
+  [
+   "Wafayat al-a'yan",
+   "1:20–1:34",
+   "Beliau menulis Wafayat al-A'yan, biografi ratusan tokoh mengikut huruf, hanya mereka yang diketahui tarikh wafatnya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Damsyik pada tahun enam ratus lapan puluh satu Hijrah. Karyanya rujukan biografi yang utama."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Menulis dengan teliti dan beradab 2. Hormati jasa orang terdahulu 3. Ilmu dan jawatan dengan amanah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Maka ambillah pengajaran, wahai orang-orang yang mempunyai pandangan.\"* / /\nEpisod seterusnya: sejarawan kota Kaherah."
+  ]
+ ],
+ "pron": "**Khallikan** (Khal-li-kan), **Wafayat al-A'yan** (Wa-fa-yat al-A'-yan), **Erbil** (Er-bil).",
+ "notes": [
+  "Ibnu Khallikan; lahir 608 H di Erbil; wafat 681 H di Damsyik.",
+  "Bilangan biografi (±850) ialah anggaran; berbeza mengikut naskhah.",
+  "Tahun mula menulis dan perlantikan dalam garis masa mengikut catatan umum; mohon disemak.",
+  "Hadis 'Sesungguhnya aku diutus untuk menyempurnakan akhlak…' riwayat Ahmad. Ayat al-Hasyr 2."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nQadhi Damsyik dan penulis Wafayat al-A'yan, kitab biografi tokoh yang menjadi rujukan sejarawan.\n\nInilah Qadhi Ibnu Khallikan rahimahullah.\n\n\"Maka ambillah pengajaran, wahai orang-orang yang mempunyai pandangan.\" (Surah al-Hasyr, ayat 2)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya aku diutus untuk menyempurnakan akhlak yang baik.\" (Hadis riwayat Ahmad; al-Bukhari dalam al-Adab al-Mufrad)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 36 · Episod 361\nIkuti untuk episod seterusnya.\n\n#ibnukhallikan #wafayatalayan #biografi #sejarahislam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penulis Biografi dari Erbil: Qadhi Ibnu Khallikan rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di Erbil lahirlah Ahmad bin Muhammad, keturunan keluarga Baramikah.\n\nSyahdan menjadilah dia qadhi besar di negeri Syam.\n\nHatta ditulisnya hikayat wafat para tokoh, rujukan sekalian ahli sejarah.\n\n\"Maka ambillah pengajaran, wahai orang-orang yang mempunyai pandangan.\"\n\nMengenal Ulama Dunia · Musim 36 · Episod 361\n#ibnukhallikan #hikayatulama #mengenalulama #biografi #damsyik"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 361",
+  "ar": "أحمد بن محمد ابن خلكان",
+  "t1": "Qadhi ",
+  "t2": "Ibnu Khallikan",
+  "tag": "Penulis Biografi dari Erbil",
+  "years": "608 – 681 H",
+  "doa": "rahimahullah",
+  "cam": [
+   37.63,
+   32.9,
+   1445
+  ],
+  "hl": [
+   "368",
+   "818",
+   "760"
+  ],
+  "pts": {
+   "Erbil": [
+    44.01,
+    36.19
+   ],
+   "Mosul": [
+    43.13,
+    36.34
+   ],
+   "Kaherah": [
+    31.25,
+    30.05
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ]
+  },
+  "route": [
+   "Erbil",
+   "Mosul",
+   "Kaherah",
+   "Damsyik"
+  ],
+  "star": "Damsyik",
+  "off": {
+   "Erbil": [
+    16,
+    8,
+    "left"
+   ],
+   "Mosul": [
+    -14,
+    8,
+    "right"
+   ],
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Damsyik": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

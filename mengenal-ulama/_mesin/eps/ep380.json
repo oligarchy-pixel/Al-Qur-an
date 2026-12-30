@@ -1,0 +1,636 @@
+{
+ "v": 2,
+ "n": 380,
+ "slug": "ep380-abu-sulaiman-ad-darani",
+ "epLabel": "MUSIM 38 · EPISOD 380",
+ "epTitle": "Episod 380",
+ "seriesSub": "Musim ketiga puluh lapan · ahli Zuhud Generasi Salaf",
+ "name": {
+  "t1": "",
+  "t2": "Abu Sulaiman ad-Darani",
+  "sub": "rahimahullah · Ahli hikmah dari Daraya",
+  "medal": "أبو سليمان الداراني",
+  "bioAr": "عبد الرحمن بن أحمد الداراني"
+ },
+ "fullname": "Abu Sulaiman 'Abdurrahman bin Ahmad bin 'Athiyyah al-'Ansi ad-Darani",
+ "bio": [
+  [
+   "Nama",
+   "'Abdurrahman bin Ahmad"
+  ],
+  [
+   "Lahir",
+   "140 H · Wasith"
+  ],
+  [
+   "Wafat",
+   "215 H · Daraya"
+  ],
+  [
+   "Murid",
+   "Ahmad bin Abi al-Hawari"
+  ],
+  [
+   "Bidang",
+   "Zuhud, hikmah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Setiap sesuatu",
+   "ada karatnya;",
+   "karat hati ialah kenyang."
+  ],
+  "globe": [
+   56.3,
+   27.2
+  ],
+  "points": [
+   [
+    46.3,
+    32.2
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    46.3,
+    32.2
+   ],
+   "label": "Wasith · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · menuntut ilmu",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    36.23,
+    33.46
+   ],
+   "label": "Daraya · menetap",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    36.23,
+    33.46
+   ],
+   "label": "Daraya · wafat 215 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   56.3,
+   27.2,
+   330
+  ],
+  [
+   12.2,
+   51.3,
+   29.7,
+   330
+  ],
+  [
+   13.6,
+   46.3,
+   32.65,
+   330
+  ],
+  [
+   14.8,
+   46.3,
+   32.65,
+   5600
+  ],
+  [
+   41.4,
+   46.3,
+   32.65,
+   5700
+  ],
+  [
+   42.4,
+   45.33,
+   32.76,
+   3541
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   60.2,
+   40.3,
+   33.39,
+   1480
+  ],
+  [
+   61.8,
+   36.23,
+   33.91,
+   5600
+  ],
+  [
+   94,
+   36.23,
+   33.91,
+   6000
+  ],
+  [
+   120,
+   36.23,
+   33.91,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "DARI WASITH",
+   "items": [
+    [
+     21.5,
+     "Lahir sekitar Wasith, 140 H"
+    ],
+    [
+     29.9,
+     "Menuntut ilmu di Iraq"
+    ],
+    [
+     38.4,
+     "Berpindah ke Syam"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DI DARAYA",
+   "items": [
+    [
+     43.6,
+     "★ Menetap di Daraya, dekat Damsyik"
+    ],
+    [
+     48.2,
+     "Dinisbahkan kepadanya: ad-Darani"
+    ],
+    [
+     52.8,
+     "Hidup dalam ibadah dan renungan"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HIKMAH",
+   "items": [
+    [
+     61.8,
+     "★ Setiap sesuatu ada karatnya; karat hati ialah kenyang"
+    ],
+    [
+     69.1,
+     "Sesiapa baik siangnya, dibalas pada malamnya"
+    ],
+    [
+     76.4,
+     "Kata-katanya dinukil merata"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MURIDNYA",
+   "items": [
+    [
+     80.5,
+     "★ Ahmad bin Abi al-Hawari, murid utamanya"
+    ],
+    [
+     85.5,
+     "Disebut Raihanah Syam"
+    ],
+    [
+     90.4,
+     "Mengajar dengan kata dan teladan"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Daraya, 215 H"
+    ],
+    [
+     98.8,
+     "Makamnya di Daraya"
+    ],
+    [
+     103.2,
+     "★ Antara ahli hikmah terbesar Syam"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "140 H",
+     "Lahir sekitar Wasith",
+     1
+    ],
+    [
+     "170 H",
+     "Harun ar-Rasyid khalifah"
+    ],
+    [
+     "±180 H",
+     "Menetap di Daraya"
+    ],
+    [
+     "215 H",
+     "Ad-Darani wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Sufyan ats-Tsauri (riwayat)|Kufah",
+    "'Abdul Wahid bin Zaid|Basrah"
+   ],
+   "murid": [
+    "Ahmad bin Abi al-Hawari|Damsyik",
+    "Ahli zuhud Syam|Damsyik"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Abu Sulaiman ad-Darani berkata: Setiap sesuatu ada karatnya, dan karat cahaya hati ialah kenyang.",
+   "src": "— Hilyah al-Auliya'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA AD-DARANI",
+   "ar": "لكل شيء صدأ، وصدأ نور القلب شبع البطن",
+   "tr": "\"Setiap sesuatu ada karatnya, dan karat cahaya hati ialah perut yang kenyang.\"",
+   "src": "Abu Sulaiman ad-Darani"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لَا يَذْكُرُ رَبَّهُ|مَثَلُ الْحَيِّ وَالْمَيِّتِ",
+   "tr": "\"Perumpamaan orang yang mengingati Tuhannya dengan yang tidak mengingati-Nya seperti orang hidup dengan orang mati.\"",
+   "src": "— Hadis riwayat al-Bukhari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حكمه",
+     "Kata hikmah",
+     "Dalam Hilyah al-Auliya'",
+     0
+    ],
+    [
+     "رواية تلميذه",
+     "Riwayat muridnya",
+     "Ahmad bin Abi al-Hawari",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Lapar sedikit melembutkan hati",
+    "Siang yang baik melahirkan malam yang baik",
+    "Hikmah lahir daripada renungan"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 140,
+  "end": 215,
+  "unit": "H",
+  "markers": [
+   [
+    140,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    215,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   140,
+   170,
+   215
+  ],
+  "keys": [
+   [
+    0,
+    140
+   ],
+   [
+    21,
+    140
+   ],
+   [
+    34,
+    160
+   ],
+   [
+    43.6,
+    170
+   ],
+   [
+    61.8,
+    180
+   ],
+   [
+    80.5,
+    200
+   ],
+   [
+    94.5,
+    215
+   ],
+   [
+    120,
+    215
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika hati tuan-tuan",
+  "rindu kepada Allah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ"
+  ],
+  "tr": [
+   "\"Ingatlah,",
+   "dengan mengingati Allah",
+   "hati menjadi tenteram.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah ar-Ra'd, ayat 28",
+  "ruj": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 381",
+   "lines": [
+    "Haruman",
+    "negeri Syam"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nSetiap sesuatu ada karatnya; karat hati ialah kenyang."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lapan, episod tiga ratus lapan puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Abu Sulaiman ad-Darani**, rahimahullah — ahli hikmah dari Daraya."
+  ],
+  [
+   "Dari wasith",
+   "0:21–0:42",
+   "Beliau lahir sekitar Wasith pada tahun seratus empat puluh Hijrah, menuntut ilmu di Iraq, lalu berpindah ke Syam."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "140 H: Lahir sekitar Wasith. 170 H: Harun ar-Rasyid khalifah. ±180 H: Menetap di Daraya. 215 H: Ad-Darani wafat."
+  ],
+  [
+   "Di daraya",
+   "0:42–0:56",
+   "Beliau menetap di Daraya dekat Damsyik, maka dinisbahkan kepadanya ad-Darani, hidup dalam ibadah dan renungan."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Sufyan ats-Tsauri (riwayat), 'Abdul Wahid bin Zaid. Antara murid beliau: Ahmad bin Abi al-Hawari, Ahli zuhud Syam."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika hati tuan-tuan rindu kepada Allah."
+  ],
+  [
+   "Hikmah",
+   "1:00–1:20",
+   "Beliau berkata, setiap sesuatu ada karatnya, dan karat hati ialah kenyang. Sesiapa baik siangnya, dibalas pada malamnya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Abu Sulaiman ad-Darani berkata: Setiap sesuatu ada karatnya, dan karat cahaya hati ialah kenyang."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Perumpamaan orang yang mengingati Tuhannya dengan yang tidak mengingati-Nya seperti orang hidup dengan orang mati.\" (Hadis riwayat al-Bukhari)"
+  ],
+  [
+   "Muridnya",
+   "1:20–1:34",
+   "Murid utamanya, Ahmad bin Abi al-Hawari, digelar Raihanah Syam. Beliau mengajar dengan kata dan teladan."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Daraya pada tahun dua ratus lima belas Hijrah, antara ahli hikmah terbesar Syam."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Lapar sedikit melembutkan hati 2. Siang yang baik melahirkan malam yang baik 3. Hikmah lahir daripada renungan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"* / /\nEpisod seterusnya: haruman negeri Syam."
+  ]
+ ],
+ "pron": "**ad-Darani** (ad-Da-ra-ni), **Daraya** (Da-ra-ya), **Wasith** (Wa-sith).",
+ "notes": [
+  "Abu Sulaiman ad-Darani; lahir sekitar 140 H; wafat 215 H di Daraya (ada yang menyebut 205 H).",
+  "Tahun menetap di Daraya ialah anggaran.",
+  "Kata-kata beliau dinukil dalam Hilyah al-Auliya' dan Siyar.",
+  "Hadis 'Perumpamaan orang yang mengingati Tuhannya…' riwayat al-Bukhari. Ayat ar-Ra'd 28."
+ ],
+ "refs": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nAhli hikmah Daraya: setiap sesuatu ada karatnya, dan karat hati ialah perut yang kenyang.\n\nInilah Abu Sulaiman ad-Darani rahimahullah.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\" (Surah ar-Ra'd, ayat 28)\n\nSabda Rasulullah ﷺ: \"Perumpamaan orang yang mengingati Tuhannya dengan yang tidak mengingati-Nya seperti orang hidup dengan orang mati.\" (Hadis riwayat al-Bukhari)\n\n📚 Rujukan: Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 38 · Episod 380\nIkuti untuk episod seterusnya.\n\n#abusulaimanaddarani #hikmah #zuhud #syam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ahli Hikmah dari Daraya: Abu Sulaiman ad-Darani rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula dari Wasith berpindahlah seorang alim ke Daraya di negeri Syam.\n\nSyahdan berkatalah dia: karat hati itu ialah perut yang kenyang.\n\nHatta hikmahnya dinukil turun-temurun hingga kini.\n\n\"Ingatlah, dengan mengingati Allah hati menjadi tenteram.\"\n\nMengenal Ulama Dunia · Musim 38 · Episod 380\n#darani #hikayatulama #mengenalulama #hikmah #syam"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 380",
+  "ar": "عبد الرحمن بن أحمد الداراني",
+  "t1": "",
+  "t2": "Abu Sulaiman ad-Darani",
+  "tag": "Ahli Hikmah dari Daraya",
+  "years": "140 – 215 H",
+  "doa": "rahimahullah",
+  "cam": [
+   41.27,
+   32.53,
+   1660
+  ],
+  "hl": [
+   "368",
+   "760"
+  ],
+  "pts": {
+   "Wasith": [
+    46.3,
+    32.2
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Daraya": [
+    36.23,
+    33.46
+   ]
+  },
+  "route": [
+   "Wasith",
+   "Baghdad",
+   "Daraya"
+  ],
+  "star": "Daraya",
+  "off": {
+   "Wasith": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Daraya": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

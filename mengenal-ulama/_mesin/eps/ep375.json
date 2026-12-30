@@ -1,0 +1,591 @@
+{
+ "v": 2,
+ "n": 375,
+ "slug": "ep375-malik-bin-dinar",
+ "epLabel": "MUSIM 38 · EPISOD 375",
+ "epTitle": "Episod 375",
+ "seriesSub": "Musim ketiga puluh lapan · ahli Zuhud Generasi Salaf",
+ "name": {
+  "t1": "",
+  "t2": "Malik bin Dinar",
+  "sub": "rahimahullah · Ahli zuhud Basrah",
+  "medal": "مالك بن دينار",
+  "bioAr": "مالك بن دينار البصري"
+ },
+ "fullname": "Abu Yahya Malik bin Dinar al-Basri",
+ "bio": [
+  [
+   "Nama",
+   "Malik bin Dinar"
+  ],
+  [
+   "Asal",
+   "Basrah"
+  ],
+  [
+   "Wafat",
+   "±127 H · Basrah"
+  ],
+  [
+   "Pekerjaan",
+   "Penyalin mushaf"
+  ],
+  [
+   "Guru",
+   "Al-Hasan al-Basri"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Hidup dengan",
+   "upah menyalin",
+   "mushaf."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.8,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · majlis al-Hasan al-Basri",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · menyalin mushaf",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · wafat",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.8,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.8,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.8,
+   30.95,
+   5700
+  ],
+  [
+   43.6,
+   47.8,
+   30.95,
+   5500
+  ],
+  [
+   59.4,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   61.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   94,
+   47.8,
+   30.95,
+   6000
+  ],
+  [
+   120,
+   47.8,
+   30.95,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Ayahnya tawanan dari Sijistan"
+    ],
+    [
+     29.9,
+     "Lahir dan membesar di Basrah"
+    ],
+    [
+     38.4,
+     "Hidup pada zaman tabi'in"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AL-HASAN",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada al-Hasan al-Basri"
+    ],
+    [
+     48.2,
+     "Dan Ibnu Sirin"
+    ],
+    [
+     52.8,
+     "Meriwayatkan hadis daripada Anas bin Malik"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PENYALIN MUSHAF",
+   "items": [
+    [
+     61.8,
+     "★ Hidup dengan upah menyalin al-Qur'an"
+    ],
+    [
+     69.1,
+     "Tidak mahu menerima pemberian"
+    ],
+    [
+     76.4,
+     "Makan daripada usaha tangannya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "NASIHAT",
+   "items": [
+    [
+     80.5,
+     "★ Penduduk dunia pergi tanpa merasa nikmat terlazat"
+    ],
+    [
+     85.5,
+     "Iaitu mengenal Allah"
+    ],
+    [
+     90.4,
+     "Nasihatnya menyentuh hati"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Basrah, sekitar 127 H"
+    ],
+    [
+     98.8,
+     "Rumahnya hampir kosong"
+    ],
+    [
+     103.2,
+     "★ Ahli zuhud yang masyhur"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±40 H",
+     "Lahir",
+     1
+    ],
+    [
+     "93 H",
+     "Wafat Anas bin Malik"
+    ],
+    [
+     "110 H",
+     "Wafat al-Hasan al-Basri"
+    ],
+    [
+     "±127 H",
+     "Malik bin Dinar wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Al-Hasan al-Basri|Basrah",
+    "Anas bin Malik|Basrah"
+   ],
+   "murid": [
+    "Ja'far bin Sulaiman|Basrah",
+    "'Abdullah bin Syaudzab|Basrah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Malik bin Dinar menyara hidupnya dengan upah menyalin mushaf al-Qur'an, dan enggan menerima pemberian orang.",
+   "src": "— Hilyah al-Auliya'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA MALIK BIN DINAR",
+   "ar": "خرج أهل الدنيا من الدنيا ولم يذوقوا أطيب شيء فيها: معرفة الله",
+   "tr": "\"Penduduk dunia keluar dari dunia tanpa merasa yang terlazat di dalamnya: mengenal Allah.\"",
+   "src": "Malik bin Dinar"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ|وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ",
+   "tr": "\"Kekayaan itu bukanlah dengan banyaknya harta, tetapi kekayaan ialah kaya jiwa.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مصاحف|بخطه",
+     "Mushaf",
+     "Salinan tangannya",
+     0
+    ],
+    [
+     "مواعظه",
+     "Nasihatnya",
+     "Dalam Hilyah al-Auliya'",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Rezeki halal daripada usaha sendiri",
+    "Mengenal Allah ialah nikmat terbesar",
+    "Dunia secukupnya"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 40,
+  "end": 127,
+  "unit": "H",
+  "markers": [
+   [
+    40,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    127,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   40,
+   93,
+   110,
+   127
+  ],
+  "keys": [
+   [
+    0,
+    40
+   ],
+   [
+    21,
+    40
+   ],
+   [
+    34,
+    60
+   ],
+   [
+    43.6,
+    93
+   ],
+   [
+    61.8,
+    110
+   ],
+   [
+    80.5,
+    120
+   ],
+   [
+    94.5,
+    127
+   ],
+   [
+    120,
+    127
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika hati tuan-tuan",
+  "rindu kepada Allah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "الْمَالُ وَالْبَنُونَ زِينَةُ الْحَيَاةِ الدُّنْيَا"
+  ],
+  "tr": [
+   "\"Harta dan anak-anak",
+   "ialah perhiasan",
+   "kehidupan dunia.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Kahf, ayat 46",
+  "ruj": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 376",
+   "lines": [
+    "Jari yang lebih baik",
+    "daripada seratus ribu pedang"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nHidup dengan upah menyalin mushaf."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lapan, episod tiga ratus tujuh puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Malik bin Dinar**, rahimahullah — ahli zuhud Basrah."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Ayahnya tawanan dari Sijistan. Beliau lahir dan membesar di Basrah pada zaman tabi'in."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±40 H: Lahir. 93 H: Wafat Anas bin Malik. 110 H: Wafat al-Hasan al-Basri. ±127 H: Malik bin Dinar wafat."
+  ],
+  [
+   "Murid al-hasan",
+   "0:42–0:56",
+   "Beliau berguru kepada al-Hasan al-Basri dan Ibnu Sirin, dan meriwayatkan hadis daripada Anas bin Malik."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Al-Hasan al-Basri, Anas bin Malik. Antara murid beliau: Ja'far bin Sulaiman, 'Abdullah bin Syaudzab."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika hati tuan-tuan rindu kepada Allah."
+  ],
+  [
+   "Penyalin mushaf",
+   "1:00–1:20",
+   "Beliau hidup dengan upah menyalin mushaf al-Qur'an, enggan menerima pemberian, dan makan daripada usaha tangannya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Malik bin Dinar menyara hidupnya dengan upah menyalin mushaf al-Qur'an, dan enggan menerima pemberian orang."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Kekayaan itu bukanlah dengan banyaknya harta, tetapi kekayaan ialah kaya jiwa.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Nasihat",
+   "1:20–1:34",
+   "Beliau berkata, penduduk dunia pergi tanpa merasa nikmat yang paling lazat, iaitu mengenal Allah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Basrah sekitar tahun seratus dua puluh tujuh Hijrah, rumahnya hampir kosong."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Rezeki halal daripada usaha sendiri 2. Mengenal Allah ialah nikmat terbesar 3. Dunia secukupnya"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Harta dan anak-anak ialah perhiasan kehidupan dunia.\"* / /\nEpisod seterusnya: jari yang lebih baik daripada seratus ribu pedang."
+  ]
+ ],
+ "pron": "**Malik bin Dinar** (Ma-lik bin Di-nar), **Sijistan** (Si-jis-tan), **mushaf** (mus-haf).",
+ "notes": [
+  "Malik bin Dinar; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat sekitar 127 H (ada yang menyebut 130 H).",
+  "Kisah taubatnya yang popular (tentang anak perempuannya) tidak dimasukkan kerana sanadnya tidak kukuh.",
+  "Kata-kata beliau dinukil dalam Hilyah al-Auliya'.",
+  "Hadis 'Kekayaan itu bukan banyaknya harta…' riwayat al-Bukhari dan Muslim. Ayat al-Kahf 46."
+ ],
+ "refs": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nMurid al-Hasan al-Basri yang hidup dengan upah menyalin mushaf: nikmat terlazat ialah mengenal Allah.\n\nInilah Malik bin Dinar rahimahullah.\n\n\"Harta dan anak-anak ialah perhiasan kehidupan dunia.\" (Surah al-Kahf, ayat 46)\n\nSabda Rasulullah ﷺ: \"Kekayaan itu bukanlah dengan banyaknya harta, tetapi kekayaan ialah kaya jiwa.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 38 · Episod 375\nIkuti untuk episod seterusnya.\n\n#malikbindinar #zuhud #basrah #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penyalin Mushaf dari Basrah: Malik bin Dinar rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula di Basrah ada seorang anak tawanan bernama Malik bin Dinar.\n\nSyahdan hiduplah dia dengan upah menyalin mushaf, enggan menerima pemberian.\n\nHatta berkatalah dia: nikmat terlazat di dunia ialah mengenal Allah.\n\n\"Harta dan anak-anak ialah perhiasan kehidupan dunia.\"\n\nMengenal Ulama Dunia · Musim 38 · Episod 375\n#malikbindinar #hikayatulama #mengenalulama #zuhud #basrah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 375",
+  "ar": "مالك بن دينار البصري",
+  "t1": "",
+  "t2": "Malik bin Dinar",
+  "tag": "Penyalin Mushaf dari Basrah",
+  "years": "W. ±127 H",
+  "doa": "rahimahullah",
+  "cam": [
+   47.8,
+   30.2,
+   12000
+  ],
+  "hl": [
+   "368"
+  ],
+  "pts": {
+   "Basrah": [
+    47.8,
+    30.5
+   ]
+  },
+  "route": [
+   "Basrah"
+  ],
+  "star": "Basrah",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

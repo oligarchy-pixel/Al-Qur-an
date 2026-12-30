@@ -1,0 +1,628 @@
+{
+ "v": 2,
+ "n": 363,
+ "slug": "ep363-syeikh-abdurrahman-al-jabarti",
+ "epLabel": "MUSIM 36 · EPISOD 363",
+ "epTitle": "Episod 363",
+ "seriesSub": "Musim ketiga puluh enam · penulis Sirah dan Sejarah",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "'Abdurrahman al-Jabarti",
+  "sub": "rahimahullah · Saksi zaman di Kaherah",
+  "medal": "الجبرتي",
+  "bioAr": "عبد الرحمن الجبرتي"
+ },
+ "fullname": "'Abdurrahman bin Hasan al-Jabarti al-Azhari",
+ "bio": [
+  [
+   "Nama",
+   "'Abdurrahman bin Hasan"
+  ],
+  [
+   "Lahir",
+   "1167 H · Kaherah"
+  ],
+  [
+   "Wafat",
+   "±1240 H · Kaherah"
+  ],
+  [
+   "Asal",
+   "Jabart, Tanduk Afrika"
+  ],
+  [
+   "Kitab",
+   "'Aja'ib al-Atsar"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Mencatat hari demi hari",
+   "ketika Kaherah",
+   "diserang."
+  ],
+  "globe": [
+   49.0,
+   10.3
+  ],
+  "points": [
+   [
+    39.0,
+    15.3
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.0,
+    15.3
+   ],
+   "label": "Jabart · asal keluarga",
+   "hl": "232"
+  },
+  "b": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · lahir 1167 H",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    31.26,
+    30.05
+   ],
+   "label": "Al-Azhar · menuntut ilmu",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · wafat",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.0,
+   10.3,
+   330
+  ],
+  [
+   12.2,
+   44.0,
+   12.8,
+   330
+  ],
+  [
+   13.6,
+   39.0,
+   15.75,
+   330
+  ],
+  [
+   14.8,
+   39.0,
+   15.75,
+   5600
+  ],
+  [
+   41.4,
+   39.0,
+   15.75,
+   5700
+  ],
+  [
+   42.4,
+   35.12,
+   22.68,
+   803
+  ],
+  [
+   43.6,
+   31.25,
+   30.5,
+   5500
+  ],
+  [
+   59.4,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   61.8,
+   31.26,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.26,
+   30.5,
+   6000
+  ],
+  [
+   120,
+   31.25,
+   30.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "DARI TANDUK AFRIKA",
+   "items": [
+    [
+     21.5,
+     "Keluarga berasal dari Jabart"
+    ],
+    [
+     29.9,
+     "Lahir di Kaherah, 1167 H"
+    ],
+    [
+     38.4,
+     "Ayahnya Syeikh Hasan, ulama falak dan matematik"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DI AL-AZHAR",
+   "items": [
+    [
+     43.6,
+     "Menuntut ilmu di al-Azhar"
+    ],
+    [
+     48.2,
+     "Mewarisi perpustakaan ayahnya"
+    ],
+    [
+     52.8,
+     "Mencatat biografi ulama zamannya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SAKSI SERANGAN",
+   "items": [
+    [
+     61.8,
+     "★ Menyaksikan serangan Perancis, 1213 H"
+    ],
+    [
+     69.1,
+     "Mencatat peristiwa hari demi hari"
+    ],
+    [
+     76.4,
+     "Ditulis dengan jujur dan berani"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "'AJA'IB AL-ATSAR",
+   "items": [
+    [
+     80.5,
+     "★ 'Aja'ib al-Atsar fi at-Tarajim wal-Akhbar"
+    ],
+    [
+     85.5,
+     "Sejarah dan biografi Mesir"
+    ],
+    [
+     90.4,
+     "Mengkritik kezaliman pemerintah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Diuji dengan kematian anaknya"
+    ],
+    [
+     98.8,
+     "Menangis hingga hilang penglihatan"
+    ],
+    [
+     103.2,
+     "★ Wafat di Kaherah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1167 H",
+     "Lahir di Kaherah",
+     1
+    ],
+    [
+     "1213 H",
+     "Perancis menyerang Mesir"
+    ],
+    [
+     "1220 H",
+     "Muhammad 'Ali berkuasa"
+    ],
+    [
+     "±1240 H",
+     "Al-Jabarti wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Syeikh Hasan al-Jabarti (ayahnya)|Kaherah",
+    "Murtadha az-Zabidi|Kaherah"
+   ],
+   "murid": [
+    "Hasan al-'Aththar (sahabatnya)|Kaherah",
+    "Pembaca 'Aja'ib al-Atsar|Mesir"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Jabarti mencatat serangan Perancis ke Kaherah pada tahun 1213 H hari demi hari, termasuk pencerobohan tentera berkuda ke dalam Masjid al-Azhar.",
+   "src": "— 'Aja'ib al-Atsar fi at-Tarajim wal-Akhbar"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "عجائب الآثار في التراجم والأخبار",
+   "tr": "\"Keajaiban kesan sejarah dalam biografi dan khabar.\"",
+   "src": "Al-Jabarti"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا|فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ",
+   "tr": "\"Sesiapa berdusta atas namaku dengan sengaja, maka bersedialah tempat duduknya di neraka.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "عجائب|الآثار",
+     "'Aja'ib al-Atsar",
+     "Sejarah Mesir",
+     0
+    ],
+    [
+     "مظهر|التقديس",
+     "Mazhhar at-Taqdis",
+     "Tentang serangan Perancis",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Menulis kebenaran walau berisiko",
+    "Mewarisi ilmu keluarga",
+    "Sabar menghadapi musibah"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 1167,
+  "end": 1240,
+  "unit": "H",
+  "markers": [
+   [
+    1167,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    1240,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1167,
+   1213,
+   1220,
+   1240
+  ],
+  "keys": [
+   [
+    0,
+    1167
+   ],
+   [
+    21,
+    1167
+   ],
+   [
+    34,
+    1190
+   ],
+   [
+    43.6,
+    1213
+   ],
+   [
+    61.8,
+    1220
+   ],
+   [
+    80.5,
+    1230
+   ],
+   [
+    94.5,
+    1240
+   ],
+   [
+    120,
+    1240
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "sejarah Islam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ الْقَصَصِ"
+  ],
+  "tr": [
+   "\"Kami ceritakan kepadamu",
+   "kisah yang",
+   "paling baik.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Yusuf, ayat 3",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli). 'Aja'ib al-Atsar (al-Jabarti).",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 36",
+   "lines": [
+    "Sepuluh penulis sejarah,",
+    "dari Madinah hingga Kaherah"
+   ],
+   "q": false,
+   "cta": "Musim 37: Khazanah Tafsir al-Qur'an. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nMencatat hari demi hari ketika Kaherah diserang."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh enam, episod tiga ratus enam puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh 'Abdurrahman al-Jabarti**, rahimahullah — saksi zaman di Kaherah."
+  ],
+  [
+   "Dari tanduk afrika",
+   "0:21–0:42",
+   "Keluarganya berasal dari Jabart di Tanduk Afrika. Beliau lahir di Kaherah pada tahun seribu seratus enam puluh tujuh Hijrah. Ayahnya ulama falak dan matematik."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1167 H: Lahir di Kaherah. 1213 H: Perancis menyerang Mesir. 1220 H: Muhammad 'Ali berkuasa. ±1240 H: Al-Jabarti wafat."
+  ],
+  [
+   "Di al-azhar",
+   "0:42–0:56",
+   "Beliau menuntut ilmu di al-Azhar, mewarisi perpustakaan ayahnya, dan mencatat biografi ulama zamannya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Syeikh Hasan al-Jabarti (ayahnya), Murtadha az-Zabidi. Antara murid beliau: Hasan al-'Aththar (sahabatnya), Pembaca 'Aja'ib al-Atsar."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta sejarah Islam."
+  ],
+  [
+   "Saksi serangan",
+   "1:00–1:20",
+   "Beliau menyaksikan serangan Perancis ke atas Mesir dan mencatatnya hari demi hari, dengan jujur dan berani."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Jabarti mencatat serangan Perancis ke Kaherah pada tahun 1213 H hari demi hari, termasuk pencerobohan tentera berkuda ke dalam Masjid al-Azhar."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa berdusta atas namaku dengan sengaja, maka bersedialah tempat duduknya di neraka.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "'aja'ib al-atsar",
+   "1:20–1:34",
+   "Beliau menulis 'Aja'ib al-Atsar, sejarah dan biografi Mesir, sambil mengkritik kezaliman pemerintah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau diuji dengan kematian anaknya, menangis hingga hilang penglihatan, lalu wafat di Kaherah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Menulis kebenaran walau berisiko 2. Mewarisi ilmu keluarga 3. Sabar menghadapi musibah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Kami ceritakan kepadamu kisah yang paling baik.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 36: sepuluh penulis sejarah, dari Madinah hingga Kaherah. Musim 37: Khazanah Tafsir al-Qur'an."
+  ]
+ ],
+ "pron": "**al-Jabarti** (al-Ja-bar-ti), **'Aja'ib al-Atsar** ('A-ja-'ib al-At-sar), **Jabart** (Ja-bart).",
+ "notes": [
+  "'Abdurrahman al-Jabarti; lahir 1167 H (1753 M) di Kaherah; wafat sekitar 1240 H (1825 M) — tahun wafat diperselisihkan (ada yang menyebut 1237 H).",
+  "Jabart: wilayah di Tanduk Afrika (kini sekitar Eritrea/Ethiopia); peta menggunakan anggaran.",
+  "Kisah kehilangan penglihatan selepas kematian anaknya dinukil dalam biografi beliau; mohon disemak.",
+  "Hadis 'Sesiapa berdusta atas namaku…' riwayat al-Bukhari dan Muslim. Ayat Yusuf 3."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nSejarawan al-Azhar yang mencatat serangan Perancis ke Kaherah hari demi hari.\n\nInilah Syeikh 'Abdurrahman al-Jabarti rahimahullah.\n\n\"Kami ceritakan kepadamu kisah yang paling baik.\" (Surah Yusuf, ayat 3)\n\nSabda Rasulullah ﷺ: \"Sesiapa berdusta atas namaku dengan sengaja, maka bersedialah tempat duduknya di neraka.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli). 'Aja'ib al-Atsar (al-Jabarti).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 36 · Episod 363 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#aljabarti #sejarahmesir #alazhar #kaherah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Saksi Zaman di Kaherah: Syeikh 'Abdurrahman al-Jabarti rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di Kaherah lahirlah 'Abdurrahman, anak Syeikh Hasan al-Jabarti.\n\nSyahdan datanglah Perancis menyerang, maka dicatatnya hari demi hari.\n\nHatta kitabnya menjadi saksi zaman bagi negeri Mesir.\n\nMaka tamatlah Musim 36. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 36 · Episod 363\n#jabarti #hikayatulama #mengenalulama #sejarah #kaherah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 363",
+  "ar": "عبد الرحمن الجبرتي",
+  "t1": "Syeikh ",
+  "t2": "'Abdurrahman al-Jabarti",
+  "tag": "Saksi Zaman di Kaherah",
+  "years": "1167 – ±1240 H",
+  "doa": "rahimahullah",
+  "cam": [
+   35.12,
+   22.38,
+   1103
+  ],
+  "hl": [
+   "232",
+   "818"
+  ],
+  "pts": {
+   "Jabart": [
+    39.0,
+    15.3
+   ],
+   "Kaherah": [
+    31.25,
+    30.05
+   ],
+   "Al-Azhar": [
+    31.26,
+    30.05
+   ]
+  },
+  "route": [
+   "Jabart",
+   "Kaherah",
+   "Al-Azhar"
+  ],
+  "star": "Al-Azhar",
+  "off": {
+   "Jabart": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    -14,
+    8,
+    "right"
+   ],
+   "Al-Azhar": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}

@@ -1,0 +1,665 @@
+{
+ "v": 2,
+ "n": 381,
+ "slug": "ep381-ahmad-bin-abi-al-hawari",
+ "epLabel": "MUSIM 38 · EPISOD 381",
+ "epTitle": "Episod 381",
+ "seriesSub": "Musim ketiga puluh lapan · ahli Zuhud Generasi Salaf",
+ "name": {
+  "t1": "",
+  "t2": "Ahmad bin Abi al-Hawari",
+  "sub": "rahimahullah · Raihanah Syam",
+  "medal": "أحمد بن أبي الحواري",
+  "bioAr": "أحمد بن أبي الحواري"
+ },
+ "fullname": "Abu al-Hasan Ahmad bin 'Abdillah bin Maimun bin Abi al-Hawari ad-Dimasyqi",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin 'Abdillah"
+  ],
+  [
+   "Lahir",
+   "164 H · Damsyik"
+  ],
+  [
+   "Wafat",
+   "246 H · Damsyik"
+  ],
+  [
+   "Guru",
+   "Abu Sulaiman ad-Darani"
+  ],
+  [
+   "Gelaran",
+   "Raihanah asy-Syam"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Al-Junaid",
+   "menggelarnya",
+   "haruman Syam."
+  ],
+  "globe": [
+   46.3,
+   28.5
+  ],
+  "points": [
+   [
+    36.29,
+    33.51
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · tempat lahir",
+   "hl": "760"
+  },
+  "b": {
+   "ll": [
+    36.23,
+    33.46
+   ],
+   "label": "Daraya · berguru ad-Darani",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    35.5,
+    33.9
+   ],
+   "label": "Pantai Syam · membuang kitab ke laut",
+   "hl": "422"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · wafat 246 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.3,
+   28.5,
+   330
+  ],
+  [
+   12.2,
+   41.3,
+   31.0,
+   330
+  ],
+  [
+   13.6,
+   36.29,
+   33.96,
+   330
+  ],
+  [
+   14.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   41.4,
+   36.29,
+   33.96,
+   5700
+  ],
+  [
+   42.4,
+   36.26,
+   33.48,
+   4800
+  ],
+  [
+   43.6,
+   36.23,
+   33.91,
+   5500
+  ],
+  [
+   59.4,
+   36.23,
+   33.91,
+   5600
+  ],
+  [
+   60.2,
+   35.86,
+   33.68,
+   4800
+  ],
+  [
+   61.8,
+   35.5,
+   34.35,
+   5600
+  ],
+  [
+   94,
+   35.5,
+   34.35,
+   6000
+  ],
+  [
+   94.8,
+   35.89,
+   33.7,
+   4800
+  ],
+  [
+   95.6,
+   36.29,
+   33.96,
+   5400
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DAMSYIK",
+   "items": [
+    [
+     21.5,
+     "Lahir di Damsyik, 164 H"
+    ],
+    [
+     29.9,
+     "Menuntut hadis sejak muda"
+    ],
+    [
+     38.4,
+     "Ahli hadis yang thiqah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AD-DARANI",
+   "items": [
+    [
+     43.6,
+     "★ Murid utama Abu Sulaiman ad-Darani"
+    ],
+    [
+     48.2,
+     "Meriwayatkan hikmah-hikmahnya"
+    ],
+    [
+     52.8,
+     "Berkhidmat kepada gurunya bertahun-tahun"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KITAB KE LAUT",
+   "items": [
+    [
+     61.8,
+     "★ Membawa kitab-kitabnya ke laut"
+    ],
+    [
+     69.1,
+     "Berkata: kamu petunjuk yang baik"
+    ],
+    [
+     76.4,
+     "Kini aku sibuk dengan yang ditunjuk"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "RAIHANAH SYAM",
+   "items": [
+    [
+     80.5,
+     "★ Al-Junaid menggelarnya Raihanah Syam"
+    ],
+    [
+     85.5,
+     "Abu Dawud dan Ibnu Majah meriwayatkan daripadanya"
+    ],
+    [
+     90.4,
+     "Ilmu dan zuhud bersatu"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Damsyik, 246 H"
+    ],
+    [
+     98.8,
+     "Usia sekitar 82 tahun"
+    ],
+    [
+     103.2,
+     "★ Haruman negeri Syam"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "164 H",
+     "Lahir di Damsyik",
+     1
+    ],
+    [
+     "215 H",
+     "Wafat ad-Darani, gurunya"
+    ],
+    [
+     "232 H",
+     "Al-Mutawakkil khalifah"
+    ],
+    [
+     "246 H",
+     "Ibnu Abi al-Hawari wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Sulaiman ad-Darani|Daraya",
+    "Sufyan bin 'Uyainah|Makkah"
+   ],
+   "murid": [
+    "Abu Dawud as-Sijistani|Basrah",
+    "Ibnu Majah|Qazwin"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Junaid al-Baghdadi menggelar Ahmad bin Abi al-Hawari sebagai Raihanah asy-Syam, haruman negeri Syam.",
+   "src": "— Siyar A'lam an-Nubala'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA AL-JUNAID",
+   "ar": "أحمد بن أبي الحواري ريحانة الشام",
+   "tr": "\"Ahmad bin Abi al-Hawari ialah haruman negeri Syam.\"",
+   "src": "Al-Junaid al-Baghdadi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "الْإِحْسَانُ أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ|فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ",
+   "tr": "\"Ihsan ialah engkau menyembah Allah seolah-olah engkau melihat-Nya; jika engkau tidak melihat-Nya, sesungguhnya Dia melihatmu.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "رواياته في|السنن",
+     "Riwayatnya",
+     "Sunan Abu Dawud, Ibnu Majah",
+     0
+    ],
+    [
+     "حكم شيخه",
+     "Hikmah gurunya",
+     "Riwayat ad-Darani",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 82,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "164 – 246 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu ialah jalan, amal ialah tujuan",
+    "Setia kepada guru",
+    "Hadis dan zuhud seiring"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 164,
+  "end": 246,
+  "unit": "H",
+  "markers": [
+   [
+    164,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    246,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   164,
+   215,
+   232,
+   246
+  ],
+  "keys": [
+   [
+    0,
+    164
+   ],
+   [
+    21,
+    164
+   ],
+   [
+    34,
+    190
+   ],
+   [
+    43.6,
+    215
+   ],
+   [
+    61.8,
+    232
+   ],
+   [
+    80.5,
+    240
+   ],
+   [
+    94.5,
+    246
+   ],
+   [
+    120,
+    246
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika hati tuan-tuan",
+  "rindu kepada Allah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا اللَّهَ ذِكْرًا كَثِيرًا"
+  ],
+  "tr": [
+   "\"Wahai orang beriman,",
+   "ingatlah Allah",
+   "dengan zikir yang banyak.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Ahzab, ayat 41",
+  "ruj": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 382",
+   "lines": [
+    "Guru dan bapa saudara",
+    "al-Junaid"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nAl-Junaid menggelarnya haruman Syam."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lapan, episod tiga ratus lapan puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Ahmad bin Abi al-Hawari**, rahimahullah — raihanah Syam."
+  ],
+  [
+   "Anak damsyik",
+   "0:21–0:42",
+   "Beliau lahir di Damsyik pada tahun seratus enam puluh empat Hijrah, menuntut hadis sejak muda, dan menjadi ahli hadis yang thiqah."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "164 H: Lahir di Damsyik. 215 H: Wafat ad-Darani, gurunya. 232 H: Al-Mutawakkil khalifah. 246 H: Ibnu Abi al-Hawari wafat."
+  ],
+  [
+   "Murid ad-darani",
+   "0:42–0:56",
+   "Beliau murid utama Abu Sulaiman ad-Darani, meriwayatkan hikmah-hikmahnya, dan berkhidmat kepada gurunya bertahun-tahun."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Sulaiman ad-Darani, Sufyan bin 'Uyainah. Antara murid beliau: Abu Dawud as-Sijistani, Ibnu Majah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika hati tuan-tuan rindu kepada Allah."
+  ],
+  [
+   "Kitab ke laut",
+   "1:00–1:20",
+   "Beliau membawa kitab-kitabnya ke laut dan berkata, kamu petunjuk yang baik, kini aku sibuk dengan yang ditunjuk."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Junaid al-Baghdadi menggelar Ahmad bin Abi al-Hawari sebagai Raihanah asy-Syam, haruman negeri Syam."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Ihsan ialah engkau menyembah Allah seolah-olah engkau melihat-Nya; jika engkau tidak melihat-Nya, sesungguhnya Dia melihatmu.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Raihanah syam",
+   "1:20–1:34",
+   "Al-Junaid menggelarnya Raihanah Syam. Abu Dawud dan Ibnu Majah meriwayatkan hadis daripadanya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Damsyik pada tahun dua ratus empat puluh enam Hijrah, haruman negeri Syam."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ilmu ialah jalan, amal ialah tujuan 2. Setia kepada guru 3. Hadis dan zuhud seiring"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Wahai orang beriman, ingatlah Allah dengan zikir yang banyak.\"* / /\nEpisod seterusnya: guru dan bapa saudara al-Junaid."
+  ]
+ ],
+ "pron": "**al-Hawari** (al-Ha-wa-ri), **Raihanah** (Rai-ha-nah), **Daraya** (Da-ra-ya).",
+ "notes": [
+  "Ahmad bin Abi al-Hawari; lahir 164 H; wafat 246 H di Damsyik (ada yang menyebut 230 H).",
+  "Kisah kitab dibawa ke laut dinukil dalam Siyar dan Tarikh Dimasyq; ulama menafsirkannya sebagai beralih kepada amal, bukan merendahkan ilmu.",
+  "Hadis Jibril tentang ihsan riwayat Muslim. Ayat al-Ahzab 41."
+ ],
+ "refs": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nMurid ad-Darani dan ahli hadis thiqah, digelar al-Junaid sebagai Raihanah Syam.\n\nInilah Ahmad bin Abi al-Hawari rahimahullah.\n\n\"Wahai orang beriman, ingatlah Allah dengan zikir yang banyak.\" (Surah al-Ahzab, ayat 41)\n\nSabda Rasulullah ﷺ: \"Ihsan ialah engkau menyembah Allah seolah-olah engkau melihat-Nya; jika engkau tidak melihat-Nya, sesungguhnya Dia melihatmu.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 38 · Episod 381\nIkuti untuk episod seterusnya.\n\n#ahmadbinabialhawari #zuhud #damsyik #syam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Haruman Negeri Syam: Ahmad bin Abi al-Hawari rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di Damsyik lahirlah Ahmad, murid setia Abu Sulaiman ad-Darani.\n\nSyahdan dibawanya kitab-kitab ke laut, kerana hendak sibuk dengan amal.\n\nHatta digelar al-Junaid: haruman negeri Syam.\n\n\"Wahai orang beriman, ingatlah Allah dengan zikir yang banyak.\"\n\nMengenal Ulama Dunia · Musim 38 · Episod 381\n#ibnuabialhawari #hikayatulama #mengenalulama #zuhud #syam"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 381",
+  "ar": "أحمد بن أبي الحواري",
+  "t1": "",
+  "t2": "Ahmad bin Abi al-Hawari",
+  "tag": "Haruman Negeri Syam",
+  "years": "164 – 246 H",
+  "doa": "rahimahullah",
+  "cam": [
+   35.89,
+   33.38,
+   12000
+  ],
+  "hl": [
+   "760",
+   "422"
+  ],
+  "pts": {
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Daraya": [
+    36.23,
+    33.46
+   ],
+   "Pantai Syam": [
+    35.5,
+    33.9
+   ]
+  },
+  "route": [
+   "Damsyik",
+   "Daraya",
+   "Pantai Syam"
+  ],
+  "star": "Pantai Syam",
+  "off": {
+   "Damsyik": [
+    16,
+    8,
+    "left"
+   ],
+   "Daraya": [
+    -14,
+    8,
+    "right"
+   ],
+   "Pantai Syam": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}

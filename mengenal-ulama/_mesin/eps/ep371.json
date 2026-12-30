@@ -1,0 +1,642 @@
+{
+ "v": 2,
+ "n": 371,
+ "slug": "ep371-imam-al-khazin",
+ "epLabel": "MUSIM 37 · EPISOD 371",
+ "epTitle": "Episod 371",
+ "seriesSub": "Musim ketiga puluh tujuh · khazanah Tafsir al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Khazin",
+  "sub": "rahimahullah · Penjaga perpustakaan, penulis tafsir",
+  "medal": "الخازن",
+  "bioAr": "علي بن محمد الخازن"
+ },
+ "fullname": "'Ala'uddin Abu al-Hasan 'Ali bin Muhammad al-Baghdadi asy-Syihi, al-Khazin",
+ "bio": [
+  [
+   "Nama",
+   "'Ali bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "678 H · Baghdad"
+  ],
+  [
+   "Wafat",
+   "741 H · Halab"
+  ],
+  [
+   "Jawatan",
+   "Penjaga perpustakaan"
+  ],
+  [
+   "Kitab",
+   "Lubab at-Ta'wil"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Penjaga kitab",
+   "menjadi",
+   "penulis kitab."
+  ],
+  "globe": [
+   54.4,
+   28.3
+  ],
+  "points": [
+   [
+    44.36,
+    33.31
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · menetap",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Khanqah Sumaisathiyyah · perpustakaan",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    37.16,
+    36.2
+   ],
+   "label": "Halab · wafat 741 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   28.3,
+   330
+  ],
+  [
+   12.2,
+   49.38,
+   30.8,
+   330
+  ],
+  [
+   13.6,
+   44.36,
+   33.76,
+   330
+  ],
+  [
+   14.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   41.4,
+   44.36,
+   33.76,
+   5700
+  ],
+  [
+   42.4,
+   40.33,
+   33.41,
+   1489
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   61.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   94,
+   36.29,
+   33.96,
+   6000
+  ],
+  [
+   94.8,
+   36.72,
+   34.86,
+   3107
+  ],
+  [
+   95.6,
+   37.16,
+   36.65,
+   5400
+  ],
+  [
+   120,
+   37.16,
+   36.65,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BAGHDAD",
+   "items": [
+    [
+     21.5,
+     "Lahir di Baghdad, 678 H"
+    ],
+    [
+     29.9,
+     "Dua dekad selepas serangan Mongol"
+    ],
+    [
+     38.4,
+     "Berpindah ke Damsyik"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "AL-KHAZIN",
+   "items": [
+    [
+     43.6,
+     "★ Penjaga perpustakaan Khanqah Sumaisathiyyah"
+    ],
+    [
+     48.2,
+     "Al-Khazin: penjaga khazanah kitab"
+    ],
+    [
+     52.8,
+     "Membaca kitab-kitab tafsir"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "LUBAB AT-TA'WIL",
+   "items": [
+    [
+     61.8,
+     "★ Tafsir al-Khazin, ringkasan al-Baghawi"
+    ],
+    [
+     69.1,
+     "Bahasa mudah untuk orang ramai"
+    ],
+    [
+     76.4,
+     "Ditambah kisah dan nasihat"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA LAIN",
+   "items": [
+    [
+     80.5,
+     "Syarah Hadis"
+    ],
+    [
+     85.5,
+     "Menyusun sirah Nabi ﷺ"
+    ],
+    [
+     90.4,
+     "Belajar hadis di Damsyik"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Halab, 741 H"
+    ],
+    [
+     98.8,
+     "★ Tafsirnya tersebar hingga Nusantara"
+    ],
+    [
+     103.2,
+     "Dibaca di pondok dan madrasah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "656 H",
+     "Serangan Mongol ke Baghdad"
+    ],
+    [
+     "678 H",
+     "Lahir di Baghdad",
+     1
+    ],
+    [
+     "725 H",
+     "Menyempurnakan Lubab at-Ta'wil"
+    ],
+    [
+     "741 H",
+     "Al-Khazin wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu ad-Dawalibi|Baghdad",
+    "Al-Qasim bin Muzhaffar|Damsyik"
+   ],
+   "murid": [
+    "Penuntut di Damsyik|Damsyik",
+    "Pembaca Tafsir al-Khazin|Nusantara"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Gelaran al-Khazin bermaksud penjaga khazanah. Beliau menjadi penjaga perpustakaan Khanqah Sumaisathiyyah di Damsyik, lalu meringkaskan Tafsir al-Baghawi.",
+   "src": "— Ad-Durar al-Kaminah (Ibnu Hajar)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "لباب التأويل في معاني التنزيل",
+   "tr": "\"Inti takwil dalam makna-makna wahyu.\"",
+   "src": "Al-Khazin"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "الدِّينُ النَّصِيحَةُ",
+   "tr": "\"Agama itu ialah nasihat.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "لباب التأويل",
+     "Lubab at-Ta'wil",
+     "Tafsir al-Khazin",
+     0
+    ],
+    [
+     "مقبول|المنقول",
+     "Maqbul al-Manqul",
+     "Himpunan hadis",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Memanfaatkan ilmu di sekeliling kita",
+    "Menyederhanakan ilmu untuk umat",
+    "Amanah menjaga khazanah ilmu"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 678,
+  "end": 741,
+  "unit": "H",
+  "markers": [
+   [
+    678,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    741,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   678,
+   725,
+   741
+  ],
+  "keys": [
+   [
+    0,
+    678
+   ],
+   [
+    21,
+    678
+   ],
+   [
+    34,
+    690
+   ],
+   [
+    43.6,
+    705
+   ],
+   [
+    61.8,
+    725
+   ],
+   [
+    80.5,
+    735
+   ],
+   [
+    94.5,
+    741
+   ],
+   [
+    120,
+    741
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "قُل لَّوْ كَانَ الْبَحْرُ مِدَادًا لِّكَلِمَاتِ رَبِّي لَنَفِدَ الْبَحْرُ"
+  ],
+  "tr": [
+   "\"Katakanlah: Sekiranya lautan menjadi",
+   "dakwat bagi kalimat Tuhanku,",
+   "nescaya habislah lautan itu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Kahf, ayat 109",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Ad-Durar al-Kaminah (Ibnu Hajar).",
+  "next": {
+   "label": "EPISOD 372",
+   "lines": [
+    "Penulis",
+    "Nazhm ad-Durar"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nPenjaga kitab menjadi penulis kitab."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tujuh, episod tiga ratus tujuh puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Khazin**, rahimahullah — penjaga perpustakaan, penulis tafsir."
+  ],
+  [
+   "Anak baghdad",
+   "0:21–0:42",
+   "Beliau lahir di Baghdad pada tahun enam ratus tujuh puluh lapan Hijrah, dua dekad selepas serangan Mongol, lalu berpindah ke Damsyik."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "656 H: Serangan Mongol ke Baghdad. 678 H: Lahir di Baghdad. 725 H: Menyempurnakan Lubab at-Ta'wil. 741 H: Al-Khazin wafat."
+  ],
+  [
+   "Al-khazin",
+   "0:42–0:56",
+   "Beliau menjadi penjaga perpustakaan Khanqah Sumaisathiyyah. Gelaran al-Khazin bermaksud penjaga khazanah kitab."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu ad-Dawalibi, Al-Qasim bin Muzhaffar. Antara murid beliau: Penuntut di Damsyik, Pembaca Tafsir al-Khazin."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Lubab at-ta'wil",
+   "1:00–1:20",
+   "Beliau menulis Lubab at-Ta'wil, ringkasan Tafsir al-Baghawi dalam bahasa mudah, ditambah kisah dan nasihat."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Gelaran al-Khazin bermaksud penjaga khazanah. Beliau menjadi penjaga perpustakaan Khanqah Sumaisathiyyah di Damsyik, lalu meringkaskan Tafsir al-Baghawi."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Agama itu ialah nasihat.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Karya lain",
+   "1:20–1:34",
+   "Beliau juga menghimpun hadis dan menyusun sirah Nabi, sambil belajar hadis di Damsyik."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Halab pada tahun tujuh ratus empat puluh satu Hijrah. Tafsirnya tersebar hingga ke Nusantara."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Memanfaatkan ilmu di sekeliling kita 2. Menyederhanakan ilmu untuk umat 3. Amanah menjaga khazanah ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Katakanlah: Sekiranya lautan menjadi dakwat bagi kalimat Tuhanku, nescaya habislah lautan itu.\"* / /\nEpisod seterusnya: penulis Nazhm ad-Durar."
+  ]
+ ],
+ "pron": "**al-Khazin** (al-Kha-zin), **Lubab at-Ta'wil** (Lu-bab at-Ta'-wil), **Sumaisathiyyah** (Su-mai-sa-thiy-yah).",
+ "notes": [
+  "Al-Khazin; lahir 678 H di Baghdad; wafat 741 H di Halab.",
+  "Tahun selesai Lubab at-Ta'wil (725 H) mengikut catatan umum; mohon disemak.",
+  "Tafsir al-Khazin banyak mengandungi kisah israiliyyat yang perlu disaring.",
+  "Hadis 'Agama itu nasihat' riwayat Muslim. Ayat al-Kahf 109."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nPenjaga perpustakaan Damsyik yang meringkaskan Tafsir al-Baghawi; tafsirnya dibaca hingga Nusantara.\n\nInilah Imam al-Khazin rahimahullah.\n\n\"Katakanlah: Sekiranya lautan menjadi dakwat bagi kalimat Tuhanku, nescaya habislah lautan itu.\" (Surah al-Kahf, ayat 109)\n\nSabda Rasulullah ﷺ: \"Agama itu ialah nasihat.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Ad-Durar al-Kaminah (Ibnu Hajar).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 37 · Episod 371\nIkuti untuk episod seterusnya.\n\n#alkhazin #tafsir #damsyik #lubabattawil #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penjaga Khazanah Kitab: Imam al-Khazin rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di Baghdad lahirlah 'Ali bin Muhammad, lalu berpindah ke Damsyik.\n\nSyahdan menjadilah dia penjaga khazanah kitab di sebuah khanqah.\n\nHatta diringkaskannya tafsir al-Baghawi, dibaca hingga ke Tanah Melayu.\n\n\"Katakanlah: Sekiranya lautan menjadi dakwat bagi kalimat Tuhanku, nescaya habislah lautan itu.\"\n\nMengenal Ulama Dunia · Musim 37 · Episod 371\n#khazin #hikayatulama #mengenalulama #tafsir #damsyik"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 371",
+  "ar": "علي بن محمد الخازن",
+  "t1": "Imam ",
+  "t2": "al-Khazin",
+  "tag": "Penjaga Khazanah Kitab",
+  "years": "678 – 741 H",
+  "doa": "rahimahullah",
+  "cam": [
+   40.33,
+   34.46,
+   1866
+  ],
+  "hl": [
+   "368",
+   "760"
+  ],
+  "pts": {
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Halab": [
+    37.16,
+    36.2
+   ]
+  },
+  "route": [
+   "Baghdad",
+   "Damsyik",
+   "Halab"
+  ],
+  "star": "Halab",
+  "off": {
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ],
+   "Damsyik": [
+    0,
+    30,
+    "center"
+   ],
+   "Halab": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

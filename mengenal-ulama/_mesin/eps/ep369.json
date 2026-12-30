@@ -1,0 +1,654 @@
+{
+ "v": 2,
+ "n": 369,
+ "slug": "ep369-imam-al-jashshash",
+ "epLabel": "MUSIM 37 · EPISOD 369",
+ "epTitle": "Episod 369",
+ "seriesSub": "Musim ketiga puluh tujuh · khazanah Tafsir al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Jashshash",
+  "sub": "rahimahullah · Penulis Ahkam al-Qur'an",
+  "medal": "الجصاص",
+  "bioAr": "أحمد بن علي الرازي الجصاص"
+ },
+ "fullname": "Abu Bakr Ahmad bin 'Ali ar-Razi al-Jashshash al-Hanafi",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin 'Ali"
+  ],
+  [
+   "Lahir",
+   "305 H · Rayy"
+  ],
+  [
+   "Wafat",
+   "370 H · Baghdad"
+  ],
+  [
+   "Mazhab",
+   "Hanafi"
+  ],
+  [
+   "Kitab",
+   "Ahkam al-Qur'an"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Dua kali",
+   "menolak jawatan",
+   "qadhi."
+  ],
+  "globe": [
+   61.4,
+   30.6
+  ],
+  "points": [
+   [
+    51.43,
+    35.59
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    51.43,
+    35.59
+   ],
+   "label": "Rayy · tempat lahir",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · berguru al-Karkhi",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    48.5,
+    37.0
+   ],
+   "label": "Ahwaz · menyebar ilmu",
+   "hl": "364"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 370 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   61.4,
+   30.6,
+   330
+  ],
+  [
+   12.2,
+   56.41,
+   33.09,
+   330
+  ],
+  [
+   13.6,
+   51.43,
+   36.04,
+   330
+  ],
+  [
+   14.8,
+   51.43,
+   36.04,
+   5600
+  ],
+  [
+   41.4,
+   51.43,
+   36.04,
+   5700
+  ],
+  [
+   42.4,
+   47.89,
+   34.45,
+   1590
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   60.2,
+   46.43,
+   35.16,
+   1987
+  ],
+  [
+   61.8,
+   48.5,
+   37.45,
+   5600
+  ],
+  [
+   94,
+   48.5,
+   37.45,
+   6000
+  ],
+  [
+   94.8,
+   46.43,
+   35.16,
+   1987
+  ],
+  [
+   95.6,
+   44.36,
+   33.76,
+   5400
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK RAYY",
+   "items": [
+    [
+     21.5,
+     "Lahir di Rayy, 305 H"
+    ],
+    [
+     29.9,
+     "Gelaran al-Jashshash: tukang kapur"
+    ],
+    [
+     38.4,
+     "Ke Baghdad menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AL-KARKHI",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Abu al-Hasan al-Karkhi"
+    ],
+    [
+     48.2,
+     "Pemimpin mazhab Hanafi di Baghdad"
+    ],
+    [
+     52.8,
+     "Ke Ahwaz bersama gurunya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MENOLAK JAWATAN",
+   "items": [
+    [
+     61.8,
+     "★ Ditawarkan jawatan qadhi, menolak"
+    ],
+    [
+     69.1,
+     "Ditawarkan lagi, tetap menolak"
+    ],
+    [
+     76.4,
+     "Memilih mengajar dan menulis"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AHKAM AL-QUR'AN",
+   "items": [
+    [
+     80.5,
+     "★ Tafsir ayat-ayat hukum"
+    ],
+    [
+     85.5,
+     "Perbandingan pendapat ulama"
+    ],
+    [
+     90.4,
+     "Al-Fushul fi al-Ushul dalam usul fiqh"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Imam Hanafi di Baghdad"
+    ],
+    [
+     98.8,
+     "Wafat di Baghdad, 370 H"
+    ],
+    [
+     103.2,
+     "★ Rujukan tafsir ayat hukum"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "305 H",
+     "Lahir di Rayy",
+     1
+    ],
+    [
+     "325 H",
+     "Tiba di Baghdad"
+    ],
+    [
+     "340 H",
+     "Wafat al-Karkhi, gurunya"
+    ],
+    [
+     "370 H",
+     "Al-Jashshash wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu al-Hasan al-Karkhi|Baghdad",
+    "Abu Sahl az-Zajjaj|Baghdad"
+   ],
+   "murid": [
+    "Abu 'Abdillah al-Jurjani|Baghdad",
+    "Abu al-Hasan az-Za'farani|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Jashshash ditawarkan jawatan qadhi oleh pemerintah, lalu menolak. Apabila ditawarkan semula, beliau tetap menolak dan memilih mengajar.",
+   "src": "— Al-Jawahir al-Mudhiyyah"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "أحكام القرآن",
+   "tr": "\"Hukum-hakam al-Qur'an\" — tafsir ayat-ayat hukum menurut mazhab Hanafi.",
+   "src": "Al-Jashshash"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا|يُفَقِّهْهُ فِي الدِّينِ",
+   "tr": "\"Sesiapa yang Allah kehendaki kebaikan baginya, Allah fahamkan dia dalam agama.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أحكام القرآن",
+     "Ahkam al-Qur'an",
+     "Tafsir ayat hukum",
+     0
+    ],
+    [
+     "الفصول|في الأصول",
+     "Al-Fushul fi al-Ushul",
+     "Usul fiqh",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Zuhud terhadap jawatan",
+    "Memahami hukum daripada al-Qur'an",
+    "Berpegang dengan mazhab secara ilmu"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 305,
+  "end": 370,
+  "unit": "H",
+  "markers": [
+   [
+    305,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    370,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   305,
+   340,
+   370
+  ],
+  "keys": [
+   [
+    0,
+    305
+   ],
+   [
+    21,
+    305
+   ],
+   [
+    34,
+    325
+   ],
+   [
+    43.6,
+    340
+   ],
+   [
+    61.8,
+    350
+   ],
+   [
+    80.5,
+    360
+   ],
+   [
+    94.5,
+    370
+   ],
+   [
+    120,
+    370
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Maka bertanyalah",
+   "kepada ahli ilmu",
+   "jika kamu tidak mengetahui.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 43",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Al-Jawahir al-Mudhiyyah (Ibnu Abi al-Wafa').",
+  "next": {
+   "label": "EPISOD 370",
+   "lines": [
+    "Sahabat sekelas",
+    "al-Ghazali"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nDua kali menolak jawatan qadhi."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tujuh, episod tiga ratus enam puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Jashshash**, rahimahullah — penulis Ahkam al-Qur'an."
+  ],
+  [
+   "Anak rayy",
+   "0:21–0:42",
+   "Beliau lahir di Rayy pada tahun tiga ratus lima Hijrah. Gelaran al-Jashshash bermaksud tukang kapur. Beliau ke Baghdad menuntut ilmu."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "305 H: Lahir di Rayy. 325 H: Tiba di Baghdad. 340 H: Wafat al-Karkhi, gurunya. 370 H: Al-Jashshash wafat."
+  ],
+  [
+   "Murid al-karkhi",
+   "0:42–0:56",
+   "Beliau berguru kepada Abu al-Hasan al-Karkhi, pemimpin mazhab Hanafi di Baghdad, dan mengikutinya ke Ahwaz."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu al-Hasan al-Karkhi, Abu Sahl az-Zajjaj. Antara murid beliau: Abu 'Abdillah al-Jurjani, Abu al-Hasan az-Za'farani."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Menolak jawatan",
+   "1:00–1:20",
+   "Beliau ditawarkan jawatan qadhi dan menolak. Ditawarkan lagi, beliau tetap menolak, memilih mengajar dan menulis."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Jashshash ditawarkan jawatan qadhi oleh pemerintah, lalu menolak. Apabila ditawarkan semula, beliau tetap menolak dan memilih mengajar."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa yang Allah kehendaki kebaikan baginya, Allah fahamkan dia dalam agama.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Ahkam al-qur'an",
+   "1:20–1:34",
+   "Beliau menulis Ahkam al-Qur'an, tafsir ayat-ayat hukum, dan al-Fushul fi al-Ushul dalam usul fiqh."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Baghdad pada tahun tiga ratus tujuh puluh Hijrah. Kitabnya rujukan tafsir ayat hukum."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Zuhud terhadap jawatan 2. Memahami hukum daripada al-Qur'an 3. Berpegang dengan mazhab secara ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"* / /\nEpisod seterusnya: sahabat sekelas al-Ghazali."
+  ]
+ ],
+ "pron": "**al-Jashshash** (al-Jash-shash), **Ahkam** (Ah-kam), **al-Karkhi** (al-Kar-khi).",
+ "notes": [
+  "Al-Jashshash; lahir 305 H di Rayy; wafat 370 H di Baghdad.",
+  "Tahun tiba di Baghdad dalam garis masa ialah anggaran.",
+  "Kisah penolakan jawatan qadhi dinukil dalam al-Jawahir al-Mudhiyyah.",
+  "Hadis 'Sesiapa yang Allah kehendaki kebaikan, Dia fahamkan dalam agama' riwayat al-Bukhari dan Muslim. Ayat an-Nahl 43."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nImam Hanafi Baghdad yang menolak jawatan qadhi, penulis Ahkam al-Qur'an.\n\nInilah Imam al-Jashshash rahimahullah.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\" (Surah an-Nahl, ayat 43)\n\nSabda Rasulullah ﷺ: \"Sesiapa yang Allah kehendaki kebaikan baginya, Allah fahamkan dia dalam agama.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Al-Jawahir al-Mudhiyyah (Ibnu Abi al-Wafa').\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 37 · Episod 369\nIkuti untuk episod seterusnya.\n\n#aljashshash #ahkamalquran #hanafi #baghdad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penulis Ahkam al-Qur'an: Imam al-Jashshash rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Rayy lahirlah Ahmad bin 'Ali, yang digelar al-Jashshash.\n\nSyahdan ditawarkan jawatan qadhi dua kali, ditolaknya juga.\n\nHatta ditulisnya tafsir ayat-ayat hukum, rujukan fuqaha.\n\n\"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui.\"\n\nMengenal Ulama Dunia · Musim 37 · Episod 369\n#jashshash #hikayatulama #mengenalulama #tafsir #hanafi"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 369",
+  "ar": "أحمد بن علي الرازي الجصاص",
+  "t1": "Imam ",
+  "t2": "al-Jashshash",
+  "tag": "Penulis Ahkam al-Qur'an",
+  "years": "305 – 370 H",
+  "doa": "rahimahullah",
+  "cam": [
+   47.89,
+   34.86,
+   1990
+  ],
+  "hl": [
+   "364",
+   "368"
+  ],
+  "pts": {
+   "Rayy": [
+    51.43,
+    35.59
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Ahwaz": [
+    48.5,
+    37.0
+   ]
+  },
+  "route": [
+   "Rayy",
+   "Baghdad",
+   "Ahwaz"
+  ],
+  "star": "Ahwaz",
+  "off": {
+   "Rayy": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Ahwaz": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

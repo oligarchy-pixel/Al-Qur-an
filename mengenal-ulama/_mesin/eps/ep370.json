@@ -1,0 +1,636 @@
+{
+ "v": 2,
+ "n": 370,
+ "slug": "ep370-ilkiya-al-harrasi",
+ "epLabel": "MUSIM 37 · EPISOD 370",
+ "epTitle": "Episod 370",
+ "seriesSub": "Musim ketiga puluh tujuh · khazanah Tafsir al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ilkiya al-Harrasi",
+  "sub": "rahimahullah · Sahabat sekelas al-Ghazali",
+  "medal": "إلكيا الهراسي",
+  "bioAr": "علي بن محمد الطبري إلكيا الهراسي"
+ },
+ "fullname": "'Imaduddin Abu al-Hasan 'Ali bin Muhammad ath-Thabari, Ilkiya al-Harrasi",
+ "bio": [
+  [
+   "Nama",
+   "'Ali bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "450 H · Thabaristan"
+  ],
+  [
+   "Wafat",
+   "504 H · Baghdad"
+  ],
+  [
+   "Mazhab",
+   "Syafi'i"
+  ],
+  [
+   "Kitab",
+   "Ahkam al-Qur'an"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Sekelas",
+   "dengan",
+   "al-Ghazali."
+  ],
+  "globe": [
+   62.4,
+   31.5
+  ],
+  "points": [
+   [
+    52.35,
+    36.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    52.35,
+    36.47
+   ],
+   "label": "Thabaristan · tempat lahir",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · Nizamiyyah, murid al-Juwaini",
+   "hl": "364"
+  },
+  "c": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · mengajar di Nizamiyyah",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 504 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   62.4,
+   31.5,
+   330
+  ],
+  [
+   12.2,
+   57.38,
+   33.98,
+   330
+  ],
+  [
+   13.6,
+   52.35,
+   36.92,
+   330
+  ],
+  [
+   14.8,
+   52.35,
+   36.92,
+   5600
+  ],
+  [
+   41.4,
+   52.35,
+   36.92,
+   5700
+  ],
+  [
+   42.4,
+   55.58,
+   36.34,
+   1774
+  ],
+  [
+   43.6,
+   58.8,
+   36.66,
+   5500
+  ],
+  [
+   59.4,
+   58.8,
+   36.66,
+   5600
+  ],
+  [
+   60.2,
+   51.58,
+   34.76,
+   896
+  ],
+  [
+   61.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   94,
+   44.36,
+   33.76,
+   6000
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK THABARISTAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Thabaristan, 450 H"
+    ],
+    [
+     29.9,
+     "Ilkiya: gelaran Parsi bermaksud orang besar"
+    ],
+    [
+     38.4,
+     "Ke Naisabur menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AL-JUWAINI",
+   "items": [
+    [
+     43.6,
+     "★ Belajar dengan Imam al-Haramain al-Juwaini"
+    ],
+    [
+     48.2,
+     "Sekelas dengan al-Ghazali"
+    ],
+    [
+     52.8,
+     "Murid kedua terbaik selepas al-Ghazali"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "NIZAMIYYAH BAGHDAD",
+   "items": [
+    [
+     61.8,
+     "★ Mengajar di Madrasah Nizamiyyah Baghdad"
+    ],
+    [
+     69.1,
+     "Hingga akhir hayatnya"
+    ],
+    [
+     76.4,
+     "Suara merdu dan wajah tampan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AHKAM AL-QUR'AN",
+   "items": [
+    [
+     80.5,
+     "★ Tafsir ayat-ayat hukum mazhab Syafi'i"
+    ],
+    [
+     85.5,
+     "Menjawab hujah al-Jashshash"
+    ],
+    [
+     90.4,
+     "Bertanding secara ilmiah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Pernah dituduh dan dibersihkan"
+    ],
+    [
+     98.8,
+     "Wafat di Baghdad, 504 H"
+    ],
+    [
+     103.2,
+     "★ Imam Syafi'i dalam tafsir hukum"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "450 H",
+     "Lahir di Thabaristan",
+     1
+    ],
+    [
+     "478 H",
+     "Wafat al-Juwaini"
+    ],
+    [
+     "493 H",
+     "Mengajar di Nizamiyyah Baghdad"
+    ],
+    [
+     "504 H",
+     "Ilkiya wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Imam al-Haramain al-Juwaini|Naisabur",
+    "Ulama Thabaristan|Thabaristan"
+   ],
+   "murid": [
+    "Abu Thahir as-Silafi|Iskandariah",
+    "Ulama Nizamiyyah|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ilkiya al-Harrasi dan al-Ghazali belajar bersama dengan Imam al-Haramain al-Juwaini. Dikatakan beliau murid kedua terbaik selepas al-Ghazali.",
+   "src": "— Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "أحكام القرآن",
+   "tr": "\"Hukum-hakam al-Qur'an\" — tafsir ayat hukum menurut mazhab Syafi'i.",
+   "src": "Ilkiya al-Harrasi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا|سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+   "tr": "\"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أحكام القرآن",
+     "Ahkam al-Qur'an",
+     "Tafsir ayat hukum",
+     0
+    ],
+    [
+     "شفاء|المسترشدين",
+     "Syifa' al-Mustarsyidin",
+     "Perbahasan khilaf",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Sahabat dalam ilmu saling menguatkan",
+    "Perbezaan mazhab dibahas dengan adab",
+    "Istiqamah mengajar hingga akhir hayat"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 450,
+  "end": 504,
+  "unit": "H",
+  "markers": [
+   [
+    450,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    504,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   450,
+   478,
+   504
+  ],
+  "keys": [
+   [
+    0,
+    450
+   ],
+   [
+    21,
+    450
+   ],
+   [
+    34,
+    470
+   ],
+   [
+    43.6,
+    478
+   ],
+   [
+    61.8,
+    493
+   ],
+   [
+    80.5,
+    500
+   ],
+   [
+    94.5,
+    504
+   ],
+   [
+    120,
+    504
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَالرَّاسِخُونَ فِي الْعِلْمِ يَقُولُونَ آمَنَّا بِهِ"
+  ],
+  "tr": [
+   "\"Dan orang yang mendalam ilmunya",
+   "berkata: Kami beriman",
+   "kepadanya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Ali 'Imran, ayat 7",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).",
+  "next": {
+   "label": "EPISOD 371",
+   "lines": [
+    "Penjaga perpustakaan",
+    "penulis tafsir"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nSekelas dengan al-Ghazali."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tujuh, episod tiga ratus tujuh puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ilkiya al-Harrasi**, rahimahullah — sahabat sekelas al-Ghazali."
+  ],
+  [
+   "Anak thabaristan",
+   "0:21–0:42",
+   "Beliau lahir di Thabaristan pada tahun empat ratus lima puluh Hijrah. Ilkiya ialah gelaran Parsi bermaksud orang besar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "450 H: Lahir di Thabaristan. 478 H: Wafat al-Juwaini. 493 H: Mengajar di Nizamiyyah Baghdad. 504 H: Ilkiya wafat."
+  ],
+  [
+   "Murid al-juwaini",
+   "0:42–0:56",
+   "Beliau belajar dengan Imam al-Haramain al-Juwaini di Naisabur, sekelas dengan al-Ghazali, dan menjadi murid kedua terbaik."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Imam al-Haramain al-Juwaini, Ulama Thabaristan. Antara murid beliau: Abu Thahir as-Silafi, Ulama Nizamiyyah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Nizamiyyah baghdad",
+   "1:00–1:20",
+   "Beliau mengajar di Madrasah Nizamiyyah Baghdad hingga akhir hayatnya, terkenal dengan suara merdu."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ilkiya al-Harrasi dan al-Ghazali belajar bersama dengan Imam al-Haramain al-Juwaini. Dikatakan beliau murid kedua terbaik selepas al-Ghazali."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Ahkam al-qur'an",
+   "1:20–1:34",
+   "Beliau menulis Ahkam al-Qur'an menurut mazhab Syafi'i, menjawab hujah al-Jashshash secara ilmiah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau pernah dituduh, kemudian dibersihkan namanya, dan wafat di Baghdad pada tahun lima ratus empat Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Sahabat dalam ilmu saling menguatkan 2. Perbezaan mazhab dibahas dengan adab 3. Istiqamah mengajar hingga akhir hayat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan orang yang mendalam ilmunya berkata: Kami beriman kepadanya.\"* / /\nEpisod seterusnya: penjaga perpustakaan penulis tafsir."
+  ]
+ ],
+ "pron": "**Ilkiya** (Il-ki-ya), **al-Harrasi** (al-Har-ra-si), **Thabaristan** (Tha-ba-ris-tan).",
+ "notes": [
+  "Ilkiya al-Harrasi; lahir 450 H di Thabaristan; wafat 504 H di Baghdad.",
+  "Tahun mula mengajar di Nizamiyyah Baghdad dalam garis masa ialah anggaran.",
+  "Tuduhan terhadap beliau (kaitan dengan Batiniyyah) dinukil dalam Thabaqat as-Subki; beliau dibersihkan.",
+  "Hadis 'Sesiapa menempuh jalan menuntut ilmu…' riwayat Muslim. Ayat Ali 'Imran 7."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nSahabat sekelas al-Ghazali, guru Nizamiyyah Baghdad dan penulis Ahkam al-Qur'an mazhab Syafi'i.\n\nInilah Imam Ilkiya al-Harrasi rahimahullah.\n\n\"Dan orang yang mendalam ilmunya berkata: Kami beriman kepadanya.\" (Surah Ali 'Imran, ayat 7)\n\nSabda Rasulullah ﷺ: \"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 37 · Episod 370\nIkuti untuk episod seterusnya.\n\n#ilkiyaalharrasi #ahkamalquran #syafii #nizamiyyah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Sahabat Sekelas al-Ghazali: Imam Ilkiya al-Harrasi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Thabaristan lahirlah 'Ali bin Muhammad, digelar Ilkiya.\n\nSyahdan belajarlah dia sekelas dengan al-Ghazali di bawah al-Juwaini.\n\nHatta ditulisnya tafsir ayat hukum menurut mazhab Syafi'i.\n\n\"Dan orang yang mendalam ilmunya berkata: Kami beriman kepadanya.\"\n\nMengenal Ulama Dunia · Musim 37 · Episod 370\n#ilkiya #hikayatulama #mengenalulama #tafsir #syafii"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 370",
+  "ar": "علي بن محمد الطبري إلكيا الهراسي",
+  "t1": "Imam ",
+  "t2": "Ilkiya al-Harrasi",
+  "tag": "Sahabat Sekelas al-Ghazali",
+  "years": "450 – 504 H",
+  "doa": "rahimahullah",
+  "cam": [
+   51.58,
+   34.59,
+   1336
+  ],
+  "hl": [
+   "364",
+   "368"
+  ],
+  "pts": {
+   "Thabaristan": [
+    52.35,
+    36.47
+   ],
+   "Naisabur": [
+    58.8,
+    36.21
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ]
+  },
+  "route": [
+   "Thabaristan",
+   "Naisabur",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Thabaristan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Naisabur": [
+    0,
+    30,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

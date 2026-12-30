@@ -1,0 +1,678 @@
+{
+ "v": 2,
+ "n": 368,
+ "slug": "ep368-makki-bin-abi-thalib",
+ "epLabel": "MUSIM 37 · EPISOD 368",
+ "epTitle": "Episod 368",
+ "seriesSub": "Musim ketiga puluh tujuh · khazanah Tafsir al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Makki bin Abi Thalib",
+  "sub": "rahimahullah · Mufassir dan imam qiraat Cordoba",
+  "medal": "مكي بن أبي طالب",
+  "bioAr": "مكي بن أبي طالب القيسي"
+ },
+ "fullname": "Abu Muhammad Makki bin Abi Thalib Hammusy al-Qaisi al-Qairawani al-Qurthubi",
+ "bio": [
+  [
+   "Nama",
+   "Makki bin Abi Thalib"
+  ],
+  [
+   "Lahir",
+   "355 H · Qairawan"
+  ],
+  [
+   "Wafat",
+   "437 H · Cordoba"
+  ],
+  [
+   "Jawatan",
+   "Khatib Masjid Cordoba"
+  ],
+  [
+   "Kitab",
+   "Al-Hidayah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Dari Qairawan",
+   "ke mimbar",
+   "Cordoba."
+  ],
+  "globe": [
+   20.1,
+   30.7
+  ],
+  "points": [
+   [
+    10.1,
+    35.68
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    10.1,
+    35.68
+   ],
+   "label": "Qairawan · tempat lahir",
+   "hl": "788"
+  },
+  "b": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Mesir · menuntut qiraat",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji dan mukim",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · wafat 437 H",
+   "hl": "724"
+  }
+ },
+ "cams": [
+  [
+   0,
+   20.1,
+   30.7,
+   330
+  ],
+  [
+   12.2,
+   15.1,
+   33.19,
+   330
+  ],
+  [
+   13.6,
+   10.1,
+   36.13,
+   330
+  ],
+  [
+   14.8,
+   10.1,
+   36.13,
+   5600
+  ],
+  [
+   41.4,
+   10.1,
+   36.13,
+   5700
+  ],
+  [
+   42.4,
+   20.68,
+   32.87,
+   627
+  ],
+  [
+   43.6,
+   31.25,
+   30.5,
+   5500
+  ],
+  [
+   59.4,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   60.2,
+   35.54,
+   25.73,
+   1058
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   17.52,
+   29.65,
+   380
+  ],
+  [
+   95.6,
+   -4.78,
+   38.33,
+   5400
+  ],
+  [
+   120,
+   -4.78,
+   38.33,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK QAIRAWAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Qairawan, 355 H"
+    ],
+    [
+     29.9,
+     "Ke Mesir belajar sejak 13 tahun"
+    ],
+    [
+     38.4,
+     "Belajar qiraat dan bahasa"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE MAKKAH",
+   "items": [
+    [
+     43.6,
+     "Menunaikan haji berkali-kali"
+    ],
+    [
+     48.2,
+     "Bermukim dan belajar di Makkah"
+    ],
+    [
+     52.8,
+     "Kembali ke Qairawan mengajar"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KE CORDOBA",
+   "items": [
+    [
+     61.8,
+     "Berhijrah ke Andalus, 393 H"
+    ],
+    [
+     69.1,
+     "★ Menjadi imam dan khatib Masjid Besar Cordoba"
+    ],
+    [
+     76.4,
+     "Mengajar qiraat dan tafsir"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA",
+   "items": [
+    [
+     80.5,
+     "★ Al-Hidayah ila Bulugh an-Nihayah: tafsir"
+    ],
+    [
+     85.5,
+     "Musykil I'rab al-Qur'an"
+    ],
+    [
+     90.4,
+     "At-Tabshirah dan al-Kasyf dalam qiraat"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Terkenal doanya mustajab"
+    ],
+    [
+     98.8,
+     "Wafat di Cordoba, 437 H"
+    ],
+    [
+     103.2,
+     "★ Imam al-Qur'an di Andalus"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "355 H",
+     "Lahir di Qairawan",
+     1
+    ],
+    [
+     "393 H",
+     "Berhijrah ke Cordoba"
+    ],
+    [
+     "422 H",
+     "Runtuhnya khilafah Cordoba"
+    ],
+    [
+     "437 H",
+     "Makki wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu Ghalbun|Mesir",
+    "Abu Bakr al-Udfuwi|Mesir"
+   ],
+   "murid": [
+    "Ibnu 'Abd al-Barr (sezaman)|Cordoba",
+    "Abu 'Amr ad-Dani (sezaman)|Andalus"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Makki bin Abi Thalib dikenali dengan doa yang mustajab, dan menulis lebih 80 karya dalam ilmu al-Qur'an, qiraat dan bahasa.",
+   "src": "— Ash-Shilah (Ibnu Basykuwal)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "PUJIAN ULAMA",
+   "ar": "كان من أهل التبحر في علوم القرآن والعربية",
+   "tr": "\"Beliau antara yang mendalam dalam ilmu-ilmu al-Qur'an dan bahasa Arab.\"",
+   "src": "Ibnu Basykuwal (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِنَّ هَذَا الْقُرْآنَ أُنْزِلَ عَلَى سَبْعَةِ أَحْرُفٍ|فَاقْرَءُوا مَا تَيَسَّرَ مِنْهُ",
+   "tr": "\"Sesungguhnya al-Qur'an ini diturunkan atas tujuh huruf, maka bacalah yang mudah daripadanya.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الهداية|إلى بلوغ النهاية",
+     "Al-Hidayah",
+     "Tafsir",
+     0
+    ],
+    [
+     "مشكل إعراب|القرآن",
+     "Musykil I'rab al-Qur'an",
+     "I'rab al-Qur'an",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 82,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "355 – 437 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Berhijrah demi menyebarkan ilmu",
+    "Menguasai al-Qur'an dari segala sudut",
+    "Doa dan amal bersama ilmu"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 355,
+  "end": 437,
+  "unit": "H",
+  "markers": [
+   [
+    355,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    437,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   355,
+   393,
+   422,
+   437
+  ],
+  "keys": [
+   [
+    0,
+    355
+   ],
+   [
+    21,
+    355
+   ],
+   [
+    34,
+    368
+   ],
+   [
+    43.6,
+    393
+   ],
+   [
+    61.8,
+    410
+   ],
+   [
+    80.5,
+    422
+   ],
+   [
+    94.5,
+    437
+   ],
+   [
+    120,
+    437
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "كِتَابٌ أُحْكِمَتْ آيَاتُهُ ثُمَّ فُصِّلَتْ"
+  ],
+  "tr": [
+   "\"Sebuah Kitab yang ayat-ayatnya",
+   "disusun rapi,",
+   "kemudian dijelaskan.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Hud, ayat 1",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Ash-Shilah (Ibnu Basykuwal).",
+  "next": {
+   "label": "EPISOD 369",
+   "lines": [
+    "Penulis",
+    "Ahkam al-Qur'an"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nDari Qairawan ke mimbar Cordoba."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tujuh, episod tiga ratus enam puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Makki bin Abi Thalib**, rahimahullah — mufassir dan imam qiraat Cordoba."
+  ],
+  [
+   "Anak qairawan",
+   "0:21–0:42",
+   "Beliau lahir di Qairawan pada tahun tiga ratus lima puluh lima Hijrah, dan ke Mesir belajar qiraat serta bahasa sejak usia muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "355 H: Lahir di Qairawan. 393 H: Berhijrah ke Cordoba. 422 H: Runtuhnya khilafah Cordoba. 437 H: Makki wafat."
+  ],
+  [
+   "Ke makkah",
+   "0:42–0:56",
+   "Beliau menunaikan haji berkali-kali dan bermukim di Makkah, kemudian kembali ke Qairawan mengajar."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu Ghalbun, Abu Bakr al-Udfuwi. Antara murid beliau: Ibnu 'Abd al-Barr (sezaman), Abu 'Amr ad-Dani (sezaman)."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Ke cordoba",
+   "1:00–1:20",
+   "Beliau berhijrah ke Andalus dan menjadi imam serta khatib Masjid Besar Cordoba, mengajar qiraat dan tafsir."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Makki bin Abi Thalib dikenali dengan doa yang mustajab, dan menulis lebih 80 karya dalam ilmu al-Qur'an, qiraat dan bahasa."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya al-Qur'an ini diturunkan atas tujuh huruf, maka bacalah yang mudah daripadanya.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Karya",
+   "1:20–1:34",
+   "Beliau mengarang al-Hidayah ila Bulugh an-Nihayah dalam tafsir, Musykil I'rab al-Qur'an, dan kitab-kitab qiraat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau dikenali dengan doa yang mustajab, dan wafat di Cordoba pada tahun empat ratus tiga puluh tujuh Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Berhijrah demi menyebarkan ilmu 2. Menguasai al-Qur'an dari segala sudut 3. Doa dan amal bersama ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sebuah Kitab yang ayat-ayatnya disusun rapi, kemudian dijelaskan.\"* / /\nEpisod seterusnya: penulis Ahkam al-Qur'an."
+  ]
+ ],
+ "pron": "**Makki** (Mak-ki), **Qairawan** (Qai-ra-wan), **al-Hidayah** (al-Hi-da-yah).",
+ "notes": [
+  "Makki bin Abi Thalib; lahir 355 H di Qairawan; wafat 437 H di Cordoba.",
+  "Bilangan karya (lebih 80) mengikut catatan Ibnu Basykuwal; mohon disemak.",
+  "Ibnu 'Abd al-Barr dan ad-Dani ialah tokoh sezaman, bukan murid khusus.",
+  "Hadis 'Al-Qur'an diturunkan atas tujuh huruf' riwayat al-Bukhari dan Muslim. Ayat Hud 1."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nDari Qairawan ke mimbar Masjid Cordoba: mufassir dan imam qiraat Andalus.\n\nInilah Imam Makki bin Abi Thalib rahimahullah.\n\n\"Sebuah Kitab yang ayat-ayatnya disusun rapi, kemudian dijelaskan.\" (Surah Hud, ayat 1)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya al-Qur'an ini diturunkan atas tujuh huruf, maka bacalah yang mudah daripadanya.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Ash-Shilah (Ibnu Basykuwal).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 37 · Episod 368\nIkuti untuk episod seterusnya.\n\n#makkibinabithalib #tafsir #qiraat #cordoba #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam al-Qur'an di Cordoba: Makki bin Abi Thalib rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di Qairawan lahirlah Makki bin Abi Thalib, lalu menuntut ilmu hingga ke Makkah.\n\nSyahdan berhijrahlah dia ke Andalus, menjadi khatib Masjid Cordoba.\n\nHatta dikarangnya tafsir dan kitab qiraat yang masyhur.\n\n\"Sebuah Kitab yang ayat-ayatnya disusun rapi, kemudian dijelaskan.\"\n\nMengenal Ulama Dunia · Musim 37 · Episod 368\n#makki #hikayatulama #mengenalulama #tafsir #andalus"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 368",
+  "ar": "مكي بن أبي طالب القيسي",
+  "t1": "Imam ",
+  "t2": "Makki bin Abi Thalib",
+  "tag": "Imam al-Qur'an di Cordoba",
+  "years": "355 – 437 H",
+  "doa": "rahimahullah",
+  "cam": [
+   17.52,
+   29.35,
+   570
+  ],
+  "hl": [
+   "788",
+   "818",
+   "682",
+   "724"
+  ],
+  "pts": {
+   "Qairawan": [
+    10.1,
+    35.68
+   ],
+   "Mesir": [
+    31.25,
+    30.05
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Cordoba": [
+    -4.78,
+    37.88
+   ]
+  },
+  "route": [
+   "Qairawan",
+   "Mesir",
+   "Makkah",
+   "Cordoba"
+  ],
+  "star": "Cordoba",
+  "off": {
+   "Qairawan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Mesir": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Cordoba": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

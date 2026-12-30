@@ -1,0 +1,654 @@
+{
+ "v": 2,
+ "n": 372,
+ "slug": "ep372-imam-al-biqai",
+ "epLabel": "MUSIM 37 · EPISOD 372",
+ "epTitle": "Episod 372",
+ "seriesSub": "Musim ketiga puluh tujuh · khazanah Tafsir al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Biqa'i",
+  "sub": "rahimahullah · Penulis Nazhm ad-Durar",
+  "medal": "البقاعي",
+  "bioAr": "إبراهيم بن عمر البقاعي"
+ },
+ "fullname": "Burhanuddin Abu al-Hasan Ibrahim bin 'Umar al-Biqa'i",
+ "bio": [
+  [
+   "Nama",
+   "Ibrahim bin 'Umar"
+  ],
+  [
+   "Lahir",
+   "809 H · Lembah Biqa'"
+  ],
+  [
+   "Wafat",
+   "885 H · Damsyik"
+  ],
+  [
+   "Guru",
+   "Ibnu Hajar al-'Asqalani"
+  ],
+  [
+   "Kitab",
+   "Nazhm ad-Durar"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Setiap ayat",
+   "bersambung",
+   "dengan ayat sebelumnya."
+  ],
+  "globe": [
+   46.0,
+   28.9
+  ],
+  "points": [
+   [
+    35.95,
+    33.85
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    35.95,
+    33.85
+   ],
+   "label": "Lembah Biqa' · tempat lahir",
+   "hl": "422"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · menuntut ilmu",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · berguru Ibnu Hajar",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · wafat 885 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   46.0,
+   28.9,
+   330
+  ],
+  [
+   12.2,
+   40.98,
+   31.38,
+   330
+  ],
+  [
+   13.6,
+   35.95,
+   34.3,
+   330
+  ],
+  [
+   14.8,
+   35.95,
+   34.3,
+   5600
+  ],
+  [
+   41.4,
+   35.95,
+   34.3,
+   5700
+  ],
+  [
+   42.4,
+   36.12,
+   33.68,
+   4800
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   60.2,
+   33.77,
+   31.78,
+   1848
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   94.8,
+   33.77,
+   31.78,
+   1848
+  ],
+  [
+   95.6,
+   36.29,
+   33.96,
+   5400
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "LEMBAH BIQA'",
+   "items": [
+    [
+     21.5,
+     "Lahir di lembah Biqa', 809 H"
+    ],
+    [
+     29.9,
+     "★ Keluarganya dibunuh dalam serangan, 821 H"
+    ],
+    [
+     38.4,
+     "Selamat dan berpindah ke Damsyik"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar al-Qur'an dan qiraat di Damsyik"
+    ],
+    [
+     48.2,
+     "Ke Kaherah, berguru kepada Ibnu Hajar"
+    ],
+    [
+     52.8,
+     "Ikut berjihad di laut menentang tentera Salib"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "NAZHM AD-DURAR",
+   "items": [
+    [
+     61.8,
+     "★ Tafsir tentang hubungan antara ayat dan surah"
+    ],
+    [
+     69.1,
+     "Ditulis selama ±14 tahun"
+    ],
+    [
+     76.4,
+     "Setiap ayat bersambung dengan sebelumnya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DIUJI",
+   "items": [
+    [
+     80.5,
+     "Dikritik kerana menukil kitab terdahulu"
+    ],
+    [
+     85.5,
+     "Untuk menjawab Ahli Kitab"
+    ],
+    [
+     90.4,
+     "★ Bersabar dan menulis pembelaan"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Kembali ke Damsyik"
+    ],
+    [
+     98.8,
+     "Wafat di Damsyik, 885 H"
+    ],
+    [
+     103.2,
+     "★ Imam ilmu munasabah al-Qur'an"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "809 H",
+     "Lahir di lembah Biqa'",
+     1
+    ],
+    [
+     "821 H",
+     "Keluarganya dibunuh"
+    ],
+    [
+     "852 H",
+     "Wafat Ibnu Hajar, gurunya"
+    ],
+    [
+     "885 H",
+     "Al-Biqa'i wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu Hajar al-'Asqalani|Kaherah",
+    "Ibnu al-Jazari|Damsyik"
+   ],
+   "murid": [
+    "Penuntut di Kaherah|Kaherah",
+    "Penuntut di Damsyik|Damsyik"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Biqa'i menulis Nazhm ad-Durar tentang hubungan antara ayat dan surah dalam al-Qur'an, dan mengambil masa kira-kira empat belas tahun.",
+   "src": "— Adh-Dhau' al-Lami' (as-Sakhawi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "نظم الدرر في تناسب الآيات والسور",
+   "tr": "\"Susunan mutiara dalam hubungan antara ayat dan surah.\"",
+   "src": "Al-Biqa'i"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "وَمَا أُعْطِيَ أَحَدٌ عَطَاءً|خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ",
+   "tr": "\"Tidaklah seseorang diberi pemberian yang lebih baik dan lebih luas daripada kesabaran.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "نظم الدرر",
+     "Nazhm ad-Durar",
+     "Munasabah al-Qur'an",
+     0
+    ],
+    [
+     "مصاعد النظر",
+     "Masha'id an-Nazhar",
+     "Maksud surah-surah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Musibah tidak memadam semangat ilmu",
+    "Al-Qur'an tersusun dengan hikmah",
+    "Sabar ketika dikritik"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 809,
+  "end": 885,
+  "unit": "H",
+  "markers": [
+   [
+    809,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    885,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   809,
+   821,
+   852,
+   885
+  ],
+  "keys": [
+   [
+    0,
+    809
+   ],
+   [
+    21,
+    809
+   ],
+   [
+    34,
+    821
+   ],
+   [
+    43.6,
+    840
+   ],
+   [
+    61.8,
+    852
+   ],
+   [
+    80.5,
+    861
+   ],
+   [
+    94.5,
+    885
+   ],
+   [
+    120,
+    885
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "بِلِسَانٍ عَرَبِيٍّ مُّبِينٍ"
+  ],
+  "tr": [
+   "\"Dengan bahasa Arab",
+   "yang jelas nyata.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah asy-Syu'ara', ayat 195",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Adh-Dhau' al-Lami' (as-Sakhawi).",
+  "next": {
+   "label": "EPISOD 373",
+   "lines": [
+    "Penulis separuh",
+    "Tafsir Jalalain"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nSetiap ayat bersambung dengan ayat sebelumnya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tujuh, episod tiga ratus tujuh puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Biqa'i**, rahimahullah — penulis Nazhm ad-Durar."
+  ],
+  [
+   "Lembah biqa'",
+   "0:21–0:42",
+   "Beliau lahir di lembah Biqa' pada tahun lapan ratus sembilan Hijrah. Keluarganya dibunuh dalam satu serangan, beliau selamat lalu berpindah ke Damsyik."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "809 H: Lahir di lembah Biqa'. 821 H: Keluarganya dibunuh. 852 H: Wafat Ibnu Hajar, gurunya. 885 H: Al-Biqa'i wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar al-Qur'an dan qiraat di Damsyik, lalu ke Kaherah berguru kepada Ibnu Hajar al-'Asqalani."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu Hajar al-'Asqalani, Ibnu al-Jazari. Antara murid beliau: Penuntut di Kaherah, Penuntut di Damsyik."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Nazhm ad-durar",
+   "1:00–1:20",
+   "Beliau menulis Nazhm ad-Durar, tafsir tentang hubungan antara ayat dan surah, selama kira-kira empat belas tahun."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Biqa'i menulis Nazhm ad-Durar tentang hubungan antara ayat dan surah dalam al-Qur'an, dan mengambil masa kira-kira empat belas tahun."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Tidaklah seseorang diberi pemberian yang lebih baik dan lebih luas daripada kesabaran.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Diuji",
+   "1:20–1:34",
+   "Beliau dikritik kerana menukil kitab terdahulu untuk menjawab Ahli Kitab, lalu bersabar dan menulis pembelaan."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau kembali ke Damsyik dan wafat di sana pada tahun lapan ratus lapan puluh lima Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Musibah tidak memadam semangat ilmu 2. Al-Qur'an tersusun dengan hikmah 3. Sabar ketika dikritik"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dengan bahasa Arab yang jelas nyata.\"* / /\nEpisod seterusnya: penulis separuh Tafsir Jalalain."
+  ]
+ ],
+ "pron": "**al-Biqa'i** (al-Bi-qa-'i), **Nazhm ad-Durar** (Nazhm ad-Du-rar), **munasabah** (mu-na-sa-bah).",
+ "notes": [
+  "Al-Biqa'i; lahir 809 H di Khirbat Ruha, lembah Biqa' (kini Lubnan); wafat 885 H di Damsyik.",
+  "Peristiwa pembunuhan keluarganya (821 H) dan tempoh ±14 tahun penulisan mengikut catatan umum; mohon disemak.",
+  "Hadis tentang kesabaran riwayat al-Bukhari dan Muslim. Ayat asy-Syu'ara' 195."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nYatim selepas serangan, murid Ibnu Hajar, dan penulis Nazhm ad-Durar tentang hubungan ayat-ayat al-Qur'an.\n\nInilah Imam al-Biqa'i rahimahullah.\n\n\"Dengan bahasa Arab yang jelas nyata.\" (Surah asy-Syu'ara', ayat 195)\n\nSabda Rasulullah ﷺ: \"Tidaklah seseorang diberi pemberian yang lebih baik dan lebih luas daripada kesabaran.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Adh-Dhau' al-Lami' (as-Sakhawi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 37 · Episod 372\nIkuti untuk episod seterusnya.\n\n#albiqai #nazhmaddurar #tafsir #munasabah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penyusun Mutiara Ayat: Imam al-Biqa'i rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di lembah Biqa' terbunuhlah keluarga seorang budak, hanya dia yang selamat.\n\nSyahdan menuntutlah dia ilmu hingga berguru kepada Ibnu Hajar.\n\nHatta ditulisnya tafsir tentang pertalian setiap ayat dan surah.\n\n\"Dengan bahasa Arab yang jelas nyata.\"\n\nMengenal Ulama Dunia · Musim 37 · Episod 372\n#biqai #hikayatulama #mengenalulama #tafsir #damsyik"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 372",
+  "ar": "إبراهيم بن عمر البقاعي",
+  "t1": "Imam ",
+  "t2": "al-Biqa'i",
+  "tag": "Penyusun Mutiara Ayat",
+  "years": "809 – 885 H",
+  "doa": "rahimahullah",
+  "cam": [
+   33.77,
+   31.65,
+   2300
+  ],
+  "hl": [
+   "422",
+   "760",
+   "818"
+  ],
+  "pts": {
+   "Biqa'": [
+    35.95,
+    33.85
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Kaherah": [
+    31.25,
+    30.05
+   ]
+  },
+  "route": [
+   "Biqa'",
+   "Damsyik",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Biqa'": [
+    -14,
+    8,
+    "right"
+   ],
+   "Damsyik": [
+    16,
+    8,
+    "left"
+   ],
+   "Kaherah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

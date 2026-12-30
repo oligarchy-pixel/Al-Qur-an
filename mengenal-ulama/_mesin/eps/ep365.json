@@ -1,0 +1,654 @@
+{
+ "v": 2,
+ "n": 365,
+ "slug": "ep365-abu-al-aliyah-ar-riyahi",
+ "epLabel": "MUSIM 37 · EPISOD 365",
+ "epTitle": "Episod 365",
+ "seriesSub": "Musim ketiga puluh tujuh · khazanah Tafsir al-Qur'an",
+ "name": {
+  "t1": "",
+  "t2": "Abu al-'Aliyah ar-Riyahi",
+  "sub": "rahimahullah · Tabi'in ahli tafsir Basrah",
+  "medal": "أبو العالية",
+  "bioAr": "رفيع بن مهران الرياحي"
+ },
+ "fullname": "Abu al-'Aliyah Rufai' bin Mihran ar-Riyahi al-Basri",
+ "bio": [
+  [
+   "Nama",
+   "Rufai' bin Mihran"
+  ],
+  [
+   "Asal",
+   "Basrah"
+  ],
+  [
+   "Wafat",
+   "90 H · Basrah"
+  ],
+  [
+   "Guru",
+   "Ubay bin Ka'b"
+  ],
+  [
+   "Bidang",
+   "Qiraat, tafsir"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Ibnu 'Abbas",
+   "mendudukkannya",
+   "di atas katil."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · berguru kepada sahabat",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · menetap",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · bersama Ibnu 'Abbas",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · wafat 90 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   42.4,
+   43.7,
+   27.48,
+   1232
+  ],
+  [
+   43.6,
+   47.8,
+   30.95,
+   5500
+  ],
+  [
+   59.4,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   60.2,
+   43.81,
+   25.96,
+   1065
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   43.81,
+   25.96,
+   1065
+  ],
+  [
+   95.6,
+   47.8,
+   30.95,
+   5400
+  ],
+  [
+   120,
+   47.8,
+   30.95,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "HAMBA YANG MERDEKA",
+   "items": [
+    [
+     21.5,
+     "Hamba seorang wanita Bani Riyah"
+    ],
+    [
+     29.9,
+     "Dimerdekakan oleh tuannya"
+    ],
+    [
+     38.4,
+     "Memeluk Islam di zaman Abu Bakr"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BELAJAR AL-QUR'AN",
+   "items": [
+    [
+     43.6,
+     "★ Membaca al-Qur'an kepada Ubay bin Ka'b"
+    ],
+    [
+     48.2,
+     "Belajar dengan 'Umar dan Zaid bin Tsabit"
+    ],
+    [
+     52.8,
+     "Mengkhatam di hadapan para sahabat"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DI ATAS KATIL",
+   "items": [
+    [
+     61.8,
+     "★ Ibnu 'Abbas mendudukkannya di atas katil"
+    ],
+    [
+     69.1,
+     "Sedang pembesar Quraisy duduk di bawah"
+    ],
+    [
+     76.4,
+     "Ibnu 'Abbas: ilmu menambah kemuliaan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TAFSIR",
+   "items": [
+    [
+     80.5,
+     "Tafsirnya diriwayatkan ar-Rabi' bin Anas"
+    ],
+    [
+     85.5,
+     "Dinukil ath-Thabari dan Ibnu Abi Hatim"
+    ],
+    [
+     90.4,
+     "Guru qiraat di Basrah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Basrah, 90 H"
+    ],
+    [
+     98.8,
+     "Terkenal dengan ibadah dan wara'"
+    ],
+    [
+     103.2,
+     "★ Tabi'in besar ahli tafsir"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±11 H",
+     "Memeluk Islam",
+     1
+    ],
+    [
+     "23 H",
+     "Wafat 'Umar"
+    ],
+    [
+     "68 H",
+     "Wafat Ibnu 'Abbas"
+    ],
+    [
+     "90 H",
+     "Abu al-'Aliyah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ubay bin Ka'b|Madinah",
+    "'Abdullah bin 'Abbas|Makkah"
+   ],
+   "murid": [
+    "Ar-Rabi' bin Anas|Basrah",
+    "Qatadah|Basrah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu 'Abbas pernah mendudukkan Abu al-'Aliyah di atas katilnya, sedang pembesar Quraisy duduk di bawah, lalu berkata: Beginilah ilmu menambah kemuliaan.",
+   "src": "— Siyar A'lam an-Nubala'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IBNU 'ABBAS",
+   "ar": "هكذا العلم يزيد الشريف شرفا",
+   "tr": "\"Beginilah ilmu menambah kemuliaan orang yang mulia.\"",
+   "src": "'Abdullah bin 'Abbas (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+   "tr": "\"Sebaik-baik kamu ialah orang yang belajar al-Qur'an dan mengajarkannya.\"",
+   "src": "— Hadis riwayat al-Bukhari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "تفسير|أبي العالية",
+     "Riwayat Tafsir",
+     "Melalui ar-Rabi' bin Anas",
+     0
+    ],
+    [
+     "قراءة|أبي العالية",
+     "Qiraat",
+     "Daripada Ubay bin Ka'b",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu mengangkat darjat",
+    "Belajar al-Qur'an daripada ahlinya",
+    "Menghormati penuntut ilmu"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 11,
+  "end": 90,
+  "unit": "H",
+  "markers": [
+   [
+    11,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    90,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   11,
+   23,
+   68,
+   90
+  ],
+  "keys": [
+   [
+    0,
+    11
+   ],
+   [
+    21,
+    11
+   ],
+   [
+    34,
+    23
+   ],
+   [
+    43.6,
+    40
+   ],
+   [
+    61.8,
+    68
+   ],
+   [
+    80.5,
+    80
+   ],
+   [
+    94.5,
+    90
+   ],
+   [
+    120,
+    90
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَن يُؤْتَ الْحِكْمَةَ فَقَدْ أُوتِيَ خَيْرًا كَثِيرًا"
+  ],
+  "tr": [
+   "\"Sesiapa yang diberi hikmah,",
+   "sungguh dia telah diberi",
+   "kebaikan yang banyak.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Baqarah, ayat 269",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli).",
+  "next": {
+   "label": "EPISOD 366",
+   "lines": [
+    "Penulis tafsir",
+    "bil-ma'tsur"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nIbnu 'Abbas mendudukkannya di atas katil."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tujuh, episod tiga ratus enam puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Abu al-'Aliyah ar-Riyahi**, rahimahullah — tabi'in ahli tafsir Basrah."
+  ],
+  [
+   "Hamba yang merdeka",
+   "0:21–0:42",
+   "Beliau hamba seorang wanita Bani Riyah yang memerdekakannya. Beliau memeluk Islam di zaman Abu Bakr."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±11 H: Memeluk Islam. 23 H: Wafat 'Umar. 68 H: Wafat Ibnu 'Abbas. 90 H: Abu al-'Aliyah wafat."
+  ],
+  [
+   "Belajar al-qur'an",
+   "0:42–0:56",
+   "Beliau membaca al-Qur'an kepada Ubay bin Ka'b, dan belajar dengan 'Umar dan Zaid bin Tsabit."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ubay bin Ka'b, 'Abdullah bin 'Abbas. Antara murid beliau: Ar-Rabi' bin Anas, Qatadah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Di atas katil",
+   "1:00–1:20",
+   "Ibnu 'Abbas mendudukkannya di atas katil, sedang pembesar Quraisy di bawah, lalu berkata, beginilah ilmu menambah kemuliaan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu 'Abbas pernah mendudukkan Abu al-'Aliyah di atas katilnya, sedang pembesar Quraisy duduk di bawah, lalu berkata: Beginilah ilmu menambah kemuliaan."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sebaik-baik kamu ialah orang yang belajar al-Qur'an dan mengajarkannya.\" (Hadis riwayat al-Bukhari)"
+  ],
+  [
+   "Tafsir",
+   "1:20–1:34",
+   "Tafsirnya diriwayatkan oleh ar-Rabi' bin Anas, dan dinukil ath-Thabari serta Ibnu Abi Hatim. Beliau guru qiraat di Basrah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Basrah pada tahun sembilan puluh Hijrah, terkenal dengan ibadah dan wara'."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Ilmu mengangkat darjat 2. Belajar al-Qur'an daripada ahlinya 3. Menghormati penuntut ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"* / /\nEpisod seterusnya: penulis tafsir bil-ma'tsur."
+  ]
+ ],
+ "pron": "**Abu al-'Aliyah** (A-bul 'A-li-yah), **Rufai'** (Ru-fai'), **ar-Riyahi** (ar-Ri-ya-hi).",
+ "notes": [
+  "Abu al-'Aliyah; tahun lahir tidak diketahui; masuk Islam sekitar dua tahun selepas wafat Nabi ﷺ (garis masa menggunakan anggaran); wafat 90 H (ada yang menyebut 93 H).",
+  "Kisah katil Ibnu 'Abbas dinukil dalam Siyar; lafaz quote ialah maksud.",
+  "Hadis 'Sebaik-baik kamu ialah yang belajar al-Qur'an dan mengajarkannya' riwayat al-Bukhari. Ayat al-Baqarah 269."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nTabi'in ahli tafsir Basrah, murid Ubay bin Ka'b, yang didudukkan Ibnu 'Abbas di atas katilnya.\n\nInilah Abu al-'Aliyah ar-Riyahi rahimahullah.\n\n\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\" (Surah al-Baqarah, ayat 269)\n\nSabda Rasulullah ﷺ: \"Sebaik-baik kamu ialah orang yang belajar al-Qur'an dan mengajarkannya.\" (Hadis riwayat al-Bukhari)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 37 · Episod 365\nIkuti untuk episod seterusnya.\n\n#abualaliyah #tafsir #tabiin #basrah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Hamba yang Didudukkan di Atas Katil: Abu al-'Aliyah rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula ada seorang hamba yang dimerdekakan, bernama Rufai' bin Mihran.\n\nSyahdan dibacanya al-Qur'an kepada Ubay bin Ka'b, sahabat Nabi ﷺ.\n\nHatta didudukkan Ibnu 'Abbas di atas katil, sedang pembesar di bawah.\n\n\"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak.\"\n\nMengenal Ulama Dunia · Musim 37 · Episod 365\n#abualaliyah #hikayatulama #mengenalulama #tafsir #basrah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 365",
+  "ar": "رفيع بن مهران الرياحي",
+  "t1": "",
+  "t2": "Abu al-'Aliyah ar-Riyahi",
+  "tag": "Tabi'in Ahli Tafsir Basrah",
+  "years": "W. 90 H",
+  "doa": "rahimahullah",
+  "cam": [
+   43.7,
+   25.66,
+   1514
+  ],
+  "hl": [
+   "682",
+   "368"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Basrah": [
+    47.8,
+    30.5
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Madinah",
+   "Basrah",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Basrah": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

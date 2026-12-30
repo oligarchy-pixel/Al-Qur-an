@@ -1,0 +1,666 @@
+{
+ "v": 2,
+ "n": 360,
+ "slug": "ep360-yaqut-al-hamawi",
+ "epLabel": "MUSIM 36 · EPISOD 360",
+ "epTitle": "Episod 360",
+ "seriesSub": "Musim ketiga puluh enam · penulis Sirah dan Sejarah",
+ "name": {
+  "t1": "",
+  "t2": "Yaqut al-Hamawi",
+  "sub": "rahimahullah · Penulis Mu'jam al-Buldan",
+  "medal": "ياقوت الحموي",
+  "bioAr": "ياقوت بن عبد الله الحموي"
+ },
+ "fullname": "Syihabuddin Abu 'Abdillah Yaqut bin 'Abdullah al-Hamawi ar-Rumi",
+ "bio": [
+  [
+   "Nama",
+   "Yaqut bin 'Abdullah"
+  ],
+  [
+   "Lahir",
+   "574 H · Rom"
+  ],
+  [
+   "Wafat",
+   "626 H · Halab"
+  ],
+  [
+   "Kitab",
+   "Mu'jam al-Buldan"
+  ],
+  [
+   "Asal-usul",
+   "Hamba yang dimerdekakan"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Dari hamba sahaya",
+   "menjadi pengarang",
+   "ensiklopedia dunia."
+  ],
+  "globe": [
+   42.5,
+   34.0
+  ],
+  "points": [
+   [
+    32.5,
+    39.0
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    32.5,
+    39.0
+   ],
+   "label": "Rom · tanah kelahiran",
+   "hl": "792"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · dijual dan dididik",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    61.83,
+    37.6
+   ],
+   "label": "Marw · perpustakaan besar",
+   "hl": "795"
+  },
+  "d": {
+   "ll": [
+    37.16,
+    36.2
+   ],
+   "label": "Halab · wafat 626 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   42.5,
+   34.0,
+   330
+  ],
+  [
+   12.2,
+   37.5,
+   36.5,
+   330
+  ],
+  [
+   13.6,
+   32.5,
+   39.45,
+   330
+  ],
+  [
+   14.8,
+   32.5,
+   39.45,
+   5600
+  ],
+  [
+   41.4,
+   32.5,
+   39.45,
+   5700
+  ],
+  [
+   42.4,
+   38.43,
+   36.16,
+   989
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   60.2,
+   53.09,
+   35.45,
+   750
+  ],
+  [
+   61.8,
+   61.83,
+   38.05,
+   5600
+  ],
+  [
+   94,
+   61.83,
+   38.05,
+   6000
+  ],
+  [
+   94.8,
+   49.49,
+   36.9,
+   561
+  ],
+  [
+   95.6,
+   37.16,
+   36.65,
+   5400
+  ],
+  [
+   120,
+   37.16,
+   36.65,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "DARI TANAH ROM",
+   "items": [
+    [
+     21.5,
+     "Lahir di tanah Rom, 574 H"
+    ],
+    [
+     29.9,
+     "★ Ditawan sejak kecil dan dijual di Baghdad"
+    ],
+    [
+     38.4,
+     "Dibeli pedagang 'Askar al-Hamawi"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DIDIDIK TUANNYA",
+   "items": [
+    [
+     43.6,
+     "Tuannya menyekolahkannya"
+    ],
+    [
+     48.2,
+     "Belajar bahasa, nahu dan khat"
+    ],
+    [
+     52.8,
+     "Mengembara berdagang untuk tuannya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MERDEKA",
+   "items": [
+    [
+     61.8,
+     "★ Dimerdekakan oleh tuannya"
+    ],
+    [
+     69.1,
+     "Menyalin dan menjual kitab"
+    ],
+    [
+     76.4,
+     "Mengembara ke Syam, Mesir, Parsi"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PERPUSTAKAAN MARW",
+   "items": [
+    [
+     80.5,
+     "Tiga tahun di perpustakaan Marw"
+    ],
+    [
+     85.5,
+     "Lari ketika tentera Mongol tiba, 616 H"
+    ],
+    [
+     90.4,
+     "★ Menulis Mu'jam al-Buldan dan Mu'jam al-Udaba'"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Menetap di Halab"
+    ],
+    [
+     98.8,
+     "Wafat di Halab, 626 H"
+    ],
+    [
+     103.2,
+     "★ Kamus negeri-negeri paling lengkap"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "574 H",
+     "Lahir di tanah Rom",
+     1
+    ],
+    [
+     "616 H",
+     "Lari dari Marw kerana Mongol"
+    ],
+    [
+     "621 H",
+     "Menyempurnakan Mu'jam al-Buldan"
+    ],
+    [
+     "626 H",
+     "Yaqut wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Askar al-Hamawi (tuannya)|Baghdad",
+    "Ulama nahu|Baghdad"
+   ],
+   "murid": [
+    "Ibnu Khallikan|Erbil",
+    "Al-Qifthi (sahabatnya)|Halab"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Yaqut ditawan sejak kecil dan dijual sebagai hamba di Baghdad. Tuannya mendidik lalu memerdekakannya, dan dia menjadi pengarang kamus negeri-negeri paling terkenal.",
+   "src": "— Wafayat al-A'yan"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "معجم البلدان",
+   "tr": "\"Kamus negeri-negeri\" — ribuan kota, gunung dan sungai disusun mengikut huruf.",
+   "src": "Yaqut al-Hamawi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ|أَوْ عَابِرُ سَبِيلٍ",
+   "tr": "\"Jadilah engkau di dunia seperti orang asing atau pengembara yang lalu.\"",
+   "src": "— Hadis riwayat al-Bukhari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "معجم البلدان",
+     "Mu'jam al-Buldan",
+     "Kamus negeri",
+     0
+    ],
+    [
+     "معجم الأدباء",
+     "Mu'jam al-Udaba'",
+     "Biografi sasterawan",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Asal-usul tidak menghalang kemuliaan",
+    "Ilmu memerdekakan jiwa",
+    "Mengembara untuk mengenal ciptaan Allah"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 574,
+  "end": 626,
+  "unit": "H",
+  "markers": [
+   [
+    574,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    626,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   574,
+   616,
+   621,
+   626
+  ],
+  "keys": [
+   [
+    0,
+    574
+   ],
+   [
+    21,
+    574
+   ],
+   [
+    34,
+    590
+   ],
+   [
+    43.6,
+    605
+   ],
+   [
+    61.8,
+    616
+   ],
+   [
+    80.5,
+    621
+   ],
+   [
+    94.5,
+    626
+   ],
+   [
+    120,
+    626
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "sejarah Islam"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "قُلْ سِيرُوا فِي الْأَرْضِ فَانظُرُوا كَيْفَ بَدَأَ الْخَلْقَ"
+  ],
+  "tr": [
+   "\"Katakanlah: Berjalanlah di muka bumi,",
+   "lalu perhatikanlah bagaimana",
+   "Allah memulakan penciptaan.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-'Ankabut, ayat 20",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli). Mu'jam al-Buldan (mukadimah).",
+  "next": {
+   "label": "EPISOD 361",
+   "lines": [
+    "Penulis biografi",
+    "dari Erbil"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nDari hamba sahaya menjadi pengarang ensiklopedia dunia."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh enam, episod tiga ratus enam puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Yaqut al-Hamawi**, rahimahullah — penulis Mu'jam al-Buldan."
+  ],
+  [
+   "Dari tanah rom",
+   "0:21–0:42",
+   "Beliau lahir di tanah Rom pada tahun lima ratus tujuh puluh empat Hijrah, ditawan sejak kecil dan dijual sebagai hamba di Baghdad."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "574 H: Lahir di tanah Rom. 616 H: Lari dari Marw kerana Mongol. 621 H: Menyempurnakan Mu'jam al-Buldan. 626 H: Yaqut wafat."
+  ],
+  [
+   "Dididik tuannya",
+   "0:42–0:56",
+   "Tuannya, seorang pedagang, menyekolahkannya. Beliau belajar bahasa, nahu dan khat, lalu mengembara berdagang untuk tuannya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Askar al-Hamawi (tuannya), Ulama nahu. Antara murid beliau: Ibnu Khallikan, Al-Qifthi (sahabatnya)."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta sejarah Islam."
+  ],
+  [
+   "Merdeka",
+   "1:00–1:20",
+   "Tuannya memerdekakannya. Beliau hidup dengan menyalin dan menjual kitab, mengembara ke Syam, Mesir dan Parsi."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Yaqut ditawan sejak kecil dan dijual sebagai hamba di Baghdad. Tuannya mendidik lalu memerdekakannya, dan dia menjadi pengarang kamus negeri-negeri paling terkenal."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Jadilah engkau di dunia seperti orang asing atau pengembara yang lalu.\" (Hadis riwayat al-Bukhari)"
+  ],
+  [
+   "Perpustakaan marw",
+   "1:20–1:34",
+   "Beliau menghabiskan masa di perpustakaan Marw, lalu lari ketika tentera Mongol tiba. Beliau menulis Mu'jam al-Buldan dan Mu'jam al-Udaba'."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Halab pada tahun enam ratus dua puluh enam Hijrah. Kitabnya kamus negeri-negeri paling lengkap."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Asal-usul tidak menghalang kemuliaan 2. Ilmu memerdekakan jiwa 3. Mengembara untuk mengenal ciptaan Allah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Katakanlah: Berjalanlah di muka bumi, lalu perhatikanlah bagaimana Allah memulakan penciptaan.\"* / /\nEpisod seterusnya: penulis biografi dari Erbil."
+  ]
+ ],
+ "pron": "**Yaqut** (Ya-qut), **al-Hamawi** (al-Ha-ma-wi), **Mu'jam al-Buldan** (Mu'-jam al-Bul-dan).",
+ "notes": [
+  "Yaqut al-Hamawi; lahir 574 H (ada yang menyebut 575 H) di tanah Rom; wafat 626 H di Halab.",
+  "Nisbah al-Hamawi kepada tuannya 'Askar al-Hamawi, bukan kota Hama tempat lahirnya.",
+  "Tempoh di perpustakaan Marw ialah anggaran. Hadis 'Jadilah engkau di dunia seperti orang asing…' riwayat al-Bukhari. Ayat al-'Ankabut 20."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nDari hamba sahaya menjadi pengarang Mu'jam al-Buldan, kamus negeri-negeri yang paling terkenal.\n\nInilah Yaqut al-Hamawi rahimahullah.\n\n\"Katakanlah: Berjalanlah di muka bumi, lalu perhatikanlah bagaimana Allah memulakan penciptaan.\" (Surah al-'Ankabut, ayat 20)\n\nSabda Rasulullah ﷺ: \"Jadilah engkau di dunia seperti orang asing atau pengembara yang lalu.\" (Hadis riwayat al-Bukhari)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Wafayat al-A'yan (Ibnu Khallikan); al-A'lam (az-Zirikli). Mu'jam al-Buldan (mukadimah).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 36 · Episod 360\nIkuti untuk episod seterusnya.\n\n#yaqutalhamawi #mujamalbuldan #geografi #sejarahislam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Hamba yang Menjadi Pengarang: Yaqut al-Hamawi rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula ditawanlah seorang kanak-kanak dari negeri Rom, lalu dijual di Baghdad.\n\nSyahdan tuannya mendidik dan memerdekakannya, maka mengembaralah dia ke serata negeri.\n\nHatta ditulisnya kamus negeri-negeri yang masyhur hingga kini.\n\n\"Katakanlah: Berjalanlah di muka bumi, lalu perhatikanlah bagaimana Allah memulakan penciptaan.\"\n\nMengenal Ulama Dunia · Musim 36 · Episod 360\n#yaqut #hikayatulama #mengenalulama #geografi #sejarah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 360",
+  "ar": "ياقوت بن عبد الله الحموي",
+  "t1": "",
+  "t2": "Yaqut al-Hamawi",
+  "tag": "Hamba yang Menjadi Pengarang",
+  "years": "574 – 626 H",
+  "doa": "rahimahullah",
+  "cam": [
+   47.16,
+   35.86,
+   803
+  ],
+  "hl": [
+   "792",
+   "368",
+   "795",
+   "760"
+  ],
+  "pts": {
+   "Anatolia": [
+    32.5,
+    39.0
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Marw": [
+    61.83,
+    37.6
+   ],
+   "Halab": [
+    37.16,
+    36.2
+   ]
+  },
+  "route": [
+   "Anatolia",
+   "Baghdad",
+   "Marw",
+   "Halab"
+  ],
+  "star": "Halab",
+  "off": {
+   "Anatolia": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Marw": [
+    0,
+    -24,
+    "center"
+   ],
+   "Halab": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

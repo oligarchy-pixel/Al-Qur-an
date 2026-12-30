@@ -1,0 +1,656 @@
+{
+ "v": 2,
+ "n": 376,
+ "slug": "ep376-muhammad-bin-wasi",
+ "epLabel": "MUSIM 38 · EPISOD 376",
+ "epTitle": "Episod 376",
+ "seriesSub": "Musim ketiga puluh lapan · ahli Zuhud Generasi Salaf",
+ "name": {
+  "t1": "",
+  "t2": "Muhammad bin Wasi'",
+  "sub": "rahimahullah · Jarinya lebih baik daripada seratus ribu pedang",
+  "medal": "محمد بن واسع",
+  "bioAr": "محمد بن واسع الأزدي"
+ },
+ "fullname": "Abu Bakr Muhammad bin Wasi' bin Jabir al-Azdi al-Basri",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Wasi'"
+  ],
+  [
+   "Asal",
+   "Basrah"
+  ],
+  [
+   "Wafat",
+   "123 H · Basrah"
+  ],
+  [
+   "Medan",
+   "Khurasan, Ma Wara' an-Nahr"
+  ],
+  [
+   "Sifat",
+   "Tawadhu', zuhud"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Satu jari",
+   "lebih baik daripada",
+   "seratus ribu pedang."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.8,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    61.83,
+    37.6
+   ],
+   "label": "Khurasan · bersama tentera Qutaibah",
+   "hl": "795"
+  },
+  "c": {
+   "ll": [
+    64.42,
+    39.77
+   ],
+   "label": "Ma Wara' an-Nahr · medan jihad",
+   "hl": "860"
+  },
+  "d": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · wafat 123 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.8,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.8,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.8,
+   30.95,
+   5700
+  ],
+  [
+   42.4,
+   54.81,
+   34.05,
+   846
+  ],
+  [
+   43.6,
+   61.83,
+   38.05,
+   5500
+  ],
+  [
+   59.4,
+   61.83,
+   38.05,
+   5600
+  ],
+  [
+   60.2,
+   63.12,
+   38.69,
+   2788
+  ],
+  [
+   61.8,
+   64.42,
+   40.22,
+   5600
+  ],
+  [
+   94,
+   64.42,
+   40.22,
+   6000
+  ],
+  [
+   94.8,
+   56.11,
+   35.14,
+   713
+  ],
+  [
+   95.6,
+   47.8,
+   30.95,
+   5400
+  ],
+  [
+   120,
+   47.8,
+   30.95,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, kabilah al-Azd"
+    ],
+    [
+     29.9,
+     "Berguru kepada Anas bin Malik"
+    ],
+    [
+     38.4,
+     "Dan al-Hasan al-Basri"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERSAMA TENTERA",
+   "items": [
+    [
+     43.6,
+     "Menyertai tentera Qutaibah bin Muslim"
+    ],
+    [
+     48.2,
+     "Ke Khurasan dan Ma Wara' an-Nahr"
+    ],
+    [
+     52.8,
+     "Berjihad dengan doa dan pedang"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "JARI YANG BERDOA",
+   "items": [
+    [
+     61.8,
+     "★ Qutaibah mencarinya sebelum perang"
+    ],
+    [
+     69.1,
+     "Didapati sedang berdoa mengangkat jari"
+    ],
+    [
+     76.4,
+     "★ Jarinya lebih baik daripada seratus ribu pedang"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TAWADHU'",
+   "items": [
+    [
+     80.5,
+     "Menolak jawatan qadhi"
+    ],
+    [
+     85.5,
+     "Tidak suka dipuji"
+    ],
+    [
+     90.4,
+     "Menangis malam hari"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Basrah, 123 H"
+    ],
+    [
+     98.8,
+     "Dikenali sebagai 'Zainul Qurra'"
+    ],
+    [
+     103.2,
+     "★ Ahli zuhud dan mujahid"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±50 H",
+     "Lahir",
+     1
+    ],
+    [
+     "86 H",
+     "Qutaibah ke Khurasan"
+    ],
+    [
+     "93 H",
+     "Pembukaan Samarkand"
+    ],
+    [
+     "123 H",
+     "Muhammad bin Wasi' wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Anas bin Malik|Basrah",
+    "Al-Hasan al-Basri|Basrah"
+   ],
+   "murid": [
+    "Hammad bin Salamah|Basrah",
+    "Malik bin Dinar (sahabat)|Basrah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Sebelum perang, panglima Qutaibah mencari Muhammad bin Wasi' dan mendapatinya sedang berdoa. Qutaibah berkata: Jari itu lebih aku sukai daripada seratus ribu pedang yang terhunus.",
+   "src": "— Siyar A'lam an-Nubala'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA QUTAIBAH",
+   "ar": "تلك الإصبع أحب إلي من مائة ألف سيف شهير",
+   "tr": "\"Jari itu lebih aku sukai daripada seratus ribu pedang yang terhunus.\"",
+   "src": "Qutaibah bin Muslim"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ إِلَّا رَفَعَهُ اللَّهُ",
+   "tr": "\"Tidaklah seseorang merendah diri kerana Allah, melainkan Allah mengangkatnya.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "أقواله",
+     "Kata-katanya",
+     "Dalam Hilyah al-Auliya'",
+     0
+    ],
+    [
+     "رواياته في|صحيح مسلم",
+     "Riwayatnya",
+     "Dalam Shahih Muslim",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Doa ialah senjata orang beriman",
+    "Tawadhu' walaupun berjasa",
+    "Ilmu, ibadah dan jihad bersama"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 50,
+  "end": 123,
+  "unit": "H",
+  "markers": [
+   [
+    50,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    123,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   50,
+   86,
+   93,
+   123
+  ],
+  "keys": [
+   [
+    0,
+    50
+   ],
+   [
+    21,
+    50
+   ],
+   [
+    34,
+    70
+   ],
+   [
+    43.6,
+    86
+   ],
+   [
+    61.8,
+    93
+   ],
+   [
+    80.5,
+    105
+   ],
+   [
+    94.5,
+    123
+   ],
+   [
+    120,
+    123
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika hati tuan-tuan",
+  "rindu kepada Allah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ"
+  ],
+  "tr": [
+   "\"Sesungguhnya yang paling mulia",
+   "di antara kamu di sisi Allah",
+   "ialah yang paling bertakwa.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hujurat, ayat 13",
+  "ruj": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 377",
+   "lines": [
+    "Murid Abu Hanifah",
+    "yang zuhud"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nSatu jari lebih baik daripada seratus ribu pedang."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lapan, episod tiga ratus tujuh puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Muhammad bin Wasi'**, rahimahullah — jarinya lebih baik daripada seratus ribu pedang."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah dari kabilah al-Azd, dan berguru kepada Anas bin Malik serta al-Hasan al-Basri."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±50 H: Lahir. 86 H: Qutaibah ke Khurasan. 93 H: Pembukaan Samarkand. 123 H: Muhammad bin Wasi' wafat."
+  ],
+  [
+   "Bersama tentera",
+   "0:42–0:56",
+   "Beliau menyertai tentera Qutaibah bin Muslim ke Khurasan dan Ma Wara' an-Nahr, berjihad dengan doa dan pedang."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Anas bin Malik, Al-Hasan al-Basri. Antara murid beliau: Hammad bin Salamah, Malik bin Dinar (sahabat)."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika hati tuan-tuan rindu kepada Allah."
+  ],
+  [
+   "Jari yang berdoa",
+   "1:00–1:20",
+   "Sebelum perang, Qutaibah mencarinya dan mendapatinya berdoa mengangkat jari. Qutaibah berkata, jari itu lebih baik daripada seratus ribu pedang."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Sebelum perang, panglima Qutaibah mencari Muhammad bin Wasi' dan mendapatinya sedang berdoa. Qutaibah berkata: Jari itu lebih aku sukai daripada seratus ribu pedang yang terhunus."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Tidaklah seseorang merendah diri kerana Allah, melainkan Allah mengangkatnya.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Tawadhu'",
+   "1:20–1:34",
+   "Beliau menolak jawatan qadhi, tidak suka dipuji, dan menangis pada malam hari."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Basrah pada tahun seratus dua puluh tiga Hijrah, ahli zuhud dan mujahid."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Doa ialah senjata orang beriman 2. Tawadhu' walaupun berjasa 3. Ilmu, ibadah dan jihad bersama"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"* / /\nEpisod seterusnya: murid Abu Hanifah yang zuhud."
+  ]
+ ],
+ "pron": "**Wasi'** (Wa-si'), **Qutaibah** (Qu-tai-bah), **Ma Wara' an-Nahr** (Ma Wa-ra' an-Nahr).",
+ "notes": [
+  "Muhammad bin Wasi'; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 123 H di Basrah (ada yang menyebut 120 H).",
+  "Kata-kata Qutaibah dinukil dalam Siyar dan Hilyah.",
+  "Kisah penolakan jawatan qadhi mengikut catatan umum; mohon disemak.",
+  "Hadis 'Tidaklah seseorang merendah diri kerana Allah melainkan Allah mengangkatnya' riwayat Muslim. Ayat al-Hujurat 13."
+ ],
+ "refs": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nMujahid zuhud Basrah: jarinya yang berdoa lebih disukai Qutaibah daripada seratus ribu pedang.\n\nInilah Muhammad bin Wasi' rahimahullah.\n\n\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\" (Surah al-Hujurat, ayat 13)\n\nSabda Rasulullah ﷺ: \"Tidaklah seseorang merendah diri kerana Allah, melainkan Allah mengangkatnya.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 38 · Episod 376\nIkuti untuk episod seterusnya.\n\n#muhammadbinwasi #zuhud #doa #basrah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Jari yang Berdoa: Muhammad bin Wasi' rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di Basrah ada seorang alim lagi zuhud bernama Muhammad bin Wasi'.\n\nSyahdan sebelum perang didapati dia berdoa mengangkat jari.\n\nHatta berkatalah panglima: jari itu lebih baik daripada seratus ribu pedang.\n\n\"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa.\"\n\nMengenal Ulama Dunia · Musim 38 · Episod 376\n#muhammadbinwasi #hikayatulama #mengenalulama #zuhud #doa"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 376",
+  "ar": "محمد بن واسع الأزدي",
+  "t1": "",
+  "t2": "Muhammad bin Wasi'",
+  "tag": "Jari yang Berdoa",
+  "years": "W. 123 H",
+  "doa": "rahimahullah",
+  "cam": [
+   56.11,
+   34.84,
+   1218
+  ],
+  "hl": [
+   "368",
+   "795",
+   "860"
+  ],
+  "pts": {
+   "Basrah": [
+    47.8,
+    30.5
+   ],
+   "Khurasan": [
+    61.83,
+    37.6
+   ],
+   "Bukhara": [
+    64.42,
+    39.77
+   ]
+  },
+  "route": [
+   "Basrah",
+   "Khurasan",
+   "Bukhara"
+  ],
+  "star": "Bukhara",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Khurasan": [
+    0,
+    30,
+    "center"
+   ],
+   "Bukhara": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

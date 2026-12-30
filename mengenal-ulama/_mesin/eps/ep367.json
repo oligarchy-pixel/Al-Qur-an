@@ -1,0 +1,630 @@
+{
+ "v": 2,
+ "n": 367,
+ "slug": "ep367-imam-ats-tsalabi",
+ "epLabel": "MUSIM 37 · EPISOD 367",
+ "epTitle": "Episod 367",
+ "seriesSub": "Musim ketiga puluh tujuh · khazanah Tafsir al-Qur'an",
+ "name": {
+  "t1": "Imam ",
+  "t2": "ats-Tsa'labi",
+  "sub": "rahimahullah · Mufassir Naisabur",
+  "medal": "الثعلبي",
+  "bioAr": "أحمد بن محمد الثعلبي"
+ },
+ "fullname": "Abu Ishaq Ahmad bin Muhammad bin Ibrahim ats-Tsa'labi an-Naisaburi",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Muhammad"
+  ],
+  [
+   "Asal",
+   "Naisabur"
+  ],
+  [
+   "Wafat",
+   "427 H · Naisabur"
+  ],
+  [
+   "Kitab",
+   "Al-Kasyf wa al-Bayan"
+  ],
+  [
+   "Murid",
+   "Al-Wahidi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Mufassir",
+   "yang tafsirnya",
+   "dibaca berabad."
+  ],
+  "globe": [
+   68.8,
+   31.2
+  ],
+  "points": [
+   [
+    58.8,
+    36.21
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · tempat lahir",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · majlis tafsir",
+   "hl": "364"
+  },
+  "c": {
+   "ll": [
+    59.6,
+    36.3
+   ],
+   "label": "Khurasan · mengumpul riwayat",
+   "hl": "364"
+  },
+  "d": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · wafat 427 H",
+   "hl": "364"
+  }
+ },
+ "cams": [
+  [
+   0,
+   68.8,
+   31.2,
+   330
+  ],
+  [
+   12.2,
+   63.8,
+   33.7,
+   330
+  ],
+  [
+   13.6,
+   58.8,
+   36.66,
+   330
+  ],
+  [
+   14.8,
+   58.8,
+   36.66,
+   5600
+  ],
+  [
+   41.4,
+   58.8,
+   36.66,
+   5700
+  ],
+  [
+   43.6,
+   58.8,
+   36.66,
+   5500
+  ],
+  [
+   59.4,
+   58.8,
+   36.66,
+   5600
+  ],
+  [
+   60.2,
+   59.2,
+   36.25,
+   4800
+  ],
+  [
+   61.8,
+   59.6,
+   36.75,
+   5600
+  ],
+  [
+   94,
+   59.6,
+   36.75,
+   6000
+  ],
+  [
+   94.8,
+   59.2,
+   36.25,
+   4800
+  ],
+  [
+   95.6,
+   58.8,
+   36.66,
+   5400
+  ],
+  [
+   120,
+   58.8,
+   36.66,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK NAISABUR",
+   "items": [
+    [
+     21.5,
+     "Lahir di Naisabur"
+    ],
+    [
+     29.9,
+     "Kota ilmu di Khurasan"
+    ],
+    [
+     38.4,
+     "Tahun lahirnya tidak tercatat"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar bahasa, qiraat dan hadis"
+    ],
+    [
+     48.2,
+     "Mengumpul riwayat daripada ratusan guru"
+    ],
+    [
+     52.8,
+     "Mahir syair dan nahu"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AL-KASYF WA AL-BAYAN",
+   "items": [
+    [
+     61.8,
+     "★ Tafsir besar menghimpun pelbagai riwayat"
+    ],
+    [
+     69.1,
+     "Bahasa, qiraat, kisah dan hukum"
+    ],
+    [
+     76.4,
+     "Menjadi rujukan al-Baghawi"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KISAH PARA NABI",
+   "items": [
+    [
+     80.5,
+     "Mengarang 'Ara'is al-Majalis"
+    ],
+    [
+     85.5,
+     "Kisah para nabi"
+    ],
+    [
+     90.4,
+     "★ Gurunya kepada al-Wahidi (Episod 135)"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Naisabur, 427 H"
+    ],
+    [
+     98.8,
+     "Ulama menyaring riwayatnya"
+    ],
+    [
+     103.2,
+     "★ Imam tafsir di Khurasan"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±350 H",
+     "Lahir di Naisabur",
+     1
+    ],
+    [
+     "389 H",
+     "Bermula Ghaznawi di Khurasan"
+    ],
+    [
+     "±410 H",
+     "Menulis al-Kasyf"
+    ],
+    [
+     "427 H",
+     "Ats-Tsa'labi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Thahir bin Khuzaimah|Naisabur",
+    "Ibnu Fanjawaih|Naisabur"
+   ],
+   "murid": [
+    "Al-Wahidi|Naisabur",
+    "Ahli tafsir Khurasan|Naisabur"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Wahidi, murid ats-Tsa'labi, menulis tiga tafsir dan kitab Asbab an-Nuzul, banyak bersandar kepada ilmu yang diambil daripada gurunya.",
+   "src": "— Thabaqat al-Mufassirin"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "PUJIAN ULAMA",
+   "ar": "كان أوحد زمانه في علم القرآن",
+   "tr": "\"Beliau satu-satunya tokoh zamannya dalam ilmu al-Qur'an.\"",
+   "src": "Ibnu Khallikan (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "الْمَاهِرُ بِالْقُرْآنِ|مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ",
+   "tr": "\"Orang yang mahir membaca al-Qur'an bersama para malaikat yang mulia lagi taat.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الكشف|والبيان",
+     "Al-Kasyf wa al-Bayan",
+     "Tafsir",
+     0
+    ],
+    [
+     "عرائس|المجالس",
+     "'Ara'is al-Majalis",
+     "Kisah para nabi",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Murid meneruskan kerja guru",
+    "Menghimpun ilmu dengan luas",
+    "Menyaring riwayat sebelum menerima"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 350,
+  "end": 427,
+  "unit": "H",
+  "markers": [
+   [
+    350,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    427,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   350,
+   389,
+   427
+  ],
+  "keys": [
+   [
+    0,
+    350
+   ],
+   [
+    21,
+    350
+   ],
+   [
+    34,
+    370
+   ],
+   [
+    43.6,
+    389
+   ],
+   [
+    61.8,
+    410
+   ],
+   [
+    80.5,
+    420
+   ],
+   [
+    94.5,
+    427
+   ],
+   [
+    120,
+    427
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "al-Qur'an"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا"
+  ],
+  "tr": [
+   "\"Dan bacalah al-Qur'an",
+   "dengan tartil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Muzzammil, ayat 4",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Wafayat al-A'yan (Ibnu Khallikan).",
+  "next": {
+   "label": "EPISOD 368",
+   "lines": [
+    "Imam al-Qur'an",
+    "di Cordoba"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nMufassir yang tafsirnya dibaca berabad."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh tujuh, episod tiga ratus enam puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam ats-Tsa'labi**, rahimahullah — mufassir Naisabur."
+  ],
+  [
+   "Anak naisabur",
+   "0:21–0:42",
+   "Beliau lahir di Naisabur, kota ilmu di Khurasan. Tahun lahirnya tidak tercatat."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±350 H: Lahir di Naisabur. 389 H: Bermula Ghaznawi di Khurasan. ±410 H: Menulis al-Kasyf. 427 H: Ats-Tsa'labi wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau belajar bahasa, qiraat dan hadis, mengumpul riwayat daripada ramai guru, dan mahir syair serta nahu."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Thahir bin Khuzaimah, Ibnu Fanjawaih. Antara murid beliau: Al-Wahidi, Ahli tafsir Khurasan."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta al-Qur'an."
+  ],
+  [
+   "Al-kasyf wa al-bayan",
+   "1:00–1:20",
+   "Beliau menulis al-Kasyf wa al-Bayan, tafsir besar yang menghimpun bahasa, qiraat, kisah dan hukum, rujukan al-Baghawi."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Wahidi, murid ats-Tsa'labi, menulis tiga tafsir dan kitab Asbab an-Nuzul, banyak bersandar kepada ilmu yang diambil daripada gurunya."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Orang yang mahir membaca al-Qur'an bersama para malaikat yang mulia lagi taat.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Kisah para nabi",
+   "1:20–1:34",
+   "Beliau juga mengarang kisah para nabi, dan menjadi guru kepada al-Wahidi, mufassir besar Naisabur."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Naisabur pada tahun empat ratus dua puluh tujuh Hijrah. Ulama kemudian menyaring riwayatnya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Murid meneruskan kerja guru 2. Menghimpun ilmu dengan luas 3. Menyaring riwayat sebelum menerima"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan bacalah al-Qur'an dengan tartil.\"* / /\nEpisod seterusnya: imam al-Qur'an di Cordoba."
+  ]
+ ],
+ "pron": "**ats-Tsa'labi** (ats-Tsa'-la-bi), **al-Kasyf** (al-Kasyf), **Naisabur** (Nai-sa-bur).",
+ "notes": [
+  "Ats-Tsa'labi; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 427 H di Naisabur.",
+  "Tahun penulisan al-Kasyf dalam garis masa ialah anggaran.",
+  "Sebahagian ulama, antaranya Ibnu Taimiyyah, mengkritik riwayat lemah dan israiliyyat dalam tafsirnya.",
+  "Hadis 'Orang yang mahir membaca al-Qur'an bersama para malaikat…' riwayat al-Bukhari dan Muslim. Ayat al-Muzzammil 4."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli).",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nMufassir besar Naisabur, penulis al-Kasyf wa al-Bayan dan guru kepada al-Wahidi.\n\nInilah Imam ats-Tsa'labi rahimahullah.\n\n\"Dan bacalah al-Qur'an dengan tartil.\" (Surah al-Muzzammil, ayat 4)\n\nSabda Rasulullah ﷺ: \"Orang yang mahir membaca al-Qur'an bersama para malaikat yang mulia lagi taat.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Thabaqat al-Mufassirin (ad-Dawudi); al-A'lam (az-Zirikli). Wafayat al-A'yan (Ibnu Khallikan).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 37 · Episod 367\nIkuti untuk episod seterusnya.\n\n#atstsalabi #tafsir #naisabur #khurasan #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Mufassir Naisabur: Imam ats-Tsa'labi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di Naisabur ada seorang alim bernama Ahmad bin Muhammad ats-Tsa'labi.\n\nSyahdan dihimpunnya tafsir yang luas, bahasa, qiraat dan kisah.\n\nHatta muridnya al-Wahidi meneruskan jalan gurunya.\n\n\"Dan bacalah al-Qur'an dengan tartil.\"\n\nMengenal Ulama Dunia · Musim 37 · Episod 367\n#tsalabi #hikayatulama #mengenalulama #tafsir #naisabur"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 367",
+  "ar": "أحمد بن محمد الثعلبي",
+  "t1": "Imam ",
+  "t2": "ats-Tsa'labi",
+  "tag": "Mufassir Naisabur",
+  "years": "W. 427 H",
+  "doa": "rahimahullah",
+  "cam": [
+   59.2,
+   35.95,
+   12000
+  ],
+  "hl": [
+   "364"
+  ],
+  "pts": {
+   "Naisabur": [
+    58.8,
+    36.21
+   ],
+   "Khurasan": [
+    59.6,
+    36.3
+   ]
+  },
+  "route": [
+   "Naisabur",
+   "Khurasan"
+  ],
+  "star": "Khurasan",
+  "off": {
+   "Naisabur": [
+    -14,
+    8,
+    "right"
+   ],
+   "Khurasan": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}

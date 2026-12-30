@@ -1,0 +1,666 @@
+{
+ "v": 2,
+ "n": 378,
+ "slug": "ep378-syaqiq-al-balkhi",
+ "epLabel": "MUSIM 38 · EPISOD 378",
+ "epTitle": "Episod 378",
+ "seriesSub": "Musim ketiga puluh lapan · ahli Zuhud Generasi Salaf",
+ "name": {
+  "t1": "",
+  "t2": "Syaqiq al-Balkhi",
+  "sub": "rahimahullah · Guru tawakal dari Balkh",
+  "medal": "شقيق البلخي",
+  "bioAr": "شقيق بن إبراهيم البلخي"
+ },
+ "fullname": "Abu 'Ali Syaqiq bin Ibrahim al-Azdi al-Balkhi",
+ "bio": [
+  [
+   "Nama",
+   "Syaqiq bin Ibrahim"
+  ],
+  [
+   "Asal",
+   "Balkh"
+  ],
+  [
+   "Wafat",
+   "194 H · Kulan"
+  ],
+  [
+   "Guru",
+   "Ibrahim bin Adham"
+  ],
+  [
+   "Murid",
+   "Hatim al-Asham"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Seekor burung",
+   "mengubah",
+   "hidup seorang pedagang."
+  ],
+  "globe": [
+   76.9,
+   31.8
+  ],
+  "points": [
+   [
+    66.9,
+    36.76
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    66.9,
+    36.76
+   ],
+   "label": "Balkh · tempat lahir",
+   "hl": "004"
+  },
+  "b": {
+   "ll": [
+    63.0,
+    37.0
+   ],
+   "label": "Turkistan · perjalanan dagang",
+   "hl": "795"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    72.0,
+    42.9
+   ],
+   "label": "Kulan · syahid 194 H",
+   "hl": "398"
+  }
+ },
+ "cams": [
+  [
+   0,
+   76.9,
+   31.8,
+   330
+  ],
+  [
+   12.2,
+   71.9,
+   34.28,
+   330
+  ],
+  [
+   13.6,
+   66.9,
+   37.21,
+   330
+  ],
+  [
+   14.8,
+   66.9,
+   37.21,
+   5600
+  ],
+  [
+   41.4,
+   66.9,
+   37.21,
+   5700
+  ],
+  [
+   42.4,
+   64.95,
+   36.88,
+   2539
+  ],
+  [
+   43.6,
+   63.0,
+   37.45,
+   5500
+  ],
+  [
+   59.4,
+   63.0,
+   37.45,
+   5600
+  ],
+  [
+   60.2,
+   51.41,
+   29.21,
+   501
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   55.91,
+   32.16,
+   380
+  ],
+  [
+   95.6,
+   72.0,
+   43.35,
+   5400
+  ],
+  [
+   120,
+   72.0,
+   43.35,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "PEDAGANG BALKH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Balkh"
+    ],
+    [
+     29.9,
+     "Pedagang yang kaya"
+    ],
+    [
+     38.4,
+     "Berdagang ke Turkistan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KISAH BURUNG",
+   "items": [
+    [
+     43.6,
+     "★ Melihat burung yang patah sayap"
+    ],
+    [
+     48.2,
+     "Burung lain datang membawakan makanan"
+    ],
+    [
+     52.8,
+     "Lalu meninggalkan perniagaan untuk ibadah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MURID IBRAHIM BIN ADHAM",
+   "items": [
+    [
+     61.8,
+     "Berguru kepada Ibrahim bin Adham"
+    ],
+    [
+     69.1,
+     "★ Pakar ilmu tawakal"
+    ],
+    [
+     76.4,
+     "Mengajar di Balkh"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "GURU HATIM AL-ASHAM",
+   "items": [
+    [
+     80.5,
+     "★ Hatim al-Asham belajar 30 tahun dengannya"
+    ],
+    [
+     85.5,
+     "Membina ramai murid zuhud"
+    ],
+    [
+     90.4,
+     "Bertemu Harun ar-Rasyid dan menasihatinya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Menyertai jihad di Ma Wara' an-Nahr"
+    ],
+    [
+     98.8,
+     "Syahid di Kulan, 194 H"
+    ],
+    [
+     103.2,
+     "★ Guru tawakal Khurasan"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±120 H",
+     "Lahir di Balkh",
+     1
+    ],
+    [
+     "±161 H",
+     "Wafat Ibrahim bin Adham"
+    ],
+    [
+     "170 H",
+     "Harun ar-Rasyid khalifah"
+    ],
+    [
+     "194 H",
+     "Syaqiq syahid",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibrahim bin Adham|Syam",
+    "Isra'il bin Yunus|Kufah"
+   ],
+   "murid": [
+    "Hatim al-Asham|Balkh",
+    "Ahli zuhud Balkh|Balkh"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syaqiq melihat seekor burung yang patah sayap di tengah padang, lalu datang burung lain membawakan makanan. Beliau meninggalkan perniagaan dan menumpukan diri kepada ibadah.",
+   "src": "— Hilyah al-Auliya'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA SYAQIQ",
+   "ar": "مثل المؤمن مثل رجل غرس نخلة يخاف أن تحمل شوكا",
+   "tr": "\"Orang beriman seperti lelaki yang menanam kurma, takut ia berbuah duri.\"",
+   "src": "Syaqiq al-Balkhi (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "لَوْ أَنَّكُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ|لَرَزَقَكُمْ كَمَا يَرْزُقُ الطَّيْرَ",
+   "tr": "\"Sekiranya kamu bertawakal kepada Allah dengan sebenar-benarnya, nescaya Dia memberi rezeki kepadamu sebagaimana Dia memberi rezeki kepada burung.\"",
+   "src": "— Hadis riwayat at-Tirmizi dan Ibnu Majah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "آداب|العبادات",
+     "Adab al-'Ibadat",
+     "Dinisbahkan kepadanya",
+     0
+    ],
+    [
+     "أقواله",
+     "Kata-katanya",
+     "Dalam Hilyah al-Auliya'",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Tawakal bukan bermakna malas",
+    "Rezeki di tangan Allah",
+    "Belajar daripada ciptaan Allah"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 120,
+  "end": 194,
+  "unit": "H",
+  "markers": [
+   [
+    120,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    194,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   120,
+   170,
+   194
+  ],
+  "keys": [
+   [
+    0,
+    120
+   ],
+   [
+    21,
+    120
+   ],
+   [
+    34,
+    140
+   ],
+   [
+    43.6,
+    161
+   ],
+   [
+    61.8,
+    170
+   ],
+   [
+    80.5,
+    185
+   ],
+   [
+    94.5,
+    194
+   ],
+   [
+    120,
+    194
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika hati tuan-tuan",
+  "rindu kepada Allah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ"
+  ],
+  "tr": [
+   "\"Dan sesiapa bertawakal",
+   "kepada Allah,",
+   "Dialah yang mencukupinya.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah ath-Thalaq, ayat 3",
+  "ruj": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 379",
+   "lines": [
+    "Yang berpura-pura pekak",
+    "demi maruah orang"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nSeekor burung mengubah hidup seorang pedagang."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh lapan, episod tiga ratus tujuh puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syaqiq al-Balkhi**, rahimahullah — guru tawakal dari Balkh."
+  ],
+  [
+   "Pedagang balkh",
+   "0:21–0:42",
+   "Beliau lahir di Balkh, seorang pedagang kaya yang berdagang hingga ke Turkistan."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±120 H: Lahir di Balkh. ±161 H: Wafat Ibrahim bin Adham. 170 H: Harun ar-Rasyid khalifah. 194 H: Syaqiq syahid."
+  ],
+  [
+   "Kisah burung",
+   "0:42–0:56",
+   "Beliau melihat burung patah sayap, lalu burung lain datang membawakan makanan. Beliau pun meninggalkan perniagaan untuk ibadah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibrahim bin Adham, Isra'il bin Yunus. Antara murid beliau: Hatim al-Asham, Ahli zuhud Balkh."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika hati tuan-tuan rindu kepada Allah."
+  ],
+  [
+   "Murid ibrahim bin adham",
+   "1:00–1:20",
+   "Beliau berguru kepada Ibrahim bin Adham, menjadi pakar ilmu tawakal, dan mengajar di Balkh."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syaqiq melihat seekor burung yang patah sayap di tengah padang, lalu datang burung lain membawakan makanan. Beliau meninggalkan perniagaan dan menumpukan diri kepada ibadah."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sekiranya kamu bertawakal kepada Allah dengan sebenar-benarnya, nescaya Dia memberi rezeki kepadamu sebagaimana Dia memberi rezeki kepada burung.\" (Hadis riwayat at-Tirmizi dan Ibnu Majah)"
+  ],
+  [
+   "Guru hatim al-asham",
+   "1:20–1:34",
+   "Hatim al-Asham belajar dengannya selama tiga puluh tahun. Beliau juga pernah menasihati Harun ar-Rasyid."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menyertai jihad di Ma Wara' an-Nahr dan syahid di Kulan pada tahun seratus sembilan puluh empat Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Tawakal bukan bermakna malas 2. Rezeki di tangan Allah 3. Belajar daripada ciptaan Allah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan sesiapa bertawakal kepada Allah, Dialah yang mencukupinya.\"* / /\nEpisod seterusnya: yang berpura-pura pekak demi maruah orang."
+  ]
+ ],
+ "pron": "**Syaqiq** (Sya-qiq), **al-Balkhi** (al-Bal-khi), **Kulan** (Ku-lan).",
+ "notes": [
+  "Syaqiq al-Balkhi; tahun lahir tidak diketahui (garis masa menggunakan anggaran); syahid 194 H di Kulan (Ma Wara' an-Nahr; peta menggunakan anggaran, kini sekitar Kazakhstan).",
+  "Kisah burung patah sayap dinukil dalam kitab-kitab tasawuf dengan beberapa versi.",
+  "Kisah nasihat kepada Harun ar-Rasyid mengikut catatan umum; mohon disemak.",
+  "Hadis 'Sekiranya kamu bertawakal kepada Allah…' riwayat at-Tirmizi. Ayat ath-Thalaq 3."
+ ],
+ "refs": "Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nPedagang Balkh yang belajar tawakal daripada seekor burung, guru kepada Hatim al-Asham.\n\nInilah Syaqiq al-Balkhi rahimahullah.\n\n\"Dan sesiapa bertawakal kepada Allah, Dialah yang mencukupinya.\" (Surah ath-Thalaq, ayat 3)\n\nSabda Rasulullah ﷺ: \"Sekiranya kamu bertawakal kepada Allah dengan sebenar-benarnya, nescaya Dia memberi rezeki kepadamu sebagaimana Dia memberi rezeki kepada burung.\" (Hadis riwayat at-Tirmizi dan Ibnu Majah)\n\n📚 Rujukan: Hilyah al-Auliya' (Abu Nu'aim); Shifah ash-Shafwah (Ibnu al-Jauzi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 38 · Episod 378\nIkuti untuk episod seterusnya.\n\n#syaqiqalbalkhi #tawakal #zuhud #balkh #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pedagang dan Seekor Burung: Syaqiq al-Balkhi rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di Balkh ada seorang pedagang kaya bernama Syaqiq.\n\nSyahdan dilihatnya burung patah sayap diberi makan oleh burung lain.\n\nHatta ditinggalkannya perniagaan, lalu menjadi guru tawakal.\n\n\"Dan sesiapa bertawakal kepada Allah, Dialah yang mencukupinya.\"\n\nMengenal Ulama Dunia · Musim 38 · Episod 378\n#syaqiq #hikayatulama #mengenalulama #tawakal #balkh"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 378",
+  "ar": "شقيق بن إبراهيم البلخي",
+  "t1": "",
+  "t2": "Syaqiq al-Balkhi",
+  "tag": "Guru Tawakal dari Balkh",
+  "years": "W. 194 H",
+  "doa": "rahimahullah",
+  "cam": [
+   55.91,
+   31.86,
+   746
+  ],
+  "hl": [
+   "004",
+   "795",
+   "682",
+   "398"
+  ],
+  "pts": {
+   "Balkh": [
+    66.9,
+    36.76
+   ],
+   "Turkistan": [
+    63.0,
+    37.0
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Kulan": [
+    72.0,
+    42.9
+   ]
+  },
+  "route": [
+   "Balkh",
+   "Turkistan",
+   "Makkah",
+   "Kulan"
+  ],
+  "star": "Kulan",
+  "off": {
+   "Balkh": [
+    0,
+    -24,
+    "center"
+   ],
+   "Turkistan": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kulan": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
