@@ -31,7 +31,7 @@ E = dict(no=342, title="Merawat Rambut dan Penampilan", sub="Allah Maha Indah, m
 SEQ, T = plan2(3, 5, [rlen(p[0], base=3.2) for p in PH] * REPS, 1.0, 2, 3, 3)
 DUR = T["DUR"]
 _c = {}
-NL = 34
+NL = 22
 Y0, Y1 = 1000, 1640
 
 
@@ -57,15 +57,15 @@ def frame(t):
     for k in range(NL):
         base = Y0 + (Y1 - Y0) * k / (NL - 1)
         p = A["ph"][k]
-        mess = 46 * np.sin(xs / 70 + p[0] + tt * 0.2) + 28 * np.sin(xs / 31 + p[1]) + 18 * np.sin(xs / 13 + p[2])
+        mess = 46 * np.sin(xs / 70 + p[0]) + 28 * np.sin(xs / 31 + p[1]) + 18 * np.sin(xs / 13 + p[2])
         combed = np.clip((cx - xs) / 120, 0, 1) * (1 - reset)
         ys = base + mess * (1 - combed) + 6 * np.sin(xs / 200 + k * 0.1) * combed
         pts = list(zip(xs, ys))
         col = tuple(int(a + (b - a) * 0.0) for a, b in zip((60, 44, 36), (60, 44, 36)))
-        d.line(pts, fill=col + (230,), width=3)
+        d.line(pts, fill=col + (230,), width=4)
         # kilau minyak pada bagian yang sudah rapi
         if k % 3 == 0:
-            sh = [(x, y - 2) for (x, y), cb in zip(pts, combed) if cb > 0.95 and abs((x / W) - 0.5 - 0.2 * math.sin(tt * 0.4)) < 0.12]
+            sh = [(x, y - 2) for (x, y), cb in zip(pts, combed) if cb > 0.95 and abs((x / W) - 0.5) < 0.12]
             if len(sh) > 1: d.line(sh, fill=(250, 220, 160, 200), width=2)
     c.alpha_composite(l)
     d = ImageDraw.Draw(c)

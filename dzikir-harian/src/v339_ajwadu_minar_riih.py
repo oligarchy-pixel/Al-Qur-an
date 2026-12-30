@@ -31,7 +31,7 @@ E = dict(no=339, title="Dermawan Laksana Angin", sub="Kedermawanan Rasulullah di
 SEQ, T = plan2(3, 5, [rlen(p[0], base=3.2) for p in PH] * REPS, 1.0, 2, 3, 3)
 DUR = T["DUR"]
 _c = {}
-NP = 340
+NP = 140
 HX = [90, 230, 380, 530, 690, 840, 990]
 
 
@@ -83,7 +83,7 @@ def frame(t):
         for k in range(5):
             a = int(200 * (1 - k / 5))
             if abs(pts[k][0] - pts[k + 1][0]) > 150: break
-            d.line([pts[k], pts[k + 1]], fill=col + (a,), width=3 if k == 0 else 2)
+            d.line([pts[k], pts[k + 1]], fill=col + (a,), width=4 if k == 0 else 3)
         x, y = pts[0]
         d.ellipse((x - 3, y - 3, x + 3, y + 3), fill=col + (255,))
         if y > 1500:
@@ -95,7 +95,7 @@ def frame(t):
     d = ImageDraw.Draw(c)
     for i, x in enumerate(HX):
         h = 90 + (i * 37) % 60
-        lit = clamp(0.35 + hits[i] * 0.25)
+        lit = clamp(0.35 + hits[i] * 0.6)
         wc = tuple(int(60 + (255 - 60) * lit * v) for v in (1, 0.82, 0.5))
         d.rectangle((x - 18, 1690 - h + 26, x + 18, 1690 - h + 66), fill=wc)
         if lit > 0.5: paste(c, radial_glow(60, (255, 210, 130, int(80 * lit)), 1.6), x, 1690 - h + 46, 1)
