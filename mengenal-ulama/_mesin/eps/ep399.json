@@ -1,0 +1,641 @@
+{
+ "v": 2,
+ "n": 399,
+ "slug": "ep399-abdul-qahir-al-baghdadi",
+ "epLabel": "MUSIM 40 · EPISOD 399",
+ "epTitle": "Episod 399",
+ "seriesSub": "Musim keempat puluh · pembela Akidah Ahlus Sunnah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "'Abdul Qahir al-Baghdadi",
+  "sub": "rahimahullah · Penulis al-Farq bayn al-Firaq",
+  "medal": "عبد القاهر البغدادي",
+  "bioAr": "عبد القاهر بن طاهر البغدادي"
+ },
+ "fullname": "Abu Manshur 'Abdul Qahir bin Thahir bin Muhammad al-Baghdadi at-Tamimi",
+ "bio": [
+  [
+   "Nama",
+   "'Abdul Qahir bin Thahir"
+  ],
+  [
+   "Asal",
+   "Baghdad"
+  ],
+  [
+   "Wafat",
+   "429 H · Isfarayin"
+  ],
+  [
+   "Bidang",
+   "17 cabang ilmu"
+  ],
+  [
+   "Kitab",
+   "Al-Farq bayn al-Firaq"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Hartawan",
+   "yang membelanjakan",
+   "hartanya untuk ilmu."
+  ],
+  "globe": [
+   54.4,
+   28.3
+  ],
+  "points": [
+   [
+    44.36,
+    33.31
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · berpindah bersama ayah",
+   "hl": "364"
+  },
+  "c": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Masjid 'Aqil · mengajar",
+   "hl": "364"
+  },
+  "d": {
+   "ll": [
+    57.5,
+    37.07
+   ],
+   "label": "Isfarayin · wafat 429 H",
+   "hl": "364"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   28.3,
+   330
+  ],
+  [
+   12.2,
+   49.38,
+   30.8,
+   330
+  ],
+  [
+   13.6,
+   44.36,
+   33.76,
+   330
+  ],
+  [
+   14.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   41.4,
+   44.36,
+   33.76,
+   5700
+  ],
+  [
+   42.4,
+   51.58,
+   34.76,
+   896
+  ],
+  [
+   43.6,
+   58.8,
+   36.66,
+   5500
+  ],
+  [
+   59.4,
+   58.8,
+   36.66,
+   5600
+  ],
+  [
+   61.8,
+   58.8,
+   36.66,
+   5600
+  ],
+  [
+   94,
+   58.8,
+   36.66,
+   6000
+  ],
+  [
+   94.8,
+   58.15,
+   36.64,
+   4215
+  ],
+  [
+   95.6,
+   57.5,
+   37.52,
+   5400
+  ],
+  [
+   120,
+   57.5,
+   37.52,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "DARI BAGHDAD",
+   "items": [
+    [
+     21.5,
+     "Lahir di Baghdad"
+    ],
+    [
+     29.9,
+     "Berpindah ke Naisabur bersama ayahnya"
+    ],
+    [
+     38.4,
+     "Keluarga yang kaya"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID ABU ISHAQ",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Abu Ishaq al-Isfarayini"
+    ],
+    [
+     48.2,
+     "Menggantikan gurunya mengajar"
+    ],
+    [
+     52.8,
+     "Di Masjid 'Aqil, Naisabur"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HARTAWAN",
+   "items": [
+    [
+     61.8,
+     "★ Membelanjakan hartanya untuk ulama"
+    ],
+    [
+     69.1,
+     "Tidak mengambil upah mengajar"
+    ],
+    [
+     76.4,
+     "Mengajar 17 cabang ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-FARQ BAYN AL-FIRAQ",
+   "items": [
+    [
+     80.5,
+     "★ Menghuraikan golongan-golongan dalam Islam"
+    ],
+    [
+     85.5,
+     "Berdasarkan hadis perpecahan umat"
+    ],
+    [
+     90.4,
+     "Juga Ushul ad-Din dan Tafsir al-Asma'"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Meninggalkan Naisabur kerana huru-hara"
+    ],
+    [
+     98.8,
+     "Wafat di Isfarayin, 429 H"
+    ],
+    [
+     103.2,
+     "★ Dimakamkan di sisi gurunya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±350 H",
+     "Lahir di Baghdad",
+     1
+    ],
+    [
+     "418 H",
+     "Wafat Abu Ishaq, gurunya"
+    ],
+    [
+     "±428 H",
+     "Huru-hara di Naisabur"
+    ],
+    [
+     "429 H",
+     "'Abdul Qahir wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Ishaq al-Isfarayini|Naisabur",
+    "Abu 'Amr bin Nujaid|Naisabur"
+   ],
+   "murid": [
+    "Abu al-Qasim al-Qusyairi|Naisabur",
+    "Nashir al-Marwazi|Naisabur"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "'Abdul Qahir al-Baghdadi seorang hartawan yang membelanjakan hartanya untuk para ulama dan penuntut ilmu, dan tidak mengambil upah daripada pengajarannya.",
+   "src": "— Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "الفرق بين الفرق وبيان الفرقة الناجية",
+   "tr": "\"Perbezaan antara golongan-golongan, dan penjelasan golongan yang selamat.\"",
+   "src": "Imam 'Abdul Qahir al-Baghdadi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "وَتَفْتَرِقُ أُمَّتِي عَلَى ثَلَاثٍ وَسَبْعِينَ مِلَّةً|كُلُّهُمْ فِي النَّارِ إِلَّا مِلَّةً وَاحِدَةً",
+   "tr": "\"Umatku akan berpecah kepada tujuh puluh tiga golongan… semuanya dalam neraka kecuali satu.\"",
+   "src": "— Hadis riwayat at-Tirmizi dan Abu Dawud"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الفرق|بين الفرق",
+     "Al-Farq bayn al-Firaq",
+     "Golongan dalam Islam",
+     0
+    ],
+    [
+     "أصول الدين",
+     "Ushul ad-Din",
+     "Akidah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Harta untuk menyokong ilmu",
+    "Mengenal kebenaran dan kesesatan",
+    "Setia kepada guru hingga akhir hayat"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 350,
+  "end": 429,
+  "unit": "H",
+  "markers": [
+   [
+    350,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    429,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   350,
+   418,
+   429
+  ],
+  "keys": [
+   [
+    0,
+    350
+   ],
+   [
+    21,
+    350
+   ],
+   [
+    34,
+    380
+   ],
+   [
+    43.6,
+    400
+   ],
+   [
+    61.8,
+    418
+   ],
+   [
+    80.5,
+    428
+   ],
+   [
+    94.5,
+    429
+   ],
+   [
+    120,
+    429
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "akidah Ahlus Sunnah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَأَنَّ هَٰذَا صِرَاطِي مُسْتَقِيمًا فَاتَّبِعُوهُ ۖ وَلَا تَتَّبِعُوا السُّبُلَ"
+  ],
+  "tr": [
+   "\"Inilah jalan-Ku yang lurus,",
+   "maka ikutilah ia, dan janganlah",
+   "kamu mengikuti jalan-jalan lain.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-An'am, ayat 153",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).",
+  "next": {
+   "label": "EPISOD 400",
+   "lines": [
+    "Penghimpun",
+    "akidah salaf"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nHartawan yang membelanjakan hartanya untuk ilmu."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh, episod tiga ratus sembilan puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam 'Abdul Qahir al-Baghdadi**, rahimahullah — penulis al-Farq bayn al-Firaq."
+  ],
+  [
+   "Dari baghdad",
+   "0:21–0:42",
+   "Beliau lahir di Baghdad, lalu berpindah ke Naisabur bersama ayahnya, dalam keluarga yang kaya."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±350 H: Lahir di Baghdad. 418 H: Wafat Abu Ishaq, gurunya. ±428 H: Huru-hara di Naisabur. 429 H: 'Abdul Qahir wafat."
+  ],
+  [
+   "Murid abu ishaq",
+   "0:42–0:56",
+   "Beliau berguru kepada Abu Ishaq al-Isfarayini, dan menggantikan gurunya mengajar di Masjid 'Aqil, Naisabur."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Ishaq al-Isfarayini, Abu 'Amr bin Nujaid. Antara murid beliau: Abu al-Qasim al-Qusyairi, Nashir al-Marwazi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta akidah Ahlus Sunnah."
+  ],
+  [
+   "Hartawan",
+   "1:00–1:20",
+   "Beliau membelanjakan hartanya untuk ulama, tidak mengambil upah mengajar, dan mengajar tujuh belas cabang ilmu."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "'Abdul Qahir al-Baghdadi seorang hartawan yang membelanjakan hartanya untuk para ulama dan penuntut ilmu, dan tidak mengambil upah daripada pengajarannya."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Umatku akan berpecah kepada tujuh puluh tiga golongan… semuanya dalam neraka kecuali satu.\" (Hadis riwayat at-Tirmizi dan Abu Dawud)"
+  ],
+  [
+   "Al-farq bayn al-firaq",
+   "1:20–1:34",
+   "Beliau menulis al-Farq bayn al-Firaq, menghuraikan golongan-golongan dalam Islam berdasarkan hadis perpecahan umat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau meninggalkan Naisabur kerana huru-hara, dan wafat di Isfarayin pada tahun empat ratus dua puluh sembilan Hijrah, dimakamkan di sisi gurunya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Harta untuk menyokong ilmu 2. Mengenal kebenaran dan kesesatan 3. Setia kepada guru hingga akhir hayat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Inilah jalan-Ku yang lurus, maka ikutilah ia, dan janganlah kamu mengikuti jalan-jalan lain.\"* / /\nEpisod seterusnya: penghimpun akidah salaf."
+  ]
+ ],
+ "pron": "**'Abdul Qahir** ('Ab-dul Qa-hir), **al-Farq** (al-Farq), **al-Firaq** (al-Fi-raq).",
+ "notes": [
+  "'Abdul Qahir al-Baghdadi; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 429 H di Isfarayin.",
+  "Pengajaran 17 cabang ilmu dan sifat dermawannya dinukil as-Subki.",
+  "Hadis perpecahan umat kepada 73 golongan riwayat at-Tirmizi dan Abu Dawud. Ayat al-An'am 153."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nHartawan yang membelanjakan hartanya untuk ilmu, penulis al-Farq bayn al-Firaq tentang golongan-golongan dalam Islam.\n\nInilah Imam 'Abdul Qahir al-Baghdadi rahimahullah.\n\n\"Inilah jalan-Ku yang lurus, maka ikutilah ia, dan janganlah kamu mengikuti jalan-jalan lain.\" (Surah al-An'am, ayat 153)\n\nSabda Rasulullah ﷺ: \"Umatku akan berpecah kepada tujuh puluh tiga golongan… semuanya dalam neraka kecuali satu.\" (Hadis riwayat at-Tirmizi dan Abu Dawud)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 40 · Episod 399\nIkuti untuk episod seterusnya.\n\n#abdulqahiralbaghdadi #alfarqbaynalfiraq #akidah #naisabur #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Hartawan Pembela Akidah: Imam 'Abdul Qahir al-Baghdadi rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula dari Baghdad berpindahlah seorang anak hartawan ke Naisabur.\n\nSyahdan dibelanjakannya harta untuk ulama, tiada mengambil upah mengajar.\n\nHatta ditulisnya kitab yang membezakan golongan yang selamat.\n\n\"Inilah jalan-Ku yang lurus, maka ikutilah ia, dan janganlah kamu mengikuti jalan-jalan lain.\"\n\nMengenal Ulama Dunia · Musim 40 · Episod 399\n#abdulqahir #hikayatulama #mengenalulama #akidah #naisabur"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 399",
+  "ar": "عبد القاهر بن طاهر البغدادي",
+  "t1": "Imam ",
+  "t2": "'Abdul Qahir al-Baghdadi",
+  "tag": "Hartawan Pembela Akidah",
+  "years": "W. 429 H",
+  "doa": "rahimahullah",
+  "cam": [
+   51.58,
+   34.89,
+   1336
+  ],
+  "hl": [
+   "368",
+   "364"
+  ],
+  "pts": {
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Naisabur": [
+    58.8,
+    36.21
+   ],
+   "Isfarayin": [
+    57.5,
+    37.07
+   ]
+  },
+  "route": [
+   "Baghdad",
+   "Naisabur",
+   "Isfarayin"
+  ],
+  "star": "Isfarayin",
+  "off": {
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ],
+   "Naisabur": [
+    0,
+    30,
+    "center"
+   ],
+   "Isfarayin": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
