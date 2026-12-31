@@ -1,0 +1,667 @@
+{
+ "v": 2,
+ "n": 390,
+ "slug": "ep390-syaikhul-islam-ibnu-taimiyyah",
+ "epLabel": "MUSIM 39 · EPISOD 390",
+ "epTitle": "Episod 390",
+ "seriesSub": "Musim ketiga puluh sembilan · penjaga Mazhab Hanbali",
+ "name": {
+  "t1": "Syaikhul Islam ",
+  "t2": "Ibnu Taimiyyah",
+  "sub": "rahimahullah · Ulama dan mujahid dari Harran",
+  "medal": "ابن تيمية",
+  "bioAr": "أحمد بن عبد الحليم ابن تيمية"
+ },
+ "fullname": "Taqiyyuddin Abu al-'Abbas Ahmad bin 'Abdil Halim bin Taimiyyah al-Harrani",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin 'Abdil Halim"
+  ],
+  [
+   "Lahir",
+   "661 H · Harran"
+  ],
+  [
+   "Wafat",
+   "728 H · Damsyik"
+  ],
+  [
+   "Kitab",
+   "Majmu' al-Fatawa"
+  ],
+  [
+   "Medan",
+   "Syaqhab, 702 H"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Wafat",
+   "di dalam",
+   "penjara."
+  ],
+  "globe": [
+   49.0,
+   31.9
+  ],
+  "points": [
+   [
+    39.03,
+    36.86
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.03,
+    36.86
+   ],
+   "label": "Harran · lahir 661 H",
+   "hl": "792"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · berhijrah 667 H",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    36.2,
+    33.25
+   ],
+   "label": "Syaqhab · menentang Mongol, 702 H",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Kota Damsyik · wafat 728 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.0,
+   31.9,
+   330
+  ],
+  [
+   12.2,
+   44.02,
+   34.38,
+   330
+  ],
+  [
+   13.6,
+   39.03,
+   37.31,
+   330
+  ],
+  [
+   14.8,
+   39.03,
+   37.31,
+   5600
+  ],
+  [
+   41.4,
+   39.03,
+   37.31,
+   5700
+  ],
+  [
+   42.4,
+   37.66,
+   35.19,
+   2370
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   60.2,
+   36.25,
+   33.38,
+   4800
+  ],
+  [
+   61.8,
+   36.2,
+   33.7,
+   5600
+  ],
+  [
+   94,
+   36.2,
+   33.7,
+   6000
+  ],
+  [
+   94.8,
+   36.25,
+   33.38,
+   4800
+  ],
+  [
+   95.6,
+   36.29,
+   33.96,
+   5400
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "DARI HARRAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Harran, 661 H"
+    ],
+    [
+     29.9,
+     "Keluarga ulama Hanbali"
+    ],
+    [
+     38.4,
+     "★ Lari dari Mongol ke Damsyik, 667 H"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "ILMU",
+   "items": [
+    [
+     43.6,
+     "Mengajar menggantikan ayahnya, usia 21"
+    ],
+    [
+     48.2,
+     "Menguasai tafsir, hadis, fiqh dan akidah"
+    ],
+    [
+     52.8,
+     "Ingatan yang sangat kuat"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "BERJIHAD",
+   "items": [
+    [
+     61.8,
+     "★ Membangkitkan semangat menentang Mongol"
+    ],
+    [
+     69.1,
+     "Turut serta dalam perang Syaqhab, 702 H"
+    ],
+    [
+     76.4,
+     "Menemui pemimpin Mongol, Ghazan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DIUJI",
+   "items": [
+    [
+     80.5,
+     "Dipenjara berkali-kali di Mesir dan Damsyik"
+    ],
+    [
+     85.5,
+     "Kerana pendapat dan fatwanya"
+    ],
+    [
+     90.4,
+     "★ Terus menulis di dalam penjara"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Kertas dan pena diambil daripadanya"
+    ],
+    [
+     98.8,
+     "Wafat di penjara kota Damsyik, 728 H"
+    ],
+    [
+     103.2,
+     "★ Jenazahnya dihadiri ramai manusia"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "661 H",
+     "Lahir di Harran",
+     1
+    ],
+    [
+     "667 H",
+     "Berhijrah ke Damsyik"
+    ],
+    [
+     "702 H",
+     "Perang Syaqhab"
+    ],
+    [
+     "728 H",
+     "Ibnu Taimiyyah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Abdul Halim bin Taimiyyah (ayahnya)|Damsyik",
+    "Ibnu 'Abd ad-Da'im|Damsyik"
+   ],
+   "murid": [
+    "Ibnu al-Qayyim|Damsyik",
+    "Adz-Dzahabi dan Ibnu Katsir|Damsyik"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ketika dipenjara, Ibnu Taimiyyah terus menulis. Apabila kertas dan pena diambil daripadanya beberapa bulan sebelum wafat, beliau menumpukan diri membaca al-Qur'an.",
+   "src": "— Al-Bidayah wa an-Nihayah (Ibnu Katsir)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IBNU TAIMIYYAH",
+   "ar": "ما يصنع أعدائي بي؟ أنا جنتي وبستاني في صدري",
+   "tr": "\"Apa yang dapat dilakukan musuhku terhadapku? Syurga dan tamanku ada dalam dadaku.\"",
+   "src": "Dinukil Ibnu al-Qayyim, al-Wabil ash-Shayyib"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِنَّ اللَّهَ يَبْعَثُ لِهَذِهِ الْأُمَّةِ عَلَى رَأْسِ كُلِّ مِائَةِ سَنَةٍ|مَنْ يُجَدِّدُ لَهَا دِينَهَا",
+   "tr": "\"Sesungguhnya Allah mengutus bagi umat ini pada setiap penghujung seratus tahun, orang yang memperbaharui agamanya.\"",
+   "src": "— Hadis riwayat Abu Dawud"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مجموع|الفتاوى",
+     "Majmu' al-Fatawa",
+     "Himpunan fatwa",
+     0
+    ],
+    [
+     "درء تعارض|العقل والنقل",
+     "Dar' at-Ta'arudh",
+     "Akal dan wahyu",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 67,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "661 – 728 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Teguh di atas pendirian ilmu",
+    "Ilmu dan jihad seiring",
+    "Perbezaan pendapat ditimbang dengan adil"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 661,
+  "end": 728,
+  "unit": "H",
+  "markers": [
+   [
+    661,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    728,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   661,
+   667,
+   682,
+   702,
+   728
+  ],
+  "keys": [
+   [
+    0,
+    661
+   ],
+   [
+    21,
+    661
+   ],
+   [
+    34,
+    667
+   ],
+   [
+    43.6,
+    682
+   ],
+   [
+    61.8,
+    702
+   ],
+   [
+    80.5,
+    720
+   ],
+   [
+    94.5,
+    728
+   ],
+   [
+    120,
+    728
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "مِنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللَّهَ عَلَيْهِ"
+  ],
+  "tr": [
+   "\"Di antara orang mukmin",
+   "ada lelaki yang menepati",
+   "janji mereka kepada Allah.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Ahzab, ayat 23",
+  "ruj": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi). Al-Bidayah wa an-Nihayah (Ibnu Katsir); Al-'Uqud ad-Durriyyah (Ibnu 'Abdil Hadi).",
+  "next": {
+   "label": "EPISOD 391",
+   "lines": [
+    "Penulis",
+    "Zad al-Ma'ad"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nWafat di dalam penjara."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh sembilan, episod tiga ratus sembilan puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syaikhul Islam Ibnu Taimiyyah**, rahimahullah — ulama dan mujahid dari Harran."
+  ],
+  [
+   "Dari harran",
+   "0:21–0:42",
+   "Beliau lahir di Harran pada tahun enam ratus enam puluh satu Hijrah, dalam keluarga ulama Hanbali. Keluarganya lari dari tentera Mongol ke Damsyik."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "661 H: Lahir di Harran. 667 H: Berhijrah ke Damsyik. 702 H: Perang Syaqhab. 728 H: Ibnu Taimiyyah wafat."
+  ],
+  [
+   "Ilmu",
+   "0:42–0:56",
+   "Beliau mengajar menggantikan ayahnya pada usia dua puluh satu, menguasai tafsir, hadis, fiqh dan akidah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Abdul Halim bin Taimiyyah (ayahnya), Ibnu 'Abd ad-Da'im. Antara murid beliau: Ibnu al-Qayyim, Adz-Dzahabi dan Ibnu Katsir."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Berjihad",
+   "1:00–1:20",
+   "Beliau membangkitkan semangat menentang Mongol, turut serta dalam perang Syaqhab, dan menemui pemimpin Mongol, Ghazan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ketika dipenjara, Ibnu Taimiyyah terus menulis. Apabila kertas dan pena diambil daripadanya beberapa bulan sebelum wafat, beliau menumpukan diri membaca al-Qur'an."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya Allah mengutus bagi umat ini pada setiap penghujung seratus tahun, orang yang memperbaharui agamanya.\" (Hadis riwayat Abu Dawud)"
+  ],
+  [
+   "Diuji",
+   "1:20–1:34",
+   "Beliau dipenjara berkali-kali kerana pendapat dan fatwanya, namun terus menulis di dalam penjara."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Apabila kertas dan pena diambil, beliau menumpukan diri kepada al-Qur'an, dan wafat di penjara kota Damsyik pada tahun tujuh ratus dua puluh lapan Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Teguh di atas pendirian ilmu 2. Ilmu dan jihad seiring 3. Perbezaan pendapat ditimbang dengan adil"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"* / /\nEpisod seterusnya: penulis Zad al-Ma'ad."
+  ]
+ ],
+ "pron": "**Taimiyyah** (Tai-miy-yah), **Harran** (Har-ran), **Syaqhab** (Syaq-hab).",
+ "notes": [
+  "Ibnu Taimiyyah; lahir 661 H di Harran (kini Turki); wafat 728 H di penjara kota Damsyik.",
+  "Sebahagian pendapatnya diperselisihkan oleh ulama sezaman dan kemudian; episod ini menumpukan biografi.",
+  "Kata-kata 'Syurga dan tamanku dalam dadaku' dinukil Ibnu al-Qayyim dalam al-Wabil ash-Shayyib.",
+  "Hadis tentang mujaddid setiap seratus tahun riwayat Abu Dawud. Ayat al-Ahzab 23."
+ ],
+ "refs": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nUlama dari Harran yang berjihad menentang Mongol, dipenjara berkali-kali, dan terus menulis hingga akhir hayat.\n\nInilah Syaikhul Islam Ibnu Taimiyyah rahimahullah.\n\n\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\" (Surah al-Ahzab, ayat 23)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya Allah mengutus bagi umat ini pada setiap penghujung seratus tahun, orang yang memperbaharui agamanya.\" (Hadis riwayat Abu Dawud)\n\n📚 Rujukan: Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi). Al-Bidayah wa an-Nihayah (Ibnu Katsir); Al-'Uqud ad-Durriyyah (Ibnu 'Abdil Hadi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 39 · Episod 390\nIkuti untuk episod seterusnya.\n\n#ibnutaimiyyah #damsyik #mongol #sejarahislam #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Ulama yang Wafat di Penjara: Ibnu Taimiyyah rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di Harran lahirlah Ahmad bin 'Abdil Halim, lalu keluarganya lari dari Mongol.\n\nSyahdan bangkitlah dia menyeru umat menentang musuh, dan turut serta di medan Syaqhab.\n\nHatta dipenjarakan berkali-kali, namun tetap menulis hingga akhir hayatnya.\n\n\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"\n\nMengenal Ulama Dunia · Musim 39 · Episod 390\n#ibnutaimiyyah #hikayatulama #mengenalulama #damsyik #sejarah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 390",
+  "ar": "أحمد بن عبد الحليم ابن تيمية",
+  "t1": "Syaikhul Islam ",
+  "t2": "Ibnu Taimiyyah",
+  "tag": "Ulama dan Mujahid dari Harran",
+  "years": "661 – 728 H",
+  "doa": "rahimahullah",
+  "cam": [
+   37.62,
+   34.76,
+   6108
+  ],
+  "hl": [
+   "792",
+   "760"
+  ],
+  "pts": {
+   "Harran": [
+    39.03,
+    36.86
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Syaqhab": [
+    36.2,
+    33.25
+   ]
+  },
+  "route": [
+   "Harran",
+   "Damsyik",
+   "Syaqhab"
+  ],
+  "star": "Syaqhab",
+  "off": {
+   "Harran": [
+    0,
+    -24,
+    "center"
+   ],
+   "Damsyik": [
+    16,
+    8,
+    "left"
+   ],
+   "Syaqhab": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}
