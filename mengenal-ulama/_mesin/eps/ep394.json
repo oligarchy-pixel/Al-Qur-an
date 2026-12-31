@@ -1,0 +1,675 @@
+{
+ "v": 2,
+ "n": 394,
+ "slug": "ep394-imam-ath-thahawi",
+ "epLabel": "MUSIM 40 · EPISOD 394",
+ "epTitle": "Episod 394",
+ "seriesSub": "Musim keempat puluh · pembela Akidah Ahlus Sunnah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "ath-Thahawi",
+  "sub": "rahimahullah · Pengarang al-'Aqidah ath-Thahawiyyah",
+  "medal": "الطحاوي",
+  "bioAr": "أحمد بن محمد الطحاوي"
+ },
+ "fullname": "Abu Ja'far Ahmad bin Muhammad bin Salamah al-Azdi ath-Thahawi al-Mishri",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "239 H · Thaha, Mesir"
+  ],
+  [
+   "Wafat",
+   "321 H · Mesir"
+  ],
+  [
+   "Bapa saudara",
+   "Imam al-Muzani"
+  ],
+  [
+   "Kitab",
+   "Al-'Aqidah ath-Thahawiyyah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Akidah ringkas",
+   "yang diterima",
+   "seluruh umat."
+  ],
+  "globe": [
+   40.8,
+   23.1
+  ],
+  "points": [
+   [
+    30.75,
+    28.12
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    30.75,
+    28.12
+   ],
+   "label": "Thaha, Mesir · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Fusthath · berguru al-Muzani",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Syam · menuntut ilmu, 268 H",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Mesir · wafat 321 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   40.8,
+   23.1,
+   330
+  ],
+  [
+   12.2,
+   35.77,
+   25.61,
+   330
+  ],
+  [
+   13.6,
+   30.75,
+   28.57,
+   330
+  ],
+  [
+   14.8,
+   30.75,
+   28.57,
+   5600
+  ],
+  [
+   41.4,
+   30.75,
+   28.57,
+   5700
+  ],
+  [
+   42.4,
+   31.0,
+   29.09,
+   3755
+  ],
+  [
+   43.6,
+   31.25,
+   30.5,
+   5500
+  ],
+  [
+   59.4,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   60.2,
+   33.77,
+   31.78,
+   1848
+  ],
+  [
+   61.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   94,
+   36.29,
+   33.96,
+   6000
+  ],
+  [
+   94.8,
+   33.77,
+   31.78,
+   1848
+  ],
+  [
+   95.6,
+   31.25,
+   30.5,
+   5400
+  ],
+  [
+   120,
+   31.25,
+   30.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK THAHA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Thaha, Mesir, 239 H"
+    ],
+    [
+     29.9,
+     "Keluarga kabilah al-Azd"
+    ],
+    [
+     38.4,
+     "Ibunya saudara Imam al-Muzani"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DARI SYAFI'I KE HANAFI",
+   "items": [
+    [
+     43.6,
+     "Belajar fiqh Syafi'i dengan bapa saudaranya, al-Muzani"
+    ],
+    [
+     48.2,
+     "★ Kemudian berpindah ke mazhab Hanafi"
+    ],
+    [
+     52.8,
+     "Kerana tertarik dengan kaedah fiqh Ahmad bin Abi 'Imran"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AHLI HADIS DAN FIQH",
+   "items": [
+    [
+     61.8,
+     "Ke Syam menuntut ilmu, 268 H"
+    ],
+    [
+     69.1,
+     "Syarh Ma'ani al-Atsar"
+    ],
+    [
+     76.4,
+     "Musykil al-Atsar: menghuraikan hadis yang kelihatan bercanggah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AKIDAH THAHAWIYYAH",
+   "items": [
+    [
+     80.5,
+     "★ Ringkasan akidah Ahlus Sunnah"
+    ],
+    [
+     85.5,
+     "Menurut Abu Hanifah dan dua sahabatnya"
+    ],
+    [
+     90.4,
+     "Diterima dan disyarah pelbagai mazhab"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Mesir, 321 H"
+    ],
+    [
+     98.8,
+     "Imam Hanafi Mesir di zamannya"
+    ],
+    [
+     103.2,
+     "★ Akidahnya dibaca hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "239 H",
+     "Lahir di Thaha",
+     1
+    ],
+    [
+     "264 H",
+     "Wafat al-Muzani"
+    ],
+    [
+     "268 H",
+     "Ke Syam"
+    ],
+    [
+     "321 H",
+     "Ath-Thahawi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Imam al-Muzani|Fusthath",
+    "Ahmad bin Abi 'Imran|Mesir"
+   ],
+   "murid": [
+    "Ibnu al-Muqri|Ashbahan",
+    "Ath-Thabarani|Syam"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-'Aqidah ath-Thahawiyyah ialah teks akidah ringkas yang diterima ulama pelbagai mazhab dan telah disyarah berkali-kali sepanjang zaman.",
+   "src": "— Mukadimah al-'Aqidah ath-Thahawiyyah"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "AWAL AKIDAHNYA",
+   "ar": "نقول في توحيد الله معتقدين بتوفيق الله: إن الله واحد لا شريك له",
+   "tr": "\"Kami berkata tentang tauhid Allah, dengan taufiq Allah: Sesungguhnya Allah Esa, tiada sekutu bagi-Nya.\"",
+   "src": "Al-'Aqidah ath-Thahawiyyah"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "الْإِيمَانُ أَنْ تُؤْمِنَ بِاللَّهِ وَمَلَائِكَتِهِ|وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ",
+   "tr": "\"Iman ialah engkau beriman kepada Allah, para malaikat-Nya, kitab-kitab-Nya, para rasul-Nya dan hari akhirat…\"",
+   "src": "— Hadis Jibril, riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "العقيدة|الطحاوية",
+     "Al-'Aqidah ath-Thahawiyyah",
+     "Akidah Ahlus Sunnah",
+     0
+    ],
+    [
+     "شرح معاني|الآثار",
+     "Syarh Ma'ani al-Atsar",
+     "Hadis dan fiqh",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 82,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "239 – 321 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Akidah yang jelas menyatukan umat",
+    "Menghormati guru walaupun berbeza mazhab",
+    "Hadis dan fiqh seiring"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 239,
+  "end": 321,
+  "unit": "H",
+  "markers": [
+   [
+    239,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    321,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   239,
+   264,
+   268,
+   321
+  ],
+  "keys": [
+   [
+    0,
+    239
+   ],
+   [
+    21,
+    239
+   ],
+   [
+    34,
+    255
+   ],
+   [
+    43.6,
+    264
+   ],
+   [
+    61.8,
+    268
+   ],
+   [
+    80.5,
+    290
+   ],
+   [
+    94.5,
+    321
+   ],
+   [
+    120,
+    321
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "akidah Ahlus Sunnah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ"
+  ],
+  "tr": [
+   "\"Katakanlah: Dialah Allah,",
+   "Yang Maha Esa. Allah",
+   "tempat bergantung segala sesuatu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Ikhlas, ayat 1-2",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki). Al-Jawahir al-Mudhiyyah (Ibnu Abi al-Wafa').",
+  "next": {
+   "label": "EPISOD 395",
+   "lines": [
+    "Imam al-Huda",
+    "dari Samarkand"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nAkidah ringkas yang diterima seluruh umat."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh — Pembela Akidah Ahlus Sunnah — episod tiga ratus sembilan puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam ath-Thahawi**, rahimahullah — pengarang al-'Aqidah ath-Thahawiyyah."
+  ],
+  [
+   "Anak thaha",
+   "0:21–0:42",
+   "Beliau lahir di Thaha, Mesir, pada tahun dua ratus tiga puluh sembilan Hijrah. Ibunya saudara Imam al-Muzani, murid Imam asy-Syafi'i."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "239 H: Lahir di Thaha. 264 H: Wafat al-Muzani. 268 H: Ke Syam. 321 H: Ath-Thahawi wafat."
+  ],
+  [
+   "Dari syafi'i ke hanafi",
+   "0:42–0:56",
+   "Beliau belajar fiqh Syafi'i dengan bapa saudaranya, kemudian berpindah ke mazhab Hanafi kerana tertarik dengan kaedah fiqhnya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Imam al-Muzani, Ahmad bin Abi 'Imran. Antara murid beliau: Ibnu al-Muqri, Ath-Thabarani."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta akidah Ahlus Sunnah."
+  ],
+  [
+   "Ahli hadis dan fiqh",
+   "1:00–1:20",
+   "Beliau ke Syam menuntut ilmu, dan menulis Syarh Ma'ani al-Atsar serta Musykil al-Atsar."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-'Aqidah ath-Thahawiyyah ialah teks akidah ringkas yang diterima ulama pelbagai mazhab dan telah disyarah berkali-kali sepanjang zaman."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Iman ialah engkau beriman kepada Allah, para malaikat-Nya, kitab-kitab-Nya, para rasul-Nya dan hari akhirat…\" (Hadis Jibril, riwayat Muslim)"
+  ],
+  [
+   "Akidah thahawiyyah",
+   "1:20–1:34",
+   "Beliau menulis al-'Aqidah ath-Thahawiyyah, ringkasan akidah Ahlus Sunnah yang diterima pelbagai mazhab."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Mesir pada tahun tiga ratus dua puluh satu Hijrah. Akidahnya dibaca dan disyarah hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Akidah yang jelas menyatukan umat 2. Menghormati guru walaupun berbeza mazhab 3. Hadis dan fiqh seiring"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Katakanlah: Dialah Allah, Yang Maha Esa. Allah tempat bergantung segala sesuatu.\"* / /\nEpisod seterusnya: imam al-Huda dari Samarkand."
+  ]
+ ],
+ "pron": "**ath-Thahawi** (ath-Tha-ha-wi), **Thaha** (Tha-ha), **al-Muzani** (al-Mu-za-ni).",
+ "notes": [
+  "Imam ath-Thahawi; lahir 239 H (ada yang menyebut 229 H) di Thaha, Mesir; wafat 321 H.",
+  "Kisah perpindahan mazhab dinukil dalam biografinya dengan beberapa versi.",
+  "Hadis Jibril tentang iman riwayat Muslim. Ayat al-Ikhlas 1-2."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nAnak saudara al-Muzani yang menulis al-'Aqidah ath-Thahawiyyah, akidah ringkas yang diterima seluruh umat.\n\nInilah Imam ath-Thahawi rahimahullah.\n\n\"Katakanlah: Dialah Allah, Yang Maha Esa. Allah tempat bergantung segala sesuatu.\" (Surah al-Ikhlas, ayat 1-2)\n\nSabda Rasulullah ﷺ: \"Iman ialah engkau beriman kepada Allah, para malaikat-Nya, kitab-kitab-Nya, para rasul-Nya dan hari akhirat…\" (Hadis Jibril, riwayat Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki). Al-Jawahir al-Mudhiyyah (Ibnu Abi al-Wafa').\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 40 · Episod 394\nIkuti untuk episod seterusnya.\n\n#aththahawi #aqidahthahawiyyah #akidah #mesir #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengarang Akidah Ringkas: Imam ath-Thahawi rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di negeri Thaha lahirlah Ahmad bin Muhammad, anak saudara Imam al-Muzani.\n\nSyahdan didalaminya fiqh dan hadis, lalu ditulisnya akidah yang ringkas.\n\nHatta akidahnya diterima dan disyarah oleh sekalian mazhab.\n\n\"Katakanlah: Dialah Allah, Yang Maha Esa. Allah tempat bergantung segala sesuatu.\"\n\nMengenal Ulama Dunia · Musim 40 · Episod 394\n#thahawi #hikayatulama #mengenalulama #akidah #mesir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 394",
+  "ar": "أحمد بن محمد الطحاوي",
+  "t1": "Imam ",
+  "t2": "ath-Thahawi",
+  "tag": "Pengarang Akidah Ringkas",
+  "years": "239 – 321 H",
+  "doa": "rahimahullah",
+  "cam": [
+   33.52,
+   30.51,
+   1999
+  ],
+  "hl": [
+   "818",
+   "760"
+  ],
+  "pts": {
+   "Thaha": [
+    30.75,
+    28.12
+   ],
+   "Fusthath": [
+    31.25,
+    30.05
+   ],
+   "Syam": [
+    36.29,
+    33.51
+   ],
+   "Mesir": [
+    31.25,
+    30.05
+   ]
+  },
+  "route": [
+   "Thaha",
+   "Fusthath",
+   "Syam",
+   "Mesir"
+  ],
+  "star": "Mesir",
+  "off": {
+   "Thaha": [
+    0,
+    -24,
+    "center"
+   ],
+   "Fusthath": [
+    16,
+    8,
+    "left"
+   ],
+   "Syam": [
+    0,
+    -24,
+    "center"
+   ],
+   "Mesir": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
