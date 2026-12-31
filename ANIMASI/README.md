@@ -11,7 +11,8 @@ Animasi 2D sinematik yang dibuat dengan kode. Setiap kisah memakai mesin yang sa
 ## Daftar kisah
 | No. | Kisah | Durasi | Sumber |
 |---|---|---|---|
-| 01 | Salamah bin al-Akwa' radhiyallahu 'anhu — Pelari dari Dzi Qarad | 1:16 | Sahih Muslim nomor 1807 |
+| 01 | Salamah bin al-Akwa' radhiyallahu 'anhu — Pelari dari Dzi Qarad (versi 16:9) | 1:16 | Sahih Muslim nomor 1807 |
+| 01 | Salamah bin al-Akwa' — versi Short 9:16 lengkap (arsip: `DAFTAR-VIDEO/08_...`) | 2:45 | Sahih al-Bukhari nomor 4194, Sahih Muslim nomor 1807 |
 
 ## Isi mesin (`engine/anim2d.py`)
 | Bagian | Isi |

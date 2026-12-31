@@ -7,7 +7,7 @@ import math, os, wave, subprocess
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageChops
 
-W, H, FPS = 1920, 1080, 24
+W, H, FPS = int(os.environ.get("ANIM_W", 1920)), int(os.environ.get("ANIM_H", 1080)), 24   # ANIM_W=1080 ANIM_H=1920 untuk vertikal
 FONT_DIR = os.environ.get("ANIM_FONTS", "/tmp/claude-0/s/168649344305/scratchpad/fonts")
 SUN = (-0.8, -0.35)          # arah datang cahaya matahari (dari kiri atas) untuk cahaya tepi
 
@@ -510,7 +510,8 @@ class Post:
         return fr
 
 # ------------------------------------------------------------------ teks gaya film
-def arabic(text, size, col=(240, 214, 150), max_w=1500):
+def arabic(text, size, col=(240, 214, 150), max_w=None):
+    max_w = max_w or min(1500, W - 120)
     s = size
     while s > 24:
         f = F(AR, s)
@@ -523,7 +524,8 @@ def arabic(text, size, col=(240, 214, 150), max_w=1500):
     out = Image.alpha_composite(g, c); bb = m.getbbox()
     return out.crop((0, max(0, bb[1] - 10), W, min(h, bb[3] + 10)))
 
-def subtitle(text, size=46, col=(244, 240, 230), italic=False, max_w=1500):
+def subtitle(text, size=46, col=(244, 240, 230), italic=False, max_w=None):
+    max_w = max_w or min(1500, W - 140)
     f = F(LORA_I if italic else LORA_R, size)
     tmp = ImageDraw.Draw(Image.new("L", (1, 1)))
     words = text.split(); lines = []; cur = ""

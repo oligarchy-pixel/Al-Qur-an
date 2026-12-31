@@ -1,0 +1,1 @@
+Skrip sumber ada di ANIMASI/kisah-01-salamah/ (salamah_short.py untuk video ini, cover.py untuk cover) dan memakai mesin ANIMASI/engine/anim2d.py.
