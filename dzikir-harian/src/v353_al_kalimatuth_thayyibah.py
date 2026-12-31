@@ -41,7 +41,8 @@ def assets():
     n = value_noise(W, H, 60, 2, 3531)
     _c["paper"] = (np.array([248, 244, 234], np.float32)[None, None] * (0.97 + 0.03 * n)[..., None])
     rng = np.random.default_rng(3532)
-    _c["grain"] = (rng.uniform(0, 1, (H, W)) ** 0.6).astype(np.float32)
+    _g = Image.fromarray((rng.uniform(0, 1, (H, W)) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.6))
+    _c["grain"] = (0.78 + 0.22 * np.array(_g, np.float32) / 255).astype(np.float32)
     return _c
 
 
