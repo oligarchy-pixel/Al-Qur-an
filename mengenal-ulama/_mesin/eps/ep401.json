@@ -1,0 +1,666 @@
+{
+ "v": 2,
+ "n": 401,
+ "slug": "ep401-imam-asy-syahrastani",
+ "epLabel": "MUSIM 40 · EPISOD 401",
+ "epTitle": "Episod 401",
+ "seriesSub": "Musim keempat puluh · pembela Akidah Ahlus Sunnah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "asy-Syahrastani",
+  "sub": "rahimahullah · Penulis al-Milal wa an-Nihal",
+  "medal": "الشهرستاني",
+  "bioAr": "محمد بن عبد الكريم الشهرستاني"
+ },
+ "fullname": "Abu al-Fath Muhammad bin 'Abdil Karim bin Ahmad asy-Syahrastani",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin 'Abdil Karim"
+  ],
+  [
+   "Lahir",
+   "479 H · Syahrastan"
+  ],
+  [
+   "Wafat",
+   "548 H · Syahrastan"
+  ],
+  [
+   "Mazhab",
+   "Syafi'i, Asy'ari"
+  ],
+  [
+   "Kitab",
+   "Al-Milal wa an-Nihal"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Ensiklopedia",
+   "agama dan aliran",
+   "sedunia."
+  ],
+  "globe": [
+   71.7,
+   32.3
+  ],
+  "points": [
+   [
+    61.7,
+    37.3
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    61.7,
+    37.3
+   ],
+   "label": "Syahrastan, Khurasan · lahir",
+   "hl": "795"
+  },
+  "b": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · menuntut ilmu",
+   "hl": "364"
+  },
+  "c": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Nizamiyyah Baghdad · mengajar, 510 H",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    61.7,
+    37.3
+   ],
+   "label": "Syahrastan · wafat 548 H",
+   "hl": "795"
+  }
+ },
+ "cams": [
+  [
+   0,
+   71.7,
+   32.3,
+   330
+  ],
+  [
+   12.2,
+   66.7,
+   34.8,
+   330
+  ],
+  [
+   13.6,
+   61.7,
+   37.75,
+   330
+  ],
+  [
+   14.8,
+   61.7,
+   37.75,
+   5600
+  ],
+  [
+   41.4,
+   61.7,
+   37.75,
+   5700
+  ],
+  [
+   42.4,
+   60.25,
+   36.75,
+   2942
+  ],
+  [
+   43.6,
+   58.8,
+   36.66,
+   5500
+  ],
+  [
+   59.4,
+   58.8,
+   36.66,
+   5600
+  ],
+  [
+   60.2,
+   51.58,
+   34.76,
+   896
+  ],
+  [
+   61.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   94,
+   44.36,
+   33.76,
+   6000
+  ],
+  [
+   94.8,
+   53.03,
+   35.3,
+   757
+  ],
+  [
+   95.6,
+   61.7,
+   37.75,
+   5400
+  ],
+  [
+   120,
+   61.7,
+   37.75,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SYAHRASTAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Syahrastan, Khurasan, 479 H"
+    ],
+    [
+     29.9,
+     "Kota kecil di pinggir padang pasir"
+    ],
+    [
+     38.4,
+     "Ke Naisabur menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DI NAISABUR",
+   "items": [
+    [
+     43.6,
+     "Belajar dengan murid-murid al-Juwaini"
+    ],
+    [
+     48.2,
+     "Fiqh Syafi'i dan usul"
+    ],
+    [
+     52.8,
+     "Akidah Asy'ari"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "NIZAMIYYAH BAGHDAD",
+   "items": [
+    [
+     61.8,
+     "★ Mengajar di Nizamiyyah Baghdad, 510 H"
+    ],
+    [
+     69.1,
+     "Selama tiga tahun"
+    ],
+    [
+     76.4,
+     "Majlisnya dihadiri ramai"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-MILAL WA AN-NIHAL",
+   "items": [
+    [
+     80.5,
+     "★ Huraian agama dan aliran di dunia"
+    ],
+    [
+     85.5,
+     "Islam, Yahudi, Nasrani, Majusi, Hindu, ahli falsafah"
+    ],
+    [
+     90.4,
+     "Ditulis dengan adil dan tersusun"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Kembali ke kampung halaman"
+    ],
+    [
+     98.8,
+     "Wafat di Syahrastan, 548 H"
+    ],
+    [
+     103.2,
+     "★ Rujukan perbandingan agama"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "479 H",
+     "Lahir di Syahrastan",
+     1
+    ],
+    [
+     "510 H",
+     "Mengajar di Nizamiyyah"
+    ],
+    [
+     "521 H",
+     "Menulis al-Milal wa an-Nihal"
+    ],
+    [
+     "548 H",
+     "Asy-Syahrastani wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu al-Qasim al-Anshari|Naisabur",
+    "Abu Nashr al-Qusyairi|Naisabur"
+   ],
+   "murid": [
+    "Abu Sa'd as-Sam'ani|Marw",
+    "Penuntut Nizamiyyah|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Dalam al-Milal wa an-Nihal, asy-Syahrastani menghuraikan agama-agama dan aliran pemikiran dunia, termasuk agama-agama India, dengan susunan yang adil dan teratur.",
+   "src": "— Mukadimah al-Milal wa an-Nihal"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "الملل والنحل",
+   "tr": "\"Agama-agama dan aliran-aliran\" — ensiklopedia agama dan pemikiran manusia.",
+   "src": "Imam asy-Syahrastani"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "عَلَيْكُمْ بِسُنَّتِي|وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ الْمَهْدِيِّينَ",
+   "tr": "\"Berpeganglah kamu dengan sunnahku dan sunnah para khalifah yang lurus lagi mendapat petunjuk.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الملل والنحل",
+     "Al-Milal wa an-Nihal",
+     "Perbandingan agama",
+     0
+    ],
+    [
+     "نهاية الإقدام",
+     "Nihayah al-Iqdam",
+     "Ilmu kalam",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 69,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "479 – 548 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Mengenali orang lain dengan adil",
+    "Ilmu yang luas memperkukuh iman",
+    "Menulis dengan tersusun"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 479,
+  "end": 548,
+  "unit": "H",
+  "markers": [
+   [
+    479,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    548,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   479,
+   510,
+   521,
+   548
+  ],
+  "keys": [
+   [
+    0,
+    479
+   ],
+   [
+    21,
+    479
+   ],
+   [
+    34,
+    500
+   ],
+   [
+    43.6,
+    510
+   ],
+   [
+    61.8,
+    521
+   ],
+   [
+    80.5,
+    535
+   ],
+   [
+    94.5,
+    548
+   ],
+   [
+    120,
+    548
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "akidah Ahlus Sunnah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "لَكُمْ دِينُكُمْ وَلِيَ دِينِ"
+  ],
+  "tr": [
+   "\"Bagi kamu",
+   "agama kamu, dan bagiku",
+   "agamaku.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Kafirun, ayat 6",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki). Wafayat al-A'yan (Ibnu Khallikan).",
+  "next": {
+   "label": "EPISOD 402",
+   "lines": [
+    "Imam usul",
+    "dan kalam"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nEnsiklopedia agama dan aliran sedunia."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh, episod empat ratus satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam asy-Syahrastani**, rahimahullah — penulis al-Milal wa an-Nihal."
+  ],
+  [
+   "Anak syahrastan",
+   "0:21–0:42",
+   "Beliau lahir di Syahrastan, Khurasan, pada tahun empat ratus tujuh puluh sembilan Hijrah, lalu ke Naisabur menuntut ilmu."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "479 H: Lahir di Syahrastan. 510 H: Mengajar di Nizamiyyah. 521 H: Menulis al-Milal wa an-Nihal. 548 H: Asy-Syahrastani wafat."
+  ],
+  [
+   "Di naisabur",
+   "0:42–0:56",
+   "Beliau belajar dengan murid-murid al-Juwaini, mendalami fiqh Syafi'i, usul dan akidah Asy'ari."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu al-Qasim al-Anshari, Abu Nashr al-Qusyairi. Antara murid beliau: Abu Sa'd as-Sam'ani, Penuntut Nizamiyyah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta akidah Ahlus Sunnah."
+  ],
+  [
+   "Nizamiyyah baghdad",
+   "1:00–1:20",
+   "Beliau mengajar di Nizamiyyah Baghdad selama tiga tahun, dan majlisnya dihadiri ramai."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Dalam al-Milal wa an-Nihal, asy-Syahrastani menghuraikan agama-agama dan aliran pemikiran dunia, termasuk agama-agama India, dengan susunan yang adil dan teratur."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Berpeganglah kamu dengan sunnahku dan sunnah para khalifah yang lurus lagi mendapat petunjuk.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Al-milal wa an-nihal",
+   "1:20–1:34",
+   "Beliau menulis al-Milal wa an-Nihal, huraian agama dan aliran di dunia, ditulis dengan adil dan tersusun."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau kembali ke kampung halaman, dan wafat di Syahrastan pada tahun lima ratus empat puluh lapan Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Mengenali orang lain dengan adil 2. Ilmu yang luas memperkukuh iman 3. Menulis dengan tersusun"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Bagi kamu agama kamu, dan bagiku agamaku.\"* / /\nEpisod seterusnya: imam usul dan kalam."
+  ]
+ ],
+ "pron": "**asy-Syahrastani** (asy-Syah-ras-ta-ni), **al-Milal** (al-Mi-lal), **an-Nihal** (an-Ni-hal).",
+ "notes": [
+  "Asy-Syahrastani; lahir 479 H (ada yang menyebut 467 H); wafat 548 H di Syahrastan (Khurasan; peta menggunakan anggaran, kini sekitar Turkmenistan).",
+  "Tahun penulisan al-Milal (521 H) mengikut catatan umum; mohon disemak.",
+  "Hadis 'Berpeganglah kamu dengan sunnahku…' riwayat Abu Dawud dan at-Tirmizi. Ayat al-Kafirun 6."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nPenulis al-Milal wa an-Nihal, ensiklopedia agama dan aliran dunia yang ditulis dengan adil.\n\nInilah Imam asy-Syahrastani rahimahullah.\n\n\"Bagi kamu agama kamu, dan bagiku agamaku.\" (Surah al-Kafirun, ayat 6)\n\nSabda Rasulullah ﷺ: \"Berpeganglah kamu dengan sunnahku dan sunnah para khalifah yang lurus lagi mendapat petunjuk.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki). Wafayat al-A'yan (Ibnu Khallikan).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 40 · Episod 401\nIkuti untuk episod seterusnya.\n\n#asysyahrastani #almilalwannihal #perbandinganagama #akidah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penulis Ensiklopedia Agama: Imam asy-Syahrastani rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di Syahrastan lahirlah Muhammad bin 'Abdil Karim, lalu menuntut ilmu di Naisabur.\n\nSyahdan mengajarlah dia di Nizamiyyah Baghdad.\n\nHatta ditulisnya kitab agama-agama dan aliran sedunia dengan adil.\n\n\"Bagi kamu agama kamu, dan bagiku agamaku.\"\n\nMengenal Ulama Dunia · Musim 40 · Episod 401\n#syahrastani #hikayatulama #mengenalulama #akidah #khurasan"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 401",
+  "ar": "محمد بن عبد الكريم الشهرستاني",
+  "t1": "Imam ",
+  "t2": "asy-Syahrastani",
+  "tag": "Penulis Ensiklopedia Agama",
+  "years": "479 – 548 H",
+  "doa": "rahimahullah",
+  "cam": [
+   53.03,
+   35.01,
+   1183
+  ],
+  "hl": [
+   "795",
+   "364",
+   "368"
+  ],
+  "pts": {
+   "Syahrastan": [
+    61.7,
+    37.3
+   ],
+   "Naisabur": [
+    58.8,
+    36.21
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ]
+  },
+  "route": [
+   "Syahrastan",
+   "Naisabur",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Syahrastan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Naisabur": [
+    0,
+    30,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
