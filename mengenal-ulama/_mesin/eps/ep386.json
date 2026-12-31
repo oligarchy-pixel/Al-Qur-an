@@ -1,0 +1,667 @@
+{
+ "v": 2,
+ "n": 386,
+ "slug": "ep386-al-qadhi-abu-yala",
+ "epLabel": "MUSIM 39 · EPISOD 386",
+ "epTitle": "Episod 386",
+ "seriesSub": "Musim ketiga puluh sembilan · penjaga Mazhab Hanbali",
+ "name": {
+  "t1": "al-Qadhi ",
+  "t2": "Abu Ya'la al-Farra'",
+  "sub": "rahimahullah · Syeikh mazhab Hanbali di Baghdad",
+  "medal": "أبو يعلى",
+  "bioAr": "محمد بن الحسين الفراء"
+ },
+ "fullname": "Al-Qadhi Abu Ya'la Muhammad bin al-Husain bin Muhammad al-Farra' al-Baghdadi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin al-Husain"
+  ],
+  [
+   "Lahir",
+   "380 H · Baghdad"
+  ],
+  [
+   "Wafat",
+   "458 H · Baghdad"
+  ],
+  [
+   "Jawatan",
+   "Qadhi Dar al-Khilafah"
+  ],
+  [
+   "Kitab",
+   "Al-Ahkam as-Sulthaniyyah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Qadhi istana",
+   "dengan",
+   "syarat ketat."
+  ],
+  "globe": [
+   54.4,
+   28.3
+  ],
+  "points": [
+   [
+    44.36,
+    33.31
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.03,
+    36.86
+   ],
+   "label": "Harran · qadhi",
+   "hl": "792"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 458 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   28.3,
+   330
+  ],
+  [
+   12.2,
+   49.38,
+   30.8,
+   330
+  ],
+  [
+   13.6,
+   44.36,
+   33.76,
+   330
+  ],
+  [
+   14.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   41.4,
+   44.36,
+   33.76,
+   5700
+  ],
+  [
+   42.4,
+   42.09,
+   27.37,
+   1018
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   39.43,
+   29.14,
+   859
+  ],
+  [
+   61.8,
+   39.03,
+   37.31,
+   5600
+  ],
+  [
+   94,
+   39.03,
+   37.31,
+   6000
+  ],
+  [
+   94.8,
+   41.7,
+   35.09,
+   1784
+  ],
+  [
+   95.6,
+   44.36,
+   33.76,
+   5400
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BAGHDAD",
+   "items": [
+    [
+     21.5,
+     "Lahir di Baghdad, 380 H"
+    ],
+    [
+     29.9,
+     "Ayahnya bermazhab Hanafi"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID IBNU HAMID",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Ibnu Hamid"
+    ],
+    [
+     48.2,
+     "Pemimpin Hanabilah di Baghdad"
+    ],
+    [
+     52.8,
+     "Mewarisi majlisnya selepas beliau wafat"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI DENGAN SYARAT",
+   "items": [
+    [
+     61.8,
+     "Diminta menjadi qadhi Dar al-Khilafah"
+    ],
+    [
+     69.1,
+     "★ Menerima dengan syarat tidak menghadiri majlis raja"
+    ],
+    [
+     76.4,
+     "Juga qadhi Harran dan Hulwan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA",
+   "items": [
+    [
+     80.5,
+     "★ Al-Ahkam as-Sulthaniyyah: sistem pemerintahan"
+    ],
+    [
+     85.5,
+     "Al-'Uddah dalam usul fiqh"
+    ],
+    [
+     90.4,
+     "Puluhan karya fiqh dan akidah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Baghdad, 458 H"
+    ],
+    [
+     98.8,
+     "Anaknya menulis Thabaqat al-Hanabilah"
+    ],
+    [
+     103.2,
+     "★ Syeikh mazhab di zamannya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "380 H",
+     "Lahir di Baghdad",
+     1
+    ],
+    [
+     "403 H",
+     "Wafat Ibnu Hamid, gurunya"
+    ],
+    [
+     "447 H",
+     "Bani Saljuq masuk Baghdad"
+    ],
+    [
+     "458 H",
+     "Abu Ya'la wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Al-Hasan bin Hamid|Baghdad",
+    "Abu al-Qasim bin Hubabah|Baghdad"
+   ],
+   "murid": [
+    "Ibnu 'Aqil|Baghdad",
+    "Abu al-Khaththab al-Kalwadzani|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Apabila diminta menjadi qadhi Dar al-Khilafah, Abu Ya'la menerimanya dengan syarat tidak perlu hadir pada hari-hari majlis raja dan tidak keluar dalam perarakan.",
+   "src": "— Thabaqat al-Hanabilah"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "الأحكام السلطانية",
+   "tr": "\"Hukum-hakam pemerintahan\" — tugas khalifah, wazir, qadhi dan muhtasib.",
+   "src": "Al-Qadhi Abu Ya'la"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "أَفْضَلُ الْجِهَادِ|كَلِمَةُ عَدْلٍ عِنْدَ سُلْطَانٍ جَائِرٍ",
+   "tr": "\"Jihad yang paling utama ialah kata-kata yang adil di hadapan pemerintah yang zalim.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الأحكام|السلطانية",
+     "Al-Ahkam as-Sulthaniyyah",
+     "Sistem pemerintahan",
+     0
+    ],
+    [
+     "العدة",
+     "Al-'Uddah",
+     "Usul fiqh",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 78,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "380 – 458 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Menjaga kehormatan ilmu di hadapan penguasa",
+    "Ilmu untuk keadilan",
+    "Murid yang setia mewarisi guru"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 380,
+  "end": 458,
+  "unit": "H",
+  "markers": [
+   [
+    380,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    458,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   380,
+   403,
+   447,
+   458
+  ],
+  "keys": [
+   [
+    0,
+    380
+   ],
+   [
+    21,
+    380
+   ],
+   [
+    34,
+    403
+   ],
+   [
+    43.6,
+    420
+   ],
+   [
+    61.8,
+    447
+   ],
+   [
+    80.5,
+    450
+   ],
+   [
+    94.5,
+    458
+   ],
+   [
+    120,
+    458
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ"
+  ],
+  "tr": [
+   "\"Apabila kamu menghukum",
+   "di antara manusia, hendaklah",
+   "kamu menghukum dengan adil.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nisa', ayat 58",
+  "ruj": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 387",
+   "lines": [
+    "Tidak mensia-siakan",
+    "sesaat"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nQadhi istana dengan syarat ketat."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh sembilan, episod tiga ratus lapan puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **al-Qadhi Abu Ya'la al-Farra'**, rahimahullah — syeikh mazhab Hanbali di Baghdad."
+  ],
+  [
+   "Anak baghdad",
+   "0:21–0:42",
+   "Beliau lahir di Baghdad pada tahun tiga ratus lapan puluh Hijrah. Ayahnya bermazhab Hanafi, tetapi beliau mendalami mazhab Imam Ahmad."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "380 H: Lahir di Baghdad. 403 H: Wafat Ibnu Hamid, gurunya. 447 H: Bani Saljuq masuk Baghdad. 458 H: Abu Ya'la wafat."
+  ],
+  [
+   "Murid ibnu hamid",
+   "0:42–0:56",
+   "Beliau berguru kepada Ibnu Hamid, pemimpin Hanabilah di Baghdad, dan mewarisi majlisnya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Al-Hasan bin Hamid, Abu al-Qasim bin Hubabah. Antara murid beliau: Ibnu 'Aqil, Abu al-Khaththab al-Kalwadzani."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Qadhi dengan syarat",
+   "1:00–1:20",
+   "Beliau diminta menjadi qadhi Dar al-Khilafah, lalu menerimanya dengan syarat tidak menghadiri majlis raja. Beliau juga qadhi Harran dan Hulwan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Apabila diminta menjadi qadhi Dar al-Khilafah, Abu Ya'la menerimanya dengan syarat tidak perlu hadir pada hari-hari majlis raja dan tidak keluar dalam perarakan."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Jihad yang paling utama ialah kata-kata yang adil di hadapan pemerintah yang zalim.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Karya",
+   "1:20–1:34",
+   "Beliau menulis al-Ahkam as-Sulthaniyyah tentang sistem pemerintahan, dan al-'Uddah dalam usul fiqh."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Baghdad pada tahun empat ratus lima puluh lapan Hijrah. Anaknya menulis Thabaqat al-Hanabilah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Menjaga kehormatan ilmu di hadapan penguasa 2. Ilmu untuk keadilan 3. Murid yang setia mewarisi guru"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"* / /\nEpisod seterusnya: tidak mensia-siakan sesaat."
+  ]
+ ],
+ "pron": "**Abu Ya'la** (A-bu Ya'-la), **al-Farra'** (al-Far-ra'), **Sulthaniyyah** (Sul-tha-niy-yah).",
+ "notes": [
+  "Al-Qadhi Abu Ya'la; lahir 380 H; wafat 458 H di Baghdad.",
+  "Al-Mawardi (Episod 148), sezaman dengannya, juga menulis kitab berjudul al-Ahkam as-Sulthaniyyah menurut mazhab Syafi'i.",
+  "Syarat jawatan qadhi dinukil dalam Thabaqat al-Hanabilah.",
+  "Hadis tentang pemimpin yang adil riwayat al-Bukhari dan Muslim. Ayat an-Nisa' 58."
+ ],
+ "refs": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nSyeikh Hanabilah Baghdad yang menerima jawatan qadhi dengan syarat menjaga kehormatan ilmu.\n\nInilah al-Qadhi Abu Ya'la al-Farra' rahimahullah.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\" (Surah an-Nisa', ayat 58)\n\nSabda Rasulullah ﷺ: \"Jihad yang paling utama ialah kata-kata yang adil di hadapan pemerintah yang zalim.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 39 · Episod 386\nIkuti untuk episod seterusnya.\n\n#abuyala #mazhabhanbali #ahkamsulthaniyyah #baghdad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Qadhi yang Bersyarat: al-Qadhi Abu Ya'la rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Baghdad lahirlah Muhammad bin al-Husain, digelar Abu Ya'la.\n\nSyahdan diminta menjadi qadhi istana, diterimanya dengan syarat tidak menghadap majlis raja.\n\nHatta ditulisnya kitab hukum pemerintahan, rujukan zaman-berzaman.\n\n\"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil.\"\n\nMengenal Ulama Dunia · Musim 39 · Episod 386\n#abuyala #hikayatulama #mengenalulama #hanbali #baghdad"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 386",
+  "ar": "محمد بن الحسين الفراء",
+  "t1": "al-Qadhi ",
+  "t2": "Abu Ya'la al-Farra'",
+  "tag": "Qadhi yang Bersyarat",
+  "years": "380 – 458 H",
+  "doa": "rahimahullah",
+  "cam": [
+   41.7,
+   28.84,
+   1068
+  ],
+  "hl": [
+   "368",
+   "682",
+   "792"
+  ],
+  "pts": {
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Harran": [
+    39.03,
+    36.86
+   ]
+  },
+  "route": [
+   "Baghdad",
+   "Makkah",
+   "Harran"
+  ],
+  "star": "Harran",
+  "off": {
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Harran": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
