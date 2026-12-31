@@ -1,0 +1,654 @@
+{
+ "v": 2,
+ "n": 405,
+ "slug": "ep405-baqi-bin-makhlad",
+ "epLabel": "MUSIM 41 · EPISOD 405",
+ "epTitle": "Episod 405",
+ "seriesSub": "Musim keempat puluh satu · cahaya Ilmu Andalus",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Baqi bin Makhlad",
+  "sub": "rahimahullah · Berjalan kaki ke Baghdad",
+  "medal": "بقي بن مخلد",
+  "bioAr": "بقي بن مخلد القرطبي"
+ },
+ "fullname": "Abu 'Abdirrahman Baqi bin Makhlad bin Yazid al-Andalusi al-Qurthubi",
+ "bio": [
+  [
+   "Nama",
+   "Baqi bin Makhlad"
+  ],
+  [
+   "Lahir",
+   "201 H · Cordoba"
+  ],
+  [
+   "Wafat",
+   "276 H · Cordoba"
+  ],
+  [
+   "Guru",
+   "Imam Ahmad"
+  ],
+  [
+   "Kitab",
+   "Al-Musnad al-Kabir"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Menyamar",
+   "sebagai pengemis",
+   "demi hadis."
+  ],
+  "globe": [
+   5.2,
+   32.9
+  ],
+  "points": [
+   [
+    -4.78,
+    37.88
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · tempat lahir",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · berguru Imam Ahmad",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · wafat 276 H",
+   "hl": "724"
+  }
+ },
+ "cams": [
+  [
+   0,
+   5.2,
+   32.9,
+   330
+  ],
+  [
+   12.2,
+   0.21,
+   35.39,
+   330
+  ],
+  [
+   13.6,
+   -4.78,
+   38.33,
+   330
+  ],
+  [
+   14.8,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   41.4,
+   -4.78,
+   38.33,
+   5700
+  ],
+  [
+   42.4,
+   17.52,
+   29.65,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   42.09,
+   27.37,
+   1018
+  ],
+  [
+   61.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   94,
+   44.36,
+   33.76,
+   6000
+  ],
+  [
+   94.8,
+   19.79,
+   35.59,
+   380
+  ],
+  [
+   95.6,
+   -4.78,
+   38.33,
+   5400
+  ],
+  [
+   120,
+   -4.78,
+   38.33,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK CORDOBA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Cordoba, 201 H"
+    ],
+    [
+     29.9,
+     "Menuntut ilmu sejak kecil"
+    ],
+    [
+     38.4,
+     "Dua kali mengembara ke timur"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERJALAN KAKI",
+   "items": [
+    [
+     43.6,
+     "★ Berjalan kaki dari Andalus ke Baghdad"
+    ],
+    [
+     48.2,
+     "Untuk berguru kepada Imam Ahmad"
+    ],
+    [
+     52.8,
+     "Tetapi Imam Ahmad sedang dilarang mengajar"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MENYAMAR",
+   "items": [
+    [
+     61.8,
+     "★ Menyamar sebagai pengemis di pintu Imam Ahmad"
+    ],
+    [
+     69.1,
+     "Setiap hari Imam Ahmad membacakan beberapa hadis"
+    ],
+    [
+     76.4,
+     "Hingga terkumpul 300 hadis"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-MUSNAD",
+   "items": [
+    [
+     80.5,
+     "★ Musnad besar tersusun ikut sahabat dan bab"
+    ],
+    [
+     85.5,
+     "Juga tafsir al-Qur'an"
+    ],
+    [
+     90.4,
+     "Ibnu Hazm memujinya sangat tinggi"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Difitnah ulama Cordoba kerana hadis"
+    ],
+    [
+     98.8,
+     "Dilindungi Amir Muhammad"
+    ],
+    [
+     103.2,
+     "★ Wafat di Cordoba, 276 H"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "201 H",
+     "Lahir di Cordoba",
+     1
+    ],
+    [
+     "±230 H",
+     "Berjalan ke Baghdad"
+    ],
+    [
+     "232 H",
+     "Al-Mutawakkil khalifah"
+    ],
+    [
+     "276 H",
+     "Baqi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Imam Ahmad bin Hanbal|Baghdad",
+    "Abu Bakr bin Abi Syaibah|Kufah"
+   ],
+   "murid": [
+    "Ahmad bin 'Abdillah (anaknya)|Cordoba",
+    "Ulama hadis Andalus|Cordoba"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ketika Imam Ahmad dilarang mengajar, Baqi bin Makhlad menyamar sebagai pengemis di pintunya. Setiap hari Imam Ahmad membacakan beberapa hadis kepadanya hingga terkumpul kira-kira tiga ratus hadis.",
+   "src": "— Siyar A'lam an-Nubala' (adz-Dzahabi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IMAM AHMAD",
+   "ar": "هذا يقع عليه اسم طالب العلم",
+   "tr": "\"Inilah orang yang layak digelar penuntut ilmu.\"",
+   "src": "Imam Ahmad tentang Baqi (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا|سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+   "tr": "\"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "المسند|الكبير",
+     "Al-Musnad",
+     "Hadis bersanad",
+     0
+    ],
+    [
+     "التفسير",
+     "At-Tafsir",
+     "Tafsir al-Qur'an",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu dicari walau jauh",
+    "Bijak mencari jalan",
+    "Sabar menghadapi fitnah"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 201,
+  "end": 276,
+  "unit": "H",
+  "markers": [
+   [
+    201,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    276,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   201,
+   276
+  ],
+  "keys": [
+   [
+    0,
+    201
+   ],
+   [
+    21,
+    201
+   ],
+   [
+    34,
+    220
+   ],
+   [
+    43.6,
+    230
+   ],
+   [
+    61.8,
+    238
+   ],
+   [
+    80.5,
+    260
+   ],
+   [
+    94.5,
+    276
+   ],
+   [
+    120,
+    276
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Andalus"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَن يُهَاجِرْ فِي سَبِيلِ اللَّهِ يَجِدْ فِي الْأَرْضِ مُرَاغَمًا كَثِيرًا وَسَعَةً"
+  ],
+  "tr": [
+   "\"Sesiapa berhijrah di jalan Allah,",
+   "nescaya dia mendapati di bumi",
+   "tempat yang luas dan rezeki.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah an-Nisa', ayat 100",
+  "ruj": "Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh 'Ulama' al-Andalus (Ibnu al-Faradhi); Siyar A'lam an-Nubala' (adz-Dzahabi). Tarikh Dimasyq (Ibnu 'Asakir).",
+  "next": {
+   "label": "EPISOD 406",
+   "lines": [
+    "'Alim",
+    "Andalus"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nMenyamar sebagai pengemis demi hadis."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh satu, episod empat ratus lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Baqi bin Makhlad**, rahimahullah — berjalan kaki ke Baghdad."
+  ],
+  [
+   "Anak cordoba",
+   "0:21–0:42",
+   "Beliau lahir di Cordoba pada tahun dua ratus satu Hijrah, menuntut ilmu sejak kecil, dan dua kali mengembara ke timur."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "201 H: Lahir di Cordoba. ±230 H: Berjalan ke Baghdad. 232 H: Al-Mutawakkil khalifah. 276 H: Baqi wafat."
+  ],
+  [
+   "Berjalan kaki",
+   "0:42–0:56",
+   "Beliau berjalan kaki dari Andalus ke Baghdad untuk berguru kepada Imam Ahmad, tetapi Imam Ahmad sedang dilarang mengajar."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Imam Ahmad bin Hanbal, Abu Bakr bin Abi Syaibah. Antara murid beliau: Ahmad bin 'Abdillah (anaknya), Ulama hadis Andalus."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Andalus."
+  ],
+  [
+   "Menyamar",
+   "1:00–1:20",
+   "Beliau menyamar sebagai pengemis di pintu Imam Ahmad. Setiap hari dibacakan beberapa hadis, hingga terkumpul tiga ratus hadis."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ketika Imam Ahmad dilarang mengajar, Baqi bin Makhlad menyamar sebagai pengemis di pintunya. Setiap hari Imam Ahmad membacakan beberapa hadis kepadanya hingga terkumpul kira-kira tiga ratus hadis."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Al-musnad",
+   "1:20–1:34",
+   "Beliau menulis Musnad besar tersusun ikut sahabat dan bab, juga tafsir al-Qur'an, yang dipuji tinggi oleh Ibnu Hazm."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau difitnah ulama Cordoba kerana hadis, lalu dilindungi Amir Muhammad, dan wafat di Cordoba pada tahun dua ratus tujuh puluh enam Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Ilmu dicari walau jauh 2. Bijak mencari jalan 3. Sabar menghadapi fitnah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesiapa berhijrah di jalan Allah, nescaya dia mendapati di bumi tempat yang luas dan rezeki.\"* / /\nEpisod seterusnya: 'Alim Andalus."
+  ]
+ ],
+ "pron": "**Baqi** (Ba-qi), **Makhlad** (Makh-lad), **al-Qurthubi** (al-Qur-thu-bi).",
+ "notes": [
+  "Baqi bin Makhlad; lahir 201 H; wafat 276 H di Cordoba.",
+  "Kisah menyamar sebagai pengemis dinukil adz-Dzahabi dengan sanad yang dibincangkan; mohon disemak.",
+  "Musnad dan tafsirnya tidak sampai kepada kita.",
+  "Hadis 'Sesiapa menempuh jalan menuntut ilmu…' riwayat Muslim. Ayat an-Nisa' 100."
+ ],
+ "refs": "Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh 'Ulama' al-Andalus (Ibnu al-Faradhi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nPemuda Cordoba yang berjalan kaki ke Baghdad dan menyamar sebagai pengemis demi hadis Imam Ahmad.\n\nInilah Imam Baqi bin Makhlad rahimahullah.\n\n\"Sesiapa berhijrah di jalan Allah, nescaya dia mendapati di bumi tempat yang luas dan rezeki.\" (Surah an-Nisa', ayat 100)\n\nSabda Rasulullah ﷺ: \"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh 'Ulama' al-Andalus (Ibnu al-Faradhi); Siyar A'lam an-Nubala' (adz-Dzahabi). Tarikh Dimasyq (Ibnu 'Asakir).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 41 · Episod 405\nIkuti untuk episod seterusnya.\n\n#baqibinmakhlad #andalus #imamahmad #hadis #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pengemis di Pintu Imam Ahmad: Imam Baqi bin Makhlad rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula dari Cordoba berjalan kakilah Baqi bin Makhlad menuju Baghdad.\n\nSyahdan dilarang Imam Ahmad mengajar, maka menyamarlah dia sebagai pengemis di pintunya.\n\nHatta terkumpul baginya tiga ratus hadis, dibawa pulang ke Andalus.\n\n\"Sesiapa berhijrah di jalan Allah, nescaya dia mendapati di bumi tempat yang luas dan rezeki.\"\n\nMengenal Ulama Dunia · Musim 41 · Episod 405\n#baqi #hikayatulama #mengenalulama #andalus #hadis"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 405",
+  "ar": "بقي بن مخلد القرطبي",
+  "t1": "Imam ",
+  "t2": "Baqi bin Makhlad",
+  "tag": "Pengemis di Pintu Imam Ahmad",
+  "years": "201 – 276 H",
+  "doa": "rahimahullah",
+  "cam": [
+   19.79,
+   29.35,
+   525
+  ],
+  "hl": [
+   "724",
+   "682",
+   "368"
+  ],
+  "pts": {
+   "Cordoba": [
+    -4.78,
+    37.88
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ]
+  },
+  "route": [
+   "Cordoba",
+   "Makkah",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Cordoba": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
