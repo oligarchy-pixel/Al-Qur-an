@@ -1,0 +1,665 @@
+{
+ "v": 2,
+ "n": 406,
+ "slug": "ep406-abdul-malik-bin-habib",
+ "epLabel": "MUSIM 41 · EPISOD 406",
+ "epTitle": "Episod 406",
+ "seriesSub": "Musim keempat puluh satu · cahaya Ilmu Andalus",
+ "name": {
+  "t1": "Imam ",
+  "t2": "'Abdul Malik bin Habib",
+  "sub": "rahimahullah · 'Alim Andalus",
+  "medal": "عبد الملك بن حبيب",
+  "bioAr": "عبد الملك بن حبيب السلمي"
+ },
+ "fullname": "Abu Marwan 'Abdul Malik bin Habib bin Sulaiman as-Sulami al-Ilbiri al-Qurthubi",
+ "bio": [
+  [
+   "Nama",
+   "'Abdul Malik bin Habib"
+  ],
+  [
+   "Lahir",
+   "±174 H · Ilbira"
+  ],
+  [
+   "Wafat",
+   "238 H · Cordoba"
+  ],
+  [
+   "Gelaran",
+   "'Alim Andalus"
+  ],
+  [
+   "Kitab",
+   "Al-Wadhihah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "'Alim",
+   "bagi",
+   "Andalus."
+  ],
+  "globe": [
+   6.4,
+   32.2
+  ],
+  "points": [
+   [
+    -3.6,
+    37.18
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -3.6,
+    37.18
+   ],
+   "label": "Ilbira (Granada) · tempat lahir",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · murid-murid Imam Malik",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Mesir · berguru",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · wafat 238 H",
+   "hl": "724"
+  }
+ },
+ "cams": [
+  [
+   0,
+   6.4,
+   32.2,
+   330
+  ],
+  [
+   12.2,
+   1.4,
+   34.69,
+   330
+  ],
+  [
+   13.6,
+   -3.6,
+   37.63,
+   330
+  ],
+  [
+   14.8,
+   -3.6,
+   37.63,
+   5600
+  ],
+  [
+   41.4,
+   -3.6,
+   37.63,
+   5700
+  ],
+  [
+   42.4,
+   18.0,
+   30.82,
+   380
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   35.43,
+   27.26,
+   1244
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   94.8,
+   13.23,
+   33.97,
+   385
+  ],
+  [
+   95.6,
+   -4.78,
+   38.33,
+   5400
+  ],
+  [
+   120,
+   -4.78,
+   38.33,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ILBIRA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Ilbira, dekat Granada"
+    ],
+    [
+     29.9,
+     "Sekitar 174 H"
+    ],
+    [
+     38.4,
+     "Belajar di Cordoba"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE TIMUR",
+   "items": [
+    [
+     43.6,
+     "Mengembara ke Madinah dan Mesir, ±208 H"
+    ],
+    [
+     48.2,
+     "Berguru kepada murid-murid Imam Malik"
+    ],
+    [
+     52.8,
+     "Ibnu al-Majisyun dan Ashbagh"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KEMBALI KE CORDOBA",
+   "items": [
+    [
+     61.8,
+     "★ Dipanggil ke Cordoba oleh Amir 'Abdurrahman II"
+    ],
+    [
+     69.1,
+     "Mengajar fiqh Maliki"
+    ],
+    [
+     76.4,
+     "Bersama Yahya bin Yahya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-WADHIHAH",
+   "items": [
+    [
+     80.5,
+     "★ Al-Wadhihah: kitab fiqh Maliki"
+    ],
+    [
+     85.5,
+     "Juga Tarikh dan Thibb al-'Arab"
+    ],
+    [
+     90.4,
+     "Dikatakan lebih seribu karya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Cordoba, 238 H"
+    ],
+    [
+     98.8,
+     "★ 'Alim Andalus: orang alim bagi Andalus"
+    ],
+    [
+     103.2,
+     "Yahya ialah 'aqilnya, dia 'alimnya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±174 H",
+     "Lahir di Ilbira",
+     1
+    ],
+    [
+     "±208 H",
+     "Mengembara ke timur"
+    ],
+    [
+     "234 H",
+     "Wafat Yahya bin Yahya"
+    ],
+    [
+     "238 H",
+     "'Abdul Malik wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Abdul Malik bin al-Majisyun|Madinah",
+    "Ashbagh bin al-Faraj|Mesir"
+   ],
+   "murid": [
+    "Muhammad bin Waddhah|Cordoba",
+    "Al-'Utbi|Cordoba"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Orang Andalus berkata: Yahya bin Yahya ialah 'aqil (orang bijak) Andalus, dan 'Abdul Malik bin Habib ialah 'alim (orang alim) Andalus.",
+   "src": "— Tartib al-Madarik (al-Qadhi 'Iyadh)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA ORANG ANDALUS",
+   "ar": "عالم الأندلس عبد الملك بن حبيب، وعاقلها يحيى بن يحيى",
+   "tr": "\"Orang alim Andalus ialah 'Abdul Malik bin Habib, dan orang bijaknya Yahya bin Yahya.\"",
+   "src": "Tartib al-Madarik (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا|يُفَقِّهْهُ فِي الدِّينِ",
+   "tr": "\"Sesiapa yang Allah kehendaki kebaikan baginya, Allah fahamkan dia dalam agama.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الواضحة",
+     "Al-Wadhihah",
+     "Fiqh Maliki",
+     0
+    ],
+    [
+     "التاريخ",
+     "At-Tarikh",
+     "Sejarah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu yang luas dalam banyak bidang",
+    "Menulis untuk umat",
+    "Kerjasama antara ulama"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 174,
+  "end": 238,
+  "unit": "H",
+  "markers": [
+   [
+    174,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    238,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   174,
+   234,
+   238
+  ],
+  "keys": [
+   [
+    0,
+    174
+   ],
+   [
+    21,
+    174
+   ],
+   [
+    34,
+    195
+   ],
+   [
+    43.6,
+    208
+   ],
+   [
+    61.8,
+    218
+   ],
+   [
+    80.5,
+    234
+   ],
+   [
+    94.5,
+    238
+   ],
+   [
+    120,
+    238
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Andalus"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ"
+  ],
+  "tr": [
+   "\"Adakah sama",
+   "orang yang mengetahui",
+   "dengan orang yang tidak mengetahui?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah az-Zumar, ayat 9",
+  "ruj": "Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh 'Ulama' al-Andalus (Ibnu al-Faradhi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 407",
+   "lines": [
+    "Pensyarah",
+    "Shahih al-Bukhari"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\n'Alim bagi Andalus."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh satu, episod empat ratus enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam 'Abdul Malik bin Habib**, rahimahullah — 'Alim Andalus."
+  ],
+  [
+   "Anak ilbira",
+   "0:21–0:42",
+   "Beliau lahir di Ilbira, dekat Granada, sekitar tahun seratus tujuh puluh empat Hijrah, dan belajar di Cordoba."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±174 H: Lahir di Ilbira. ±208 H: Mengembara ke timur. 234 H: Wafat Yahya bin Yahya. 238 H: 'Abdul Malik wafat."
+  ],
+  [
+   "Ke timur",
+   "0:42–0:56",
+   "Beliau mengembara ke Madinah dan Mesir, berguru kepada murid-murid Imam Malik, seperti Ibnu al-Majisyun dan Ashbagh."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Abdul Malik bin al-Majisyun, Ashbagh bin al-Faraj. Antara murid beliau: Muhammad bin Waddhah, Al-'Utbi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Andalus."
+  ],
+  [
+   "Kembali ke cordoba",
+   "1:00–1:20",
+   "Beliau dipanggil ke Cordoba oleh Amir 'Abdurrahman kedua, mengajar fiqh Maliki bersama Yahya bin Yahya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Orang Andalus berkata: Yahya bin Yahya ialah 'aqil (orang bijak) Andalus, dan 'Abdul Malik bin Habib ialah 'alim (orang alim) Andalus."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa yang Allah kehendaki kebaikan baginya, Allah fahamkan dia dalam agama.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Al-wadhihah",
+   "1:20–1:34",
+   "Beliau menulis al-Wadhihah dalam fiqh Maliki, juga kitab sejarah dan perubatan. Dikatakan karyanya lebih seribu."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Cordoba pada tahun dua ratus tiga puluh lapan Hijrah. Orang berkata: Yahya bijaknya Andalus, dia alimnya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Ilmu yang luas dalam banyak bidang 2. Menulis untuk umat 3. Kerjasama antara ulama"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"* / /\nEpisod seterusnya: pensyarah Shahih al-Bukhari."
+  ]
+ ],
+ "pron": "**'Abdul Malik** ('Ab-dul Ma-lik), **Ilbira** (Il-bi-ra), **al-Wadhihah** (al-Wa-dhi-hah).",
+ "notes": [
+  "'Abdul Malik bin Habib; lahir sekitar 174 H (anggaran); wafat 238 H di Cordoba.",
+  "Bilangan karya (lebih seribu) dinukil dalam Tartib al-Madarik sebagai riwayat; mohon disemak.",
+  "Al-Wadhihah tidak sampai lengkap kepada kita.",
+  "Hadis 'Sesiapa Allah kehendaki kebaikan…' riwayat al-Bukhari dan Muslim. Ayat az-Zumar 9."
+ ],
+ "refs": "Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh 'Ulama' al-Andalus (Ibnu al-Faradhi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nOrang alim Andalus, pengarang al-Wadhihah: Yahya bijaknya Andalus, dia alimnya.\n\nInilah Imam 'Abdul Malik bin Habib rahimahullah.\n\n\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\" (Surah az-Zumar, ayat 9)\n\nSabda Rasulullah ﷺ: \"Sesiapa yang Allah kehendaki kebaikan baginya, Allah fahamkan dia dalam agama.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh 'Ulama' al-Andalus (Ibnu al-Faradhi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 41 · Episod 406\nIkuti untuk episod seterusnya.\n\n#abdulmalikbinhabib #andalus #alwadhihah #maliki #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Orang Alim Andalus: Imam 'Abdul Malik bin Habib rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Ilbira dekat Granada lahirlah 'Abdul Malik bin Habib.\n\nSyahdan mengembaralah dia ke Madinah dan Mesir, lalu pulang mengajar di Cordoba.\n\nHatta berkatalah orang: Yahya bijaknya Andalus, 'Abdul Malik alimnya.\n\n\"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?\"\n\nMengenal Ulama Dunia · Musim 41 · Episod 406\n#abdulmalik #hikayatulama #mengenalulama #andalus #maliki"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 406",
+  "ar": "عبد الملك بن حبيب السلمي",
+  "t1": "Imam ",
+  "t2": "'Abdul Malik bin Habib",
+  "tag": "Orang Alim Andalus",
+  "years": "±174 – 238 H",
+  "doa": "rahimahullah",
+  "cam": [
+   17.41,
+   30.88,
+   572
+  ],
+  "hl": [
+   "724",
+   "682",
+   "818"
+  ],
+  "pts": {
+   "Ilbira": [
+    -3.6,
+    37.18
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Mesir": [
+    31.25,
+    30.05
+   ],
+   "Cordoba": [
+    -4.78,
+    37.88
+   ]
+  },
+  "route": [
+   "Ilbira",
+   "Madinah",
+   "Mesir",
+   "Cordoba"
+  ],
+  "star": "Cordoba",
+  "off": {
+   "Ilbira": [
+    16,
+    8,
+    "left"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ],
+   "Mesir": [
+    0,
+    -24,
+    "center"
+   ],
+   "Cordoba": [
+    -14,
+    8,
+    "right"
+   ]
+  }
+ }
+}
