@@ -1,0 +1,654 @@
+{
+ "v": 2,
+ "n": 398,
+ "slug": "ep398-abu-ishaq-al-isfarayini",
+ "epLabel": "MUSIM 40 · EPISOD 398",
+ "epTitle": "Episod 398",
+ "seriesSub": "Musim keempat puluh · pembela Akidah Ahlus Sunnah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Abu Ishaq al-Isfarayini",
+  "sub": "rahimahullah · Rukn ad-Din",
+  "medal": "أبو إسحاق الإسفراييني",
+  "bioAr": "إبراهيم بن محمد الإسفراييني"
+ },
+ "fullname": "Rukn ad-Din Abu Ishaq Ibrahim bin Muhammad bin Ibrahim al-Isfarayini",
+ "bio": [
+  [
+   "Nama",
+   "Ibrahim bin Muhammad"
+  ],
+  [
+   "Asal",
+   "Isfarayin, Khurasan"
+  ],
+  [
+   "Wafat",
+   "418 H · Naisabur"
+  ],
+  [
+   "Gelaran",
+   "Rukn ad-Din"
+  ],
+  [
+   "Murid",
+   "Al-Baihaqi, al-Qusyairi"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Madrasahnya",
+   "tiada tandingan",
+   "di Naisabur."
+  ],
+  "globe": [
+   67.5,
+   32.1
+  ],
+  "points": [
+   [
+    57.5,
+    37.07
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    57.5,
+    37.07
+   ],
+   "label": "Isfarayin · tempat lahir",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Iraq · menuntut ilmu",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · madrasah besar",
+   "hl": "364"
+  },
+  "d": {
+   "ll": [
+    57.5,
+    37.07
+   ],
+   "label": "Isfarayin · dimakamkan",
+   "hl": "364"
+  }
+ },
+ "cams": [
+  [
+   0,
+   67.5,
+   32.1,
+   330
+  ],
+  [
+   12.2,
+   62.5,
+   34.59,
+   330
+  ],
+  [
+   13.6,
+   57.5,
+   37.52,
+   330
+  ],
+  [
+   14.8,
+   57.5,
+   37.52,
+   5600
+  ],
+  [
+   41.4,
+   57.5,
+   37.52,
+   5700
+  ],
+  [
+   42.4,
+   50.93,
+   35.19,
+   957
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   60.2,
+   51.58,
+   34.76,
+   896
+  ],
+  [
+   61.8,
+   58.8,
+   36.66,
+   5600
+  ],
+  [
+   94,
+   58.8,
+   36.66,
+   6000
+  ],
+  [
+   94.8,
+   58.15,
+   36.64,
+   4215
+  ],
+  [
+   95.6,
+   57.5,
+   37.52,
+   5400
+  ],
+  [
+   120,
+   57.5,
+   37.52,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ISFARAYIN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Isfarayin, Khurasan"
+    ],
+    [
+     29.9,
+     "Ke Iraq menuntut ilmu"
+    ],
+    [
+     38.4,
+     "Tahun lahirnya tidak tercatat"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AL-BAHILI",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada Abu al-Hasan al-Bahili"
+    ],
+    [
+     48.2,
+     "Sahabat al-Baqillani dan Ibnu Furak"
+    ],
+    [
+     52.8,
+     "Faqih Syafi'i dan ahli usul"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MADRASAH NAISABUR",
+   "items": [
+    [
+     61.8,
+     "★ Madrasah yang dibina untuknya di Naisabur"
+    ],
+    [
+     69.1,
+     "Tiada tandingan di zamannya"
+    ],
+    [
+     76.4,
+     "Gelaran Rukn ad-Din: tiang agama"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MURID-MURID",
+   "items": [
+    [
+     80.5,
+     "★ Mengajar al-Baihaqi"
+    ],
+    [
+     85.5,
+     "Dan al-Qusyairi"
+    ],
+    [
+     90.4,
+     "Al-Hakim an-Naisaburi meriwayatkan daripadanya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Naisabur, 418 H"
+    ],
+    [
+     98.8,
+     "Jenazahnya dibawa ke Isfarayin"
+    ],
+    [
+     103.2,
+     "★ Tiang akidah dan usul fiqh"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±340 H",
+     "Lahir di Isfarayin",
+     1
+    ],
+    [
+     "403 H",
+     "Wafat al-Baqillani"
+    ],
+    [
+     "406 H",
+     "Wafat Ibnu Furak"
+    ],
+    [
+     "418 H",
+     "Abu Ishaq wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu al-Hasan al-Bahili|Basrah",
+    "Da'laj bin Ahmad|Baghdad"
+   ],
+   "murid": [
+    "Imam al-Baihaqi|Naisabur",
+    "Imam al-Qusyairi|Naisabur"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Abu Ishaq al-Isfarayini, al-Baqillani dan Ibnu Furak ialah tiga murid al-Bahili yang menjadi tonggak akidah Ahlus Sunnah di zaman mereka.",
+   "src": "— Tabyin Kadzib al-Muftari (Ibnu 'Asakir)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "PUJIAN ULAMA",
+   "ar": "الأستاذ أبو إسحاق الإسفراييني ركن الدين",
+   "tr": "\"Al-Ustaz Abu Ishaq al-Isfarayini, tiang agama.\"",
+   "src": "Gelaran dalam Thabaqat as-Subki"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِنَّ الْعُلَمَاءَ وَرَثَةُ الْأَنْبِيَاءِ",
+   "tr": "\"Sesungguhnya para ulama ialah pewaris para nabi.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الجامع في|أصول الدين",
+     "Al-Jami'",
+     "Usul agama",
+     0
+    ],
+    [
+     "التعليقة|في أصول الفقه",
+     "At-Ta'liqah",
+     "Usul fiqh",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Sahabat seperjuangan dalam ilmu",
+    "Madrasah ialah benteng umat",
+    "Guru yang melahirkan imam"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 340,
+  "end": 418,
+  "unit": "H",
+  "markers": [
+   [
+    340,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    418,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   340,
+   403,
+   406,
+   418
+  ],
+  "keys": [
+   [
+    0,
+    340
+   ],
+   [
+    21,
+    340
+   ],
+   [
+    34,
+    370
+   ],
+   [
+    43.6,
+    390
+   ],
+   [
+    61.8,
+    403
+   ],
+   [
+    80.5,
+    406
+   ],
+   [
+    94.5,
+    418
+   ],
+   [
+    120,
+    418
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "akidah Ahlus Sunnah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "شَهِدَ اللَّهُ أَنَّهُ لَا إِلَٰهَ إِلَّا هُوَ وَالْمَلَائِكَةُ وَأُولُو الْعِلْمِ"
+  ],
+  "tr": [
+   "\"Allah menyaksikan tiada tuhan",
+   "melainkan Dia, demikian juga",
+   "para malaikat dan orang berilmu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Ali 'Imran, ayat 18",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).",
+  "next": {
+   "label": "EPISOD 399",
+   "lines": [
+    "Penulis",
+    "al-Farq bayn al-Firaq"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nMadrasahnya tiada tandingan di Naisabur."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh, episod tiga ratus sembilan puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Abu Ishaq al-Isfarayini**, rahimahullah — rukn ad-Din."
+  ],
+  [
+   "Anak isfarayin",
+   "0:21–0:42",
+   "Beliau lahir di Isfarayin, Khurasan, lalu ke Iraq menuntut ilmu. Tahun lahirnya tidak tercatat."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±340 H: Lahir di Isfarayin. 403 H: Wafat al-Baqillani. 406 H: Wafat Ibnu Furak. 418 H: Abu Ishaq wafat."
+  ],
+  [
+   "Murid al-bahili",
+   "0:42–0:56",
+   "Beliau berguru kepada Abu al-Hasan al-Bahili, bersahabat dengan al-Baqillani dan Ibnu Furak, faqih Syafi'i dan ahli usul."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu al-Hasan al-Bahili, Da'laj bin Ahmad. Antara murid beliau: Imam al-Baihaqi, Imam al-Qusyairi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta akidah Ahlus Sunnah."
+  ],
+  [
+   "Madrasah naisabur",
+   "1:00–1:20",
+   "Sebuah madrasah dibina untuknya di Naisabur, tiada tandingan di zamannya. Beliau digelar Rukn ad-Din, tiang agama."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Abu Ishaq al-Isfarayini, al-Baqillani dan Ibnu Furak ialah tiga murid al-Bahili yang menjadi tonggak akidah Ahlus Sunnah di zaman mereka."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya para ulama ialah pewaris para nabi.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Murid-murid",
+   "1:20–1:34",
+   "Beliau mengajar al-Baihaqi dan al-Qusyairi, dan al-Hakim an-Naisaburi meriwayatkan daripadanya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Naisabur pada tahun empat ratus lapan belas Hijrah, dan jenazahnya dibawa ke Isfarayin."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Sahabat seperjuangan dalam ilmu 2. Madrasah ialah benteng umat 3. Guru yang melahirkan imam"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Allah menyaksikan tiada tuhan melainkan Dia, demikian juga para malaikat dan orang berilmu.\"* / /\nEpisod seterusnya: penulis al-Farq bayn al-Firaq."
+  ]
+ ],
+ "pron": "**al-Isfarayini** (al-Is-fa-ra-yi-ni), **Rukn ad-Din** (Rukn ad-Din), **al-Bahili** (al-Ba-hi-li).",
+ "notes": [
+  "Abu Ishaq al-Isfarayini; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 418 H di Naisabur.",
+  "Bukan Abu Hamid al-Isfarayini (Episod 348), faqih Syafi'i di Baghdad.",
+  "Hadis 'Ulama pewaris para nabi' riwayat Abu Dawud dan at-Tirmizi. Ayat Ali 'Imran 18."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nTiang agama dari Isfarayin: madrasahnya di Naisabur melahirkan al-Baihaqi dan al-Qusyairi.\n\nInilah Imam Abu Ishaq al-Isfarayini rahimahullah.\n\n\"Allah menyaksikan tiada tuhan melainkan Dia, demikian juga para malaikat dan orang berilmu.\" (Surah Ali 'Imran, ayat 18)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya para ulama ialah pewaris para nabi.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 40 · Episod 398\nIkuti untuk episod seterusnya.\n\n#abuishaqalisfarayini #akidah #naisabur #syafii #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Tiang Agama dari Isfarayin: Imam Abu Ishaq al-Isfarayini rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Isfarayin lahirlah Ibrahim bin Muhammad, digelar Rukn ad-Din.\n\nSyahdan dibina untuknya madrasah di Naisabur, tiada bandingannya.\n\nHatta lahirlah daripadanya imam-imam seperti al-Baihaqi.\n\n\"Allah menyaksikan tiada tuhan melainkan Dia, demikian juga para malaikat dan orang berilmu.\"\n\nMengenal Ulama Dunia · Musim 40 · Episod 398\n#isfarayini #hikayatulama #mengenalulama #akidah #naisabur"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 398",
+  "ar": "إبراهيم بن محمد الإسفراييني",
+  "t1": "Imam ",
+  "t2": "Abu Ishaq al-Isfarayini",
+  "tag": "Tiang Agama dari Isfarayin",
+  "years": "W. 418 H",
+  "doa": "rahimahullah",
+  "cam": [
+   51.58,
+   34.89,
+   1336
+  ],
+  "hl": [
+   "364",
+   "368"
+  ],
+  "pts": {
+   "Isfarayin": [
+    57.5,
+    37.07
+   ],
+   "Iraq": [
+    44.36,
+    33.31
+   ],
+   "Naisabur": [
+    58.8,
+    36.21
+   ]
+  },
+  "route": [
+   "Isfarayin",
+   "Iraq",
+   "Naisabur"
+  ],
+  "star": "Naisabur",
+  "off": {
+   "Isfarayin": [
+    0,
+    -24,
+    "center"
+   ],
+   "Iraq": [
+    0,
+    30,
+    "center"
+   ],
+   "Naisabur": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
