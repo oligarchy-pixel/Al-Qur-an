@@ -1,0 +1,654 @@
+{
+ "v": 2,
+ "n": 396,
+ "slug": "ep396-al-qadhi-abu-bakr-al-baqillani",
+ "epLabel": "MUSIM 40 · EPISOD 396",
+ "epTitle": "Episod 396",
+ "seriesSub": "Musim keempat puluh · pembela Akidah Ahlus Sunnah",
+ "name": {
+  "t1": "al-Qadhi ",
+  "t2": "Abu Bakr al-Baqillani",
+  "sub": "rahimahullah · Pedang Ahlus Sunnah",
+  "medal": "الباقلاني",
+  "bioAr": "محمد بن الطيب الباقلاني"
+ },
+ "fullname": "Al-Qadhi Abu Bakr Muhammad bin ath-Thayyib bin Muhammad al-Baqillani al-Basri",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin ath-Thayyib"
+  ],
+  [
+   "Lahir",
+   "338 H · Basrah"
+  ],
+  [
+   "Wafat",
+   "403 H · Baghdad"
+  ],
+  [
+   "Mazhab",
+   "Maliki, Asy'ari"
+  ],
+  [
+   "Kitab",
+   "I'jaz al-Qur'an"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Masuk istana Rom",
+   "secara",
+   "mengundur."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.8,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · mengajar",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    28.98,
+    41.01
+   ],
+   "label": "Konstantinopel · utusan khalifah",
+   "hl": "792"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 403 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.8,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.8,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.8,
+   30.95,
+   5700
+  ],
+  [
+   42.4,
+   46.08,
+   31.91,
+   2328
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   60.2,
+   36.67,
+   37.16,
+   781
+  ],
+  [
+   61.8,
+   28.98,
+   41.46,
+   5600
+  ],
+  [
+   94,
+   28.98,
+   41.46,
+   6000
+  ],
+  [
+   94.8,
+   36.67,
+   37.16,
+   781
+  ],
+  [
+   95.6,
+   44.36,
+   33.76,
+   5400
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, 338 H"
+    ],
+    [
+     29.9,
+     "Al-Baqillani: penjual kacang baqila"
+    ],
+    [
+     38.4,
+     "Belajar dengan murid-murid al-Asy'ari"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DI BAGHDAD",
+   "items": [
+    [
+     43.6,
+     "Mengajar di Baghdad"
+    ],
+    [
+     48.2,
+     "Faqih mazhab Maliki"
+    ],
+    [
+     52.8,
+     "★ Setiap malam menulis 35 helai"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "UTUSAN KE ROM",
+   "items": [
+    [
+     61.8,
+     "★ Diutus ke istana maharaja Rom"
+    ],
+    [
+     69.1,
+     "Pintu dibina rendah supaya dia tunduk"
+    ],
+    [
+     76.4,
+     "★ Dia masuk secara mengundur, membelakangi raja"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "I'JAZ AL-QUR'AN",
+   "items": [
+    [
+     80.5,
+     "★ Menghuraikan kemukjizatan al-Qur'an"
+    ],
+    [
+     85.5,
+     "At-Tamhid dan al-Inshaf dalam akidah"
+    ],
+    [
+     90.4,
+     "Pembela akidah Ahlus Sunnah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Baghdad, 403 H"
+    ],
+    [
+     98.8,
+     "Ulama Hanbali berjalan berkaki ayam di jenazahnya"
+    ],
+    [
+     103.2,
+     "★ Digelar pedang Ahlus Sunnah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "338 H",
+     "Lahir di Basrah",
+     1
+    ],
+    [
+     "±371 H",
+     "Diutus ke Konstantinopel"
+    ],
+    [
+     "381 H",
+     "Al-Qadir billah khalifah"
+    ],
+    [
+     "403 H",
+     "Al-Baqillani wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu 'Abdillah bin Mujahid|Basrah",
+    "Abu al-Hasan al-Bahili|Basrah"
+   ],
+   "murid": [
+    "Abu Dzar al-Harawi|Makkah",
+    "Ibnu 'Abd al-Barr (riwayat)|Andalus"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ketika diutus ke istana maharaja Rom, pintu sengaja dibina rendah supaya dia masuk sambil tunduk. Al-Baqillani masuk secara mengundur, membelakangi raja, supaya tidak tunduk kepada selain Allah.",
+   "src": "— Tartib al-Madarik (al-Qadhi 'Iyadh)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "إعجاز القرآن",
+   "tr": "\"Kemukjizatan al-Qur'an\" — huraian keunggulan bahasa al-Qur'an yang tidak dapat ditandingi.",
+   "src": "Al-Qadhi al-Baqillani"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "بَلِّغُوا عَنِّي وَلَوْ آيَةً",
+   "tr": "\"Sampaikanlah daripadaku walaupun satu ayat.\"",
+   "src": "— Hadis riwayat al-Bukhari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "إعجاز القرآن",
+     "I'jaz al-Qur'an",
+     "Kemukjizatan al-Qur'an",
+     0
+    ],
+    [
+     "التمهيد",
+     "At-Tamhid",
+     "Akidah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Kehormatan Islam dijaga dengan bijak",
+    "Ilmu dan keberanian",
+    "Disiplin menulis setiap malam"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 338,
+  "end": 403,
+  "unit": "H",
+  "markers": [
+   [
+    338,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    403,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   338,
+   381,
+   403
+  ],
+  "keys": [
+   [
+    0,
+    338
+   ],
+   [
+    21,
+    338
+   ],
+   [
+    34,
+    360
+   ],
+   [
+    43.6,
+    371
+   ],
+   [
+    61.8,
+    381
+   ],
+   [
+    80.5,
+    395
+   ],
+   [
+    94.5,
+    403
+   ],
+   [
+    120,
+    403
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "akidah Ahlus Sunnah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "قُل لَّئِنِ اجْتَمَعَتِ الْإِنسُ وَالْجِنُّ عَلَىٰ أَن يَأْتُوا بِمِثْلِ هَٰذَا الْقُرْآنِ لَا يَأْتُونَ بِمِثْلِهِ"
+  ],
+  "tr": [
+   "\"Sekiranya manusia dan jin berhimpun",
+   "untuk mendatangkan yang serupa al-Qur'an,",
+   "mereka tidak akan mampu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Isra', ayat 88",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki). Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh Baghdad.",
+  "next": {
+   "label": "EPISOD 397",
+   "lines": [
+    "Guru akidah",
+    "Naisabur"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nMasuk istana Rom secara mengundur."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh, episod tiga ratus sembilan puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **al-Qadhi Abu Bakr al-Baqillani**, rahimahullah — pedang Ahlus Sunnah."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah pada tahun tiga ratus tiga puluh lapan Hijrah, dan belajar dengan murid-murid Imam al-Asy'ari."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "338 H: Lahir di Basrah. ±371 H: Diutus ke Konstantinopel. 381 H: Al-Qadir billah khalifah. 403 H: Al-Baqillani wafat."
+  ],
+  [
+   "Di baghdad",
+   "0:42–0:56",
+   "Beliau mengajar di Baghdad, faqih mazhab Maliki. Dikatakan setiap malam beliau menulis tiga puluh lima helai."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu 'Abdillah bin Mujahid, Abu al-Hasan al-Bahili. Antara murid beliau: Abu Dzar al-Harawi, Ibnu 'Abd al-Barr (riwayat)."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta akidah Ahlus Sunnah."
+  ],
+  [
+   "Utusan ke rom",
+   "1:00–1:20",
+   "Beliau diutus ke istana maharaja Rom. Pintu dibina rendah supaya dia tunduk, tetapi dia masuk secara mengundur, membelakangi raja."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ketika diutus ke istana maharaja Rom, pintu sengaja dibina rendah supaya dia masuk sambil tunduk. Al-Baqillani masuk secara mengundur, membelakangi raja, supaya tidak tunduk kepada selain Allah."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sampaikanlah daripadaku walaupun satu ayat.\" (Hadis riwayat al-Bukhari)"
+  ],
+  [
+   "I'jaz al-qur'an",
+   "1:20–1:34",
+   "Beliau menulis I'jaz al-Qur'an tentang kemukjizatan al-Qur'an, serta at-Tamhid dalam akidah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Baghdad pada tahun empat ratus tiga Hijrah. Ulama Hanbali berjalan berkaki ayam mengiringi jenazahnya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Kehormatan Islam dijaga dengan bijak 2. Ilmu dan keberanian 3. Disiplin menulis setiap malam"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sekiranya manusia dan jin berhimpun untuk mendatangkan yang serupa al-Qur'an, mereka tidak akan mampu.\"* / /\nEpisod seterusnya: guru akidah Naisabur."
+  ]
+ ],
+ "pron": "**al-Baqillani** (al-Ba-qil-la-ni), **I'jaz** (I'-jaz), **at-Tamhid** (at-Tam-hid).",
+ "notes": [
+  "Al-Qadhi al-Baqillani; lahir 338 H di Basrah; wafat 403 H di Baghdad.",
+  "Kisah pintu rendah di istana Rom dinukil dalam Tartib al-Madarik; tahun pengutusan ialah anggaran.",
+  "Amalan menulis 35 helai setiap malam dinukil al-Khathib dalam Tarikh Baghdad.",
+  "Hadis 'Sampaikanlah daripadaku…' riwayat al-Bukhari. Ayat al-Isra' 88."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nPedang Ahlus Sunnah: masuk istana Rom secara mengundur supaya tidak tunduk kepada selain Allah.\n\nInilah al-Qadhi Abu Bakr al-Baqillani rahimahullah.\n\n\"Sekiranya manusia dan jin berhimpun untuk mendatangkan yang serupa al-Qur'an, mereka tidak akan mampu.\" (Surah al-Isra', ayat 88)\n\nSabda Rasulullah ﷺ: \"Sampaikanlah daripadaku walaupun satu ayat.\" (Hadis riwayat al-Bukhari)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki). Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh Baghdad.\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 40 · Episod 396\nIkuti untuk episod seterusnya.\n\n#albaqillani #ijazalquran #akidah #baghdad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Utusan yang Tidak Tunduk: al-Qadhi al-Baqillani rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula diutuslah seorang alim bernama Abu Bakr al-Baqillani ke istana Rom.\n\nSyahdan dibina pintu rendah supaya dia tunduk, maka masuklah dia secara mengundur.\n\nHatta terpeliharalah kehormatan Islam di hadapan raja.\n\n\"Sekiranya manusia dan jin berhimpun untuk mendatangkan yang serupa al-Qur'an, mereka tidak akan mampu.\"\n\nMengenal Ulama Dunia · Musim 40 · Episod 396\n#baqillani #hikayatulama #mengenalulama #akidah #baghdad"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 396",
+  "ar": "محمد بن الطيب الباقلاني",
+  "t1": "al-Qadhi ",
+  "t2": "Abu Bakr al-Baqillani",
+  "tag": "Utusan yang Tidak Tunduk",
+  "years": "338 – 403 H",
+  "doa": "rahimahullah",
+  "cam": [
+   38.39,
+   35.45,
+   1118
+  ],
+  "hl": [
+   "368",
+   "792"
+  ],
+  "pts": {
+   "Basrah": [
+    47.8,
+    30.5
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Konstantinopel": [
+    28.98,
+    41.01
+   ]
+  },
+  "route": [
+   "Basrah",
+   "Baghdad",
+   "Konstantinopel"
+  ],
+  "star": "Konstantinopel",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ],
+   "Konstantinopel": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
