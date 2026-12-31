@@ -1,0 +1,602 @@
+{
+ "v": 2,
+ "n": 387,
+ "slug": "ep387-ibnu-aqil-al-hanbali",
+ "epLabel": "MUSIM 39 · EPISOD 387",
+ "epTitle": "Episod 387",
+ "seriesSub": "Musim ketiga puluh sembilan · penjaga Mazhab Hanbali",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu 'Aqil",
+  "sub": "rahimahullah · Tidak mensia-siakan sesaat",
+  "medal": "ابن عقيل",
+  "bioAr": "علي بن عقيل البغدادي"
+ },
+ "fullname": "Abu al-Wafa' 'Ali bin 'Aqil bin Muhammad al-Baghdadi al-Hanbali",
+ "bio": [
+  [
+   "Nama",
+   "'Ali bin 'Aqil"
+  ],
+  [
+   "Lahir",
+   "431 H · Baghdad"
+  ],
+  [
+   "Wafat",
+   "513 H · Baghdad"
+  ],
+  [
+   "Kitab",
+   "Al-Funun"
+  ],
+  [
+   "Guru",
+   "Al-Qadhi Abu Ya'la"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Berfikir",
+   "walaupun",
+   "sedang berbaring."
+  ],
+  "globe": [
+   54.4,
+   28.3
+  ],
+  "points": [
+   [
+    44.36,
+    33.31
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · majlis Abu Ya'la",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Masjid Jami' al-Qashr · mengajar",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 513 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   28.3,
+   330
+  ],
+  [
+   12.2,
+   49.38,
+   30.8,
+   330
+  ],
+  [
+   13.6,
+   44.36,
+   33.76,
+   330
+  ],
+  [
+   14.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   41.4,
+   44.36,
+   33.76,
+   5700
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   61.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   94,
+   44.36,
+   33.76,
+   6000
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BAGHDAD",
+   "items": [
+    [
+     21.5,
+     "Lahir di Baghdad, 431 H"
+    ],
+    [
+     29.9,
+     "Menuntut ilmu dari pelbagai aliran"
+    ],
+    [
+     38.4,
+     "Mahir fiqh, usul, bahasa dan perdebatan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID ABU YA'LA",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada al-Qadhi Abu Ya'la"
+    ],
+    [
+     48.2,
+     "Juga belajar dengan ulama Mu'tazilah"
+    ],
+    [
+     52.8,
+     "Kemudian kembali kepada manhaj salaf"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MENJAGA MASA",
+   "items": [
+    [
+     61.8,
+     "★ Aku tidak halal mensia-siakan sesaat umurku"
+    ],
+    [
+     69.1,
+     "Apabila lidah berhenti, aku berfikir sambil berbaring"
+    ],
+    [
+     76.4,
+     "Memilih makanan yang cepat dimakan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-FUNUN",
+   "items": [
+    [
+     80.5,
+     "★ Al-Funun: dikatakan sekitar 800 jilid"
+    ],
+    [
+     85.5,
+     "Catatan fikiran, fiqh, tafsir dan nasihat"
+    ],
+    [
+     90.4,
+     "Antara kitab terbesar pernah ditulis"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Masih belajar dan menulis pada usia 80-an"
+    ],
+    [
+     98.8,
+     "Wafat di Baghdad, 513 H"
+    ],
+    [
+     103.2,
+     "★ Teladan menghargai masa"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "431 H",
+     "Lahir di Baghdad",
+     1
+    ],
+    [
+     "458 H",
+     "Wafat Abu Ya'la, gurunya"
+    ],
+    [
+     "465 H",
+     "Menulis surat rujuk"
+    ],
+    [
+     "513 H",
+     "Ibnu 'Aqil wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Al-Qadhi Abu Ya'la|Baghdad",
+    "Abu Ishaq asy-Syirazi|Baghdad"
+   ],
+   "murid": [
+    "'Abdul Wahhab bin Abi al-Faraj|Baghdad",
+    "Ibnu Nashir|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu 'Aqil berkata: Aku tidak halal mensia-siakan sesaat daripada umurku. Apabila lidahku berhenti berbincang dan mataku berhenti membaca, aku berfikir sambil berbaring.",
+   "src": "— Dzail Thabaqat al-Hanabilah (Ibnu Rajab)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IBNU 'AQIL",
+   "ar": "إني لا يحل لي أن أضيع ساعة من عمري",
+   "tr": "\"Sesungguhnya aku tidak halal mensia-siakan sesaat pun daripada umurku.\"",
+   "src": "Ibnu 'Aqil"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ|الصِّحَّةُ وَالْفَرَاغُ",
+   "tr": "\"Dua nikmat yang ramai manusia tertipu padanya: kesihatan dan masa lapang.\"",
+   "src": "— Hadis riwayat al-Bukhari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الفنون",
+     "Al-Funun",
+     "Ensiklopedia fikiran",
+     0
+    ],
+    [
+     "الواضح في|أصول الفقه",
+     "Al-Wadhih",
+     "Usul fiqh",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 82,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "431 – 513 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Masa ialah modal hidup",
+    "Berani rujuk kepada kebenaran",
+    "Ilmu sepanjang hayat"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 431,
+  "end": 513,
+  "unit": "H",
+  "markers": [
+   [
+    431,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    513,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   431,
+   458,
+   465,
+   513
+  ],
+  "keys": [
+   [
+    0,
+    431
+   ],
+   [
+    21,
+    431
+   ],
+   [
+    34,
+    450
+   ],
+   [
+    43.6,
+    458
+   ],
+   [
+    61.8,
+    465
+   ],
+   [
+    80.5,
+    490
+   ],
+   [
+    94.5,
+    513
+   ],
+   [
+    120,
+    513
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَالْعَصْرِ ۝ إِنَّ الْإِنسَانَ لَفِي خُسْرٍ"
+  ],
+  "tr": [
+   "\"Demi masa!",
+   "Sesungguhnya manusia",
+   "benar-benar dalam kerugian.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-'Ashr, ayat 1-2",
+  "ruj": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 388",
+   "lines": [
+    "Menteri",
+    "yang alim"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nBerfikir walaupun sedang berbaring."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh sembilan, episod tiga ratus lapan puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu 'Aqil**, rahimahullah — tidak mensia-siakan sesaat."
+  ],
+  [
+   "Anak baghdad",
+   "0:21–0:42",
+   "Beliau lahir di Baghdad pada tahun empat ratus tiga puluh satu Hijrah, menuntut ilmu dari pelbagai aliran, dan mahir fiqh serta perdebatan."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "431 H: Lahir di Baghdad. 458 H: Wafat Abu Ya'la, gurunya. 465 H: Menulis surat rujuk. 513 H: Ibnu 'Aqil wafat."
+  ],
+  [
+   "Murid abu ya'la",
+   "0:42–0:56",
+   "Beliau berguru kepada al-Qadhi Abu Ya'la, dan pernah belajar dengan ulama Mu'tazilah, kemudian kembali kepada manhaj salaf."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Al-Qadhi Abu Ya'la, Abu Ishaq asy-Syirazi. Antara murid beliau: 'Abdul Wahhab bin Abi al-Faraj, Ibnu Nashir."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Menjaga masa",
+   "1:00–1:20",
+   "Beliau berkata, aku tidak halal mensia-siakan sesaat umurku. Apabila lidah berhenti, aku berfikir sambil berbaring."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu 'Aqil berkata: Aku tidak halal mensia-siakan sesaat daripada umurku. Apabila lidahku berhenti berbincang dan mataku berhenti membaca, aku berfikir sambil berbaring."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Dua nikmat yang ramai manusia tertipu padanya: kesihatan dan masa lapang.\" (Hadis riwayat al-Bukhari)"
+  ],
+  [
+   "Al-funun",
+   "1:20–1:34",
+   "Beliau menulis al-Funun, dikatakan sekitar lapan ratus jilid, catatan fikiran, fiqh, tafsir dan nasihat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau masih belajar dan menulis pada usia lapan puluhan, dan wafat di Baghdad pada tahun lima ratus tiga belas Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Masa ialah modal hidup 2. Berani rujuk kepada kebenaran 3. Ilmu sepanjang hayat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Demi masa! Sesungguhnya manusia benar-benar dalam kerugian.\"* / /\nEpisod seterusnya: menteri yang alim."
+  ]
+ ],
+ "pron": "**Ibnu 'Aqil** (Ib-nu 'A-qil), **al-Funun** (al-Fu-nun), **Abu al-Wafa'** (A-bul Wa-fa').",
+ "notes": [
+  "Ibnu 'Aqil; lahir 431 H; wafat 513 H di Baghdad.",
+  "Bilangan jilid al-Funun (sekitar 800) dinukil Ibnu Rajab dan adz-Dzahabi dengan kata 'dikatakan'; hanya sebahagian kecil yang sampai kepada kita.",
+  "Surat rujuknya dari pendapat Mu'tazilah bertarikh 465 H, dinukil dalam Dzail Thabaqat al-Hanabilah.",
+  "Hadis 'Dua nikmat yang ramai manusia tertipu…' riwayat al-Bukhari. Ayat al-'Ashr 1-2."
+ ],
+ "refs": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nUlama Baghdad yang tidak mensia-siakan sesaat pun umurnya, penulis al-Funun yang dikatakan 800 jilid.\n\nInilah Imam Ibnu 'Aqil rahimahullah.\n\n\"Demi masa! Sesungguhnya manusia benar-benar dalam kerugian.\" (Surah al-'Ashr, ayat 1-2)\n\nSabda Rasulullah ﷺ: \"Dua nikmat yang ramai manusia tertipu padanya: kesihatan dan masa lapang.\" (Hadis riwayat al-Bukhari)\n\n📚 Rujukan: Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 39 · Episod 387\nIkuti untuk episod seterusnya.\n\n#ibnuaqil #menjagamasa #alfunun #baghdad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penjaga Masa dari Baghdad: Imam Ibnu 'Aqil rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Baghdad lahirlah 'Ali bin 'Aqil, yang tajam akalnya.\n\nSyahdan berkatalah dia: tiada halal bagiku mensia-siakan sesaat umurku.\n\nHatta ditulisnya al-Funun, kitab yang dikatakan beratus-ratus jilid.\n\n\"Demi masa! Sesungguhnya manusia benar-benar dalam kerugian.\"\n\nMengenal Ulama Dunia · Musim 39 · Episod 387\n#ibnuaqil #hikayatulama #mengenalulama #masa #baghdad"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 387",
+  "ar": "علي بن عقيل البغدادي",
+  "t1": "Imam ",
+  "t2": "Ibnu 'Aqil",
+  "tag": "Penjaga Masa dari Baghdad",
+  "years": "431 – 513 H",
+  "doa": "rahimahullah",
+  "cam": [
+   44.36,
+   33.01,
+   12000
+  ],
+  "hl": [
+   "368"
+  ],
+  "pts": {
+   "Baghdad": [
+    44.36,
+    33.31
+   ]
+  },
+  "route": [
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
