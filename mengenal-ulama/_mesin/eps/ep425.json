@@ -1,0 +1,637 @@
+{
+ "v": 2,
+ "n": 425,
+ "slug": "ep425-masruq-bin-al-ajda",
+ "epLabel": "MUSIM 43 · EPISOD 425",
+ "epTitle": "Episod 425",
+ "seriesSub": "Musim keempat puluh tiga · ulama Tabi'in Iraq",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Masruq bin al-Ajda'",
+  "sub": "rahimahullah · Anak angkat 'Aisyah",
+  "medal": "مسروق",
+  "bioAr": "مسروق بن الأجدع الهمداني"
+ },
+ "fullname": "Abu 'Aisyah Masruq bin al-Ajda' bin Malik al-Hamdani al-Kufi",
+ "bio": [
+  [
+   "Nama",
+   "Masruq bin al-Ajda'"
+  ],
+  [
+   "Asal",
+   "Hamdan, Yaman"
+  ],
+  [
+   "Wafat",
+   "±63 H · Kufah"
+  ],
+  [
+   "Gelaran",
+   "Anak 'Aisyah"
+  ],
+  [
+   "Amalan",
+   "Solat hingga bengkak kaki"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Tidur",
+   "hanya",
+   "dalam sujud."
+  ],
+  "globe": [
+   54.2,
+   10.3
+  ],
+  "points": [
+   [
+    44.2,
+    15.35
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.2,
+    15.35
+   ],
+   "label": "Yaman · asal Hamdan",
+   "hl": "887"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · belajar dengan 'Aisyah",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · mengajar",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · wafat ±63 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.2,
+   10.3,
+   330
+  ],
+  [
+   12.2,
+   49.2,
+   12.82,
+   330
+  ],
+  [
+   13.6,
+   44.2,
+   15.8,
+   330
+  ],
+  [
+   14.8,
+   44.2,
+   15.8,
+   5600
+  ],
+  [
+   41.4,
+   44.2,
+   15.8,
+   5700
+  ],
+  [
+   42.4,
+   41.91,
+   19.91,
+   1228
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   42.0,
+   28.25,
+   1369
+  ],
+  [
+   61.8,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   94,
+   44.4,
+   32.48,
+   6000
+  ],
+  [
+   120,
+   44.4,
+   32.48,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "DICURI KETIKA KECIL",
+   "items": [
+    [
+     21.5,
+     "★ Dikatakan dicuri ketika kecil"
+    ],
+    [
+     29.9,
+     "Kemudian ditemui semula"
+    ],
+    [
+     38.4,
+     "Maka dinamakan Masruq: yang dicuri"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "ANAK 'AISYAH",
+   "items": [
+    [
+     43.6,
+     "★ 'Aisyah menganggapnya seperti anak"
+    ],
+    [
+     48.2,
+     "Dia memanggil 'Aisyah: ibuku"
+    ],
+    [
+     52.8,
+     "Meriwayatkan banyak hadis daripadanya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "IBADAH",
+   "items": [
+    [
+     61.8,
+     "★ Solat hingga kakinya bengkak"
+    ],
+    [
+     69.1,
+     "Ketika haji, tidur hanya dalam sujud"
+    ],
+    [
+     76.4,
+     "Isterinya menangis melihatnya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "FAQIH KUFAH",
+   "items": [
+    [
+     80.5,
+     "Murid Ibnu Mas'ud"
+    ],
+    [
+     85.5,
+     "Lebih tahu fatwa daripada qadhi Syuraih"
+    ],
+    [
+     90.4,
+     "Menolak upah menjadi qadhi"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kufah, sekitar 63 H"
+    ],
+    [
+     98.8,
+     "Berpesan dikebumikan tanpa kemewahan"
+    ],
+    [
+     103.2,
+     "★ Teladan ibadah generasi tabi'in"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±5 H",
+     "Lahir",
+     1
+    ],
+    [
+     "32 H",
+     "Wafat Ibnu Mas'ud"
+    ],
+    [
+     "58 H",
+     "Wafat 'Aisyah"
+    ],
+    [
+     "±63 H",
+     "Masruq wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Aisyah binti Abi Bakr|Madinah",
+    "'Abdullah bin Mas'ud|Kufah"
+   ],
+   "murid": [
+    "'Amir asy-Sya'bi|Kufah",
+    "Abu Wa'il Syaqiq|Kufah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Isteri Masruq berkata bahawa beliau solat malam hingga kakinya bengkak, dan dia duduk di belakangnya menangis kerana kasihan.",
+   "src": "— Hilyah al-Auliya' (Abu Nu'aim)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA MASRUQ",
+   "ar": "كفى بالمرء علما أن يخشى الله",
+   "tr": "\"Cukuplah ilmu bagi seseorang apabila dia takut kepada Allah.\"",
+   "src": "Masruq bin al-Ajda'"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "الْإِحْسَانُ أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ|فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ",
+   "tr": "\"Ihsan ialah engkau menyembah Allah seolah-olah engkau melihat-Nya; jika engkau tidak melihat-Nya, sesungguhnya Dia melihatmu.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حديث عائشة",
+     "Hadis 'Aisyah",
+     "Perawi utama",
+     0
+    ],
+    [
+     "فقه الكوفة",
+     "Fiqh Kufah",
+     "Murid Ibnu Mas'ud",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ibadah malam menghidupkan jiwa",
+    "Mewarisi ilmu Ummul Mukminin",
+    "Zuhud terhadap jawatan"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 5,
+  "end": 63,
+  "unit": "H",
+  "markers": [
+   [
+    5,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    63,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   5,
+   32,
+   58,
+   63
+  ],
+  "keys": [
+   [
+    0,
+    5
+   ],
+   [
+    21,
+    5
+   ],
+   [
+    34,
+    20
+   ],
+   [
+    43.6,
+    32
+   ],
+   [
+    61.8,
+    58
+   ],
+   [
+    80.5,
+    60
+   ],
+   [
+    94.5,
+    63
+   ],
+   [
+    120,
+    63
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama salaf"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَالَّذِينَ يَبِيتُونَ لِرَبِّهِمْ سُجَّدًا وَقِيَامًا"
+  ],
+  "tr": [
+   "\"Dan orang-orang yang bermalam",
+   "untuk Tuhan mereka",
+   "dengan sujud dan berdiri.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Furqan, ayat 64",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 426",
+   "lines": [
+    "80 kali",
+    "haji dan umrah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nTidur hanya dalam sujud."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh tiga, episod empat ratus dua puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Masruq bin al-Ajda'**, rahimahullah — anak angkat 'Aisyah."
+  ],
+  [
+   "Dicuri ketika kecil",
+   "0:21–0:42",
+   "Beliau dikatakan dicuri ketika kecil, kemudian ditemui semula, maka dinamakan Masruq, yang dicuri."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±5 H: Lahir. 32 H: Wafat Ibnu Mas'ud. 58 H: Wafat 'Aisyah. ±63 H: Masruq wafat."
+  ],
+  [
+   "Anak 'aisyah",
+   "0:42–0:56",
+   "'Aisyah menganggapnya seperti anak, dan beliau memanggilnya ibuku, lalu meriwayatkan banyak hadis daripadanya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Aisyah binti Abi Bakr, 'Abdullah bin Mas'ud. Antara murid beliau: 'Amir asy-Sya'bi, Abu Wa'il Syaqiq."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama salaf."
+  ],
+  [
+   "Ibadah",
+   "1:00–1:20",
+   "Beliau solat hingga kakinya bengkak. Ketika haji, beliau tidur hanya dalam sujud."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Isteri Masruq berkata bahawa beliau solat malam hingga kakinya bengkak, dan dia duduk di belakangnya menangis kerana kasihan."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Ihsan ialah engkau menyembah Allah seolah-olah engkau melihat-Nya; jika engkau tidak melihat-Nya, sesungguhnya Dia melihatmu.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Faqih kufah",
+   "1:20–1:34",
+   "Beliau murid Ibnu Mas'ud, faqih Kufah, dan menolak upah menjadi qadhi."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kufah sekitar tahun enam puluh tiga Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Ibadah malam menghidupkan jiwa 2. Mewarisi ilmu Ummul Mukminin 3. Zuhud terhadap jawatan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan orang-orang yang bermalam untuk Tuhan mereka dengan sujud dan berdiri.\"* / /\nEpisod seterusnya: 80 kali haji dan umrah."
+  ]
+ ],
+ "pron": "**Masruq** (Mas-ruq), **al-Ajda'** (al-Aj-da'), **Hamdan** (Ham-dan).",
+ "notes": [
+  "Masruq bin al-Ajda'; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 62 atau 63 H.",
+  "Asal nama Masruq dinukil Ibnu Sa'd dan adz-Dzahabi.",
+  "Hadis tentang ihsan riwayat Muslim. Ayat al-Furqan 64."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nDicuri ketika kecil, dianggap anak oleh 'Aisyah, dan tidur hanya dalam sujud ketika haji.\n\nInilah Imam Masruq bin al-Ajda' rahimahullah.\n\n\"Dan orang-orang yang bermalam untuk Tuhan mereka dengan sujud dan berdiri.\" (Surah al-Furqan, ayat 64)\n\nSabda Rasulullah ﷺ: \"Ihsan ialah engkau menyembah Allah seolah-olah engkau melihat-Nya; jika engkau tidak melihat-Nya, sesungguhnya Dia melihatmu.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 43 · Episod 425\nIkuti untuk episod seterusnya.\n\n#masruq #aisyah #kufah #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Anak Angkat Ummul Mukminin: Imam Masruq rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula ada seorang kanak-kanak dicuri, lalu ditemui semula, dinamakan Masruq.\n\nSyahdan dianggaplah dia anak oleh 'Aisyah, Ummul Mukminin.\n\nHatta solatnya hingga bengkak kaki, tidurnya dalam sujud.\n\n\"Dan orang-orang yang bermalam untuk Tuhan mereka dengan sujud dan berdiri.\"\n\nMengenal Ulama Dunia · Musim 43 · Episod 425\n#masruq #hikayatulama #mengenalulama #kufah #tabiin"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 425",
+  "ar": "مسروق بن الأجدع الهمداني",
+  "t1": "Imam ",
+  "t2": "Masruq bin al-Ajda'",
+  "tag": "Anak Angkat Ummul Mukminin",
+  "years": "W. ±63 H",
+  "doa": "rahimahullah",
+  "cam": [
+   42.0,
+   23.39,
+   1010
+  ],
+  "hl": [
+   "887",
+   "682",
+   "368"
+  ],
+  "pts": {
+   "Yaman": [
+    44.2,
+    15.35
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Kufah": [
+    44.4,
+    32.03
+   ]
+  },
+  "route": [
+   "Yaman",
+   "Madinah",
+   "Kufah"
+  ],
+  "star": "Kufah",
+  "off": {
+   "Yaman": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ],
+   "Kufah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

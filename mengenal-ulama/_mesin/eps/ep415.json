@@ -1,0 +1,618 @@
+{
+ "v": 2,
+ "n": 415,
+ "slug": "ep415-al-qasim-bin-muhammad",
+ "epLabel": "MUSIM 42 · EPISOD 415",
+ "epTitle": "Episod 415",
+ "seriesSub": "Musim keempat puluh dua · fuqaha Kota Madinah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Qasim bin Muhammad",
+  "sub": "rahimahullah · Cucu Abu Bakr ash-Shiddiq",
+  "medal": "القاسم بن محمد",
+  "bioAr": "القاسم بن محمد بن أبي بكر"
+ },
+ "fullname": "Abu Muhammad al-Qasim bin Muhammad bin Abi Bakr ash-Shiddiq at-Taimi",
+ "bio": [
+  [
+   "Nama",
+   "Al-Qasim bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "±36 H · Madinah"
+  ],
+  [
+   "Wafat",
+   "±106 H · Qudaid"
+  ],
+  [
+   "Datuk",
+   "Abu Bakr ash-Shiddiq"
+  ],
+  [
+   "Pendidik",
+   "'Aisyah radhiyallahu 'anha"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Berani berkata",
+   "aku tidak tahu."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Rumah 'Aisyah · dibesarkan",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Masjid Nabawi · berfatwa",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.2,
+    22.3
+   ],
+   "label": "Qudaid · wafat ±106 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   94.8,
+   39.41,
+   23.38,
+   3564
+  ],
+  [
+   95.6,
+   39.2,
+   22.75,
+   5400
+  ],
+  [
+   120,
+   39.2,
+   22.75,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "YATIM",
+   "items": [
+    [
+     21.5,
+     "Lahir di Madinah, sekitar 36 H"
+    ],
+    [
+     29.9,
+     "★ Ayahnya terbunuh di Mesir ketika dia kecil"
+    ],
+    [
+     38.4,
+     "Dibesarkan ibu saudaranya, 'Aisyah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID 'AISYAH",
+   "items": [
+    [
+     43.6,
+     "Belajar hadis dan fiqh daripada 'Aisyah"
+    ],
+    [
+     48.2,
+     "Salah seorang tujuh fuqaha Madinah"
+    ],
+    [
+     52.8,
+     "Paling tahu hadis 'Aisyah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AKU TIDAK TAHU",
+   "items": [
+    [
+     61.8,
+     "★ Sering menjawab: aku tidak tahu"
+    ],
+    [
+     69.1,
+     "Lebih baik hidup jahil daripada berkata tanpa ilmu"
+    ],
+    [
+     76.4,
+     "Sangat berhati-hati dalam fatwa"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "LAYAK MENJADI KHALIFAH",
+   "items": [
+    [
+     80.5,
+     "★ 'Umar bin 'Abd al-'Aziz: jika aku berkuasa"
+    ],
+    [
+     85.5,
+     "Aku lantik al-Qasim sebagai khalifah"
+    ],
+    [
+     90.4,
+     "Kerana warak dan ilmunya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Buta pada akhir hayat"
+    ],
+    [
+     98.8,
+     "Wafat di Qudaid, dalam perjalanan ke Makkah"
+    ],
+    [
+     103.2,
+     "★ Berpesan dikafan dengan bajunya sendiri"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±36 H",
+     "Lahir di Madinah",
+     1
+    ],
+    [
+     "38 H",
+     "Ayahnya terbunuh di Mesir"
+    ],
+    [
+     "58 H",
+     "Wafat 'Aisyah"
+    ],
+    [
+     "±106 H",
+     "Al-Qasim wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Aisyah binti Abi Bakr|Madinah",
+    "Ibnu 'Abbas dan Ibnu 'Umar|Madinah"
+   ],
+   "murid": [
+    "Ibnu Syihab az-Zuhri|Madinah",
+    "'Abdurrahman bin al-Qasim (anaknya)|Madinah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "'Umar bin 'Abd al-'Aziz berkata: Jika urusan ini di tanganku, nescaya aku lantik al-Qasim bin Muhammad sebagai khalifah.",
+   "src": "— Siyar A'lam an-Nubala' (adz-Dzahabi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA AL-QASIM",
+   "ar": "لأن يعيش الرجل جاهلا خير له من أن يقول على الله ما لا يعلم",
+   "tr": "\"Seseorang hidup dalam keadaan jahil lebih baik baginya daripada berkata atas nama Allah apa yang dia tidak tahu.\"",
+   "src": "Al-Qasim bin Muhammad"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "دَعْ مَا يَرِيبُكَ|إِلَى مَا لَا يَرِيبُكَ",
+   "tr": "\"Tinggalkan apa yang meragukanmu kepada apa yang tidak meragukanmu.\"",
+   "src": "— Hadis riwayat at-Tirmizi dan an-Nasa'i"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حديث عائشة",
+     "Hadis 'Aisyah",
+     "Perawi utama",
+     0
+    ],
+    [
+     "فقه المدينة",
+     "Fiqh Madinah",
+     "Tujuh fuqaha",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Jujur mengaku tidak tahu",
+    "Didikan keluarga yang soleh",
+    "Warak dalam ilmu"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 36,
+  "end": 106,
+  "unit": "H",
+  "markers": [
+   [
+    36,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    106,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   36,
+   38,
+   58,
+   106
+  ],
+  "keys": [
+   [
+    0,
+    36
+   ],
+   [
+    21,
+    36
+   ],
+   [
+    34,
+    38
+   ],
+   [
+    43.6,
+    58
+   ],
+   [
+    61.8,
+    80
+   ],
+   [
+    80.5,
+    100
+   ],
+   [
+    94.5,
+    106
+   ],
+   [
+    120,
+    106
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Madinah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ"
+  ],
+  "tr": [
+   "\"Dan janganlah engkau mengikuti",
+   "apa yang engkau",
+   "tiada pengetahuan tentangnya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Isra', ayat 36",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 416",
+   "lines": [
+    "Yang lari",
+    "daripada fitnah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nBerani berkata aku tidak tahu."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh dua, episod empat ratus lima belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Qasim bin Muhammad**, rahimahullah — cucu Abu Bakr ash-Shiddiq."
+  ],
+  [
+   "Yatim",
+   "0:21–0:42",
+   "Beliau lahir di Madinah sekitar tahun tiga puluh enam Hijrah. Ayahnya terbunuh di Mesir ketika dia kecil, lalu dibesarkan oleh 'Aisyah."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±36 H: Lahir di Madinah. 38 H: Ayahnya terbunuh di Mesir. 58 H: Wafat 'Aisyah. ±106 H: Al-Qasim wafat."
+  ],
+  [
+   "Murid 'aisyah",
+   "0:42–0:56",
+   "Beliau belajar hadis dan fiqh daripada 'Aisyah, menjadi salah seorang tujuh fuqaha Madinah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Aisyah binti Abi Bakr, Ibnu 'Abbas dan Ibnu 'Umar. Antara murid beliau: Ibnu Syihab az-Zuhri, 'Abdurrahman bin al-Qasim (anaknya)."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Madinah."
+  ],
+  [
+   "Aku tidak tahu",
+   "1:00–1:20",
+   "Beliau sering menjawab: aku tidak tahu. Katanya, hidup jahil lebih baik daripada berkata atas nama Allah tanpa ilmu."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "'Umar bin 'Abd al-'Aziz berkata: Jika urusan ini di tanganku, nescaya aku lantik al-Qasim bin Muhammad sebagai khalifah."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Tinggalkan apa yang meragukanmu kepada apa yang tidak meragukanmu.\" (Hadis riwayat at-Tirmizi dan an-Nasa'i)"
+  ],
+  [
+   "Layak menjadi khalifah",
+   "1:20–1:34",
+   "'Umar bin 'Abd al-'Aziz berkata, jika aku berkuasa, aku lantik al-Qasim sebagai khalifah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Qudaid, dalam perjalanan ke Makkah, sekitar tahun seratus enam Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Jujur mengaku tidak tahu 2. Didikan keluarga yang soleh 3. Warak dalam ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan janganlah engkau mengikuti apa yang engkau tiada pengetahuan tentangnya.\"* / /\nEpisod seterusnya: yang lari daripada fitnah."
+  ]
+ ],
+ "pron": "**al-Qasim** (al-Qa-sim), **Qudaid** (Qu-daid), **fuqaha** (fu-qa-ha).",
+ "notes": [
+  "Al-Qasim bin Muhammad; lahir sekitar 36 H; wafat 106 atau 107 H di Qudaid.",
+  "Kata-kata 'Umar bin 'Abd al-'Aziz dinukil dalam Siyar.",
+  "Hadis 'Tinggalkan apa yang meragukanmu…' riwayat at-Tirmizi dan an-Nasa'i. Ayat al-Isra' 36."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nCucu Abu Bakr yang dibesarkan 'Aisyah, faqih Madinah yang berani berkata: aku tidak tahu.\n\nInilah Imam al-Qasim bin Muhammad rahimahullah.\n\n\"Dan janganlah engkau mengikuti apa yang engkau tiada pengetahuan tentangnya.\" (Surah al-Isra', ayat 36)\n\nSabda Rasulullah ﷺ: \"Tinggalkan apa yang meragukanmu kepada apa yang tidak meragukanmu.\" (Hadis riwayat at-Tirmizi dan an-Nasa'i)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 42 · Episod 415\nIkuti untuk episod seterusnya.\n\n#alqasimbinmuhammad #fuqahamadinah #warak #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Cucu ash-Shiddiq: Imam al-Qasim bin Muhammad rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Madinah lahirlah al-Qasim, cucu Abu Bakr ash-Shiddiq.\n\nSyahdan yatimlah dia, lalu dibesarkan oleh ibu saudaranya, 'Aisyah.\n\nHatta menjadilah dia faqih yang berani berkata: aku tidak tahu.\n\n\"Dan janganlah engkau mengikuti apa yang engkau tiada pengetahuan tentangnya.\"\n\nMengenal Ulama Dunia · Musim 42 · Episod 415\n#alqasim #hikayatulama #mengenalulama #madinah #tabiin"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 415",
+  "ar": "القاسم بن محمد بن أبي بكر",
+  "t1": "Imam ",
+  "t2": "al-Qasim bin Muhammad",
+  "tag": "Cucu ash-Shiddiq",
+  "years": "±36 – 106 H",
+  "doa": "rahimahullah",
+  "cam": [
+   39.41,
+   23.08,
+   8952
+  ],
+  "hl": [
+   "682"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Qudaid": [
+    39.2,
+    22.3
+   ]
+  },
+  "route": [
+   "Madinah",
+   "Qudaid"
+  ],
+  "star": "Qudaid",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Qudaid": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

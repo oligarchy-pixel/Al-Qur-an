@@ -1,0 +1,626 @@
+{
+ "v": 2,
+ "n": 427,
+ "slug": "ep427-ibrahim-an-nakhai",
+ "epLabel": "MUSIM 43 · EPISOD 427",
+ "epTitle": "Episod 427",
+ "seriesSub": "Musim keempat puluh tiga · ulama Tabi'in Iraq",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibrahim an-Nakha'i",
+  "sub": "rahimahullah · Faqih Iraq",
+  "medal": "إبراهيم النخعي",
+  "bioAr": "إبراهيم بن يزيد النخعي"
+ },
+ "fullname": "Abu 'Imran Ibrahim bin Yazid bin Qais an-Nakha'i al-Kufi",
+ "bio": [
+  [
+   "Nama",
+   "Ibrahim bin Yazid"
+  ],
+  [
+   "Lahir",
+   "±46 H · Kufah"
+  ],
+  [
+   "Wafat",
+   "96 H · Kufah"
+  ],
+  [
+   "Gelaran",
+   "Faqih al-'Iraq"
+  ],
+  [
+   "Guru",
+   "'Alqamah dan al-Aswad"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Tidak suka",
+   "duduk bersandar",
+   "di tiang masjid."
+  ],
+  "globe": [
+   54.4,
+   27.0
+  ],
+  "points": [
+   [
+    44.4,
+    32.03
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · menemui 'Aisyah ketika kecil",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · faqih Iraq",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · wafat 96 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   27.0,
+   330
+  ],
+  [
+   12.2,
+   49.4,
+   29.52,
+   330
+  ],
+  [
+   13.6,
+   44.4,
+   32.48,
+   330
+  ],
+  [
+   14.8,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   41.4,
+   44.4,
+   32.48,
+   5700
+  ],
+  [
+   42.4,
+   42.0,
+   28.25,
+   1369
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   42.0,
+   28.25,
+   1369
+  ],
+  [
+   61.8,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   94,
+   44.4,
+   32.48,
+   6000
+  ],
+  [
+   120,
+   44.4,
+   32.48,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK AN-NAKHA'",
+   "items": [
+    [
+     21.5,
+     "Lahir di Kufah, sekitar 46 H"
+    ],
+    [
+     29.9,
+     "Anak saudara al-Aswad"
+    ],
+    [
+     38.4,
+     "Menemui 'Aisyah ketika kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "WARISAN IBNU MAS'UD",
+   "items": [
+    [
+     43.6,
+     "Belajar daripada 'Alqamah dan al-Aswad"
+    ],
+    [
+     48.2,
+     "Mewarisi fiqh Ibnu Mas'ud"
+    ],
+    [
+     52.8,
+     "Menjadi faqih Iraq"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "TAWADUK",
+   "items": [
+    [
+     61.8,
+     "★ Tidak suka duduk bersandar di tiang"
+    ],
+    [
+     69.1,
+     "Supaya tidak dikerumuni orang"
+    ],
+    [
+     76.4,
+     "Orang yang melihatnya tidak sangka dia alim"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "BERSEMBUNYI",
+   "items": [
+    [
+     80.5,
+     "★ Bersembunyi daripada al-Hajjaj"
+    ],
+    [
+     85.5,
+     "Kerana tegas dalam kebenaran"
+    ],
+    [
+     90.4,
+     "Al-Hajjaj wafat, Ibrahim gembira"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kufah, 96 H"
+    ],
+    [
+     98.8,
+     "Asy-Sya'bi: dia tidak meninggalkan yang lebih alim"
+    ],
+    [
+     103.2,
+     "★ Datuk ilmu bagi Abu Hanifah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±46 H",
+     "Lahir di Kufah",
+     1
+    ],
+    [
+     "62 H",
+     "Wafat 'Alqamah"
+    ],
+    [
+     "95 H",
+     "Wafat al-Hajjaj"
+    ],
+    [
+     "96 H",
+     "Ibrahim wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Alqamah bin Qais|Kufah",
+    "Al-Aswad bin Yazid|Kufah"
+   ],
+   "murid": [
+    "Hammad bin Abi Sulaiman|Kufah",
+    "Sulaiman al-A'masy|Kufah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Apabila Ibrahim an-Nakha'i wafat, asy-Sya'bi berkata: Dia tidak meninggalkan seorang pun yang lebih alim atau lebih faqih daripadanya.",
+   "src": "— Siyar A'lam an-Nubala' (adz-Dzahabi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA ASY-SYA'BI",
+   "ar": "ما ترك أحدا أعلم منه",
+   "tr": "\"Dia tidak meninggalkan seorang pun yang lebih alim daripadanya.\"",
+   "src": "'Amir asy-Sya'bi (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ|فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+   "tr": "\"Sesiapa beriman kepada Allah dan hari akhirat, hendaklah dia berkata baik atau diam.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "فقه الكوفة",
+     "Fiqh Kufah",
+     "Asas mazhab Hanafi",
+     0
+    ],
+    [
+     "كتاب الآثار",
+     "Kitab al-Atsar",
+     "Riwayat Abu Hanifah",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Tawaduk menutup kemasyhuran",
+    "Tegas dalam kebenaran",
+    "Ilmu yang bersambung kepada sahabat"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 46,
+  "end": 96,
+  "unit": "H",
+  "markers": [
+   [
+    46,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    96,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   46,
+   62,
+   95,
+   96
+  ],
+  "keys": [
+   [
+    0,
+    46
+   ],
+   [
+    21,
+    46
+   ],
+   [
+    34,
+    62
+   ],
+   [
+    43.6,
+    75
+   ],
+   [
+    61.8,
+    95
+   ],
+   [
+    80.5,
+    95
+   ],
+   [
+    94.5,
+    96
+   ],
+   [
+    120,
+    96
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama salaf"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَعِبَادُ الرَّحْمَٰنِ الَّذِينَ يَمْشُونَ عَلَى الْأَرْضِ هَوْنًا"
+  ],
+  "tr": [
+   "\"Hamba-hamba ar-Rahman",
+   "ialah mereka yang berjalan",
+   "di bumi dengan rendah hati.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Furqan, ayat 63",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 428",
+   "lines": [
+    "Guru",
+    "Abu Hanifah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nTidak suka duduk bersandar di tiang masjid."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh tiga, episod empat ratus dua puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibrahim an-Nakha'i**, rahimahullah — faqih Iraq."
+  ],
+  [
+   "Anak an-nakha'",
+   "0:21–0:42",
+   "Beliau lahir di Kufah sekitar tahun empat puluh enam Hijrah, anak saudara al-Aswad, dan menemui 'Aisyah ketika kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±46 H: Lahir di Kufah. 62 H: Wafat 'Alqamah. 95 H: Wafat al-Hajjaj. 96 H: Ibrahim wafat."
+  ],
+  [
+   "Warisan ibnu mas'ud",
+   "0:42–0:56",
+   "Beliau belajar daripada 'Alqamah dan al-Aswad, mewarisi fiqh Ibnu Mas'ud, dan menjadi faqih Iraq."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Alqamah bin Qais, Al-Aswad bin Yazid. Antara murid beliau: Hammad bin Abi Sulaiman, Sulaiman al-A'masy."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama salaf."
+  ],
+  [
+   "Tawaduk",
+   "1:00–1:20",
+   "Beliau tidak suka duduk bersandar di tiang masjid supaya tidak dikerumuni orang. Yang melihatnya tidak sangka dia alim."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Apabila Ibrahim an-Nakha'i wafat, asy-Sya'bi berkata: Dia tidak meninggalkan seorang pun yang lebih alim atau lebih faqih daripadanya."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa beriman kepada Allah dan hari akhirat, hendaklah dia berkata baik atau diam.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Bersembunyi",
+   "1:20–1:34",
+   "Beliau bersembunyi daripada al-Hajjaj kerana tegas dalam kebenaran."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kufah pada tahun sembilan puluh enam Hijrah. Asy-Sya'bi berkata, dia tidak meninggalkan yang lebih alim."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Tawaduk menutup kemasyhuran 2. Tegas dalam kebenaran 3. Ilmu yang bersambung kepada sahabat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Hamba-hamba ar-Rahman ialah mereka yang berjalan di bumi dengan rendah hati.\"* / /\nEpisod seterusnya: guru Abu Hanifah."
+  ]
+ ],
+ "pron": "**Ibrahim an-Nakha'i** (Ib-ra-him an-Na-kha-'i), **Kufah** (Ku-fah), **al-Hajjaj** (al-Haj-jaj).",
+ "notes": [
+  "Ibrahim an-Nakha'i; lahir sekitar 46 H (ada yang menyebut 50 H); wafat 96 H di Kufah.",
+  "Rantaian fiqh Kufah: Ibnu Mas'ud – 'Alqamah – Ibrahim – Hammad – Abu Hanifah.",
+  "Hadis 'Berkata baik atau diam' riwayat al-Bukhari dan Muslim. Ayat al-Furqan 63."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nFaqih Iraq yang tidak suka duduk bersandar di tiang masjid supaya tidak dikerumuni orang.\n\nInilah Imam Ibrahim an-Nakha'i rahimahullah.\n\n\"Hamba-hamba ar-Rahman ialah mereka yang berjalan di bumi dengan rendah hati.\" (Surah al-Furqan, ayat 63)\n\nSabda Rasulullah ﷺ: \"Sesiapa beriman kepada Allah dan hari akhirat, hendaklah dia berkata baik atau diam.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 43 · Episod 427\nIkuti untuk episod seterusnya.\n\n#ibrahimannakhai #fiqhkufah #abuhanifah #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Faqih Iraq yang Tawaduk: Imam Ibrahim an-Nakha'i rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Kufah lahirlah Ibrahim bin Yazid an-Nakha'i.\n\nSyahdan diwarisinya fiqh Ibnu Mas'ud melalui bapa-bapa saudaranya.\n\nHatta tiada orang menyangka dia alim, kerana tawaduknya.\n\n\"Hamba-hamba ar-Rahman ialah mereka yang berjalan di bumi dengan rendah hati.\"\n\nMengenal Ulama Dunia · Musim 43 · Episod 427\n#ibrahimannakhai #hikayatulama #mengenalulama #kufah #fiqh"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 427",
+  "ar": "إبراهيم بن يزيد النخعي",
+  "t1": "Imam ",
+  "t2": "Ibrahim an-Nakha'i",
+  "tag": "Faqih Iraq yang Tawaduk",
+  "years": "±46 – 96 H",
+  "doa": "rahimahullah",
+  "cam": [
+   42.0,
+   27.95,
+   1682
+  ],
+  "hl": [
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Kufah": [
+    44.4,
+    32.03
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Kufah",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Kufah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

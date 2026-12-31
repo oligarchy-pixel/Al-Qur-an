@@ -1,0 +1,628 @@
+{
+ "v": 2,
+ "n": 413,
+ "slug": "ep413-ibnu-basykuwal",
+ "epLabel": "MUSIM 41 · EPISOD 413",
+ "epTitle": "Episod 413",
+ "seriesSub": "Musim keempat puluh satu · cahaya Ilmu Andalus",
+ "name": {
+  "t1": "al-Hafizh ",
+  "t2": "Ibnu Basykuwal",
+  "sub": "rahimahullah · Penulis ash-Shilah",
+  "medal": "ابن بشكوال",
+  "bioAr": "خلف بن عبد الملك بن بشكوال"
+ },
+ "fullname": "Abu al-Qasim Khalaf bin 'Abdil Malik bin Mas'ud, Ibnu Basykuwal al-Anshari al-Qurthubi",
+ "bio": [
+  [
+   "Nama",
+   "Khalaf bin 'Abdil Malik"
+  ],
+  [
+   "Lahir",
+   "494 H · Cordoba"
+  ],
+  [
+   "Wafat",
+   "578 H · Cordoba"
+  ],
+  [
+   "Guru",
+   "Abu Bakr Ibnu al-'Arabi"
+  ],
+  [
+   "Kitab",
+   "Ash-Shilah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Menyambung",
+   "kitab sejarah",
+   "yang terhenti."
+  ],
+  "globe": [
+   5.2,
+   32.9
+  ],
+  "points": [
+   [
+    -4.78,
+    37.88
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · tempat lahir",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    -5.98,
+    37.39
+   ],
+   "label": "Isybilia · naib qadhi",
+   "hl": "724"
+  },
+  "c": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Masjid Jami' Cordoba · mengajar",
+   "hl": "724"
+  },
+  "d": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · wafat 578 H",
+   "hl": "724"
+  }
+ },
+ "cams": [
+  [
+   0,
+   5.2,
+   32.9,
+   330
+  ],
+  [
+   12.2,
+   0.21,
+   35.39,
+   330
+  ],
+  [
+   13.6,
+   -4.78,
+   38.33,
+   330
+  ],
+  [
+   14.8,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   41.4,
+   -4.78,
+   38.33,
+   5700
+  ],
+  [
+   42.4,
+   -5.38,
+   37.64,
+   4550
+  ],
+  [
+   43.6,
+   -5.98,
+   37.84,
+   5500
+  ],
+  [
+   59.4,
+   -5.98,
+   37.84,
+   5600
+  ],
+  [
+   60.2,
+   -5.38,
+   37.64,
+   4550
+  ],
+  [
+   61.8,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   94,
+   -4.78,
+   38.33,
+   6000
+  ],
+  [
+   120,
+   -4.78,
+   38.33,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK CORDOBA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Cordoba, 494 H"
+    ],
+    [
+     29.9,
+     "Pada zaman al-Murabithun"
+    ],
+    [
+     38.4,
+     "Keluarga Anshar"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MENUNTUT ILMU",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada Ibnu 'Attab"
+    ],
+    [
+     48.2,
+     "Dan Abu Bakr Ibnu al-'Arabi"
+    ],
+    [
+     52.8,
+     "Mendalami hadis dan sejarah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "ASH-SHILAH",
+   "items": [
+    [
+     61.8,
+     "★ Menyambung Tarikh Ibnu al-Faradhi"
+    ],
+    [
+     69.1,
+     "Biografi lebih 1,500 ulama Andalus"
+    ],
+    [
+     76.4,
+     "Dari 403 H hingga zamannya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA LAIN",
+   "items": [
+    [
+     80.5,
+     "★ Ghawamidh al-Asma' al-Mubhamah"
+    ],
+    [
+     85.5,
+     "Al-Mustaghitsin billah: doa orang yang memohon"
+    ],
+    [
+     90.4,
+     "Sekitar 50 karya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Naib qadhi di Isybilia"
+    ],
+    [
+     98.8,
+     "Wafat di Cordoba, 578 H"
+    ],
+    [
+     103.2,
+     "★ Jambatan sejarah ulama Andalus"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "494 H",
+     "Lahir di Cordoba",
+     1
+    ],
+    [
+     "534 H",
+     "Menyiapkan ash-Shilah"
+    ],
+    [
+     "543 H",
+     "Wafat Ibnu al-'Arabi"
+    ],
+    [
+     "578 H",
+     "Ibnu Basykuwal wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Muhammad bin 'Attab|Cordoba",
+    "Abu Bakr Ibnu al-'Arabi|Isybilia"
+   ],
+   "murid": [
+    "Abu al-Khaththab Ibnu Dihyah|Mesir",
+    "Ulama Cordoba|Cordoba"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu Basykuwal menulis ash-Shilah untuk menyambung Tarikh 'Ulama' al-Andalus karya Ibnu al-Faradhi yang terhenti dengan syahidnya pada tahun 403 H.",
+   "src": "— Mukadimah ash-Shilah"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "الصلة في تاريخ أئمة الأندلس",
+   "tr": "\"Sambungan sejarah para imam Andalus.\"",
+   "src": "Ibnu Basykuwal"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ|صَدَقَةٍ جَارِيَةٍ أَوْ عِلْمٍ يُنْتَفَعُ بِهِ|أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
+   "tr": "\"Apabila manusia mati, terputuslah amalnya kecuali tiga: sedekah jariah, ilmu yang dimanfaatkan, atau anak soleh yang mendoakannya.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الصلة",
+     "Ash-Shilah",
+     "Biografi ulama Andalus",
+     0
+    ],
+    [
+     "المستغيثين|بالله",
+     "Al-Mustaghitsin billah",
+     "Doa dan munajat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Meneruskan kerja ulama terdahulu",
+    "Menghargai jasa generasi lalu",
+    "Doa sebagai senjata mukmin"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 494,
+  "end": 578,
+  "unit": "H",
+  "markers": [
+   [
+    494,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    578,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   494,
+   543,
+   578
+  ],
+  "keys": [
+   [
+    0,
+    494
+   ],
+   [
+    21,
+    494
+   ],
+   [
+    34,
+    515
+   ],
+   [
+    43.6,
+    534
+   ],
+   [
+    61.8,
+    543
+   ],
+   [
+    80.5,
+    560
+   ],
+   [
+    94.5,
+    578
+   ],
+   [
+    120,
+    578
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Andalus"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ"
+  ],
+  "tr": [
+   "\"Wahai Tuhan kami, ampunilah kami",
+   "dan saudara-saudara kami",
+   "yang mendahului kami dalam iman.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hasyr, ayat 10",
+  "ruj": "Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari). At-Takmilah (Ibnu al-Abbar).",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 41",
+   "lines": [
+    "Sepuluh cahaya Andalus,",
+    "dari Cordoba hingga Iskandariah"
+   ],
+   "q": false,
+   "cta": "Musim 42: Fuqaha Kota Madinah. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nMenyambung kitab sejarah yang terhenti."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh satu, episod empat ratus tiga belas — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **al-Hafizh Ibnu Basykuwal**, rahimahullah — penulis ash-Shilah."
+  ],
+  [
+   "Anak cordoba",
+   "0:21–0:42",
+   "Beliau lahir di Cordoba pada tahun empat ratus sembilan puluh empat Hijrah, pada zaman al-Murabithun, daripada keluarga Anshar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "494 H: Lahir di Cordoba. 534 H: Menyiapkan ash-Shilah. 543 H: Wafat Ibnu al-'Arabi. 578 H: Ibnu Basykuwal wafat."
+  ],
+  [
+   "Menuntut ilmu",
+   "0:42–0:56",
+   "Beliau berguru kepada Ibnu 'Attab dan Abu Bakr Ibnu al-'Arabi, mendalami hadis dan sejarah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Muhammad bin 'Attab, Abu Bakr Ibnu al-'Arabi. Antara murid beliau: Abu al-Khaththab Ibnu Dihyah, Ulama Cordoba."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Andalus."
+  ],
+  [
+   "Ash-shilah",
+   "1:00–1:20",
+   "Beliau menulis ash-Shilah, menyambung Tarikh Ibnu al-Faradhi, dengan biografi lebih seribu lima ratus ulama Andalus."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu Basykuwal menulis ash-Shilah untuk menyambung Tarikh 'Ulama' al-Andalus karya Ibnu al-Faradhi yang terhenti dengan syahidnya pada tahun 403 H."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Apabila manusia mati, terputuslah amalnya kecuali tiga: sedekah jariah, ilmu yang dimanfaatkan, atau anak soleh yang mendoakannya.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Karya lain",
+   "1:20–1:34",
+   "Beliau juga menulis Ghawamidh al-Asma' dan al-Mustaghitsin billah, kitab doa orang yang memohon kepada Allah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menjadi naib qadhi di Isybilia, dan wafat di Cordoba pada tahun lima ratus tujuh puluh lapan Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Meneruskan kerja ulama terdahulu 2. Menghargai jasa generasi lalu 3. Doa sebagai senjata mukmin"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 41: sepuluh cahaya Andalus, dari Cordoba hingga Iskandariah. Musim 42: Fuqaha Kota Madinah."
+  ]
+ ],
+ "pron": "**Ibnu Basykuwal** (Ib-nu Basy-ku-wal), **ash-Shilah** (ash-Shi-lah), **Ghawamidh** (Gha-wa-midh).",
+ "notes": [
+  "Ibnu Basykuwal; lahir 494 H; wafat 578 H di Cordoba.",
+  "Tahun siap ash-Shilah (534 H) mengikut catatan dalam kitab itu; mohon disemak.",
+  "Bilangan biografi dalam ash-Shilah ialah anggaran.",
+  "Hadis 'Apabila manusia mati, terputuslah amalannya kecuali tiga…' riwayat Muslim. Ayat al-Hasyr 10."
+ ],
+ "refs": "Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari).",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nPenulis ash-Shilah yang menyambung sejarah ulama Andalus yang terhenti dengan syahidnya Ibnu al-Faradhi.\n\nInilah al-Hafizh Ibnu Basykuwal rahimahullah.\n\n\"Wahai Tuhan kami, ampunilah kami dan saudara-saudara kami yang mendahului kami dalam iman.\" (Surah al-Hasyr, ayat 10)\n\nSabda Rasulullah ﷺ: \"Apabila manusia mati, terputuslah amalnya kecuali tiga: sedekah jariah, ilmu yang dimanfaatkan, atau anak soleh yang mendoakannya.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari). At-Takmilah (Ibnu al-Abbar).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 41 · Episod 413 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#ibnubasykuwal #ashshilah #andalus #sejarah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penyambung Sejarah Ulama: al-Hafizh Ibnu Basykuwal rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula di Cordoba lahirlah Khalaf bin 'Abdil Malik, digelar Ibnu Basykuwal.\n\nSyahdan didapatinya kitab sejarah ulama terhenti, maka disambungnya.\n\nHatta terpeliharalah nama ribuan ulama Andalus untuk anak cucu.\n\nMaka tamatlah Musim 41. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 41 · Episod 413\n#ibnubasykuwal #hikayatulama #mengenalulama #andalus #sejarah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 413",
+  "ar": "خلف بن عبد الملك بن بشكوال",
+  "t1": "al-Hafizh ",
+  "t2": "Ibnu Basykuwal",
+  "tag": "Penyambung Sejarah Ulama",
+  "years": "494 – 578 H",
+  "doa": "rahimahullah",
+  "cam": [
+   -5.38,
+   37.34,
+   12000
+  ],
+  "hl": [
+   "724"
+  ],
+  "pts": {
+   "Cordoba": [
+    -4.78,
+    37.88
+   ],
+   "Isybilia": [
+    -5.98,
+    37.39
+   ]
+  },
+  "route": [
+   "Cordoba",
+   "Isybilia"
+  ],
+  "star": "Isybilia",
+  "off": {
+   "Cordoba": [
+    0,
+    -24,
+    "center"
+   ],
+   "Isybilia": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

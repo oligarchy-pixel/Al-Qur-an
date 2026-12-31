@@ -1,0 +1,589 @@
+{
+ "v": 2,
+ "n": 418,
+ "slug": "ep418-ubaidullah-bin-abdillah-bin-utbah",
+ "epLabel": "MUSIM 42 · EPISOD 418",
+ "epTitle": "Episod 418",
+ "seriesSub": "Musim keempat puluh dua · fuqaha Kota Madinah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "'Ubaidullah bin 'Abdillah",
+  "sub": "rahimahullah · Guru khalifah 'Umar bin 'Abd al-'Aziz",
+  "medal": "عبيد الله بن عبد الله",
+  "bioAr": "عبيد الله بن عبد الله بن عتبة"
+ },
+ "fullname": "Abu 'Abdillah 'Ubaidullah bin 'Abdillah bin 'Utbah bin Mas'ud al-Hudzali al-Madani",
+ "bio": [
+  [
+   "Nama",
+   "'Ubaidullah bin 'Abdillah"
+  ],
+  [
+   "Asal",
+   "Madinah"
+  ],
+  [
+   "Wafat",
+   "±98 H · Madinah"
+  ],
+  [
+   "Murid",
+   "'Umar bin 'Abd al-'Aziz"
+  ],
+  [
+   "Keistimewaan",
+   "Faqih dan penyair"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Az-Zuhri",
+   "menimba air",
+   "untuknya."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Majlis Ibnu 'Abbas · menuntut ilmu",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · mendidik 'Umar bin 'Abd al-'Aziz",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · wafat ±98 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "KELUARGA IBNU MAS'UD",
+   "items": [
+    [
+     21.5,
+     "Cucu saudara 'Abdullah bin Mas'ud"
+    ],
+    [
+     29.9,
+     "Lahir dan membesar di Madinah"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu dengan tekun"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID IBNU 'ABBAS",
+   "items": [
+    [
+     43.6,
+     "Belajar daripada Ibnu 'Abbas dan 'Aisyah"
+    ],
+    [
+     48.2,
+     "Salah seorang tujuh fuqaha Madinah"
+    ],
+    [
+     52.8,
+     "Buta pada akhir hayat"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "GURU KHALIFAH",
+   "items": [
+    [
+     61.8,
+     "★ Mendidik 'Umar bin 'Abd al-'Aziz"
+    ],
+    [
+     69.1,
+     "'Umar berkata: semalam bersama 'Ubaidullah"
+    ],
+    [
+     76.4,
+     "Lebih aku sukai daripada dunia"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KHIDMAT AZ-ZUHRI",
+   "items": [
+    [
+     80.5,
+     "★ Az-Zuhri menimba air untuknya"
+    ],
+    [
+     85.5,
+     "Supaya dapat belajar daripadanya"
+    ],
+    [
+     90.4,
+     "Az-Zuhri: aku dapati dia lautan ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Faqih yang juga penyair"
+    ],
+    [
+     98.8,
+     "Wafat di Madinah, sekitar 98 H"
+    ],
+    [
+     103.2,
+     "★ Ilmunya diwarisi az-Zuhri"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±25 H",
+     "Lahir di Madinah",
+     1
+    ],
+    [
+     "68 H",
+     "Wafat Ibnu 'Abbas"
+    ],
+    [
+     "±87 H",
+     "'Umar bin 'Abd al-'Aziz gabenor Madinah"
+    ],
+    [
+     "±98 H",
+     "'Ubaidullah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Abdullah bin 'Abbas|Madinah",
+    "'Aisyah dan Abu Hurairah|Madinah"
+   ],
+   "murid": [
+    "'Umar bin 'Abd al-'Aziz|Madinah",
+    "Ibnu Syihab az-Zuhri|Madinah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Az-Zuhri berkata bahawa beliau menimba air untuk 'Ubaidullah bin 'Abdillah supaya dapat belajar daripadanya, dan mendapati beliau lautan ilmu.",
+   "src": "— Siyar A'lam an-Nubala' (adz-Dzahabi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA 'UMAR BIN 'ABD AL-'AZIZ",
+   "ar": "لمجلس من الأعمى عبيد الله أحب إلي من ألف دينار",
+   "tr": "\"Satu majlis bersama 'Ubaidullah yang buta itu lebih aku sukai daripada seribu dinar.\"",
+   "src": "'Umar bin 'Abd al-'Aziz (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا|سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+   "tr": "\"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "فقه المدينة",
+     "Fiqh Madinah",
+     "Tujuh fuqaha",
+     0
+    ],
+    [
+     "حديث ابن عباس",
+     "Hadis Ibnu 'Abbas",
+     "Perawi utama",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Berkhidmat kepada guru",
+    "Guru yang melahirkan pemimpin adil",
+    "Ilmu dan sastera seiring"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 25,
+  "end": 98,
+  "unit": "H",
+  "markers": [
+   [
+    25,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    98,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   25,
+   68,
+   98
+  ],
+  "keys": [
+   [
+    0,
+    25
+   ],
+   [
+    21,
+    25
+   ],
+   [
+    34,
+    45
+   ],
+   [
+    43.6,
+    68
+   ],
+   [
+    61.8,
+    87
+   ],
+   [
+    80.5,
+    95
+   ],
+   [
+    94.5,
+    98
+   ],
+   [
+    120,
+    98
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Madinah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَقُل رَّبِّ زِدْنِي عِلْمًا"
+  ],
+  "tr": [
+   "\"Dan katakanlah:",
+   "Wahai Tuhanku,",
+   "tambahkanlah ilmuku.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Taha, ayat 114",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 419",
+   "lines": [
+    "Rahib",
+    "Quraisy"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nAz-Zuhri menimba air untuknya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh dua, episod empat ratus lapan belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam 'Ubaidullah bin 'Abdillah**, rahimahullah — guru khalifah 'Umar bin 'Abd al-'Aziz."
+  ],
+  [
+   "Keluarga ibnu mas'ud",
+   "0:21–0:42",
+   "Beliau cucu saudara 'Abdullah bin Mas'ud, lahir dan membesar di Madinah, dan menuntut ilmu dengan tekun."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±25 H: Lahir di Madinah. 68 H: Wafat Ibnu 'Abbas. ±87 H: 'Umar bin 'Abd al-'Aziz gabenor Madinah. ±98 H: 'Ubaidullah wafat."
+  ],
+  [
+   "Murid ibnu 'abbas",
+   "0:42–0:56",
+   "Beliau belajar daripada Ibnu 'Abbas dan 'Aisyah, menjadi salah seorang tujuh fuqaha Madinah, dan buta pada akhir hayat."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Abdullah bin 'Abbas, 'Aisyah dan Abu Hurairah. Antara murid beliau: 'Umar bin 'Abd al-'Aziz, Ibnu Syihab az-Zuhri."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Madinah."
+  ],
+  [
+   "Guru khalifah",
+   "1:00–1:20",
+   "Beliau mendidik 'Umar bin 'Abd al-'Aziz, yang berkata, satu majlis bersamanya lebih aku sukai daripada seribu dinar."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Az-Zuhri berkata bahawa beliau menimba air untuk 'Ubaidullah bin 'Abdillah supaya dapat belajar daripadanya, dan mendapati beliau lautan ilmu."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Khidmat az-zuhri",
+   "1:20–1:34",
+   "Az-Zuhri menimba air untuknya supaya dapat belajar, dan mendapati beliau lautan ilmu."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau faqih yang juga penyair, dan wafat di Madinah sekitar tahun sembilan puluh lapan Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Berkhidmat kepada guru 2. Guru yang melahirkan pemimpin adil 3. Ilmu dan sastera seiring"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"* / /\nEpisod seterusnya: rahib Quraisy."
+  ]
+ ],
+ "pron": "**'Ubaidullah** ('U-bai-dul-lah), **'Utbah** ('Ut-bah), **al-Hudzali** (al-Hu-dza-li).",
+ "notes": [
+  "'Ubaidullah bin 'Abdillah bin 'Utbah; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 94, 98 atau 99 H.",
+  "Kata-kata 'Umar bin 'Abd al-'Aziz dan kisah az-Zuhri dinukil dalam Siyar.",
+  "Hadis 'Sesiapa menempuh jalan menuntut ilmu…' riwayat Muslim. Ayat Taha 114."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nGuru 'Umar bin 'Abd al-'Aziz; az-Zuhri menimba air untuknya demi menuntut ilmu.\n\nInilah Imam 'Ubaidullah bin 'Abdillah rahimahullah.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\" (Surah Taha, ayat 114)\n\nSabda Rasulullah ﷺ: \"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 42 · Episod 418\nIkuti untuk episod seterusnya.\n\n#ubaidullahbinabdillah #fuqahamadinah #umarbinabdulaziz #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Guru Khalifah yang Adil: Imam 'Ubaidullah bin 'Abdillah rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Madinah ada seorang alim bernama 'Ubaidullah, cucu saudara Ibnu Mas'ud.\n\nSyahdan dididiknya 'Umar bin 'Abd al-'Aziz yang kemudian menjadi khalifah adil.\n\nHatta az-Zuhri menimba air untuknya demi mendapat ilmu.\n\n\"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku.\"\n\nMengenal Ulama Dunia · Musim 42 · Episod 418\n#ubaidullah #hikayatulama #mengenalulama #madinah #tabiin"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 418",
+  "ar": "عبيد الله بن عبد الله بن عتبة",
+  "t1": "Imam ",
+  "t2": "'Ubaidullah bin 'Abdillah",
+  "tag": "Guru Khalifah yang Adil",
+  "years": "W. ±98 H",
+  "doa": "rahimahullah",
+  "cam": [
+   39.61,
+   24.17,
+   12000
+  ],
+  "hl": [
+   "682"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

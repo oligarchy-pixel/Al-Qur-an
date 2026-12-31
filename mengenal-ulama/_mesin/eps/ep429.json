@@ -1,0 +1,625 @@
+{
+ "v": 2,
+ "n": 429,
+ "slug": "ep429-sulaiman-al-amasy",
+ "epLabel": "MUSIM 43 · EPISOD 429",
+ "epTitle": "Episod 429",
+ "seriesSub": "Musim keempat puluh tiga · ulama Tabi'in Iraq",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Sulaiman al-A'masy",
+  "sub": "rahimahullah · 70 tahun tidak tertinggal takbir pertama",
+  "medal": "الأعمش",
+  "bioAr": "سليمان بن مهران الأعمش"
+ },
+ "fullname": "Abu Muhammad Sulaiman bin Mihran al-Asadi al-Kahili al-Kufi, al-A'masy",
+ "bio": [
+  [
+   "Nama",
+   "Sulaiman bin Mihran"
+  ],
+  [
+   "Lahir",
+   "61 H"
+  ],
+  [
+   "Wafat",
+   "148 H · Kufah"
+  ],
+  [
+   "Bidang",
+   "Qiraat dan hadis"
+  ],
+  [
+   "Amalan",
+   "Takbir pertama berjemaah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Tujuh puluh tahun",
+   "tidak tertinggal",
+   "takbir pertama."
+  ],
+  "globe": [
+   59.5,
+   31.3
+  ],
+  "points": [
+   [
+    49.5,
+    36.3
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    49.5,
+    36.3
+   ],
+   "label": "Tabaristan · asal keluarga",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · membesar",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Masjid Kufah · mengajar",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · wafat 148 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   59.5,
+   31.3,
+   330
+  ],
+  [
+   12.2,
+   54.5,
+   33.8,
+   330
+  ],
+  [
+   13.6,
+   49.5,
+   36.75,
+   330
+  ],
+  [
+   14.8,
+   49.5,
+   36.75,
+   5600
+  ],
+  [
+   41.4,
+   49.5,
+   36.75,
+   5700
+  ],
+  [
+   42.4,
+   46.95,
+   34.16,
+   1733
+  ],
+  [
+   43.6,
+   44.4,
+   32.48,
+   5500
+  ],
+  [
+   59.4,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   61.8,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   94,
+   44.4,
+   32.48,
+   6000
+  ],
+  [
+   120,
+   44.4,
+   32.48,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MIHRAN",
+   "items": [
+    [
+     21.5,
+     "Lahir pada tahun 61 H"
+    ],
+    [
+     29.9,
+     "Keluarga berasal dari timur"
+    ],
+    [
+     38.4,
+     "Membesar di Kufah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "QIRAAT DAN HADIS",
+   "items": [
+    [
+     43.6,
+     "★ Imam qiraat dan hadis Kufah"
+    ],
+    [
+     48.2,
+     "Hafal ribuan hadis dengan sanad"
+    ],
+    [
+     52.8,
+     "Digelar mushaf kerana kekuatan bacaannya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "TAKBIR PERTAMA",
+   "items": [
+    [
+     61.8,
+     "★ 70 tahun tidak tertinggal takbiratul ihram"
+    ],
+    [
+     69.1,
+     "Selalu solat berjemaah"
+    ],
+    [
+     76.4,
+     "Tidak pernah masbuq"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MISKIN DAN LUCU",
+   "items": [
+    [
+     80.5,
+     "Hidup miskin, menolak harta pemerintah"
+    ],
+    [
+     85.5,
+     "Terkenal dengan jenaka yang tajam"
+    ],
+    [
+     90.4,
+     "Tegas terhadap penuntut yang tidak beradab"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kufah, 148 H"
+    ],
+    [
+     98.8,
+     "Guru Sufyan ats-Tsauri dan Syu'bah"
+    ],
+    [
+     103.2,
+     "★ Hafiz qiraat dan hadis"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "61 H",
+     "Lahir",
+     1
+    ],
+    [
+     "96 H",
+     "Wafat Ibrahim an-Nakha'i"
+    ],
+    [
+     "132 H",
+     "Bermula Bani 'Abbas"
+    ],
+    [
+     "148 H",
+     "Al-A'masy wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibrahim an-Nakha'i|Kufah",
+    "Abu Wa'il dan Zaid bin Wahb|Kufah"
+   ],
+   "murid": [
+    "Sufyan ats-Tsauri|Kufah",
+    "Syu'bah bin al-Hajjaj|Basrah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Waki' bin al-Jarrah berkata bahawa al-A'masy hampir tujuh puluh tahun tidak pernah tertinggal takbir pertama solat berjemaah.",
+   "src": "— Siyar A'lam an-Nubala' (adz-Dzahabi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA WAKI'",
+   "ar": "كان الأعمش قريبا من سبعين سنة لم تفته التكبيرة الأولى",
+   "tr": "\"Al-A'masy hampir tujuh puluh tahun tidak tertinggal takbir pertama.\"",
+   "src": "Waki' bin al-Jarrah"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "أَيُّ الْعَمَلِ أَحَبُّ إِلَى اللَّهِ؟|قَالَ: الصَّلَاةُ عَلَى وَقْتِهَا",
+   "tr": "\"Amalan apakah yang paling dicintai Allah? Baginda menjawab: Solat pada waktunya.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "قراءة الأعمش",
+     "Qiraat al-A'masy",
+     "Qiraat Kufah",
+     0
+    ],
+    [
+     "حديث الكوفة",
+     "Hadis Kufah",
+     "Ribuan riwayat",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 87,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "61 – 148 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Menjaga solat berjemaah",
+    "Kaya jiwa walau miskin harta",
+    "Hafalan yang teliti"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 61,
+  "end": 148,
+  "unit": "H",
+  "markers": [
+   [
+    61,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    148,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   61,
+   96,
+   132,
+   148
+  ],
+  "keys": [
+   [
+    0,
+    61
+   ],
+   [
+    21,
+    61
+   ],
+   [
+    34,
+    80
+   ],
+   [
+    43.6,
+    96
+   ],
+   [
+    61.8,
+    132
+   ],
+   [
+    80.5,
+    140
+   ],
+   [
+    94.5,
+    148
+   ],
+   [
+    120,
+    148
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama salaf"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "حَافِظُوا عَلَى الصَّلَوَاتِ وَالصَّلَاةِ الْوُسْطَىٰ"
+  ],
+  "tr": [
+   "\"Peliharalah segala solat",
+   "dan (terutamanya)",
+   "solat wustha.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Baqarah, ayat 238",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 430",
+   "lines": [
+    "Penghulu",
+    "fuqaha Basrah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nTujuh puluh tahun tidak tertinggal takbir pertama."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh tiga, episod empat ratus dua puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Sulaiman al-A'masy**, rahimahullah — 70 tahun tidak tertinggal takbir pertama."
+  ],
+  [
+   "Anak mihran",
+   "0:21–0:42",
+   "Beliau lahir pada tahun enam puluh satu Hijrah, daripada keluarga yang berasal dari timur, dan membesar di Kufah."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "61 H: Lahir. 96 H: Wafat Ibrahim an-Nakha'i. 132 H: Bermula Bani 'Abbas. 148 H: Al-A'masy wafat."
+  ],
+  [
+   "Qiraat dan hadis",
+   "0:42–0:56",
+   "Beliau imam qiraat dan hadis Kufah, menghafal ribuan hadis dengan sanad."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibrahim an-Nakha'i, Abu Wa'il dan Zaid bin Wahb. Antara murid beliau: Sufyan ats-Tsauri, Syu'bah bin al-Hajjaj."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama salaf."
+  ],
+  [
+   "Takbir pertama",
+   "1:00–1:20",
+   "Waki' berkata, hampir tujuh puluh tahun beliau tidak tertinggal takbir pertama solat berjemaah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Waki' bin al-Jarrah berkata bahawa al-A'masy hampir tujuh puluh tahun tidak pernah tertinggal takbir pertama solat berjemaah."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Amalan apakah yang paling dicintai Allah? Baginda menjawab: Solat pada waktunya.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Miskin dan lucu",
+   "1:20–1:34",
+   "Beliau hidup miskin, menolak harta pemerintah, dan terkenal dengan jenaka yang tajam."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kufah pada tahun seratus empat puluh lapan Hijrah, guru Sufyan ats-Tsauri dan Syu'bah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Menjaga solat berjemaah 2. Kaya jiwa walau miskin harta 3. Hafalan yang teliti"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Peliharalah segala solat dan (terutamanya) solat wustha.\"* / /\nEpisod seterusnya: penghulu fuqaha Basrah."
+  ]
+ ],
+ "pron": "**al-A'masy** (al-A'-masy), **Mihran** (Mih-ran), **takbiratul ihram** (tak-bi-ra-tul ih-ram).",
+ "notes": [
+  "Al-A'masy; lahir 61 H; wafat 148 H di Kufah.",
+  "Asal keluarganya disebut dari Tabaristan atau Rayy; peta menggunakan anggaran.",
+  "Hadis 'Amalan paling dicintai Allah ialah solat pada waktunya' riwayat al-Bukhari dan Muslim. Ayat al-Baqarah 238."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nImam qiraat dan hadis Kufah yang hampir 70 tahun tidak tertinggal takbir pertama.\n\nInilah Imam Sulaiman al-A'masy rahimahullah.\n\n\"Peliharalah segala solat dan (terutamanya) solat wustha.\" (Surah al-Baqarah, ayat 238)\n\nSabda Rasulullah ﷺ: \"Amalan apakah yang paling dicintai Allah? Baginda menjawab: Solat pada waktunya.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 43 · Episod 429\nIkuti untuk episod seterusnya.\n\n#alamasy #solatberjemaah #kufah #hadis #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penjaga Takbir Pertama: Imam al-A'masy rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di Kufah ada seorang alim bernama Sulaiman bin Mihran, digelar al-A'masy.\n\nSyahdan tujuh puluh tahun tiada tertinggal dia takbir pertama berjemaah.\n\nHatta menjadilah dia imam qiraat dan hadis Kufah.\n\n\"Peliharalah segala solat dan (terutamanya) solat wustha.\"\n\nMengenal Ulama Dunia · Musim 43 · Episod 429\n#alamasy #hikayatulama #mengenalulama #kufah #solat"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 429",
+  "ar": "سليمان بن مهران الأعمش",
+  "t1": "Imam ",
+  "t2": "Sulaiman al-A'masy",
+  "tag": "Penjaga Takbir Pertama",
+  "years": "61 – 148 H",
+  "doa": "rahimahullah",
+  "cam": [
+   46.95,
+   33.87,
+   2213
+  ],
+  "hl": [
+   "364",
+   "368"
+  ],
+  "pts": {
+   "Tabaristan": [
+    49.5,
+    36.3
+   ],
+   "Kufah": [
+    44.4,
+    32.03
+   ]
+  },
+  "route": [
+   "Tabaristan",
+   "Kufah"
+  ],
+  "star": "Kufah",
+  "off": {
+   "Tabaristan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kufah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

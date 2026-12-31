@@ -1,0 +1,665 @@
+{
+ "v": 2,
+ "n": 410,
+ "slug": "ep410-ibnu-al-faradhi",
+ "epLabel": "MUSIM 41 · EPISOD 410",
+ "epTitle": "Episod 410",
+ "seriesSub": "Musim keempat puluh satu · cahaya Ilmu Andalus",
+ "name": {
+  "t1": "al-Hafizh ",
+  "t2": "Ibnu al-Faradhi",
+  "sub": "rahimahullah · Sejarawan ulama Andalus",
+  "medal": "ابن الفرضي",
+  "bioAr": "عبد الله بن محمد بن الفرضي"
+ },
+ "fullname": "Abu al-Walid 'Abdullah bin Muhammad bin Yusuf al-Azdi, Ibnu al-Faradhi al-Qurthubi",
+ "bio": [
+  [
+   "Nama",
+   "'Abdullah bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "351 H · Cordoba"
+  ],
+  [
+   "Wafat",
+   "403 H · Cordoba"
+  ],
+  [
+   "Jawatan",
+   "Qadhi Valencia"
+  ],
+  [
+   "Kitab",
+   "Tarikh 'Ulama' al-Andalus"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Doa syahid",
+   "di Ka'bah",
+   "yang dimakbulkan."
+  ],
+  "globe": [
+   5.2,
+   32.9
+  ],
+  "points": [
+   [
+    -4.78,
+    37.88
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · tempat lahir",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · haji, 382 H",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    -0.38,
+    39.47
+   ],
+   "label": "Valencia · qadhi",
+   "hl": "724"
+  },
+  "d": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · syahid 403 H",
+   "hl": "724"
+  }
+ },
+ "cams": [
+  [
+   0,
+   5.2,
+   32.9,
+   330
+  ],
+  [
+   12.2,
+   0.21,
+   35.39,
+   330
+  ],
+  [
+   13.6,
+   -4.78,
+   38.33,
+   330
+  ],
+  [
+   14.8,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   41.4,
+   -4.78,
+   38.33,
+   5700
+  ],
+  [
+   42.4,
+   17.52,
+   29.65,
+   380
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   19.72,
+   30.45,
+   380
+  ],
+  [
+   61.8,
+   -0.38,
+   39.92,
+   5600
+  ],
+  [
+   94,
+   -0.38,
+   39.92,
+   6000
+  ],
+  [
+   94.8,
+   -2.58,
+   38.67,
+   2246
+  ],
+  [
+   95.6,
+   -4.78,
+   38.33,
+   5400
+  ],
+  [
+   120,
+   -4.78,
+   38.33,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK CORDOBA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Cordoba, 351 H"
+    ],
+    [
+     29.9,
+     "Zaman kegemilangan khilafah Cordoba"
+    ],
+    [
+     38.4,
+     "Ayahnya ahli ilmu faraid"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE TIMUR",
+   "items": [
+    [
+     43.6,
+     "Mengembara ke Makkah, Mesir dan Qairawan, 382 H"
+    ],
+    [
+     48.2,
+     "Mendengar hadis daripada ramai ulama"
+    ],
+    [
+     52.8,
+     "Pulang membawa ilmu ke Andalus"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DOA DI KA'BAH",
+   "items": [
+    [
+     61.8,
+     "★ Bergantung pada kain Ka'bah memohon syahid"
+    ],
+    [
+     69.1,
+     "Kemudian dia takut dengan beratnya doa itu"
+    ],
+    [
+     76.4,
+     "Namun tidak menarik balik doanya"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TARIKH ULAMA",
+   "items": [
+    [
+     80.5,
+     "★ Tarikh 'Ulama' al-Andalus"
+    ],
+    [
+     85.5,
+     "Biografi ribuan ulama Andalus"
+    ],
+    [
+     90.4,
+     "Diteruskan Ibnu Basykuwal dalam ash-Shilah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "SYAHID",
+   "items": [
+    [
+     94.5,
+     "Fitnah Barbar melanda Cordoba, 403 H"
+    ],
+    [
+     98.8,
+     "★ Terbunuh di rumahnya"
+    ],
+    [
+     103.2,
+     "Dibiarkan tiga hari tanpa dimandikan"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "351 H",
+     "Lahir di Cordoba",
+     1
+    ],
+    [
+     "382 H",
+     "Mengembara ke timur"
+    ],
+    [
+     "399 H",
+     "Bermula fitnah Cordoba"
+    ],
+    [
+     "403 H",
+     "Ibnu al-Faradhi syahid",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Ja'far bin 'Aun Allah|Cordoba",
+    "Ulama Makkah dan Mesir|Makkah"
+   ],
+   "murid": [
+    "Ibnu 'Abd al-Barr|Cordoba",
+    "Abu 'Umar bin al-Hadhdha'|Cordoba"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu al-Faradhi bergantung pada kain Ka'bah memohon syahid. Pada tahun 403 H, ketika tentera Barbar menyerbu Cordoba, beliau terbunuh di rumahnya.",
+   "src": "— Jadzwat al-Muqtabis (al-Humaidi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "تاريخ علماء الأندلس",
+   "tr": "\"Sejarah ulama Andalus\" — biografi para ulama dari zaman pembukaan Andalus.",
+   "src": "Ibnu al-Faradhi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ سَأَلَ اللَّهَ الشَّهَادَةَ بِصِدْقٍ|بَلَّغَهُ اللَّهُ مَنَازِلَ الشُّهَدَاءِ وَإِنْ مَاتَ عَلَى فِرَاشِهِ",
+   "tr": "\"Sesiapa memohon syahid kepada Allah dengan benar, Allah sampaikan dia ke darjat para syuhada walaupun dia mati di atas tilamnya.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "تاريخ علماء|الأندلس",
+     "Tarikh 'Ulama' al-Andalus",
+     "Biografi ulama",
+     0
+    ],
+    [
+     "المؤتلف|والمختلف",
+     "Al-Mu'talif wa al-Mukhtalif",
+     "Nama perawi",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 52,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "351 – 403 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Doa yang ikhlas didengar Allah",
+    "Mencatat jasa ulama untuk generasi",
+    "Ilmu di zaman fitnah"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 351,
+  "end": 403,
+  "unit": "H",
+  "markers": [
+   [
+    351,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    403,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   351,
+   382,
+   399,
+   403
+  ],
+  "keys": [
+   [
+    0,
+    351
+   ],
+   [
+    21,
+    351
+   ],
+   [
+    34,
+    370
+   ],
+   [
+    43.6,
+    382
+   ],
+   [
+    61.8,
+    390
+   ],
+   [
+    80.5,
+    399
+   ],
+   [
+    94.5,
+    403
+   ],
+   [
+    120,
+    403
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Andalus"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "مِنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللَّهَ عَلَيْهِ"
+  ],
+  "tr": [
+   "\"Di antara orang mukmin",
+   "ada lelaki yang menepati",
+   "janji mereka kepada Allah.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Ahzab, ayat 23",
+  "ruj": "Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari). Jadzwat al-Muqtabis (al-Humaidi).",
+  "next": {
+   "label": "EPISOD 411",
+   "lines": [
+    "Penghimpun",
+    "dua Shahih"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nDoa syahid di Ka'bah yang dimakbulkan."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh satu, episod empat ratus sepuluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **al-Hafizh Ibnu al-Faradhi**, rahimahullah — sejarawan ulama Andalus."
+  ],
+  [
+   "Anak cordoba",
+   "0:21–0:42",
+   "Beliau lahir di Cordoba pada tahun tiga ratus lima puluh satu Hijrah, pada zaman kegemilangan khilafah Cordoba."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "351 H: Lahir di Cordoba. 382 H: Mengembara ke timur. 399 H: Bermula fitnah Cordoba. 403 H: Ibnu al-Faradhi syahid."
+  ],
+  [
+   "Ke timur",
+   "0:42–0:56",
+   "Beliau mengembara ke Makkah, Mesir dan Qairawan, mendengar hadis daripada ramai ulama, lalu pulang ke Andalus."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Ja'far bin 'Aun Allah, Ulama Makkah dan Mesir. Antara murid beliau: Ibnu 'Abd al-Barr, Abu 'Umar bin al-Hadhdha'."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Andalus."
+  ],
+  [
+   "Doa di ka'bah",
+   "1:00–1:20",
+   "Di Makkah, beliau bergantung pada kain Ka'bah memohon syahid. Kemudian beliau takut dengan beratnya doa itu, namun tidak menariknya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu al-Faradhi bergantung pada kain Ka'bah memohon syahid. Pada tahun 403 H, ketika tentera Barbar menyerbu Cordoba, beliau terbunuh di rumahnya."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa memohon syahid kepada Allah dengan benar, Allah sampaikan dia ke darjat para syuhada walaupun dia mati di atas tilamnya.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Tarikh ulama",
+   "1:20–1:34",
+   "Beliau menulis Tarikh 'Ulama' al-Andalus, biografi para ulama Andalus, yang kemudian diteruskan Ibnu Basykuwal."
+  ],
+  [
+   "Syahid",
+   "1:34–1:47",
+   "Pada tahun empat ratus tiga Hijrah, tentera Barbar menyerbu Cordoba, dan beliau terbunuh di rumahnya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Doa yang ikhlas didengar Allah 2. Mencatat jasa ulama untuk generasi 3. Ilmu di zaman fitnah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"* / /\nEpisod seterusnya: penghimpun dua Shahih."
+  ]
+ ],
+ "pron": "**Ibnu al-Faradhi** (Ib-nul Fa-ra-dhi), **Qairawan** (Qai-ra-wan), **ash-Shilah** (ash-Shi-lah).",
+ "notes": [
+  "Ibnu al-Faradhi; lahir 351 H; terbunuh 403 H di Cordoba ketika fitnah Barbar.",
+  "Kisah doa syahid di Ka'bah dinukil al-Humaidi dan adz-Dzahabi.",
+  "Hadis 'Sesiapa memohon syahid dengan benar…' riwayat Muslim. Ayat al-Ahzab 23."
+ ],
+ "refs": "Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nSejarawan ulama Andalus yang memohon syahid di Ka'bah, lalu terbunuh ketika Cordoba diserbu.\n\nInilah al-Hafizh Ibnu al-Faradhi rahimahullah.\n\n\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\" (Surah al-Ahzab, ayat 23)\n\nSabda Rasulullah ﷺ: \"Sesiapa memohon syahid kepada Allah dengan benar, Allah sampaikan dia ke darjat para syuhada walaupun dia mati di atas tilamnya.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari). Jadzwat al-Muqtabis (al-Humaidi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 41 · Episod 410\nIkuti untuk episod seterusnya.\n\n#ibnualfaradhi #andalus #cordoba #sejarah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Doa Syahid di Ka'bah: al-Hafizh Ibnu al-Faradhi rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di Cordoba lahirlah 'Abdullah bin Muhammad, digelar Ibnu al-Faradhi.\n\nSyahdan bergantunglah dia pada kain Ka'bah, memohon mati syahid.\n\nHatta diserbu orang akan Cordoba, maka syahidlah dia di rumahnya.\n\n\"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah.\"\n\nMengenal Ulama Dunia · Musim 41 · Episod 410\n#ibnualfaradhi #hikayatulama #mengenalulama #andalus #syahid"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 410",
+  "ar": "عبد الله بن محمد بن الفرضي",
+  "t1": "al-Hafizh ",
+  "t2": "Ibnu al-Faradhi",
+  "tag": "Doa Syahid di Ka'bah",
+  "years": "351 – 403 H",
+  "doa": "rahimahullah",
+  "cam": [
+   17.52,
+   30.14,
+   570
+  ],
+  "hl": [
+   "724",
+   "682"
+  ],
+  "pts": {
+   "Cordoba": [
+    -4.78,
+    37.88
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Valencia": [
+    -0.38,
+    39.47
+   ]
+  },
+  "route": [
+   "Cordoba",
+   "Makkah",
+   "Valencia"
+  ],
+  "star": "Valencia",
+  "off": {
+   "Cordoba": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Valencia": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

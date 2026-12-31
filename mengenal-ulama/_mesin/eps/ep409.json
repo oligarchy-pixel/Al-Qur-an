@@ -1,0 +1,653 @@
+{
+ "v": 2,
+ "n": 409,
+ "slug": "ep409-imam-as-suhaili",
+ "epLabel": "MUSIM 41 · EPISOD 409",
+ "epTitle": "Episod 409",
+ "seriesSub": "Musim keempat puluh satu · cahaya Ilmu Andalus",
+ "name": {
+  "t1": "Imam ",
+  "t2": "as-Suhaili",
+  "sub": "rahimahullah · Penulis ar-Raudh al-Unuf",
+  "medal": "السهيلي",
+  "bioAr": "عبد الرحمن بن عبد الله السهيلي"
+ },
+ "fullname": "Abu al-Qasim 'Abdurrahman bin 'Abdillah bin Ahmad as-Suhaili al-Khats'ami al-Maliqi",
+ "bio": [
+  [
+   "Nama",
+   "'Abdurrahman bin 'Abdillah"
+  ],
+  [
+   "Lahir",
+   "508 H · Suhail, Malaga"
+  ],
+  [
+   "Wafat",
+   "581 H · Marrakesh"
+  ],
+  [
+   "Ujian",
+   "Buta sejak usia 17"
+  ],
+  [
+   "Kitab",
+   "Ar-Raudh al-Unuf"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Buta",
+   "sejak remaja,",
+   "menulis syarah sirah."
+  ],
+  "globe": [
+   5.6,
+   31.7
+  ],
+  "points": [
+   [
+    -4.42,
+    36.72
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -4.42,
+    36.72
+   ],
+   "label": "Suhail, dekat Malaga · lahir 508 H",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    -5.98,
+    37.39
+   ],
+   "label": "Isybilia · menuntut ilmu",
+   "hl": "724"
+  },
+  "c": {
+   "ll": [
+    -4.42,
+    36.72
+   ],
+   "label": "Malaga · mengajar",
+   "hl": "724"
+  },
+  "d": {
+   "ll": [
+    -7.99,
+    31.63
+   ],
+   "label": "Marrakesh · wafat 581 H",
+   "hl": "504"
+  }
+ },
+ "cams": [
+  [
+   0,
+   5.6,
+   31.7,
+   330
+  ],
+  [
+   12.2,
+   0.59,
+   34.21,
+   330
+  ],
+  [
+   13.6,
+   -4.42,
+   37.17,
+   330
+  ],
+  [
+   14.8,
+   -4.42,
+   37.17,
+   5600
+  ],
+  [
+   41.4,
+   -4.42,
+   37.17,
+   5700
+  ],
+  [
+   42.4,
+   -5.2,
+   37.05,
+   4056
+  ],
+  [
+   43.6,
+   -5.98,
+   37.84,
+   5500
+  ],
+  [
+   59.4,
+   -5.98,
+   37.84,
+   5600
+  ],
+  [
+   60.2,
+   -5.2,
+   37.05,
+   4056
+  ],
+  [
+   61.8,
+   -4.42,
+   37.17,
+   5600
+  ],
+  [
+   94,
+   -4.42,
+   37.17,
+   6000
+  ],
+  [
+   94.8,
+   -6.21,
+   34.17,
+   1825
+  ],
+  [
+   95.6,
+   -7.99,
+   32.08,
+   5400
+  ],
+  [
+   120,
+   -7.99,
+   32.08,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK SUHAIL",
+   "items": [
+    [
+     21.5,
+     "Lahir di Suhail, dekat Malaga, 508 H"
+    ],
+    [
+     29.9,
+     "Nama kampungnya menjadi nisbahnya"
+    ],
+    [
+     38.4,
+     "Belajar qiraat, bahasa dan hadis"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BUTA SEJAK REMAJA",
+   "items": [
+    [
+     43.6,
+     "★ Hilang penglihatan pada usia 17 tahun"
+    ],
+    [
+     48.2,
+     "Namun terus menuntut ilmu"
+    ],
+    [
+     52.8,
+     "Menghafal dan mendengar kitab"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AR-RAUDH AL-UNUF",
+   "items": [
+    [
+     61.8,
+     "★ Syarah Sirah Ibnu Hisyam"
+    ],
+    [
+     69.1,
+     "Menghuraikan bahasa, nasab dan hukum sirah"
+    ],
+    [
+     76.4,
+     "Salah satu syarah sirah paling masyhur"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MUNAJAT",
+   "items": [
+    [
+     80.5,
+     "Terkenal dengan syair munajatnya"
+    ],
+    [
+     85.5,
+     "Wahai Yang melihat isi hati dan mendengar"
+    ],
+    [
+     90.4,
+     "Dibaca orang hingga kini"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "KE MARRAKESH",
+   "items": [
+    [
+     94.5,
+     "★ Dijemput khalifah al-Muwahhidun ke Marrakesh"
+    ],
+    [
+     98.8,
+     "Mengajar di sana tiga tahun"
+    ],
+    [
+     103.2,
+     "Wafat di Marrakesh, 581 H"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "508 H",
+     "Lahir di Suhail",
+     1
+    ],
+    [
+     "±525 H",
+     "Hilang penglihatan"
+    ],
+    [
+     "569 H",
+     "Menyiapkan ar-Raudh al-Unuf"
+    ],
+    [
+     "581 H",
+     "As-Suhaili wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Bakr Ibnu al-'Arabi|Isybilia",
+    "Ibnu ath-Thurawah|Malaga"
+   ],
+   "murid": [
+    "Abu al-Khaththab Ibnu Dihyah|Mesir",
+    "Ulama Malaga|Malaga"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "As-Suhaili hilang penglihatan pada usia tujuh belas tahun, namun kemudian menulis ar-Raudh al-Unuf, antara syarah Sirah Ibnu Hisyam yang paling masyhur.",
+   "src": "— Wafayat al-A'yan (Ibnu Khallikan)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "MUNAJAT AS-SUHAILI",
+   "ar": "يا من يرى ما في الضمير ويسمع … أنت المعد لكل ما يتوقع",
+   "tr": "\"Wahai Yang melihat isi hati dan mendengar, Engkaulah tempat bergantung segala harapan.\"",
+   "src": "Syair as-Suhaili"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِذَا ابْتَلَيْتُ عَبْدِي بِحَبِيبَتَيْهِ فَصَبَرَ|عَوَّضْتُهُ مِنْهُمَا الْجَنَّةَ",
+   "tr": "\"(Allah berfirman:) Apabila Aku menguji hamba-Ku dengan dua matanya lalu dia sabar, Aku gantikan keduanya dengan syurga.\"",
+   "src": "— Hadis qudsi riwayat al-Bukhari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الروض الأنف",
+     "Ar-Raudh al-Unuf",
+     "Syarah sirah",
+     0
+    ],
+    [
+     "التعريف|والإعلام",
+     "At-Ta'rif wa al-I'lam",
+     "Nama yang samar dalam al-Qur'an",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Kekurangan tubuh bukan penghalang ilmu",
+    "Mencintai sirah Nabi ﷺ",
+    "Bermunajat dengan hati yang hadir"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 508,
+  "end": 581,
+  "unit": "H",
+  "markers": [
+   [
+    508,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    581,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   508,
+   569,
+   581
+  ],
+  "keys": [
+   [
+    0,
+    508
+   ],
+   [
+    21,
+    508
+   ],
+   [
+    34,
+    525
+   ],
+   [
+    43.6,
+    550
+   ],
+   [
+    61.8,
+    569
+   ],
+   [
+    80.5,
+    578
+   ],
+   [
+    94.5,
+    581
+   ],
+   [
+    120,
+    581
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Andalus"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا"
+  ],
+  "tr": [
+   "\"Maka sesungguhnya bersama kesulitan",
+   "ada kemudahan.",
+   "Sesungguhnya bersama kesulitan ada kemudahan.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Insyirah, ayat 5-6",
+  "ruj": "Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari). Wafayat al-A'yan (Ibnu Khallikan).",
+  "next": {
+   "label": "EPISOD 410",
+   "lines": [
+    "Sejarawan",
+    "ulama Andalus"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nButa sejak remaja, menulis syarah sirah."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh satu, episod empat ratus sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam as-Suhaili**, rahimahullah — penulis ar-Raudh al-Unuf."
+  ],
+  [
+   "Anak suhail",
+   "0:21–0:42",
+   "Beliau lahir di Suhail, dekat Malaga, pada tahun lima ratus lapan Hijrah, dan belajar qiraat, bahasa serta hadis."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "508 H: Lahir di Suhail. ±525 H: Hilang penglihatan. 569 H: Menyiapkan ar-Raudh al-Unuf. 581 H: As-Suhaili wafat."
+  ],
+  [
+   "Buta sejak remaja",
+   "0:42–0:56",
+   "Beliau hilang penglihatan pada usia tujuh belas tahun, namun terus menuntut ilmu dengan menghafal dan mendengar."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Bakr Ibnu al-'Arabi, Ibnu ath-Thurawah. Antara murid beliau: Abu al-Khaththab Ibnu Dihyah, Ulama Malaga."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Andalus."
+  ],
+  [
+   "Ar-raudh al-unuf",
+   "1:00–1:20",
+   "Beliau menulis ar-Raudh al-Unuf, syarah Sirah Ibnu Hisyam, menghuraikan bahasa, nasab dan hukum dalam sirah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "As-Suhaili hilang penglihatan pada usia tujuh belas tahun, namun kemudian menulis ar-Raudh al-Unuf, antara syarah Sirah Ibnu Hisyam yang paling masyhur."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"(Allah berfirman:) Apabila Aku menguji hamba-Ku dengan dua matanya lalu dia sabar, Aku gantikan keduanya dengan syurga.\" (Hadis qudsi riwayat al-Bukhari)"
+  ],
+  [
+   "Munajat",
+   "1:20–1:34",
+   "Beliau terkenal dengan syair munajatnya: Wahai Yang melihat isi hati dan mendengar."
+  ],
+  [
+   "Ke marrakesh",
+   "1:34–1:47",
+   "Beliau dijemput khalifah al-Muwahhidun ke Marrakesh, mengajar di sana, dan wafat pada tahun lima ratus lapan puluh satu Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Kekurangan tubuh bukan penghalang ilmu 2. Mencintai sirah Nabi ﷺ 3. Bermunajat dengan hati yang hadir"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan ada kemudahan.\"* / /\nEpisod seterusnya: sejarawan ulama Andalus."
+  ]
+ ],
+ "pron": "**as-Suhaili** (as-Su-hai-li), **ar-Raudh al-Unuf** (ar-Raudh al-U-nuf), **Marrakesh** (Mar-ra-kusy).",
+ "notes": [
+  "Imam as-Suhaili; lahir 508 H di Suhail (dekat Malaga); wafat 581 H di Marrakesh.",
+  "Tahun hilang penglihatan dan tahun siap ar-Raudh al-Unuf dalam garis masa ialah anggaran berdasarkan riwayat; mohon disemak.",
+  "Hadis qudsi tentang ujian dua mata riwayat al-Bukhari. Ayat al-Insyirah 5-6."
+ ],
+ "refs": "Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari).",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nButa sejak usia 17 tahun, namun menulis ar-Raudh al-Unuf, syarah sirah Nabi ﷺ yang masyhur.\n\nInilah Imam as-Suhaili rahimahullah.\n\n\"Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan ada kemudahan.\" (Surah al-Insyirah, ayat 5-6)\n\nSabda Rasulullah ﷺ: \"(Allah berfirman:) Apabila Aku menguji hamba-Ku dengan dua matanya lalu dia sabar, Aku gantikan keduanya dengan syurga.\" (Hadis qudsi riwayat al-Bukhari)\n\n📚 Rujukan: Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari). Wafayat al-A'yan (Ibnu Khallikan).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 41 · Episod 409\nIkuti untuk episod seterusnya.\n\n#assuhaili #arraudhalunuf #sirah #andalus #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Alim Buta Pensyarah Sirah: Imam as-Suhaili rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di kampung Suhail dekat Malaga lahirlah 'Abdurrahman bin 'Abdillah.\n\nSyahdan hilanglah penglihatannya pada usia muda, namun tiada berhenti dia menuntut ilmu.\n\nHatta ditulisnya syarah sirah Nabi ﷺ, dibaca orang hingga kini.\n\n\"Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan ada kemudahan.\"\n\nMengenal Ulama Dunia · Musim 41 · Episod 409\n#suhaili #hikayatulama #mengenalulama #andalus #sirah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 409",
+  "ar": "عبد الرحمن بن عبد الله السهيلي",
+  "t1": "Imam ",
+  "t2": "as-Suhaili",
+  "tag": "Alim Buta Pensyarah Sirah",
+  "years": "508 – 581 H",
+  "doa": "rahimahullah",
+  "cam": [
+   -6.21,
+   34.21,
+   1936
+  ],
+  "hl": [
+   "724",
+   "504"
+  ],
+  "pts": {
+   "Malaga": [
+    -4.42,
+    36.72
+   ],
+   "Isybilia": [
+    -5.98,
+    37.39
+   ],
+   "Marrakesh": [
+    -7.99,
+    31.63
+   ]
+  },
+  "route": [
+   "Malaga",
+   "Isybilia",
+   "Marrakesh"
+  ],
+  "star": "Marrakesh",
+  "off": {
+   "Malaga": [
+    0,
+    -24,
+    "center"
+   ],
+   "Isybilia": [
+    0,
+    30,
+    "center"
+   ],
+   "Marrakesh": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

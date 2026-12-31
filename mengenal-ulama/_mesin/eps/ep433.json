@@ -1,0 +1,605 @@
+{
+ "v": 2,
+ "n": 433,
+ "slug": "ep433-hammad-bin-zaid",
+ "epLabel": "MUSIM 43 · EPISOD 433",
+ "epTitle": "Episod 433",
+ "seriesSub": "Musim keempat puluh tiga · ulama Tabi'in Iraq",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Hammad bin Zaid",
+  "sub": "rahimahullah · Imam sunnah Basrah",
+  "medal": "حماد بن زيد",
+  "bioAr": "حماد بن زيد بن درهم الأزدي"
+ },
+ "fullname": "Abu Isma'il Hammad bin Zaid bin Dirham al-Azdi al-Jahdhami al-Bashri",
+ "bio": [
+  [
+   "Nama",
+   "Hammad bin Zaid"
+  ],
+  [
+   "Lahir",
+   "98 H · Basrah"
+  ],
+  [
+   "Wafat",
+   "179 H · Basrah"
+  ],
+  [
+   "Guru",
+   "Ayyub as-Sakhtiyani"
+  ],
+  [
+   "Hafalan",
+   "Ribuan hadis"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Buta,",
+   "namun hafal",
+   "ribuan hadis."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.8,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Majlis Ayyub · 20 tahun",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Masjid Basrah · mengajar",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · wafat 179 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.8,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.8,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.8,
+   30.95,
+   5700
+  ],
+  [
+   43.6,
+   47.8,
+   30.95,
+   5500
+  ],
+  [
+   59.4,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   61.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   94,
+   47.8,
+   30.95,
+   6000
+  ],
+  [
+   120,
+   47.8,
+   30.95,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, 98 H"
+    ],
+    [
+     29.9,
+     "Datuknya seorang bekas hamba"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AYYUB",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Ayyub as-Sakhtiyani 20 tahun"
+    ],
+    [
+     48.2,
+     "Mewarisi ilmu dan warak gurunya"
+    ],
+    [
+     52.8,
+     "Murid paling tahu hadis Ayyub"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HAFALAN",
+   "items": [
+    [
+     61.8,
+     "★ Buta, namun menghafal ribuan hadis"
+    ],
+    [
+     69.1,
+     "Tidak menulis, semuanya dalam dada"
+    ],
+    [
+     76.4,
+     "Teliti dalam sanad"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "IMAM SUNNAH",
+   "items": [
+    [
+     80.5,
+     "★ Ibnu Mahdi: tiada yang lebih tahu sunnah di Basrah"
+    ],
+    [
+     85.5,
+     "Tegas terhadap bid'ah"
+    ],
+    [
+     90.4,
+     "Majlisnya penuh"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Basrah, 179 H"
+    ],
+    [
+     98.8,
+     "Tahun yang sama dengan Imam Malik"
+    ],
+    [
+     103.2,
+     "★ Penutup generasi ulama Basrah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "98 H",
+     "Lahir di Basrah",
+     1
+    ],
+    [
+     "131 H",
+     "Wafat Ayyub, gurunya"
+    ],
+    [
+     "158 H",
+     "Al-Mahdi khalifah"
+    ],
+    [
+     "179 H",
+     "Hammad wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ayyub as-Sakhtiyani|Basrah",
+    "Tsabit al-Bunani dan 'Amr bin Dinar|Basrah"
+   ],
+   "murid": [
+    "'Abdullah bin al-Mubarak|Marw",
+    "'Abdurrahman bin Mahdi|Basrah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "'Abdurrahman bin Mahdi berkata: Aku tidak melihat seorang pun di Basrah yang lebih mengetahui sunnah daripada Hammad bin Zaid.",
+   "src": "— Siyar A'lam an-Nubala' (adz-Dzahabi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IBNU MAHDI",
+   "ar": "ما رأيت أحدا أعلم بالسنة من حماد بن زيد",
+   "tr": "\"Aku tidak melihat seorang pun yang lebih mengetahui sunnah daripada Hammad bin Zaid.\"",
+   "src": "'Abdurrahman bin Mahdi (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "عَلَيْكُمْ بِسُنَّتِي|وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ الْمَهْدِيِّينَ",
+   "tr": "\"Berpeganglah kamu dengan sunnahku dan sunnah para khalifah yang lurus lagi mendapat petunjuk.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حديث أيوب",
+     "Hadis Ayyub",
+     "Perawi utama",
+     0
+    ],
+    [
+     "السنة",
+     "As-Sunnah",
+     "Pembelanya",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 81,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "98 – 179 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu disimpan dalam dada",
+    "Setia berguru bertahun-tahun",
+    "Teguh membela sunnah"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 98,
+  "end": 179,
+  "unit": "H",
+  "markers": [
+   [
+    98,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    179,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   98,
+   131,
+   158,
+   179
+  ],
+  "keys": [
+   [
+    0,
+    98
+   ],
+   [
+    21,
+    98
+   ],
+   [
+    34,
+    111
+   ],
+   [
+    43.6,
+    131
+   ],
+   [
+    61.8,
+    158
+   ],
+   [
+    80.5,
+    170
+   ],
+   [
+    94.5,
+    179
+   ],
+   [
+    120,
+    179
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama salaf"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kamilah yang menurunkan",
+   "az-Zikr, dan Kamilah",
+   "yang memeliharanya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hijr, ayat 9",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 43",
+   "lines": [
+    "Sepuluh ulama tabi'in Iraq,",
+    "dari Kufah hingga Basrah"
+   ],
+   "q": false,
+   "cta": "Musim 44: Ulama Tabi'in Iraq. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nButa, namun hafal ribuan hadis."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh tiga, episod empat ratus tiga puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Hammad bin Zaid**, rahimahullah — imam sunnah Basrah."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah pada tahun sembilan puluh lapan Hijrah. Datuknya seorang bekas hamba, dan beliau menuntut ilmu sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "98 H: Lahir di Basrah. 131 H: Wafat Ayyub, gurunya. 158 H: Al-Mahdi khalifah. 179 H: Hammad wafat."
+  ],
+  [
+   "Murid ayyub",
+   "0:42–0:56",
+   "Beliau berguru kepada Ayyub as-Sakhtiyani selama dua puluh tahun, mewarisi ilmu dan warak gurunya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ayyub as-Sakhtiyani, Tsabit al-Bunani dan 'Amr bin Dinar. Antara murid beliau: 'Abdullah bin al-Mubarak, 'Abdurrahman bin Mahdi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama salaf."
+  ],
+  [
+   "Hafalan",
+   "1:00–1:20",
+   "Beliau buta, namun menghafal ribuan hadis, semuanya tersimpan dalam dada, dan teliti dalam sanad."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "'Abdurrahman bin Mahdi berkata: Aku tidak melihat seorang pun di Basrah yang lebih mengetahui sunnah daripada Hammad bin Zaid."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Berpeganglah kamu dengan sunnahku dan sunnah para khalifah yang lurus lagi mendapat petunjuk.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Imam sunnah",
+   "1:20–1:34",
+   "'Abdurrahman bin Mahdi berkata, tiada yang lebih tahu sunnah di Basrah daripadanya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Basrah pada tahun seratus tujuh puluh sembilan Hijrah, tahun yang sama dengan Imam Malik."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ilmu disimpan dalam dada 2. Setia berguru bertahun-tahun 3. Teguh membela sunnah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 43: sepuluh ulama tabi'in Iraq, dari Kufah hingga Basrah. Musim 44: Ulama Tabi'in Iraq."
+  ]
+ ],
+ "pron": "**Hammad bin Zaid** (Ham-mad bin Zaid), **al-Azdi** (al-Az-di), **Basrah** (Bas-rah).",
+ "notes": [
+  "Hammad bin Zaid; lahir 98 H; wafat 179 H di Basrah.",
+  "Keadaan beliau buta dinukil dalam sebahagian biografi (adh-dharir); mohon disemak.",
+  "Tempoh 20 tahun bersama Ayyub dinukil dalam Siyar.",
+  "Hadis 'Berpeganglah dengan sunnahku…' riwayat Abu Dawud dan at-Tirmizi. Ayat al-Hijr 9."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nMurid Ayyub 20 tahun yang buta namun hafal ribuan hadis: tiada yang lebih tahu sunnah di Basrah.\n\nInilah Imam Hammad bin Zaid rahimahullah.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\" (Surah al-Hijr, ayat 9)\n\nSabda Rasulullah ﷺ: \"Berpeganglah kamu dengan sunnahku dan sunnah para khalifah yang lurus lagi mendapat petunjuk.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 43 · Episod 433 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#hammadbinzaid #basrah #sunnah #hadis #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam Sunnah Basrah: Imam Hammad bin Zaid rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Basrah lahirlah Hammad bin Zaid, cucu seorang bekas hamba.\n\nSyahdan berguru dia kepada Ayyub dua puluh tahun lamanya.\n\nHatta tiada yang lebih tahu sunnah di Basrah daripadanya.\n\nMaka tamatlah Musim 43. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 43 · Episod 433\n#hammadbinzaid #hikayatulama #mengenalulama #basrah #sunnah"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 433",
+  "ar": "حماد بن زيد بن درهم الأزدي",
+  "t1": "Imam ",
+  "t2": "Hammad bin Zaid",
+  "tag": "Imam Sunnah Basrah",
+  "years": "98 – 179 H",
+  "doa": "rahimahullah",
+  "cam": [
+   47.8,
+   30.2,
+   12000
+  ],
+  "hl": [
+   "368"
+  ],
+  "pts": {
+   "Basrah": [
+    47.8,
+    30.5
+   ]
+  },
+  "route": [
+   "Basrah"
+  ],
+  "star": "Basrah",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

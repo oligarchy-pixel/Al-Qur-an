@@ -1,0 +1,665 @@
+{
+ "v": 2,
+ "n": 411,
+ "slug": "ep411-al-humaidi-al-andalusi",
+ "epLabel": "MUSIM 41 · EPISOD 411",
+ "epTitle": "Episod 411",
+ "seriesSub": "Musim keempat puluh satu · cahaya Ilmu Andalus",
+ "name": {
+  "t1": "al-Hafizh ",
+  "t2": "al-Humaidi",
+  "sub": "rahimahullah · Penghimpun dua Shahih",
+  "medal": "الحميدي",
+  "bioAr": "محمد بن فتوح الحميدي"
+ },
+ "fullname": "Abu 'Abdillah Muhammad bin Abi Nashr Futuh bin 'Abdillah al-Humaidi al-Azdi al-Mayurqi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Futuh"
+  ],
+  [
+   "Lahir",
+   "±420 H · Majorca"
+  ],
+  [
+   "Wafat",
+   "488 H · Baghdad"
+  ],
+  [
+   "Guru",
+   "Ibnu Hazm"
+  ],
+  [
+   "Kitab",
+   "Al-Jam' bayn ash-Shahihain"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Menulis sejarah Andalus",
+   "dari ingatan",
+   "di Baghdad."
+  ],
+  "globe": [
+   12.7,
+   34.6
+  ],
+  "points": [
+   [
+    2.65,
+    39.57
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    2.65,
+    39.57
+   ],
+   "label": "Majorca · tempat lahir",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · berguru Ibnu Hazm",
+   "hl": "724"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · 448 H",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 488 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   12.7,
+   34.6,
+   330
+  ],
+  [
+   12.2,
+   7.67,
+   37.09,
+   330
+  ],
+  [
+   13.6,
+   2.65,
+   40.02,
+   330
+  ],
+  [
+   14.8,
+   2.65,
+   40.02,
+   5600
+  ],
+  [
+   41.4,
+   2.65,
+   40.02,
+   5700
+  ],
+  [
+   42.4,
+   -1.07,
+   38.73,
+   1559
+  ],
+  [
+   43.6,
+   -4.78,
+   38.33,
+   5500
+  ],
+  [
+   59.4,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   60.2,
+   17.52,
+   29.65,
+   380
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   42.09,
+   27.37,
+   1018
+  ],
+  [
+   95.6,
+   44.36,
+   33.76,
+   5400
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MAJORCA",
+   "items": [
+    [
+     21.5,
+     "Lahir di pulau Majorca, sekitar 420 H"
+    ],
+    [
+     29.9,
+     "Ayahnya seorang yang soleh"
+    ],
+    [
+     38.4,
+     "Ke Cordoba menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID IBNU HAZM",
+   "items": [
+    [
+     43.6,
+     "★ Berguru lama kepada Ibnu Hazm"
+    ],
+    [
+     48.2,
+     "Juga kepada Ibnu 'Abd al-Barr"
+    ],
+    [
+     52.8,
+     "Mendalami hadis dan sejarah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KE TIMUR",
+   "items": [
+    [
+     61.8,
+     "Meninggalkan Andalus, 448 H"
+    ],
+    [
+     69.1,
+     "Ke Mesir, Makkah dan Syam"
+    ],
+    [
+     76.4,
+     "Menetap di Baghdad"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DUA KITAB",
+   "items": [
+    [
+     80.5,
+     "★ Al-Jam' bayn ash-Shahihain"
+    ],
+    [
+     85.5,
+     "★ Jadzwat al-Muqtabis: sejarah Andalus"
+    ],
+    [
+     90.4,
+     "Ditulis dari ingatan, jauh dari kampung"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Tidak berkahwin, sibuk dengan ilmu"
+    ],
+    [
+     98.8,
+     "Wafat di Baghdad, 488 H"
+    ],
+    [
+     103.2,
+     "Dimakamkan dekat Bisyr al-Hafi"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±420 H",
+     "Lahir di Majorca",
+     1
+    ],
+    [
+     "448 H",
+     "Meninggalkan Andalus"
+    ],
+    [
+     "463 H",
+     "Wafat al-Khathib al-Baghdadi"
+    ],
+    [
+     "488 H",
+     "Al-Humaidi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu Hazm|Cordoba",
+    "Ibnu 'Abd al-Barr|Andalus"
+   ],
+   "murid": [
+    "Muhammad bin Nashir as-Salami|Baghdad",
+    "Abu Bakr Ibnu al-'Arabi (mendengar)|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Humaidi menulis Jadzwat al-Muqtabis, sejarah ulama Andalus, ketika berada di Baghdad, kebanyakannya daripada ingatannya kerana kitab-kitab rujukan tertinggal di Andalus.",
+   "src": "— Mukadimah Jadzwat al-Muqtabis"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "الجمع بين الصحيحين",
+   "tr": "\"Himpunan dua Shahih\" — hadis-hadis al-Bukhari dan Muslim dalam satu susunan.",
+   "src": "Al-Hafizh al-Humaidi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "نَضَّرَ اللَّهُ امْرَأً سَمِعَ مِنَّا حَدِيثًا|فَحَفِظَهُ حَتَّى يُبَلِّغَهُ",
+   "tr": "\"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الجمع بين|الصحيحين",
+     "Al-Jam' bayn ash-Shahihain",
+     "Hadis dua Shahih",
+     0
+    ],
+    [
+     "جذوة|المقتبس",
+     "Jadzwat al-Muqtabis",
+     "Sejarah ulama Andalus",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ingatan yang dijaga dengan ilmu",
+    "Menghimpun untuk memudahkan umat",
+    "Hidup untuk ilmu"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 420,
+  "end": 488,
+  "unit": "H",
+  "markers": [
+   [
+    420,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    488,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   420,
+   448,
+   463,
+   488
+  ],
+  "keys": [
+   [
+    0,
+    420
+   ],
+   [
+    21,
+    420
+   ],
+   [
+    34,
+    440
+   ],
+   [
+    43.6,
+    448
+   ],
+   [
+    61.8,
+    463
+   ],
+   [
+    80.5,
+    480
+   ],
+   [
+    94.5,
+    488
+   ],
+   [
+    120,
+    488
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Andalus"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا"
+  ],
+  "tr": [
+   "\"Apa yang dibawa Rasul kepadamu,",
+   "ambillah; dan apa yang dilarangnya,",
+   "tinggalkanlah.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hasyr, ayat 7",
+  "ruj": "Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari). Jadzwat al-Muqtabis (al-Humaidi).",
+  "next": {
+   "label": "EPISOD 412",
+   "lines": [
+    "Pakar nama",
+    "perawi Andalus"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nMenulis sejarah Andalus dari ingatan di Baghdad."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh satu, episod empat ratus sebelas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **al-Hafizh al-Humaidi**, rahimahullah — penghimpun dua Shahih."
+  ],
+  [
+   "Anak majorca",
+   "0:21–0:42",
+   "Beliau lahir di pulau Majorca sekitar tahun empat ratus dua puluh Hijrah, lalu ke Cordoba menuntut ilmu."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±420 H: Lahir di Majorca. 448 H: Meninggalkan Andalus. 463 H: Wafat al-Khathib al-Baghdadi. 488 H: Al-Humaidi wafat."
+  ],
+  [
+   "Murid ibnu hazm",
+   "0:42–0:56",
+   "Beliau berguru lama kepada Ibnu Hazm dan Ibnu 'Abd al-Barr, mendalami hadis dan sejarah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu Hazm, Ibnu 'Abd al-Barr. Antara murid beliau: Muhammad bin Nashir as-Salami, Abu Bakr Ibnu al-'Arabi (mendengar)."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Andalus."
+  ],
+  [
+   "Ke timur",
+   "1:00–1:20",
+   "Beliau meninggalkan Andalus pada tahun empat ratus empat puluh lapan Hijrah, ke Mesir, Makkah dan Syam, lalu menetap di Baghdad."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Humaidi menulis Jadzwat al-Muqtabis, sejarah ulama Andalus, ketika berada di Baghdad, kebanyakannya daripada ingatannya kerana kitab-kitab rujukan tertinggal di Andalus."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Dua kitab",
+   "1:20–1:34",
+   "Beliau menghimpun hadis al-Bukhari dan Muslim dalam satu kitab, dan menulis sejarah ulama Andalus dari ingatannya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau tidak berkahwin kerana sibuk dengan ilmu, dan wafat di Baghdad pada tahun empat ratus lapan puluh lapan Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Ingatan yang dijaga dengan ilmu 2. Menghimpun untuk memudahkan umat 3. Hidup untuk ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"* / /\nEpisod seterusnya: pakar nama perawi Andalus."
+  ]
+ ],
+ "pron": "**al-Humaidi** (al-Hu-mai-di), **Majorca** (Ma-yur-qah), **Jadzwat** (Jadz-wat).",
+ "notes": [
+  "Al-Humaidi; lahir sekitar 420 H (sebelum 420 menurut sebahagian sumber); wafat 488 H di Baghdad.",
+  "Penulisan Jadzwat al-Muqtabis dari ingatan disebut dalam mukadimahnya.",
+  "Hadis 'Semoga Allah mencerahkan wajah…' riwayat at-Tirmizi. Ayat al-Hasyr 7."
+ ],
+ "refs": "Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nAnak Majorca, murid Ibnu Hazm, yang menghimpun dua Shahih dan menulis sejarah Andalus dari ingatan di Baghdad.\n\nInilah al-Hafizh al-Humaidi rahimahullah.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\" (Surah al-Hasyr, ayat 7)\n\nSabda Rasulullah ﷺ: \"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari). Jadzwat al-Muqtabis (al-Humaidi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 41 · Episod 411\nIkuti untuk episod seterusnya.\n\n#alhumaidi #jambaynashshahihain #andalus #baghdad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penghimpun Dua Shahih: al-Hafizh al-Humaidi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di pulau Majorca lahirlah Muhammad bin Futuh, murid Ibnu Hazm.\n\nSyahdan berangkatlah dia ke timur, lalu menetap di Baghdad.\n\nHatta ditulisnya sejarah Andalus dari ingatannya, jauh dari kampung halaman.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"\n\nMengenal Ulama Dunia · Musim 41 · Episod 411\n#humaidi #hikayatulama #mengenalulama #andalus #hadis"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 411",
+  "ar": "محمد بن فتوح الحميدي",
+  "t1": "al-Hafizh ",
+  "t2": "al-Humaidi",
+  "tag": "Penghimpun Dua Shahih",
+  "years": "±420 – 488 H",
+  "doa": "rahimahullah",
+  "cam": [
+   19.79,
+   30.2,
+   525
+  ],
+  "hl": [
+   "724",
+   "682",
+   "368"
+  ],
+  "pts": {
+   "Majorca": [
+    2.65,
+    39.57
+   ],
+   "Cordoba": [
+    -4.78,
+    37.88
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ]
+  },
+  "route": [
+   "Majorca",
+   "Cordoba",
+   "Makkah",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Majorca": [
+    0,
+    -24,
+    "center"
+   ],
+   "Cordoba": [
+    0,
+    30,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

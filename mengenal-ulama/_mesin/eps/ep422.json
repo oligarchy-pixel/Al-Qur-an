@@ -1,0 +1,613 @@
+{
+ "v": 2,
+ "n": 422,
+ "slug": "ep422-rabiah-ar-rayi",
+ "epLabel": "MUSIM 42 · EPISOD 422",
+ "epTitle": "Episod 422",
+ "seriesSub": "Musim keempat puluh dua · fuqaha Kota Madinah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Rabi'ah ar-Ra'yi",
+  "sub": "rahimahullah · Guru Imam Malik",
+  "medal": "ربيعة الرأي",
+  "bioAr": "ربيعة بن أبي عبد الرحمن فروخ"
+ },
+ "fullname": "Abu 'Utsman Rabi'ah bin Abi 'Abdirrahman Farrukh at-Taimi al-Madani",
+ "bio": [
+  [
+   "Nama",
+   "Rabi'ah bin Farrukh"
+  ],
+  [
+   "Asal",
+   "Madinah"
+  ],
+  [
+   "Wafat",
+   "136 H · al-Anbar"
+  ],
+  [
+   "Gelaran",
+   "Ar-Ra'yi"
+  ],
+  [
+   "Murid",
+   "Imam Malik"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "30,000 dinar",
+   "dibelanjakan ibu",
+   "untuk ilmunya."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Masjid Nabawi · majlis ilmu",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    42.25,
+    33.38
+   ],
+   "label": "Al-Anbar · dipanggil khalifah",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    42.25,
+    33.38
+   ],
+   "label": "Al-Anbar · wafat 136 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   40.93,
+   28.93,
+   1328
+  ],
+  [
+   61.8,
+   42.25,
+   33.83,
+   5600
+  ],
+  [
+   94,
+   42.25,
+   33.83,
+   6000
+  ],
+  [
+   120,
+   42.25,
+   33.83,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "AYAH KE MEDAN JIHAD",
+   "items": [
+    [
+     21.5,
+     "Ayahnya, Farrukh, keluar berjihad"
+    ],
+    [
+     29.9,
+     "Meninggalkan 30,000 dinar kepada isterinya"
+    ],
+    [
+     38.4,
+     "Rabi'ah masih dalam kandungan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "IBU YANG BIJAK",
+   "items": [
+    [
+     43.6,
+     "★ Ibunya membelanjakan harta untuk pendidikannya"
+    ],
+    [
+     48.2,
+     "Rabi'ah membesar menjadi faqih"
+    ],
+    [
+     52.8,
+     "Majlisnya di Masjid Nabawi"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "AYAH PULANG",
+   "items": [
+    [
+     61.8,
+     "★ Farrukh pulang selepas 27 tahun"
+    ],
+    [
+     69.1,
+     "Melihat majlis ilmu yang besar di masjid"
+    ],
+    [
+     76.4,
+     "Itulah anaknya, Rabi'ah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "GURU MALIK",
+   "items": [
+    [
+     80.5,
+     "Digelar ar-Ra'yi kerana kuat ijtihad"
+    ],
+    [
+     85.5,
+     "★ Guru Imam Malik"
+    ],
+    [
+     90.4,
+     "Malik: hilang manisnya fiqh sejak Rabi'ah wafat"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Dipanggil khalifah as-Saffah ke Iraq"
+    ],
+    [
+     98.8,
+     "Wafat di al-Anbar, 136 H"
+    ],
+    [
+     103.2,
+     "★ Pendidikan ibu yang berbuah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±60 H",
+     "Lahir di Madinah",
+     1
+    ],
+    [
+     "±87 H",
+     "Ayahnya pulang"
+    ],
+    [
+     "132 H",
+     "Bermula Bani 'Abbas"
+    ],
+    [
+     "136 H",
+     "Rabi'ah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Anas bin Malik|Madinah",
+    "Sa'id bin al-Musayyib|Madinah"
+   ],
+   "murid": [
+    "Imam Malik bin Anas|Madinah",
+    "Sufyan ats-Tsauri|Kufah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Farrukh pulang dari jihad selepas 27 tahun dan mendapati harta 30,000 dinar telah dibelanjakan isterinya untuk pendidikan Rabi'ah, yang kini mengajar di Masjid Nabawi. Beliau berkata: Demi Allah, harta itu tidak sia-sia.",
+   "src": "— Tarikh Baghdad (al-Khathib)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IMAM MALIK",
+   "ar": "ذهبت حلاوة الفقه منذ مات ربيعة",
+   "tr": "\"Telah hilang manisnya fiqh sejak Rabi'ah wafat.\"",
+   "src": "Imam Malik"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا|يُفَقِّهْهُ فِي الدِّينِ",
+   "tr": "\"Sesiapa yang Allah kehendaki kebaikan baginya, Allah fahamkan dia dalam agama.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "فقه المدينة",
+     "Fiqh Madinah",
+     "Ijtihad",
+     0
+    ],
+    [
+     "الموطأ",
+     "Al-Muwaththa'",
+     "Riwayat Malik daripadanya",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ibu yang melabur pada ilmu anak",
+    "Harta terbaik ialah anak soleh",
+    "Guru yang melahirkan imam"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 60,
+  "end": 136,
+  "unit": "H",
+  "markers": [
+   [
+    60,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    136,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   60,
+   132,
+   136
+  ],
+  "keys": [
+   [
+    0,
+    60
+   ],
+   [
+    21,
+    60
+   ],
+   [
+    34,
+    87
+   ],
+   [
+    43.6,
+    110
+   ],
+   [
+    61.8,
+    132
+   ],
+   [
+    80.5,
+    134
+   ],
+   [
+    94.5,
+    136
+   ],
+   [
+    120,
+    136
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Madinah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ"
+  ],
+  "tr": [
+   "\"Allah meninggikan",
+   "orang beriman dan orang berilmu",
+   "beberapa darjat.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Mujadilah, ayat 11",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi). Tarikh Baghdad (al-Khathib).",
+  "next": {
+   "label": "EPISOD 423",
+   "lines": [
+    "Penyebar",
+    "hadis niat"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\n30,000 dinar dibelanjakan ibu untuk ilmunya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh dua, episod empat ratus dua puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Rabi'ah ar-Ra'yi**, rahimahullah — guru Imam Malik."
+  ],
+  [
+   "Ayah ke medan jihad",
+   "0:21–0:42",
+   "Ayahnya, Farrukh, keluar berjihad, meninggalkan tiga puluh ribu dinar kepada isterinya, ketika Rabi'ah masih dalam kandungan."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±60 H: Lahir di Madinah. ±87 H: Ayahnya pulang. 132 H: Bermula Bani 'Abbas. 136 H: Rabi'ah wafat."
+  ],
+  [
+   "Ibu yang bijak",
+   "0:42–0:56",
+   "Ibunya membelanjakan harta itu untuk pendidikan Rabi'ah, hingga beliau menjadi faqih yang mengajar di Masjid Nabawi."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Anas bin Malik, Sa'id bin al-Musayyib. Antara murid beliau: Imam Malik bin Anas, Sufyan ats-Tsauri."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Madinah."
+  ],
+  [
+   "Ayah pulang",
+   "1:00–1:20",
+   "Farrukh pulang selepas dua puluh tujuh tahun, melihat majlis ilmu yang besar di masjid. Itulah anaknya. Katanya, harta itu tidak sia-sia."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Farrukh pulang dari jihad selepas 27 tahun dan mendapati harta 30,000 dinar telah dibelanjakan isterinya untuk pendidikan Rabi'ah, yang kini mengajar di Masjid Nabawi. Beliau berkata: Demi Allah, harta itu tidak sia-sia."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa yang Allah kehendaki kebaikan baginya, Allah fahamkan dia dalam agama.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Guru malik",
+   "1:20–1:34",
+   "Beliau digelar ar-Ra'yi kerana kuat ijtihad, dan menjadi guru Imam Malik."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau dipanggil khalifah ke Iraq, dan wafat di al-Anbar pada tahun seratus tiga puluh enam Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Ibu yang melabur pada ilmu anak 2. Harta terbaik ialah anak soleh 3. Guru yang melahirkan imam"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"* / /\nEpisod seterusnya: penyebar hadis niat."
+  ]
+ ],
+ "pron": "**Rabi'ah** (Ra-bi-'ah), **ar-Ra'yi** (ar-Ra'-yi), **Farrukh** (Far-rukh).",
+ "notes": [
+  "Rabi'ah ar-Ra'yi; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 136 H (ada yang menyebut wafat di Madinah).",
+  "Kisah Farrukh dan 30,000 dinar dinukil al-Khathib dalam Tarikh Baghdad; sanadnya dibincangkan.",
+  "Hadis 'Sesiapa Allah kehendaki kebaikan…' riwayat al-Bukhari dan Muslim. Ayat al-Mujadilah 11."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nIbunya membelanjakan 30,000 dinar untuk ilmunya; ayahnya pulang mendapati anaknya guru di Masjid Nabawi.\n\nInilah Imam Rabi'ah ar-Ra'yi rahimahullah.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\" (Surah al-Mujadilah, ayat 11)\n\nSabda Rasulullah ﷺ: \"Sesiapa yang Allah kehendaki kebaikan baginya, Allah fahamkan dia dalam agama.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi). Tarikh Baghdad (al-Khathib).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 42 · Episod 422\nIkuti untuk episod seterusnya.\n\n#rabiahrayi #imammalik #fuqahamadinah #ibu #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Tiga Puluh Ribu Dinar: Imam Rabi'ah ar-Ra'yi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula keluarlah Farrukh berjihad, meninggalkan harta kepada isterinya.\n\nSyahdan dibelanjakan sang ibu harta itu untuk ilmu anaknya, Rabi'ah.\n\nHatta pulanglah sang ayah mendapati anaknya guru di Masjid Nabawi.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 42 · Episod 422\n#rabiah #hikayatulama #mengenalulama #madinah #ibu"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 422",
+  "ar": "ربيعة بن أبي عبد الرحمن فروخ",
+  "t1": "Imam ",
+  "t2": "Rabi'ah ar-Ra'yi",
+  "tag": "Tiga Puluh Ribu Dinar",
+  "years": "W. 136 H",
+  "doa": "rahimahullah",
+  "cam": [
+   40.93,
+   28.62,
+   1531
+  ],
+  "hl": [
+   "682",
+   "368"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Al-Anbar": [
+    42.25,
+    33.38
+   ]
+  },
+  "route": [
+   "Madinah",
+   "Al-Anbar"
+  ],
+  "star": "Al-Anbar",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Al-Anbar": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

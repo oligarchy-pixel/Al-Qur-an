@@ -1,0 +1,636 @@
+{
+ "v": 2,
+ "n": 412,
+ "slug": "ep412-abu-ali-al-ghassani",
+ "epLabel": "MUSIM 41 · EPISOD 412",
+ "epTitle": "Episod 412",
+ "seriesSub": "Musim keempat puluh satu · cahaya Ilmu Andalus",
+ "name": {
+  "t1": "al-Hafizh ",
+  "t2": "Abu 'Ali al-Ghassani",
+  "sub": "rahimahullah · Pakar nama perawi Andalus",
+  "medal": "أبو علي الغساني",
+  "bioAr": "الحسين بن محمد الغساني الجياني"
+ },
+ "fullname": "Abu 'Ali al-Husain bin Muhammad bin Ahmad al-Ghassani al-Jayyani al-Andalusi",
+ "bio": [
+  [
+   "Nama",
+   "Al-Husain bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "427 H · Cordoba"
+  ],
+  [
+   "Wafat",
+   "498 H · Cordoba"
+  ],
+  [
+   "Asal keluarga",
+   "Jaen"
+  ],
+  [
+   "Kitab",
+   "Taqyid al-Muhmal"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Tidak pernah",
+   "keluar Andalus,",
+   "namun menjadi rujukan dunia."
+  ],
+  "globe": [
+   5.2,
+   32.9
+  ],
+  "points": [
+   [
+    -4.78,
+    37.88
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · tempat lahir",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    -3.79,
+    37.77
+   ],
+   "label": "Jaen · asal keluarga",
+   "hl": "724"
+  },
+  "c": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Masjid Jami' Cordoba · mengajar",
+   "hl": "724"
+  },
+  "d": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · wafat 498 H",
+   "hl": "724"
+  }
+ },
+ "cams": [
+  [
+   0,
+   5.2,
+   32.9,
+   330
+  ],
+  [
+   12.2,
+   0.21,
+   35.39,
+   330
+  ],
+  [
+   13.6,
+   -4.78,
+   38.33,
+   330
+  ],
+  [
+   14.8,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   41.4,
+   -4.78,
+   38.33,
+   5700
+  ],
+  [
+   42.4,
+   -4.29,
+   37.83,
+   4800
+  ],
+  [
+   43.6,
+   -3.79,
+   38.22,
+   5500
+  ],
+  [
+   59.4,
+   -3.79,
+   38.22,
+   5600
+  ],
+  [
+   60.2,
+   -4.29,
+   37.83,
+   4800
+  ],
+  [
+   61.8,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   94,
+   -4.78,
+   38.33,
+   6000
+  ],
+  [
+   120,
+   -4.78,
+   38.33,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK CORDOBA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Cordoba, 427 H"
+    ],
+    [
+     29.9,
+     "Keluarganya dari Jaen"
+    ],
+    [
+     38.4,
+     "Digelar al-Jayyani"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DI ANDALUS SAHAJA",
+   "items": [
+    [
+     43.6,
+     "★ Tidak pernah mengembara ke timur"
+    ],
+    [
+     48.2,
+     "Belajar daripada ulama besar Andalus"
+    ],
+    [
+     52.8,
+     "Ibnu 'Abd al-Barr dan Abu al-Walid al-Baji"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PAKAR NAMA",
+   "items": [
+    [
+     61.8,
+     "★ Ahli dalam nama-nama perawi"
+    ],
+    [
+     69.1,
+     "Membezakan nama yang serupa tulisannya"
+    ],
+    [
+     76.4,
+     "Membetulkan kesilapan salinan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "TAQYID AL-MUHMAL",
+   "items": [
+    [
+     80.5,
+     "★ Taqyid al-Muhmal wa Tamyiz al-Musykil"
+    ],
+    [
+     85.5,
+     "Nama-nama perawi dalam dua Shahih"
+    ],
+    [
+     90.4,
+     "Dirujuk para pensyarah al-Bukhari"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Diuji dengan lumpuh"
+    ],
+    [
+     98.8,
+     "Terus mengajar di rumahnya"
+    ],
+    [
+     103.2,
+     "★ Wafat di Cordoba, 498 H"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "427 H",
+     "Lahir di Cordoba",
+     1
+    ],
+    [
+     "463 H",
+     "Wafat Ibnu 'Abd al-Barr"
+    ],
+    [
+     "474 H",
+     "Wafat al-Baji"
+    ],
+    [
+     "498 H",
+     "Abu 'Ali wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu 'Abd al-Barr|Andalus",
+    "Abu al-Walid al-Baji|Andalus"
+   ],
+   "murid": [
+    "Ulama hadis Cordoba|Cordoba",
+    "Penuntut dari seluruh Andalus|Cordoba"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Walaupun tidak pernah mengembara ke timur, Abu 'Ali al-Ghassani menjadi pakar nama perawi, dan kitabnya Taqyid al-Muhmal dirujuk oleh para pensyarah Shahih al-Bukhari.",
+   "src": "— Siyar A'lam an-Nubala' (adz-Dzahabi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "تقييد المهمل وتمييز المشكل",
+   "tr": "\"Mengikat nama yang tidak bertitik dan membezakan yang samar.\"",
+   "src": "Abu 'Ali al-Ghassani"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا|فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ",
+   "tr": "\"Sesiapa berdusta atas namaku dengan sengaja, maka bersedialah tempat duduknya di neraka.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "تقييد|المهمل",
+     "Taqyid al-Muhmal",
+     "Nama perawi",
+     0
+    ],
+    [
+     "صحيح البخاري",
+     "Shahih al-Bukhari",
+     "Riwayatnya terjaga",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 71,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "427 – 498 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ketelitian menjaga hadis",
+    "Ilmu boleh dicapai di kampung sendiri",
+    "Sabar dalam sakit"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 427,
+  "end": 498,
+  "unit": "H",
+  "markers": [
+   [
+    427,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    498,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   427,
+   463,
+   474,
+   498
+  ],
+  "keys": [
+   [
+    0,
+    427
+   ],
+   [
+    21,
+    427
+   ],
+   [
+    34,
+    450
+   ],
+   [
+    43.6,
+    463
+   ],
+   [
+    61.8,
+    474
+   ],
+   [
+    80.5,
+    490
+   ],
+   [
+    94.5,
+    498
+   ],
+   [
+    120,
+    498
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Andalus"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ"
+  ],
+  "tr": [
+   "\"Dan janganlah engkau mengikuti",
+   "apa yang engkau",
+   "tiada pengetahuan tentangnya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Isra', ayat 36",
+  "ruj": "Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari).",
+  "next": {
+   "label": "EPISOD 413",
+   "lines": [
+    "Penulis",
+    "ash-Shilah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nTidak pernah keluar Andalus, namun menjadi rujukan dunia."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh satu, episod empat ratus dua belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **al-Hafizh Abu 'Ali al-Ghassani**, rahimahullah — pakar nama perawi Andalus."
+  ],
+  [
+   "Anak cordoba",
+   "0:21–0:42",
+   "Beliau lahir di Cordoba pada tahun empat ratus dua puluh tujuh Hijrah. Keluarganya dari Jaen, maka beliau digelar al-Jayyani."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "427 H: Lahir di Cordoba. 463 H: Wafat Ibnu 'Abd al-Barr. 474 H: Wafat al-Baji. 498 H: Abu 'Ali wafat."
+  ],
+  [
+   "Di andalus sahaja",
+   "0:42–0:56",
+   "Beliau tidak pernah mengembara ke timur, tetapi belajar daripada ulama besar Andalus seperti Ibnu 'Abd al-Barr dan al-Baji."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu 'Abd al-Barr, Abu al-Walid al-Baji. Antara murid beliau: Ulama hadis Cordoba, Penuntut dari seluruh Andalus."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Andalus."
+  ],
+  [
+   "Pakar nama",
+   "1:00–1:20",
+   "Beliau pakar nama-nama perawi, membezakan nama yang serupa tulisannya, dan membetulkan kesilapan salinan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Walaupun tidak pernah mengembara ke timur, Abu 'Ali al-Ghassani menjadi pakar nama perawi, dan kitabnya Taqyid al-Muhmal dirujuk oleh para pensyarah Shahih al-Bukhari."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa berdusta atas namaku dengan sengaja, maka bersedialah tempat duduknya di neraka.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Taqyid al-muhmal",
+   "1:20–1:34",
+   "Beliau menulis Taqyid al-Muhmal tentang nama-nama perawi dalam dua Shahih, yang dirujuk para pensyarah al-Bukhari."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau diuji dengan lumpuh, namun terus mengajar di rumahnya, dan wafat di Cordoba pada tahun empat ratus sembilan puluh lapan Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Ketelitian menjaga hadis 2. Ilmu boleh dicapai di kampung sendiri 3. Sabar dalam sakit"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan janganlah engkau mengikuti apa yang engkau tiada pengetahuan tentangnya.\"* / /\nEpisod seterusnya: penulis ash-Shilah."
+  ]
+ ],
+ "pron": "**al-Ghassani** (al-Ghas-sa-ni), **al-Jayyani** (al-Jay-ya-ni), **Taqyid al-Muhmal** (Taq-yid al-Muh-mal).",
+ "notes": [
+  "Abu 'Ali al-Ghassani; lahir 427 H; wafat 498 H di Cordoba.",
+  "Ujian lumpuh pada akhir hayat dinukil dalam ash-Shilah dan Siyar.",
+  "Hadis 'Sesiapa berdusta atas namaku dengan sengaja…' riwayat al-Bukhari dan Muslim. Ayat al-Isra' 36."
+ ],
+ "refs": "Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nTidak pernah keluar Andalus, namun kitabnya tentang nama perawi dua Shahih menjadi rujukan dunia.\n\nInilah al-Hafizh Abu 'Ali al-Ghassani rahimahullah.\n\n\"Dan janganlah engkau mengikuti apa yang engkau tiada pengetahuan tentangnya.\" (Surah al-Isra', ayat 36)\n\nSabda Rasulullah ﷺ: \"Sesiapa berdusta atas namaku dengan sengaja, maka bersedialah tempat duduknya di neraka.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Ash-Shilah (Ibnu Basykuwal); Siyar A'lam an-Nubala' (adz-Dzahabi); Nafh ath-Thib (al-Maqqari).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 41 · Episod 412\nIkuti untuk episod seterusnya.\n\n#abualialghassani #andalus #ilmurijal #hadis #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penjaga Nama Perawi: al-Hafizh Abu 'Ali al-Ghassani rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Cordoba lahirlah al-Husain bin Muhammad, berasal dari Jaen.\n\nSyahdan tiada dia keluar dari Andalus, namun ilmunya tersebar ke timur.\n\nHatta dijaganya nama-nama perawi dua Shahih daripada kesilapan.\n\n\"Dan janganlah engkau mengikuti apa yang engkau tiada pengetahuan tentangnya.\"\n\nMengenal Ulama Dunia · Musim 41 · Episod 412\n#ghassani #hikayatulama #mengenalulama #andalus #hadis"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 412",
+  "ar": "الحسين بن محمد الغساني الجياني",
+  "t1": "al-Hafizh ",
+  "t2": "Abu 'Ali al-Ghassani",
+  "tag": "Penjaga Nama Perawi",
+  "years": "427 – 498 H",
+  "doa": "rahimahullah",
+  "cam": [
+   -4.29,
+   37.53,
+   12000
+  ],
+  "hl": [
+   "724"
+  ],
+  "pts": {
+   "Cordoba": [
+    -4.78,
+    37.88
+   ],
+   "Jaen": [
+    -3.79,
+    37.77
+   ]
+  },
+  "route": [
+   "Cordoba",
+   "Jaen"
+  ],
+  "star": "Jaen",
+  "off": {
+   "Cordoba": [
+    -14,
+    8,
+    "right"
+   ],
+   "Jaen": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}

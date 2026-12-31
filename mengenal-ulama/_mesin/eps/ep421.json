@@ -1,0 +1,655 @@
+{
+ "v": 2,
+ "n": 421,
+ "slug": "ep421-nafi-maula-ibnu-umar",
+ "epLabel": "MUSIM 42 · EPISOD 421",
+ "epTitle": "Episod 421",
+ "seriesSub": "Musim keempat puluh dua · fuqaha Kota Madinah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Nafi' maula Ibnu 'Umar",
+  "sub": "rahimahullah · Mata rantai silsilah emas",
+  "medal": "نافع مولى ابن عمر",
+  "bioAr": "نافع مولى عبد الله بن عمر"
+ },
+ "fullname": "Abu 'Abdillah Nafi' al-'Adawi al-Madani, maula 'Abdullah bin 'Umar",
+ "bio": [
+  [
+   "Nama",
+   "Nafi'"
+  ],
+  [
+   "Asal",
+   "Tawanan dari timur"
+  ],
+  [
+   "Wafat",
+   "117 H · Madinah"
+  ],
+  [
+   "Khidmat",
+   "30 tahun bersama Ibnu 'Umar"
+  ],
+  [
+   "Murid",
+   "Imam Malik"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Hamba tawanan",
+   "menjadi mata rantai",
+   "silsilah emas."
+  ],
+  "globe": [
+   79.2,
+   29.5
+  ],
+  "points": [
+   [
+    69.2,
+    34.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    69.2,
+    34.5
+   ],
+   "label": "Timur (Kabul atau Dailam) · asal",
+   "hl": "004"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · berkhidmat Ibnu 'Umar",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Mesir · diutus mengajar sunnah",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · wafat 117 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   79.2,
+   29.5,
+   330
+  ],
+  [
+   12.2,
+   74.2,
+   32.0,
+   330
+  ],
+  [
+   13.6,
+   69.2,
+   34.95,
+   330
+  ],
+  [
+   14.8,
+   69.2,
+   34.95,
+   5600
+  ],
+  [
+   41.4,
+   69.2,
+   34.95,
+   5700
+  ],
+  [
+   42.4,
+   54.41,
+   29.48,
+   451
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   35.43,
+   27.26,
+   1244
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   94.8,
+   35.43,
+   27.26,
+   1244
+  ],
+  [
+   95.6,
+   39.61,
+   24.92,
+   5400
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "TAWANAN PERANG",
+   "items": [
+    [
+     21.5,
+     "Berasal dari timur, dikatakan Kabul atau Dailam"
+    ],
+    [
+     29.9,
+     "Ditawan ketika kecil"
+    ],
+    [
+     38.4,
+     "Menjadi milik 'Abdullah bin 'Umar"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "30 TAHUN BERKHIDMAT",
+   "items": [
+    [
+     43.6,
+     "★ Berkhidmat kepada Ibnu 'Umar selama 30 tahun"
+    ],
+    [
+     48.2,
+     "Melihat dan mencatat setiap amalannya"
+    ],
+    [
+     52.8,
+     "Ibnu 'Umar menolak 30,000 dirham untuknya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SILSILAH EMAS",
+   "items": [
+    [
+     61.8,
+     "★ Malik daripada Nafi' daripada Ibnu 'Umar"
+    ],
+    [
+     69.1,
+     "Sanad paling sahih menurut al-Bukhari"
+    ],
+    [
+     76.4,
+     "Digelar silsilah adz-dzahab"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KE MESIR",
+   "items": [
+    [
+     80.5,
+     "★ 'Umar bin 'Abd al-'Aziz mengutusnya ke Mesir"
+    ],
+    [
+     85.5,
+     "Untuk mengajar sunnah"
+    ],
+    [
+     90.4,
+     "Hamba yang menjadi guru"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Imam Malik belajar daripadanya bertahun-tahun"
+    ],
+    [
+     98.8,
+     "Wafat di Madinah, 117 H"
+    ],
+    [
+     103.2,
+     "★ Ilmunya kekal dalam al-Muwaththa'"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±30 H",
+     "Lahir",
+     1
+    ],
+    [
+     "73 H",
+     "Wafat Ibnu 'Umar"
+    ],
+    [
+     "±100 H",
+     "Diutus ke Mesir"
+    ],
+    [
+     "117 H",
+     "Nafi' wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Abdullah bin 'Umar|Madinah",
+    "'Aisyah dan Abu Hurairah|Madinah"
+   ],
+   "murid": [
+    "Imam Malik bin Anas|Madinah",
+    "Ayyub as-Sakhtiyani|Basrah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Menurut Imam al-Bukhari, sanad paling sahih ialah Malik daripada Nafi' daripada Ibnu 'Umar, yang digelar silsilah emas.",
+   "src": "— Ma'rifah 'Ulum al-Hadits (al-Hakim)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SILSILAH EMAS",
+   "ar": "مالك عن نافع عن ابن عمر",
+   "tr": "\"Malik, daripada Nafi', daripada Ibnu 'Umar\" — sanad yang digelar silsilah emas.",
+   "src": "Imam al-Bukhari (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "عَلَيْكُمْ بِسُنَّتِي|وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ الْمَهْدِيِّينَ",
+   "tr": "\"Berpeganglah kamu dengan sunnahku dan sunnah para khalifah yang lurus lagi mendapat petunjuk.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الموطأ",
+     "Al-Muwaththa'",
+     "Banyak riwayat Nafi'",
+     0
+    ],
+    [
+     "حديث ابن عمر",
+     "Hadis Ibnu 'Umar",
+     "Perawi utama",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Asal-usul tidak menghalang kemuliaan",
+    "Khidmat yang membuahkan ilmu",
+    "Mencatat amalan guru"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 30,
+  "end": 117,
+  "unit": "H",
+  "markers": [
+   [
+    30,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    117,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   30,
+   73,
+   117
+  ],
+  "keys": [
+   [
+    0,
+    30
+   ],
+   [
+    21,
+    30
+   ],
+   [
+    34,
+    45
+   ],
+   [
+    43.6,
+    73
+   ],
+   [
+    61.8,
+    100
+   ],
+   [
+    80.5,
+    110
+   ],
+   [
+    94.5,
+    117
+   ],
+   [
+    120,
+    117
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Madinah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ"
+  ],
+  "tr": [
+   "\"Sesungguhnya pada diri Rasulullah",
+   "ada teladan yang baik",
+   "bagi kamu.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Ahzab, ayat 21",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi). Ma'rifah 'Ulum al-Hadits (al-Hakim).",
+  "next": {
+   "label": "EPISOD 422",
+   "lines": [
+    "Guru",
+    "Imam Malik"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nHamba tawanan menjadi mata rantai silsilah emas."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh dua, episod empat ratus dua puluh satu. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Nafi' maula Ibnu 'Umar**, rahimahullah — mata rantai silsilah emas."
+  ],
+  [
+   "Tawanan perang",
+   "0:21–0:42",
+   "Beliau berasal dari timur, dikatakan Kabul atau Dailam, ditawan ketika kecil, lalu menjadi milik 'Abdullah bin 'Umar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±30 H: Lahir. 73 H: Wafat Ibnu 'Umar. ±100 H: Diutus ke Mesir. 117 H: Nafi' wafat."
+  ],
+  [
+   "30 tahun berkhidmat",
+   "0:42–0:56",
+   "Beliau berkhidmat kepada Ibnu 'Umar selama tiga puluh tahun, melihat dan mencatat setiap amalannya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Abdullah bin 'Umar, 'Aisyah dan Abu Hurairah. Antara murid beliau: Imam Malik bin Anas, Ayyub as-Sakhtiyani."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Madinah."
+  ],
+  [
+   "Silsilah emas",
+   "1:00–1:20",
+   "Sanadnya, Malik daripada Nafi' daripada Ibnu 'Umar, digelar silsilah emas, paling sahih menurut al-Bukhari."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Menurut Imam al-Bukhari, sanad paling sahih ialah Malik daripada Nafi' daripada Ibnu 'Umar, yang digelar silsilah emas."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Berpeganglah kamu dengan sunnahku dan sunnah para khalifah yang lurus lagi mendapat petunjuk.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Ke mesir",
+   "1:20–1:34",
+   "'Umar bin 'Abd al-'Aziz mengutusnya ke Mesir untuk mengajar sunnah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Imam Malik belajar daripadanya bertahun-tahun, dan beliau wafat di Madinah pada tahun seratus tujuh belas Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Asal-usul tidak menghalang kemuliaan 2. Khidmat yang membuahkan ilmu 3. Mencatat amalan guru"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"* / /\nEpisod seterusnya: guru Imam Malik."
+  ]
+ ],
+ "pron": "**Nafi'** (Na-fi'), **maula** (mau-la), **silsilah adz-dzahab** (sil-si-lah adz-dza-hab).",
+ "notes": [
+  "Nafi' maula Ibnu 'Umar; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 117 H (ada yang menyebut 119 H).",
+  "Asal-usulnya diperselisihkan (Kabul, Dailam atau Naisabur); peta menggunakan anggaran.",
+  "Bukan Imam Nafi' al-Madani, imam qiraat (episod terdahulu).",
+  "Hadis 'Berpeganglah dengan sunnahku…' riwayat Abu Dawud dan at-Tirmizi. Ayat al-Ahzab 21."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nHamba tawanan yang berkhidmat 30 tahun kepada Ibnu 'Umar, lalu menjadi mata rantai silsilah emas.\n\nInilah Imam Nafi' maula Ibnu 'Umar rahimahullah.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\" (Surah al-Ahzab, ayat 21)\n\nSabda Rasulullah ﷺ: \"Berpeganglah kamu dengan sunnahku dan sunnah para khalifah yang lurus lagi mendapat petunjuk.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi). Ma'rifah 'Ulum al-Hadits (al-Hakim).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 42 · Episod 421\nIkuti untuk episod seterusnya.\n\n#nafimaulaibnuumar #silsilahemas #fuqahamadinah #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Hamba yang Menjadi Silsilah Emas: Imam Nafi' maula Ibnu 'Umar rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula ada seorang budak tawanan dari timur bernama Nafi'.\n\nSyahdan berkhidmatlah dia kepada Ibnu 'Umar tiga puluh tahun lamanya.\n\nHatta menjadilah dia mata rantai silsilah emas hadis Nabi ﷺ.\n\n\"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu.\"\n\nMengenal Ulama Dunia · Musim 42 · Episod 421\n#nafi #hikayatulama #mengenalulama #madinah #hadis"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 421",
+  "ar": "نافع مولى عبد الله بن عمر",
+  "t1": "Imam ",
+  "t2": "Nafi' maula Ibnu 'Umar",
+  "tag": "Hamba yang Menjadi Silsilah Emas",
+  "years": "W. 117 H",
+  "doa": "rahimahullah",
+  "cam": [
+   50.23,
+   29.18,
+   652
+  ],
+  "hl": [
+   "004",
+   "682",
+   "818"
+  ],
+  "pts": {
+   "Timur": [
+    69.2,
+    34.5
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Mesir": [
+    31.25,
+    30.05
+   ]
+  },
+  "route": [
+   "Timur",
+   "Madinah",
+   "Mesir"
+  ],
+  "star": "Mesir",
+  "off": {
+   "Timur": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ],
+   "Mesir": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

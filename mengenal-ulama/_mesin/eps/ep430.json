@@ -1,0 +1,631 @@
+{
+ "v": 2,
+ "n": 430,
+ "slug": "ep430-ayyub-as-sakhtiyani",
+ "epLabel": "MUSIM 43 · EPISOD 430",
+ "epTitle": "Episod 430",
+ "seriesSub": "Musim keempat puluh tiga · ulama Tabi'in Iraq",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ayyub as-Sakhtiyani",
+  "sub": "rahimahullah · Penghulu fuqaha Basrah",
+  "medal": "أيوب السختياني",
+  "bioAr": "أيوب بن أبي تميمة السختياني"
+ },
+ "fullname": "Abu Bakr Ayyub bin Abi Tamimah Kaisan as-Sakhtiyani al-Bashri",
+ "bio": [
+  [
+   "Nama",
+   "Ayyub bin Abi Tamimah"
+  ],
+  [
+   "Lahir",
+   "±66 H · Basrah"
+  ],
+  [
+   "Wafat",
+   "131 H · Basrah"
+  ],
+  [
+   "Pekerjaan",
+   "Penjual kulit"
+  ],
+  [
+   "Guru",
+   "Muhammad bin Sirin"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "أَسْتَغْفِرُ اللهَ الْعَظِيمَ",
+  "arSize": 54,
+  "latin": "Astaghfirullahal-'azim",
+  "latinSize": 30,
+  "q": [
+   "Menyembunyikan",
+   "tangisnya",
+   "dengan berpura-pura selesema."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.8,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Pasar Basrah · penjual kulit",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · 40 kali haji",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · wafat 131 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.8,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.8,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.8,
+   30.95,
+   5700
+  ],
+  [
+   43.6,
+   47.8,
+   30.95,
+   5500
+  ],
+  [
+   59.4,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   60.2,
+   43.81,
+   25.96,
+   1065
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   43.81,
+   25.96,
+   1065
+  ],
+  [
+   95.6,
+   47.8,
+   30.95,
+   5400
+  ],
+  [
+   120,
+   47.8,
+   30.95,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah, sekitar 66 H"
+    ],
+    [
+     29.9,
+     "Menjual kulit sakhtiyan"
+    ],
+    [
+     38.4,
+     "Maka digelar as-Sakhtiyani"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID IBNU SIRIN",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada Muhammad bin Sirin"
+    ],
+    [
+     48.2,
+     "Juga al-Hasan al-Bashri"
+    ],
+    [
+     52.8,
+     "Penghulu fuqaha Basrah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MENYEMBUNYIKAN TANGIS",
+   "items": [
+    [
+     61.8,
+     "★ Menangis ketika disebut nama Nabi ﷺ"
+    ],
+    [
+     69.1,
+     "Lalu berpura-pura selesema"
+    ],
+    [
+     76.4,
+     "Supaya orang tidak tahu"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KATA IMAM MALIK",
+   "items": [
+    [
+     80.5,
+     "Malik melihatnya ketika haji"
+    ],
+    [
+     85.5,
+     "★ Menangis bila Nabi ﷺ disebut"
+    ],
+    [
+     90.4,
+     "Lalu Malik menulis hadis daripadanya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Menunaikan haji 40 kali"
+    ],
+    [
+     98.8,
+     "Wafat di Basrah, 131 H, ketika wabak"
+    ],
+    [
+     103.2,
+     "★ Menyembunyikan amal hingga akhir"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±66 H",
+     "Lahir di Basrah",
+     1
+    ],
+    [
+     "110 H",
+     "Wafat Ibnu Sirin dan al-Hasan"
+    ],
+    [
+     "±120 H",
+     "Bertemu Imam Malik"
+    ],
+    [
+     "131 H",
+     "Ayyub wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Muhammad bin Sirin|Basrah",
+    "Al-Hasan al-Bashri dan Nafi'|Basrah"
+   ],
+   "murid": [
+    "Imam Malik bin Anas|Madinah",
+    "Hammad bin Zaid|Basrah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam Malik berkata: Aku melihat Ayyub ketika haji. Apabila disebut nama Nabi ﷺ, beliau menangis hingga aku kasihan kepadanya. Lalu aku menulis hadis daripadanya.",
+   "src": "— Siyar A'lam an-Nubala' (adz-Dzahabi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA AYYUB",
+   "ar": "ما صدق عبد قط فأحب الشهرة",
+   "tr": "\"Tidaklah seorang hamba jujur (kepada Allah) lalu dia menyukai kemasyhuran.\"",
+   "src": "Ayyub as-Sakhtiyani"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِنَّ اللَّهَ يُحِبُّ الْعَبْدَ|التَّقِيَّ الْغَنِيَّ الْخَفِيَّ",
+   "tr": "\"Sesungguhnya Allah mencintai hamba yang bertakwa, yang merasa cukup, lagi tersembunyi.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حديث البصرة",
+     "Hadis Basrah",
+     "Perawi utama",
+     0
+    ],
+    [
+     "الموطأ",
+     "Al-Muwaththa'",
+     "Riwayat Malik daripadanya",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ikhlas dengan menyembunyikan amal",
+    "Cinta kepada Nabi ﷺ",
+    "Bekerja sendiri, bebas daripada pemberian"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 66,
+  "end": 131,
+  "unit": "H",
+  "markers": [
+   [
+    66,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    131,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   66,
+   110,
+   131
+  ],
+  "keys": [
+   [
+    0,
+    66
+   ],
+   [
+    21,
+    66
+   ],
+   [
+    34,
+    90
+   ],
+   [
+    43.6,
+    110
+   ],
+   [
+    61.8,
+    120
+   ],
+   [
+    80.5,
+    125
+   ],
+   [
+    94.5,
+    131
+   ],
+   [
+    120,
+    131
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama salaf"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ إِذَا ذُكِرَ اللَّهُ وَجِلَتْ قُلُوبُهُمْ"
+  ],
+  "tr": [
+   "\"Sesungguhnya orang beriman",
+   "ialah mereka yang apabila disebut nama Allah,",
+   "gementarlah hati mereka.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Anfal, ayat 2",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 431",
+   "lines": [
+    "Penjaga lidah",
+    "dari Basrah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Astaghfirullahal-'azim**. / /\nMenyembunyikan tangisnya dengan berpura-pura selesema."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh tiga, episod empat ratus tiga puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ayyub as-Sakhtiyani**, rahimahullah — penghulu fuqaha Basrah."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah sekitar tahun enam puluh enam Hijrah, menjual kulit sakhtiyan, maka digelar as-Sakhtiyani."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±66 H: Lahir di Basrah. 110 H: Wafat Ibnu Sirin dan al-Hasan. ±120 H: Bertemu Imam Malik. 131 H: Ayyub wafat."
+  ],
+  [
+   "Murid ibnu sirin",
+   "0:42–0:56",
+   "Beliau berguru kepada Muhammad bin Sirin dan al-Hasan al-Bashri, dan menjadi penghulu fuqaha Basrah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Muhammad bin Sirin, Al-Hasan al-Bashri dan Nafi'. Antara murid beliau: Imam Malik bin Anas, Hammad bin Zaid."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama salaf."
+  ],
+  [
+   "Menyembunyikan tangis",
+   "1:00–1:20",
+   "Beliau menangis ketika disebut nama Nabi ﷺ, lalu berpura-pura selesema supaya orang tidak tahu."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam Malik berkata: Aku melihat Ayyub ketika haji. Apabila disebut nama Nabi ﷺ, beliau menangis hingga aku kasihan kepadanya. Lalu aku menulis hadis daripadanya."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya Allah mencintai hamba yang bertakwa, yang merasa cukup, lagi tersembunyi.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Kata imam malik",
+   "1:20–1:34",
+   "Imam Malik melihatnya ketika haji, menangis bila Nabi ﷺ disebut, lalu Malik menulis hadis daripadanya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menunaikan haji empat puluh kali, dan wafat di Basrah pada tahun seratus tiga puluh satu Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Ikhlas dengan menyembunyikan amal 2. Cinta kepada Nabi ﷺ 3. Bekerja sendiri, bebas daripada pemberian"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya orang beriman ialah mereka yang apabila disebut nama Allah, gementarlah hati mereka.\"* / /\nEpisod seterusnya: penjaga lidah dari Basrah."
+  ]
+ ],
+ "pron": "**Ayyub** (Ay-yub), **as-Sakhtiyani** (as-Sakh-ti-ya-ni), **Basrah** (Bas-rah).",
+ "notes": [
+  "Ayyub as-Sakhtiyani; lahir sekitar 66 H (ada yang menyebut 68 H); wafat 131 H ketika wabak di Basrah.",
+  "Bilangan 40 kali haji dinukil dalam Siyar.",
+  "Hadis 'Allah mencintai hamba yang bertakwa, merasa cukup lagi tersembunyi' riwayat Muslim. Ayat al-Anfal 2."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Astaghfirullahal-'azim 🤍\n\nPenjual kulit di Basrah yang menyembunyikan tangisnya ketika disebut nama Nabi ﷺ.\n\nInilah Imam Ayyub as-Sakhtiyani rahimahullah.\n\n\"Sesungguhnya orang beriman ialah mereka yang apabila disebut nama Allah, gementarlah hati mereka.\" (Surah al-Anfal, ayat 2)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya Allah mencintai hamba yang bertakwa, yang merasa cukup, lagi tersembunyi.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 43 · Episod 430\nIkuti untuk episod seterusnya.\n\n#ayyubassakhtiyani #basrah #ikhlas #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penyembunyi Tangis: Imam Ayyub as-Sakhtiyani rahimahullah",
+  "kapsyen": "Ucapkanlah: Astaghfirullahal-'azim.\n\nSebermula di Basrah ada seorang penjual kulit bernama Ayyub.\n\nSyahdan menangislah dia setiap kali disebut nama Nabi ﷺ, lalu disembunyikannya.\n\nHatta Imam Malik menulis hadis daripadanya kerana tangisan itu.\n\n\"Sesungguhnya orang beriman ialah mereka yang apabila disebut nama Allah, gementarlah hati mereka.\"\n\nMengenal Ulama Dunia · Musim 43 · Episod 430\n#ayyub #hikayatulama #mengenalulama #basrah #ikhlas"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 430",
+  "ar": "أيوب بن أبي تميمة السختياني",
+  "t1": "Imam ",
+  "t2": "Ayyub as-Sakhtiyani",
+  "tag": "Penyembunyi Tangis",
+  "years": "±66 – 131 H",
+  "doa": "rahimahullah",
+  "cam": [
+   43.81,
+   25.66,
+   1514
+  ],
+  "hl": [
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Basrah": [
+    47.8,
+    30.5
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Basrah",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

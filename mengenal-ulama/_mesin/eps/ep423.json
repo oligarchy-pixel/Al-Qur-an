@@ -1,0 +1,617 @@
+{
+ "v": 2,
+ "n": 423,
+ "slug": "ep423-yahya-bin-said-al-anshari",
+ "epLabel": "MUSIM 42 · EPISOD 423",
+ "epTitle": "Episod 423",
+ "seriesSub": "Musim keempat puluh dua · fuqaha Kota Madinah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Yahya bin Sa'id al-Anshari",
+  "sub": "rahimahullah · Penyebar hadis niat",
+  "medal": "يحيى بن سعيد",
+  "bioAr": "يحيى بن سعيد الأنصاري"
+ },
+ "fullname": "Abu Sa'id Yahya bin Sa'id bin Qais al-Anshari an-Najjari al-Madani",
+ "bio": [
+  [
+   "Nama",
+   "Yahya bin Sa'id"
+  ],
+  [
+   "Asal",
+   "Madinah"
+  ],
+  [
+   "Wafat",
+   "143 H · al-Hasyimiyyah"
+  ],
+  [
+   "Jawatan",
+   "Qadhi Madinah"
+  ],
+  [
+   "Hadis",
+   "Innamal a'mal bin-niyyat"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Hadis niat",
+   "tersebar",
+   "melalui lisannya."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · qadhi",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    44.1,
+    32.4
+   ],
+   "label": "Al-Hasyimiyyah · qadhi khalifah",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.1,
+    32.4
+   ],
+   "label": "Al-Hasyimiyyah · wafat 143 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   41.86,
+   28.43,
+   1349
+  ],
+  [
+   61.8,
+   44.1,
+   32.85,
+   5600
+  ],
+  [
+   94,
+   44.1,
+   32.85,
+   6000
+  ],
+  [
+   120,
+   44.1,
+   32.85,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ANSHAR",
+   "items": [
+    [
+     21.5,
+     "Lahir di Madinah"
+    ],
+    [
+     29.9,
+     "Keluarga Anshar Bani Najjar"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu daripada para tabi'in besar"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID SA'ID",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada Sa'id bin al-Musayyib"
+    ],
+    [
+     48.2,
+     "Dan Anas bin Malik"
+    ],
+    [
+     52.8,
+     "Menjadi faqih Madinah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HADIS NIAT",
+   "items": [
+    [
+     61.8,
+     "★ Hadis innamal a'mal bin-niyyat"
+    ],
+    [
+     69.1,
+     "Diriwayatkan seorang demi seorang hingga Yahya"
+    ],
+    [
+     76.4,
+     "Daripadanya diriwayatkan oleh ratusan perawi"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "QADHI",
+   "items": [
+    [
+     80.5,
+     "Qadhi Madinah"
+    ],
+    [
+     85.5,
+     "Kemudian qadhi khalifah al-Manshur di Iraq"
+    ],
+    [
+     90.4,
+     "Tidak berubah walau berpangkat"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di al-Hasyimiyyah, 143 H"
+    ],
+    [
+     98.8,
+     "Guru Malik, ats-Tsauri dan Ibnu al-Mubarak"
+    ],
+    [
+     103.2,
+     "★ Hadis niat membuka kitab al-Bukhari"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±70 H",
+     "Lahir di Madinah",
+     1
+    ],
+    [
+     "94 H",
+     "Wafat Sa'id bin al-Musayyib"
+    ],
+    [
+     "136 H",
+     "Al-Manshur khalifah"
+    ],
+    [
+     "143 H",
+     "Yahya wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Sa'id bin al-Musayyib|Madinah",
+    "Anas bin Malik|Madinah"
+   ],
+   "murid": [
+    "Imam Malik bin Anas|Madinah",
+    "Sufyan ats-Tsauri dan Ibnu al-Mubarak|Kufah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Hadis 'Sesungguhnya amalan itu dengan niat' diriwayatkan seorang demi seorang hingga Yahya bin Sa'id, kemudian daripadanya diriwayatkan oleh ramai perawi hingga tersebar luas.",
+   "src": "— Fath al-Bari (Ibnu Hajar)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "HADIS YANG DIRIWAYATKANNYA",
+   "ar": "إنما الأعمال بالنيات",
+   "tr": "\"Sesungguhnya segala amalan itu dengan niat.\"",
+   "src": "Diriwayatkan melalui Yahya bin Sa'id"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ|وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+   "tr": "\"Sesungguhnya setiap amalan bergantung pada niat, dan setiap orang mendapat apa yang dia niatkan.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حديث النية",
+     "Hadis Niat",
+     "Pembuka Shahih al-Bukhari",
+     0
+    ],
+    [
+     "الموطأ",
+     "Al-Muwaththa'",
+     "Riwayat Malik daripadanya",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Niat ialah asas amalan",
+    "Ilmu tidak berubah dengan pangkat",
+    "Menyampaikan hadis kepada generasi"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 70,
+  "end": 143,
+  "unit": "H",
+  "markers": [
+   [
+    70,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    143,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   70,
+   94,
+   136,
+   143
+  ],
+  "keys": [
+   [
+    0,
+    70
+   ],
+   [
+    21,
+    70
+   ],
+   [
+    34,
+    94
+   ],
+   [
+    43.6,
+    110
+   ],
+   [
+    61.8,
+    136
+   ],
+   [
+    80.5,
+    140
+   ],
+   [
+    94.5,
+    143
+   ],
+   [
+    120,
+    143
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Madinah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ"
+  ],
+  "tr": [
+   "\"Mereka tidak diperintah",
+   "melainkan supaya menyembah Allah",
+   "dengan mengikhlaskan agama kepada-Nya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Bayyinah, ayat 5",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi). Fath al-Bari (Ibnu Hajar).",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 42",
+   "lines": [
+    "Sepuluh fuqaha Madinah,",
+    "penjaga ilmu kota Nabi ﷺ"
+   ],
+   "q": false,
+   "cta": "Musim 43: Ulama Tabi'in Iraq. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nHadis niat tersebar melalui lisannya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh dua, episod empat ratus dua puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Yahya bin Sa'id al-Anshari**, rahimahullah — penyebar hadis niat."
+  ],
+  [
+   "Anak anshar",
+   "0:21–0:42",
+   "Beliau lahir di Madinah, daripada keluarga Anshar Bani Najjar, dan menuntut ilmu daripada para tabi'in besar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±70 H: Lahir di Madinah. 94 H: Wafat Sa'id bin al-Musayyib. 136 H: Al-Manshur khalifah. 143 H: Yahya wafat."
+  ],
+  [
+   "Murid sa'id",
+   "0:42–0:56",
+   "Beliau berguru kepada Sa'id bin al-Musayyib dan Anas bin Malik, dan menjadi faqih Madinah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Sa'id bin al-Musayyib, Anas bin Malik. Antara murid beliau: Imam Malik bin Anas, Sufyan ats-Tsauri dan Ibnu al-Mubarak."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Madinah."
+  ],
+  [
+   "Hadis niat",
+   "1:00–1:20",
+   "Hadis innamal a'mal bin-niyyat diriwayatkan seorang demi seorang hingga Yahya, kemudian daripadanya oleh ramai perawi."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Hadis 'Sesungguhnya amalan itu dengan niat' diriwayatkan seorang demi seorang hingga Yahya bin Sa'id, kemudian daripadanya diriwayatkan oleh ramai perawi hingga tersebar luas."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya setiap amalan bergantung pada niat, dan setiap orang mendapat apa yang dia niatkan.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Qadhi",
+   "1:20–1:34",
+   "Beliau menjadi qadhi Madinah, kemudian qadhi khalifah al-Manshur di Iraq, namun tidak berubah walau berpangkat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di al-Hasyimiyyah pada tahun seratus empat puluh tiga Hijrah. Hadis niat membuka Shahih al-Bukhari."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Niat ialah asas amalan 2. Ilmu tidak berubah dengan pangkat 3. Menyampaikan hadis kepada generasi"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mereka tidak diperintah melainkan supaya menyembah Allah dengan mengikhlaskan agama kepada-Nya.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 42: sepuluh fuqaha Madinah, penjaga ilmu kota Nabi ﷺ. Musim 43: Ulama Tabi'in Iraq."
+  ]
+ ],
+ "pron": "**Yahya bin Sa'id** (Yah-ya bin Sa-'id), **al-Anshari** (al-An-sha-ri), **al-Hasyimiyyah** (al-Ha-syi-miy-yah).",
+ "notes": [
+  "Yahya bin Sa'id al-Anshari; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 143 atau 144 H.",
+  "Bilangan perawi daripadanya (dikatakan ratusan) dinukil Ibnu Hajar dengan perbincangan.",
+  "Hadis 'Sesungguhnya amalan itu dengan niat' riwayat al-Bukhari dan Muslim. Ayat al-Bayyinah 5."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nFaqih Madinah yang melaluinya hadis niat tersebar ke seluruh dunia Islam.\n\nInilah Imam Yahya bin Sa'id al-Anshari rahimahullah.\n\n\"Mereka tidak diperintah melainkan supaya menyembah Allah dengan mengikhlaskan agama kepada-Nya.\" (Surah al-Bayyinah, ayat 5)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya setiap amalan bergantung pada niat, dan setiap orang mendapat apa yang dia niatkan.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi). Fath al-Bari (Ibnu Hajar).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 42 · Episod 423 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#yahyabinsaid #hadisniat #fuqahamadinah #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penyebar Hadis Niat: Imam Yahya bin Sa'id al-Anshari rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula di Madinah lahirlah Yahya bin Sa'id, daripada keluarga Anshar.\n\nSyahdan sampailah kepadanya hadis niat seorang demi seorang.\n\nHatta daripadanya tersebarlah hadis itu ke seluruh dunia Islam.\n\nMaka tamatlah Musim 42. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 42 · Episod 423\n#yahyabinsaid #hikayatulama #mengenalulama #madinah #hadis"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 423",
+  "ar": "يحيى بن سعيد الأنصاري",
+  "t1": "Imam ",
+  "t2": "Yahya bin Sa'id al-Anshari",
+  "tag": "Penyebar Hadis Niat",
+  "years": "W. 143 H",
+  "doa": "rahimahullah",
+  "cam": [
+   41.86,
+   28.13,
+   1638
+  ],
+  "hl": [
+   "682",
+   "368"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Al-Hasyimiyyah": [
+    44.1,
+    32.4
+   ]
+  },
+  "route": [
+   "Madinah",
+   "Al-Hasyimiyyah"
+  ],
+  "star": "Al-Hasyimiyyah",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Al-Hasyimiyyah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

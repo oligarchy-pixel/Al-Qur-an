@@ -1,0 +1,630 @@
+{
+ "v": 2,
+ "n": 428,
+ "slug": "ep428-hammad-bin-abi-sulaiman",
+ "epLabel": "MUSIM 43 · EPISOD 428",
+ "epTitle": "Episod 428",
+ "seriesSub": "Musim keempat puluh tiga · ulama Tabi'in Iraq",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Hammad bin Abi Sulaiman",
+  "sub": "rahimahullah · Guru Abu Hanifah",
+  "medal": "حماد بن أبي سليمان",
+  "bioAr": "حماد بن أبي سليمان الأشعري"
+ },
+ "fullname": "Abu Isma'il Hammad bin Abi Sulaiman Muslim al-Asy'ari al-Kufi",
+ "bio": [
+  [
+   "Nama",
+   "Hammad bin Abi Sulaiman"
+  ],
+  [
+   "Asal",
+   "Kufah"
+  ],
+  [
+   "Wafat",
+   "120 H · Kufah"
+  ],
+  [
+   "Guru",
+   "Ibrahim an-Nakha'i"
+  ],
+  [
+   "Murid",
+   "Abu Hanifah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا",
+  "arSize": 46,
+  "latin": "Allahummanfa'na bima 'allamtana",
+  "latinSize": 30,
+  "q": [
+   "Memberi makan",
+   "lima puluh orang",
+   "setiap malam Ramadan."
+  ],
+  "globe": [
+   54.4,
+   27.0
+  ],
+  "points": [
+   [
+    44.4,
+    32.03
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Majlis Ibrahim an-Nakha'i · belajar",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · bertemu ulama",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · wafat 120 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   27.0,
+   330
+  ],
+  [
+   12.2,
+   49.4,
+   29.52,
+   330
+  ],
+  [
+   13.6,
+   44.4,
+   32.48,
+   330
+  ],
+  [
+   14.8,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   41.4,
+   44.4,
+   32.48,
+   5700
+  ],
+  [
+   43.6,
+   44.4,
+   32.48,
+   5500
+  ],
+  [
+   59.4,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   60.2,
+   46.1,
+   31.27,
+   2618
+  ],
+  [
+   61.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   94,
+   47.8,
+   30.95,
+   6000
+  ],
+  [
+   94.8,
+   46.1,
+   31.27,
+   2618
+  ],
+  [
+   95.6,
+   44.4,
+   32.48,
+   5400
+  ],
+  [
+   120,
+   44.4,
+   32.48,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK KUFAH",
+   "items": [
+    [
+     21.5,
+     "Ayahnya bekas hamba Abu Musa al-Asy'ari"
+    ],
+    [
+     29.9,
+     "Lahir dan membesar di Kufah"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu sejak muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID IBRAHIM",
+   "items": [
+    [
+     43.6,
+     "★ Murid paling rapat Ibrahim an-Nakha'i"
+    ],
+    [
+     48.2,
+     "Mewarisi majlisnya selepas beliau wafat"
+    ],
+    [
+     52.8,
+     "Faqih Kufah di zamannya"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DERMAWAN",
+   "items": [
+    [
+     61.8,
+     "★ Memberi makan 50 orang setiap malam Ramadan"
+    ],
+    [
+     69.1,
+     "Pada hari raya memberi setiap mereka 100 dirham"
+    ],
+    [
+     76.4,
+     "Hartawan yang pemurah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "GURU ABU HANIFAH",
+   "items": [
+    [
+     80.5,
+     "★ Abu Hanifah berguru kepadanya 18 tahun"
+    ],
+    [
+     85.5,
+     "Abu Hanifah: aku tidak solat melainkan mendoakannya"
+    ],
+    [
+     90.4,
+     "Mewariskan fiqh Kufah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kufah, 120 H"
+    ],
+    [
+     98.8,
+     "Abu Hanifah menggantikan majlisnya"
+    ],
+    [
+     103.2,
+     "★ Jambatan fiqh kepada mazhab Hanafi"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±60 H",
+     "Lahir di Kufah",
+     1
+    ],
+    [
+     "96 H",
+     "Wafat Ibrahim an-Nakha'i"
+    ],
+    [
+     "±102 H",
+     "Abu Hanifah mula berguru"
+    ],
+    [
+     "120 H",
+     "Hammad wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibrahim an-Nakha'i|Kufah",
+    "Anas bin Malik (mendengar)|Basrah"
+   ],
+   "murid": [
+    "Imam Abu Hanifah|Kufah",
+    "Sufyan ats-Tsauri dan Syu'bah|Kufah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Hammad bin Abi Sulaiman memberi makan lima puluh orang setiap malam Ramadan, dan pada hari raya memberi setiap mereka seratus dirham.",
+   "src": "— Siyar A'lam an-Nubala' (adz-Dzahabi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA ABU HANIFAH",
+   "ar": "ما صليت صلاة منذ مات حماد إلا استغفرت له",
+   "tr": "\"Tidak aku solat satu solat pun sejak Hammad wafat melainkan aku memohon ampun untuknya.\"",
+   "src": "Imam Abu Hanifah (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "خَيْرُ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ",
+   "tr": "\"Sebaik-baik manusia ialah yang paling bermanfaat bagi manusia.\"",
+   "src": "— Hadis riwayat ath-Thabarani"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "فقه الكوفة",
+     "Fiqh Kufah",
+     "Warisan Ibrahim",
+     0
+    ],
+    [
+     "مذهب أبي حنيفة",
+     "Mazhab Abu Hanifah",
+     "Asasnya",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Ilmu dan kedermawanan seiring",
+    "Guru yang setia dikenang murid",
+    "Mewariskan majlis ilmu"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 60,
+  "end": 120,
+  "unit": "H",
+  "markers": [
+   [
+    60,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    120,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   60,
+   96,
+   120
+  ],
+  "keys": [
+   [
+    0,
+    60
+   ],
+   [
+    21,
+    60
+   ],
+   [
+    34,
+    96
+   ],
+   [
+    43.6,
+    102
+   ],
+   [
+    61.8,
+    110
+   ],
+   [
+    80.5,
+    115
+   ],
+   [
+    94.5,
+    120
+   ],
+   [
+    120,
+    120
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama salaf"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا"
+  ],
+  "tr": [
+   "\"Dan mereka memberi makan,",
+   "walaupun mereka menyukainya,",
+   "kepada orang miskin, anak yatim dan tawanan.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Insan, ayat 8",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi). Akhbar Abi Hanifah (ash-Shaimari).",
+  "next": {
+   "label": "EPISOD 429",
+   "lines": [
+    "70 tahun",
+    "takbir pertama"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahummanfa'na bima 'allamtana**. / /\nMemberi makan lima puluh orang setiap malam Ramadan."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh tiga, episod empat ratus dua puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Hammad bin Abi Sulaiman**, rahimahullah — guru Abu Hanifah."
+  ],
+  [
+   "Anak kufah",
+   "0:21–0:42",
+   "Ayahnya bekas hamba Abu Musa al-Asy'ari. Beliau lahir dan membesar di Kufah, dan menuntut ilmu sejak muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±60 H: Lahir di Kufah. 96 H: Wafat Ibrahim an-Nakha'i. ±102 H: Abu Hanifah mula berguru. 120 H: Hammad wafat."
+  ],
+  [
+   "Murid ibrahim",
+   "0:42–0:56",
+   "Beliau murid paling rapat Ibrahim an-Nakha'i, dan mewarisi majlisnya selepas beliau wafat."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibrahim an-Nakha'i, Anas bin Malik (mendengar). Antara murid beliau: Imam Abu Hanifah, Sufyan ats-Tsauri dan Syu'bah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama salaf."
+  ],
+  [
+   "Dermawan",
+   "1:00–1:20",
+   "Beliau memberi makan lima puluh orang setiap malam Ramadan, dan pada hari raya memberi setiap mereka seratus dirham."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Hammad bin Abi Sulaiman memberi makan lima puluh orang setiap malam Ramadan, dan pada hari raya memberi setiap mereka seratus dirham."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sebaik-baik manusia ialah yang paling bermanfaat bagi manusia.\" (Hadis riwayat ath-Thabarani)"
+  ],
+  [
+   "Guru abu hanifah",
+   "1:20–1:34",
+   "Abu Hanifah berguru kepadanya lapan belas tahun, dan berkata, aku tidak solat melainkan mendoakannya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kufah pada tahun seratus dua puluh Hijrah, dan Abu Hanifah menggantikan majlisnya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Ilmu dan kedermawanan seiring 2. Guru yang setia dikenang murid 3. Mewariskan majlis ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan mereka memberi makan, walaupun mereka menyukainya, kepada orang miskin, anak yatim dan tawanan.\"* / /\nEpisod seterusnya: 70 tahun takbir pertama."
+  ]
+ ],
+ "pron": "**Hammad** (Ham-mad), **Abi Sulaiman** (A-bi Su-lai-man), **al-Asy'ari** (al-Asy-'a-ri).",
+ "notes": [
+  "Hammad bin Abi Sulaiman; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 120 H.",
+  "Kisah kedermawanannya dinukil dalam Siyar.",
+  "Hadis 'Sebaik-baik manusia ialah yang paling bermanfaat' riwayat ath-Thabarani. Ayat al-Insan 8."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahummanfa'na bima 'allamtana 🤍\n\nGuru Abu Hanifah selama 18 tahun, yang memberi makan lima puluh orang setiap malam Ramadan.\n\nInilah Imam Hammad bin Abi Sulaiman rahimahullah.\n\n\"Dan mereka memberi makan, walaupun mereka menyukainya, kepada orang miskin, anak yatim dan tawanan.\" (Surah al-Insan, ayat 8)\n\nSabda Rasulullah ﷺ: \"Sebaik-baik manusia ialah yang paling bermanfaat bagi manusia.\" (Hadis riwayat ath-Thabarani)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi). Akhbar Abi Hanifah (ash-Shaimari).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 43 · Episod 428\nIkuti untuk episod seterusnya.\n\n#hammadbinabisulaiman #abuhanifah #kufah #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Guru Imam Abu Hanifah: Imam Hammad bin Abi Sulaiman rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahummanfa'na bima 'allamtana.\n\nSebermula di Kufah ada seorang alim lagi pemurah bernama Hammad.\n\nSyahdan diberinya makan lima puluh orang setiap malam Ramadan.\n\nHatta berguru kepadanya Abu Hanifah lapan belas tahun lamanya.\n\n\"Dan mereka memberi makan, walaupun mereka menyukainya, kepada orang miskin, anak yatim dan tawanan.\"\n\nMengenal Ulama Dunia · Musim 43 · Episod 428\n#hammad #hikayatulama #mengenalulama #kufah #hanafi"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 428",
+  "ar": "حماد بن أبي سليمان الأشعري",
+  "t1": "Imam ",
+  "t2": "Hammad bin Abi Sulaiman",
+  "tag": "Guru Imam Abu Hanifah",
+  "years": "W. 120 H",
+  "doa": "rahimahullah",
+  "cam": [
+   46.1,
+   30.96,
+   7826
+  ],
+  "hl": [
+   "368"
+  ],
+  "pts": {
+   "Kufah": [
+    44.4,
+    32.03
+   ],
+   "Basrah": [
+    47.8,
+    30.5
+   ]
+  },
+  "route": [
+   "Kufah",
+   "Basrah"
+  ],
+  "star": "Basrah",
+  "off": {
+   "Kufah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Basrah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

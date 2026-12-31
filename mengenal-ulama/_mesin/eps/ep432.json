@@ -1,0 +1,590 @@
+{
+ "v": 2,
+ "n": 432,
+ "slug": "ep432-yunus-bin-ubaid",
+ "epLabel": "MUSIM 43 · EPISOD 432",
+ "epTitle": "Episod 432",
+ "seriesSub": "Musim keempat puluh tiga · ulama Tabi'in Iraq",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Yunus bin 'Ubaid",
+  "sub": "rahimahullah · Peniaga yang jujur",
+  "medal": "يونس بن عبيد",
+  "bioAr": "يونس بن عبيد العبدي"
+ },
+ "fullname": "Abu 'Abdillah Yunus bin 'Ubaid bin Dinar al-'Abdi al-Bashri",
+ "bio": [
+  [
+   "Nama",
+   "Yunus bin 'Ubaid"
+  ],
+  [
+   "Asal",
+   "Basrah"
+  ],
+  [
+   "Wafat",
+   "139 H · Basrah"
+  ],
+  [
+   "Pekerjaan",
+   "Peniaga kain"
+  ],
+  [
+   "Guru",
+   "Al-Hasan al-Bashri"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Mengejar pembeli",
+   "untuk memulangkan",
+   "wang lebihan."
+  ],
+  "globe": [
+   57.8,
+   25.5
+  ],
+  "points": [
+   [
+    47.8,
+    30.5
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Pasar Basrah · peniaga kain",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Majlis al-Hasan · belajar",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · wafat 139 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   57.8,
+   25.5,
+   330
+  ],
+  [
+   12.2,
+   52.8,
+   28.0,
+   330
+  ],
+  [
+   13.6,
+   47.8,
+   30.95,
+   330
+  ],
+  [
+   14.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   41.4,
+   47.8,
+   30.95,
+   5700
+  ],
+  [
+   43.6,
+   47.8,
+   30.95,
+   5500
+  ],
+  [
+   59.4,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   61.8,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   94,
+   47.8,
+   30.95,
+   6000
+  ],
+  [
+   120,
+   47.8,
+   30.95,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BASRAH",
+   "items": [
+    [
+     21.5,
+     "Lahir di Basrah"
+    ],
+    [
+     29.9,
+     "Peniaga kain sutera"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu daripada al-Hasan"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AL-HASAN",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada al-Hasan al-Bashri"
+    ],
+    [
+     48.2,
+     "Juga Ibnu Sirin"
+    ],
+    [
+     52.8,
+     "Bersama Ayyub dan Ibnu 'Aun"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KAIN 200 DIRHAM",
+   "items": [
+    [
+     61.8,
+     "★ Pembantunya menjual kain 200 dirham dengan harga 400"
+    ],
+    [
+     69.1,
+     "Yunus mengejar pembeli itu"
+    ],
+    [
+     76.4,
+     "Memulangkan 200 dirham"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "NASIHAT DI PASAR",
+   "items": [
+    [
+     80.5,
+     "Pembeli berkata: aku rela"
+    ],
+    [
+     85.5,
+     "Yunus: kami tidak rela"
+    ],
+    [
+     90.4,
+     "Nasihat itu sebahagian agama"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Tidak pernah menjual dengan menipu"
+    ],
+    [
+     98.8,
+     "Wafat di Basrah, 139 H"
+    ],
+    [
+     103.2,
+     "★ Teladan peniaga Muslim"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±70 H",
+     "Lahir di Basrah",
+     1
+    ],
+    [
+     "110 H",
+     "Wafat al-Hasan al-Bashri"
+    ],
+    [
+     "132 H",
+     "Bermula Bani 'Abbas"
+    ],
+    [
+     "139 H",
+     "Yunus wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Al-Hasan al-Bashri|Basrah",
+    "Muhammad bin Sirin|Basrah"
+   ],
+   "murid": [
+    "Syu'bah bin al-Hajjaj|Basrah",
+    "Sufyan ats-Tsauri|Kufah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Pembantu Yunus bin 'Ubaid menjual kain bernilai 200 dirham dengan harga 400 dirham. Yunus mengejar pembeli itu dan memulangkan 200 dirham kepadanya.",
+   "src": "— Hilyah al-Auliya' (Abu Nu'aim)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA YUNUS",
+   "ar": "إن النصح في الدين خير من الدنيا وما فيها",
+   "tr": "\"Sesungguhnya nasihat dalam agama lebih baik daripada dunia dan isinya.\"",
+   "src": "Yunus bin 'Ubaid (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "التَّاجِرُ الصَّدُوقُ الْأَمِينُ|مَعَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ",
+   "tr": "\"Peniaga yang jujur lagi amanah bersama para nabi, orang-orang siddiq dan para syuhada.\"",
+   "src": "— Hadis riwayat at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "حديث البصرة",
+     "Hadis Basrah",
+     "Perawi",
+     0
+    ],
+    [
+     "أخلاق التجار",
+     "Akhlak peniaga",
+     "Teladan",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Jujur dalam berniaga",
+    "Nasihat sebahagian agama",
+    "Rezeki halal lebih berkat"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 70,
+  "end": 139,
+  "unit": "H",
+  "markers": [
+   [
+    70,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    139,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   70,
+   110,
+   132,
+   139
+  ],
+  "keys": [
+   [
+    0,
+    70
+   ],
+   [
+    21,
+    70
+   ],
+   [
+    34,
+    90
+   ],
+   [
+    43.6,
+    110
+   ],
+   [
+    61.8,
+    132
+   ],
+   [
+    80.5,
+    135
+   ],
+   [
+    94.5,
+    139
+   ],
+   [
+    120,
+    139
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama salaf"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَيْلٌ لِّلْمُطَفِّفِينَ"
+  ],
+  "tr": [
+   "\"Celakalah",
+   "bagi orang-orang",
+   "yang curang (dalam timbangan).\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Muthaffifin, ayat 1",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 433",
+   "lines": [
+    "Imam sunnah",
+    "Basrah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nMengejar pembeli untuk memulangkan wang lebihan."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh tiga, episod empat ratus tiga puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Yunus bin 'Ubaid**, rahimahullah — peniaga yang jujur."
+  ],
+  [
+   "Anak basrah",
+   "0:21–0:42",
+   "Beliau lahir di Basrah, seorang peniaga kain sutera, dan menuntut ilmu daripada al-Hasan al-Bashri."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±70 H: Lahir di Basrah. 110 H: Wafat al-Hasan al-Bashri. 132 H: Bermula Bani 'Abbas. 139 H: Yunus wafat."
+  ],
+  [
+   "Murid al-hasan",
+   "0:42–0:56",
+   "Beliau berguru kepada al-Hasan dan Ibnu Sirin, bersama Ayyub dan Ibnu 'Aun."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Al-Hasan al-Bashri, Muhammad bin Sirin. Antara murid beliau: Syu'bah bin al-Hajjaj, Sufyan ats-Tsauri."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama salaf."
+  ],
+  [
+   "Kain 200 dirham",
+   "1:00–1:20",
+   "Pembantunya menjual kain dua ratus dirham dengan harga empat ratus. Yunus mengejar pembeli itu dan memulangkan dua ratus dirham."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Pembantu Yunus bin 'Ubaid menjual kain bernilai 200 dirham dengan harga 400 dirham. Yunus mengejar pembeli itu dan memulangkan 200 dirham kepadanya."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Peniaga yang jujur lagi amanah bersama para nabi, orang-orang siddiq dan para syuhada.\" (Hadis riwayat at-Tirmizi)"
+  ],
+  [
+   "Nasihat di pasar",
+   "1:20–1:34",
+   "Pembeli berkata, aku rela. Yunus menjawab, kami tidak rela. Nasihat itu sebahagian daripada agama."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Basrah pada tahun seratus tiga puluh sembilan Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Jujur dalam berniaga 2. Nasihat sebahagian agama 3. Rezeki halal lebih berkat"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Celakalah bagi orang-orang yang curang (dalam timbangan).\"* / /\nEpisod seterusnya: imam sunnah Basrah."
+  ]
+ ],
+ "pron": "**Yunus bin 'Ubaid** (Yu-nus bin 'U-baid), **Basrah** (Bas-rah), **dirham** (dir-ham).",
+ "notes": [
+  "Yunus bin 'Ubaid; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 139 atau 140 H.",
+  "Kisah kain 200 dirham dinukil dalam Hilyah dan kitab-kitab adab berniaga.",
+  "Hadis 'Peniaga yang jujur lagi amanah bersama para nabi…' riwayat at-Tirmizi. Ayat al-Muthaffifin 1."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nPeniaga kain di Basrah yang mengejar pembeli untuk memulangkan wang lebihan 200 dirham.\n\nInilah Imam Yunus bin 'Ubaid rahimahullah.\n\n\"Celakalah bagi orang-orang yang curang (dalam timbangan).\" (Surah al-Muthaffifin, ayat 1)\n\nSabda Rasulullah ﷺ: \"Peniaga yang jujur lagi amanah bersama para nabi, orang-orang siddiq dan para syuhada.\" (Hadis riwayat at-Tirmizi)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 43 · Episod 432\nIkuti untuk episod seterusnya.\n\n#yunusbinubaid #peniagajujur #basrah #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Peniaga yang Jujur: Imam Yunus bin 'Ubaid rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di pasar Basrah ada seorang peniaga kain bernama Yunus bin 'Ubaid.\n\nSyahdan terjual kainnya dengan harga berlipat, maka dikejarnya si pembeli.\n\nHatta dipulangkannya wang lebihan, kerana nasihat itu agama.\n\n\"Celakalah bagi orang-orang yang curang (dalam timbangan).\"\n\nMengenal Ulama Dunia · Musim 43 · Episod 432\n#yunusbinubaid #hikayatulama #mengenalulama #basrah #niaga"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 432",
+  "ar": "يونس بن عبيد العبدي",
+  "t1": "Imam ",
+  "t2": "Yunus bin 'Ubaid",
+  "tag": "Peniaga yang Jujur",
+  "years": "W. 139 H",
+  "doa": "rahimahullah",
+  "cam": [
+   47.8,
+   30.2,
+   12000
+  ],
+  "hl": [
+   "368"
+  ],
+  "pts": {
+   "Basrah": [
+    47.8,
+    30.5
+   ]
+  },
+  "route": [
+   "Basrah"
+  ],
+  "star": "Basrah",
+  "off": {
+   "Basrah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

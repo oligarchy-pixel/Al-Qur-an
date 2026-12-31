@@ -1,0 +1,655 @@
+{
+ "v": 2,
+ "n": 426,
+ "slug": "ep426-al-aswad-bin-yazid",
+ "epLabel": "MUSIM 43 · EPISOD 426",
+ "epTitle": "Episod 426",
+ "seriesSub": "Musim keempat puluh tiga · ulama Tabi'in Iraq",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Aswad bin Yazid",
+  "sub": "rahimahullah · Lapan puluh kali haji dan umrah",
+  "medal": "الأسود بن يزيد",
+  "bioAr": "الأسود بن يزيد النخعي"
+ },
+ "fullname": "Abu 'Amr al-Aswad bin Yazid bin Qais an-Nakha'i al-Kufi",
+ "bio": [
+  [
+   "Nama",
+   "Al-Aswad bin Yazid"
+  ],
+  [
+   "Asal",
+   "Kufah"
+  ],
+  [
+   "Wafat",
+   "±75 H · Kufah"
+  ],
+  [
+   "Ibadah",
+   "80 kali haji dan umrah"
+  ],
+  [
+   "Anak saudara",
+   "Ibrahim an-Nakha'i"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+  "arSize": 54,
+  "latin": "Subhanallahi wa bihamdih",
+  "latinSize": 30,
+  "q": [
+   "Berpuasa",
+   "hingga tubuhnya",
+   "berubah warna."
+  ],
+  "globe": [
+   54.4,
+   27.0
+  ],
+  "points": [
+   [
+    44.4,
+    32.03
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Makkah · 80 kali haji dan umrah",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · berguru 'Aisyah",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · wafat ±75 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   27.0,
+   330
+  ],
+  [
+   12.2,
+   49.4,
+   29.52,
+   330
+  ],
+  [
+   13.6,
+   44.4,
+   32.48,
+   330
+  ],
+  [
+   14.8,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   41.4,
+   44.4,
+   32.48,
+   5700
+  ],
+  [
+   42.4,
+   42.11,
+   26.73,
+   1106
+  ],
+  [
+   43.6,
+   39.83,
+   21.87,
+   5500
+  ],
+  [
+   59.4,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   60.2,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   94.8,
+   42.0,
+   28.25,
+   1369
+  ],
+  [
+   95.6,
+   44.4,
+   32.48,
+   5400
+  ],
+  [
+   120,
+   44.4,
+   32.48,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "KELUARGA AN-NAKHA'",
+   "items": [
+    [
+     21.5,
+     "Kerabat 'Alqamah bin Qais"
+    ],
+    [
+     29.9,
+     "Bapa saudara Ibrahim an-Nakha'i"
+    ],
+    [
+     38.4,
+     "Keluarga ulama Kufah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "GURU-GURU",
+   "items": [
+    [
+     43.6,
+     "Murid Ibnu Mas'ud"
+    ],
+    [
+     48.2,
+     "Berguru juga kepada 'Aisyah"
+    ],
+    [
+     52.8,
+     "Meriwayatkan daripada 'Umar dan 'Ali"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HAJI DAN UMRAH",
+   "items": [
+    [
+     61.8,
+     "★ Dikatakan 80 kali haji dan umrah"
+    ],
+    [
+     69.1,
+     "Bertalbiah tanpa henti"
+    ],
+    [
+     76.4,
+     "Mencintai Baitullah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "PUASA",
+   "items": [
+    [
+     80.5,
+     "★ Berpuasa hingga tubuhnya berubah warna"
+    ],
+    [
+     85.5,
+     "Ditanya mengapa menyiksa diri"
+    ],
+    [
+     90.4,
+     "Jawabnya: aku mahu memuliakannya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Menangis ketika hampir wafat"
+    ],
+    [
+     98.8,
+     "Wafat di Kufah, sekitar 75 H"
+    ],
+    [
+     103.2,
+     "★ Teladan kesungguhan ibadah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±10 H",
+     "Lahir",
+     1
+    ],
+    [
+     "32 H",
+     "Wafat Ibnu Mas'ud"
+    ],
+    [
+     "58 H",
+     "Wafat 'Aisyah"
+    ],
+    [
+     "±75 H",
+     "Al-Aswad wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Abdullah bin Mas'ud|Kufah",
+    "'Aisyah binti Abi Bakr|Madinah"
+   ],
+   "murid": [
+    "Ibrahim an-Nakha'i|Kufah",
+    "'Abdurrahman bin al-Aswad (anaknya)|Kufah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Aswad bin Yazid dikatakan telah menunaikan haji dan umrah sebanyak lapan puluh kali, dan berpuasa hingga tubuhnya berubah warna.",
+   "src": "— Siyar A'lam an-Nubala' (adz-Dzahabi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA AL-ASWAD",
+   "ar": "إن الأمر جد",
+   "tr": "\"Sesungguhnya urusan (akhirat) ini adalah perkara yang bersungguh-sungguh.\"",
+   "src": "Al-Aswad bin Yazid (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "الْحَجُّ الْمَبْرُورُ|لَيْسَ لَهُ جَزَاءٌ إِلَّا الْجَنَّةُ",
+   "tr": "\"Haji yang mabrur tiada balasan baginya melainkan syurga.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "فقه الكوفة",
+     "Fiqh Kufah",
+     "Murid Ibnu Mas'ud",
+     0
+    ],
+    [
+     "حديث عائشة",
+     "Hadis 'Aisyah",
+     "Perawi",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Mencintai Baitullah",
+    "Bersungguh dalam ibadah",
+    "Keluarga yang mewarisi ilmu"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 10,
+  "end": 75,
+  "unit": "H",
+  "markers": [
+   [
+    10,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    75,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   10,
+   32,
+   58,
+   75
+  ],
+  "keys": [
+   [
+    0,
+    10
+   ],
+   [
+    21,
+    10
+   ],
+   [
+    34,
+    25
+   ],
+   [
+    43.6,
+    32
+   ],
+   [
+    61.8,
+    58
+   ],
+   [
+    80.5,
+    70
+   ],
+   [
+    94.5,
+    75
+   ],
+   [
+    120,
+    75
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama salaf"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا"
+  ],
+  "tr": [
+   "\"Dan kerana Allah, wajib atas manusia",
+   "mengerjakan haji ke Baitullah,",
+   "bagi yang mampu ke sana.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah Ali 'Imran, ayat 97",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 427",
+   "lines": [
+    "Faqih",
+    "Iraq"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Subhanallahi wa bihamdih**. / /\nBerpuasa hingga tubuhnya berubah warna."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh tiga, episod empat ratus dua puluh enam. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Aswad bin Yazid**, rahimahullah — lapan puluh kali haji dan umrah."
+  ],
+  [
+   "Keluarga an-nakha'",
+   "0:21–0:42",
+   "Beliau daripada keluarga an-Nakha' di Kufah, kerabat 'Alqamah dan bapa saudara Ibrahim an-Nakha'i."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±10 H: Lahir. 32 H: Wafat Ibnu Mas'ud. 58 H: Wafat 'Aisyah. ±75 H: Al-Aswad wafat."
+  ],
+  [
+   "Guru-guru",
+   "0:42–0:56",
+   "Beliau murid Ibnu Mas'ud, juga berguru kepada 'Aisyah, dan meriwayatkan daripada 'Umar dan 'Ali."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Abdullah bin Mas'ud, 'Aisyah binti Abi Bakr. Antara murid beliau: Ibrahim an-Nakha'i, 'Abdurrahman bin al-Aswad (anaknya)."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama salaf."
+  ],
+  [
+   "Haji dan umrah",
+   "1:00–1:20",
+   "Beliau dikatakan menunaikan haji dan umrah sebanyak lapan puluh kali."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Aswad bin Yazid dikatakan telah menunaikan haji dan umrah sebanyak lapan puluh kali, dan berpuasa hingga tubuhnya berubah warna."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Haji yang mabrur tiada balasan baginya melainkan syurga.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Puasa",
+   "1:20–1:34",
+   "Beliau berpuasa hingga tubuhnya berubah warna. Apabila ditanya, jawabnya: aku mahu memuliakan diriku di akhirat."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menangis ketika hampir wafat, dan wafat di Kufah sekitar tahun tujuh puluh lima Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Mencintai Baitullah 2. Bersungguh dalam ibadah 3. Keluarga yang mewarisi ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan kerana Allah, wajib atas manusia mengerjakan haji ke Baitullah, bagi yang mampu ke sana.\"* / /\nEpisod seterusnya: faqih Iraq."
+  ]
+ ],
+ "pron": "**al-Aswad** (al-As-wad), **Yazid** (Ya-zid), **an-Nakha'i** (an-Na-kha-'i).",
+ "notes": [
+  "Al-Aswad bin Yazid; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 74 atau 75 H.",
+  "Bilangan 80 kali haji dan umrah dinukil adz-Dzahabi; ada riwayat menyebut haji sahaja.",
+  "Hubungannya dengan 'Alqamah: 'Alqamah bapa saudaranya menurut sebahagian sumber; mohon disemak.",
+  "Hadis 'Haji mabrur tiada balasan melainkan syurga' riwayat al-Bukhari dan Muslim. Ayat Ali 'Imran 97."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Subhanallahi wa bihamdih 🤍\n\nTabi'in Kufah yang dikatakan menunaikan haji dan umrah lapan puluh kali.\n\nInilah Imam al-Aswad bin Yazid rahimahullah.\n\n\"Dan kerana Allah, wajib atas manusia mengerjakan haji ke Baitullah, bagi yang mampu ke sana.\" (Surah Ali 'Imran, ayat 97)\n\nSabda Rasulullah ﷺ: \"Haji yang mabrur tiada balasan baginya melainkan syurga.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 43 · Episod 426\nIkuti untuk episod seterusnya.\n\n#alaswadbinyazid #haji #kufah #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pencinta Baitullah: Imam al-Aswad bin Yazid rahimahullah",
+  "kapsyen": "Ucapkanlah: Subhanallahi wa bihamdih.\n\nSebermula di Kufah ada seorang alim bernama al-Aswad bin Yazid.\n\nSyahdan berulang-aliklah dia ke Baitullah, haji dan umrah lapan puluh kali.\n\nHatta puasanya hingga berubah warna tubuhnya.\n\n\"Dan kerana Allah, wajib atas manusia mengerjakan haji ke Baitullah, bagi yang mampu ke sana.\"\n\nMengenal Ulama Dunia · Musim 43 · Episod 426\n#alaswad #hikayatulama #mengenalulama #kufah #tabiin"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 426",
+  "ar": "الأسود بن يزيد النخعي",
+  "t1": "Imam ",
+  "t2": "al-Aswad bin Yazid",
+  "tag": "Pencinta Baitullah",
+  "years": "W. ±75 H",
+  "doa": "rahimahullah",
+  "cam": [
+   42.0,
+   26.43,
+   1376
+  ],
+  "hl": [
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Kufah": [
+    44.4,
+    32.03
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Kufah",
+   "Makkah",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Kufah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

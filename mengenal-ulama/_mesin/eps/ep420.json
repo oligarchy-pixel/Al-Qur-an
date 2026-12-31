@@ -1,0 +1,631 @@
+{
+ "v": 2,
+ "n": 420,
+ "slug": "ep420-salim-bin-abdillah-bin-umar",
+ "epLabel": "MUSIM 42 · EPISOD 420",
+ "epTitle": "Episod 420",
+ "seriesSub": "Musim keempat puluh dua · fuqaha Kota Madinah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Salim bin 'Abdillah",
+  "sub": "rahimahullah · Cucu 'Umar al-Faruq",
+  "medal": "سالم بن عبد الله",
+  "bioAr": "سالم بن عبد الله بن عمر"
+ },
+ "fullname": "Abu 'Umar Salim bin 'Abdillah bin 'Umar bin al-Khaththab al-'Adawi al-Madani",
+ "bio": [
+  [
+   "Nama",
+   "Salim bin 'Abdillah"
+  ],
+  [
+   "Lahir",
+   "Zaman 'Utsman · Madinah"
+  ],
+  [
+   "Wafat",
+   "106 H · Madinah"
+  ],
+  [
+   "Ayah",
+   "'Abdullah bin 'Umar"
+  ],
+  [
+   "Datuk",
+   "'Umar bin al-Khaththab"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Malu meminta",
+   "selain kepada Allah",
+   "di rumah-Nya."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Bersama Ibnu 'Umar · belajar",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.83,
+    21.42
+   ],
+   "label": "Ka'bah · bertemu khalifah Hisyam",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · wafat 106 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   61.8,
+   39.83,
+   21.87,
+   5600
+  ],
+  [
+   94,
+   39.83,
+   21.87,
+   6000
+  ],
+  [
+   94.8,
+   39.72,
+   22.95,
+   2965
+  ],
+  [
+   95.6,
+   39.61,
+   24.92,
+   5400
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "CUCU 'UMAR",
+   "items": [
+    [
+     21.5,
+     "Lahir di Madinah, zaman 'Utsman"
+    ],
+    [
+     29.9,
+     "Ayahnya 'Abdullah bin 'Umar"
+    ],
+    [
+     38.4,
+     "Paling mirip datuknya, 'Umar"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AYAHNYA",
+   "items": [
+    [
+     43.6,
+     "Belajar daripada ayahnya, Ibnu 'Umar"
+    ],
+    [
+     48.2,
+     "Salah seorang tujuh fuqaha Madinah"
+    ],
+    [
+     52.8,
+     "Hidup sederhana dan zuhud"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "DI DALAM KA'BAH",
+   "items": [
+    [
+     61.8,
+     "★ Khalifah Hisyam berkata: mintalah hajatmu"
+    ],
+    [
+     69.1,
+     "Salim menjawab: aku malu meminta selain Allah"
+    ],
+    [
+     76.4,
+     "Di rumah Allah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "DI LUAR KA'BAH",
+   "items": [
+    [
+     80.5,
+     "Hisyam bertanya lagi di luar"
+    ],
+    [
+     85.5,
+     "Hajat dunia atau akhirat?"
+    ],
+    [
+     90.4,
+     "★ Aku tidak pernah meminta dunia daripada Pemiliknya"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Madinah, 106 H"
+    ],
+    [
+     98.8,
+     "Hisyam sendiri menyembahyangkannya"
+    ],
+    [
+     103.2,
+     "★ Warisan zuhud keluarga 'Umar"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±30 H",
+     "Lahir di Madinah",
+     1
+    ],
+    [
+     "73 H",
+     "Wafat Ibnu 'Umar"
+    ],
+    [
+     "105 H",
+     "Hisyam menjadi khalifah"
+    ],
+    [
+     "106 H",
+     "Salim wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Abdullah bin 'Umar (ayahnya)|Madinah",
+    "'Aisyah dan Abu Hurairah|Madinah"
+   ],
+   "murid": [
+    "Ibnu Syihab az-Zuhri|Madinah",
+    "Musa bin 'Uqbah|Madinah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Di dalam Ka'bah, khalifah Hisyam berkata kepada Salim: Mintalah hajatmu. Salim menjawab: Aku malu meminta kepada selain Allah di rumah Allah.",
+   "src": "— Siyar A'lam an-Nubala' (adz-Dzahabi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA SALIM",
+   "ar": "إني أستحيي من الله أن أسأل في بيته غيره",
+   "tr": "\"Sesungguhnya aku malu kepada Allah untuk meminta kepada selain-Nya di rumah-Nya.\"",
+   "src": "Salim bin 'Abdillah"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "لَوْ أَنَّكُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ|لَرَزَقَكُمْ كَمَا يَرْزُقُ الطَّيْرَ",
+   "tr": "\"Sekiranya kamu bertawakal kepada Allah dengan sebenar-benarnya, nescaya Dia memberi rezeki kepadamu sebagaimana Dia memberi rezeki kepada burung.\"",
+   "src": "— Hadis riwayat at-Tirmizi dan Ibnu Majah"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "فقه المدينة",
+     "Fiqh Madinah",
+     "Tujuh fuqaha",
+     0
+    ],
+    [
+     "حديث ابن عمر",
+     "Hadis Ibnu 'Umar",
+     "Silsilah emas",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Bergantung hanya kepada Allah",
+    "Izzah orang berilmu di hadapan penguasa",
+    "Zuhud warisan keluarga"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 30,
+  "end": 106,
+  "unit": "H",
+  "markers": [
+   [
+    30,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    106,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   30,
+   73,
+   105,
+   106
+  ],
+  "keys": [
+   [
+    0,
+    30
+   ],
+   [
+    21,
+    30
+   ],
+   [
+    34,
+    50
+   ],
+   [
+    43.6,
+    73
+   ],
+   [
+    61.8,
+    95
+   ],
+   [
+    80.5,
+    105
+   ],
+   [
+    94.5,
+    106
+   ],
+   [
+    120,
+    106
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Madinah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ"
+  ],
+  "tr": [
+   "\"Dan sesiapa bertawakal",
+   "kepada Allah,",
+   "Dialah yang mencukupinya.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah ath-Thalaq, ayat 3",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 421",
+   "lines": [
+    "Mata rantai",
+    "silsilah emas"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nMalu meminta selain kepada Allah di rumah-Nya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh dua, episod empat ratus dua puluh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Salim bin 'Abdillah**, rahimahullah — cucu 'Umar al-Faruq."
+  ],
+  [
+   "Cucu 'umar",
+   "0:21–0:42",
+   "Beliau lahir di Madinah pada zaman 'Utsman. Ayahnya 'Abdullah bin 'Umar, dan beliaulah yang paling mirip datuknya, 'Umar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±30 H: Lahir di Madinah. 73 H: Wafat Ibnu 'Umar. 105 H: Hisyam menjadi khalifah. 106 H: Salim wafat."
+  ],
+  [
+   "Murid ayahnya",
+   "0:42–0:56",
+   "Beliau belajar daripada ayahnya, menjadi salah seorang tujuh fuqaha Madinah, dan hidup sederhana."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Abdullah bin 'Umar (ayahnya), 'Aisyah dan Abu Hurairah. Antara murid beliau: Ibnu Syihab az-Zuhri, Musa bin 'Uqbah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Madinah."
+  ],
+  [
+   "Di dalam ka'bah",
+   "1:00–1:20",
+   "Di dalam Ka'bah, khalifah Hisyam berkata, mintalah hajatmu. Salim menjawab, aku malu meminta selain Allah di rumah-Nya."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Di dalam Ka'bah, khalifah Hisyam berkata kepada Salim: Mintalah hajatmu. Salim menjawab: Aku malu meminta kepada selain Allah di rumah Allah."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sekiranya kamu bertawakal kepada Allah dengan sebenar-benarnya, nescaya Dia memberi rezeki kepadamu sebagaimana Dia memberi rezeki kepada burung.\" (Hadis riwayat at-Tirmizi dan Ibnu Majah)"
+  ],
+  [
+   "Di luar ka'bah",
+   "1:20–1:34",
+   "Di luar, Hisyam bertanya lagi. Salim berkata, aku tidak pernah meminta dunia daripada Pemiliknya, bagaimana pula daripada yang bukan pemiliknya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Madinah pada tahun seratus enam Hijrah, dan Hisyam sendiri menyembahyangkannya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Bergantung hanya kepada Allah 2. Izzah orang berilmu di hadapan penguasa 3. Zuhud warisan keluarga"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan sesiapa bertawakal kepada Allah, Dialah yang mencukupinya.\"* / /\nEpisod seterusnya: mata rantai silsilah emas."
+  ]
+ ],
+ "pron": "**Salim** (Sa-lim), **al-Faruq** (al-Fa-ruq), **Hisyam** (Hi-syam).",
+ "notes": [
+  "Salim bin 'Abdillah bin 'Umar; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 106 H.",
+  "Kisah bersama Hisyam di Ka'bah dinukil dalam Siyar dan Wafayat al-A'yan.",
+  "Hadis tentang tawakkal riwayat at-Tirmizi. Ayat ath-Thalaq 3."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nCucu 'Umar yang malu meminta hajat kepada khalifah di dalam Ka'bah.\n\nInilah Imam Salim bin 'Abdillah rahimahullah.\n\n\"Dan sesiapa bertawakal kepada Allah, Dialah yang mencukupinya.\" (Surah ath-Thalaq, ayat 3)\n\nSabda Rasulullah ﷺ: \"Sekiranya kamu bertawakal kepada Allah dengan sebenar-benarnya, nescaya Dia memberi rezeki kepadamu sebagaimana Dia memberi rezeki kepada burung.\" (Hadis riwayat at-Tirmizi dan Ibnu Majah)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 42 · Episod 420\nIkuti untuk episod seterusnya.\n\n#salimbinabdillah #fuqahamadinah #zuhud #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Cucu al-Faruq di Dalam Ka'bah: Imam Salim bin 'Abdillah rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di Madinah lahirlah Salim, cucu 'Umar al-Faruq.\n\nSyahdan berkata khalifah di dalam Ka'bah: mintalah hajatmu.\n\nHatta jawabnya: aku malu meminta selain Allah di rumah-Nya.\n\n\"Dan sesiapa bertawakal kepada Allah, Dialah yang mencukupinya.\"\n\nMengenal Ulama Dunia · Musim 42 · Episod 420\n#salim #hikayatulama #mengenalulama #madinah #tabiin"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 420",
+  "ar": "سالم بن عبد الله بن عمر",
+  "t1": "Imam ",
+  "t2": "Salim bin 'Abdillah",
+  "tag": "Cucu al-Faruq di Dalam Ka'bah",
+  "years": "W. 106 H",
+  "doa": "rahimahullah",
+  "cam": [
+   39.72,
+   22.64,
+   6969
+  ],
+  "hl": [
+   "682"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Makkah": [
+    39.83,
+    21.42
+   ]
+  },
+  "route": [
+   "Madinah",
+   "Makkah"
+  ],
+  "star": "Makkah",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ],
+   "Makkah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}

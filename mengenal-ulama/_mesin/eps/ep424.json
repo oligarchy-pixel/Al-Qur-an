@@ -1,0 +1,655 @@
+{
+ "v": 2,
+ "n": 424,
+ "slug": "ep424-alqamah-bin-qais",
+ "epLabel": "MUSIM 43 · EPISOD 424",
+ "epTitle": "Episod 424",
+ "seriesSub": "Musim keempat puluh tiga · ulama Tabi'in Iraq",
+ "name": {
+  "t1": "Imam ",
+  "t2": "'Alqamah bin Qais",
+  "sub": "rahimahullah · Murid terbaik Ibnu Mas'ud",
+  "medal": "علقمة بن قيس",
+  "bioAr": "علقمة بن قيس النخعي"
+ },
+ "fullname": "Abu Syibl 'Alqamah bin Qais bin 'Abdillah an-Nakha'i al-Kufi",
+ "bio": [
+  [
+   "Nama",
+   "'Alqamah bin Qais"
+  ],
+  [
+   "Lahir",
+   "Zaman Nabi ﷺ · Yaman"
+  ],
+  [
+   "Wafat",
+   "±62 H · Kufah"
+  ],
+  [
+   "Guru",
+   "'Abdullah bin Mas'ud"
+  ],
+  [
+   "Kabilah",
+   "An-Nakha'"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Apa yang aku tahu,",
+   "'Alqamah",
+   "juga tahu."
+  ],
+  "globe": [
+   54.2,
+   10.3
+  ],
+  "points": [
+   [
+    44.2,
+    15.35
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.2,
+    15.35
+   ],
+   "label": "Yaman · asal kabilah an-Nakha'",
+   "hl": "887"
+  },
+  "b": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · menetap",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · bertemu para sahabat",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    44.4,
+    32.03
+   ],
+   "label": "Kufah · wafat ±62 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.2,
+   10.3,
+   330
+  ],
+  [
+   12.2,
+   49.2,
+   12.82,
+   330
+  ],
+  [
+   13.6,
+   44.2,
+   15.8,
+   330
+  ],
+  [
+   14.8,
+   44.2,
+   15.8,
+   5600
+  ],
+  [
+   41.4,
+   44.2,
+   15.8,
+   5700
+  ],
+  [
+   42.4,
+   44.3,
+   23.69,
+   802
+  ],
+  [
+   43.6,
+   44.4,
+   32.48,
+   5500
+  ],
+  [
+   59.4,
+   44.4,
+   32.48,
+   5600
+  ],
+  [
+   60.2,
+   42.0,
+   28.25,
+   1369
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   94.8,
+   42.0,
+   28.25,
+   1369
+  ],
+  [
+   95.6,
+   44.4,
+   32.48,
+   5400
+  ],
+  [
+   120,
+   44.4,
+   32.48,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "DARI AN-NAKHA'",
+   "items": [
+    [
+     21.5,
+     "Lahir pada zaman Nabi ﷺ"
+    ],
+    [
+     29.9,
+     "Kabilah an-Nakha' dari Yaman"
+    ],
+    [
+     38.4,
+     "Menetap di Kufah"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID IBNU MAS'UD",
+   "items": [
+    [
+     43.6,
+     "★ Murid paling rapat Ibnu Mas'ud"
+    ],
+    [
+     48.2,
+     "Mirip gurunya dalam akhlak dan solat"
+    ],
+    [
+     52.8,
+     "Ibnu Mas'ud: apa yang aku tahu, 'Alqamah juga tahu"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SUARA AL-QUR'AN",
+   "items": [
+    [
+     61.8,
+     "★ Suaranya merdu membaca al-Qur'an"
+    ],
+    [
+     69.1,
+     "Ibnu Mas'ud memintanya membaca"
+    ],
+    [
+     76.4,
+     "Mengkhatam al-Qur'an setiap lima hari"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MENJAUHI JAWATAN",
+   "items": [
+    [
+     80.5,
+     "Menolak jawatan dan kemasyhuran"
+    ],
+    [
+     85.5,
+     "Tidak suka orang berjalan di belakangnya"
+    ],
+    [
+     90.4,
+     "Hidup sederhana"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Guru Ibrahim an-Nakha'i dan asy-Sya'bi"
+    ],
+    [
+     98.8,
+     "Wafat di Kufah, sekitar 62 H"
+    ],
+    [
+     103.2,
+     "★ Asas mazhab fiqh Kufah"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±10 H",
+     "Lahir",
+     1
+    ],
+    [
+     "32 H",
+     "Wafat Ibnu Mas'ud"
+    ],
+    [
+     "37 H",
+     "Perang Shiffin"
+    ],
+    [
+     "±62 H",
+     "'Alqamah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "'Abdullah bin Mas'ud|Kufah",
+    "'Umar, 'Utsman dan 'Ali|Madinah"
+   ],
+   "murid": [
+    "Ibrahim an-Nakha'i|Kufah",
+    "'Amir asy-Sya'bi|Kufah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "'Abdullah bin Mas'ud berkata: Tidak ada sesuatu yang aku baca dan aku ketahui melainkan 'Alqamah juga membaca dan mengetahuinya.",
+   "src": "— Siyar A'lam an-Nubala' (adz-Dzahabi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IBNU MAS'UD",
+   "ar": "ما أقرأ شيئا ولا أعلمه إلا علقمة يقرؤه ويعلمه",
+   "tr": "\"Tidak ada yang aku baca dan aku ketahui melainkan 'Alqamah juga membaca dan mengetahuinya.\"",
+   "src": "'Abdullah bin Mas'ud"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+   "tr": "\"Sebaik-baik kamu ialah orang yang belajar al-Qur'an dan mengajarkannya.\"",
+   "src": "— Hadis riwayat al-Bukhari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "فقه ابن مسعود",
+     "Fiqh Ibnu Mas'ud",
+     "Pewaris utama",
+     0
+    ],
+    [
+     "قراءة ابن مسعود",
+     "Qiraat Ibnu Mas'ud",
+     "Perawi",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Murid yang mewarisi guru sepenuhnya",
+    "Mencintai al-Qur'an",
+    "Menjauhi kemasyhuran"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 10,
+  "end": 62,
+  "unit": "H",
+  "markers": [
+   [
+    10,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    62,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   10,
+   32,
+   37,
+   62
+  ],
+  "keys": [
+   [
+    0,
+    10
+   ],
+   [
+    21,
+    10
+   ],
+   [
+    34,
+    25
+   ],
+   [
+    43.6,
+    32
+   ],
+   [
+    61.8,
+    37
+   ],
+   [
+    80.5,
+    50
+   ],
+   [
+    94.5,
+    62
+   ],
+   [
+    120,
+    62
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama salaf"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ"
+  ],
+  "tr": [
+   "\"Dan sesungguhnya Kami",
+   "telah memudahkan al-Qur'an",
+   "untuk peringatan.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Qamar, ayat 17",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 425",
+   "lines": [
+    "Anak angkat",
+    "'Aisyah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nApa yang aku tahu, 'Alqamah juga tahu."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh tiga — Ulama Tabi'in Iraq — episod empat ratus dua puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam 'Alqamah bin Qais**, rahimahullah — murid terbaik Ibnu Mas'ud."
+  ],
+  [
+   "Dari an-nakha'",
+   "0:21–0:42",
+   "Beliau lahir pada zaman Nabi ﷺ, daripada kabilah an-Nakha' dari Yaman, lalu menetap di Kufah."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±10 H: Lahir. 32 H: Wafat Ibnu Mas'ud. 37 H: Perang Shiffin. ±62 H: 'Alqamah wafat."
+  ],
+  [
+   "Murid ibnu mas'ud",
+   "0:42–0:56",
+   "Beliau murid paling rapat Ibnu Mas'ud, mirip gurunya dalam akhlak dan solat."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: 'Abdullah bin Mas'ud, 'Umar, 'Utsman dan 'Ali. Antara murid beliau: Ibrahim an-Nakha'i, 'Amir asy-Sya'bi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama salaf."
+  ],
+  [
+   "Suara al-qur'an",
+   "1:00–1:20",
+   "Suaranya merdu membaca al-Qur'an, dan Ibnu Mas'ud memintanya membaca. Beliau mengkhatam al-Qur'an setiap lima hari."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "'Abdullah bin Mas'ud berkata: Tidak ada sesuatu yang aku baca dan aku ketahui melainkan 'Alqamah juga membaca dan mengetahuinya."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sebaik-baik kamu ialah orang yang belajar al-Qur'an dan mengajarkannya.\" (Hadis riwayat al-Bukhari)"
+  ],
+  [
+   "Menjauhi jawatan",
+   "1:20–1:34",
+   "Beliau menolak jawatan dan kemasyhuran, dan tidak suka orang berjalan di belakangnya."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau guru Ibrahim an-Nakha'i, dan wafat di Kufah sekitar tahun enam puluh dua Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Murid yang mewarisi guru sepenuhnya 2. Mencintai al-Qur'an 3. Menjauhi kemasyhuran"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"* / /\nEpisod seterusnya: anak angkat 'Aisyah."
+  ]
+ ],
+ "pron": "**'Alqamah** ('Al-qa-mah), **an-Nakha'i** (an-Na-kha-'i), **Kufah** (Ku-fah).",
+ "notes": [
+  "'Alqamah bin Qais; lahir pada zaman Nabi ﷺ (garis masa menggunakan anggaran); wafat 61 atau 62 H.",
+  "Amalan khatam setiap lima hari dinukil dalam Siyar.",
+  "Hadis 'Sebaik-baik kamu ialah yang belajar al-Qur'an dan mengajarkannya' riwayat al-Bukhari. Ayat al-Qamar 17."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nMurid paling rapat Ibnu Mas'ud: apa yang aku tahu, 'Alqamah juga tahu.\n\nInilah Imam 'Alqamah bin Qais rahimahullah.\n\n\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\" (Surah al-Qamar, ayat 17)\n\nSabda Rasulullah ﷺ: \"Sebaik-baik kamu ialah orang yang belajar al-Qur'an dan mengajarkannya.\" (Hadis riwayat al-Bukhari)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 43 · Episod 424\nIkuti untuk episod seterusnya.\n\n#alqamahbinqais #ibnumasud #kufah #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Murid Terbaik Ibnu Mas'ud: Imam 'Alqamah bin Qais rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula dari kabilah an-Nakha' datanglah 'Alqamah bin Qais ke Kufah.\n\nSyahdan didampinginya Ibnu Mas'ud hingga mirip akhlak dan solatnya.\n\nHatta berkatalah sang guru: apa yang aku tahu, dia juga tahu.\n\n\"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan.\"\n\nMengenal Ulama Dunia · Musim 43 · Episod 424\n#alqamah #hikayatulama #mengenalulama #kufah #tabiin"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 424",
+  "ar": "علقمة بن قيس النخعي",
+  "t1": "Imam ",
+  "t2": "'Alqamah bin Qais",
+  "tag": "Murid Terbaik Ibnu Mas'ud",
+  "years": "W. ±62 H",
+  "doa": "rahimahullah",
+  "cam": [
+   42.0,
+   23.39,
+   1010
+  ],
+  "hl": [
+   "887",
+   "368",
+   "682"
+  ],
+  "pts": {
+   "Yaman": [
+    44.2,
+    15.35
+   ],
+   "Kufah": [
+    44.4,
+    32.03
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Yaman",
+   "Kufah",
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Yaman": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kufah": [
+    0,
+    30,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}

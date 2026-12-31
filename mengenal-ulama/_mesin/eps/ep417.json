@@ -1,0 +1,589 @@
+{
+ "v": 2,
+ "n": 417,
+ "slug": "ep417-kharijah-bin-zaid",
+ "epLabel": "MUSIM 42 · EPISOD 417",
+ "epTitle": "Episod 417",
+ "seriesSub": "Musim keempat puluh dua · fuqaha Kota Madinah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Kharijah bin Zaid",
+  "sub": "rahimahullah · Pewaris ilmu faraid",
+  "medal": "خارجة بن زيد",
+  "bioAr": "خارجة بن زيد بن ثابت"
+ },
+ "fullname": "Abu Zaid Kharijah bin Zaid bin Tsabit al-Anshari an-Najjari al-Madani",
+ "bio": [
+  [
+   "Nama",
+   "Kharijah bin Zaid"
+  ],
+  [
+   "Lahir",
+   "±29 H · Madinah"
+  ],
+  [
+   "Wafat",
+   "±100 H · Madinah"
+  ],
+  [
+   "Ayah",
+   "Zaid bin Tsabit"
+  ],
+  [
+   "Bidang",
+   "Faraid dan fatwa"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Mewarisi",
+   "ilmu faraid",
+   "daripada ayahnya."
+  ],
+  "globe": [
+   49.6,
+   19.5
+  ],
+  "points": [
+   [
+    39.61,
+    24.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · tempat lahir",
+   "hl": "682"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Rumah Zaid bin Tsabit · belajar",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Masjid Nabawi · berfatwa",
+   "hl": "682"
+  },
+  "d": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · wafat ±100 H",
+   "hl": "682"
+  }
+ },
+ "cams": [
+  [
+   0,
+   49.6,
+   19.5,
+   330
+  ],
+  [
+   12.2,
+   44.61,
+   21.98,
+   330
+  ],
+  [
+   13.6,
+   39.61,
+   24.92,
+   330
+  ],
+  [
+   14.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   41.4,
+   39.61,
+   24.92,
+   5700
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   61.8,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   94,
+   39.61,
+   24.92,
+   6000
+  ],
+  [
+   120,
+   39.61,
+   24.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ZAID",
+   "items": [
+    [
+     21.5,
+     "Lahir di Madinah, zaman 'Utsman"
+    ],
+    [
+     29.9,
+     "Ayahnya Zaid bin Tsabit, penulis wahyu"
+    ],
+    [
+     38.4,
+     "Keluarga Anshar Bani Najjar"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "ILMU FARAID",
+   "items": [
+    [
+     43.6,
+     "★ Mewarisi ilmu faraid ayahnya"
+    ],
+    [
+     48.2,
+     "Pembahagian pusaka dengan teliti"
+    ],
+    [
+     52.8,
+     "Rujukan Madinah dalam faraid"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "TUJUH FUQAHA",
+   "items": [
+    [
+     61.8,
+     "Salah seorang tujuh fuqaha Madinah"
+    ],
+    [
+     69.1,
+     "Fatwa Madinah kembali kepada mereka"
+    ],
+    [
+     76.4,
+     "Bersama Sa'id, 'Urwah dan al-Qasim"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "MENULIS PUSAKA",
+   "items": [
+    [
+     80.5,
+     "★ Menulis dokumen pembahagian pusaka"
+    ],
+    [
+     85.5,
+     "Untuk orang ramai"
+    ],
+    [
+     90.4,
+     "Tanpa mengambil upah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Pendiam dan tawaduk"
+    ],
+    [
+     98.8,
+     "Wafat di Madinah, sekitar 100 H"
+    ],
+    [
+     103.2,
+     "★ Penjaga warisan Zaid bin Tsabit"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±29 H",
+     "Lahir di Madinah",
+     1
+    ],
+    [
+     "±45 H",
+     "Wafat Zaid bin Tsabit"
+    ],
+    [
+     "94 H",
+     "Wafat Sa'id dan 'Urwah"
+    ],
+    [
+     "±100 H",
+     "Kharijah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Zaid bin Tsabit (ayahnya)|Madinah",
+    "Usamah bin Zaid|Madinah"
+   ],
+   "murid": [
+    "Abu az-Zinad|Madinah",
+    "Ibnu Syihab az-Zuhri|Madinah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Kharijah bin Zaid mewarisi ilmu faraid daripada ayahnya, Zaid bin Tsabit, dan menulis dokumen pembahagian pusaka untuk orang ramai.",
+   "src": "— Ath-Thabaqat al-Kubra (Ibnu Sa'd)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "SABDA NABI ﷺ TENTANG ZAID",
+   "ar": "أفرضكم زيد",
+   "tr": "\"Yang paling mengetahui faraid antara kamu ialah Zaid.\"",
+   "src": "Hadis riwayat at-Tirmizi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "أَلْحِقُوا الْفَرَائِضَ بِأَهْلِهَا|فَمَا بَقِيَ فَهُوَ لِأَوْلَى رَجُلٍ ذَكَرٍ",
+   "tr": "\"Berikanlah bahagian-bahagian pusaka kepada yang berhak, dan bakinya untuk lelaki yang paling dekat.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الفرائض",
+     "Al-Fara'idh",
+     "Ilmu pusaka",
+     0
+    ],
+    [
+     "فقه المدينة",
+     "Fiqh Madinah",
+     "Tujuh fuqaha",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Anak yang mewarisi ilmu ayah",
+    "Ilmu faraid menjaga hak manusia",
+    "Berkhidmat tanpa upah"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 29,
+  "end": 100,
+  "unit": "H",
+  "markers": [
+   [
+    29,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    100,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   29,
+   94,
+   100
+  ],
+  "keys": [
+   [
+    0,
+    29
+   ],
+   [
+    21,
+    29
+   ],
+   [
+    34,
+    45
+   ],
+   [
+    43.6,
+    60
+   ],
+   [
+    61.8,
+    80
+   ],
+   [
+    80.5,
+    94
+   ],
+   [
+    94.5,
+    100
+   ],
+   [
+    120,
+    100
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Madinah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يُوصِيكُمُ اللَّهُ فِي أَوْلَادِكُمْ"
+  ],
+  "tr": [
+   "\"Allah mewasiatkan kepadamu",
+   "tentang (pembahagian pusaka)",
+   "untuk anak-anakmu.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nisa', ayat 11",
+  "ruj": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 418",
+   "lines": [
+    "Guru khalifah",
+    "'Umar bin 'Abd al-'Aziz"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nMewarisi ilmu faraid daripada ayahnya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh dua, episod empat ratus tujuh belas. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Kharijah bin Zaid**, rahimahullah — pewaris ilmu faraid."
+  ],
+  [
+   "Anak zaid",
+   "0:21–0:42",
+   "Beliau lahir di Madinah pada zaman 'Utsman. Ayahnya Zaid bin Tsabit, penulis wahyu, daripada keluarga Anshar Bani Najjar."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±29 H: Lahir di Madinah. ±45 H: Wafat Zaid bin Tsabit. 94 H: Wafat Sa'id dan 'Urwah. ±100 H: Kharijah wafat."
+  ],
+  [
+   "Ilmu faraid",
+   "0:42–0:56",
+   "Beliau mewarisi ilmu faraid ayahnya, pembahagian pusaka dengan teliti, dan menjadi rujukan Madinah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Zaid bin Tsabit (ayahnya), Usamah bin Zaid. Antara murid beliau: Abu az-Zinad, Ibnu Syihab az-Zuhri."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Madinah."
+  ],
+  [
+   "Tujuh fuqaha",
+   "1:00–1:20",
+   "Beliau salah seorang tujuh fuqaha Madinah, bersama Sa'id, 'Urwah dan al-Qasim."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Kharijah bin Zaid mewarisi ilmu faraid daripada ayahnya, Zaid bin Tsabit, dan menulis dokumen pembahagian pusaka untuk orang ramai."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Berikanlah bahagian-bahagian pusaka kepada yang berhak, dan bakinya untuk lelaki yang paling dekat.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Menulis pusaka",
+   "1:20–1:34",
+   "Beliau menulis dokumen pembahagian pusaka untuk orang ramai, tanpa mengambil upah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau pendiam dan tawaduk, dan wafat di Madinah sekitar tahun seratus Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Anak yang mewarisi ilmu ayah 2. Ilmu faraid menjaga hak manusia 3. Berkhidmat tanpa upah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Allah mewasiatkan kepadamu tentang (pembahagian pusaka) untuk anak-anakmu.\"* / /\nEpisod seterusnya: guru khalifah 'Umar bin 'Abd al-'Aziz."
+  ]
+ ],
+ "pron": "**Kharijah** (Kha-ri-jah), **faraid** (fa-ra-id), **Bani Najjar** (Ba-ni Naj-jar).",
+ "notes": [
+  "Kharijah bin Zaid; lahir sekitar 29 H; wafat 99 atau 100 H di Madinah.",
+  "Tahun wafat Zaid bin Tsabit diperselisihkan (45 H atau lain); garis masa menggunakan anggaran.",
+  "Hadis 'Berikanlah bahagian pusaka kepada yang berhak…' riwayat al-Bukhari dan Muslim. Ayat an-Nisa' 11."
+ ],
+ "refs": "Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nAnak Zaid bin Tsabit yang mewarisi ilmu faraid, salah seorang tujuh fuqaha Madinah.\n\nInilah Imam Kharijah bin Zaid rahimahullah.\n\n\"Allah mewasiatkan kepadamu tentang (pembahagian pusaka) untuk anak-anakmu.\" (Surah an-Nisa', ayat 11)\n\nSabda Rasulullah ﷺ: \"Berikanlah bahagian-bahagian pusaka kepada yang berhak, dan bakinya untuk lelaki yang paling dekat.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Ath-Thabaqat al-Kubra (Ibnu Sa'd); Hilyah al-Auliya' (Abu Nu'aim); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 42 · Episod 417\nIkuti untuk episod seterusnya.\n\n#kharijahbinzaid #fuqahamadinah #faraid #tabiin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pewaris Ilmu Faraid: Imam Kharijah bin Zaid rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Madinah lahirlah Kharijah, anak Zaid bin Tsabit penulis wahyu.\n\nSyahdan diwarisinya ilmu faraid daripada ayahnya.\n\nHatta ditulisnya pembahagian pusaka orang ramai tanpa upah.\n\n\"Allah mewasiatkan kepadamu tentang (pembahagian pusaka) untuk anak-anakmu.\"\n\nMengenal Ulama Dunia · Musim 42 · Episod 417\n#kharijah #hikayatulama #mengenalulama #madinah #tabiin"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 417",
+  "ar": "خارجة بن زيد بن ثابت",
+  "t1": "Imam ",
+  "t2": "Kharijah bin Zaid",
+  "tag": "Pewaris Ilmu Faraid",
+  "years": "±29 – 100 H",
+  "doa": "rahimahullah",
+  "cam": [
+   39.61,
+   24.17,
+   12000
+  ],
+  "hl": [
+   "682"
+  ],
+  "pts": {
+   "Madinah": [
+    39.61,
+    24.47
+   ]
+  },
+  "route": [
+   "Madinah"
+  ],
+  "star": "Madinah",
+  "off": {
+   "Madinah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
