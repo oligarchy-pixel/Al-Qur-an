@@ -21,4 +21,4 @@ cd "$M/.." && git add "$SLUG" "_mesin/eps/ep$NN.json" && git commit -qm "Tambah 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_019tAwoDVQWprbX8Q5jzzUHP"
 for i in 1 2 3 4; do git push -q origin ccr-09725a23-2ssiq1 && break || sleep $((i*2)); done
-git log --oneline -1; rm -rf "$F"; echo DONE $SLUG
+git log --oneline -1; rm -rf "$F" "$KERJA/sfx$NN.wav" "$KERJA/nk$NN"; echo DONE $SLUG

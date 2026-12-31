@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 383. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 408. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -391,6 +391,31 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 381 | Hikayat Haruman Negeri Syam: Ahmad bin Abi al-Hawari rahimahullah |
 | 382 | Hikayat Tiga Puluh Tahun Istighfar: Sari as-Saqathi rahimahullah |
 | 383 | Hikayat Pemidato Harapan: Yahya bin Mu'adz ar-Razi rahimahullah |
+| 384 | Hikayat Penghimpun Fiqh Imam Ahmad: Abu Bakr al-Khallal rahimahullah |
+| 385 | Hikayat Kitab Kecil yang Selamat: Imam al-Khiraqi rahimahullah |
+| 386 | Hikayat Qadhi yang Bersyarat: al-Qadhi Abu Ya'la rahimahullah |
+| 387 | Hikayat Penjaga Masa dari Baghdad: Imam Ibnu 'Aqil rahimahullah |
+| 388 | Hikayat Menteri yang Alim: al-Wazir Ibnu Hubairah rahimahullah |
+| 389 | Hikayat Hafizh dari Tanah Palestin: al-Hafizh 'Abdul Ghani al-Maqdisi rahimahullah |
+| 390 | Hikayat Ulama yang Wafat di Penjara: Ibnu Taimiyyah rahimahullah |
+| 391 | Hikayat Penulis Zad al-Ma'ad: Imam Ibnu al-Qayyim rahimahullah |
+| 392 | Hikayat Murid yang Digelar Muflih: Imam Ibnu Muflih rahimahullah |
+| 393 | Hikayat Penutup Muhaqqiq Mazhab: Syeikh Manshur al-Buhuti rahimahullah |
+| 394 | Hikayat Pengarang Akidah Ringkas: Imam ath-Thahawi rahimahullah |
+| 395 | Hikayat Imam al-Huda dari Samarkand: Imam Abu Manshur al-Maturidi rahimahullah |
+| 396 | Hikayat Utusan yang Tidak Tunduk: al-Qadhi al-Baqillani rahimahullah |
+| 397 | Hikayat Guru Akidah Naisabur: Imam Ibnu Furak rahimahullah |
+| 398 | Hikayat Tiang Agama dari Isfarayin: Imam Abu Ishaq al-Isfarayini rahimahullah |
+| 399 | Hikayat Hartawan Pembela Akidah: Imam 'Abdul Qahir al-Baghdadi rahimahullah |
+| 400 | Hikayat Penghimpun Akidah Bersanad: Imam al-Lalika'i rahimahullah |
+| 401 | Hikayat Penulis Ensiklopedia Agama: Imam asy-Syahrastani rahimahullah |
+| 402 | Hikayat Imam Usul dari Amid: Saifuddin al-Amidi rahimahullah |
+| 403 | Hikayat Pengarang Asas Sifat Dua Puluh: Imam as-Sanusi rahimahullah |
+| 404 | Hikayat Murid yang Tidak Melihat Gajah: Imam Yahya bin Yahya al-Laitsi rahimahullah |
+| 405 | Hikayat Pengemis di Pintu Imam Ahmad: Imam Baqi bin Makhlad rahimahullah |
+| 406 | Hikayat Orang Alim Andalus: Imam 'Abdul Malik bin Habib rahimahullah |
+| 407 | Hikayat Pensyarah al-Bukhari dari Andalus: Imam Ibnu Baththal rahimahullah |
+| 408 | Hikayat Pelita Para Raja: Imam Abu Bakr ath-Thurthusyi rahimahullah |
 
 ---
 
@@ -8451,4 +8476,529 @@ Maka tamatlah Musim 38. Semoga Allah merahmati mereka semua.
 
 Mengenal Ulama Dunia · Musim 38 · Episod 383
 #yahyabinmuadz #hikayatulama #mengenalulama #zuhud #taubat
+```
+
+## Episod 384: Abu Bakr al-Khallal
+
+**Judul:** Hikayat Penghimpun Fiqh Imam Ahmad: Abu Bakr al-Khallal rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Baghdad lahirlah Ahmad bin Muhammad, digelar al-Khallal.
+
+Syahdan mengembaralah dia mencari murid-murid Imam Ahmad di serata negeri.
+
+Hatta dihimpunnya jawapan sang imam, menjadi asas mazhabnya.
+
+"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?"
+
+Mengenal Ulama Dunia · Musim 39 · Episod 384
+#khallal #hikayatulama #mengenalulama #hanbali #baghdad
+```
+
+## Episod 385: Abu al-Qasim al-Khiraqi
+
+**Judul:** Hikayat Kitab Kecil yang Selamat: Imam al-Khiraqi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Baghdad ada seorang alim bernama 'Umar bin al-Husain al-Khiraqi.
+
+Syahdan terbakarlah rumahnya bersama karya-karyanya, hanya satu kitab kecil yang selamat.
+
+Hatta kitab kecil itu disyarah ratusan kali hingga kini.
+
+"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?"
+
+Mengenal Ulama Dunia · Musim 39 · Episod 385
+#khiraqi #hikayatulama #mengenalulama #hanbali #fiqh
+```
+
+## Episod 386: Al-Qadhi Abu Ya'la
+
+**Judul:** Hikayat Qadhi yang Bersyarat: al-Qadhi Abu Ya'la rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Baghdad lahirlah Muhammad bin al-Husain, digelar Abu Ya'la.
+
+Syahdan diminta menjadi qadhi istana, diterimanya dengan syarat tidak menghadap majlis raja.
+
+Hatta ditulisnya kitab hukum pemerintahan, rujukan zaman-berzaman.
+
+"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil."
+
+Mengenal Ulama Dunia · Musim 39 · Episod 386
+#abuyala #hikayatulama #mengenalulama #hanbali #baghdad
+```
+
+## Episod 387: Ibnu 'Aqil
+
+**Judul:** Hikayat Penjaga Masa dari Baghdad: Imam Ibnu 'Aqil rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Baghdad lahirlah 'Ali bin 'Aqil, yang tajam akalnya.
+
+Syahdan berkatalah dia: tiada halal bagiku mensia-siakan sesaat umurku.
+
+Hatta ditulisnya al-Funun, kitab yang dikatakan beratus-ratus jilid.
+
+"Demi masa! Sesungguhnya manusia benar-benar dalam kerugian."
+
+Mengenal Ulama Dunia · Musim 39 · Episod 387
+#ibnuaqil #hikayatulama #mengenalulama #masa #baghdad
+```
+
+## Episod 388: Al-Wazir Ibnu Hubairah
+
+**Judul:** Hikayat Menteri yang Alim: al-Wazir Ibnu Hubairah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di negeri Dur lahirlah Yahya bin Muhammad bin Hubairah.
+
+Syahdan diangkatlah dia menjadi wazir, tetapi rumahnya tetap majlis ilmu.
+
+Hatta dihimpunnya ulama empat mazhab membahaskan kitabnya.
+
+"Dan urusan mereka diputuskan dengan musyawarah sesama mereka."
+
+Mengenal Ulama Dunia · Musim 39 · Episod 388
+#ibnuhubairah #hikayatulama #mengenalulama #hanbali #baghdad
+```
+
+## Episod 389: Al-Hafizh 'Abdul Ghani al-Maqdisi
+
+**Judul:** Hikayat Hafizh dari Tanah Palestin: al-Hafizh 'Abdul Ghani al-Maqdisi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di Jamma'il, tanah Palestin, lahirlah 'Abdul Ghani ketika negeri dijajah.
+
+Syahdan berhijrahlah keluarganya ke Damsyik, lalu dia menuntut hadis hingga ke Ashbahan.
+
+Hatta ditulisnya 'Umdah al-Ahkam, dibaca penuntut hingga kini.
+
+"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya."
+
+Mengenal Ulama Dunia · Musim 39 · Episod 389
+#abdulghani #hikayatulama #mengenalulama #hadis #palestin
+```
+
+## Episod 390: Syaikhul Islam Ibnu Taimiyyah
+
+**Judul:** Hikayat Ulama yang Wafat di Penjara: Ibnu Taimiyyah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di Harran lahirlah Ahmad bin 'Abdil Halim, lalu keluarganya lari dari Mongol.
+
+Syahdan bangkitlah dia menyeru umat menentang musuh, dan turut serta di medan Syaqhab.
+
+Hatta dipenjarakan berkali-kali, namun tetap menulis hingga akhir hayatnya.
+
+"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah."
+
+Mengenal Ulama Dunia · Musim 39 · Episod 390
+#ibnutaimiyyah #hikayatulama #mengenalulama #damsyik #sejarah
+```
+
+## Episod 391: Ibnu al-Qayyim al-Jauziyyah
+
+**Judul:** Hikayat Penulis Zad al-Ma'ad: Imam Ibnu al-Qayyim rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di Damsyik lahirlah Muhammad, anak penjaga Madrasah al-Jauziyyah.
+
+Syahdan setialah dia bersama gurunya, hingga sama-sama dipenjara.
+
+Hatta ditulisnya Zad al-Ma'ad dalam perjalanan, bekal bagi umat.
+
+"Ingatlah, dengan mengingati Allah hati menjadi tenteram."
+
+Mengenal Ulama Dunia · Musim 39 · Episod 391
+#ibnulqayyim #hikayatulama #mengenalulama #hati #damsyik
+```
+
+## Episod 392: Ibnu Muflih
+
+**Judul:** Hikayat Murid yang Digelar Muflih: Imam Ibnu Muflih rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Baitul Maqdis lahirlah Muhammad bin Muflih, lalu menuntut ilmu di Damsyik.
+
+Syahdan berkatalah gurunya: engkau bukan anak Muflih, engkaulah Muflih.
+
+Hatta tiada yang lebih tahu mazhab Ahmad di zamannya.
+
+"Allah meninggikan orang beriman dan orang berilmu beberapa darjat."
+
+Mengenal Ulama Dunia · Musim 39 · Episod 392
+#ibnumuflih #hikayatulama #mengenalulama #hanbali #damsyik
+```
+
+## Episod 393: Syeikh Manshur al-Buhuti
+
+**Judul:** Hikayat Penutup Muhaqqiq Mazhab: Syeikh Manshur al-Buhuti rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di kampung Buhut lahirlah Manshur bin Yunus, lalu menuntut ilmu di al-Azhar.
+
+Syahdan menjadilah dia syeikh Hanabilah, mensyarah kitab-kitab mazhab.
+
+Hatta kitabnya menjadi pegangan fatwa hingga ke hari ini.
+
+Maka tamatlah Musim 39. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 39 · Episod 393
+#buhuti #hikayatulama #mengenalulama #hanbali #mesir
+```
+
+## Episod 394: Imam ath-Thahawi
+
+**Judul:** Hikayat Pengarang Akidah Ringkas: Imam ath-Thahawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di negeri Thaha lahirlah Ahmad bin Muhammad, anak saudara Imam al-Muzani.
+
+Syahdan didalaminya fiqh dan hadis, lalu ditulisnya akidah yang ringkas.
+
+Hatta akidahnya diterima dan disyarah oleh sekalian mazhab.
+
+"Katakanlah: Dialah Allah, Yang Maha Esa. Allah tempat bergantung segala sesuatu."
+
+Mengenal Ulama Dunia · Musim 40 · Episod 394
+#thahawi #hikayatulama #mengenalulama #akidah #mesir
+```
+
+## Episod 395: Imam Abu Manshur al-Maturidi
+
+**Judul:** Hikayat Imam al-Huda dari Samarkand: Imam Abu Manshur al-Maturidi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di Maturid, negeri Samarkand, ada seorang alim bernama Muhammad bin Muhammad.
+
+Syahdan dibelanya akidah Ahlus Sunnah dengan dalil naqli dan akal.
+
+Hatta dia dan al-Asy'ari menjadi dua imam akidah umat.
+
+"Tiada sesuatu pun yang serupa dengan-Nya; Dialah Yang Maha Mendengar, Maha Melihat."
+
+Mengenal Ulama Dunia · Musim 40 · Episod 395
+#maturidi #hikayatulama #mengenalulama #akidah #samarkand
+```
+
+## Episod 396: Al-Qadhi Abu Bakr al-Baqillani
+
+**Judul:** Hikayat Utusan yang Tidak Tunduk: al-Qadhi al-Baqillani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula diutuslah seorang alim bernama Abu Bakr al-Baqillani ke istana Rom.
+
+Syahdan dibina pintu rendah supaya dia tunduk, maka masuklah dia secara mengundur.
+
+Hatta terpeliharalah kehormatan Islam di hadapan raja.
+
+"Sekiranya manusia dan jin berhimpun untuk mendatangkan yang serupa al-Qur'an, mereka tidak akan mampu."
+
+Mengenal Ulama Dunia · Musim 40 · Episod 396
+#baqillani #hikayatulama #mengenalulama #akidah #baghdad
+```
+
+## Episod 397: Imam Ibnu Furak
+
+**Judul:** Hikayat Guru Akidah Naisabur: Imam Ibnu Furak rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di Ashbahan lahirlah Muhammad bin al-Hasan bin Furak.
+
+Syahdan dibina penduduk Naisabur madrasah untuknya, maka tersebarlah ilmunya.
+
+Hatta wafatlah dia diracun dalam perjalanan pulang.
+
+"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik."
+
+Mengenal Ulama Dunia · Musim 40 · Episod 397
+#ibnufurak #hikayatulama #mengenalulama #akidah #naisabur
+```
+
+## Episod 398: Abu Ishaq al-Isfarayini
+
+**Judul:** Hikayat Tiang Agama dari Isfarayin: Imam Abu Ishaq al-Isfarayini rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Isfarayin lahirlah Ibrahim bin Muhammad, digelar Rukn ad-Din.
+
+Syahdan dibina untuknya madrasah di Naisabur, tiada bandingannya.
+
+Hatta lahirlah daripadanya imam-imam seperti al-Baihaqi.
+
+"Allah menyaksikan tiada tuhan melainkan Dia, demikian juga para malaikat dan orang berilmu."
+
+Mengenal Ulama Dunia · Musim 40 · Episod 398
+#isfarayini #hikayatulama #mengenalulama #akidah #naisabur
+```
+
+## Episod 399: 'Abdul Qahir al-Baghdadi
+
+**Judul:** Hikayat Hartawan Pembela Akidah: Imam 'Abdul Qahir al-Baghdadi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula dari Baghdad berpindahlah seorang anak hartawan ke Naisabur.
+
+Syahdan dibelanjakannya harta untuk ulama, tiada mengambil upah mengajar.
+
+Hatta ditulisnya kitab yang membezakan golongan yang selamat.
+
+"Inilah jalan-Ku yang lurus, maka ikutilah ia, dan janganlah kamu mengikuti jalan-jalan lain."
+
+Mengenal Ulama Dunia · Musim 40 · Episod 399
+#abdulqahir #hikayatulama #mengenalulama #akidah #naisabur
+```
+
+## Episod 400: Imam al-Lalika'i
+
+**Judul:** Hikayat Penghimpun Akidah Bersanad: Imam al-Lalika'i rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula dari Thabaristan datanglah Hibatullah, digelar al-Lalika'i, ke Baghdad.
+
+Syahdan dihimpunnya akidah Ahlus Sunnah bab demi bab, dengan sanad yang bersambung.
+
+Hatta kitabnya menjadi rujukan akidah salaf hingga kini.
+
+"Dan berpegang teguhlah kamu semuanya dengan tali Allah, dan janganlah kamu berpecah."
+
+Mengenal Ulama Dunia · Musim 40 · Episod 400
+#lalikai #hikayatulama #mengenalulama #akidah #baghdad
+```
+
+## Episod 401: Imam asy-Syahrastani
+
+**Judul:** Hikayat Penulis Ensiklopedia Agama: Imam asy-Syahrastani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di Syahrastan lahirlah Muhammad bin 'Abdil Karim, lalu menuntut ilmu di Naisabur.
+
+Syahdan mengajarlah dia di Nizamiyyah Baghdad.
+
+Hatta ditulisnya kitab agama-agama dan aliran sedunia dengan adil.
+
+"Bagi kamu agama kamu, dan bagiku agamaku."
+
+Mengenal Ulama Dunia · Musim 40 · Episod 401
+#syahrastani #hikayatulama #mengenalulama #akidah #khurasan
+```
+
+## Episod 402: Saifuddin al-Amidi
+
+**Judul:** Hikayat Imam Usul dari Amid: Saifuddin al-Amidi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di negeri Amid lahirlah 'Ali bin Abi 'Ali, yang tajam fikirannya.
+
+Syahdan didengki orang di Mesir, maka berpindahlah dia ke Syam.
+
+Hatta berkatalah 'Izzuddin: kami belajar perbahasan daripadanya.
+
+"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?"
+
+Mengenal Ulama Dunia · Musim 40 · Episod 402
+#amidi #hikayatulama #mengenalulama #usul #damsyik
+```
+
+## Episod 403: Imam Muhammad bin Yusuf as-Sanusi
+
+**Judul:** Hikayat Pengarang Asas Sifat Dua Puluh: Imam as-Sanusi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di Tlemcen lahirlah Muhammad bin Yusuf as-Sanusi, keturunan Rasulullah ﷺ.
+
+Syahdan ditulisnya Umm al-Barahin, akidah yang ringkas lagi tersusun.
+
+Hatta sampailah kitabnya ke Tanah Melayu, menjadi asas Sifat Dua Puluh.
+
+Maka tamatlah Musim 40. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 40 · Episod 403
+#sanusi #hikayatulama #mengenalulama #akidah #sifat20
+```
+
+## Episod 404: Yahya bin Yahya al-Laitsi
+
+**Judul:** Hikayat Murid yang Tidak Melihat Gajah: Imam Yahya bin Yahya al-Laitsi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula dari Andalus berangkatlah Yahya bin Yahya ke Madinah menghadap Imam Malik.
+
+Syahdan lalulah seekor gajah, maka keluarlah sekalian murid, hanya dia yang tetap duduk.
+
+Hatta digelar sang imam akan dia: 'Aqil Andalus.
+
+"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?"
+
+Mengenal Ulama Dunia · Musim 41 · Episod 404
+#yahyabinyahya #hikayatulama #mengenalulama #andalus #maliki
+```
+
+## Episod 405: Baqi bin Makhlad
+
+**Judul:** Hikayat Pengemis di Pintu Imam Ahmad: Imam Baqi bin Makhlad rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula dari Cordoba berjalan kakilah Baqi bin Makhlad menuju Baghdad.
+
+Syahdan dilarang Imam Ahmad mengajar, maka menyamarlah dia sebagai pengemis di pintunya.
+
+Hatta terkumpul baginya tiga ratus hadis, dibawa pulang ke Andalus.
+
+"Sesiapa berhijrah di jalan Allah, nescaya dia mendapati di bumi tempat yang luas dan rezeki."
+
+Mengenal Ulama Dunia · Musim 41 · Episod 405
+#baqi #hikayatulama #mengenalulama #andalus #hadis
+```
+
+## Episod 406: 'Abdul Malik bin Habib
+
+**Judul:** Hikayat Orang Alim Andalus: Imam 'Abdul Malik bin Habib rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Ilbira dekat Granada lahirlah 'Abdul Malik bin Habib.
+
+Syahdan mengembaralah dia ke Madinah dan Mesir, lalu pulang mengajar di Cordoba.
+
+Hatta berkatalah orang: Yahya bijaknya Andalus, 'Abdul Malik alimnya.
+
+"Adakah sama orang yang mengetahui dengan orang yang tidak mengetahui?"
+
+Mengenal Ulama Dunia · Musim 41 · Episod 406
+#abdulmalik #hikayatulama #mengenalulama #andalus #maliki
+```
+
+## Episod 407: Ibnu Baththal
+
+**Judul:** Hikayat Pensyarah al-Bukhari dari Andalus: Imam Ibnu Baththal rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula di Cordoba lahirlah 'Ali bin Khalaf, digelar Ibnu Baththal.
+
+Syahdan runtuhlah khilafah Cordoba, maka berpindahlah dia dari kota ke kota.
+
+Hatta ditulisnya syarah Shahih al-Bukhari, dinukil ulama sesudahnya.
+
+"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah."
+
+Mengenal Ulama Dunia · Musim 41 · Episod 407
+#ibnubaththal #hikayatulama #mengenalulama #andalus #hadis
+```
+
+## Episod 408: Abu Bakr ath-Thurthusyi
+
+**Judul:** Hikayat Pelita Para Raja: Imam Abu Bakr ath-Thurthusyi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di Tortosa lahirlah Muhammad bin al-Walid, murid Abu al-Walid al-Baji.
+
+Syahdan menetaplah dia di Iskandariah, mengajar penuntut dari Andalus.
+
+Hatta ditulisnya Siraj al-Muluk, pelita nasihat bagi raja-raja.
+
+"Apabila kamu menghukum di antara manusia, hendaklah kamu menghukum dengan adil."
+
+Mengenal Ulama Dunia · Musim 41 · Episod 408
+#thurthusyi #hikayatulama #mengenalulama #andalus #nasihat
 ```
