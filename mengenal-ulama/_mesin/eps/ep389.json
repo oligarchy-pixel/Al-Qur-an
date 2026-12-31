@@ -1,0 +1,678 @@
+{
+ "v": 2,
+ "n": 389,
+ "slug": "ep389-al-hafizh-abdul-ghani-al-maqdisi",
+ "epLabel": "MUSIM 39 · EPISOD 389",
+ "epTitle": "Episod 389",
+ "seriesSub": "Musim ketiga puluh sembilan · penjaga Mazhab Hanbali",
+ "name": {
+  "t1": "al-Hafizh ",
+  "t2": "'Abdul Ghani al-Maqdisi",
+  "sub": "rahimahullah · Pengarang 'Umdah al-Ahkam",
+  "medal": "عبد الغني المقدسي",
+  "bioAr": "عبد الغني بن عبد الواحد المقدسي"
+ },
+ "fullname": "Taqiyyuddin Abu Muhammad 'Abdul Ghani bin 'Abdil Wahid al-Maqdisi al-Jamma'ili",
+ "bio": [
+  [
+   "Nama",
+   "'Abdul Ghani"
+  ],
+  [
+   "Lahir",
+   "541 H · Jamma'il"
+  ],
+  [
+   "Wafat",
+   "600 H · Kaherah"
+  ],
+  [
+   "Kitab",
+   "'Umdah al-Ahkam"
+  ],
+  [
+   "Kerabat",
+   "Ibnu Qudamah (sepupu)"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Lari dari tentera Salib,",
+   "menjadi",
+   "hafizh besar."
+  ],
+  "globe": [
+   45.2,
+   27.1
+  ],
+  "points": [
+   [
+    35.2,
+    32.15
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    35.2,
+    32.15
+   ],
+   "label": "Jamma'il, Palestin · lahir 541 H",
+   "hl": "275"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · berhijrah 551 H",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    51.67,
+    32.65
+   ],
+   "label": "Ashbahan · menuntut hadis",
+   "hl": "364"
+  },
+  "d": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · wafat 600 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   45.2,
+   27.1,
+   330
+  ],
+  [
+   12.2,
+   40.2,
+   29.62,
+   330
+  ],
+  [
+   13.6,
+   35.2,
+   32.6,
+   330
+  ],
+  [
+   14.8,
+   35.2,
+   32.6,
+   5600
+  ],
+  [
+   41.4,
+   35.2,
+   32.6,
+   5700
+  ],
+  [
+   42.4,
+   35.75,
+   32.83,
+   4007
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   60.2,
+   43.98,
+   33.08,
+   861
+  ],
+  [
+   61.8,
+   51.67,
+   33.1,
+   5600
+  ],
+  [
+   94,
+   51.67,
+   33.1,
+   6000
+  ],
+  [
+   94.8,
+   41.46,
+   31.35,
+   664
+  ],
+  [
+   95.6,
+   31.25,
+   30.5,
+   5400
+  ],
+  [
+   120,
+   31.25,
+   30.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "DARI JAMMA'IL",
+   "items": [
+    [
+     21.5,
+     "Lahir di Jamma'il dekat Nablus, 541 H"
+    ],
+    [
+     29.9,
+     "Di bawah penjajahan tentera Salib"
+    ],
+    [
+     38.4,
+     "★ Berhijrah bersama keluarga ke Damsyik, 551 H"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "BERSAMA SEPUPU",
+   "items": [
+    [
+     43.6,
+     "Membesar bersama Ibnu Qudamah"
+    ],
+    [
+     48.2,
+     "Ke Baghdad bersama-sama menuntut ilmu"
+    ],
+    [
+     52.8,
+     "Ke Ashbahan, Hamadzan dan Mesir"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "HAFIZH HADIS",
+   "items": [
+    [
+     61.8,
+     "★ Hafal ribuan hadis beserta sanad"
+    ],
+    [
+     69.1,
+     "Ibadah yang banyak siang dan malam"
+    ],
+    [
+     76.4,
+     "Tegas menentang kemungkaran"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA",
+   "items": [
+    [
+     80.5,
+     "★ 'Umdah al-Ahkam: hadis hukum Shahihain"
+    ],
+    [
+     85.5,
+     "Al-Kamal fi Asma' ar-Rijal"
+    ],
+    [
+     90.4,
+     "Asas Tahdzib al-Kamal karya al-Mizzi"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "DIUJI",
+   "items": [
+    [
+     94.5,
+     "Difitnah dan diusir dari Damsyik"
+    ],
+    [
+     98.8,
+     "Berpindah ke Mesir"
+    ],
+    [
+     103.2,
+     "★ Wafat di Kaherah, 600 H"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "541 H",
+     "Lahir di Jamma'il",
+     1
+    ],
+    [
+     "551 H",
+     "Berhijrah ke Damsyik"
+    ],
+    [
+     "583 H",
+     "Pembebasan Baitul Maqdis"
+    ],
+    [
+     "600 H",
+     "'Abdul Ghani wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Thahir as-Silafi|Iskandariah",
+    "'Abdul Qadir al-Jilani|Baghdad"
+   ],
+   "murid": [
+    "Adh-Dhiya' al-Maqdisi|Damsyik",
+    "Ibnu Nuqthah|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Kitab al-Kamal fi Asma' ar-Rijal karya 'Abdul Ghani al-Maqdisi menjadi asas Tahdzib al-Kamal karya al-Mizzi, lalu Tahdzib at-Tahdzib karya Ibnu Hajar.",
+   "src": "— Siyar A'lam an-Nubala'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "عمدة الأحكام من كلام خير الأنام",
+   "tr": "\"Sandaran hukum daripada sabda sebaik-baik manusia ﷺ.\"",
+   "src": "Al-Hafizh 'Abdul Ghani"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "نَضَّرَ اللَّهُ امْرَأً سَمِعَ مِنَّا حَدِيثًا|فَحَفِظَهُ حَتَّى يُبَلِّغَهُ",
+   "tr": "\"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "عمدة|الأحكام",
+     "'Umdah al-Ahkam",
+     "Hadis hukum",
+     0
+    ],
+    [
+     "الكمال في|أسماء الرجال",
+     "Al-Kamal",
+     "Biografi perawi",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 59,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "541 – 600 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Berhijrah demi menjaga agama",
+    "Sahabat sekeluarga dalam menuntut ilmu",
+    "Sabar ketika difitnah"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 541,
+  "end": 600,
+  "unit": "H",
+  "markers": [
+   [
+    541,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    600,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   541,
+   551,
+   583,
+   600
+  ],
+  "keys": [
+   [
+    0,
+    541
+   ],
+   [
+    21,
+    541
+   ],
+   [
+    34,
+    551
+   ],
+   [
+    43.6,
+    561
+   ],
+   [
+    61.8,
+    583
+   ],
+   [
+    80.5,
+    595
+   ],
+   [
+    94.5,
+    600
+   ],
+   [
+    120,
+    600
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ"
+  ],
+  "tr": [
+   "\"Sesungguhnya Kamilah yang menurunkan",
+   "az-Zikr, dan Kamilah",
+   "yang memeliharanya.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hijr, ayat 9",
+  "ruj": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi). Tadzkirah al-Huffazh (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 390",
+   "lines": [
+    "Ulama dan mujahid",
+    "dari Harran"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nLari dari tentera Salib, menjadi hafizh besar."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh sembilan, episod tiga ratus lapan puluh sembilan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **al-Hafizh 'Abdul Ghani al-Maqdisi**, rahimahullah — pengarang 'Umdah al-Ahkam."
+  ],
+  [
+   "Dari jamma'il",
+   "0:21–0:42",
+   "Beliau lahir di Jamma'il dekat Nablus pada tahun lima ratus empat puluh satu Hijrah, di bawah penjajahan tentera Salib, lalu berhijrah bersama keluarga ke Damsyik."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "541 H: Lahir di Jamma'il. 551 H: Berhijrah ke Damsyik. 583 H: Pembebasan Baitul Maqdis. 600 H: 'Abdul Ghani wafat."
+  ],
+  [
+   "Bersama sepupu",
+   "0:42–0:56",
+   "Beliau membesar bersama sepupunya, Ibnu Qudamah, ke Baghdad menuntut ilmu, kemudian ke Ashbahan dan Mesir."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Thahir as-Silafi, 'Abdul Qadir al-Jilani. Antara murid beliau: Adh-Dhiya' al-Maqdisi, Ibnu Nuqthah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Hafizh hadis",
+   "1:00–1:20",
+   "Beliau menghafal ribuan hadis beserta sanad, banyak beribadah, dan tegas menentang kemungkaran."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Kitab al-Kamal fi Asma' ar-Rijal karya 'Abdul Ghani al-Maqdisi menjadi asas Tahdzib al-Kamal karya al-Mizzi, lalu Tahdzib at-Tahdzib karya Ibnu Hajar."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Karya",
+   "1:20–1:34",
+   "Beliau menulis 'Umdah al-Ahkam, hadis hukum Shahihain, dan al-Kamal, asas Tahdzib al-Kamal karya al-Mizzi."
+  ],
+  [
+   "Diuji",
+   "1:34–1:47",
+   "Beliau difitnah dan diusir dari Damsyik, lalu berpindah ke Mesir, dan wafat di Kaherah pada tahun enam ratus Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Berhijrah demi menjaga agama 2. Sahabat sekeluarga dalam menuntut ilmu 3. Sabar ketika difitnah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"* / /\nEpisod seterusnya: ulama dan mujahid dari Harran."
+  ]
+ ],
+ "pron": "**al-Maqdisi** (al-Maq-di-si), **Jamma'il** (Jam-ma-'il), **'Umdah** ('Um-dah).",
+ "notes": [
+  "Al-Hafizh 'Abdul Ghani al-Maqdisi; lahir 541 H di Jamma'il (Palestin); wafat 600 H di Kaherah.",
+  "Hubungan al-Kamal dengan Tahdzib al-Kamal dan Tahdzib at-Tahdzib masyhur dalam ilmu rijal.",
+  "Kisah fitnah dan pengusiran dari Damsyik dinukil dalam Siyar dan Dzail Thabaqat al-Hanabilah.",
+  "Hadis 'Semoga Allah mencerahkan wajah…' riwayat at-Tirmizi. Ayat al-Hijr 9."
+ ],
+ "refs": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nAnak Palestin yang lari dari tentera Salib, lalu menjadi hafizh besar dan pengarang 'Umdah al-Ahkam.\n\nInilah al-Hafizh 'Abdul Ghani al-Maqdisi rahimahullah.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\" (Surah al-Hijr, ayat 9)\n\nSabda Rasulullah ﷺ: \"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi). Tadzkirah al-Huffazh (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 39 · Episod 389\nIkuti untuk episod seterusnya.\n\n#abdulghanialmaqdisi #umdahalahkam #hadis #palestin #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Hafizh dari Tanah Palestin: al-Hafizh 'Abdul Ghani al-Maqdisi rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di Jamma'il, tanah Palestin, lahirlah 'Abdul Ghani ketika negeri dijajah.\n\nSyahdan berhijrahlah keluarganya ke Damsyik, lalu dia menuntut hadis hingga ke Ashbahan.\n\nHatta ditulisnya 'Umdah al-Ahkam, dibaca penuntut hingga kini.\n\n\"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya.\"\n\nMengenal Ulama Dunia · Musim 39 · Episod 389\n#abdulghani #hikayatulama #mengenalulama #hadis #palestin"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 389",
+  "ar": "عبد الغني بن عبد الواحد المقدسي",
+  "t1": "al-Hafizh ",
+  "t2": "'Abdul Ghani al-Maqdisi",
+  "tag": "Hafizh dari Tanah Palestin",
+  "years": "541 – 600 H",
+  "doa": "rahimahullah",
+  "cam": [
+   41.46,
+   31.48,
+   1055
+  ],
+  "hl": [
+   "275",
+   "760",
+   "364",
+   "818"
+  ],
+  "pts": {
+   "Jamma'il": [
+    35.2,
+    32.15
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Ashbahan": [
+    51.67,
+    32.65
+   ],
+   "Kaherah": [
+    31.25,
+    30.05
+   ]
+  },
+  "route": [
+   "Jamma'il",
+   "Damsyik",
+   "Ashbahan",
+   "Kaherah"
+  ],
+  "star": "Kaherah",
+  "off": {
+   "Jamma'il": [
+    0,
+    -24,
+    "center"
+   ],
+   "Damsyik": [
+    0,
+    30,
+    "center"
+   ],
+   "Ashbahan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Kaherah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
