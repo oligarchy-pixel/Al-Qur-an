@@ -1,0 +1,665 @@
+{
+ "v": 2,
+ "n": 397,
+ "slug": "ep397-imam-ibnu-furak",
+ "epLabel": "MUSIM 40 · EPISOD 397",
+ "epTitle": "Episod 397",
+ "seriesSub": "Musim keempat puluh · pembela Akidah Ahlus Sunnah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Furak",
+  "sub": "rahimahullah · Guru akidah Naisabur",
+  "medal": "ابن فورك",
+  "bioAr": "محمد بن الحسن بن فورك"
+ },
+ "fullname": "Abu Bakr Muhammad bin al-Hasan bin Furak al-Ashbahani",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin al-Hasan"
+  ],
+  [
+   "Lahir",
+   "±330 H · Ashbahan"
+  ],
+  [
+   "Wafat",
+   "406 H · dekat Naisabur"
+  ],
+  [
+   "Bidang",
+   "Akidah, usul, hadis"
+  ],
+  [
+   "Kitab",
+   "Musykil al-Hadits"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Diracun",
+   "dalam perjalanan",
+   "pulang."
+  ],
+  "globe": [
+   61.7,
+   27.6
+  ],
+  "points": [
+   [
+    51.67,
+    32.65
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    51.67,
+    32.65
+   ],
+   "label": "Ashbahan · tempat lahir",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    47.8,
+    30.5
+   ],
+   "label": "Basrah · berguru al-Bahili",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    58.8,
+    36.21
+   ],
+   "label": "Naisabur · madrasah dibina untuknya",
+   "hl": "364"
+  },
+  "d": {
+   "ll": [
+    68.42,
+    33.55
+   ],
+   "label": "Ghaznah · dipanggil sultan",
+   "hl": "004"
+  }
+ },
+ "cams": [
+  [
+   0,
+   61.7,
+   27.6,
+   330
+  ],
+  [
+   12.2,
+   56.69,
+   30.12,
+   330
+  ],
+  [
+   13.6,
+   51.67,
+   33.1,
+   330
+  ],
+  [
+   14.8,
+   51.67,
+   33.1,
+   5600
+  ],
+  [
+   41.4,
+   51.67,
+   33.1,
+   5700
+  ],
+  [
+   42.4,
+   49.73,
+   31.57,
+   2333
+  ],
+  [
+   43.6,
+   47.8,
+   30.95,
+   5500
+  ],
+  [
+   59.4,
+   47.8,
+   30.95,
+   5600
+  ],
+  [
+   60.2,
+   53.3,
+   33.36,
+   1042
+  ],
+  [
+   61.8,
+   58.8,
+   36.66,
+   5600
+  ],
+  [
+   94,
+   58.8,
+   36.66,
+   6000
+  ],
+  [
+   94.8,
+   63.61,
+   34.88,
+   1251
+  ],
+  [
+   95.6,
+   68.42,
+   34.0,
+   5400
+  ],
+  [
+   120,
+   68.42,
+   34.0,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ASHBAHAN",
+   "items": [
+    [
+     21.5,
+     "Lahir di Ashbahan, sekitar 330 H"
+    ],
+    [
+     29.9,
+     "Ke Iraq menuntut ilmu"
+    ],
+    [
+     38.4,
+     "Belajar di Basrah dan Baghdad"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AL-BAHILI",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Abu al-Hasan al-Bahili"
+    ],
+    [
+     48.2,
+     "Murid Imam al-Asy'ari"
+    ],
+    [
+     52.8,
+     "Bersama al-Baqillani dan al-Isfarayini"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "NAISABUR",
+   "items": [
+    [
+     61.8,
+     "Dijemput ke Naisabur"
+    ],
+    [
+     69.1,
+     "★ Madrasah dan rumah dibina untuknya"
+    ],
+    [
+     76.4,
+     "Ilmu tersebar ke seluruh Khurasan"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA",
+   "items": [
+    [
+     80.5,
+     "Hampir 100 karya"
+    ],
+    [
+     85.5,
+     "★ Musykil al-Hadits wa Bayanuh"
+    ],
+    [
+     90.4,
+     "Mujarrad Maqalat al-Asy'ari"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Dipanggil ke Ghaznah oleh Sultan Mahmud"
+    ],
+    [
+     98.8,
+     "★ Diracun dalam perjalanan pulang, 406 H"
+    ],
+    [
+     103.2,
+     "Dimakamkan di al-Hirah, Naisabur"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±330 H",
+     "Lahir di Ashbahan",
+     1
+    ],
+    [
+     "±370 H",
+     "Berpindah ke Naisabur"
+    ],
+    [
+     "389 H",
+     "Sultan Mahmud berkuasa"
+    ],
+    [
+     "406 H",
+     "Ibnu Furak wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu al-Hasan al-Bahili|Basrah",
+    "'Abdullah bin Ja'far al-Ashbahani|Ashbahan"
+   ],
+   "murid": [
+    "Imam al-Qusyairi|Naisabur",
+    "Imam al-Baihaqi|Naisabur"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Penduduk Naisabur membina sebuah madrasah dan rumah untuk Ibnu Furak. Di sanalah beliau mengajar murid-murid seperti al-Qusyairi dan al-Baihaqi.",
+   "src": "— Wafayat al-A'yan (Ibnu Khallikan)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "مشكل الحديث وبيانه",
+   "tr": "\"Hadis-hadis yang sukar difahami dan penjelasannya.\"",
+   "src": "Imam Ibnu Furak"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "وَمَا أُعْطِيَ أَحَدٌ عَطَاءً|خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ",
+   "tr": "\"Tidaklah seseorang diberi pemberian yang lebih baik dan lebih luas daripada kesabaran.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "مشكل الحديث|وبيانه",
+     "Musykil al-Hadits",
+     "Huraian hadis sukar",
+     0
+    ],
+    [
+     "مجرد مقالات|الأشعري",
+     "Mujarrad Maqalat",
+     "Pendapat al-Asy'ari",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Masyarakat yang memuliakan ulama",
+    "Ilmu tersebar melalui murid",
+    "Sabar menghadapi ujian"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 330,
+  "end": 406,
+  "unit": "H",
+  "markers": [
+   [
+    330,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    406,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   330,
+   389,
+   406
+  ],
+  "keys": [
+   [
+    0,
+    330
+   ],
+   [
+    21,
+    330
+   ],
+   [
+    34,
+    350
+   ],
+   [
+    43.6,
+    370
+   ],
+   [
+    61.8,
+    389
+   ],
+   [
+    80.5,
+    400
+   ],
+   [
+    94.5,
+    406
+   ],
+   [
+    120,
+    406
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "akidah Ahlus Sunnah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ"
+  ],
+  "tr": [
+   "\"Serulah ke jalan Tuhanmu",
+   "dengan hikmah",
+   "dan nasihat yang baik.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah an-Nahl, ayat 125",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki). Wafayat al-A'yan (Ibnu Khallikan).",
+  "next": {
+   "label": "EPISOD 398",
+   "lines": [
+    "Tiang agama",
+    "dari Isfarayin"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nDiracun dalam perjalanan pulang."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh, episod tiga ratus sembilan puluh tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Furak**, rahimahullah — guru akidah Naisabur."
+  ],
+  [
+   "Anak ashbahan",
+   "0:21–0:42",
+   "Beliau lahir di Ashbahan sekitar tahun tiga ratus tiga puluh Hijrah, lalu ke Iraq menuntut ilmu di Basrah dan Baghdad."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±330 H: Lahir di Ashbahan. ±370 H: Berpindah ke Naisabur. 389 H: Sultan Mahmud berkuasa. 406 H: Ibnu Furak wafat."
+  ],
+  [
+   "Murid al-bahili",
+   "0:42–0:56",
+   "Beliau berguru kepada Abu al-Hasan al-Bahili, murid Imam al-Asy'ari, bersama al-Baqillani dan al-Isfarayini."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu al-Hasan al-Bahili, 'Abdullah bin Ja'far al-Ashbahani. Antara murid beliau: Imam al-Qusyairi, Imam al-Baihaqi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta akidah Ahlus Sunnah."
+  ],
+  [
+   "Naisabur",
+   "1:00–1:20",
+   "Beliau dijemput ke Naisabur. Penduduknya membina madrasah dan rumah untuknya, dan ilmunya tersebar ke seluruh Khurasan."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Penduduk Naisabur membina sebuah madrasah dan rumah untuk Ibnu Furak. Di sanalah beliau mengajar murid-murid seperti al-Qusyairi dan al-Baihaqi."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Tidaklah seseorang diberi pemberian yang lebih baik dan lebih luas daripada kesabaran.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Karya",
+   "1:20–1:34",
+   "Beliau menulis hampir seratus karya, antaranya Musykil al-Hadits, menghuraikan hadis-hadis yang sukar difahami."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau dipanggil ke Ghaznah oleh Sultan Mahmud, lalu diracun dalam perjalanan pulang pada tahun empat ratus enam Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Masyarakat yang memuliakan ulama 2. Ilmu tersebar melalui murid 3. Sabar menghadapi ujian"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"* / /\nEpisod seterusnya: tiang agama dari Isfarayin."
+  ]
+ ],
+ "pron": "**Ibnu Furak** (Ib-nu Fu-rak), **Ashbahan** (Ash-ba-han), **Ghaznah** (Ghaz-nah).",
+ "notes": [
+  "Ibnu Furak; lahir sekitar 330 H (anggaran); wafat 406 H dalam perjalanan pulang ke Naisabur.",
+  "Khabar beliau diracun dinukil Ibnu Khallikan dan as-Subki.",
+  "Bilangan karya (hampir 100) dinukil Ibnu Khallikan.",
+  "Hadis tentang kesabaran riwayat al-Bukhari dan Muslim. Ayat an-Nahl 125."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nMurid kepada murid al-Asy'ari, guru al-Qusyairi dan al-Baihaqi; diracun dalam perjalanan pulang ke Naisabur.\n\nInilah Imam Ibnu Furak rahimahullah.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\" (Surah an-Nahl, ayat 125)\n\nSabda Rasulullah ﷺ: \"Tidaklah seseorang diberi pemberian yang lebih baik dan lebih luas daripada kesabaran.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki). Wafayat al-A'yan (Ibnu Khallikan).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 40 · Episod 397\nIkuti untuk episod seterusnya.\n\n#ibnufurak #akidah #naisabur #asyairah #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Guru Akidah Naisabur: Imam Ibnu Furak rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di Ashbahan lahirlah Muhammad bin al-Hasan bin Furak.\n\nSyahdan dibina penduduk Naisabur madrasah untuknya, maka tersebarlah ilmunya.\n\nHatta wafatlah dia diracun dalam perjalanan pulang.\n\n\"Serulah ke jalan Tuhanmu dengan hikmah dan nasihat yang baik.\"\n\nMengenal Ulama Dunia · Musim 40 · Episod 397\n#ibnufurak #hikayatulama #mengenalulama #akidah #naisabur"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 397",
+  "ar": "محمد بن الحسن بن فورك",
+  "t1": "Imam ",
+  "t2": "Ibnu Furak",
+  "tag": "Guru Akidah Naisabur",
+  "years": "±330 – 406 H",
+  "doa": "rahimahullah",
+  "cam": [
+   58.11,
+   33.06,
+   1048
+  ],
+  "hl": [
+   "364",
+   "368",
+   "004"
+  ],
+  "pts": {
+   "Ashbahan": [
+    51.67,
+    32.65
+   ],
+   "Basrah": [
+    47.8,
+    30.5
+   ],
+   "Naisabur": [
+    58.8,
+    36.21
+   ],
+   "Ghaznah": [
+    68.42,
+    33.55
+   ]
+  },
+  "route": [
+   "Ashbahan",
+   "Basrah",
+   "Naisabur",
+   "Ghaznah"
+  ],
+  "star": "Ghaznah",
+  "off": {
+   "Ashbahan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Basrah": [
+    0,
+    30,
+    "center"
+   ],
+   "Naisabur": [
+    0,
+    -24,
+    "center"
+   ],
+   "Ghaznah": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
