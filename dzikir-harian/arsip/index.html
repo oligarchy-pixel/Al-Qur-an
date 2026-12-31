@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arsip Dzikir Harian</title>
-<meta name="claude:search" content="Halaman utama arsip tiga ratus tujuh puluh video animasi dzikir harian vertikal 9:16. Setiap kartu menampilkan cover, teks Arab, dalil, caption siap salin, serta tautan ke video kualitas asli Full HD yang dibagi dalam dua puluh satu bagian. Galeri gelap hijau zamrud dengan aksen emas.">
+<meta name="claude:search" content="Halaman utama arsip tiga ratus sembilan puluh lima video animasi dzikir harian vertikal 9:16. Setiap kartu menampilkan cover, teks Arab, dalil, caption siap salin, serta tautan ke video kualitas asli Full HD yang dibagi dalam dua puluh tiga bagian. Galeri gelap hijau zamrud dengan aksen emas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -64,8 +64,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
   <div class="wrap">
     <div>
       <p class="ar">ذِكْرُ اللهِ كُلَّ يَوْمٍ</p>
-      <h1>Arsip Dzikir Harian: 370 video siap unggah</h1>
-      <p>Tiga ratus tujuh puluh episode animasi dzikir dan doa harian, dari episode 1 sampai 370, masing-masing dengan gaya visual sendiri. Format 9:16 Full HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan efek suara lembut (tanpa suara bacaan) dan tempo yang tenang. Setiap video punya cover dan caption lengkap dengan dalil. Video tersimpan dalam kualitas asli (tanpa kompres ulang), dibagi dua puluh satu bagian karena batas ukuran arsip; klik cover atau tombol tonton untuk membuka videonya.</p>
+      <h1>Arsip Dzikir Harian: 395 video siap unggah</h1>
+      <p>Tiga ratus sembilan puluh lima episode animasi dzikir dan doa harian, dari episode 1 sampai 395, masing-masing dengan gaya visual sendiri. Format 9:16 Full HD (1080×1920) untuk Reels, Shorts, dan TikTok, dengan efek suara lembut (tanpa suara bacaan) dan tempo yang tenang. Setiap video punya cover dan caption lengkap dengan dalil. Video tersimpan dalam kualitas asli (tanpa kompres ulang), dibagi dua puluh tiga bagian karena batas ukuran arsip; klik cover atau tombol tonton untuk membuka videonya.</p>
       <div class="row">
         <button class="main" id="zipCC">Unduh semua cover + caption (ZIP)</button>
         <button id="copyAll">Salin semua caption</button>
@@ -92,6 +92,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
         <a class="lnk" href="https://claude.ai/artifact/Hk9RFobVmZKnuBdbqHWQVc">Video HD bagian 19 · Ep 334–345</a>
         <a class="lnk" href="https://claude.ai/artifact/7K18ML6cros8hunEYjvsJu">Video HD bagian 20 · Ep 346–358</a>
         <a class="lnk" href="https://claude.ai/artifact/WkpgxWS4LkH3sybnhzBnxc">Video HD bagian 21 · Ep 359–370</a>
+        <a class="lnk" href="https://claude.ai/artifact/V1s3dr7BKkuLLgTXwB3wPN">Video HD bagian 22 · Ep 371–383</a>
+        <a class="lnk" href="https://claude.ai/artifact/AmZfUQSHWQiEuHPCcbsqHD">Video HD bagian 23 · Ep 384–395</a>
       </div>
       <p class="note" id="dlNote">Tombol unduh berfungsi saat halaman dibuka di claude.ai.</p>
     </div>
@@ -105,8 +107,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);fo
 <div class="toast" id="toast" role="status"></div>
 <script>
 {
-const PU = ["https://claude.ai/artifact/V4KfuhSnmoFNTx18gyUM8a", "https://claude.ai/artifact/5o9BF2k3YeTsZ4vbqNbGx2", "https://claude.ai/artifact/UNdHJz8hb54Ly9eckcrKDQ", "https://claude.ai/artifact/JjzXLGFpMztxHZW2owMcyw", "https://claude.ai/artifact/HNi2CLCuW5A61zcsc9K6ae", "https://claude.ai/artifact/3UbEJvoDYvxTDaVnoNdX6r", "https://claude.ai/artifact/KrUyUbVnooPt1RzdDBNdY8", "https://claude.ai/artifact/C3gxKmj99Bs99jdwd4jE8m", "https://claude.ai/artifact/33QtaytA3vy6mC9SinsBPq", "https://claude.ai/artifact/Uqd3yGUsDHDiLBQty5BZuN", "https://claude.ai/artifact/G53qhm1c2oPLQPu4zB4qU5", "https://claude.ai/artifact/323yM37N8DQu747qp9NsVG", "https://claude.ai/artifact/CZZ22e6RFz3VrwAmh146mV", "https://claude.ai/artifact/8oopjrkzVMGKb9spmGMdir", "https://claude.ai/artifact/VpjuxvnBUCdByKxo4dFhap", "https://claude.ai/artifact/LCWt2CtPsKAon8fVQ92hja", "https://claude.ai/artifact/KyTDDHHemPiXLGHcdxYTKP", "https://claude.ai/artifact/8i5qPdNSAyjeWyrfo8u1Pr", "https://claude.ai/artifact/Hk9RFobVmZKnuBdbqHWQVc", "https://claude.ai/artifact/7K18ML6cros8hunEYjvsJu", "https://claude.ai/artifact/WkpgxWS4LkH3sybnhzBnxc"];
-const PR = [[1, 28], [29, 61], [62, 95], [96, 110], [111, 120], [121, 131], [132, 145], [146, 170], [171, 190], [191, 214], [215, 234], [235, 254], [255, 276], [277, 287], [288, 295], [296, 308], [309, 320], [321, 333], [334, 345], [346, 358], [359, 370]];
+const PU = ["https://claude.ai/artifact/V4KfuhSnmoFNTx18gyUM8a", "https://claude.ai/artifact/5o9BF2k3YeTsZ4vbqNbGx2", "https://claude.ai/artifact/UNdHJz8hb54Ly9eckcrKDQ", "https://claude.ai/artifact/JjzXLGFpMztxHZW2owMcyw", "https://claude.ai/artifact/HNi2CLCuW5A61zcsc9K6ae", "https://claude.ai/artifact/3UbEJvoDYvxTDaVnoNdX6r", "https://claude.ai/artifact/KrUyUbVnooPt1RzdDBNdY8", "https://claude.ai/artifact/C3gxKmj99Bs99jdwd4jE8m", "https://claude.ai/artifact/33QtaytA3vy6mC9SinsBPq", "https://claude.ai/artifact/Uqd3yGUsDHDiLBQty5BZuN", "https://claude.ai/artifact/G53qhm1c2oPLQPu4zB4qU5", "https://claude.ai/artifact/323yM37N8DQu747qp9NsVG", "https://claude.ai/artifact/CZZ22e6RFz3VrwAmh146mV", "https://claude.ai/artifact/8oopjrkzVMGKb9spmGMdir", "https://claude.ai/artifact/VpjuxvnBUCdByKxo4dFhap", "https://claude.ai/artifact/LCWt2CtPsKAon8fVQ92hja", "https://claude.ai/artifact/KyTDDHHemPiXLGHcdxYTKP", "https://claude.ai/artifact/8i5qPdNSAyjeWyrfo8u1Pr", "https://claude.ai/artifact/Hk9RFobVmZKnuBdbqHWQVc", "https://claude.ai/artifact/7K18ML6cros8hunEYjvsJu", "https://claude.ai/artifact/WkpgxWS4LkH3sybnhzBnxc", "https://claude.ai/artifact/V1s3dr7BKkuLLgTXwB3wPN", "https://claude.ai/artifact/AmZfUQSHWQiEuHPCcbsqHD"];
+const PR = [[1, 28], [29, 61], [62, 95], [96, 110], [111, 120], [121, 131], [132, 145], [146, 170], [171, 190], [191, 214], [215, 234], [235, 254], [255, 276], [277, 287], [288, 295], [296, 308], [309, 320], [321, 333], [334, 345], [346, 358], [359, 370], [371, 383], [384, 395]];
 const pu = v => { const n = +v.n; const i = PR.findIndex(([a, b]) => n >= a && n <= b); return [PU[i] + "#v" + v.n, i + 1]; };
 const V = [
   {n:"01", slug:"01_tasbih_setelah_shalat", t:"Dzikir setelah shalat", ar:"سُبْحَانَ اللهِ · الْحَمْدُ لِلَّهِ · اللهُ أَكْبَرُ", c:"33 · 33 · 33 + 1 tahlil", s:"Cincin tasbih 3D berputar", d:"HR. Muslim 597", dur:"2:44"},
@@ -478,13 +480,38 @@ const V = [
   {"n": "367", "slug": "367_adwamuhaa_wa_in_qall", "t": "Amal kontinu walau sedikit", "ar": "أَحَبُّ الْأَعْمَالِ إِلَى اللهِ أَدْوَمُهَا وَإِنْ قَلَّ", "c": "10×", "s": "Penampang gua: stalaktit dan stalagmit", "d": "HR. Al-Bukhari 6464", "dur": "2:56"},
   {"n": "368", "slug": "368_hattaa_laa_ta_lama", "t": "Sedekah sembunyi-sembunyi", "ar": "حَتَّى لَا تَعْلَمَ شِمَالُهُ مَا تُنْفِقُ يَمِينُهُ", "c": "10×", "s": "Gang kota malam 2.5D", "d": "HR. Al-Bukhari 1423", "dur": "2:56"},
   {"n": "369", "slug": "369_yaghudhdhuu_min_abshaarihim", "t": "Menjaga pandangan", "ar": "قُلْ لِلْمُؤْمِنِينَ يَغُضُّوا مِنْ أَبْصَارِهِمْ", "c": "12×", "s": "Diagram optik diafragma kamera", "d": "QS. An-Nur: 30", "dur": "2:58"},
-  {"n": "370", "slug": "370_halaawatul_iimaan", "t": "Manisnya iman", "ar": "ثَلَاثٌ مَنْ كُنَّ فِيهِ وَجَدَ حَلَاوَةَ الْإِيمَانِ", "c": "10×", "s": "Sarang madu heksagonal bercahaya", "d": "HR. Al-Bukhari 16", "dur": "2:56"}
+  {"n": "370", "slug": "370_halaawatul_iimaan", "t": "Manisnya iman", "ar": "ثَلَاثٌ مَنْ كُنَّ فِيهِ وَجَدَ حَلَاوَةَ الْإِيمَانِ", "c": "10×", "s": "Sarang madu heksagonal bercahaya", "d": "HR. Al-Bukhari 16", "dur": "2:56"},
+  {"n": "371", "slug": "371_innamal_amaalu", "t": "Innamal a'maalu bin niyyaat", "ar": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ", "c": "14×", "s": "Peta laut antik dengan mawar kompas", "d": "HR. Al-Bukhari 1; Muslim 1907", "dur": "2:56"},
+  {"n": "372", "slug": "372_hattaa_yuhibba_li_akhiih", "t": "Cintai untuk saudaramu", "ar": "حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ", "c": "11×", "s": "Lilin-lilin chiaroscuro yang saling menyalakan", "d": "HR. Al-Bukhari 13", "dur": "2:58"},
+  {"n": "373", "slug": "373_kullu_maruufin", "t": "Setiap kebaikan adalah sedekah", "ar": "كُلُّ مَعْرُوفٍ صَدَقَةٌ", "c": "14×", "s": "Mozaik Romawi keping demi keping", "d": "HR. Al-Bukhari 6021", "dur": "2:56"},
+  {"n": "374", "slug": "374_ash_shabru_indash_shadmah", "t": "Sabar pada hentakan pertama", "ar": "إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الْأُولَى", "c": "12×", "s": "Seismograf hati yang meredam guncangan", "d": "HR. Al-Bukhari 1283", "dur": "2:58"},
+  {"n": "375", "slug": "375_man_laa_yasykurin_naas", "t": "Berterima kasih kepada manusia", "ar": "مَنْ لَا يَشْكُرُ النَّاسَ لَا يَشْكُرُ اللهَ", "c": "10×", "s": "Diorama kertas ngarai bergema", "d": "HR. Abu Dawud 4811", "dur": "2:56"},
+  {"n": "376", "slug": "376_ghinan_nafs", "t": "Kaya hati", "ar": "وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ", "c": "13×", "s": "Jendela kaca patri yang tertembus cahaya", "d": "HR. Al-Bukhari 6446", "dur": "2:58"},
+  {"n": "377", "slug": "377_laa_hasada_illaa_fitsnatain", "t": "Iri pada dua kebaikan", "ar": "لَا حَسَدَ إِلَّا فِي اثْنَتَيْنِ", "c": "12×", "s": "Poster Art Deco dua air mancur", "d": "HR. Al-Bukhari 73", "dur": "2:58"},
+  {"n": "378", "slug": "378_iyyaakum_wazh_zhann", "t": "Jauhi prasangka", "ar": "إِيَّاكُمْ وَالظَّنَّ فَإِنَّ الظَّنَّ أَكْذَبُ الْحَدِيثِ", "c": "11×", "s": "Jendela berembun di malam hujan", "d": "HR. Al-Bukhari 6066; QS. Al-Hujurat: 12", "dur": "2:58"},
+  {"n": "379", "slug": "379_wa_diluu_baina_aulaadikum", "t": "Adil kepada anak", "ar": "اتَّقُوا اللهَ وَاعْدِلُوا بَيْنَ أَوْلَادِكُمْ", "c": "12×", "s": "Mobil gantung (mobile) modernis", "d": "HR. Al-Bukhari 2587", "dur": "2:58"},
+  {"n": "380", "slug": "380_thariiqan_ilal_jannah", "t": "Jalan ilmu menuju surga", "ar": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللهُ لَهُ طَرِيقًا إِلَى الْجَنَّةِ", "c": "7×", "s": "Buku pop-up dengan lentera", "d": "HR. Muslim 2699", "dur": "2:52"},
+  {"n": "381", "slug": "381_khairukum_man_taallam", "t": "Belajar dan mengajarkan Al-Qur'an", "ar": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ", "c": "12×", "s": "Seni marmer air (ebru)", "d": "HR. Al-Bukhari 5027", "dur": "2:58"},
+  {"n": "382", "slug": "382_yuwaqqir_kabiiranaa", "t": "Hormati yang tua, sayangi yang muda", "ar": "لَيْسَ مِنَّا مَنْ لَمْ يَرْحَمْ صَغِيرَنَا وَيُوَقِّرْ كَبِيرَنَا", "c": "9×", "s": "Sumi-e bonsai dan tunas muda", "d": "HR. At-Tirmidzi 1919", "dur": "2:53"},
+  {"n": "383", "slug": "383_ishlaahu_dzaatil_bain", "t": "Mendamaikan sesama", "ar": "إِصْلَاحُ ذَاتِ الْبَيْنِ", "c": "14×", "s": "Jahitan sashiko pada kain indigo", "d": "HR. Abu Dawud 4919; QS. Al-Hujurat: 10", "dur": "2:56"},
+  {"n": "384", "slug": "384_inna_rabbakum_hayiyyun", "t": "Allah malu menolak doa", "ar": "إِنَّ رَبَّكُمْ حَيِيٌّ كَرِيمٌ", "c": "13×", "s": "Miniatur Persia: taman dan cawan emas", "d": "HR. Abu Dawud 1488; At-Tirmidzi 3556", "dur": "2:58"},
+  {"n": "385", "slug": "385_haqqul_muslim_sitt", "t": "Enam hak sesama muslim", "ar": "حَقُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ سِتٌّ", "c": "12×", "s": "Permata low-poly enam sisi", "d": "HR. Muslim 2162", "dur": "2:58"},
+  {"n": "386", "slug": "386_nimataani_maghbuun", "t": "Sehat dan waktu luang", "ar": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ", "c": "11×", "s": "Jam pasir di pantai senja", "d": "HR. Al-Bukhari 6412", "dur": "2:58"},
+  {"n": "387", "slug": "387_atbiis_sayyiata", "t": "Iringi keburukan dengan kebaikan", "ar": "وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا", "c": "13×", "s": "Cetak blok musim dingin Skandinavia", "d": "HR. At-Tirmidzi 1987", "dur": "2:58"},
+  {"n": "388", "slug": "388_dawatul_muslim_bizhahril_ghaib", "t": "Doa untuk saudara diam-diam", "ar": "وَلَكَ بِمِثْلٍ", "c": "16×", "s": "Surat pos udara vintage", "d": "HR. Muslim 2733", "dur": "2:58"},
+  {"n": "389", "slug": "389_lallaahu_asyaddu_farahan", "t": "Allah gembira dengan taubat", "ar": "لَلَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهِ", "c": "12×", "s": "Gurun malam dan unta yang kembali", "d": "HR. Muslim 2747", "dur": "2:58"},
+  {"n": "390", "slug": "390_miatu_rahmah", "t": "Rahmat Allah seratus bagian", "ar": "إِنَّ لِلَّهِ مِائَةَ رَحْمَةٍ", "c": "13×", "s": "Infografis minimalis 100 titik", "d": "HR. Muslim 2752", "dur": "2:58"},
+  {"n": "391", "slug": "391_shalaatul_jamaah", "t": "Shalat berjamaah 27 derajat", "ar": "صَلَاةُ الْجَمَاعَةِ أَفْضَلُ مِنْ صَلَاةِ الْفَذِّ", "c": "11×", "s": "Ubin bintang geometri Islam", "d": "HR. Al-Bukhari 645", "dur": "2:58"},
+  {"n": "392", "slug": "392_harfun_hasanah", "t": "Satu huruf sepuluh kebaikan", "ar": "مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللهِ فَلَهُ حَسَنَةٌ", "c": "9×", "s": "Mesin cetak letterpress", "d": "HR. At-Tirmidzi 2910", "dur": "2:53"},
+  {"n": "393", "slug": "393_sittan_min_syawwaal", "t": "Puasa enam hari Syawal", "ar": "مَنْ صَامَ رَمَضَانَ ثُمَّ أَتْبَعَهُ سِتًّا مِنْ شَوَّالٍ", "c": "9×", "s": "Astrolab kuningan fase bulan", "d": "HR. Muslim 1164", "dur": "2:53"},
+  {"n": "394", "slug": "394_qul_aamantu_billaah", "t": "Istiqamah", "ar": "قُلْ آمَنْتُ بِاللهِ ثُمَّ اسْتَقِمْ", "c": "12×", "s": "Gasing kayu di atas meja", "d": "HR. Muslim 38; QS. Fushshilat: 30", "dur": "2:58"},
+  {"n": "395", "slug": "395_al_ihsaan", "t": "Ihsan", "ar": "أَنْ تَعْبُدَ اللهَ كَأَنَّكَ تَرَاهُ", "c": "12×", "s": "Teleskop observatorium dan nebula", "d": "HR. Muslim 8", "dur": "2:58"}
 ];
 const caps = {};
 const $ = id => document.getElementById(id);
 const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 2600); };
 
-$("strip").innerHTML = V.filter(v => ["01","02","07","12","22","36","40","48","54","60","66","68","79","85","95","100","104","111","116","120","125","130","135","140","145","150","155","160","165","170","175","180","185","190","195","200","205","210","215","220","225","230","235","240","245","250","255","260","265","270","275","280","285","290","295","300","305","310","315","320","325","330","335","340","345","350","355","360","365","370"].includes(v.n)).map(v => `<img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" data-go="v${v.n}" loading="lazy">`).join("");
+$("strip").innerHTML = V.filter(v => ["01","02","07","12","22","36","40","48","54","60","66","68","79","85","95","100","104","111","116","120","125","130","135","140","145","150","155","160","165","170","175","180","185","190","195","200","205","210","215","220","225","230","235","240","245","250","255","260","265","270","275","280","285","290","295","300","305","310","315","320","325","330","335","340","345","350","355","360","365","370","375","380","385","390","395"].includes(v.n)).map(v => `<img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" data-go="v${v.n}" loading="lazy">`).join("");
 const card = v => `
 <article id="v${v.n}">
   <a class="poster" href="${pu(v)[0]}"><img src="media/${v.slug}_cover.jpg" alt="Cover ${v.t}" loading="lazy"><span>Tonton video HD</span></a>
@@ -502,7 +529,7 @@ const card = v => `
     </div>
   </div>
 </article>`;
-$("grid").innerHTML = `<h2 class="sec">Episode 01–370</h2>` + V.map(card).join("");
+$("grid").innerHTML = `<h2 class="sec">Episode 01–395</h2>` + V.map(card).join("");
 
 fetch("media/captions.json").then(r => r.json()).then(all => V.forEach(v => { const tx = all[v.slug] || ""; caps[v.n] = tx; $("cap" + v.n).textContent = tx || "Caption gagal dimuat."; })).catch(() => V.forEach(v => { $("cap" + v.n).textContent = "Caption gagal dimuat."; }));
 
