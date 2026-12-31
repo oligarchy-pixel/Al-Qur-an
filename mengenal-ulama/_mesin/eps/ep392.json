@@ -1,0 +1,624 @@
+{
+ "v": 2,
+ "n": 392,
+ "slug": "ep392-syamsuddin-ibnu-muflih",
+ "epLabel": "MUSIM 39 · EPISOD 392",
+ "epTitle": "Episod 392",
+ "seriesSub": "Musim ketiga puluh sembilan · penjaga Mazhab Hanbali",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Muflih",
+  "sub": "rahimahullah · Paling tahu mazhab Ahmad",
+  "medal": "ابن مفلح",
+  "bioAr": "محمد بن مفلح المقدسي"
+ },
+ "fullname": "Syamsuddin Abu 'Abdillah Muhammad bin Muflih bin Muhammad al-Maqdisi ash-Shalihi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Muflih"
+  ],
+  [
+   "Lahir",
+   "±708 H · Baitul Maqdis"
+  ],
+  [
+   "Wafat",
+   "763 H · Damsyik"
+  ],
+  [
+   "Guru",
+   "Ibnu Taimiyyah"
+  ],
+  [
+   "Kitab",
+   "Al-Furu'"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Engkau bukan",
+   "Ibnu Muflih,",
+   "engkaulah Muflih."
+  ],
+  "globe": [
+   45.2,
+   26.8
+  ],
+  "points": [
+   [
+    35.23,
+    31.78
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    35.23,
+    31.78
+   ],
+   "label": "Baitul Maqdis · tempat lahir",
+   "hl": "275"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · berguru Ibnu Taimiyyah",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Shalihiyyah · mengajar",
+   "hl": "760"
+  },
+  "d": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Damsyik · wafat 763 H",
+   "hl": "760"
+  }
+ },
+ "cams": [
+  [
+   0,
+   45.2,
+   26.8,
+   330
+  ],
+  [
+   12.2,
+   40.22,
+   29.29,
+   330
+  ],
+  [
+   13.6,
+   35.23,
+   32.23,
+   330
+  ],
+  [
+   14.8,
+   35.23,
+   32.23,
+   5600
+  ],
+  [
+   41.4,
+   35.23,
+   32.23,
+   5700
+  ],
+  [
+   42.4,
+   35.76,
+   32.64,
+   3723
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   61.8,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   94,
+   36.29,
+   33.96,
+   6000
+  ],
+  [
+   120,
+   36.29,
+   33.96,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "DARI BAITUL MAQDIS",
+   "items": [
+    [
+     21.5,
+     "Lahir di Baitul Maqdis, sekitar 708 H"
+    ],
+    [
+     29.9,
+     "Berpindah ke Damsyik"
+    ],
+    [
+     38.4,
+     "Menuntut ilmu sejak kecil"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID IBNU TAIMIYYAH",
+   "items": [
+    [
+     43.6,
+     "Berguru kepada Ibnu Taimiyyah"
+    ],
+    [
+     48.2,
+     "★ Gurunya berkata: engkau bukan Ibnu Muflih, engkaulah Muflih"
+    ],
+    [
+     52.8,
+     "Juga belajar dengan al-Mizzi dan adz-Dzahabi"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "PALING TAHU MAZHAB",
+   "items": [
+    [
+     61.8,
+     "★ Ibnu al-Qayyim: tiada yang lebih tahu mazhab Ahmad"
+    ],
+    [
+     69.1,
+     "Naib qadhi di Damsyik"
+    ],
+    [
+     76.4,
+     "Menantu qadhi al-Mardawi"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-FURU'",
+   "items": [
+    [
+     80.5,
+     "★ Al-Furu': fiqh Hanbali dengan khilaf"
+    ],
+    [
+     85.5,
+     "Dirujuk semua ulama Hanbali selepasnya"
+    ],
+    [
+     90.4,
+     "Juga al-Adab asy-Syar'iyyah"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Damsyik, 763 H"
+    ],
+    [
+     98.8,
+     "Keturunannya menjadi ulama Hanbali"
+    ],
+    [
+     103.2,
+     "★ Rujukan mazhab hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±708 H",
+     "Lahir di Baitul Maqdis",
+     1
+    ],
+    [
+     "728 H",
+     "Wafat Ibnu Taimiyyah"
+    ],
+    [
+     "751 H",
+     "Wafat Ibnu al-Qayyim"
+    ],
+    [
+     "763 H",
+     "Ibnu Muflih wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Ibnu Taimiyyah|Damsyik",
+    "Al-Mizzi dan adz-Dzahabi|Damsyik"
+   ],
+   "murid": [
+    "Anak-anaknya|Damsyik",
+    "Ulama Shalihiyyah|Damsyik"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Ibnu al-Qayyim berkata: Tiada di bawah kubah langit ini yang lebih mengetahui mazhab Imam Ahmad daripada Ibnu Muflih.",
+   "src": "— Al-Jauhar al-Munadhdhad (Ibnu 'Abdil Hadi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IBNU TAIMIYYAH",
+   "ar": "ما أنت ابن مفلح، أنت مفلح",
+   "tr": "\"Engkau bukan Ibnu Muflih (anak orang berjaya), engkaulah Muflih (orang berjaya).\"",
+   "src": "Ibnu Taimiyyah kepada muridnya"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا|سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+   "tr": "\"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الفروع",
+     "Al-Furu'",
+     "Fiqh Hanbali",
+     0
+    ],
+    [
+     "الآداب|الشرعية",
+     "Al-Adab asy-Syar'iyyah",
+     "Adab Islam",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Menguasai ilmu dengan mendalam",
+    "Pujian guru ialah amanah",
+    "Adab sebelum ilmu"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 708,
+  "end": 763,
+  "unit": "H",
+  "markers": [
+   [
+    708,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    763,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   708,
+   728,
+   751,
+   763
+  ],
+  "keys": [
+   [
+    0,
+    708
+   ],
+   [
+    21,
+    708
+   ],
+   [
+    34,
+    720
+   ],
+   [
+    43.6,
+    728
+   ],
+   [
+    61.8,
+    751
+   ],
+   [
+    80.5,
+    758
+   ],
+   [
+    94.5,
+    763
+   ],
+   [
+    120,
+    763
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ"
+  ],
+  "tr": [
+   "\"Allah meninggikan",
+   "orang beriman dan orang berilmu",
+   "beberapa darjat.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Mujadilah, ayat 11",
+  "ruj": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi). Ad-Durar al-Kaminah (Ibnu Hajar).",
+  "next": {
+   "label": "EPISOD 393",
+   "lines": [
+    "Penutup muhaqqiq",
+    "mazhab Hanbali"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nEngkau bukan Ibnu Muflih, engkaulah Muflih."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh sembilan, episod tiga ratus sembilan puluh dua. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Muflih**, rahimahullah — paling tahu mazhab Ahmad."
+  ],
+  [
+   "Dari baitul maqdis",
+   "0:21–0:42",
+   "Beliau lahir di Baitul Maqdis sekitar tahun tujuh ratus lapan Hijrah, lalu berpindah ke Damsyik dan menuntut ilmu sejak kecil."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±708 H: Lahir di Baitul Maqdis. 728 H: Wafat Ibnu Taimiyyah. 751 H: Wafat Ibnu al-Qayyim. 763 H: Ibnu Muflih wafat."
+  ],
+  [
+   "Murid ibnu taimiyyah",
+   "0:42–0:56",
+   "Beliau berguru kepada Ibnu Taimiyyah, yang berkata kepadanya, engkau bukan Ibnu Muflih, engkaulah Muflih, orang yang berjaya."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Ibnu Taimiyyah, Al-Mizzi dan adz-Dzahabi. Antara murid beliau: Anak-anaknya, Ulama Shalihiyyah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Paling tahu mazhab",
+   "1:00–1:20",
+   "Ibnu al-Qayyim berkata, tiada di bawah langit yang lebih tahu mazhab Ahmad daripadanya. Beliau menjadi naib qadhi di Damsyik."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Ibnu al-Qayyim berkata: Tiada di bawah kubah langit ini yang lebih mengetahui mazhab Imam Ahmad daripada Ibnu Muflih."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Al-furu'",
+   "1:20–1:34",
+   "Beliau menulis al-Furu', fiqh Hanbali beserta khilaf, yang dirujuk semua ulama Hanbali selepasnya, dan al-Adab asy-Syar'iyyah."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Damsyik pada tahun tujuh ratus enam puluh tiga Hijrah. Keturunannya juga menjadi ulama Hanbali."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Menguasai ilmu dengan mendalam 2. Pujian guru ialah amanah 3. Adab sebelum ilmu"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"* / /\nEpisod seterusnya: penutup muhaqqiq mazhab Hanbali."
+  ]
+ ],
+ "pron": "**Ibnu Muflih** (Ib-nu Muf-lih), **al-Furu'** (al-Fu-ru'), **Shalihiyyah** (Sha-li-hiy-yah).",
+ "notes": [
+  "Ibnu Muflih; lahir sekitar 708 H (ada yang menyebut 710 atau 712 H) di Baitul Maqdis; wafat 763 H di Damsyik.",
+  "Kata-kata Ibnu al-Qayyim dan Ibnu Taimiyyah dinukil dalam biografinya.",
+  "Hadis 'Sesiapa menempuh jalan menuntut ilmu…' riwayat Muslim. Ayat al-Mujadilah 11."
+ ],
+ "refs": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nAnak Baitul Maqdis yang paling tahu mazhab Ahmad: engkau bukan Ibnu Muflih, engkaulah Muflih.\n\nInilah Imam Ibnu Muflih rahimahullah.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\" (Surah al-Mujadilah, ayat 11)\n\nSabda Rasulullah ﷺ: \"Sesiapa menempuh suatu jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju syurga.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi). Ad-Durar al-Kaminah (Ibnu Hajar).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 39 · Episod 392\nIkuti untuk episod seterusnya.\n\n#ibnumuflih #alfuru #mazhabhanbali #damsyik #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Murid yang Digelar Muflih: Imam Ibnu Muflih rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Baitul Maqdis lahirlah Muhammad bin Muflih, lalu menuntut ilmu di Damsyik.\n\nSyahdan berkatalah gurunya: engkau bukan anak Muflih, engkaulah Muflih.\n\nHatta tiada yang lebih tahu mazhab Ahmad di zamannya.\n\n\"Allah meninggikan orang beriman dan orang berilmu beberapa darjat.\"\n\nMengenal Ulama Dunia · Musim 39 · Episod 392\n#ibnumuflih #hikayatulama #mengenalulama #hanbali #damsyik"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 392",
+  "ar": "محمد بن مفلح المقدسي",
+  "t1": "Imam ",
+  "t2": "Ibnu Muflih",
+  "tag": "Murid yang Digelar Muflih",
+  "years": "±708 – 763 H",
+  "doa": "rahimahullah",
+  "cam": [
+   35.76,
+   32.34,
+   10437
+  ],
+  "hl": [
+   "275",
+   "760"
+  ],
+  "pts": {
+   "Baitul Maqdis": [
+    35.23,
+    31.78
+   ],
+   "Damsyik": [
+    36.29,
+    33.51
+   ],
+   "Shalihiyyah": [
+    36.29,
+    33.51
+   ]
+  },
+  "route": [
+   "Baitul Maqdis",
+   "Damsyik",
+   "Shalihiyyah"
+  ],
+  "star": "Shalihiyyah",
+  "off": {
+   "Baitul Maqdis": [
+    0,
+    -24,
+    "center"
+   ],
+   "Damsyik": [
+    16,
+    8,
+    "left"
+   ],
+   "Shalihiyyah": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
