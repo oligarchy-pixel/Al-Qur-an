@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 358. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 383. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -366,6 +366,31 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 356 | Hikayat Penyusun Sirah: Ibnu Hisyam al-Himyari rahimahullah |
 | 357 | Hikayat Penulis ath-Thabaqat: Muhammad bin Sa'd rahimahullah |
 | 358 | Hikayat Penulis Futuh al-Buldan: Imam al-Baladzuri rahimahullah |
+| 359 | Hikayat Ahli Sejarah dari Mosul: Ibnu al-Athir rahimahullah |
+| 360 | Hikayat Hamba yang Menjadi Pengarang: Yaqut al-Hamawi rahimahullah |
+| 361 | Hikayat Penulis Biografi dari Erbil: Qadhi Ibnu Khallikan rahimahullah |
+| 362 | Hikayat Sejarawan Kota Kaherah: Imam al-Maqrizi rahimahullah |
+| 363 | Hikayat Saksi Zaman di Kaherah: Syeikh 'Abdurrahman al-Jabarti rahimahullah |
+| 364 | Hikayat Murid yang Dirantai Kakinya: 'Ikrimah maula Ibnu 'Abbas rahimahullah |
+| 365 | Hikayat Hamba yang Didudukkan di Atas Katil: Abu al-'Aliyah rahimahullah |
+| 366 | Hikayat Penulis Tafsir Bersanad: Imam Ibnu Abi Hatim rahimahullah |
+| 367 | Hikayat Mufassir Naisabur: Imam ats-Tsa'labi rahimahullah |
+| 368 | Hikayat Imam al-Qur'an di Cordoba: Makki bin Abi Thalib rahimahullah |
+| 369 | Hikayat Penulis Ahkam al-Qur'an: Imam al-Jashshash rahimahullah |
+| 370 | Hikayat Sahabat Sekelas al-Ghazali: Imam Ilkiya al-Harrasi rahimahullah |
+| 371 | Hikayat Penjaga Khazanah Kitab: Imam al-Khazin rahimahullah |
+| 372 | Hikayat Penyusun Mutiara Ayat: Imam al-Biqa'i rahimahullah |
+| 373 | Hikayat Separuh Tafsir Jalalain: Imam Jalaluddin al-Mahalli rahimahullah |
+| 374 | Hikayat Anak yang Berbakti kepada Ibunya: Uwais al-Qarni rahimahullah |
+| 375 | Hikayat Penyalin Mushaf dari Basrah: Malik bin Dinar rahimahullah |
+| 376 | Hikayat Jari yang Berdoa: Muhammad bin Wasi' rahimahullah |
+| 377 | Hikayat Penjaga Masa dari Kufah: Dawud ath-Tha'i rahimahullah |
+| 378 | Hikayat Pedagang dan Seekor Burung: Syaqiq al-Balkhi rahimahullah |
+| 379 | Hikayat Yang Berpura-pura Pekak: Hatim al-Asham rahimahullah |
+| 380 | Hikayat Ahli Hikmah dari Daraya: Abu Sulaiman ad-Darani rahimahullah |
+| 381 | Hikayat Haruman Negeri Syam: Ahmad bin Abi al-Hawari rahimahullah |
+| 382 | Hikayat Tiga Puluh Tahun Istighfar: Sari as-Saqathi rahimahullah |
+| 383 | Hikayat Pemidato Harapan: Yahya bin Mu'adz ar-Razi rahimahullah |
 
 ---
 
@@ -7901,4 +7926,529 @@ Hatta kitabnya menjadi rujukan sekalian ahli sejarah.
 
 Mengenal Ulama Dunia · Musim 36 · Episod 358
 #baladzuri #hikayatulama #mengenalulama #sejarah #baghdad
+```
+
+## Episod 359: Ibnu al-Athir al-Jazari
+
+**Judul:** Hikayat Ahli Sejarah dari Mosul: Ibnu al-Athir rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Jazirah Ibnu 'Umar lahirlah 'Ali bin Muhammad, seorang daripada tiga bersaudara yang alim.
+
+Syahdan diikutinya tentera Salahuddin, dicatatnya segala yang dilihat.
+
+Hatta ditulisnya al-Kamil, sejarah dari awal kejadian hingga zamannya.
+
+"Dan masa (kejayaan dan kehancuran) itu Kami pergilirkan di antara manusia."
+
+Mengenal Ulama Dunia · Musim 36 · Episod 359
+#ibnualathir #hikayatulama #mengenalulama #sejarah #mosul
+```
+
+## Episod 360: Yaqut al-Hamawi
+
+**Judul:** Hikayat Hamba yang Menjadi Pengarang: Yaqut al-Hamawi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula ditawanlah seorang kanak-kanak dari negeri Rom, lalu dijual di Baghdad.
+
+Syahdan tuannya mendidik dan memerdekakannya, maka mengembaralah dia ke serata negeri.
+
+Hatta ditulisnya kamus negeri-negeri yang masyhur hingga kini.
+
+"Katakanlah: Berjalanlah di muka bumi, lalu perhatikanlah bagaimana Allah memulakan penciptaan."
+
+Mengenal Ulama Dunia · Musim 36 · Episod 360
+#yaqut #hikayatulama #mengenalulama #geografi #sejarah
+```
+
+## Episod 361: Qadhi Ibnu Khallikan
+
+**Judul:** Hikayat Penulis Biografi dari Erbil: Qadhi Ibnu Khallikan rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di Erbil lahirlah Ahmad bin Muhammad, keturunan keluarga Baramikah.
+
+Syahdan menjadilah dia qadhi besar di negeri Syam.
+
+Hatta ditulisnya hikayat wafat para tokoh, rujukan sekalian ahli sejarah.
+
+"Maka ambillah pengajaran, wahai orang-orang yang mempunyai pandangan."
+
+Mengenal Ulama Dunia · Musim 36 · Episod 361
+#ibnukhallikan #hikayatulama #mengenalulama #biografi #damsyik
+```
+
+## Episod 362: Imam al-Maqrizi
+
+**Judul:** Hikayat Sejarawan Kota Kaherah: Imam al-Maqrizi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di Kaherah lahirlah Ahmad bin 'Ali, murid Ibnu Khaldun.
+
+Syahdan menjadilah dia pengawas pasar, dilihatnya sendiri harga yang melambung.
+
+Hatta ditulisnya sejarah setiap lorong dan masjid kota Kaherah.
+
+"Dan janganlah kamu mengurangi hak-hak manusia."
+
+Mengenal Ulama Dunia · Musim 36 · Episod 362
+#maqrizi #hikayatulama #mengenalulama #sejarah #kaherah
+```
+
+## Episod 363: Syeikh 'Abdurrahman al-Jabarti
+
+**Judul:** Hikayat Saksi Zaman di Kaherah: Syeikh 'Abdurrahman al-Jabarti rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di Kaherah lahirlah 'Abdurrahman, anak Syeikh Hasan al-Jabarti.
+
+Syahdan datanglah Perancis menyerang, maka dicatatnya hari demi hari.
+
+Hatta kitabnya menjadi saksi zaman bagi negeri Mesir.
+
+Maka tamatlah Musim 36. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 36 · Episod 363
+#jabarti #hikayatulama #mengenalulama #sejarah #kaherah
+```
+
+## Episod 364: 'Ikrimah maula Ibnu 'Abbas
+
+**Judul:** Hikayat Murid yang Dirantai Kakinya: 'Ikrimah maula Ibnu 'Abbas rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula dihadiahkanlah seorang hamba Barbar kepada Ibnu 'Abbas, bernama 'Ikrimah.
+
+Syahdan dirantai kakinya oleh gurunya supaya tekun menuntut al-Qur'an.
+
+Hatta jadilah dia lautan tafsir di zamannya.
+
+"Dan Kami turunkan kepadamu al-Qur'an agar engkau menerangkan kepada manusia apa yang diturunkan kepada mereka."
+
+Mengenal Ulama Dunia · Musim 37 · Episod 364
+#ikrimah #hikayatulama #mengenalulama #tafsir #tabiin
+```
+
+## Episod 365: Abu al-'Aliyah ar-Riyahi
+
+**Judul:** Hikayat Hamba yang Didudukkan di Atas Katil: Abu al-'Aliyah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula ada seorang hamba yang dimerdekakan, bernama Rufai' bin Mihran.
+
+Syahdan dibacanya al-Qur'an kepada Ubay bin Ka'b, sahabat Nabi ﷺ.
+
+Hatta didudukkan Ibnu 'Abbas di atas katil, sedang pembesar di bawah.
+
+"Sesiapa yang diberi hikmah, sungguh dia telah diberi kebaikan yang banyak."
+
+Mengenal Ulama Dunia · Musim 37 · Episod 365
+#abualaliyah #hikayatulama #mengenalulama #tafsir #basrah
+```
+
+## Episod 366: Imam Ibnu Abi Hatim ar-Razi
+
+**Judul:** Hikayat Penulis Tafsir Bersanad: Imam Ibnu Abi Hatim rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Rayy lahirlah 'Abdurrahman, anak Imam Abu Hatim.
+
+Syahdan tujuh bulan di Mesir tiada sempat dia makan masakan, sibuk mendengar hadis.
+
+Hatta ditulisnya tafsir yang bersanad hingga kepada Nabi ﷺ.
+
+"Sesungguhnya Kamilah yang menurunkan az-Zikr, dan Kamilah yang memeliharanya."
+
+Mengenal Ulama Dunia · Musim 37 · Episod 366
+#ibnuabihatim #hikayatulama #mengenalulama #tafsir #rayy
+```
+
+## Episod 367: Imam ats-Tsa'labi
+
+**Judul:** Hikayat Mufassir Naisabur: Imam ats-Tsa'labi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di Naisabur ada seorang alim bernama Ahmad bin Muhammad ats-Tsa'labi.
+
+Syahdan dihimpunnya tafsir yang luas, bahasa, qiraat dan kisah.
+
+Hatta muridnya al-Wahidi meneruskan jalan gurunya.
+
+"Dan bacalah al-Qur'an dengan tartil."
+
+Mengenal Ulama Dunia · Musim 37 · Episod 367
+#tsalabi #hikayatulama #mengenalulama #tafsir #naisabur
+```
+
+## Episod 368: Imam Makki bin Abi Thalib
+
+**Judul:** Hikayat Imam al-Qur'an di Cordoba: Makki bin Abi Thalib rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di Qairawan lahirlah Makki bin Abi Thalib, lalu menuntut ilmu hingga ke Makkah.
+
+Syahdan berhijrahlah dia ke Andalus, menjadi khatib Masjid Cordoba.
+
+Hatta dikarangnya tafsir dan kitab qiraat yang masyhur.
+
+"Sebuah Kitab yang ayat-ayatnya disusun rapi, kemudian dijelaskan."
+
+Mengenal Ulama Dunia · Musim 37 · Episod 368
+#makki #hikayatulama #mengenalulama #tafsir #andalus
+```
+
+## Episod 369: Imam al-Jashshash
+
+**Judul:** Hikayat Penulis Ahkam al-Qur'an: Imam al-Jashshash rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Rayy lahirlah Ahmad bin 'Ali, yang digelar al-Jashshash.
+
+Syahdan ditawarkan jawatan qadhi dua kali, ditolaknya juga.
+
+Hatta ditulisnya tafsir ayat-ayat hukum, rujukan fuqaha.
+
+"Maka bertanyalah kepada ahli ilmu jika kamu tidak mengetahui."
+
+Mengenal Ulama Dunia · Musim 37 · Episod 369
+#jashshash #hikayatulama #mengenalulama #tafsir #hanafi
+```
+
+## Episod 370: Imam Ilkiya al-Harrasi
+
+**Judul:** Hikayat Sahabat Sekelas al-Ghazali: Imam Ilkiya al-Harrasi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Thabaristan lahirlah 'Ali bin Muhammad, digelar Ilkiya.
+
+Syahdan belajarlah dia sekelas dengan al-Ghazali di bawah al-Juwaini.
+
+Hatta ditulisnya tafsir ayat hukum menurut mazhab Syafi'i.
+
+"Dan orang yang mendalam ilmunya berkata: Kami beriman kepadanya."
+
+Mengenal Ulama Dunia · Musim 37 · Episod 370
+#ilkiya #hikayatulama #mengenalulama #tafsir #syafii
+```
+
+## Episod 371: Imam al-Khazin
+
+**Judul:** Hikayat Penjaga Khazanah Kitab: Imam al-Khazin rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di Baghdad lahirlah 'Ali bin Muhammad, lalu berpindah ke Damsyik.
+
+Syahdan menjadilah dia penjaga khazanah kitab di sebuah khanqah.
+
+Hatta diringkaskannya tafsir al-Baghawi, dibaca hingga ke Tanah Melayu.
+
+"Katakanlah: Sekiranya lautan menjadi dakwat bagi kalimat Tuhanku, nescaya habislah lautan itu."
+
+Mengenal Ulama Dunia · Musim 37 · Episod 371
+#khazin #hikayatulama #mengenalulama #tafsir #damsyik
+```
+
+## Episod 372: Imam al-Biqa'i
+
+**Judul:** Hikayat Penyusun Mutiara Ayat: Imam al-Biqa'i rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di lembah Biqa' terbunuhlah keluarga seorang budak, hanya dia yang selamat.
+
+Syahdan menuntutlah dia ilmu hingga berguru kepada Ibnu Hajar.
+
+Hatta ditulisnya tafsir tentang pertalian setiap ayat dan surah.
+
+"Dengan bahasa Arab yang jelas nyata."
+
+Mengenal Ulama Dunia · Musim 37 · Episod 372
+#biqai #hikayatulama #mengenalulama #tafsir #damsyik
+```
+
+## Episod 373: Imam Jalaluddin al-Mahalli
+
+**Judul:** Hikayat Separuh Tafsir Jalalain: Imam Jalaluddin al-Mahalli rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Kaherah lahirlah Muhammad bin Ahmad al-Mahalli, yang tajam fikirannya.
+
+Syahdan ditulisnya tafsir dari surah al-Kahf hingga an-Nas, lalu wafatlah dia.
+
+Hatta disempurnakan as-Suyuthi, maka dinamakan Tafsir Jalalain.
+
+Maka tamatlah Musim 37. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 37 · Episod 373
+#mahalli #hikayatulama #mengenalulama #tafsir #jalalain
+```
+
+## Episod 374: Uwais al-Qarni
+
+**Judul:** Hikayat Anak yang Berbakti kepada Ibunya: Uwais al-Qarni rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di negeri Qaran ada seorang anak yang menjaga ibunya yang uzur.
+
+Syahdan disebutlah namanya oleh Rasulullah ﷺ sebagai sebaik-baik tabi'in.
+
+Hatta dicarilah dia oleh 'Umar untuk meminta doa.
+
+"Belum tibakah waktunya bagi orang beriman untuk khusyuk hati mereka mengingati Allah?"
+
+Mengenal Ulama Dunia · Musim 38 · Episod 374
+#uwais #hikayatulama #mengenalulama #zuhud #tabiin
+```
+
+## Episod 375: Malik bin Dinar
+
+**Judul:** Hikayat Penyalin Mushaf dari Basrah: Malik bin Dinar rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di Basrah ada seorang anak tawanan bernama Malik bin Dinar.
+
+Syahdan hiduplah dia dengan upah menyalin mushaf, enggan menerima pemberian.
+
+Hatta berkatalah dia: nikmat terlazat di dunia ialah mengenal Allah.
+
+"Harta dan anak-anak ialah perhiasan kehidupan dunia."
+
+Mengenal Ulama Dunia · Musim 38 · Episod 375
+#malikbindinar #hikayatulama #mengenalulama #zuhud #basrah
+```
+
+## Episod 376: Muhammad bin Wasi'
+
+**Judul:** Hikayat Jari yang Berdoa: Muhammad bin Wasi' rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di Basrah ada seorang alim lagi zuhud bernama Muhammad bin Wasi'.
+
+Syahdan sebelum perang didapati dia berdoa mengangkat jari.
+
+Hatta berkatalah panglima: jari itu lebih baik daripada seratus ribu pedang.
+
+"Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah yang paling bertakwa."
+
+Mengenal Ulama Dunia · Musim 38 · Episod 376
+#muhammadbinwasi #hikayatulama #mengenalulama #zuhud #doa
+```
+
+## Episod 377: Dawud ath-Tha'i
+
+**Judul:** Hikayat Penjaga Masa dari Kufah: Dawud ath-Tha'i rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di Kufah ada murid Abu Hanifah bernama Dawud ath-Tha'i.
+
+Syahdan hiduplah dia dua puluh tahun dengan dua puluh dinar warisan.
+
+Hatta dijaganya masa hingga roti pun dicelup air, supaya sempat membaca al-Qur'an.
+
+"Adapun orang yang takut akan kebesaran Tuhannya dan menahan diri daripada hawa nafsu…"
+
+Mengenal Ulama Dunia · Musim 38 · Episod 377
+#dawudaththai #hikayatulama #mengenalulama #zuhud #kufah
+```
+
+## Episod 378: Syaqiq al-Balkhi
+
+**Judul:** Hikayat Pedagang dan Seekor Burung: Syaqiq al-Balkhi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di Balkh ada seorang pedagang kaya bernama Syaqiq.
+
+Syahdan dilihatnya burung patah sayap diberi makan oleh burung lain.
+
+Hatta ditinggalkannya perniagaan, lalu menjadi guru tawakal.
+
+"Dan sesiapa bertawakal kepada Allah, Dialah yang mencukupinya."
+
+Mengenal Ulama Dunia · Musim 38 · Episod 378
+#syaqiq #hikayatulama #mengenalulama #tawakal #balkh
+```
+
+## Episod 379: Hatim al-Asham
+
+**Judul:** Hikayat Yang Berpura-pura Pekak: Hatim al-Asham rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula datanglah seorang wanita bertanya, lalu terlepas angin kerana malu.
+
+Syahdan berkatalah Hatim: kuatkan suaramu, aku pekak.
+
+Hatta dipeliharanya maruah wanita itu hingga akhir hayatnya.
+
+"Orang yang bersungguh-sungguh pada jalan Kami, pasti Kami tunjukkan jalan-jalan Kami."
+
+Mengenal Ulama Dunia · Musim 38 · Episod 379
+#hatimalasham #hikayatulama #mengenalulama #akhlak #balkh
+```
+
+## Episod 380: Abu Sulaiman ad-Darani
+
+**Judul:** Hikayat Ahli Hikmah dari Daraya: Abu Sulaiman ad-Darani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula dari Wasith berpindahlah seorang alim ke Daraya di negeri Syam.
+
+Syahdan berkatalah dia: karat hati itu ialah perut yang kenyang.
+
+Hatta hikmahnya dinukil turun-temurun hingga kini.
+
+"Ingatlah, dengan mengingati Allah hati menjadi tenteram."
+
+Mengenal Ulama Dunia · Musim 38 · Episod 380
+#darani #hikayatulama #mengenalulama #hikmah #syam
+```
+
+## Episod 381: Ahmad bin Abi al-Hawari
+
+**Judul:** Hikayat Haruman Negeri Syam: Ahmad bin Abi al-Hawari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di Damsyik lahirlah Ahmad, murid setia Abu Sulaiman ad-Darani.
+
+Syahdan dibawanya kitab-kitab ke laut, kerana hendak sibuk dengan amal.
+
+Hatta digelar al-Junaid: haruman negeri Syam.
+
+"Wahai orang beriman, ingatlah Allah dengan zikir yang banyak."
+
+Mengenal Ulama Dunia · Musim 38 · Episod 381
+#ibnuabialhawari #hikayatulama #mengenalulama #zuhud #syam
+```
+
+## Episod 382: Sari as-Saqathi
+
+**Judul:** Hikayat Tiga Puluh Tahun Istighfar: Sari as-Saqathi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di pasar Baghdad ada seorang penjual barang terpakai bernama Sari.
+
+Syahdan terbakarlah pasar, kedainya selamat, lalu dia berkata alhamdulillah.
+
+Hatta tiga puluh tahun dia beristighfar kerana lupa nasib saudaranya.
+
+"Dan mereka mengutamakan orang lain atas diri mereka sendiri, walaupun mereka dalam kesusahan."
+
+Mengenal Ulama Dunia · Musim 38 · Episod 382
+#sari #hikayatulama #mengenalulama #istighfar #baghdad
+```
+
+## Episod 383: Yahya bin Mu'adz ar-Razi
+
+**Judul:** Hikayat Pemidato Harapan: Yahya bin Mu'adz ar-Razi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di Rayy lahirlah Yahya bin Mu'adz, yang digelar pemidato.
+
+Syahdan diajaknya para pendosa kembali dengan harapan kepada rahmat Allah.
+
+Hatta ramailah yang bertaubat di majlisnya di Naisabur.
+
+Maka tamatlah Musim 38. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 38 · Episod 383
+#yahyabinmuadz #hikayatulama #mengenalulama #zuhud #taubat
 ```
