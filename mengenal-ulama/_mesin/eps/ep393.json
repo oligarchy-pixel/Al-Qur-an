@@ -1,0 +1,624 @@
+{
+ "v": 2,
+ "n": 393,
+ "slug": "ep393-syeikh-manshur-al-buhuti",
+ "epLabel": "MUSIM 39 · EPISOD 393",
+ "epTitle": "Episod 393",
+ "seriesSub": "Musim ketiga puluh sembilan · penjaga Mazhab Hanbali",
+ "name": {
+  "t1": "Syeikh ",
+  "t2": "Manshur al-Buhuti",
+  "sub": "rahimahullah · Penutup muhaqqiq mazhab Hanbali",
+  "medal": "منصور البهوتي",
+  "bioAr": "منصور بن يونس البهوتي"
+ },
+ "fullname": "Abu as-Sa'adat Manshur bin Yunus bin Shalahuddin al-Buhuti al-Mishri",
+ "bio": [
+  [
+   "Nama",
+   "Manshur bin Yunus"
+  ],
+  [
+   "Lahir",
+   "1000 H · Buhut, Mesir"
+  ],
+  [
+   "Wafat",
+   "1051 H · Kaherah"
+  ],
+  [
+   "Kitab",
+   "Kasysyaf al-Qina'"
+  ],
+  [
+   "Kedudukan",
+   "Syeikh Hanabilah al-Azhar"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Kitabnya",
+   "menjadi pegangan",
+   "fatwa mazhab."
+  ],
+  "globe": [
+   41.1,
+   26.0
+  ],
+  "points": [
+   [
+    31.13,
+    30.97
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    31.13,
+    30.97
+   ],
+   "label": "Buhut, Mesir · tempat lahir",
+   "hl": "818"
+  },
+  "b": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · al-Azhar",
+   "hl": "818"
+  },
+  "c": {
+   "ll": [
+    31.26,
+    30.05
+   ],
+   "label": "Riwaq Hanabilah · mengajar",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Kaherah · wafat 1051 H",
+   "hl": "818"
+  }
+ },
+ "cams": [
+  [
+   0,
+   41.1,
+   26.0,
+   330
+  ],
+  [
+   12.2,
+   36.12,
+   28.48,
+   330
+  ],
+  [
+   13.6,
+   31.13,
+   31.42,
+   330
+  ],
+  [
+   14.8,
+   31.13,
+   31.42,
+   5600
+  ],
+  [
+   41.4,
+   31.13,
+   31.42,
+   5700
+  ],
+  [
+   42.4,
+   31.19,
+   30.51,
+   4800
+  ],
+  [
+   43.6,
+   31.25,
+   30.5,
+   5500
+  ],
+  [
+   59.4,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   61.8,
+   31.26,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.26,
+   30.5,
+   6000
+  ],
+  [
+   120,
+   31.25,
+   30.5,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "DARI BUHUT",
+   "items": [
+    [
+     21.5,
+     "Lahir di Buhut, Mesir, 1000 H"
+    ],
+    [
+     29.9,
+     "Kampung di wilayah Gharbiyyah"
+    ],
+    [
+     38.4,
+     "Ke Kaherah menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DI AL-AZHAR",
+   "items": [
+    [
+     43.6,
+     "Belajar di al-Azhar"
+    ],
+    [
+     48.2,
+     "Berguru kepada ulama Hanbali Mesir"
+    ],
+    [
+     52.8,
+     "★ Menjadi syeikh Hanabilah al-Azhar"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KASYSYAF AL-QINA'",
+   "items": [
+    [
+     61.8,
+     "★ Syarah al-Iqna' karya al-Hajjawi"
+    ],
+    [
+     69.1,
+     "Daqa'iq Uli an-Nuha: syarah al-Muntaha"
+    ],
+    [
+     76.4,
+     "Dua kitab pegangan fatwa mazhab"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AR-RAUDH AL-MURBI'",
+   "items": [
+    [
+     80.5,
+     "★ Syarah Zad al-Mustaqni'"
+    ],
+    [
+     85.5,
+     "Kitab pengajian paling meluas"
+    ],
+    [
+     90.4,
+     "Dihafal dan dikaji hingga kini"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Kaherah, 1051 H"
+    ],
+    [
+     98.8,
+     "Digelar penutup muhaqqiq mazhab"
+    ],
+    [
+     103.2,
+     "★ Karyanya menjadi sandaran fatwa Hanbali"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "1000 H",
+     "Lahir di Buhut",
+     1
+    ],
+    [
+     "1020 H",
+     "Mengajar di al-Azhar"
+    ],
+    [
+     "±1040 H",
+     "Menulis Kasysyaf al-Qina'"
+    ],
+    [
+     "1051 H",
+     "Al-Buhuti wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Yahya al-Hajjawi|Kaherah",
+    "'Abdurrahman al-Buhuti|Kaherah"
+   ],
+   "murid": [
+    "Muhammad al-Khalwati|Kaherah",
+    "Penuntut dari Syam dan Najd|Kaherah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Kitab-kitab al-Buhuti, terutama Kasysyaf al-Qina' dan Syarh al-Muntaha, menjadi sandaran utama fatwa dalam mazhab Hanbali selepas zamannya.",
+   "src": "— As-Suhub al-Wabilah (Ibnu Humaid)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "كشاف القناع عن متن الإقناع",
+   "tr": "\"Penyingkap tabir daripada matan al-Iqna'.\"",
+   "src": "Syeikh Manshur al-Buhuti"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "يَسِّرُوا وَلَا تُعَسِّرُوا|وَبَشِّرُوا وَلَا تُنَفِّرُوا",
+   "tr": "\"Permudahkanlah dan jangan menyusahkan; gembirakanlah dan jangan menjauhkan.\"",
+   "src": "— Hadis riwayat al-Bukhari dan Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "كشاف القناع",
+     "Kasysyaf al-Qina'",
+     "Syarah al-Iqna'",
+     0
+    ],
+    [
+     "الروض المربع",
+     "Ar-Raudh al-Murbi'",
+     "Syarah Zad al-Mustaqni'",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Menyempurnakan kerja ulama sebelum",
+    "Fiqh yang memudahkan umat",
+    "Ilmu dari kampung untuk dunia"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 1000,
+  "end": 1051,
+  "unit": "H",
+  "markers": [
+   [
+    1000,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    1051,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   1000,
+   1051
+  ],
+  "keys": [
+   [
+    0,
+    1000
+   ],
+   [
+    21,
+    1000
+   ],
+   [
+    34,
+    1020
+   ],
+   [
+    43.6,
+    1030
+   ],
+   [
+    61.8,
+    1040
+   ],
+   [
+    80.5,
+    1045
+   ],
+   [
+    94.5,
+    1051
+   ],
+   [
+    120,
+    1051
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا جَعَلَ عَلَيْكُمْ فِي الدِّينِ مِنْ حَرَجٍ"
+  ],
+  "tr": [
+   "\"Dan Dia tidak menjadikan",
+   "kesukaran bagi kamu",
+   "dalam agama.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah al-Hajj, ayat 78",
+  "ruj": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi). As-Suhub al-Wabilah (Ibnu Humaid); Khulashah al-Atsar (al-Muhibbi).",
+  "doa": "Semoga Allah merahmati mereka semua.",
+  "next": {
+   "label": "TAMAT MUSIM 39",
+   "lines": [
+    "Sepuluh penjaga mazhab Ahmad,",
+    "dari Baghdad hingga Kaherah"
+   ],
+   "q": false,
+   "cta": "Musim 40: Pembela Akidah Ahlus Sunnah. Ikuti untuk episod seterusnya"
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nKitabnya menjadi pegangan fatwa mazhab."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh sembilan, episod tiga ratus sembilan puluh tiga — akhir musim. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Syeikh Manshur al-Buhuti**, rahimahullah — penutup muhaqqiq mazhab Hanbali."
+  ],
+  [
+   "Dari buhut",
+   "0:21–0:42",
+   "Beliau lahir di Buhut, sebuah kampung di Mesir, pada tahun seribu Hijrah, lalu ke Kaherah menuntut ilmu."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "1000 H: Lahir di Buhut. 1020 H: Mengajar di al-Azhar. ±1040 H: Menulis Kasysyaf al-Qina'. 1051 H: Al-Buhuti wafat."
+  ],
+  [
+   "Di al-azhar",
+   "0:42–0:56",
+   "Beliau belajar di al-Azhar dengan ulama Hanbali Mesir, hingga menjadi syeikh Hanabilah al-Azhar."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Yahya al-Hajjawi, 'Abdurrahman al-Buhuti. Antara murid beliau: Muhammad al-Khalwati, Penuntut dari Syam dan Najd."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Kasysyaf al-qina'",
+   "1:00–1:20",
+   "Beliau menulis Kasysyaf al-Qina' dan Daqa'iq Uli an-Nuha, dua kitab pegangan fatwa mazhab."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Kitab-kitab al-Buhuti, terutama Kasysyaf al-Qina' dan Syarh al-Muntaha, menjadi sandaran utama fatwa dalam mazhab Hanbali selepas zamannya."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Permudahkanlah dan jangan menyusahkan; gembirakanlah dan jangan menjauhkan.\" (Hadis riwayat al-Bukhari dan Muslim)"
+  ],
+  [
+   "Ar-raudh al-murbi'",
+   "1:20–1:34",
+   "Beliau juga menulis ar-Raudh al-Murbi', syarah Zad al-Mustaqni', kitab pengajian paling meluas hingga kini."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Kaherah pada tahun seribu lima puluh satu Hijrah, digelar penutup muhaqqiq mazhab."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Menyempurnakan kerja ulama sebelum 2. Fiqh yang memudahkan umat 3. Ilmu dari kampung untuk dunia"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan Dia tidak menjadikan kesukaran bagi kamu dalam agama.\"* Semoga Allah merahmati mereka semua. / /\nTamat Musim 39: sepuluh penjaga mazhab Ahmad, dari Baghdad hingga Kaherah. Musim 40: Pembela Akidah Ahlus Sunnah."
+  ]
+ ],
+ "pron": "**al-Buhuti** (al-Bu-hu-ti), **Kasysyaf al-Qina'** (Kasy-syaf al-Qi-na'), **ar-Raudh al-Murbi'** (ar-Raudh al-Mur-bi').",
+ "notes": [
+  "Syeikh Manshur al-Buhuti; lahir 1000 H di Buhut, Mesir; wafat 1051 H di Kaherah.",
+  "Tahun mengajar dan menulis dalam garis masa ialah anggaran.",
+  "Hadis 'Permudahkanlah dan jangan menyusahkan' riwayat al-Bukhari dan Muslim. Ayat al-Hajj 78."
+ ],
+ "refs": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nAnak kampung Buhut yang menjadi syeikh Hanabilah al-Azhar; kitabnya pegangan fatwa mazhab hingga kini.\n\nInilah Syeikh Manshur al-Buhuti rahimahullah.\n\n\"Dan Dia tidak menjadikan kesukaran bagi kamu dalam agama.\" (Surah al-Hajj, ayat 78)\n\nSabda Rasulullah ﷺ: \"Permudahkanlah dan jangan menyusahkan; gembirakanlah dan jangan menjauhkan.\" (Hadis riwayat al-Bukhari dan Muslim)\n\n📚 Rujukan: Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi). As-Suhub al-Wabilah (Ibnu Humaid); Khulashah al-Atsar (al-Muhibbi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 39 · Episod 393 · Tamat Musim\nSemoga Allah merahmati mereka semua.\n\n#albuhuti #mazhabhanbali #alazhar #fiqh #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penutup Muhaqqiq Mazhab: Syeikh Manshur al-Buhuti rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di kampung Buhut lahirlah Manshur bin Yunus, lalu menuntut ilmu di al-Azhar.\n\nSyahdan menjadilah dia syeikh Hanabilah, mensyarah kitab-kitab mazhab.\n\nHatta kitabnya menjadi pegangan fatwa hingga ke hari ini.\n\nMaka tamatlah Musim 39. Semoga Allah merahmati mereka semua.\n\nMengenal Ulama Dunia · Musim 39 · Episod 393\n#buhuti #hikayatulama #mengenalulama #hanbali #mesir"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 393",
+  "ar": "منصور بن يونس البهوتي",
+  "t1": "Syeikh ",
+  "t2": "Manshur al-Buhuti",
+  "tag": "Penutup Muhaqqiq Mazhab",
+  "years": "1000 – 1051 H",
+  "doa": "rahimahullah",
+  "cam": [
+   31.2,
+   30.21,
+   12000
+  ],
+  "hl": [
+   "818"
+  ],
+  "pts": {
+   "Buhut": [
+    31.13,
+    30.97
+   ],
+   "Kaherah": [
+    31.25,
+    30.05
+   ],
+   "Al-Azhar": [
+    31.26,
+    30.05
+   ]
+  },
+  "route": [
+   "Buhut",
+   "Kaherah",
+   "Al-Azhar"
+  ],
+  "star": "Al-Azhar",
+  "off": {
+   "Buhut": [
+    -14,
+    8,
+    "right"
+   ],
+   "Kaherah": [
+    16,
+    8,
+    "left"
+   ],
+   "Al-Azhar": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
