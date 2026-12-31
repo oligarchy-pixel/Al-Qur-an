@@ -1,0 +1,667 @@
+{
+ "v": 2,
+ "n": 404,
+ "slug": "ep404-yahya-bin-yahya-al-laitsi",
+ "epLabel": "MUSIM 41 · EPISOD 404",
+ "epTitle": "Episod 404",
+ "seriesSub": "Musim keempat puluh satu · cahaya Ilmu Andalus",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Yahya bin Yahya al-Laitsi",
+  "sub": "rahimahullah · 'Aqil Andalus",
+  "medal": "يحيى بن يحيى",
+  "bioAr": "يحيى بن يحيى الليثي"
+ },
+ "fullname": "Abu Muhammad Yahya bin Yahya bin Katsir al-Laitsi al-Mashmudi al-Andalusi",
+ "bio": [
+  [
+   "Nama",
+   "Yahya bin Yahya"
+  ],
+  [
+   "Lahir",
+   "152 H · Andalus"
+  ],
+  [
+   "Wafat",
+   "234 H · Cordoba"
+  ],
+  [
+   "Guru",
+   "Imam Malik"
+  ],
+  [
+   "Riwayat",
+   "Al-Muwaththa'"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَبِّ زِدْنِي عِلْمًا",
+  "arSize": 54,
+  "latin": "Rabbi zidni 'ilma",
+  "latinSize": 30,
+  "q": [
+   "Semua keluar",
+   "melihat gajah,",
+   "dia tetap duduk."
+  ],
+  "globe": [
+   5.2,
+   32.9
+  ],
+  "points": [
+   [
+    -4.78,
+    37.88
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · tempat lahir",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    39.61,
+    24.47
+   ],
+   "label": "Madinah · berguru Imam Malik",
+   "hl": "682"
+  },
+  "c": {
+   "ll": [
+    31.25,
+    30.05
+   ],
+   "label": "Mesir · berguru Ibnu al-Qasim",
+   "hl": "818"
+  },
+  "d": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · wafat 234 H",
+   "hl": "724"
+  }
+ },
+ "cams": [
+  [
+   0,
+   5.2,
+   32.9,
+   330
+  ],
+  [
+   12.2,
+   0.21,
+   35.39,
+   330
+  ],
+  [
+   13.6,
+   -4.78,
+   38.33,
+   330
+  ],
+  [
+   14.8,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   41.4,
+   -4.78,
+   38.33,
+   5700
+  ],
+  [
+   42.4,
+   17.41,
+   31.18,
+   380
+  ],
+  [
+   43.6,
+   39.61,
+   24.92,
+   5500
+  ],
+  [
+   59.4,
+   39.61,
+   24.92,
+   5600
+  ],
+  [
+   60.2,
+   35.43,
+   27.26,
+   1244
+  ],
+  [
+   61.8,
+   31.25,
+   30.5,
+   5600
+  ],
+  [
+   94,
+   31.25,
+   30.5,
+   6000
+  ],
+  [
+   94.8,
+   13.23,
+   33.97,
+   385
+  ],
+  [
+   95.6,
+   -4.78,
+   38.33,
+   5400
+  ],
+  [
+   120,
+   -4.78,
+   38.33,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK ANDALUS",
+   "items": [
+    [
+     21.5,
+     "Lahir di Andalus, 152 H"
+    ],
+    [
+     29.9,
+     "Keluarga Barbar Mashmudah"
+    ],
+    [
+     38.4,
+     "Belajar di Cordoba sejak muda"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "KE MADINAH",
+   "items": [
+    [
+     43.6,
+     "★ Mengembara kepada Imam Malik"
+    ],
+    [
+     48.2,
+     "Membaca al-Muwaththa' di hadapannya"
+    ],
+    [
+     52.8,
+     "Pada akhir hayat Imam Malik, 179 H"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KISAH GAJAH",
+   "items": [
+    [
+     61.8,
+     "Seekor gajah lalu di luar majlis"
+    ],
+    [
+     69.1,
+     "★ Semua murid keluar melihatnya, dia tetap duduk"
+    ],
+    [
+     76.4,
+     "Aku datang untuk belajar ilmu, bukan melihat gajah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "'AQIL ANDALUS",
+   "items": [
+    [
+     80.5,
+     "★ Imam Malik menggelarnya 'Aqil Andalus"
+    ],
+    [
+     85.5,
+     "Bijaksana orang Andalus"
+    ],
+    [
+     90.4,
+     "Riwayat al-Muwaththa'nya paling masyhur"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Menolak jawatan qadhi"
+    ],
+    [
+     98.8,
+     "Fatwanya didengar pemerintah"
+    ],
+    [
+     103.2,
+     "★ Wafat di Cordoba, 234 H"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "152 H",
+     "Lahir di Andalus",
+     1
+    ],
+    [
+     "179 H",
+     "Wafat Imam Malik"
+    ],
+    [
+     "206 H",
+     "'Abdurrahman II memerintah"
+    ],
+    [
+     "234 H",
+     "Yahya wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Imam Malik bin Anas|Madinah",
+    "'Abdurrahman bin al-Qasim|Mesir"
+   ],
+   "murid": [
+    "Ubaidullah bin Yahya (anaknya)|Cordoba",
+    "Ulama Cordoba|Cordoba"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Seekor gajah lalu di luar majlis Imam Malik dan semua murid keluar melihatnya kecuali Yahya. Beliau berkata: Aku datang dari Andalus untuk belajar ilmu dan adabmu, bukan untuk melihat gajah.",
+   "src": "— Tartib al-Madarik (al-Qadhi 'Iyadh)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA YAHYA",
+   "ar": "إنما جئت من بلدي لأنظر إليك وأتعلم من هديك",
+   "tr": "\"Aku datang dari negeriku untuk melihatmu dan belajar daripada petunjukmu.\"",
+   "src": "Tartib al-Madarik (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "يُوشِكُ أَنْ يَضْرِبَ النَّاسُ أَكْبَادَ الْإِبِلِ يَطْلُبُونَ الْعِلْمَ|فَلَا يَجِدُونَ أَحَدًا أَعْلَمَ مِنْ عَالِمِ الْمَدِينَةِ",
+   "tr": "\"Hampir tiba masanya manusia memacu unta mencari ilmu, lalu tidak menemui seorang pun yang lebih alim daripada alim Madinah.\"",
+   "src": "— Hadis riwayat at-Tirmizi (hasan)"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الموطأ|رواية يحيى",
+     "Al-Muwaththa'",
+     "Riwayat Yahya",
+     0
+    ],
+    [
+     "مالك بن أنس",
+     "Imam Malik",
+     "Gurunya",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 82,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "152 – 234 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Tumpukan niat menuntut ilmu",
+    "Adab di majlis guru",
+    "Bijaksana menolak jawatan"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 152,
+  "end": 234,
+  "unit": "H",
+  "markers": [
+   [
+    152,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    234,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   152,
+   179,
+   206,
+   234
+  ],
+  "keys": [
+   [
+    0,
+    152
+   ],
+   [
+    21,
+    152
+   ],
+   [
+    34,
+    179
+   ],
+   [
+    43.6,
+    190
+   ],
+   [
+    61.8,
+    206
+   ],
+   [
+    80.5,
+    220
+   ],
+   [
+    94.5,
+    234
+   ],
+   [
+    120,
+    234
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Andalus"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ"
+  ],
+  "tr": [
+   "\"Mengapa tidak pergi",
+   "dari setiap golongan beberapa orang",
+   "untuk mendalami ilmu agama?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah at-Taubah, ayat 122",
+  "ruj": "Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh 'Ulama' al-Andalus (Ibnu al-Faradhi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 405",
+   "lines": [
+    "Berjalan kaki",
+    "ke Baghdad"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Rabbi zidni 'ilma**. / /\nSemua keluar melihat gajah, dia tetap duduk."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh satu — Cahaya Ilmu Andalus — episod empat ratus empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Yahya bin Yahya al-Laitsi**, rahimahullah — 'Aqil Andalus."
+  ],
+  [
+   "Anak andalus",
+   "0:21–0:42",
+   "Beliau lahir di Andalus pada tahun seratus lima puluh dua Hijrah, dalam keluarga Barbar Mashmudah, dan belajar di Cordoba sejak muda."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "152 H: Lahir di Andalus. 179 H: Wafat Imam Malik. 206 H: 'Abdurrahman II memerintah. 234 H: Yahya wafat."
+  ],
+  [
+   "Ke madinah",
+   "0:42–0:56",
+   "Beliau mengembara ke Madinah kepada Imam Malik, dan membaca al-Muwaththa' di hadapannya pada akhir hayat sang imam."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Imam Malik bin Anas, 'Abdurrahman bin al-Qasim. Antara murid beliau: Ubaidullah bin Yahya (anaknya), Ulama Cordoba."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Andalus."
+  ],
+  [
+   "Kisah gajah",
+   "1:00–1:20",
+   "Seekor gajah lalu di luar majlis, dan semua murid keluar melihatnya. Dia tetap duduk: aku datang untuk belajar, bukan melihat gajah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Seekor gajah lalu di luar majlis Imam Malik dan semua murid keluar melihatnya kecuali Yahya. Beliau berkata: Aku datang dari Andalus untuk belajar ilmu dan adabmu, bukan untuk melihat gajah."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Hampir tiba masanya manusia memacu unta mencari ilmu, lalu tidak menemui seorang pun yang lebih alim daripada alim Madinah.\" (Hadis riwayat at-Tirmizi (hasan))"
+  ],
+  [
+   "'aqil andalus",
+   "1:20–1:34",
+   "Imam Malik menggelarnya 'Aqil Andalus, orang bijak dari Andalus. Riwayat al-Muwaththa'nya paling masyhur hingga kini."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau menolak jawatan qadhi, namun fatwanya didengar pemerintah, dan wafat di Cordoba pada tahun dua ratus tiga puluh empat Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Tumpukan niat menuntut ilmu 2. Adab di majlis guru 3. Bijaksana menolak jawatan"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"* / /\nEpisod seterusnya: berjalan kaki ke Baghdad."
+  ]
+ ],
+ "pron": "**al-Laitsi** (al-Lai-tsi), **'Aqil** ('A-qil), **al-Muwaththa'** (al-Mu-waṭh-ṭha').",
+ "notes": [
+  "Yahya bin Yahya al-Laitsi; lahir 152 H; wafat 234 H di Cordoba.",
+  "Kisah gajah dinukil dalam Tartib al-Madarik dan Wafayat al-A'yan.",
+  "Riwayat al-Muwaththa' yang dicetak dan masyhur hari ini ialah riwayat Yahya bin Yahya.",
+  "Hadis tentang orang alim Madinah riwayat at-Tirmizi (dinilai hasan). Ayat at-Taubah 122."
+ ],
+ "refs": "Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh 'Ulama' al-Andalus (Ibnu al-Faradhi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Rabbi zidni 'ilma 🤍\n\nMurid Imam Malik dari Andalus yang tidak keluar melihat gajah, perawi al-Muwaththa' paling masyhur.\n\nInilah Imam Yahya bin Yahya al-Laitsi rahimahullah.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\" (Surah at-Taubah, ayat 122)\n\nSabda Rasulullah ﷺ: \"Hampir tiba masanya manusia memacu unta mencari ilmu, lalu tidak menemui seorang pun yang lebih alim daripada alim Madinah.\" (Hadis riwayat at-Tirmizi (hasan))\n\n📚 Rujukan: Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh 'Ulama' al-Andalus (Ibnu al-Faradhi); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 41 · Episod 404\nIkuti untuk episod seterusnya.\n\n#yahyabinyahya #andalus #almuwaththa #imammalik #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Murid yang Tidak Melihat Gajah: Imam Yahya bin Yahya al-Laitsi rahimahullah",
+  "kapsyen": "Ucapkanlah: Rabbi zidni 'ilma.\n\nSebermula dari Andalus berangkatlah Yahya bin Yahya ke Madinah menghadap Imam Malik.\n\nSyahdan lalulah seekor gajah, maka keluarlah sekalian murid, hanya dia yang tetap duduk.\n\nHatta digelar sang imam akan dia: 'Aqil Andalus.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 41 · Episod 404\n#yahyabinyahya #hikayatulama #mengenalulama #andalus #maliki"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 404",
+  "ar": "يحيى بن يحيى الليثي",
+  "t1": "Imam ",
+  "t2": "Yahya bin Yahya al-Laitsi",
+  "tag": "Murid yang Tidak Melihat Gajah",
+  "years": "152 – 234 H",
+  "doa": "rahimahullah",
+  "cam": [
+   17.41,
+   30.88,
+   572
+  ],
+  "hl": [
+   "724",
+   "682",
+   "818"
+  ],
+  "pts": {
+   "Cordoba": [
+    -4.78,
+    37.88
+   ],
+   "Madinah": [
+    39.61,
+    24.47
+   ],
+   "Mesir": [
+    31.25,
+    30.05
+   ]
+  },
+  "route": [
+   "Cordoba",
+   "Madinah",
+   "Mesir"
+  ],
+  "star": "Mesir",
+  "off": {
+   "Cordoba": [
+    0,
+    -24,
+    "center"
+   ],
+   "Madinah": [
+    0,
+    30,
+    "center"
+   ],
+   "Mesir": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
