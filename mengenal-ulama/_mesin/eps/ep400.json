@@ -1,0 +1,664 @@
+{
+ "v": 2,
+ "n": 400,
+ "slug": "ep400-imam-al-lalikai",
+ "epLabel": "MUSIM 40 · EPISOD 400",
+ "epTitle": "Episod 400",
+ "seriesSub": "Musim keempat puluh · pembela Akidah Ahlus Sunnah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "al-Lalika'i",
+  "sub": "rahimahullah · Penghimpun akidah salaf",
+  "medal": "اللالكائي",
+  "bioAr": "هبة الله بن الحسن اللالكائي"
+ },
+ "fullname": "Abu al-Qasim Hibatullah bin al-Hasan bin Manshur ath-Thabari ar-Razi al-Lalika'i",
+ "bio": [
+  [
+   "Nama",
+   "Hibatullah bin al-Hasan"
+  ],
+  [
+   "Asal",
+   "Thabaristan, Rayy"
+  ],
+  [
+   "Wafat",
+   "418 H · Dinawar"
+  ],
+  [
+   "Guru",
+   "Abu Hamid al-Isfarayini"
+  ],
+  [
+   "Kitab",
+   "Syarh Ushul I'tiqad"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Akidah salaf",
+   "dengan sanad",
+   "bersambung."
+  ],
+  "globe": [
+   62.4,
+   31.5
+  ],
+  "points": [
+   [
+    52.35,
+    36.47
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    52.35,
+    36.47
+   ],
+   "label": "Thabaristan · asal keluarga",
+   "hl": "364"
+  },
+  "b": {
+   "ll": [
+    51.43,
+    35.59
+   ],
+   "label": "Rayy · membesar",
+   "hl": "364"
+  },
+  "c": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · berguru dan mengajar",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    47.4,
+    34.6
+   ],
+   "label": "Dinawar · wafat 418 H",
+   "hl": "364"
+  }
+ },
+ "cams": [
+  [
+   0,
+   62.4,
+   31.5,
+   330
+  ],
+  [
+   12.2,
+   57.38,
+   33.98,
+   330
+  ],
+  [
+   13.6,
+   52.35,
+   36.92,
+   330
+  ],
+  [
+   14.8,
+   52.35,
+   36.92,
+   5600
+  ],
+  [
+   41.4,
+   52.35,
+   36.92,
+   5700
+  ],
+  [
+   42.4,
+   51.89,
+   36.03,
+   4582
+  ],
+  [
+   43.6,
+   51.43,
+   36.04,
+   5500
+  ],
+  [
+   59.4,
+   51.43,
+   36.04,
+   5600
+  ],
+  [
+   60.2,
+   47.89,
+   34.45,
+   1590
+  ],
+  [
+   61.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   94,
+   44.36,
+   33.76,
+   6000
+  ],
+  [
+   94.8,
+   45.88,
+   33.95,
+   2828
+  ],
+  [
+   95.6,
+   47.4,
+   35.05,
+   5400
+  ],
+  [
+   120,
+   47.4,
+   35.05,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "DARI THABARISTAN",
+   "items": [
+    [
+     21.5,
+     "Keluarga dari Thabaristan"
+    ],
+    [
+     29.9,
+     "Membesar di Rayy"
+    ],
+    [
+     38.4,
+     "Al-Lalika'i: penjual kasut"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "DI BAGHDAD",
+   "items": [
+    [
+     43.6,
+     "Berpindah ke Baghdad"
+    ],
+    [
+     48.2,
+     "★ Murid Abu Hamid al-Isfarayini (Episod 348)"
+    ],
+    [
+     52.8,
+     "Faqih Syafi'i dan ahli hadis"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "SYARH USHUL I'TIQAD",
+   "items": [
+    [
+     61.8,
+     "★ Menghimpun akidah Ahlus Sunnah dengan sanad"
+    ],
+    [
+     69.1,
+     "Ayat, hadis dan kata-kata salaf"
+    ],
+    [
+     76.4,
+     "Bab demi bab"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARAMAH AS-SUNNAH",
+   "items": [
+    [
+     80.5,
+     "Menghimpun karamah para wali"
+    ],
+    [
+     85.5,
+     "Mengajar hadis di Baghdad"
+    ],
+    [
+     90.4,
+     "Pergi ke Dinawar"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Dinawar, 418 H"
+    ],
+    [
+     98.8,
+     "★ Dilihat dalam mimpi: diampuni kerana sunnah"
+    ],
+    [
+     103.2,
+     "Kitabnya rujukan akidah salaf"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±360 H",
+     "Lahir",
+     1
+    ],
+    [
+     "406 H",
+     "Wafat Abu Hamid, gurunya"
+    ],
+    [
+     "±410 H",
+     "Menulis Syarh Ushul"
+    ],
+    [
+     "418 H",
+     "Al-Lalika'i wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Hamid al-Isfarayini|Baghdad",
+    "Ja'far bin 'Abdullah al-Khuldi|Baghdad"
+   ],
+   "murid": [
+    "Al-Khathib al-Baghdadi|Baghdad",
+    "Abu Bakr Muhammad (anaknya)|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Al-Lalika'i menghimpun akidah Ahlus Sunnah dalam Syarh Ushul I'tiqad Ahl as-Sunnah wal-Jama'ah, setiap bab disertai ayat, hadis dan kata-kata salaf dengan sanad.",
+   "src": "— Tarikh Baghdad (al-Khathib)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "شرح أصول اعتقاد أهل السنة والجماعة",
+   "tr": "\"Huraian usul akidah Ahlus Sunnah wal Jamaah.\"",
+   "src": "Imam al-Lalika'i"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "إِنَّ اللَّهَ لَا يَجْمَعُ أُمَّتِي عَلَى ضَلَالَةٍ|وَيَدُ اللَّهِ مَعَ الْجَمَاعَةِ",
+   "tr": "\"Sesungguhnya Allah tidak menghimpunkan umatku di atas kesesatan, dan tangan Allah bersama jamaah.\"",
+   "src": "— Hadis riwayat at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "شرح أصول|اعتقاد أهل السنة",
+     "Syarh Ushul I'tiqad",
+     "Akidah bersanad",
+     0
+    ],
+    [
+     "كرامات|الأولياء",
+     "Karamat al-Auliya'",
+     "Karamah para wali",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Akidah diambil daripada al-Qur'an dan sunnah",
+    "Menjaga sanad ilmu",
+    "Berpegang dengan jamaah"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 360,
+  "end": 418,
+  "unit": "H",
+  "markers": [
+   [
+    360,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    418,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   360,
+   406,
+   418
+  ],
+  "keys": [
+   [
+    0,
+    360
+   ],
+   [
+    21,
+    360
+   ],
+   [
+    34,
+    385
+   ],
+   [
+    43.6,
+    406
+   ],
+   [
+    61.8,
+    410
+   ],
+   [
+    80.5,
+    415
+   ],
+   [
+    94.5,
+    418
+   ],
+   [
+    120,
+    418
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "akidah Ahlus Sunnah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا"
+  ],
+  "tr": [
+   "\"Dan berpegang teguhlah kamu",
+   "semuanya dengan tali Allah,",
+   "dan janganlah kamu berpecah.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah Ali 'Imran, ayat 103",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki). Tarikh Baghdad (al-Khathib).",
+  "next": {
+   "label": "EPISOD 401",
+   "lines": [
+    "Penulis",
+    "al-Milal wa an-Nihal"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nAkidah salaf dengan sanad bersambung."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh, episod empat ratus. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam al-Lalika'i**, rahimahullah — penghimpun akidah salaf."
+  ],
+  [
+   "Dari thabaristan",
+   "0:21–0:42",
+   "Keluarganya dari Thabaristan, dan beliau membesar di Rayy. Gelaran al-Lalika'i bermaksud penjual kasut."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±360 H: Lahir. 406 H: Wafat Abu Hamid, gurunya. ±410 H: Menulis Syarh Ushul. 418 H: Al-Lalika'i wafat."
+  ],
+  [
+   "Di baghdad",
+   "0:42–0:56",
+   "Beliau berpindah ke Baghdad, berguru kepada Abu Hamid al-Isfarayini, dan menjadi faqih Syafi'i serta ahli hadis."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Hamid al-Isfarayini, Ja'far bin 'Abdullah al-Khuldi. Antara murid beliau: Al-Khathib al-Baghdadi, Abu Bakr Muhammad (anaknya)."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta akidah Ahlus Sunnah."
+  ],
+  [
+   "Syarh ushul i'tiqad",
+   "1:00–1:20",
+   "Beliau menghimpun akidah Ahlus Sunnah bab demi bab, dengan ayat, hadis dan kata-kata salaf beserta sanad."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Al-Lalika'i menghimpun akidah Ahlus Sunnah dalam Syarh Ushul I'tiqad Ahl as-Sunnah wal-Jama'ah, setiap bab disertai ayat, hadis dan kata-kata salaf dengan sanad."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sesungguhnya Allah tidak menghimpunkan umatku di atas kesesatan, dan tangan Allah bersama jamaah.\" (Hadis riwayat at-Tirmizi)"
+  ],
+  [
+   "Karamah as-sunnah",
+   "1:20–1:34",
+   "Beliau juga menghimpun karamah para wali dan mengajar hadis di Baghdad, kemudian pergi ke Dinawar."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Dinawar pada tahun empat ratus lapan belas Hijrah. Kitabnya menjadi rujukan akidah salaf."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Akidah diambil daripada al-Qur'an dan sunnah 2. Menjaga sanad ilmu 3. Berpegang dengan jamaah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan berpegang teguhlah kamu semuanya dengan tali Allah, dan janganlah kamu berpecah.\"* / /\nEpisod seterusnya: penulis al-Milal wa an-Nihal."
+  ]
+ ],
+ "pron": "**al-Lalika'i** (al-La-li-ka-'i), **Hibatullah** (Hi-ba-tul-lah), **Dinawar** (Di-na-war).",
+ "notes": [
+  "Al-Lalika'i; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 418 H di Dinawar.",
+  "Episod ke-400 siri Mengenal Ulama Dunia.",
+  "Kisah mimpi selepas wafatnya dinukil al-Khathib dalam Tarikh Baghdad.",
+  "Hadis 'Allah tidak menghimpunkan umatku di atas kesesatan…' riwayat at-Tirmizi. Ayat Ali 'Imran 103."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nEpisod ke-400: penghimpun akidah Ahlus Sunnah dengan sanad, murid Abu Hamid al-Isfarayini.\n\nInilah Imam al-Lalika'i rahimahullah.\n\n\"Dan berpegang teguhlah kamu semuanya dengan tali Allah, dan janganlah kamu berpecah.\" (Surah Ali 'Imran, ayat 103)\n\nSabda Rasulullah ﷺ: \"Sesungguhnya Allah tidak menghimpunkan umatku di atas kesesatan, dan tangan Allah bersama jamaah.\" (Hadis riwayat at-Tirmizi)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki). Tarikh Baghdad (al-Khathib).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 40 · Episod 400\nIkuti untuk episod seterusnya.\n\n#allalikai #akidahsalaf #ahlussunnah #baghdad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penghimpun Akidah Bersanad: Imam al-Lalika'i rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula dari Thabaristan datanglah Hibatullah, digelar al-Lalika'i, ke Baghdad.\n\nSyahdan dihimpunnya akidah Ahlus Sunnah bab demi bab, dengan sanad yang bersambung.\n\nHatta kitabnya menjadi rujukan akidah salaf hingga kini.\n\n\"Dan berpegang teguhlah kamu semuanya dengan tali Allah, dan janganlah kamu berpecah.\"\n\nMengenal Ulama Dunia · Musim 40 · Episod 400\n#lalikai #hikayatulama #mengenalulama #akidah #baghdad"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 400",
+  "ar": "هبة الله بن الحسن اللالكائي",
+  "t1": "Imam ",
+  "t2": "al-Lalika'i",
+  "tag": "Penghimpun Akidah Bersanad",
+  "years": "W. 418 H",
+  "doa": "rahimahullah",
+  "cam": [
+   48.36,
+   34.59,
+   1876
+  ],
+  "hl": [
+   "364",
+   "368"
+  ],
+  "pts": {
+   "Thabaristan": [
+    52.35,
+    36.47
+   ],
+   "Rayy": [
+    51.43,
+    35.59
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Dinawar": [
+    47.4,
+    34.6
+   ]
+  },
+  "route": [
+   "Thabaristan",
+   "Rayy",
+   "Baghdad",
+   "Dinawar"
+  ],
+  "star": "Dinawar",
+  "off": {
+   "Thabaristan": [
+    0,
+    -24,
+    "center"
+   ],
+   "Rayy": [
+    0,
+    30,
+    "center"
+   ],
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ],
+   "Dinawar": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
