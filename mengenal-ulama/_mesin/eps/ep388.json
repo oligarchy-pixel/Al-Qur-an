@@ -1,0 +1,625 @@
+{
+ "v": 2,
+ "n": 388,
+ "slug": "ep388-al-wazir-ibnu-hubairah",
+ "epLabel": "MUSIM 39 · EPISOD 388",
+ "epTitle": "Episod 388",
+ "seriesSub": "Musim ketiga puluh sembilan · penjaga Mazhab Hanbali",
+ "name": {
+  "t1": "al-Wazir ",
+  "t2": "Ibnu Hubairah",
+  "sub": "rahimahullah · Menteri yang alim",
+  "medal": "ابن هبيرة",
+  "bioAr": "يحيى بن محمد بن هبيرة"
+ },
+ "fullname": "'Aunuddin Abu al-Muzhaffar Yahya bin Muhammad bin Hubairah asy-Syaibani",
+ "bio": [
+  [
+   "Nama",
+   "Yahya bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "499 H · Dur, Iraq"
+  ],
+  [
+   "Wafat",
+   "560 H · Baghdad"
+  ],
+  [
+   "Jawatan",
+   "Wazir dua khalifah"
+  ],
+  [
+   "Kitab",
+   "Al-Ifshah"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+  "arSize": 46,
+  "latin": "La hawla wa la quwwata illa billah",
+  "latinSize": 30,
+  "q": [
+   "Menteri negara",
+   "yang mengajar",
+   "hadis di rumahnya."
+  ],
+  "globe": [
+   54.2,
+   28.9
+  ],
+  "points": [
+   [
+    44.2,
+    33.9
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.2,
+    33.9
+   ],
+   "label": "Dur · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · menuntut ilmu",
+   "hl": "368"
+  },
+  "c": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Istana Baghdad · wazir 544 H",
+   "hl": "368"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 560 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.2,
+   28.9,
+   330
+  ],
+  [
+   12.2,
+   49.2,
+   31.4,
+   330
+  ],
+  [
+   13.6,
+   44.2,
+   34.35,
+   330
+  ],
+  [
+   14.8,
+   44.2,
+   34.35,
+   5600
+  ],
+  [
+   41.4,
+   44.2,
+   34.35,
+   5700
+  ],
+  [
+   42.4,
+   44.28,
+   33.61,
+   4800
+  ],
+  [
+   43.6,
+   44.36,
+   33.76,
+   5500
+  ],
+  [
+   59.4,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   61.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   94,
+   44.36,
+   33.76,
+   6000
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK DUR",
+   "items": [
+    [
+     21.5,
+     "Lahir di Dur, Iraq, 499 H"
+    ],
+    [
+     29.9,
+     "Keluarga sederhana"
+    ],
+    [
+     38.4,
+     "Ke Baghdad menuntut ilmu"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "ILMU DAN KERJA",
+   "items": [
+    [
+     43.6,
+     "Belajar fiqh Hanbali, hadis dan bahasa"
+    ],
+    [
+     48.2,
+     "Bekerja sebagai pegawai kerajaan"
+    ],
+    [
+     52.8,
+     "Naik pangkat kerana amanah dan cekap"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "WAZIR",
+   "items": [
+    [
+     61.8,
+     "★ Wazir al-Muqtafi dan al-Mustanjid, 544–560 H"
+    ],
+    [
+     69.1,
+     "Mengukuhkan semula kuasa khilafah"
+    ],
+    [
+     76.4,
+     "Rumahnya majlis ulama dan hadis"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-IFSHAH",
+   "items": [
+    [
+     80.5,
+     "★ Al-Ifshah 'an Ma'ani ash-Shihah"
+    ],
+    [
+     85.5,
+     "Syarah hadis Shahihain"
+    ],
+    [
+     90.4,
+     "Bab ijmak dan khilaf empat mazhab"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Baghdad, 560 H"
+    ],
+    [
+     98.8,
+     "Dikatakan diracun"
+    ],
+    [
+     103.2,
+     "★ Ibnu al-Jauzi muridnya menulis tentangnya"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "499 H",
+     "Lahir di Dur",
+     1
+    ],
+    [
+     "544 H",
+     "Menjadi wazir"
+    ],
+    [
+     "555 H",
+     "Al-Mustanjid khalifah"
+    ],
+    [
+     "560 H",
+     "Ibnu Hubairah wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu al-Husain bin al-Farra'|Baghdad",
+    "Ulama hadis Baghdad|Baghdad"
+   ],
+   "murid": [
+    "Ibnu al-Jauzi|Baghdad",
+    "'Abdul Ghani al-Maqdisi (mendengar)|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Walaupun menjadi wazir, Ibnu Hubairah mengadakan majlis hadis di rumahnya dan menghimpunkan ulama empat mazhab untuk membahaskan isi kitabnya.",
+   "src": "— Dzail Thabaqat al-Hanabilah (Ibnu Rajab)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KATA IBNU HUBAIRAH",
+   "ar": "الوقت أنفس ما عنيت بحفظه",
+   "tr": "\"Masa ialah perkara paling berharga yang patut engkau jaga.\"",
+   "src": "Ibnu Hubairah (maksud syairnya)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "الدِّينُ النَّصِيحَةُ",
+   "tr": "\"Agama itu ialah nasihat.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الإفصاح",
+     "Al-Ifshah",
+     "Syarah Shahihain",
+     0
+    ],
+    [
+     "اتفاق الأئمة",
+     "Ittifaq al-A'immah",
+     "Ijmak empat mazhab",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "counter",
+   "a": 96.4,
+   "b": 100.6,
+   "label": "USIA BELIAU",
+   "from": 0,
+   "to": 61,
+   "unit": "tahun Hijrah",
+   "plain": true,
+   "sub": "499 – 560 H"
+  },
+  {
+   "type": "ibrah",
+   "a": 101,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Jawatan tinggi tidak menghalang ilmu",
+    "Menghormati semua mazhab",
+    "Pemimpin yang memuliakan ulama"
+   ],
+   "gap": 1.2
+  }
+ ],
+ "timeline": {
+  "start": 499,
+  "end": 560,
+  "unit": "H",
+  "markers": [
+   [
+    499,
+    "Lahir",
+    "left",
+    -8
+   ],
+   [
+    560,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   499,
+   544,
+   555,
+   560
+  ],
+  "keys": [
+   [
+    0,
+    499
+   ],
+   [
+    21,
+    499
+   ],
+   [
+    34,
+    520
+   ],
+   [
+    43.6,
+    544
+   ],
+   [
+    61.8,
+    555
+   ],
+   [
+    80.5,
+    558
+   ],
+   [
+    94.5,
+    560
+   ],
+   [
+    120,
+    560
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ"
+  ],
+  "tr": [
+   "\"Dan urusan mereka",
+   "diputuskan dengan",
+   "musyawarah sesama mereka.\""
+  ],
+  "trSize": 42,
+  "src": "— Surah asy-Syura, ayat 38",
+  "ruj": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi). Al-Muntazham (Ibnu al-Jauzi).",
+  "next": {
+   "label": "EPISOD 389",
+   "lines": [
+    "Pengarang",
+    "'Umdah al-Ahkam"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **La hawla wa la quwwata illa billah**. / /\nMenteri negara yang mengajar hadis di rumahnya."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh sembilan, episod tiga ratus lapan puluh lapan. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **al-Wazir Ibnu Hubairah**, rahimahullah — menteri yang alim."
+  ],
+  [
+   "Anak dur",
+   "0:21–0:42",
+   "Beliau lahir di Dur, Iraq, pada tahun empat ratus sembilan puluh sembilan Hijrah, dalam keluarga sederhana, lalu ke Baghdad menuntut ilmu."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "499 H: Lahir di Dur. 544 H: Menjadi wazir. 555 H: Al-Mustanjid khalifah. 560 H: Ibnu Hubairah wafat."
+  ],
+  [
+   "Ilmu dan kerja",
+   "0:42–0:56",
+   "Beliau belajar fiqh Hanbali, hadis dan bahasa, sambil bekerja sebagai pegawai kerajaan, dan naik pangkat kerana amanah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu al-Husain bin al-Farra', Ulama hadis Baghdad. Antara murid beliau: Ibnu al-Jauzi, 'Abdul Ghani al-Maqdisi (mendengar)."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Wazir",
+   "1:00–1:20",
+   "Beliau menjadi wazir kepada dua khalifah. Rumahnya menjadi majlis ulama dan hadis."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Walaupun menjadi wazir, Ibnu Hubairah mengadakan majlis hadis di rumahnya dan menghimpunkan ulama empat mazhab untuk membahaskan isi kitabnya."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Agama itu ialah nasihat.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Al-ifshah",
+   "1:20–1:34",
+   "Beliau menulis al-Ifshah, syarah hadis Shahihain, termasuk bab ijmak dan khilaf empat mazhab."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Baghdad pada tahun lima ratus enam puluh Hijrah. Muridnya, Ibnu al-Jauzi, menulis tentangnya."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:41–1:46",
+   "1. Jawatan tinggi tidak menghalang ilmu 2. Menghormati semua mazhab 3. Pemimpin yang memuliakan ulama"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Dan urusan mereka diputuskan dengan musyawarah sesama mereka.\"* / /\nEpisod seterusnya: pengarang 'Umdah al-Ahkam."
+  ]
+ ],
+ "pron": "**Ibnu Hubairah** (Ib-nu Hu-bai-rah), **al-Ifshah** (al-If-shah), **wazir** (wa-zir).",
+ "notes": [
+  "Ibnu Hubairah; lahir 499 H di Dur (Dujail, Iraq); wafat 560 H di Baghdad.",
+  "Khabar beliau diracun dinukil sebagai dakwaan dalam sumber sejarah; tidak pasti.",
+  "Bahagian ijmak dan khilaf daripada al-Ifshah kemudian dicetak berasingan.",
+  "Hadis 'Agama itu nasihat' riwayat Muslim. Ayat asy-Syura 38."
+ ],
+ "refs": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: La hawla wa la quwwata illa billah 🤍\n\nWazir dua khalifah yang mengajar hadis di rumahnya dan menghimpun ulama empat mazhab.\n\nInilah al-Wazir Ibnu Hubairah rahimahullah.\n\n\"Dan urusan mereka diputuskan dengan musyawarah sesama mereka.\" (Surah asy-Syura, ayat 38)\n\nSabda Rasulullah ﷺ: \"Agama itu ialah nasihat.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi). Al-Muntazham (Ibnu al-Jauzi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 39 · Episod 388\nIkuti untuk episod seterusnya.\n\n#ibnuhubairah #wazir #mazhabhanbali #baghdad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Menteri yang Alim: al-Wazir Ibnu Hubairah rahimahullah",
+  "kapsyen": "Ucapkanlah: La hawla wa la quwwata illa billah.\n\nSebermula di negeri Dur lahirlah Yahya bin Muhammad bin Hubairah.\n\nSyahdan diangkatlah dia menjadi wazir, tetapi rumahnya tetap majlis ilmu.\n\nHatta dihimpunnya ulama empat mazhab membahaskan kitabnya.\n\n\"Dan urusan mereka diputuskan dengan musyawarah sesama mereka.\"\n\nMengenal Ulama Dunia · Musim 39 · Episod 388\n#ibnuhubairah #hikayatulama #mengenalulama #hanbali #baghdad"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 388",
+  "ar": "يحيى بن محمد بن هبيرة",
+  "t1": "al-Wazir ",
+  "t2": "Ibnu Hubairah",
+  "tag": "Menteri yang Alim",
+  "years": "499 – 560 H",
+  "doa": "rahimahullah",
+  "cam": [
+   44.28,
+   33.31,
+   12000
+  ],
+  "hl": [
+   "368"
+  ],
+  "pts": {
+   "Dur": [
+    44.2,
+    33.9
+   ],
+   "Baghdad": [
+    44.36,
+    33.31
+   ]
+  },
+  "route": [
+   "Dur",
+   "Baghdad"
+  ],
+  "star": "Baghdad",
+  "off": {
+   "Dur": [
+    -14,
+    8,
+    "right"
+   ],
+   "Baghdad": [
+    16,
+    8,
+    "left"
+   ]
+  }
+ }
+}
