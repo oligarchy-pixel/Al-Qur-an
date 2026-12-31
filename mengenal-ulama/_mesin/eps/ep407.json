@@ -1,0 +1,634 @@
+{
+ "v": 2,
+ "n": 407,
+ "slug": "ep407-ibnu-baththal",
+ "epLabel": "MUSIM 41 · EPISOD 407",
+ "epTitle": "Episod 407",
+ "seriesSub": "Musim keempat puluh satu · cahaya Ilmu Andalus",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Ibnu Baththal",
+  "sub": "rahimahullah · Pensyarah Shahih al-Bukhari",
+  "medal": "ابن بطال",
+  "bioAr": "علي بن خلف بن بطال"
+ },
+ "fullname": "Abu al-Hasan 'Ali bin Khalaf bin 'Abdil Malik bin Baththal al-Bakri al-Qurthubi",
+ "bio": [
+  [
+   "Nama",
+   "'Ali bin Khalaf"
+  ],
+  [
+   "Asal",
+   "Cordoba"
+  ],
+  [
+   "Wafat",
+   "449 H · Valencia"
+  ],
+  [
+   "Jawatan",
+   "Qadhi Lorca"
+  ],
+  [
+   "Kitab",
+   "Syarh Shahih al-Bukhari"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ",
+  "arSize": 46,
+  "latin": "Allahumma shalli 'ala sayyidina Muhammad",
+  "latinSize": 28,
+  "q": [
+   "Antara syarah",
+   "terawal",
+   "Shahih al-Bukhari."
+  ],
+  "globe": [
+   5.2,
+   32.9
+  ],
+  "points": [
+   [
+    -4.78,
+    37.88
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    -4.78,
+    37.88
+   ],
+   "label": "Cordoba · tempat lahir",
+   "hl": "724"
+  },
+  "b": {
+   "ll": [
+    -1.7,
+    37.67
+   ],
+   "label": "Lorca · qadhi",
+   "hl": "724"
+  },
+  "c": {
+   "ll": [
+    -0.38,
+    39.47
+   ],
+   "label": "Valencia · berpindah",
+   "hl": "724"
+  },
+  "d": {
+   "ll": [
+    -0.38,
+    39.47
+   ],
+   "label": "Valencia · wafat 449 H",
+   "hl": "724"
+  }
+ },
+ "cams": [
+  [
+   0,
+   5.2,
+   32.9,
+   330
+  ],
+  [
+   12.2,
+   0.21,
+   35.39,
+   330
+  ],
+  [
+   13.6,
+   -4.78,
+   38.33,
+   330
+  ],
+  [
+   14.8,
+   -4.78,
+   38.33,
+   5600
+  ],
+  [
+   41.4,
+   -4.78,
+   38.33,
+   5700
+  ],
+  [
+   42.4,
+   -3.24,
+   37.78,
+   2948
+  ],
+  [
+   43.6,
+   -1.7,
+   38.12,
+   5500
+  ],
+  [
+   59.4,
+   -1.7,
+   38.12,
+   5600
+  ],
+  [
+   60.2,
+   -1.04,
+   38.57,
+   3544
+  ],
+  [
+   61.8,
+   -0.38,
+   39.92,
+   5600
+  ],
+  [
+   94,
+   -0.38,
+   39.92,
+   6000
+  ],
+  [
+   120,
+   -0.38,
+   39.92,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   94,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK CORDOBA",
+   "items": [
+    [
+     21.5,
+     "Lahir di Cordoba"
+    ],
+    [
+     29.9,
+     "Pada zaman khilafah Cordoba"
+    ],
+    [
+     38.4,
+     "Menuntut hadis dan fiqh Maliki"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "ZAMAN FITNAH",
+   "items": [
+    [
+     43.6,
+     "Khilafah Cordoba runtuh, 422 H"
+    ],
+    [
+     48.2,
+     "Andalus terpecah kepada kerajaan-kerajaan kecil"
+    ],
+    [
+     52.8,
+     "Ulama berpindah dari kota ke kota"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "QADHI LORCA",
+   "items": [
+    [
+     61.8,
+     "★ Menjadi qadhi di Lorca"
+    ],
+    [
+     69.1,
+     "Faqih Maliki dan ahli hadis"
+    ],
+    [
+     76.4,
+     "Kemudian berpindah ke Valencia"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "SYARAH AL-BUKHARI",
+   "items": [
+    [
+     80.5,
+     "★ Antara syarah terawal Shahih al-Bukhari"
+    ],
+    [
+     85.5,
+     "Menghubungkan hadis dengan fiqh"
+    ],
+    [
+     90.4,
+     "Banyak dinukil Ibnu Hajar dalam Fath al-Bari"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Valencia, 449 H"
+    ],
+    [
+     98.8,
+     "Kitabnya kekal dibaca"
+    ],
+    [
+     103.2,
+     "★ Pensyarah al-Bukhari dari Andalus"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±390 H",
+     "Lahir di Cordoba",
+     1
+    ],
+    [
+     "422 H",
+     "Runtuhnya khilafah Cordoba"
+    ],
+    [
+     "±430 H",
+     "Qadhi Lorca"
+    ],
+    [
+     "449 H",
+     "Ibnu Baththal wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu al-Mutharrif al-Qanazi'i|Cordoba",
+    "Abu 'Umar ath-Thalamanki|Cordoba"
+   ],
+   "murid": [
+    "'Abdurrahman bin Bisyr|Andalus",
+    "Ulama Valencia|Valencia"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Syarah Shahih al-Bukhari karya Ibnu Baththal antara syarah terawal yang sampai kepada kita, dan banyak dinukil Ibnu Hajar dalam Fath al-Bari.",
+   "src": "— Mukadimah Fath al-Bari"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "شرح صحيح البخاري",
+   "tr": "\"Syarah Shahih al-Bukhari\" — menghuraikan fiqh hadis bab demi bab.",
+   "src": "Imam Ibnu Baththal"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "نَضَّرَ اللَّهُ امْرَأً سَمِعَ مِنَّا حَدِيثًا|فَحَفِظَهُ حَتَّى يُبَلِّغَهُ",
+   "tr": "\"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\"",
+   "src": "— Hadis riwayat Abu Dawud dan at-Tirmizi"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "شرح صحيح|البخاري",
+     "Syarh al-Bukhari",
+     "Syarah hadis",
+     0
+    ],
+    [
+     "فتح الباري",
+     "Fath al-Bari",
+     "Banyak menukil daripadanya",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Menghidupkan hadis dengan fiqh",
+    "Teguh berilmu di zaman fitnah",
+    "Karya yang memberi manfaat kepada generasi kemudian"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 390,
+  "end": 449,
+  "unit": "H",
+  "markers": [
+   [
+    390,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    449,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   390,
+   422,
+   449
+  ],
+  "keys": [
+   [
+    0,
+    390
+   ],
+   [
+    21,
+    390
+   ],
+   [
+    34,
+    410
+   ],
+   [
+    43.6,
+    422
+   ],
+   [
+    61.8,
+    430
+   ],
+   [
+    80.5,
+    440
+   ],
+   [
+    94.5,
+    449
+   ],
+   [
+    120,
+    449
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ulama Andalus"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا"
+  ],
+  "tr": [
+   "\"Apa yang dibawa Rasul kepadamu,",
+   "ambillah; dan apa yang dilarangnya,",
+   "tinggalkanlah.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah al-Hasyr, ayat 7",
+  "ruj": "Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh 'Ulama' al-Andalus (Ibnu al-Faradhi); Siyar A'lam an-Nubala' (adz-Dzahabi). Ash-Shilah (Ibnu Basykuwal).",
+  "next": {
+   "label": "EPISOD 408",
+   "lines": [
+    "Penulis",
+    "Siraj al-Muluk"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma shalli 'ala sayyidina Muhammad**. / /\nAntara syarah terawal Shahih al-Bukhari."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh satu, episod empat ratus tujuh. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Ibnu Baththal**, rahimahullah — pensyarah Shahih al-Bukhari."
+  ],
+  [
+   "Anak cordoba",
+   "0:21–0:42",
+   "Beliau lahir di Cordoba pada zaman khilafah Cordoba, dan menuntut hadis serta fiqh Maliki."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±390 H: Lahir di Cordoba. 422 H: Runtuhnya khilafah Cordoba. ±430 H: Qadhi Lorca. 449 H: Ibnu Baththal wafat."
+  ],
+  [
+   "Zaman fitnah",
+   "0:42–0:56",
+   "Khilafah Cordoba runtuh, dan Andalus terpecah kepada kerajaan-kerajaan kecil. Para ulama berpindah dari kota ke kota."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu al-Mutharrif al-Qanazi'i, Abu 'Umar ath-Thalamanki. Antara murid beliau: 'Abdurrahman bin Bisyr, Ulama Valencia."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ulama Andalus."
+  ],
+  [
+   "Qadhi lorca",
+   "1:00–1:20",
+   "Beliau menjadi qadhi di Lorca, faqih Maliki dan ahli hadis, kemudian berpindah ke Valencia."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Syarah Shahih al-Bukhari karya Ibnu Baththal antara syarah terawal yang sampai kepada kita, dan banyak dinukil Ibnu Hajar dalam Fath al-Bari."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)"
+  ],
+  [
+   "Syarah al-bukhari",
+   "1:20–1:34",
+   "Beliau menulis antara syarah terawal Shahih al-Bukhari, menghubungkan hadis dengan fiqh, banyak dinukil Ibnu Hajar."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Valencia pada tahun empat ratus empat puluh sembilan Hijrah. Kitabnya kekal dibaca hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Menghidupkan hadis dengan fiqh 2. Teguh berilmu di zaman fitnah 3. Karya yang memberi manfaat kepada generasi kemudian"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"* / /\nEpisod seterusnya: penulis Siraj al-Muluk."
+  ]
+ ],
+ "pron": "**Ibnu Baththal** (Ib-nu Baṭh-ṭhal), **Lorca** (Lur-qah), **Fath al-Bari** (Fat-hul Ba-ri).",
+ "notes": [
+  "Ibnu Baththal; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 449 H (ada yang menyebut 444 H).",
+  "Tempat wafat disebut Valencia dalam sumber biografi; mohon disemak.",
+  "Hadis 'Semoga Allah mencerahkan wajah…' riwayat at-Tirmizi. Ayat al-Hasyr 7."
+ ],
+ "refs": "Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh 'Ulama' al-Andalus (Ibnu al-Faradhi); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad 🤍\n\nQadhi Lorca yang menulis antara syarah terawal Shahih al-Bukhari, dinukil Ibnu Hajar dalam Fath al-Bari.\n\nInilah Imam Ibnu Baththal rahimahullah.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\" (Surah al-Hasyr, ayat 7)\n\nSabda Rasulullah ﷺ: \"Semoga Allah menceriakan wajah orang yang mendengar hadis daripada kami, lalu menghafalnya hingga menyampaikannya.\" (Hadis riwayat Abu Dawud dan at-Tirmizi)\n\n📚 Rujukan: Tartib al-Madarik (al-Qadhi 'Iyadh); Tarikh 'Ulama' al-Andalus (Ibnu al-Faradhi); Siyar A'lam an-Nubala' (adz-Dzahabi). Ash-Shilah (Ibnu Basykuwal).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 41 · Episod 407\nIkuti untuk episod seterusnya.\n\n#ibnubaththal #syarahbukhari #andalus #hadis #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Pensyarah al-Bukhari dari Andalus: Imam Ibnu Baththal rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.\n\nSebermula di Cordoba lahirlah 'Ali bin Khalaf, digelar Ibnu Baththal.\n\nSyahdan runtuhlah khilafah Cordoba, maka berpindahlah dia dari kota ke kota.\n\nHatta ditulisnya syarah Shahih al-Bukhari, dinukil ulama sesudahnya.\n\n\"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah.\"\n\nMengenal Ulama Dunia · Musim 41 · Episod 407\n#ibnubaththal #hikayatulama #mengenalulama #andalus #hadis"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 407",
+  "ar": "علي بن خلف بن بطال",
+  "t1": "Imam ",
+  "t2": "Ibnu Baththal",
+  "tag": "Pensyarah al-Bukhari dari Andalus",
+  "years": "W. 449 H",
+  "doa": "rahimahullah",
+  "cam": [
+   -2.58,
+   38.27,
+   6428
+  ],
+  "hl": [
+   "724"
+  ],
+  "pts": {
+   "Cordoba": [
+    -4.78,
+    37.88
+   ],
+   "Lorca": [
+    -1.7,
+    37.67
+   ],
+   "Valencia": [
+    -0.38,
+    39.47
+   ]
+  },
+  "route": [
+   "Cordoba",
+   "Lorca",
+   "Valencia"
+  ],
+  "star": "Valencia",
+  "off": {
+   "Cordoba": [
+    0,
+    -24,
+    "center"
+   ],
+   "Lorca": [
+    0,
+    30,
+    "center"
+   ],
+   "Valencia": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
