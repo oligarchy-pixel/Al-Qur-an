@@ -1,0 +1,655 @@
+{
+ "v": 2,
+ "n": 384,
+ "slug": "ep384-abu-bakr-al-khallal",
+ "epLabel": "MUSIM 39 · EPISOD 384",
+ "epTitle": "Episod 384",
+ "seriesSub": "Musim ketiga puluh sembilan · penjaga Mazhab Hanbali",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Abu Bakr al-Khallal",
+  "sub": "rahimahullah · Penghimpun fiqh Imam Ahmad",
+  "medal": "الخلال",
+  "bioAr": "أحمد بن محمد الخلال"
+ },
+ "fullname": "Abu Bakr Ahmad bin Muhammad bin Harun al-Khallal al-Baghdadi",
+ "bio": [
+  [
+   "Nama",
+   "Ahmad bin Muhammad"
+  ],
+  [
+   "Lahir",
+   "±234 H · Baghdad"
+  ],
+  [
+   "Wafat",
+   "311 H · Baghdad"
+  ],
+  [
+   "Kitab",
+   "Al-Jami' li 'Ulum Ahmad"
+  ],
+  [
+   "Gelaran",
+   "Penghimpun mazhab"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+  "arSize": 46,
+  "latin": "Allahumma faqqihna fid-din",
+  "latinSize": 30,
+  "q": [
+   "Mengembara",
+   "mengumpul jawapan",
+   "Imam Ahmad."
+  ],
+  "globe": [
+   54.4,
+   28.3
+  ],
+  "points": [
+   [
+    44.36,
+    33.31
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · tempat lahir",
+   "hl": "368"
+  },
+  "b": {
+   "ll": [
+    36.29,
+    33.51
+   ],
+   "label": "Syam · menemui murid Imam Ahmad",
+   "hl": "760"
+  },
+  "c": {
+   "ll": [
+    40.1,
+    37.9
+   ],
+   "label": "Jazirah · mengumpul masa'il",
+   "hl": "792"
+  },
+  "d": {
+   "ll": [
+    44.36,
+    33.31
+   ],
+   "label": "Baghdad · wafat 311 H",
+   "hl": "368"
+  }
+ },
+ "cams": [
+  [
+   0,
+   54.4,
+   28.3,
+   330
+  ],
+  [
+   12.2,
+   49.38,
+   30.8,
+   330
+  ],
+  [
+   13.6,
+   44.36,
+   33.76,
+   330
+  ],
+  [
+   14.8,
+   44.36,
+   33.76,
+   5600
+  ],
+  [
+   41.4,
+   44.36,
+   33.76,
+   5700
+  ],
+  [
+   42.4,
+   40.33,
+   33.41,
+   1489
+  ],
+  [
+   43.6,
+   36.29,
+   33.96,
+   5500
+  ],
+  [
+   59.4,
+   36.29,
+   33.96,
+   5600
+  ],
+  [
+   60.2,
+   38.2,
+   35.7,
+   1919
+  ],
+  [
+   61.8,
+   40.1,
+   38.35,
+   5600
+  ],
+  [
+   94,
+   40.1,
+   38.35,
+   6000
+  ],
+  [
+   94.8,
+   42.23,
+   35.61,
+   1815
+  ],
+  [
+   95.6,
+   44.36,
+   33.76,
+   5400
+  ],
+  [
+   120,
+   44.36,
+   33.76,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "a",
+   "to": "b",
+   "a": 41.8,
+   "b": 43.6
+  },
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK BAGHDAD",
+   "items": [
+    [
+     21.5,
+     "Lahir di Baghdad, sekitar 234 H"
+    ],
+    [
+     29.9,
+     "Tiga tahun sebelum wafat Imam Ahmad"
+    ],
+    [
+     38.4,
+     "Al-Khallal: penjual cuka"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "MURID AL-MARRUDZI",
+   "items": [
+    [
+     43.6,
+     "★ Berguru kepada Abu Bakr al-Marrudzi"
+    ],
+    [
+     48.2,
+     "Murid paling rapat Imam Ahmad"
+    ],
+    [
+     52.8,
+     "Belajar daripada anak-anak Imam Ahmad"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "KEMBARA MASA'IL",
+   "items": [
+    [
+     61.8,
+     "★ Mengembara mencari murid-murid Imam Ahmad"
+    ],
+    [
+     69.1,
+     "Ke Syam, Jazirah dan Khurasan"
+    ],
+    [
+     76.4,
+     "Menyalin jawapan-jawapan fiqh Imam Ahmad"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "AL-JAMI'",
+   "items": [
+    [
+     80.5,
+     "★ Al-Jami' li 'Ulum al-Imam Ahmad"
+    ],
+    [
+     85.5,
+     "Ribuan masalah dalam puluhan jilid"
+    ],
+    [
+     90.4,
+     "Asas pertama mazhab Hanbali bertulis"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Mengajar di Masjid al-Mahdi, Baghdad"
+    ],
+    [
+     98.8,
+     "Wafat di Baghdad, 311 H"
+    ],
+    [
+     103.2,
+     "★ Penghimpun mazhab Imam Ahmad"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±234 H",
+     "Lahir di Baghdad",
+     1
+    ],
+    [
+     "241 H",
+     "Wafat Imam Ahmad"
+    ],
+    [
+     "275 H",
+     "Wafat al-Marrudzi, gurunya"
+    ],
+    [
+     "311 H",
+     "Al-Khallal wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Bakr al-Marrudzi|Baghdad",
+    "Shalih dan 'Abdullah bin Ahmad|Baghdad"
+   ],
+   "murid": [
+    "Ghulam al-Khallal|Baghdad",
+    "Ulama Hanabilah|Baghdad"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam Ahmad tidak suka fatwanya ditulis. Al-Khallal mengembara bertahun-tahun mencari murid-murid Imam Ahmad, lalu menghimpun jawapan-jawapan beliau dalam al-Jami'.",
+   "src": "— Siyar A'lam an-Nubala'"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "PUJIAN ADZ-DZAHABI",
+   "ar": "جمع علم أحمد وطاف في جمعه",
+   "tr": "\"Beliau menghimpun ilmu Ahmad dan mengembara untuk menghimpunnya.\"",
+   "src": "Adz-Dzahabi (maksud)"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "بَلِّغُوا عَنِّي وَلَوْ آيَةً",
+   "tr": "\"Sampaikanlah daripadaku walaupun satu ayat.\"",
+   "src": "— Hadis riwayat al-Bukhari"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "الجامع لعلوم|الإمام أحمد",
+     "Al-Jami'",
+     "Fiqh Imam Ahmad",
+     0
+    ],
+    [
+     "السنة",
+     "As-Sunnah",
+     "Akidah salaf",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Menjaga ilmu guru supaya tidak hilang",
+    "Mengembara demi ilmu",
+    "Kerja yang tekun menjadi asas mazhab"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 234,
+  "end": 311,
+  "unit": "H",
+  "markers": [
+   [
+    234,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    311,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   234,
+   241,
+   275,
+   311
+  ],
+  "keys": [
+   [
+    0,
+    234
+   ],
+   [
+    21,
+    234
+   ],
+   [
+    34,
+    241
+   ],
+   [
+    43.6,
+    260
+   ],
+   [
+    61.8,
+    275
+   ],
+   [
+    80.5,
+    290
+   ],
+   [
+    94.5,
+    311
+   ],
+   [
+    120,
+    311
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "ilmu fiqh"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ"
+  ],
+  "tr": [
+   "\"Mengapa tidak pergi",
+   "dari setiap golongan beberapa orang",
+   "untuk mendalami ilmu agama?\""
+  ],
+  "trSize": 38,
+  "src": "— Surah at-Taubah, ayat 122",
+  "ruj": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+  "next": {
+   "label": "EPISOD 385",
+   "lines": [
+    "Pengarang matan",
+    "pertama Hanbali"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Allahumma faqqihna fid-din**. / /\nMengembara mengumpul jawapan Imam Ahmad."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim ketiga puluh sembilan — Penjaga Mazhab Hanbali — episod tiga ratus lapan puluh empat. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Abu Bakr al-Khallal**, rahimahullah — penghimpun fiqh Imam Ahmad."
+  ],
+  [
+   "Anak baghdad",
+   "0:21–0:42",
+   "Beliau lahir di Baghdad sekitar tahun dua ratus tiga puluh empat Hijrah, beberapa tahun sebelum wafat Imam Ahmad."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±234 H: Lahir di Baghdad. 241 H: Wafat Imam Ahmad. 275 H: Wafat al-Marrudzi, gurunya. 311 H: Al-Khallal wafat."
+  ],
+  [
+   "Murid al-marrudzi",
+   "0:42–0:56",
+   "Beliau berguru kepada Abu Bakr al-Marrudzi, murid paling rapat Imam Ahmad, dan belajar daripada anak-anak Imam Ahmad."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Bakr al-Marrudzi, Shalih dan 'Abdullah bin Ahmad. Antara murid beliau: Ghulam al-Khallal, Ulama Hanabilah."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta ilmu fiqh."
+  ],
+  [
+   "Kembara masa'il",
+   "1:00–1:20",
+   "Imam Ahmad tidak suka fatwanya ditulis. Maka beliau mengembara ke Syam, Jazirah dan Khurasan mencari murid-murid Imam Ahmad."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam Ahmad tidak suka fatwanya ditulis. Al-Khallal mengembara bertahun-tahun mencari murid-murid Imam Ahmad, lalu menghimpun jawapan-jawapan beliau dalam al-Jami'."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Sampaikanlah daripadaku walaupun satu ayat.\" (Hadis riwayat al-Bukhari)"
+  ],
+  [
+   "Al-jami'",
+   "1:20–1:34",
+   "Beliau menghimpun jawapan-jawapan itu dalam al-Jami', ribuan masalah dalam puluhan jilid, asas pertama mazhab Hanbali."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau mengajar di Masjid al-Mahdi, dan wafat di Baghdad pada tahun tiga ratus sebelas Hijrah."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Menjaga ilmu guru supaya tidak hilang 2. Mengembara demi ilmu 3. Kerja yang tekun menjadi asas mazhab"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"* / /\nEpisod seterusnya: pengarang matan pertama Hanbali."
+  ]
+ ],
+ "pron": "**al-Khallal** (al-Khal-lal), **al-Marrudzi** (al-Mar-ru-dzi), **masa'il** (ma-sa-'il).",
+ "notes": [
+  "Abu Bakr al-Khallal; lahir sekitar 234 H (anggaran); wafat 311 H di Baghdad.",
+  "Al-Jami' tidak sampai lengkap kepada kita; sebahagiannya dinukil ulama Hanabilah.",
+  "Hadis 'Sampaikanlah daripadaku walau satu ayat' riwayat al-Bukhari. Ayat at-Taubah 122."
+ ],
+ "refs": "Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).",
+ "caption": "Ucapkanlah: Allahumma faqqihna fid-din 🤍\n\nPengembara yang menghimpun jawapan-jawapan Imam Ahmad, lalu menjadi asas mazhab Hanbali.\n\nInilah Imam Abu Bakr al-Khallal rahimahullah.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\" (Surah at-Taubah, ayat 122)\n\nSabda Rasulullah ﷺ: \"Sampaikanlah daripadaku walaupun satu ayat.\" (Hadis riwayat al-Bukhari)\n\n📚 Rujukan: Thabaqat al-Hanabilah (Ibnu Abi Ya'la); Dzail Thabaqat al-Hanabilah (Ibnu Rajab); Siyar A'lam an-Nubala' (adz-Dzahabi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 39 · Episod 384\nIkuti untuk episod seterusnya.\n\n#alkhallal #mazhabhanbali #imamahmad #baghdad #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Penghimpun Fiqh Imam Ahmad: Abu Bakr al-Khallal rahimahullah",
+  "kapsyen": "Ucapkanlah: Allahumma faqqihna fid-din.\n\nSebermula di Baghdad lahirlah Ahmad bin Muhammad, digelar al-Khallal.\n\nSyahdan mengembaralah dia mencari murid-murid Imam Ahmad di serata negeri.\n\nHatta dihimpunnya jawapan sang imam, menjadi asas mazhabnya.\n\n\"Mengapa tidak pergi dari setiap golongan beberapa orang untuk mendalami ilmu agama?\"\n\nMengenal Ulama Dunia · Musim 39 · Episod 384\n#khallal #hikayatulama #mengenalulama #hanbali #baghdad"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 384",
+  "ar": "أحمد بن محمد الخلال",
+  "t1": "Imam ",
+  "t2": "Abu Bakr al-Khallal",
+  "tag": "Penghimpun Fiqh Imam Ahmad",
+  "years": "±234 – 311 H",
+  "doa": "rahimahullah",
+  "cam": [
+   40.33,
+   35.31,
+   1866
+  ],
+  "hl": [
+   "368",
+   "760",
+   "792"
+  ],
+  "pts": {
+   "Baghdad": [
+    44.36,
+    33.31
+   ],
+   "Syam": [
+    36.29,
+    33.51
+   ],
+   "Jazirah": [
+    40.1,
+    37.9
+   ]
+  },
+  "route": [
+   "Baghdad",
+   "Syam",
+   "Jazirah"
+  ],
+  "star": "Jazirah",
+  "off": {
+   "Baghdad": [
+    0,
+    -24,
+    "center"
+   ],
+   "Syam": [
+    0,
+    30,
+    "center"
+   ],
+   "Jazirah": [
+    0,
+    -24,
+    "center"
+   ]
+  }
+ }
+}
