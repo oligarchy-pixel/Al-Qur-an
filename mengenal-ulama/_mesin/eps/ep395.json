@@ -1,0 +1,631 @@
+{
+ "v": 2,
+ "n": 395,
+ "slug": "ep395-imam-abu-manshur-al-maturidi",
+ "epLabel": "MUSIM 40 · EPISOD 395",
+ "epTitle": "Episod 395",
+ "seriesSub": "Musim keempat puluh · pembela Akidah Ahlus Sunnah",
+ "name": {
+  "t1": "Imam ",
+  "t2": "Abu Manshur al-Maturidi",
+  "sub": "rahimahullah · Imam al-Huda dari Samarkand",
+  "medal": "أبو منصور الماتريدي",
+  "bioAr": "محمد بن محمد الماتريدي"
+ },
+ "fullname": "Abu Manshur Muhammad bin Muhammad bin Mahmud al-Maturidi as-Samarqandi",
+ "bio": [
+  [
+   "Nama",
+   "Muhammad bin Muhammad"
+  ],
+  [
+   "Asal",
+   "Maturid, Samarkand"
+  ],
+  [
+   "Wafat",
+   "333 H · Samarkand"
+  ],
+  [
+   "Gelaran",
+   "Imam al-Huda"
+  ],
+  [
+   "Kitab",
+   "Kitab at-Tauhid"
+  ]
+ ],
+ "hook": {
+  "label": "SEBELUM MULA, UCAPKAN…",
+  "ar": "رَضِيتُ بِاللهِ رَبًّا",
+  "arSize": 54,
+  "latin": "Raditu billahi rabba",
+  "latinSize": 30,
+  "q": [
+   "Imam akidah",
+   "bagi jutaan",
+   "umat Islam."
+  ],
+  "globe": [
+   77.0,
+   34.6
+  ],
+  "points": [
+   [
+    66.96,
+    39.65
+   ]
+  ]
+ },
+ "places": {
+  "a": {
+   "ll": [
+    66.96,
+    39.65
+   ],
+   "label": "Maturid, Samarkand · tempat lahir",
+   "hl": "860"
+  },
+  "b": {
+   "ll": [
+    66.96,
+    39.65
+   ],
+   "label": "Samarkand · berguru",
+   "hl": "860"
+  },
+  "c": {
+   "ll": [
+    64.42,
+    39.77
+   ],
+   "label": "Bukhara · ulama Ma Wara' an-Nahr",
+   "hl": "860"
+  },
+  "d": {
+   "ll": [
+    66.96,
+    39.65
+   ],
+   "label": "Samarkand · wafat 333 H",
+   "hl": "860"
+  }
+ },
+ "cams": [
+  [
+   0,
+   77.0,
+   34.6,
+   330
+  ],
+  [
+   12.2,
+   71.98,
+   37.12,
+   330
+  ],
+  [
+   13.6,
+   66.96,
+   40.1,
+   330
+  ],
+  [
+   14.8,
+   66.96,
+   40.1,
+   5600
+  ],
+  [
+   41.4,
+   66.96,
+   40.1,
+   5700
+  ],
+  [
+   43.6,
+   66.96,
+   40.1,
+   5500
+  ],
+  [
+   59.4,
+   66.96,
+   40.1,
+   5600
+  ],
+  [
+   60.2,
+   65.69,
+   39.71,
+   3301
+  ],
+  [
+   61.8,
+   64.42,
+   40.22,
+   5600
+  ],
+  [
+   94,
+   64.42,
+   40.22,
+   6000
+  ],
+  [
+   94.8,
+   65.69,
+   39.71,
+   3301
+  ],
+  [
+   95.6,
+   66.96,
+   40.1,
+   5400
+  ],
+  [
+   120,
+   66.96,
+   40.1,
+   7000
+  ]
+ ],
+ "pins": [
+  [
+   "a",
+   14.4,
+   42
+  ],
+  [
+   "b",
+   43.6,
+   60
+  ],
+  [
+   "c",
+   61.8,
+   94
+  ],
+  [
+   "d",
+   95.6,
+   120
+  ]
+ ],
+ "legs": [
+  {
+   "from": "b",
+   "to": "c",
+   "a": 60,
+   "b": 61.8
+  },
+  {
+   "from": "c",
+   "to": "d",
+   "a": 94,
+   "b": 95.6
+  }
+ ],
+ "chapters": [
+  {
+   "a": 21,
+   "b": 42,
+   "n": 1,
+   "chap": "ANAK MATURID",
+   "items": [
+    [
+     21.5,
+     "Lahir di Maturid, sebuah kawasan Samarkand"
+    ],
+    [
+     29.9,
+     "Pada zaman kerajaan Samaniyyah"
+    ],
+    [
+     38.4,
+     "Tahun lahirnya tidak tercatat"
+    ]
+   ]
+  },
+  {
+   "a": 42,
+   "b": 56,
+   "n": 2,
+   "chap": "SANAD ILMU",
+   "items": [
+    [
+     43.6,
+     "Belajar fiqh Hanafi"
+    ],
+    [
+     48.2,
+     "Sanadnya bersambung kepada Muhammad bin al-Hasan"
+    ],
+    [
+     52.8,
+     "Hingga Imam Abu Hanifah"
+    ]
+   ]
+  },
+  {
+   "a": 60,
+   "b": 80,
+   "n": 3,
+   "chap": "MEMBELA AKIDAH",
+   "items": [
+    [
+     61.8,
+     "★ Menjawab golongan Mu'tazilah dan lain-lain"
+    ],
+    [
+     69.1,
+     "Dengan dalil naqli dan akal"
+    ],
+    [
+     76.4,
+     "Sezaman dengan Imam al-Asy'ari di Basrah"
+    ]
+   ]
+  },
+  {
+   "a": 80,
+   "b": 94,
+   "n": 4,
+   "chap": "KARYA",
+   "items": [
+    [
+     80.5,
+     "★ Kitab at-Tauhid"
+    ],
+    [
+     85.5,
+     "Ta'wilat Ahl as-Sunnah: tafsir al-Qur'an"
+    ],
+    [
+     90.4,
+     "Diikuti ulama Hanafi di timur"
+    ]
+   ]
+  },
+  {
+   "a": 94,
+   "b": 107,
+   "n": 5,
+   "chap": "AKHIR HAYAT",
+   "items": [
+    [
+     94.5,
+     "Wafat di Samarkand, 333 H"
+    ],
+    [
+     98.8,
+     "Dimakamkan di perkuburan Jakardiza"
+    ],
+    [
+     103.2,
+     "★ Mazhab Maturidi diikuti hingga kini"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "era",
+   "a": 30.2,
+   "b": 38.6,
+   "title": "DUNIA PADA ZAMANNYA",
+   "rows": [
+    [
+     "±250 H",
+     "Lahir di Maturid",
+     1
+    ],
+    [
+     "261 H",
+     "Bermula kerajaan Samaniyyah"
+    ],
+    [
+     "324 H",
+     "Wafat al-Asy'ari"
+    ],
+    [
+     "333 H",
+     "Al-Maturidi wafat",
+     1
+    ]
+   ],
+   "gap": 1.5
+  },
+  {
+   "type": "sanad",
+   "a": 46.4,
+   "b": 55.4,
+   "title": "SALASILAH ILMU",
+   "guru": [
+    "Abu Nashr al-'Iyadhi|Samarkand",
+    "Nushair bin Yahya al-Balkhi|Balkh"
+   ],
+   "murid": [
+    "Abu al-Qasim al-Hakim as-Samarqandi|Samarkand",
+    "Abu Muhammad al-Bazdawi|Bazdah"
+   ]
+  },
+  {
+   "type": "fakta",
+   "a": 62.8,
+   "b": 69.4,
+   "title": "TAHUKAH TUAN-TUAN?",
+   "text": "Imam al-Maturidi di Samarkand dan Imam al-Asy'ari di Basrah hidup sezaman, dan kedua-duanya menjadi imam akidah Ahlus Sunnah wal Jamaah yang diikuti hingga kini.",
+   "src": "— Ithaf as-Sadah al-Muttaqin (az-Zabidi)"
+  },
+  {
+   "type": "quote",
+   "a": 70,
+   "b": 77.4,
+   "title": "KITAB BELIAU",
+   "ar": "كتاب التوحيد",
+   "tr": "\"Kitab Tauhid\" — penghujahan akidah Ahlus Sunnah dengan dalil naqli dan akal.",
+   "src": "Imam al-Maturidi"
+  },
+  {
+   "type": "hadis",
+   "a": 77.9,
+   "b": 83.9,
+   "title": "HADIS NABI",
+   "ar": "اللَّهُمَّ أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ|وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ",
+   "tr": "\"Ya Allah, Engkaulah Yang Awal, tiada sesuatu sebelum-Mu; Engkaulah Yang Akhir, tiada sesuatu selepas-Mu.\"",
+   "src": "— Hadis riwayat Muslim"
+  },
+  {
+   "type": "books",
+   "a": 84.4,
+   "b": 91.4,
+   "title": "ANTARA KARYA BELIAU",
+   "books": [
+    [
+     "كتاب التوحيد",
+     "Kitab at-Tauhid",
+     "Akidah",
+     0
+    ],
+    [
+     "تأويلات|أهل السنة",
+     "Ta'wilat Ahl as-Sunnah",
+     "Tafsir al-Qur'an",
+     1
+    ]
+   ]
+  },
+  {
+   "type": "ibrah",
+   "a": 97.4,
+   "b": 106.4,
+   "title": "IBRAH UNTUK KITA",
+   "items": [
+    "Akal dan wahyu saling menguatkan",
+    "Sanad ilmu yang bersambung",
+    "Membela akidah dengan hikmah"
+   ],
+   "gap": 1.8
+  }
+ ],
+ "timeline": {
+  "start": 250,
+  "end": 333,
+  "unit": "H",
+  "markers": [
+   [
+    250,
+    "Lahir ±",
+    "left",
+    -8
+   ],
+   [
+    333,
+    "Wafat",
+    "right",
+    8
+   ]
+  ],
+  "known": [
+   250,
+   261,
+   324,
+   333
+  ],
+  "keys": [
+   [
+    0,
+    250
+   ],
+   [
+    21,
+    250
+   ],
+   [
+    34,
+    261
+   ],
+   [
+    43.6,
+    290
+   ],
+   [
+    61.8,
+    310
+   ],
+   [
+    80.5,
+    324
+   ],
+   [
+    94.5,
+    333
+   ],
+   [
+    120,
+    333
+   ]
+  ]
+ },
+ "like": [
+  "Tekan like",
+  "jika tuan-tuan cinta",
+  "akidah Ahlus Sunnah"
+ ],
+ "outro": {
+  "label": "FIRMAN ALLAH",
+  "ar": [
+   "لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ"
+  ],
+  "tr": [
+   "\"Tiada sesuatu pun",
+   "yang serupa dengan-Nya; Dialah",
+   "Yang Maha Mendengar, Maha Melihat.\""
+  ],
+  "trSize": 38,
+  "src": "— Surah asy-Syura, ayat 11",
+  "ruj": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki). Al-Jawahir al-Mudhiyyah; Ithaf as-Sadah al-Muttaqin (az-Zabidi).",
+  "next": {
+   "label": "EPISOD 396",
+   "lines": [
+    "Pedang",
+    "Ahlus Sunnah"
+   ]
+  }
+ },
+ "narr": [
+  [
+   "Hook",
+   "0:00–0:08",
+   "Ucapkanlah: **Raditu billahi rabba**. / /\nImam akidah bagi jutaan umat Islam."
+  ],
+  [
+   "Pembukaan siri",
+   "0:08–0:12",
+   "**Mengenal Ulama Dunia**, musim keempat puluh, episod tiga ratus sembilan puluh lima. Ikuti kami."
+  ],
+  [
+   "Biodata",
+   "0:12–0:21",
+   "Inilah **Imam Abu Manshur al-Maturidi**, rahimahullah — imam al-Huda dari Samarkand."
+  ],
+  [
+   "Anak maturid",
+   "0:21–0:42",
+   "Beliau lahir di Maturid, sebuah kawasan Samarkand, pada zaman kerajaan Samaniyyah. Tahun lahirnya tidak tercatat."
+  ],
+  [
+   "Dunia pada zamannya",
+   "0:30–0:38",
+   "±250 H: Lahir di Maturid. 261 H: Bermula kerajaan Samaniyyah. 324 H: Wafat al-Asy'ari. 333 H: Al-Maturidi wafat."
+  ],
+  [
+   "Sanad ilmu",
+   "0:42–0:56",
+   "Beliau belajar fiqh Hanafi, dengan sanad yang bersambung kepada Muhammad bin al-Hasan hingga Imam Abu Hanifah."
+  ],
+  [
+   "Salasilah ilmu",
+   "0:46–0:55",
+   "Antara guru beliau: Abu Nashr al-'Iyadhi, Nushair bin Yahya al-Balkhi. Antara murid beliau: Abu al-Qasim al-Hakim as-Samarqandi, Abu Muhammad al-Bazdawi."
+  ],
+  [
+   "Ajakan like",
+   "0:56–1:00",
+   "Tekan like jika tuan-tuan cinta akidah Ahlus Sunnah."
+  ],
+  [
+   "Membela akidah",
+   "1:00–1:20",
+   "Beliau menjawab golongan Mu'tazilah dengan dalil naqli dan akal, sezaman dengan Imam al-Asy'ari di Basrah."
+  ],
+  [
+   "Tahukah tuan-tuan?",
+   "1:03–1:09",
+   "Imam al-Maturidi di Samarkand dan Imam al-Asy'ari di Basrah hidup sezaman, dan kedua-duanya menjadi imam akidah Ahlus Sunnah wal Jamaah yang diikuti hingga kini."
+  ],
+  [
+   "Sabda Rasulullah ﷺ",
+   "1:18–1:24",
+   "\"Ya Allah, Engkaulah Yang Awal, tiada sesuatu sebelum-Mu; Engkaulah Yang Akhir, tiada sesuatu selepas-Mu.\" (Hadis riwayat Muslim)"
+  ],
+  [
+   "Karya",
+   "1:20–1:34",
+   "Beliau menulis Kitab at-Tauhid dan Ta'wilat Ahl as-Sunnah, tafsir al-Qur'an, yang diikuti ulama Hanafi di timur."
+  ],
+  [
+   "Akhir hayat",
+   "1:34–1:47",
+   "Beliau wafat di Samarkand pada tahun tiga ratus tiga puluh tiga Hijrah. Mazhab akidahnya diikuti hingga kini."
+  ],
+  [
+   "Ibrah untuk kita",
+   "1:37–1:46",
+   "1. Akal dan wahyu saling menguatkan 2. Sanad ilmu yang bersambung 3. Membela akidah dengan hikmah"
+  ],
+  [
+   "Penutup",
+   "1:47–2:00",
+   "Allah berfirman: *\"Tiada sesuatu pun yang serupa dengan-Nya; Dialah Yang Maha Mendengar, Maha Melihat.\"* / /\nEpisod seterusnya: pedang Ahlus Sunnah."
+  ]
+ ],
+ "pron": "**al-Maturidi** (al-Ma-tu-ri-di), **Samarkand** (Sa-mar-kand), **Ta'wilat** (Ta'-wi-lat).",
+ "notes": [
+  "Imam Abu Manshur al-Maturidi; tahun lahir tidak diketahui (garis masa menggunakan anggaran); wafat 333 H di Samarkand.",
+  "Imam al-Asy'ari: Episod 48.",
+  "Hadis 'Ya Allah, Engkaulah Yang Awal…' riwayat Muslim. Ayat asy-Syura 11."
+ ],
+ "refs": "Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki).",
+ "caption": "Ucapkanlah: Raditu billahi rabba 🤍\n\nImam akidah dari Samarkand, sezaman dengan al-Asy'ari; mazhabnya diikuti jutaan umat Islam.\n\nInilah Imam Abu Manshur al-Maturidi rahimahullah.\n\n\"Tiada sesuatu pun yang serupa dengan-Nya; Dialah Yang Maha Mendengar, Maha Melihat.\" (Surah asy-Syura, ayat 11)\n\nSabda Rasulullah ﷺ: \"Ya Allah, Engkaulah Yang Awal, tiada sesuatu sebelum-Mu; Engkaulah Yang Akhir, tiada sesuatu selepas-Mu.\" (Hadis riwayat Muslim)\n\n📚 Rujukan: Siyar A'lam an-Nubala' (adz-Dzahabi); Tabyin Kadzib al-Muftari (Ibnu 'Asakir); Thabaqat asy-Syafi'iyyah al-Kubra (as-Subki). Al-Jawahir al-Mudhiyyah; Ithaf as-Sadah al-Muttaqin (az-Zabidi).\n\n💬 Tulis \"Rahimahullah\" di ruangan komen, dan kongsikan kepada sahabat.\n\nMengenal Ulama Dunia · Musim 40 · Episod 395\nIkuti untuk episod seterusnya.\n\n#almaturidi #akidah #ahlussunnah #samarkand #mengenalulama",
+ "klasik": {
+  "judul": "Hikayat Imam al-Huda dari Samarkand: Imam Abu Manshur al-Maturidi rahimahullah",
+  "kapsyen": "Ucapkanlah: Raditu billahi rabba.\n\nSebermula di Maturid, negeri Samarkand, ada seorang alim bernama Muhammad bin Muhammad.\n\nSyahdan dibelanya akidah Ahlus Sunnah dengan dalil naqli dan akal.\n\nHatta dia dan al-Asy'ari menjadi dua imam akidah umat.\n\n\"Tiada sesuatu pun yang serupa dengan-Nya; Dialah Yang Maha Mendengar, Maha Melihat.\"\n\nMengenal Ulama Dunia · Musim 40 · Episod 395\n#maturidi #hikayatulama #mengenalulama #akidah #samarkand"
+ },
+ "cover": {
+  "label": "MENGENAL ULAMA DUNIA · EPISOD 395",
+  "ar": "محمد بن محمد الماتريدي",
+  "t1": "Imam ",
+  "t2": "Abu Manshur al-Maturidi",
+  "tag": "Imam al-Huda dari Samarkand",
+  "years": "W. 333 H",
+  "doa": "rahimahullah",
+  "cam": [
+   65.69,
+   39.41,
+   9625
+  ],
+  "hl": [
+   "860"
+  ],
+  "pts": {
+   "Samarkand": [
+    66.96,
+    39.65
+   ],
+   "Bukhara": [
+    64.42,
+    39.77
+   ]
+  },
+  "route": [
+   "Samarkand",
+   "Bukhara"
+  ],
+  "star": "Bukhara",
+  "off": {
+   "Samarkand": [
+    0,
+    -24,
+    "center"
+   ],
+   "Bukhara": [
+    0,
+    30,
+    "center"
+   ]
+  }
+ }
+}
