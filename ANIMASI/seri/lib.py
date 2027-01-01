@@ -17,7 +17,7 @@ PALETTES["noon"] = dict(sky=[(0, (70, 120, 180)), (0.45, (150, 180, 210)), (0.62
 # ============================================================ GAYA VISUAL
 def _paper(seed=1, tone=(236, 224, 196), amt=18):
     rng = np.random.default_rng(seed)
-    n = rng.normal(0, 1, (H // 4, W // 4)); n = np.array(Image.fromarray(((n - n.min()) / (n.ptp() + 1e-9) * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC), np.float32) / 255
+    n = rng.normal(0, 1, (H // 4, W // 4)); n = np.array(Image.fromarray(((n - n.min()) / (np.ptp(n) + 1e-9) * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC), np.float32) / 255
     fib = rng.normal(0, 1, (H, W)) * 0.25
     base = np.zeros((H, W, 3), np.float32); base[:] = tone
     base += ((n - 0.5) * amt + fib * amt * 0.4)[..., None]
@@ -132,24 +132,28 @@ def s_sand(fr, fi, t):
     v = np.clip(L + grain, 0, 1)
     return colorize_map(v, [(0, (60, 34, 14)), (0.4, (150, 96, 48)), (0.75, (226, 178, 110)), (1, (255, 236, 196))]).convert("RGBA")
 def s_mosaic(fr, fi, t):
-    c = 30; sm = fr.convert("RGB").resize((W // c + 1, H // c + 1), Image.BILINEAR)
+    c = 40; sm = fr.convert("RGB").resize((W // c + 1, H // c + 1), Image.BILINEAR)
     sm = ImageEnhance.Color(sm).enhance(1.3)
     big = sm.resize(((W // c + 1) * c, (H // c + 1) * c), Image.NEAREST).crop((0, 0, W, H))
     def grout():
         g = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(g)
-        for x in range(0, W, c): d.line((x, 0, x, H), fill=(240, 232, 214, 200), width=3)
-        for y in range(0, H, c): d.line((0, y, W, y), fill=(240, 232, 214, 200), width=3)
+        for x in range(0, W, c): d.line((x, 0, x, H), fill=(240, 232, 214, 130), width=2)
+        for y in range(0, H, c): d.line((0, y, W, y), fill=(240, 232, 214, 130), width=2)
         return g
     big = big.convert("RGBA"); big.alpha_composite(cached("grout", grout)); return big
 def s_crayon(fr, fi, t):
     q = ImageOps.posterize(fr.convert("RGB"), 3)
-    rng = np.random.default_rng(fi % 4)
-    n = Image.fromarray((rng.random((H // 3, W // 3)) * 255).astype(np.uint8)).resize((W, H)).filter(ImageFilter.GaussianBlur(1))
-    strokes = n.transform((W, H), Image.AFFINE, (1, 0.6, 0, 0, 1, 0))
+    def strokes():
+        rng = np.random.default_rng(31)
+        n = Image.fromarray((rng.random((H, W)) * 255).astype(np.uint8)).filter(ImageFilter.BoxBlur(1))
+        k = ImageFilter.Kernel((5, 5), [1 if i == j else 0 for i in range(5) for j in range(5)], 5)
+        return n.filter(k).filter(k).point(lambda v: 150 + v * 105 // 255)
+    st = cached("strokes", strokes)
     p = cached("paper_c", lambda: _paper(13, (246, 240, 226), 14))
-    q = Image.blend(q, p, 0.25)
-    q = ImageChops.multiply(q, Image.merge("RGB", [strokes.point(lambda v: 180 + v // 4)] * 3))
+    q = Image.blend(q, p, 0.22)
+    q = ImageChops.multiply(q, Image.merge("RGB", [st] * 3))
     return q.convert("RGBA")
+
 def s_comic(fr, fi, t):
     q = ImageOps.posterize(fr.convert("RGB"), 2); q = ImageEnhance.Color(q).enhance(1.4)
     e = edges(fr, 5).point(lambda v: 255 if v > 30 else 0)
@@ -201,18 +205,25 @@ def s_dream(fr, fi, t):
     out = Image.blend(out, Image.new("RGB", (W, H), (255, 226, 236)), 0.12)
     return ImageEnhance.Contrast(out).enhance(0.9).convert("RGBA")
 def s_relief(fr, fi, t):
-    e = fr.convert("L").filter(ImageFilter.EMBOSS)
-    L = np.asarray(e, np.float32) / 255
-    stone = cached("stone", lambda: np.asarray(_paper(19, (170, 150, 124), 40), np.float32))
-    out = stone * (0.55 + 0.9 * (L[..., None] - 0.5) + 0.45)
+    g = fr.convert("L")
+    e = ImageOps.autocontrast(g.filter(ImageFilter.EMBOSS), cutoff=2)
+    L = (np.asarray(e, np.float32) / 255 - 0.5) * 1.6
+    base = np.asarray(g, np.float32)[..., None] / 255
+    stone = cached("stone", lambda: np.asarray(_paper(19, (176, 156, 128), 40), np.float32))
+    out = stone * (0.55 + 0.5 * base) * (1 + L[..., None] * 0.9)
     return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).convert("RGBA")
+
 def s_pencil(fr, fi, t):
-    g = fr.convert("L"); inv = ImageOps.invert(g).filter(ImageFilter.GaussianBlur(8))
+    g = fr.convert("L"); inv = ImageOps.invert(g).filter(ImageFilter.GaussianBlur(6))
     a = np.asarray(g, np.float32); b = np.asarray(inv, np.float32)
-    dodge = np.clip(a * 255 / (256 - b), 0, 255)
+    dodge = np.clip(a * 255 / (256 - b), 0, 255) / 255
+    dodge = dodge ** 3.2
+    e = np.asarray(edges(fr, 3), np.float32) / 255
     p = cached("paper_p", lambda: np.asarray(_paper(23, (246, 244, 238), 12).convert("L"), np.float32))
-    out = np.clip(dodge * 0.85 + p * 0.15, 0, 255).astype(np.uint8)
+    shade = (a / 255) * 0.35 + 0.65
+    out = np.clip(p * dodge * shade * (1 - np.clip(e * 1.5, 0, 0.7)), 0, 255).astype(np.uint8)
     return Image.merge("RGB", [Image.fromarray(out)] * 3).convert("RGBA")
+
 def s_oil(fr, fi, t):
     q = fr.convert("RGB").resize((W // 2, H // 2)).filter(ImageFilter.ModeFilter(9)).filter(ImageFilter.SMOOTH_MORE).resize((W, H), Image.BICUBIC)
     q = ImageEnhance.Color(q).enhance(1.35)
