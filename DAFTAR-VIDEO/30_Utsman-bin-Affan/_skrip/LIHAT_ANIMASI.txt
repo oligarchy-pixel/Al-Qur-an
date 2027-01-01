@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=30), gaya visual: mimpi. Data kisah di ANIMASI/seri/episodes.py.
