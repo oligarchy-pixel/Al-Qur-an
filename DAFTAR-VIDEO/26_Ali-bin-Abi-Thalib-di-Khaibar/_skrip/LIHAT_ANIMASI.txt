@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=26), gaya visual: zamrud. Data kisah di ANIMASI/seri/episodes.py.
