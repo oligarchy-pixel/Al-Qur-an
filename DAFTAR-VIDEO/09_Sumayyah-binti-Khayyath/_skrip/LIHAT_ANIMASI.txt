@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=9), gaya visual: wayang. Data kisah di ANIMASI/seri/episodes.py.
