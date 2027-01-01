@@ -11,6 +11,42 @@ BRANCH = os.environ.get("ARSIP_BRANCH", "ccr-f3ae93c1-tp8z2u")
 RAW = f"https://raw.githubusercontent.com/{OWNER_REPO}/{BRANCH}/"
 BLOB = f"https://github.com/{OWNER_REPO}/blob/{BRANCH}/"
 OUT = os.path.join(REPO, "ARSIP.html")
+SITE = os.path.join(REPO, "_situs_arsip")          # salinan untuk halaman claude.ai (tidak di-commit)
+CHUNK = 30_000_000                                  # batas file halaman claude.ai 32 MiB
+CAP = 250 * 2**20                                   # batas isi satu halaman claude.ai 256 MiB (sisakan ruang)
+LOK_PATH = os.path.join(REPO, "ANIMASI", "arsip_lokasi.json")
+LOK = json.load(open(LOK_PATH))
+import shutil
+if os.path.isdir(SITE): shutil.rmtree(SITE)
+def site_file(key, src, name):
+    dst = os.path.join(SITE, key, name); os.makedirs(os.path.dirname(dst), exist_ok=True)
+    shutil.copy(src, dst); return name
+def site_video(key, src, no):
+    if os.path.getsize(src) <= CHUNK: return [site_file(key, src, f"v/{no:02d}.mp4")]
+    parts = []; os.makedirs(os.path.join(SITE, key, "v"), exist_ok=True)
+    with open(src, "rb") as f:
+        k = 1
+        while (b := f.read(CHUNK)):
+            name = f"v/{no:02d}_bagian{k}.mp4"; open(os.path.join(SITE, key, name), "wb").write(b); parts.append(name); k += 1
+    return parts
+def cover_local(hk, c):
+    name = f"c/{os.path.basename(c)}"
+    for k in {"utama", hk}: site_file(k, c, name)
+    return name
+def home_of(no, size):
+    """Halaman tempat video disimpan; episode baru masuk jilid terakhir yang masih muat, atau jilid baru."""
+    h = LOK["home"].get(str(no))
+    if h: return h
+    used = {}
+    for n, k in LOK["home"].items():
+        f = glob.glob(os.path.join(REPO, "DAFTAR-VIDEO", f"{int(n):02d}_*", "*.mp4"))
+        used[k] = used.get(k, 0) + (os.path.getsize(f[0]) if f else 0)
+    last = sorted([k for k in LOK["pages"] if k.startswith("jilid")], key=lambda k: int(k[5:]))[-1]
+    if used.get(last, 0) + size + 15e6 > CAP:
+        last = f"jilid{int(last[5:]) + 1}"; LOK["pages"][last] = {"title": f"Jilid {last[5:]}", "slug": "", "url": ""}
+    LOK["home"][str(no)] = last
+    json.dump(LOK, open(LOK_PATH, "w"), ensure_ascii=False, indent=2)
+    return last
 
 NAMES = {1: "Malam Pertama di Alam Barzakh", 2: "Saat Sangkakala Ditiup", 3: "Catatan Amal", 4: "Mizan: Hari Perhitungan",
          5: "Nama-Nama Malaikat dan Tugasnya", 6: "Silsilah Nabi Muhammad shalallahu alaihi wasallam", 7: "Titian Sirat",
@@ -86,13 +122,14 @@ for d in sorted(os.listdir(base)):
         return "Cover 16:9" if "16x9" in n else ("Cover ID" if "_ID" in n else "Cover 9:16")
     items.append(dict(no=no, name=NAMES.get(no, d[3:].replace("-", " ")), series=series(no, folder),
                       dur=round(dur), w=w, h=h, mb=round(mb, 1),
-                      video=RAW + quote(rel(mp4)), page=BLOB + quote(rel(mp4)),
-                      covers=[dict(label=label(c), url=RAW + quote(rel(c))) for c in covers],
+                      video=RAW + quote(rel(mp4)), file=os.path.basename(mp4),
+                      home=(hk := home_of(no, os.path.getsize(mp4))), parts=site_video(hk, mp4, no),
+                      covers=[dict(label=label(c), url=RAW + quote(rel(c)), file=os.path.basename(c),
+                                   local=cover_local(hk, c)) for c in covers],
                       img=thumb(vert[0]) if vert else frame_thumb(mp4), caps=caps))
     print(f"{no:02d} {items[-1]['name'][:40]:40s} {w}x{h} {dur:5.1f}s {mb:5.1f}MB cover={len(covers)} caption={'+'.join(caps) or '-'}")
 
 total = sum(i["dur"] for i in items)
-DATA = json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
 
 PAGE = """<!DOCTYPE html>
 <html lang="id">
@@ -141,7 +178,11 @@ summary{cursor:pointer;font-weight:600;min-height:32px}
 .tabs button[aria-pressed=true]{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
 .cap{white-space:pre-wrap;font-size:14px;line-height:1.5;max-height:260px;overflow:auto;background:light-dark(#f7f2e6,#0a1813);border-radius:10px;padding:10px;border:1px solid var(--line)}
 .tags{font-size:14px;color:var(--gold);word-break:break-word}
-.ok{color:#2f9e6a;font-size:13px;min-height:18px}
+.back{color:#d8e6dc;margin:0 0 6px}.back a{color:#e3bd6d}
+a.b small{font-weight:400;opacity:.8}
+.ok{color:#2f9e6a;font-size:14px;min-height:18px;font-weight:600}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;border:2px solid #e3bd6d;background:rgba(7,19,15,.72);color:#e3bd6d;font-size:28px;cursor:pointer}
+.cov video{width:100%;height:100%;display:block;background:#000}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mut);font-size:14px}
 :focus-visible{outline:3px solid #e3bd6d;outline-offset:2px}
 </style>
@@ -157,10 +198,10 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mut);fon
 </div>
 </div></header>
 <main><div class="wrap"><div class="grid" id="grid"></div><p id="none" hidden>Tidak ada video yang cocok.</p></div></main>
-<footer><div class="wrap">Tombol <b>Unduh</b> membuka file HD langsung dari GitHub ("""+OWNER_REPO+""", branch """+BRANCH+"""). Arsip ini diperbarui setiap kali video baru dibuat. Diperbarui: __DATE__.</div></footer>
+<footer><div class="wrap"><p id="mode">Memeriksa cara unduh…</p>Arsip ini diperbarui setiap kali video baru dibuat. Diperbarui: __DATE__.</div></footer>
 <script>
 {
-const V = __DATA__;
+const V = __DATA__, HERE = __HERE__, URLS = __URLS__, TITLES = __TITLES__;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const mm = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
 const total = V.reduce((a, v) => a + v.dur, 0), gb = V.reduce((a, v) => a + v.mb, 0) / 1000;
@@ -172,19 +213,24 @@ try { cur = localStorage.getItem("arsip-seri") || "Semua"; if (!series.includes(
 const chips = document.getElementById("chips");
 const drawChips = () => chips.innerHTML = series.map(s => `<button class="chip" aria-pressed="${s === cur}" data-s="${esc(s)}">${esc(s)}</button>`).join("");
 const card = v => {
-  const langs = Object.keys(v.caps), c0 = langs[0] ? v.caps[langs[0]] : null;
-  return `<article class="card" data-no="${v.no}">
-  <div class="cov"><img loading="lazy" src="${v.img}" alt="Cover ${esc(v.name)}"><span class="no">${String(v.no).padStart(2, "0")}</span></div>
+  const langs = Object.keys(v.caps);
+  return `<article class="card" id="ep${String(v.no).padStart(2, "0")}" data-no="${v.no}">
+  <div class="cov"><img loading="lazy" src="${v.img}" alt="Cover ${esc(v.name)}"><span class="no">${String(v.no).padStart(2, "0")}</span>
+    <button class="play" data-play aria-label="Putar ${esc(v.name)}">▶</button></div>
   <div class="body">
     <div class="ser">${esc(v.series)}</div>
     <h2>${esc(v.name)}</h2>
-    ${c0 && c0.title ? `<p class="en">${esc(c0.title)}</p>` : ""}
+    ${langs[0] && v.caps[langs[0]].title ? `<p class="en">${esc(v.caps[langs[0]].title)}</p>` : ""}
     <div class="meta">${mm(v.dur)} · ${v.w}×${v.h} · ${v.mb} MB</div>
     <div class="acts">
-      <a class="b p" href="${esc(v.video)}" target="_blank" rel="noopener">Unduh video HD</a>
-      ${v.covers.map(c => `<a class="b s" href="${esc(c.url)}" target="_blank" rel="noopener">Unduh ${esc(c.label)}</a>`).join("")}
+      ${DL && v.home !== HERE && URLS[v.home]
+        ? `<a class="b p" href="${esc(URLS[v.home])}#ep${String(v.no).padStart(2, "0")}" target="_blank" rel="noopener">⬇ Unduh video HD <small>(${esc(TITLES[v.home])})</small></a>`
+        : `<a class="b p" data-dl="video" href="${esc(v.video)}" target="_blank" rel="noopener">⬇ Unduh video HD</a>`}
+      ${v.covers.map((c, i) => `<a class="b s" data-dl="cover" data-i="${i}" href="${esc(c.url)}" target="_blank" rel="noopener">⬇ ${esc(c.label)}</a>`).join("")}
+      ${langs.length ? `<button class="b s" data-dl="caption">⬇ Caption (.txt)</button>` : ""}
     </div>
-    ${c0 ? `<details><summary>Judul, caption &amp; hashtag</summary>
+    <div class="ok st" aria-live="polite"></div>
+    ${langs.length ? `<details open><summary>Judul, caption &amp; hashtag</summary>
       ${langs.length > 1 ? `<div class="tabs">${langs.map((l, i) => `<button data-lang="${l}" aria-pressed="${i === 0}">${l === "EN" ? "English" : "Indonesia"}</button>`).join("")}</div>` : ""}
       <div class="capbox"></div></details>` : `<div class="meta">Caption belum tersedia.</div>`}
   </div></article>`;
@@ -196,8 +242,9 @@ const capbox = (v, lang) => {
   <div class="cap">${esc(c.caption)}</div>
   <div class="acts" style="margin-top:8px"><button class="b s" data-copy="caption">Salin caption</button><button class="b s" data-copy="all">Salin caption + hashtag</button></div>
   ${c.tags ? `<p class="tags">${esc(c.tags)}</p><div class="acts"><button class="b s" data-copy="tags">Salin hashtag</button></div>` : ""}
-  <div class="ok" aria-live="polite"></div>`;
+  <div class="ok cp" aria-live="polite"></div>`;
 };
+const capText = (c) => [c.title && "TITLE\\n" + c.title, c.alts && c.alts.length && "ALTERNATIVE TITLES\\n" + c.alts.map(a => "- " + a).join("\\n"), "CAPTION\\n" + c.caption, c.tags && "HASHTAGS\\n" + c.tags].filter(Boolean).join("\\n\\n\\n") + "\\n";
 const grid = document.getElementById("grid"), q = document.getElementById("q");
 const render = () => {
   const s = q.value.trim().toLowerCase();
@@ -210,34 +257,106 @@ const render = () => {
   });
   document.getElementById("none").hidden = list.length > 0;
 };
+const say = (el, sel, t, keep) => { const m = el.querySelector(sel); m.textContent = t; if (!keep) setTimeout(() => { if (m.textContent === t) m.textContent = ""; }, 4000); };
 const copy = async (text, el) => {
   let ok = false;
   try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
     const t = document.createElement("textarea"); t.value = text; document.body.appendChild(t); t.select();
     try { ok = document.execCommand("copy"); } catch (e2) {} t.remove();
   }
-  const msg = el.closest(".capbox").querySelector(".ok"); msg.textContent = ok ? "Tersalin." : "Gagal menyalin — pilih teksnya lalu salin manual.";
-  setTimeout(() => msg.textContent = "", 2500);
+  say(el, ".cp", ok ? "Tersalin." : "Gagal menyalin — pilih teksnya lalu salin manual.");
+};
+// unduhan langsung di halaman claude.ai; di luar itu tombol membuka file di GitHub
+let DL = null;
+const mode = document.getElementById("mode");
+mode.textContent = "Tombol unduh membuka file HD di GitHub.";
+(window.claude?.use ? window.claude.use("downloads") : Promise.resolve(null)).then(d => {
+  DL = d;
+  if (d) { mode.textContent = "Tombol unduh menyimpan file HD langsung ke perangkat Anda."; render(); jump(); }
+}).catch(() => {});
+const fetchParts = async (v, el) => {
+  const blobs = []; let got = 0; const total = v.mb * 1e6;
+  for (const p of v.parts) {
+    const r = await fetch(p); if (!r.ok) throw new Error("HTTP " + r.status);
+    const rd = r.body.getReader(), chunks = [];
+    for (;;) { const {done, value} = await rd.read(); if (done) break; chunks.push(value); got += value.length;
+      say(el, ".st", `Mengambil video… ${Math.min(99, Math.round(got / total * 100))}%`, true); }
+    blobs.push(new Blob(chunks));
+  }
+  return new Blob(blobs, {type: "video/mp4"});
+};
+const cache = {};
+const save = async (el, filename, getData) => {
+  try {
+    const data = await getData();
+    say(el, ".st", "Konfirmasi penyimpanan…", true);
+    await DL.save({filename, data});
+    say(el, ".st", "Tersimpan ✓");
+  } catch (e) {
+    const c = e && e.code;
+    say(el, ".st", c === "declined" ? "Dibatalkan." : c === "host_unavailable" ? "Aplikasi ini belum bisa menyimpan file. Buka arsip di browser atau komputer." : c === "rate_limited" ? "Tunggu sebentar lalu coba lagi." : "Gagal mengunduh: " + (e && (e.message || c) || "coba lagi"), c === "host_unavailable");
+  }
 };
 grid.addEventListener("click", e => {
-  const b = e.target.closest("button"); if (!b) return;
+  const b = e.target.closest("button, a[data-dl]"); if (!b) return;
   const el = b.closest(".card"), v = V.find(x => x.no == el.dataset.no), box = el.querySelector(".capbox");
   if (b.dataset.lang) { el.querySelectorAll(".tabs button").forEach(x => x.setAttribute("aria-pressed", x === b)); box.dataset.lang = b.dataset.lang; box.innerHTML = capbox(v, b.dataset.lang); return; }
   if (b.dataset.copy) {
     const c = v.caps[box.dataset.lang];
-    const t = {title: c.title, caption: c.caption, tags: c.tags, all: c.caption + (c.tags ? "\\n\\n" + c.tags : "")}[b.dataset.copy];
-    copy(t, b);
+    copy({title: c.title, caption: c.caption, tags: c.tags, all: c.caption + (c.tags ? "\\n\\n" + c.tags : "")}[b.dataset.copy], b);
+    return;
   }
+  if (b.hasAttribute("data-play")) {
+    if (v.home !== HERE) { say(el, ".st", URLS[v.home] ? "Video ini tersimpan di " + TITLES[v.home] + " — tekan Unduh video HD." : "Video belum tersedia di halaman ini."); return; }
+    const cov = el.querySelector(".cov"), vid = document.createElement("video");
+    vid.controls = true; vid.playsInline = true; vid.autoplay = true;
+    cov.replaceChildren(vid);
+    if (v.parts.length === 1) vid.src = v.parts[0];
+    else { say(el, ".st", "Memuat video…", true); (cache[v.no] ||= fetchParts(v, el)).then(bl => { vid.src = URL.createObjectURL(bl); say(el, ".st", ""); }).catch(() => say(el, ".st", "Video tidak bisa dimuat di sini.")); }
+    return;
+  }
+  const kind = b.dataset.dl; if (!kind) return;
+  if (kind === "caption") {
+    const lang = box ? box.dataset.lang : Object.keys(v.caps)[0], c = v.caps[lang];
+    const name = String(v.no).padStart(2, "0") + "_caption_" + lang + ".txt";
+    if (DL) save(el, name, async () => capText(c));
+    else copy(capText(c), b);
+    return;
+  }
+  if (!DL) return;                       // biarkan tautan GitHub terbuka
+  e.preventDefault();
+  if (kind === "video") save(el, v.file, () => (cache[v.no] ||= fetchParts(v, el)));
+  else { const c = v.covers[+b.dataset.i]; save(el, c.file, async () => { const r = await fetch(c.local); if (!r.ok) throw new Error("HTTP " + r.status); return r.blob(); }); }
 });
 chips.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cur = b.dataset.s; try { localStorage.setItem("arsip-seri", cur); } catch (e) {} drawChips(); render(); });
 q.addEventListener("input", render);
-drawChips(); render();
+const jump = () => { const t = location.hash && document.getElementById(location.hash.slice(1)); if (t) { t.scrollIntoView({block: "start"}); t.style.outline = "3px solid #e3bd6d"; } };
+addEventListener("hashchange", jump);
+drawChips(); render(); jump();
 }
 </script>
 </body>
 </html>
 """
 import datetime
-page = PAGE.replace("__DATA__", DATA).replace("__DATE__", datetime.date.today().strftime("%d-%m-%Y"))
-open(OUT, "w", encoding="utf-8").write(page)
+URLS = {k: v["url"] for k, v in LOK["pages"].items() if v.get("url")}
+TITLES = {k: v["title"] for k, v in LOK["pages"].items()}
+def build(key):
+    its = items if key == "utama" else [i for i in items if i["home"] == key]
+    data = json.dumps(its, ensure_ascii=False).replace("</", "<\\/")
+    pg = PAGE.replace("__DATA__", data).replace("__DATE__", datetime.date.today().strftime("%d-%m-%Y"))
+    pg = pg.replace("__HERE__", json.dumps(key)).replace("__URLS__", json.dumps(URLS)).replace("__TITLES__", json.dumps(TITLES, ensure_ascii=False))
+    if key != "utama":
+        nos = [i["no"] for i in its]
+        rng = f"{min(nos):02d}–{max(nos):02d}" if nos else ""
+        pg = pg.replace("<title>Arsip video alurziyadahku</title>", f"<title>Arsip video alurziyadahku – {TITLES[key]}</title>")
+        pg = pg.replace("<h1>Arsip video @alurziyadahku</h1>", f"<h1>Arsip video @alurziyadahku · {TITLES[key]}</h1><p class=\"back\">Penyimpanan video {', '.join(f'{n:02d}' for n in nos)}. " + (f"<a href=\"{URLS['utama']}\" target=\"_blank\" rel=\"noopener\">Kembali ke arsip utama</a>" if URLS.get("utama") else "") + "</p>")
+    os.makedirs(os.path.join(SITE, key), exist_ok=True)
+    open(os.path.join(SITE, key, "index.html"), "w", encoding="utf-8").write(pg)
+    return pg
+for key in LOK["pages"]:
+    pg = build(key)
+    if key == "utama": open(OUT, "w", encoding="utf-8").write(pg)
+    size = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(os.path.join(SITE, key)) for f in fs)
+    print(f"halaman {key:7s}: {size/2**20:6.1f} MiB {'(TERLALU BESAR!)' if size > 256*2**20 else ''} slug={LOK['pages'][key]['slug'] or '(belum dibuat)'}")
 print(f"ARSIP.html: {len(items)} video, {total/60:.0f} menit, {os.path.getsize(OUT)/1e6:.2f} MB")

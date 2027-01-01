@@ -1,0 +1,60 @@
+{
+  "_catatan": "Lokasi penyimpanan video di halaman arsip claude.ai (maks. 256 MiB per halaman). Episode baru otomatis masuk ke jilid terakhir yang masih muat.",
+  "pages": {
+    "utama": {
+      "title": "Arsip utama",
+      "slug": "e27b6d3f-5901-4d9d-a398-427edc4bc603",
+      "url": "https://claude.ai/artifact/Uy5vLX2VpyRN2LfL3xRs4W"
+    },
+    "jilid1": {
+      "title": "Jilid 1",
+      "slug": "9af8ec02-c038-4d05-a471-cf8355196dd3",
+      "url": "https://claude.ai/artifact/L8vgPrb5FzjJM9feLLJx5x"
+    },
+    "jilid2": {
+      "title": "Jilid 2",
+      "slug": "76a8ca6c-add8-4716-80b6-4445960a7b04",
+      "url": "https://claude.ai/artifact/FerDVBmciiBkHv69GtgQou"
+    },
+    "jilid3": {
+      "title": "Jilid 3",
+      "slug": "81fd1cef-973b-4fd4-bb9b-65b8fed2ed74",
+      "url": "https://claude.ai/artifact/H3zTJKcSPxEht5wVYiggqH"
+    }
+  },
+  "home": {
+    "1": "utama",
+    "2": "utama",
+    "3": "utama",
+    "5": "utama",
+    "6": "utama",
+    "4": "jilid1",
+    "7": "jilid1",
+    "8": "jilid1",
+    "9": "jilid2",
+    "10": "jilid2",
+    "11": "jilid2",
+    "12": "jilid2",
+    "13": "jilid2",
+    "14": "jilid2",
+    "15": "jilid2",
+    "16": "jilid2",
+    "17": "jilid2",
+    "18": "jilid2",
+    "19": "jilid2",
+    "20": "jilid2",
+    "21": "jilid2",
+    "22": "jilid2",
+    "23": "jilid2",
+    "24": "jilid3",
+    "25": "jilid3",
+    "26": "jilid3",
+    "27": "jilid3",
+    "28": "jilid3",
+    "29": "jilid3",
+    "30": "jilid3",
+    "31": "jilid3",
+    "32": "jilid3",
+    "33": "jilid3"
+  }
+}

@@ -68,6 +68,12 @@ Produksi seluruhnya: `python3 seri/batch.py 9 33` (hasil langsung diarsipkan ke 
 | 33 | Abu Ubaidah bin al-Jarrah | cat minyak | Sahih Al-Bukhari 3744 · Sahih Al-Bukhari 5729 |
 
 ## Arsip satu file
-`python3 ANIMASI/arsip.py` membangun `ARSIP.html` dari semua folder `DAFTAR-VIDEO/NN_Judul/` (video `.mp4`, cover `*cover*.png`, caption `*caption_EN.txt` / `*caption_ID.txt`).
-Setiap folder baru otomatis masuk. Seri tambahan bisa diberi nama lewat file `_info.json` berisi `{"series": "Nama Seri"}`.
-Salinan halaman yang sama juga tersedia sebagai artifact claude.ai (slug `e27b6d3f-5901-4d9d-a398-427edc4bc603`) dan diperbarui setiap kali arsip berubah.
+`python3 ANIMASI/arsip.py` membangun `ARSIP.html` dan folder `_situs_arsip/` (tidak di-commit) dari semua folder `DAFTAR-VIDEO/NN_Judul/`
+(video `.mp4`, cover `*cover*.png`, caption `*caption_EN.txt` / `*caption_ID.txt`). Nama seri tambahan bisa diberi lewat `_info.json` berisi `{"series": "Nama Seri"}`.
+
+Versi claude.ai terdiri dari halaman utama dan beberapa halaman Jilid (maks. 256 MiB per halaman, 32 MiB per file; video lebih besar dipotong
+`NN_bagianK.mp4` dan disatukan kembali oleh halaman saat diunduh). Lokasi tiap video dicatat di `ANIMASI/arsip_lokasi.json`;
+episode baru otomatis ditaruh di jilid terakhir yang masih muat, atau di jilid baru (slug kosong = halaman belum dibuat).
+
+Setelah episode baru: jalankan `arsip.py`, lalu unggah ulang `_situs_arsip/utama/index.html` dan isi folder jilid tujuan
+(index.html, cover, video) ke halaman claude.ai yang slug-nya tercatat di `arsip_lokasi.json`. Halaman memakai izin `downloads`.
