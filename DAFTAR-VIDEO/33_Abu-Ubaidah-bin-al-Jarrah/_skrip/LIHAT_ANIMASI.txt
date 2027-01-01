@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=33), gaya visual: catminyak. Data kisah di ANIMASI/seri/episodes.py.
