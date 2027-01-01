@@ -28,7 +28,10 @@ for ep in EPISODES:
     os.makedirs(os.path.join(folder, "_skrip"), exist_ok=True)
     open(os.path.join(folder, "_skrip", "LIHAT_ANIMASI.txt"), "w").write(
         f"Dibuat dengan ANIMASI/seri/make.py (EP={n}), gaya visual: {ep['style']}. Data kisah di ANIMASI/seri/episodes.py.\n")
-    subprocess.run(["git", "-C", REPO, "add", folder], check=True)
+    # perbarui poster daftar & arsip satu file, lalu ikutkan dalam commit yang sama
+    subprocess.run([sys.executable, os.path.join(REPO, "ANIMASI", "seri", "poster.py")], check=True)
+    subprocess.run([sys.executable, os.path.join(REPO, "ANIMASI", "arsip.py")], check=True)
+    subprocess.run(["git", "-C", REPO, "add", folder, os.path.join(REPO, "ARSIP.html"), os.path.join(REPO, "DAFTAR_VIDEO.png")], check=True)
     subprocess.run(["git", "-C", REPO, "commit", "-qm", f"Seri kisah sahabat: tambah {n:02d} {ep['title']} (gaya {ep['style']})\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_019tAwoDgDeCJuxDbbQtGirF"], check=True)
     for k in range(4):
         r = subprocess.run(["git", "-C", REPO, "push", "-q", "-u", "origin", "ccr-f3ae93c1-tp8z2u"])

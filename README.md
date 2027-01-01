@@ -2,6 +2,11 @@
 
 ![Daftar Video](DAFTAR_VIDEO.png)
 
+## 📦 Arsip satu file: [`ARSIP.html`](ARSIP.html)
+Buka `ARSIP.html` di browser: semua video dalam satu halaman, lengkap dengan cover, tombol **Unduh video HD** dan **Unduh cover**, serta judul, caption, dan hashtag yang bisa disalin. Ada pencarian dan saringan seri.
+
+Arsip ini dibuat oleh `python3 ANIMASI/arsip.py` dan diperbarui otomatis setiap kali episode baru diproduksi lewat `ANIMASI/seri/batch.py`. Untuk video yang dibuat dengan cara lain, cukup taruh video, cover, dan caption di folder baru `DAFTAR-VIDEO/NN_Judul/`, lalu jalankan `python3 ANIMASI/arsip.py`.
+
 | No. | Judul | Durasi | Narasi | Cover | Caption | Hook + end card |
 |---|---|---|---|---|---|---|
 | **01** | Malam Pertama di Alam Barzakh | 2:11 | teks layar | ✅ EN | ✅ EN | — |
