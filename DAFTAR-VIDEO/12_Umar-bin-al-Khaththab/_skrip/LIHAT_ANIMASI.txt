@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=12), gaya visual: kapur. Data kisah di ANIMASI/seri/episodes.py.
