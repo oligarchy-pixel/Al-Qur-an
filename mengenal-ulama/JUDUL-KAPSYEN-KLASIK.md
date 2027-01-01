@@ -1,6 +1,6 @@
 # Judul dan Kapsyen Bahasa Melayu Klasik — Mengenal Ulama Dunia
 
-Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 408. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
+Judul bergaya *hikayat* dan kapsyen dalam bahasa Melayu klasik yang sopan untuk Episod 01 hingga 433. Setiap kapsyen dibuka dengan zikir yang sama seperti hook video, dan fakta di dalamnya mengikut `NASKAH.md` episod masing-masing. Kisah yang berstatus riwayat ditandai dengan kata *diriwayatkan*.
 
 Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 
@@ -416,6 +416,31 @@ Kapsyen asal (bahasa Melayu moden) masih ada dalam `NASKAH.md` setiap episod.
 | 406 | Hikayat Orang Alim Andalus: Imam 'Abdul Malik bin Habib rahimahullah |
 | 407 | Hikayat Pensyarah al-Bukhari dari Andalus: Imam Ibnu Baththal rahimahullah |
 | 408 | Hikayat Pelita Para Raja: Imam Abu Bakr ath-Thurthusyi rahimahullah |
+| 409 | Hikayat Alim Buta Pensyarah Sirah: Imam as-Suhaili rahimahullah |
+| 410 | Hikayat Doa Syahid di Ka'bah: al-Hafizh Ibnu al-Faradhi rahimahullah |
+| 411 | Hikayat Penghimpun Dua Shahih: al-Hafizh al-Humaidi rahimahullah |
+| 412 | Hikayat Penjaga Nama Perawi: al-Hafizh Abu 'Ali al-Ghassani rahimahullah |
+| 413 | Hikayat Penyambung Sejarah Ulama: al-Hafizh Ibnu Basykuwal rahimahullah |
+| 414 | Hikayat Tabi'in yang Reda: Imam 'Urwah bin az-Zubair rahimahullah |
+| 415 | Hikayat Cucu ash-Shiddiq: Imam al-Qasim bin Muhammad rahimahullah |
+| 416 | Hikayat Faqih yang Lari daripada Fitnah: Imam Sulaiman bin Yasar rahimahullah |
+| 417 | Hikayat Pewaris Ilmu Faraid: Imam Kharijah bin Zaid rahimahullah |
+| 418 | Hikayat Guru Khalifah yang Adil: Imam 'Ubaidullah bin 'Abdillah rahimahullah |
+| 419 | Hikayat Rahib Quraisy: Imam Abu Bakr bin 'Abdirrahman rahimahullah |
+| 420 | Hikayat Cucu al-Faruq di Dalam Ka'bah: Imam Salim bin 'Abdillah rahimahullah |
+| 421 | Hikayat Hamba yang Menjadi Silsilah Emas: Imam Nafi' maula Ibnu 'Umar rahimahullah |
+| 422 | Hikayat Tiga Puluh Ribu Dinar: Imam Rabi'ah ar-Ra'yi rahimahullah |
+| 423 | Hikayat Penyebar Hadis Niat: Imam Yahya bin Sa'id al-Anshari rahimahullah |
+| 424 | Hikayat Murid Terbaik Ibnu Mas'ud: Imam 'Alqamah bin Qais rahimahullah |
+| 425 | Hikayat Anak Angkat Ummul Mukminin: Imam Masruq rahimahullah |
+| 426 | Hikayat Pencinta Baitullah: Imam al-Aswad bin Yazid rahimahullah |
+| 427 | Hikayat Faqih Iraq yang Tawaduk: Imam Ibrahim an-Nakha'i rahimahullah |
+| 428 | Hikayat Guru Imam Abu Hanifah: Imam Hammad bin Abi Sulaiman rahimahullah |
+| 429 | Hikayat Penjaga Takbir Pertama: Imam al-A'masy rahimahullah |
+| 430 | Hikayat Penyembunyi Tangis: Imam Ayyub as-Sakhtiyani rahimahullah |
+| 431 | Hikayat Anak yang Menebus Suara: Imam 'Abdullah bin 'Aun rahimahullah |
+| 432 | Hikayat Peniaga yang Jujur: Imam Yunus bin 'Ubaid rahimahullah |
+| 433 | Hikayat Imam Sunnah Basrah: Imam Hammad bin Zaid rahimahullah |
 
 ---
 
@@ -9001,4 +9026,529 @@ Hatta ditulisnya Siraj al-Muluk, pelita nasihat bagi raja-raja.
 
 Mengenal Ulama Dunia · Musim 41 · Episod 408
 #thurthusyi #hikayatulama #mengenalulama #andalus #nasihat
+```
+
+## Episod 409: Imam as-Suhaili
+
+**Judul:** Hikayat Alim Buta Pensyarah Sirah: Imam as-Suhaili rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di kampung Suhail dekat Malaga lahirlah 'Abdurrahman bin 'Abdillah.
+
+Syahdan hilanglah penglihatannya pada usia muda, namun tiada berhenti dia menuntut ilmu.
+
+Hatta ditulisnya syarah sirah Nabi ﷺ, dibaca orang hingga kini.
+
+"Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan ada kemudahan."
+
+Mengenal Ulama Dunia · Musim 41 · Episod 409
+#suhaili #hikayatulama #mengenalulama #andalus #sirah
+```
+
+## Episod 410: Al-Hafizh Ibnu al-Faradhi
+
+**Judul:** Hikayat Doa Syahid di Ka'bah: al-Hafizh Ibnu al-Faradhi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di Cordoba lahirlah 'Abdullah bin Muhammad, digelar Ibnu al-Faradhi.
+
+Syahdan bergantunglah dia pada kain Ka'bah, memohon mati syahid.
+
+Hatta diserbu orang akan Cordoba, maka syahidlah dia di rumahnya.
+
+"Di antara orang mukmin ada lelaki yang menepati janji mereka kepada Allah."
+
+Mengenal Ulama Dunia · Musim 41 · Episod 410
+#ibnualfaradhi #hikayatulama #mengenalulama #andalus #syahid
+```
+
+## Episod 411: Al-Hafizh al-Humaidi
+
+**Judul:** Hikayat Penghimpun Dua Shahih: al-Hafizh al-Humaidi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di pulau Majorca lahirlah Muhammad bin Futuh, murid Ibnu Hazm.
+
+Syahdan berangkatlah dia ke timur, lalu menetap di Baghdad.
+
+Hatta ditulisnya sejarah Andalus dari ingatannya, jauh dari kampung halaman.
+
+"Apa yang dibawa Rasul kepadamu, ambillah; dan apa yang dilarangnya, tinggalkanlah."
+
+Mengenal Ulama Dunia · Musim 41 · Episod 411
+#humaidi #hikayatulama #mengenalulama #andalus #hadis
+```
+
+## Episod 412: Al-Hafizh Abu 'Ali al-Ghassani
+
+**Judul:** Hikayat Penjaga Nama Perawi: al-Hafizh Abu 'Ali al-Ghassani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Cordoba lahirlah al-Husain bin Muhammad, berasal dari Jaen.
+
+Syahdan tiada dia keluar dari Andalus, namun ilmunya tersebar ke timur.
+
+Hatta dijaganya nama-nama perawi dua Shahih daripada kesilapan.
+
+"Dan janganlah engkau mengikuti apa yang engkau tiada pengetahuan tentangnya."
+
+Mengenal Ulama Dunia · Musim 41 · Episod 412
+#ghassani #hikayatulama #mengenalulama #andalus #hadis
+```
+
+## Episod 413: Al-Hafizh Ibnu Basykuwal
+
+**Judul:** Hikayat Penyambung Sejarah Ulama: al-Hafizh Ibnu Basykuwal rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di Cordoba lahirlah Khalaf bin 'Abdil Malik, digelar Ibnu Basykuwal.
+
+Syahdan didapatinya kitab sejarah ulama terhenti, maka disambungnya.
+
+Hatta terpeliharalah nama ribuan ulama Andalus untuk anak cucu.
+
+Maka tamatlah Musim 41. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 41 · Episod 413
+#ibnubasykuwal #hikayatulama #mengenalulama #andalus #sejarah
+```
+
+## Episod 414: 'Urwah bin az-Zubair
+
+**Judul:** Hikayat Tabi'in yang Reda: Imam 'Urwah bin az-Zubair rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Raditu billahi rabba.
+
+Sebermula di Madinah lahirlah 'Urwah, anak az-Zubair dan Asma'.
+
+Syahdan dipotonglah kakinya di Damsyik, namun lidahnya tiada berhenti berzikir.
+
+Hatta dipujinya Allah atas nikmat yang masih ditinggalkan.
+
+"Sesungguhnya hanya orang yang sabar disempurnakan pahala mereka tanpa batas."
+
+Mengenal Ulama Dunia · Musim 42 · Episod 414
+#urwah #hikayatulama #mengenalulama #madinah #tabiin
+```
+
+## Episod 415: Al-Qasim bin Muhammad
+
+**Judul:** Hikayat Cucu ash-Shiddiq: Imam al-Qasim bin Muhammad rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Madinah lahirlah al-Qasim, cucu Abu Bakr ash-Shiddiq.
+
+Syahdan yatimlah dia, lalu dibesarkan oleh ibu saudaranya, 'Aisyah.
+
+Hatta menjadilah dia faqih yang berani berkata: aku tidak tahu.
+
+"Dan janganlah engkau mengikuti apa yang engkau tiada pengetahuan tentangnya."
+
+Mengenal Ulama Dunia · Musim 42 · Episod 415
+#alqasim #hikayatulama #mengenalulama #madinah #tabiin
+```
+
+## Episod 416: Sulaiman bin Yasar
+
+**Judul:** Hikayat Faqih yang Lari daripada Fitnah: Imam Sulaiman bin Yasar rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di Madinah ada seorang bekas hamba Maimunah bernama Sulaiman bin Yasar.
+
+Syahdan digodalah dia oleh seorang wanita, maka menangislah dia lalu lari.
+
+Hatta bermimpilah dia bertemu Nabi Yusuf yang memuji teguh imannya.
+
+"Yusuf berkata: Wahai Tuhanku, penjara lebih aku sukai daripada apa yang mereka ajak kepadaku."
+
+Mengenal Ulama Dunia · Musim 42 · Episod 416
+#sulaimanbinyasar #hikayatulama #mengenalulama #madinah #tabiin
+```
+
+## Episod 417: Kharijah bin Zaid
+
+**Judul:** Hikayat Pewaris Ilmu Faraid: Imam Kharijah bin Zaid rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Madinah lahirlah Kharijah, anak Zaid bin Tsabit penulis wahyu.
+
+Syahdan diwarisinya ilmu faraid daripada ayahnya.
+
+Hatta ditulisnya pembahagian pusaka orang ramai tanpa upah.
+
+"Allah mewasiatkan kepadamu tentang (pembahagian pusaka) untuk anak-anakmu."
+
+Mengenal Ulama Dunia · Musim 42 · Episod 417
+#kharijah #hikayatulama #mengenalulama #madinah #tabiin
+```
+
+## Episod 418: 'Ubaidullah bin 'Abdillah bin 'Utbah
+
+**Judul:** Hikayat Guru Khalifah yang Adil: Imam 'Ubaidullah bin 'Abdillah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Madinah ada seorang alim bernama 'Ubaidullah, cucu saudara Ibnu Mas'ud.
+
+Syahdan dididiknya 'Umar bin 'Abd al-'Aziz yang kemudian menjadi khalifah adil.
+
+Hatta az-Zuhri menimba air untuknya demi mendapat ilmu.
+
+"Dan katakanlah: Wahai Tuhanku, tambahkanlah ilmuku."
+
+Mengenal Ulama Dunia · Musim 42 · Episod 418
+#ubaidullah #hikayatulama #mengenalulama #madinah #tabiin
+```
+
+## Episod 419: Abu Bakr bin 'Abdirrahman
+
+**Judul:** Hikayat Rahib Quraisy: Imam Abu Bakr bin 'Abdirrahman rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di Madinah lahirlah Abu Bakr bin 'Abdirrahman, daripada bangsawan Quraisy.
+
+Syahdan banyaklah solatnya hingga digelar rahib Quraisy.
+
+Hatta wafatlah dia pada tahun para fuqaha.
+
+"Hamba-hamba ar-Rahman ialah mereka yang berjalan di bumi dengan rendah hati."
+
+Mengenal Ulama Dunia · Musim 42 · Episod 419
+#abubakrbinabdirrahman #hikayatulama #mengenalulama #madinah #tabiin
+```
+
+## Episod 420: Salim bin 'Abdillah bin 'Umar
+
+**Judul:** Hikayat Cucu al-Faruq di Dalam Ka'bah: Imam Salim bin 'Abdillah rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di Madinah lahirlah Salim, cucu 'Umar al-Faruq.
+
+Syahdan berkata khalifah di dalam Ka'bah: mintalah hajatmu.
+
+Hatta jawabnya: aku malu meminta selain Allah di rumah-Nya.
+
+"Dan sesiapa bertawakal kepada Allah, Dialah yang mencukupinya."
+
+Mengenal Ulama Dunia · Musim 42 · Episod 420
+#salim #hikayatulama #mengenalulama #madinah #tabiin
+```
+
+## Episod 421: Nafi' maula Ibnu 'Umar
+
+**Judul:** Hikayat Hamba yang Menjadi Silsilah Emas: Imam Nafi' maula Ibnu 'Umar rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma shalli 'ala sayyidina Muhammad.
+
+Sebermula ada seorang budak tawanan dari timur bernama Nafi'.
+
+Syahdan berkhidmatlah dia kepada Ibnu 'Umar tiga puluh tahun lamanya.
+
+Hatta menjadilah dia mata rantai silsilah emas hadis Nabi ﷺ.
+
+"Sesungguhnya pada diri Rasulullah ada teladan yang baik bagi kamu."
+
+Mengenal Ulama Dunia · Musim 42 · Episod 421
+#nafi #hikayatulama #mengenalulama #madinah #hadis
+```
+
+## Episod 422: Rabi'ah ar-Ra'yi
+
+**Judul:** Hikayat Tiga Puluh Ribu Dinar: Imam Rabi'ah ar-Ra'yi rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula keluarlah Farrukh berjihad, meninggalkan harta kepada isterinya.
+
+Syahdan dibelanjakan sang ibu harta itu untuk ilmu anaknya, Rabi'ah.
+
+Hatta pulanglah sang ayah mendapati anaknya guru di Masjid Nabawi.
+
+"Allah meninggikan orang beriman dan orang berilmu beberapa darjat."
+
+Mengenal Ulama Dunia · Musim 42 · Episod 422
+#rabiah #hikayatulama #mengenalulama #madinah #ibu
+```
+
+## Episod 423: Yahya bin Sa'id al-Anshari
+
+**Judul:** Hikayat Penyebar Hadis Niat: Imam Yahya bin Sa'id al-Anshari rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Madinah lahirlah Yahya bin Sa'id, daripada keluarga Anshar.
+
+Syahdan sampailah kepadanya hadis niat seorang demi seorang.
+
+Hatta daripadanya tersebarlah hadis itu ke seluruh dunia Islam.
+
+Maka tamatlah Musim 42. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 42 · Episod 423
+#yahyabinsaid #hikayatulama #mengenalulama #madinah #hadis
+```
+
+## Episod 424: 'Alqamah bin Qais
+
+**Judul:** Hikayat Murid Terbaik Ibnu Mas'ud: Imam 'Alqamah bin Qais rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula dari kabilah an-Nakha' datanglah 'Alqamah bin Qais ke Kufah.
+
+Syahdan didampinginya Ibnu Mas'ud hingga mirip akhlak dan solatnya.
+
+Hatta berkatalah sang guru: apa yang aku tahu, dia juga tahu.
+
+"Dan sesungguhnya Kami telah memudahkan al-Qur'an untuk peringatan."
+
+Mengenal Ulama Dunia · Musim 43 · Episod 424
+#alqamah #hikayatulama #mengenalulama #kufah #tabiin
+```
+
+## Episod 425: Masruq bin al-Ajda'
+
+**Judul:** Hikayat Anak Angkat Ummul Mukminin: Imam Masruq rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula ada seorang kanak-kanak dicuri, lalu ditemui semula, dinamakan Masruq.
+
+Syahdan dianggaplah dia anak oleh 'Aisyah, Ummul Mukminin.
+
+Hatta solatnya hingga bengkak kaki, tidurnya dalam sujud.
+
+"Dan orang-orang yang bermalam untuk Tuhan mereka dengan sujud dan berdiri."
+
+Mengenal Ulama Dunia · Musim 43 · Episod 425
+#masruq #hikayatulama #mengenalulama #kufah #tabiin
+```
+
+## Episod 426: Al-Aswad bin Yazid
+
+**Judul:** Hikayat Pencinta Baitullah: Imam al-Aswad bin Yazid rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di Kufah ada seorang alim bernama al-Aswad bin Yazid.
+
+Syahdan berulang-aliklah dia ke Baitullah, haji dan umrah lapan puluh kali.
+
+Hatta puasanya hingga berubah warna tubuhnya.
+
+"Dan kerana Allah, wajib atas manusia mengerjakan haji ke Baitullah, bagi yang mampu ke sana."
+
+Mengenal Ulama Dunia · Musim 43 · Episod 426
+#alaswad #hikayatulama #mengenalulama #kufah #tabiin
+```
+
+## Episod 427: Ibrahim an-Nakha'i
+
+**Judul:** Hikayat Faqih Iraq yang Tawaduk: Imam Ibrahim an-Nakha'i rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahumma faqqihna fid-din.
+
+Sebermula di Kufah lahirlah Ibrahim bin Yazid an-Nakha'i.
+
+Syahdan diwarisinya fiqh Ibnu Mas'ud melalui bapa-bapa saudaranya.
+
+Hatta tiada orang menyangka dia alim, kerana tawaduknya.
+
+"Hamba-hamba ar-Rahman ialah mereka yang berjalan di bumi dengan rendah hati."
+
+Mengenal Ulama Dunia · Musim 43 · Episod 427
+#ibrahimannakhai #hikayatulama #mengenalulama #kufah #fiqh
+```
+
+## Episod 428: Hammad bin Abi Sulaiman
+
+**Judul:** Hikayat Guru Imam Abu Hanifah: Imam Hammad bin Abi Sulaiman rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Allahummanfa'na bima 'allamtana.
+
+Sebermula di Kufah ada seorang alim lagi pemurah bernama Hammad.
+
+Syahdan diberinya makan lima puluh orang setiap malam Ramadan.
+
+Hatta berguru kepadanya Abu Hanifah lapan belas tahun lamanya.
+
+"Dan mereka memberi makan, walaupun mereka menyukainya, kepada orang miskin, anak yatim dan tawanan."
+
+Mengenal Ulama Dunia · Musim 43 · Episod 428
+#hammad #hikayatulama #mengenalulama #kufah #hanafi
+```
+
+## Episod 429: Sulaiman al-A'masy
+
+**Judul:** Hikayat Penjaga Takbir Pertama: Imam al-A'masy rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Subhanallahi wa bihamdih.
+
+Sebermula di Kufah ada seorang alim bernama Sulaiman bin Mihran, digelar al-A'masy.
+
+Syahdan tujuh puluh tahun tiada tertinggal dia takbir pertama berjemaah.
+
+Hatta menjadilah dia imam qiraat dan hadis Kufah.
+
+"Peliharalah segala solat dan (terutamanya) solat wustha."
+
+Mengenal Ulama Dunia · Musim 43 · Episod 429
+#alamasy #hikayatulama #mengenalulama #kufah #solat
+```
+
+## Episod 430: Ayyub as-Sakhtiyani
+
+**Judul:** Hikayat Penyembunyi Tangis: Imam Ayyub as-Sakhtiyani rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di Basrah ada seorang penjual kulit bernama Ayyub.
+
+Syahdan menangislah dia setiap kali disebut nama Nabi ﷺ, lalu disembunyikannya.
+
+Hatta Imam Malik menulis hadis daripadanya kerana tangisan itu.
+
+"Sesungguhnya orang beriman ialah mereka yang apabila disebut nama Allah, gementarlah hati mereka."
+
+Mengenal Ulama Dunia · Musim 43 · Episod 430
+#ayyub #hikayatulama #mengenalulama #basrah #ikhlas
+```
+
+## Episod 431: 'Abdullah bin 'Aun
+
+**Judul:** Hikayat Anak yang Menebus Suara: Imam 'Abdullah bin 'Aun rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Astaghfirullahal-'azim.
+
+Sebermula di Basrah ada seorang alim bernama 'Abdullah bin 'Aun.
+
+Syahdan terangkatlah suaranya menjawab panggilan ibunya.
+
+Hatta dimerdekakannya dua hamba menebus kesilapannya.
+
+"Dan hendaklah kamu berbuat baik kepada kedua ibu bapa."
+
+Mengenal Ulama Dunia · Musim 43 · Episod 431
+#ibnuaun #hikayatulama #mengenalulama #basrah #ibu
+```
+
+## Episod 432: Yunus bin 'Ubaid
+
+**Judul:** Hikayat Peniaga yang Jujur: Imam Yunus bin 'Ubaid rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: La hawla wa la quwwata illa billah.
+
+Sebermula di pasar Basrah ada seorang peniaga kain bernama Yunus bin 'Ubaid.
+
+Syahdan terjual kainnya dengan harga berlipat, maka dikejarnya si pembeli.
+
+Hatta dipulangkannya wang lebihan, kerana nasihat itu agama.
+
+"Celakalah bagi orang-orang yang curang (dalam timbangan)."
+
+Mengenal Ulama Dunia · Musim 43 · Episod 432
+#yunusbinubaid #hikayatulama #mengenalulama #basrah #niaga
+```
+
+## Episod 433: Hammad bin Zaid
+
+**Judul:** Hikayat Imam Sunnah Basrah: Imam Hammad bin Zaid rahimahullah
+
+**Kapsyen:**
+
+```text
+Ucapkanlah: Rabbi zidni 'ilma.
+
+Sebermula di Basrah lahirlah Hammad bin Zaid, cucu seorang bekas hamba.
+
+Syahdan berguru dia kepada Ayyub dua puluh tahun lamanya.
+
+Hatta tiada yang lebih tahu sunnah di Basrah daripadanya.
+
+Maka tamatlah Musim 43. Semoga Allah merahmati mereka semua.
+
+Mengenal Ulama Dunia · Musim 43 · Episod 433
+#hammadbinzaid #hikayatulama #mengenalulama #basrah #sunnah
 ```
