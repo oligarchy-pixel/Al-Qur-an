@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=20), gaya visual: pasir. Data kisah di ANIMASI/seri/episodes.py.
