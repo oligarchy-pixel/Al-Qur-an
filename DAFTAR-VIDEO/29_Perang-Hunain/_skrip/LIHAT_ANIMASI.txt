@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=29), gaya visual: vektor. Data kisah di ANIMASI/seri/episodes.py.
