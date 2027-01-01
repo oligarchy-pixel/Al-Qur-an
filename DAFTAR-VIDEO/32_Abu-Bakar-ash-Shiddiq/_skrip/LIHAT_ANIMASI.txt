@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=32), gaya visual: pensil. Data kisah di ANIMASI/seri/episodes.py.
