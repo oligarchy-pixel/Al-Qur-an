@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=22), gaya visual: krayon. Data kisah di ANIMASI/seri/episodes.py.
