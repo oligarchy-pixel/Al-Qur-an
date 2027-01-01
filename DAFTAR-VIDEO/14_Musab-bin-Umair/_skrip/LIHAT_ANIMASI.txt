@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=14), gaya visual: piksel. Data kisah di ANIMASI/seri/episodes.py.
