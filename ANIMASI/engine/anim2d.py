@@ -205,7 +205,7 @@ def _ribbon(d, pts, w0, w1, col):
 
 class Human:
     def __init__(self, style="salamah", s=1.0):
-        self.st = STYLES[style]; self.s = s
+        self.st = STYLES[style] if isinstance(style, str) else style; self.s = s
 
     def joints(self, P, facing):
         s = self.s; hip = (0.0, P.get("bob", 0) * s)
