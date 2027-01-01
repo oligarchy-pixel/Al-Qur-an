@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=24), gaya visual: cukilkayu. Data kisah di ANIMASI/seri/episodes.py.
