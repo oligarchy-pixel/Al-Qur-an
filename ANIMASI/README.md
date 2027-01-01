@@ -66,3 +66,8 @@ Produksi seluruhnya: `python3 seri/batch.py 9 33` (hasil langsung diarsipkan ke 
 | 31 | Ka'ab bin Malik | relief batu | Surah At-Taubah Ayat 118 · Sahih Al-Bukhari 4418 |
 | 32 | Abu Bakar ash-Shiddiq | sketsa pensil | Sunan At-Tirmidzi Nomor 3675 |
 | 33 | Abu Ubaidah bin al-Jarrah | cat minyak | Sahih Al-Bukhari 3744 · Sahih Al-Bukhari 5729 |
+
+## Arsip satu file
+`python3 ANIMASI/arsip.py` membangun `ARSIP.html` dari semua folder `DAFTAR-VIDEO/NN_Judul/` (video `.mp4`, cover `*cover*.png`, caption `*caption_EN.txt` / `*caption_ID.txt`).
+Setiap folder baru otomatis masuk. Seri tambahan bisa diberi nama lewat file `_info.json` berisi `{"series": "Nama Seri"}`.
+Salinan halaman yang sama juga tersedia sebagai artifact claude.ai (slug `e27b6d3f-5901-4d9d-a398-427edc4bc603`) dan diperbarui setiap kali arsip berubah.
