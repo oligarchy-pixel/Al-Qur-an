@@ -34,3 +34,35 @@ Animasi 2D sinematik yang dibuat dengan kode. Setiap kisah memakai mesin yang sa
 4. Render penuh: `python3 kisah.py full`
 
 Font diambil dari folder `ANIM_FONTS` (paket npm `@fontsource/amiri`, `lora`, `space-mono`, `montserrat` versi 5.3.0).
+
+## Seri 25 episode (nomor 09–33)
+Semua episode dibuat dengan `seri/make.py` dari data `seri/episodes.py`, memakai pustaka adegan dan 25 gaya visual di `seri/lib.py`.
+Produksi seluruhnya: `python3 seri/batch.py 9 33` (hasil langsung diarsipkan ke `DAFTAR-VIDEO/` dan di-commit).
+
+| No. | Kisah | Gaya | Sumber utama |
+|---|---|---|---|
+| 09 | Sumayyah binti Khayyath | wayang senja | Diriwayatkan Al-Hakim · Sirah Ibnu Hisyam |
+| 10 | Bilal bin Rabah | tinta & cat air | Sahih Al-Bukhari Nomor 1149 |
+| 11 | Abdullah bin Mas'ud | neon | Sunan Ibnu Majah Nomor 138 · Sirah Ibnu Ishaq |
+| 12 | Umar bin al-Khaththab | papan kapur | Sahih Al-Bukhari 3684 · Sunan At-Tirmidzi 3681 |
+| 13 | Ja'far bin Abi Thalib | cetak biru | Musnad Ahmad Nomor 1740 · Surah Maryam Ayat 1 |
+| 14 | Mus'ab bin Umair | piksel retro | Sahih Al-Bukhari Nomor 1276 Dan 3925 |
+| 15 | Hijrah dan Gua Tsur | film sepia | Surah At-Taubah Ayat 40 · Sahih Al-Bukhari 3653 |
+| 16 | Abdurrahman bin Auf | kaca patri | Sahih Al-Bukhari Nomor 2048 |
+| 17 | Salman al-Farisi | manuskrip emas | Surah Al-Hujurat Ayat 13 · Musnad Ahmad 23737 |
+| 18 | Perang Badar | cahaya bulan | Surah Ali Imran Ayat 123 · Sahih Muslim 1763 |
+| 19 | Sa'ad bin Abi Waqqash | poster duotone | Sahih Al-Bukhari 2905 · Sahih Al-Bukhari 3728 |
+| 20 | Perang Uhud | lukisan pasir | Surah Ali Imran Ayat 152 · Sahih Al-Bukhari 3039 |
+| 21 | Anas bin an-Nadhr | mozaik | Surah Al-Ahzab Ayat 23 · Sahih Al-Bukhari 2805 |
+| 22 | Handzalah bin Abi Amir | krayon | Sahih Ibnu Hibban · Al-Mustadrak Al-Hakim |
+| 23 | Thalhah bin Ubaidillah | komik | Sahih Al-Bukhari 3724 · Sunan At-Tirmidzi 1692 |
+| 24 | Perang Khandaq | cukil kayu | Surah Al-Ahzab Ayat 9 · Sahih Al-Bukhari 4106 |
+| 25 | Bai'atur Ridwan | origami | Surah Al-Fath Ayat 18 · Sahih Al-Bukhari 4154 |
+| 26 | Ali bin Abi Thalib di Khaibar | zamrud & emas | Sahih Al-Bukhari 3701 · Sahih Muslim 2406 |
+| 27 | Khalid bin al-Walid di Mu'tah | teater bayang merah | Sahih Al-Bukhari 4262, 4265, Dan 3757 |
+| 28 | Fathu Makkah | gambar garis | Surah Al-Isra Ayat 81 · Sahih Al-Bukhari 4287 |
+| 29 | Perang Hunain | vektor senja | Surah At-Taubah Ayat 25–26 · Sahih Al-Bukhari 2864 |
+| 30 | Utsman bin Affan | kabut mimpi | Sunan At-Tirmidzi 3701 Dan 3703 |
+| 31 | Ka'ab bin Malik | relief batu | Surah At-Taubah Ayat 118 · Sahih Al-Bukhari 4418 |
+| 32 | Abu Bakar ash-Shiddiq | sketsa pensil | Sunan At-Tirmidzi Nomor 3675 |
+| 33 | Abu Ubaidah bin al-Jarrah | cat minyak | Sahih Al-Bukhari 3744 · Sahih Al-Bukhari 5729 |
