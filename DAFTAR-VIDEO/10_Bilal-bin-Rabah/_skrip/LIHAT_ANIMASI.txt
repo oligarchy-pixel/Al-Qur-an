@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=10), gaya visual: tinta. Data kisah di ANIMASI/seri/episodes.py.
