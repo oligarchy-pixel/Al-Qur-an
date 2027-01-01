@@ -1,0 +1,1 @@
+Dibuat dengan ANIMASI/seri/make.py (EP=18), gaya visual: bulan. Data kisah di ANIMASI/seri/episodes.py.
