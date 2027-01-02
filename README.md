@@ -10,6 +10,9 @@ Halaman utama menampilkan semua video. Karena satu halaman claude.ai maksimal 25
 Salinan halaman yang sama ada di [`ARSIP.html`](ARSIP.html); di luar claude.ai, tombolnya membuka file dari GitHub.
 Arsip dibangun oleh `python3 ANIMASI/arsip.py` dan diperbarui setiap ada episode baru (lihat `ANIMASI/README.md`).
 
+## 🎙️ Suara & subtitle
+Semua video memakai narasi AI bahasa Inggris (02, 03, 04, 07: voice-over Inggris asli) dengan subtitle bahasa Melayu beranimasi mengetik; teks layar tetap bahasa Indonesia. Cara kerja & episode baru: `ANIMASI/narasi/NARASI.md`; aturan tetap: `CLAUDE.md`.
+
 ## Isi setiap folder
 
 ```
