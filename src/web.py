@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Bina halaman galeri: build/web/index.html (+ cover HD c00..c51.jpg). URL video dibaca dari build/web/urls.json {"00": "/_blob/.."}"""
+"""Bina halaman galeri: build/web/index.html (+ cover HD c00..c51.jpg). URL video dibaca dari web/urls.json {"00": "/_blob/.."}"""
 import json,os,re,glob,shutil,subprocess
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));W=R+'/build/web'
-url=json.load(open(W+'/urls.json')) if os.path.exists(W+'/urls.json') else {}
+url=json.load(open(R+'/web/urls.json')) if os.path.exists(R+'/web/urls.json') else {}
 cap1="""SURAH AL-FATIHAH
 Episod 1 | Surah Al-Fatihah | Ayat 1–7
 
