@@ -138,7 +138,8 @@ def _video_asli(mp4, asli=None):
             os.replace(src + ".part", src)
     return src
 
-LATAR_DB = float(os.environ.get("NARASI_LATAR_DB", "-40"))   # kuat suara latar (RMS dBFS); narasi kira-kira -19 dBFS
+LATAR_DB = float(os.environ.get("NARASI_LATAR_DB", "-40"))
+PUNCAK_DB = -30.0   # batas atas kuat latar dalam jendela 50 ms
 # Pembersih suara latar: buang dengung/bunyi rendah (<200 Hz) dan desis tinggi, ratakan lonjakan efek bunyi yang keras.
 FILTER_LATAR = ("highpass=f=200:poles=2,highpass=f=200:poles=2,lowpass=f=7000,"
                 "acompressor=threshold=-32dB:ratio=10:attack=3:release=250:makeup=1,alimiter=limit=0.5:attack=2:release=80")
@@ -150,7 +151,12 @@ def latar_bersih(path, n, rms_db=LATAR_DB):
     bed = np.fromfile(tmp, np.float32).astype(np.float64); os.remove(tmp)
     bed = np.pad(bed, (0, max(0, n - len(bed))))[:n]
     r = np.sqrt(np.mean(bed ** 2))
-    return bed * (10 ** (rms_db / 20) / r) if r > 1e-6 else bed
+    if r <= 1e-6: return bed
+    bed = bed * (10 ** (rms_db / 20) / r)
+    # pembatas: tiada bahagian 50 ms yang melebihi PUNCAK_DB (efek bunyi mendadak tidak menenggelamkan suara)
+    env = np.sqrt(smooth(bed ** 2, int(0.05 * SR)) + 1e-12)
+    gain = np.minimum(1.0, 10 ** (PUNCAK_DB / 20) / env)
+    return bed * smooth(gain, int(0.03 * SR))
 
 def campur(bed, vo, duck=0.2):
     """Latar diredam lagi (ducking) ketika suara berbunyi."""
