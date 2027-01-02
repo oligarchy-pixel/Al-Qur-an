@@ -167,12 +167,15 @@ def campur(bed, vo, duck=0.2):
     env = np.clip(smooth(env, int(0.15 * SR)) * 1.6, 0, 1)
     return bed * (1 - (1 - duck) * env) + vo
 
-def bersih_suara(x):
-    """Saring suara narasi: buang bunyi rendah < 70 Hz (dengung) dan desis latar."""
+def bersih_suara(x, kuat=False):
+    """Saring suara narasi: buang bunyi rendah < 70 Hz (dengung) dan desis latar.
+    kuat=True untuk rekaman voice-over asli: sisa bunyi ruangan/napas di antara kalimat ditutup rapat."""
+    gate = ("agate=threshold=0.012:ratio=20:range=0.0005:attack=3:release=180" if kuat
+            else "agate=threshold=0.004:ratio=4:attack=5:release=120")
     tmp_i = os.path.join(CACHE, "vo_i_%d.f32" % os.getpid()); tmp_o = tmp_i.replace("vo_i", "vo_o")
     x.astype(np.float32).tofile(tmp_i)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", tmp_i,
-                    "-af", "highpass=f=70:poles=2,afftdn=nr=12:nf=-50,agate=threshold=0.004:ratio=4:attack=5:release=120",
+                    "-af", "highpass=f=70:poles=2,afftdn=nr=12:nf=-50," + gate,
                     "-f", "f32le", "-ar", str(SR), "-ac", "1", tmp_o], check=True)
     y = np.fromfile(tmp_o, np.float32).astype(np.float64); os.remove(tmp_i); os.remove(tmp_o)
     return np.pad(y, (0, max(0, len(x) - len(y))))[:len(x)]

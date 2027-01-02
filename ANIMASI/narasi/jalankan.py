@@ -103,7 +103,7 @@ def vo_asli_audio(n, voice_rms=0.11):
                                capture_output=True, text=True).stdout)
     N = int(dur * SR); vo = read_audio(vo_path); vo = np.pad(vo, (0, max(0, N - len(vo))))[:N]
     vo = vo / (np.sqrt(np.mean(vo[np.abs(vo) > 0.01] ** 2)) + 1e-9) * voice_rms
-    ganti_audio(path, tulis_wav(campur(latar_bersih(os.path.join(sk, "suara_latar.m4a"), N, LATAR_DB), bersih_suara(vo))))
+    ganti_audio(path, tulis_wav(campur(latar_bersih(os.path.join(sk, "suara_latar.m4a"), N, LATAR_DB), bersih_suara(vo, kuat=True))))
 
 def jalankan_audio(n):
     """Perbaiki audio sahaja (gambar & subtitle dikekalkan)."""
