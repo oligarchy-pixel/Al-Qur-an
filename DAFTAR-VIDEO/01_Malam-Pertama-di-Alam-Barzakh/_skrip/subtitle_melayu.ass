@@ -1,0 +1,1079 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,50,&H00FFFFFF,&H00FFFFFF,&H50000000,&H78000000,0,0,0,0,100,100,0,0,1,3.2,2,2,100,100,130,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.64,0:00:00.69,Sub,,0,0,0,,M{\alpha&HFF&}alam tiba. Satu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:00.69,0:00:00.74,Sub,,0,0,0,,Ma{\alpha&HFF&}lam tiba. Satu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:00.74,0:00:00.79,Sub,,0,0,0,,Mal{\alpha&HFF&}am tiba. Satu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:00.79,0:00:00.84,Sub,,0,0,0,,Mala{\alpha&HFF&}m tiba. Satu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:00.84,0:00:00.89,Sub,,0,0,0,,Malam{\alpha&HFF&} tiba. Satu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:00.89,0:00:00.99,Sub,,0,0,0,,Malam t{\alpha&HFF&}iba. Satu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:00.99,0:00:01.04,Sub,,0,0,0,,Malam ti{\alpha&HFF&}ba. Satu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:01.04,0:00:01.09,Sub,,0,0,0,,Malam tib{\alpha&HFF&}a. Satu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:01.09,0:00:01.14,Sub,,0,0,0,,Malam tiba{\alpha&HFF&}. Satu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:01.14,0:00:01.19,Sub,,0,0,0,,Malam tiba.{\alpha&HFF&} Satu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:01.19,0:00:01.29,Sub,,0,0,0,,Malam tiba. S{\alpha&HFF&}atu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:01.29,0:00:01.34,Sub,,0,0,0,,Malam tiba. Sa{\alpha&HFF&}tu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:01.34,0:00:01.39,Sub,,0,0,0,,Malam tiba. Sat{\alpha&HFF&}u perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:01.39,0:00:01.44,Sub,,0,0,0,,Malam tiba. Satu{\alpha&HFF&} perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:01.44,0:00:01.54,Sub,,0,0,0,,Malam tiba. Satu p{\alpha&HFF&}erjalanan dunia telah berakhir.
+Dialogue: 0,0:00:01.54,0:00:01.59,Sub,,0,0,0,,Malam tiba. Satu pe{\alpha&HFF&}rjalanan dunia telah berakhir.
+Dialogue: 0,0:00:01.59,0:00:01.64,Sub,,0,0,0,,Malam tiba. Satu per{\alpha&HFF&}jalanan dunia telah berakhir.
+Dialogue: 0,0:00:01.64,0:00:01.69,Sub,,0,0,0,,Malam tiba. Satu perj{\alpha&HFF&}alanan dunia telah berakhir.
+Dialogue: 0,0:00:01.69,0:00:01.74,Sub,,0,0,0,,Malam tiba. Satu perja{\alpha&HFF&}lanan dunia telah berakhir.
+Dialogue: 0,0:00:01.74,0:00:01.79,Sub,,0,0,0,,Malam tiba. Satu perjal{\alpha&HFF&}anan dunia telah berakhir.
+Dialogue: 0,0:00:01.79,0:00:01.84,Sub,,0,0,0,,Malam tiba. Satu perjala{\alpha&HFF&}nan dunia telah berakhir.
+Dialogue: 0,0:00:01.84,0:00:01.89,Sub,,0,0,0,,Malam tiba. Satu perjalan{\alpha&HFF&}an dunia telah berakhir.
+Dialogue: 0,0:00:01.89,0:00:01.94,Sub,,0,0,0,,Malam tiba. Satu perjalana{\alpha&HFF&}n dunia telah berakhir.
+Dialogue: 0,0:00:01.94,0:00:01.99,Sub,,0,0,0,,Malam tiba. Satu perjalanan{\alpha&HFF&} dunia telah berakhir.
+Dialogue: 0,0:00:01.99,0:00:02.09,Sub,,0,0,0,,Malam tiba. Satu perjalanan d{\alpha&HFF&}unia telah berakhir.
+Dialogue: 0,0:00:02.09,0:00:02.14,Sub,,0,0,0,,Malam tiba. Satu perjalanan du{\alpha&HFF&}nia telah berakhir.
+Dialogue: 0,0:00:02.14,0:00:02.19,Sub,,0,0,0,,Malam tiba. Satu perjalanan dun{\alpha&HFF&}ia telah berakhir.
+Dialogue: 0,0:00:02.19,0:00:02.24,Sub,,0,0,0,,Malam tiba. Satu perjalanan duni{\alpha&HFF&}a telah berakhir.
+Dialogue: 0,0:00:02.24,0:00:02.29,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia{\alpha&HFF&} telah berakhir.
+Dialogue: 0,0:00:02.29,0:00:02.39,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia t{\alpha&HFF&}elah berakhir.
+Dialogue: 0,0:00:02.39,0:00:02.44,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia te{\alpha&HFF&}lah berakhir.
+Dialogue: 0,0:00:02.44,0:00:02.49,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia tel{\alpha&HFF&}ah berakhir.
+Dialogue: 0,0:00:02.49,0:00:02.54,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia tela{\alpha&HFF&}h berakhir.
+Dialogue: 0,0:00:02.54,0:00:02.59,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia telah{\alpha&HFF&} berakhir.
+Dialogue: 0,0:00:02.59,0:00:02.69,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia telah b{\alpha&HFF&}erakhir.
+Dialogue: 0,0:00:02.69,0:00:02.74,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia telah be{\alpha&HFF&}rakhir.
+Dialogue: 0,0:00:02.74,0:00:02.79,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia telah ber{\alpha&HFF&}akhir.
+Dialogue: 0,0:00:02.79,0:00:02.84,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia telah bera{\alpha&HFF&}khir.
+Dialogue: 0,0:00:02.84,0:00:02.89,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia telah berak{\alpha&HFF&}hir.
+Dialogue: 0,0:00:02.89,0:00:02.94,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia telah berakh{\alpha&HFF&}ir.
+Dialogue: 0,0:00:02.94,0:00:02.99,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia telah berakhi{\alpha&HFF&}r.
+Dialogue: 0,0:00:02.99,0:00:03.04,Sub,,0,0,0,,Malam tiba. Satu perjalanan dunia telah berakhir{\alpha&HFF&}.
+Dialogue: 0,0:00:03.04,0:00:05.98,Sub,,0,0,0,,{\fad(0,180)}Malam tiba. Satu perjalanan dunia telah berakhir.
+Dialogue: 0,0:00:09.72,0:00:09.77,Sub,,0,0,0,,D{\alpha&HFF&}an datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:09.77,0:00:09.82,Sub,,0,0,0,,Da{\alpha&HFF&}n datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:09.82,0:00:09.87,Sub,,0,0,0,,Dan{\alpha&HFF&} datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:09.87,0:00:09.97,Sub,,0,0,0,,Dan d{\alpha&HFF&}atanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:09.97,0:00:10.02,Sub,,0,0,0,,Dan da{\alpha&HFF&}tanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.02,0:00:10.07,Sub,,0,0,0,,Dan dat{\alpha&HFF&}anglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.07,0:00:10.12,Sub,,0,0,0,,Dan data{\alpha&HFF&}nglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.12,0:00:10.17,Sub,,0,0,0,,Dan datan{\alpha&HFF&}glah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.17,0:00:10.22,Sub,,0,0,0,,Dan datang{\alpha&HFF&}lah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.22,0:00:10.27,Sub,,0,0,0,,Dan datangl{\alpha&HFF&}ah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.27,0:00:10.32,Sub,,0,0,0,,Dan datangla{\alpha&HFF&}h sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.32,0:00:10.37,Sub,,0,0,0,,Dan datanglah{\alpha&HFF&} sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.37,0:00:10.47,Sub,,0,0,0,,Dan datanglah s{\alpha&HFF&}akaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.47,0:00:10.52,Sub,,0,0,0,,Dan datanglah sa{\alpha&HFF&}karatul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.52,0:00:10.57,Sub,,0,0,0,,Dan datanglah sak{\alpha&HFF&}aratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.57,0:00:10.62,Sub,,0,0,0,,Dan datanglah saka{\alpha&HFF&}ratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.62,0:00:10.67,Sub,,0,0,0,,Dan datanglah sakar{\alpha&HFF&}atul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.67,0:00:10.72,Sub,,0,0,0,,Dan datanglah sakara{\alpha&HFF&}tul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.72,0:00:10.77,Sub,,0,0,0,,Dan datanglah sakarat{\alpha&HFF&}ul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.77,0:00:10.82,Sub,,0,0,0,,Dan datanglah sakaratu{\alpha&HFF&}l maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.82,0:00:10.87,Sub,,0,0,0,,Dan datanglah sakaratul{\alpha&HFF&} maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.87,0:00:10.97,Sub,,0,0,0,,Dan datanglah sakaratul m{\alpha&HFF&}aut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:10.97,0:00:11.02,Sub,,0,0,0,,Dan datanglah sakaratul ma{\alpha&HFF&}ut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.02,0:00:11.07,Sub,,0,0,0,,Dan datanglah sakaratul mau{\alpha&HFF&}t dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.07,0:00:11.12,Sub,,0,0,0,,Dan datanglah sakaratul maut{\alpha&HFF&} dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.12,0:00:11.22,Sub,,0,0,0,,Dan datanglah sakaratul maut d{\alpha&HFF&}engan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.22,0:00:11.27,Sub,,0,0,0,,Dan datanglah sakaratul maut de{\alpha&HFF&}ngan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.27,0:00:11.32,Sub,,0,0,0,,Dan datanglah sakaratul maut den{\alpha&HFF&}gan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.32,0:00:11.37,Sub,,0,0,0,,Dan datanglah sakaratul maut deng{\alpha&HFF&}an sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.37,0:00:11.42,Sub,,0,0,0,,Dan datanglah sakaratul maut denga{\alpha&HFF&}n sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.42,0:00:11.47,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan{\alpha&HFF&} sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.47,0:00:11.57,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan s{\alpha&HFF&}ebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.57,0:00:11.62,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan se{\alpha&HFF&}benar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.62,0:00:11.67,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan seb{\alpha&HFF&}enar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.67,0:00:11.72,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebe{\alpha&HFF&}nar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.72,0:00:11.77,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan seben{\alpha&HFF&}ar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.77,0:00:11.82,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebena{\alpha&HFF&}r-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.82,0:00:11.87,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar{\alpha&HFF&}-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.87,0:00:11.92,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-{\alpha&HFF&}benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.92,0:00:11.97,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-b{\alpha&HFF&}enarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:11.97,0:00:12.02,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-be{\alpha&HFF&}narnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.02,0:00:12.07,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-ben{\alpha&HFF&}arnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.07,0:00:12.12,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-bena{\alpha&HFF&}rnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.12,0:00:12.17,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benar{\alpha&HFF&}nya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.17,0:00:12.22,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarn{\alpha&HFF&}ya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.22,0:00:12.27,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarny{\alpha&HFF&}a. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.27,0:00:12.32,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya{\alpha&HFF&}. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.32,0:00:12.37,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya.{\alpha&HFF&} Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.37,0:00:12.47,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. S{\alpha&HFF&}urah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.47,0:00:12.52,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Su{\alpha&HFF&}rah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.52,0:00:12.57,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Sur{\alpha&HFF&}ah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.57,0:00:12.62,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Sura{\alpha&HFF&}h Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.62,0:00:12.67,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah{\alpha&HFF&} Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:12.67,0:00:12.77,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Q{\alpha&HFF&}af, ayat sembilan belas.
+Dialogue: 0,0:00:12.77,0:00:12.82,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qa{\alpha&HFF&}f, ayat sembilan belas.
+Dialogue: 0,0:00:12.82,0:00:12.87,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf{\alpha&HFF&}, ayat sembilan belas.
+Dialogue: 0,0:00:12.87,0:00:12.92,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf,{\alpha&HFF&} ayat sembilan belas.
+Dialogue: 0,0:00:12.92,0:00:13.02,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, a{\alpha&HFF&}yat sembilan belas.
+Dialogue: 0,0:00:13.02,0:00:13.07,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ay{\alpha&HFF&}at sembilan belas.
+Dialogue: 0,0:00:13.07,0:00:13.12,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, aya{\alpha&HFF&}t sembilan belas.
+Dialogue: 0,0:00:13.12,0:00:13.17,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat{\alpha&HFF&} sembilan belas.
+Dialogue: 0,0:00:13.17,0:00:13.27,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat s{\alpha&HFF&}embilan belas.
+Dialogue: 0,0:00:13.27,0:00:13.32,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat se{\alpha&HFF&}mbilan belas.
+Dialogue: 0,0:00:13.32,0:00:13.37,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sem{\alpha&HFF&}bilan belas.
+Dialogue: 0,0:00:13.37,0:00:13.42,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat semb{\alpha&HFF&}ilan belas.
+Dialogue: 0,0:00:13.42,0:00:13.47,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembi{\alpha&HFF&}lan belas.
+Dialogue: 0,0:00:13.47,0:00:13.52,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembil{\alpha&HFF&}an belas.
+Dialogue: 0,0:00:13.52,0:00:13.57,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembila{\alpha&HFF&}n belas.
+Dialogue: 0,0:00:13.57,0:00:13.62,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan{\alpha&HFF&} belas.
+Dialogue: 0,0:00:13.62,0:00:13.72,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan b{\alpha&HFF&}elas.
+Dialogue: 0,0:00:13.72,0:00:13.77,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan be{\alpha&HFF&}las.
+Dialogue: 0,0:00:13.77,0:00:13.82,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan bel{\alpha&HFF&}as.
+Dialogue: 0,0:00:13.82,0:00:13.87,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan bela{\alpha&HFF&}s.
+Dialogue: 0,0:00:13.87,0:00:13.92,Sub,,0,0,0,,Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas{\alpha&HFF&}.
+Dialogue: 0,0:00:13.92,0:00:16.56,Sub,,0,0,0,,{\fad(0,180)}Dan datanglah sakaratul maut dengan sebenar-benarnya. Surah Qaf, ayat sembilan belas.
+Dialogue: 0,0:00:19.72,0:00:19.77,Sub,,0,0,0,,M{\alpha&HFF&}alaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:19.77,0:00:19.82,Sub,,0,0,0,,Ma{\alpha&HFF&}laikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:19.82,0:00:19.87,Sub,,0,0,0,,Mal{\alpha&HFF&}aikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:19.87,0:00:19.92,Sub,,0,0,0,,Mala{\alpha&HFF&}ikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:19.92,0:00:19.97,Sub,,0,0,0,,Malai{\alpha&HFF&}kat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:19.97,0:00:20.02,Sub,,0,0,0,,Malaik{\alpha&HFF&}at maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.02,0:00:20.07,Sub,,0,0,0,,Malaika{\alpha&HFF&}t maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.07,0:00:20.12,Sub,,0,0,0,,Malaikat{\alpha&HFF&} maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.12,0:00:20.22,Sub,,0,0,0,,Malaikat m{\alpha&HFF&}aut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.22,0:00:20.27,Sub,,0,0,0,,Malaikat ma{\alpha&HFF&}ut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.27,0:00:20.32,Sub,,0,0,0,,Malaikat mau{\alpha&HFF&}t ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.32,0:00:20.37,Sub,,0,0,0,,Malaikat maut{\alpha&HFF&} ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.37,0:00:20.47,Sub,,0,0,0,,Malaikat maut d{\alpha&HFF&}itugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.47,0:00:20.52,Sub,,0,0,0,,Malaikat maut di{\alpha&HFF&}tugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.52,0:00:20.57,Sub,,0,0,0,,Malaikat maut dit{\alpha&HFF&}ugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.57,0:00:20.62,Sub,,0,0,0,,Malaikat maut ditu{\alpha&HFF&}gaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.62,0:00:20.67,Sub,,0,0,0,,Malaikat maut ditug{\alpha&HFF&}askan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.67,0:00:20.72,Sub,,0,0,0,,Malaikat maut dituga{\alpha&HFF&}skan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.72,0:00:20.77,Sub,,0,0,0,,Malaikat maut ditugas{\alpha&HFF&}kan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.77,0:00:20.82,Sub,,0,0,0,,Malaikat maut ditugask{\alpha&HFF&}an mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.82,0:00:20.87,Sub,,0,0,0,,Malaikat maut ditugaska{\alpha&HFF&}n mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.87,0:00:20.92,Sub,,0,0,0,,Malaikat maut ditugaskan{\alpha&HFF&} mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:20.92,0:00:21.02,Sub,,0,0,0,,Malaikat maut ditugaskan m{\alpha&HFF&}engambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.02,0:00:21.07,Sub,,0,0,0,,Malaikat maut ditugaskan me{\alpha&HFF&}ngambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.07,0:00:21.12,Sub,,0,0,0,,Malaikat maut ditugaskan men{\alpha&HFF&}gambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.12,0:00:21.17,Sub,,0,0,0,,Malaikat maut ditugaskan meng{\alpha&HFF&}ambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.17,0:00:21.22,Sub,,0,0,0,,Malaikat maut ditugaskan menga{\alpha&HFF&}mbil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.22,0:00:21.27,Sub,,0,0,0,,Malaikat maut ditugaskan mengam{\alpha&HFF&}bil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.27,0:00:21.32,Sub,,0,0,0,,Malaikat maut ditugaskan mengamb{\alpha&HFF&}il nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.32,0:00:21.37,Sub,,0,0,0,,Malaikat maut ditugaskan mengambi{\alpha&HFF&}l nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.37,0:00:21.42,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil{\alpha&HFF&} nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.42,0:00:21.52,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil n{\alpha&HFF&}yawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.52,0:00:21.57,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil ny{\alpha&HFF&}awa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.57,0:00:21.62,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nya{\alpha&HFF&}wa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.62,0:00:21.67,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyaw{\alpha&HFF&}a. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.67,0:00:21.72,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa{\alpha&HFF&}. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.72,0:00:21.77,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa.{\alpha&HFF&} Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.77,0:00:21.87,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. H{\alpha&HFF&}akikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.87,0:00:21.92,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Ha{\alpha&HFF&}kikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.92,0:00:21.97,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hak{\alpha&HFF&}ikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:21.97,0:00:22.02,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Haki{\alpha&HFF&}katnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:22.02,0:00:22.07,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakik{\alpha&HFF&}atnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:22.07,0:00:22.12,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakika{\alpha&HFF&}tnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:22.12,0:00:22.17,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikat{\alpha&HFF&}nya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:22.17,0:00:22.22,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatn{\alpha&HFF&}ya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:22.22,0:00:22.27,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatny{\alpha&HFF&}a, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:22.27,0:00:22.32,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya{\alpha&HFF&}, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:22.32,0:00:22.37,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya,{\alpha&HFF&} hanya Allah yang mengetahui.
+Dialogue: 0,0:00:22.37,0:00:22.47,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, h{\alpha&HFF&}anya Allah yang mengetahui.
+Dialogue: 0,0:00:22.47,0:00:22.52,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, ha{\alpha&HFF&}nya Allah yang mengetahui.
+Dialogue: 0,0:00:22.52,0:00:22.57,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, han{\alpha&HFF&}ya Allah yang mengetahui.
+Dialogue: 0,0:00:22.57,0:00:22.62,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hany{\alpha&HFF&}a Allah yang mengetahui.
+Dialogue: 0,0:00:22.62,0:00:22.67,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya{\alpha&HFF&} Allah yang mengetahui.
+Dialogue: 0,0:00:22.67,0:00:22.77,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya A{\alpha&HFF&}llah yang mengetahui.
+Dialogue: 0,0:00:22.77,0:00:22.82,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Al{\alpha&HFF&}lah yang mengetahui.
+Dialogue: 0,0:00:22.82,0:00:22.87,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya All{\alpha&HFF&}ah yang mengetahui.
+Dialogue: 0,0:00:22.87,0:00:22.92,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Alla{\alpha&HFF&}h yang mengetahui.
+Dialogue: 0,0:00:22.92,0:00:22.97,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah{\alpha&HFF&} yang mengetahui.
+Dialogue: 0,0:00:22.97,0:00:23.07,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah y{\alpha&HFF&}ang mengetahui.
+Dialogue: 0,0:00:23.07,0:00:23.12,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah ya{\alpha&HFF&}ng mengetahui.
+Dialogue: 0,0:00:23.12,0:00:23.17,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yan{\alpha&HFF&}g mengetahui.
+Dialogue: 0,0:00:23.17,0:00:23.22,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang{\alpha&HFF&} mengetahui.
+Dialogue: 0,0:00:23.22,0:00:23.32,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang m{\alpha&HFF&}engetahui.
+Dialogue: 0,0:00:23.32,0:00:23.37,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang me{\alpha&HFF&}ngetahui.
+Dialogue: 0,0:00:23.37,0:00:23.42,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang men{\alpha&HFF&}getahui.
+Dialogue: 0,0:00:23.42,0:00:23.47,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang meng{\alpha&HFF&}etahui.
+Dialogue: 0,0:00:23.47,0:00:23.52,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang menge{\alpha&HFF&}tahui.
+Dialogue: 0,0:00:23.52,0:00:23.57,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang menget{\alpha&HFF&}ahui.
+Dialogue: 0,0:00:23.57,0:00:23.62,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengeta{\alpha&HFF&}hui.
+Dialogue: 0,0:00:23.62,0:00:23.67,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetah{\alpha&HFF&}ui.
+Dialogue: 0,0:00:23.67,0:00:23.72,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahu{\alpha&HFF&}i.
+Dialogue: 0,0:00:23.72,0:00:23.77,Sub,,0,0,0,,Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui{\alpha&HFF&}.
+Dialogue: 0,0:00:23.77,0:00:27.45,Sub,,0,0,0,,{\fad(0,180)}Malaikat maut ditugaskan mengambil nyawa. Hakikatnya, hanya Allah yang mengetahui.
+Dialogue: 0,0:00:30.49,0:00:30.54,Sub,,0,0,0,,D{\alpha&HFF&}alam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:30.54,0:00:30.59,Sub,,0,0,0,,Da{\alpha&HFF&}lam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:30.59,0:00:30.64,Sub,,0,0,0,,Dal{\alpha&HFF&}am hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:30.64,0:00:30.69,Sub,,0,0,0,,Dala{\alpha&HFF&}m hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:30.69,0:00:30.74,Sub,,0,0,0,,Dalam{\alpha&HFF&} hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:30.74,0:00:30.84,Sub,,0,0,0,,Dalam h{\alpha&HFF&}adis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:30.84,0:00:30.89,Sub,,0,0,0,,Dalam ha{\alpha&HFF&}dis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:30.89,0:00:30.94,Sub,,0,0,0,,Dalam had{\alpha&HFF&}is al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:30.94,0:00:30.99,Sub,,0,0,0,,Dalam hadi{\alpha&HFF&}s al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:30.99,0:00:31.04,Sub,,0,0,0,,Dalam hadis{\alpha&HFF&} al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.04,0:00:31.14,Sub,,0,0,0,,Dalam hadis a{\alpha&HFF&}l-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.14,0:00:31.19,Sub,,0,0,0,,Dalam hadis al{\alpha&HFF&}-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.19,0:00:31.24,Sub,,0,0,0,,Dalam hadis al-{\alpha&HFF&}Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.24,0:00:31.29,Sub,,0,0,0,,Dalam hadis al-B{\alpha&HFF&}ara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.29,0:00:31.34,Sub,,0,0,0,,Dalam hadis al-Ba{\alpha&HFF&}ra' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.34,0:00:31.39,Sub,,0,0,0,,Dalam hadis al-Bar{\alpha&HFF&}a' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.39,0:00:31.44,Sub,,0,0,0,,Dalam hadis al-Bara{\alpha&HFF&}' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.44,0:00:31.49,Sub,,0,0,0,,Dalam hadis al-Bara'{\alpha&HFF&} bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.49,0:00:31.59,Sub,,0,0,0,,Dalam hadis al-Bara' b{\alpha&HFF&}in Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.59,0:00:31.64,Sub,,0,0,0,,Dalam hadis al-Bara' bi{\alpha&HFF&}n Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.64,0:00:31.69,Sub,,0,0,0,,Dalam hadis al-Bara' bin{\alpha&HFF&} Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.69,0:00:31.79,Sub,,0,0,0,,Dalam hadis al-Bara' bin A{\alpha&HFF&}zib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.79,0:00:31.84,Sub,,0,0,0,,Dalam hadis al-Bara' bin Az{\alpha&HFF&}ib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.84,0:00:31.89,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azi{\alpha&HFF&}b radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.89,0:00:31.94,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib{\alpha&HFF&} radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:31.94,0:00:32.04,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib r{\alpha&HFF&}adhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.04,0:00:32.09,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib ra{\alpha&HFF&}dhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.09,0:00:32.14,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib rad{\alpha&HFF&}hiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.14,0:00:32.19,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radh{\alpha&HFF&}iallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.19,0:00:32.24,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhi{\alpha&HFF&}allahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.24,0:00:32.29,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhia{\alpha&HFF&}llahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.29,0:00:32.34,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhial{\alpha&HFF&}lahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.34,0:00:32.39,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiall{\alpha&HFF&}ahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.39,0:00:32.44,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhialla{\alpha&HFF&}hu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.44,0:00:32.49,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallah{\alpha&HFF&}u anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.49,0:00:32.54,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu{\alpha&HFF&} anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.54,0:00:32.64,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu a{\alpha&HFF&}nhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.64,0:00:32.69,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu an{\alpha&HFF&}hu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.69,0:00:32.74,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anh{\alpha&HFF&}u, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.74,0:00:32.79,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu{\alpha&HFF&}, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.79,0:00:32.84,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu,{\alpha&HFF&} Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.84,0:00:32.94,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, R{\alpha&HFF&}asulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.94,0:00:32.99,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:32.99,0:00:33.04,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.04,0:00:33.09,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.09,0:00:33.14,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.14,0:00:33.19,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.19,0:00:33.24,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.24,0:00:33.29,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.29,0:00:33.34,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.34,0:00:33.39,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.39,0:00:33.49,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.49,0:00:33.54,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.54,0:00:33.59,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.59,0:00:33.64,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.64,0:00:33.69,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.69,0:00:33.74,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.74,0:00:33.79,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.79,0:00:33.84,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.84,0:00:33.89,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.89,0:00:33.94,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:33.94,0:00:34.04,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.04,0:00:34.09,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.09,0:00:34.14,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.14,0:00:34.19,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.19,0:00:34.24,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.24,0:00:34.29,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.29,0:00:34.39,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.39,0:00:34.44,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.44,0:00:34.49,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi was{\alpha&HFF&}allam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.49,0:00:34.54,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.54,0:00:34.59,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.59,0:00:34.64,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.64,0:00:34.69,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.69,0:00:34.74,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.74,0:00:34.84,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam m{\alpha&HFF&}engkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.84,0:00:34.89,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam me{\alpha&HFF&}ngkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.89,0:00:34.94,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam men{\alpha&HFF&}gkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.94,0:00:34.99,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam meng{\alpha&HFF&}khabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:34.99,0:00:35.04,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengk{\alpha&HFF&}habarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.04,0:00:35.09,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkh{\alpha&HFF&}abarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.09,0:00:35.14,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkha{\alpha&HFF&}barkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.14,0:00:35.19,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhab{\alpha&HFF&}arkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.19,0:00:35.24,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhaba{\alpha&HFF&}rkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.24,0:00:35.29,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabar{\alpha&HFF&}kan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.29,0:00:35.34,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabark{\alpha&HFF&}an: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.34,0:00:35.39,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarka{\alpha&HFF&}n: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.39,0:00:35.44,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan{\alpha&HFF&}: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.44,0:00:35.49,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan:{\alpha&HFF&} bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.49,0:00:35.59,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: b{\alpha&HFF&}agi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.59,0:00:35.64,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: ba{\alpha&HFF&}gi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.64,0:00:35.69,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bag{\alpha&HFF&}i seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.69,0:00:35.74,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi{\alpha&HFF&} seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.74,0:00:35.84,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi s{\alpha&HFF&}eorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.84,0:00:35.89,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi se{\alpha&HFF&}orang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.89,0:00:35.94,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seo{\alpha&HFF&}rang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.94,0:00:35.99,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seor{\alpha&HFF&}ang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:35.99,0:00:36.04,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seora{\alpha&HFF&}ng mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.04,0:00:36.09,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seoran{\alpha&HFF&}g mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.09,0:00:36.14,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang{\alpha&HFF&} mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.14,0:00:36.24,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang m{\alpha&HFF&}ukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.24,0:00:36.29,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mu{\alpha&HFF&}kmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.29,0:00:36.34,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang muk{\alpha&HFF&}min, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.34,0:00:36.39,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukm{\alpha&HFF&}in, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.39,0:00:36.44,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmi{\alpha&HFF&}n, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.44,0:00:36.49,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin{\alpha&HFF&}, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.49,0:00:36.54,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin,{\alpha&HFF&} datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.54,0:00:36.64,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, d{\alpha&HFF&}atang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.64,0:00:36.69,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, da{\alpha&HFF&}tang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.69,0:00:36.74,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, dat{\alpha&HFF&}ang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.74,0:00:36.79,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, data{\alpha&HFF&}ng berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.79,0:00:36.84,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datan{\alpha&HFF&}g berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.84,0:00:36.89,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang{\alpha&HFF&} berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.89,0:00:36.99,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang b{\alpha&HFF&}erita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:36.99,0:00:37.04,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang be{\alpha&HFF&}rita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:37.04,0:00:37.09,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang ber{\alpha&HFF&}ita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:37.09,0:00:37.14,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang beri{\alpha&HFF&}ta keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:37.14,0:00:37.19,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berit{\alpha&HFF&}a keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:37.19,0:00:37.24,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita{\alpha&HFF&} keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:37.24,0:00:37.34,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita k{\alpha&HFF&}eampunan dan keredhaan Allah.
+Dialogue: 0,0:00:37.34,0:00:37.39,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita ke{\alpha&HFF&}ampunan dan keredhaan Allah.
+Dialogue: 0,0:00:37.39,0:00:37.44,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita kea{\alpha&HFF&}mpunan dan keredhaan Allah.
+Dialogue: 0,0:00:37.44,0:00:37.49,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keam{\alpha&HFF&}punan dan keredhaan Allah.
+Dialogue: 0,0:00:37.49,0:00:37.54,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keamp{\alpha&HFF&}unan dan keredhaan Allah.
+Dialogue: 0,0:00:37.54,0:00:37.59,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampu{\alpha&HFF&}nan dan keredhaan Allah.
+Dialogue: 0,0:00:37.59,0:00:37.64,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampun{\alpha&HFF&}an dan keredhaan Allah.
+Dialogue: 0,0:00:37.64,0:00:37.69,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampuna{\alpha&HFF&}n dan keredhaan Allah.
+Dialogue: 0,0:00:37.69,0:00:37.74,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan{\alpha&HFF&} dan keredhaan Allah.
+Dialogue: 0,0:00:37.74,0:00:37.84,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan d{\alpha&HFF&}an keredhaan Allah.
+Dialogue: 0,0:00:37.84,0:00:37.89,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan da{\alpha&HFF&}n keredhaan Allah.
+Dialogue: 0,0:00:37.89,0:00:37.94,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan{\alpha&HFF&} keredhaan Allah.
+Dialogue: 0,0:00:37.94,0:00:38.04,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan k{\alpha&HFF&}eredhaan Allah.
+Dialogue: 0,0:00:38.04,0:00:38.09,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan ke{\alpha&HFF&}redhaan Allah.
+Dialogue: 0,0:00:38.09,0:00:38.14,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan ker{\alpha&HFF&}edhaan Allah.
+Dialogue: 0,0:00:38.14,0:00:38.19,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan kere{\alpha&HFF&}dhaan Allah.
+Dialogue: 0,0:00:38.19,0:00:38.24,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan kered{\alpha&HFF&}haan Allah.
+Dialogue: 0,0:00:38.24,0:00:38.29,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredh{\alpha&HFF&}aan Allah.
+Dialogue: 0,0:00:38.29,0:00:38.34,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredha{\alpha&HFF&}an Allah.
+Dialogue: 0,0:00:38.34,0:00:38.39,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaa{\alpha&HFF&}n Allah.
+Dialogue: 0,0:00:38.39,0:00:38.44,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan{\alpha&HFF&} Allah.
+Dialogue: 0,0:00:38.44,0:00:38.54,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan A{\alpha&HFF&}llah.
+Dialogue: 0,0:00:38.54,0:00:38.59,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Al{\alpha&HFF&}lah.
+Dialogue: 0,0:00:38.59,0:00:38.64,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan All{\alpha&HFF&}ah.
+Dialogue: 0,0:00:38.64,0:00:38.69,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Alla{\alpha&HFF&}h.
+Dialogue: 0,0:00:38.69,0:00:38.74,Sub,,0,0,0,,Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah{\alpha&HFF&}.
+Dialogue: 0,0:00:38.74,0:00:43.64,Sub,,0,0,0,,{\fad(0,180)}Dalam hadis al-Bara' bin Azib radhiallahu anhu, Rasulullah sallallahu alaihi wasallam mengkhabarkan: bagi seorang mukmin, datang berita keampunan dan keredhaan Allah.
+Dialogue: 0,0:00:45.18,0:00:45.23,Sub,,0,0,0,,R{\alpha&HFF&}oh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.23,0:00:45.28,Sub,,0,0,0,,Ro{\alpha&HFF&}h diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.28,0:00:45.33,Sub,,0,0,0,,Roh{\alpha&HFF&} diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.33,0:00:45.43,Sub,,0,0,0,,Roh d{\alpha&HFF&}iangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.43,0:00:45.48,Sub,,0,0,0,,Roh di{\alpha&HFF&}angkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.48,0:00:45.53,Sub,,0,0,0,,Roh dia{\alpha&HFF&}ngkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.53,0:00:45.58,Sub,,0,0,0,,Roh dian{\alpha&HFF&}gkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.58,0:00:45.63,Sub,,0,0,0,,Roh diang{\alpha&HFF&}kat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.63,0:00:45.68,Sub,,0,0,0,,Roh diangk{\alpha&HFF&}at. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.68,0:00:45.73,Sub,,0,0,0,,Roh diangka{\alpha&HFF&}t. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.73,0:00:45.78,Sub,,0,0,0,,Roh diangkat{\alpha&HFF&}. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.78,0:00:45.83,Sub,,0,0,0,,Roh diangkat.{\alpha&HFF&} Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.83,0:00:45.93,Sub,,0,0,0,,Roh diangkat. C{\alpha&HFF&}atatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.93,0:00:45.98,Sub,,0,0,0,,Roh diangkat. Ca{\alpha&HFF&}tatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:45.98,0:00:46.03,Sub,,0,0,0,,Roh diangkat. Cat{\alpha&HFF&}atannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.03,0:00:46.08,Sub,,0,0,0,,Roh diangkat. Cata{\alpha&HFF&}tannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.08,0:00:46.13,Sub,,0,0,0,,Roh diangkat. Catat{\alpha&HFF&}annya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.13,0:00:46.18,Sub,,0,0,0,,Roh diangkat. Catata{\alpha&HFF&}nnya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.18,0:00:46.23,Sub,,0,0,0,,Roh diangkat. Catatan{\alpha&HFF&}nya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.23,0:00:46.28,Sub,,0,0,0,,Roh diangkat. Catatann{\alpha&HFF&}ya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.28,0:00:46.33,Sub,,0,0,0,,Roh diangkat. Catatanny{\alpha&HFF&}a ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.33,0:00:46.38,Sub,,0,0,0,,Roh diangkat. Catatannya{\alpha&HFF&} ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.38,0:00:46.48,Sub,,0,0,0,,Roh diangkat. Catatannya d{\alpha&HFF&}itulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.48,0:00:46.53,Sub,,0,0,0,,Roh diangkat. Catatannya di{\alpha&HFF&}tulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.53,0:00:46.58,Sub,,0,0,0,,Roh diangkat. Catatannya dit{\alpha&HFF&}ulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.58,0:00:46.63,Sub,,0,0,0,,Roh diangkat. Catatannya ditu{\alpha&HFF&}lis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.63,0:00:46.68,Sub,,0,0,0,,Roh diangkat. Catatannya ditul{\alpha&HFF&}is di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.68,0:00:46.73,Sub,,0,0,0,,Roh diangkat. Catatannya dituli{\alpha&HFF&}s di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.73,0:00:46.78,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis{\alpha&HFF&} di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.78,0:00:46.88,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis d{\alpha&HFF&}i Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.88,0:00:46.93,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di{\alpha&HFF&} Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:46.93,0:00:47.03,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di I{\alpha&HFF&}lliyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.03,0:00:47.08,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Il{\alpha&HFF&}liyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.08,0:00:47.13,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Ill{\alpha&HFF&}iyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.13,0:00:47.18,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illi{\alpha&HFF&}yyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.18,0:00:47.23,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiy{\alpha&HFF&}yin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.23,0:00:47.28,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyy{\alpha&HFF&}in. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.28,0:00:47.33,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyi{\alpha&HFF&}n. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.33,0:00:47.38,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin{\alpha&HFF&}. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.38,0:00:47.43,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin.{\alpha&HFF&} Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.43,0:00:47.53,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. K{\alpha&HFF&}emudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.53,0:00:47.58,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Ke{\alpha&HFF&}mudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.58,0:00:47.63,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kem{\alpha&HFF&}udian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.63,0:00:47.68,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemu{\alpha&HFF&}dian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.68,0:00:47.73,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemud{\alpha&HFF&}ian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.73,0:00:47.78,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudi{\alpha&HFF&}an ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.78,0:00:47.83,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudia{\alpha&HFF&}n ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.83,0:00:47.88,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian{\alpha&HFF&} ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.88,0:00:47.98,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian i{\alpha&HFF&}a dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:47.98,0:00:48.03,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia{\alpha&HFF&} dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.03,0:00:48.13,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia d{\alpha&HFF&}ikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.13,0:00:48.18,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia di{\alpha&HFF&}kembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.18,0:00:48.23,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dik{\alpha&HFF&}embalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.23,0:00:48.28,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dike{\alpha&HFF&}mbalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.28,0:00:48.33,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikem{\alpha&HFF&}balikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.33,0:00:48.38,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikemb{\alpha&HFF&}alikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.38,0:00:48.43,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikemba{\alpha&HFF&}likan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.43,0:00:48.48,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembal{\alpha&HFF&}ikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.48,0:00:48.53,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembali{\alpha&HFF&}kan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.53,0:00:48.58,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalik{\alpha&HFF&}an ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.58,0:00:48.63,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalika{\alpha&HFF&}n ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.63,0:00:48.68,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan{\alpha&HFF&} ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.68,0:00:48.78,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan k{\alpha&HFF&}e bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.78,0:00:48.83,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke{\alpha&HFF&} bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.83,0:00:48.93,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke b{\alpha&HFF&}umi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.93,0:00:48.98,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bu{\alpha&HFF&}mi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:48.98,0:00:49.03,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bum{\alpha&HFF&}i, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:49.03,0:00:49.08,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi{\alpha&HFF&}, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:49.08,0:00:49.13,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi,{\alpha&HFF&} sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:49.13,0:00:49.23,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, s{\alpha&HFF&}ebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:49.23,0:00:49.28,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, se{\alpha&HFF&}bagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:49.28,0:00:49.33,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, seb{\alpha&HFF&}agaimana disebut dalam riwayat.
+Dialogue: 0,0:00:49.33,0:00:49.38,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, seba{\alpha&HFF&}gaimana disebut dalam riwayat.
+Dialogue: 0,0:00:49.38,0:00:49.43,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebag{\alpha&HFF&}aimana disebut dalam riwayat.
+Dialogue: 0,0:00:49.43,0:00:49.48,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebaga{\alpha&HFF&}imana disebut dalam riwayat.
+Dialogue: 0,0:00:49.48,0:00:49.53,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagai{\alpha&HFF&}mana disebut dalam riwayat.
+Dialogue: 0,0:00:49.53,0:00:49.58,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaim{\alpha&HFF&}ana disebut dalam riwayat.
+Dialogue: 0,0:00:49.58,0:00:49.63,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaima{\alpha&HFF&}na disebut dalam riwayat.
+Dialogue: 0,0:00:49.63,0:00:49.68,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaiman{\alpha&HFF&}a disebut dalam riwayat.
+Dialogue: 0,0:00:49.68,0:00:49.73,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana{\alpha&HFF&} disebut dalam riwayat.
+Dialogue: 0,0:00:49.73,0:00:49.83,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana d{\alpha&HFF&}isebut dalam riwayat.
+Dialogue: 0,0:00:49.83,0:00:49.88,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana di{\alpha&HFF&}sebut dalam riwayat.
+Dialogue: 0,0:00:49.88,0:00:49.93,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana dis{\alpha&HFF&}ebut dalam riwayat.
+Dialogue: 0,0:00:49.93,0:00:49.98,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana dise{\alpha&HFF&}but dalam riwayat.
+Dialogue: 0,0:00:49.98,0:00:50.03,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana diseb{\alpha&HFF&}ut dalam riwayat.
+Dialogue: 0,0:00:50.03,0:00:50.08,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebu{\alpha&HFF&}t dalam riwayat.
+Dialogue: 0,0:00:50.08,0:00:50.13,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut{\alpha&HFF&} dalam riwayat.
+Dialogue: 0,0:00:50.13,0:00:50.23,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut d{\alpha&HFF&}alam riwayat.
+Dialogue: 0,0:00:50.23,0:00:50.28,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut da{\alpha&HFF&}lam riwayat.
+Dialogue: 0,0:00:50.28,0:00:50.33,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dal{\alpha&HFF&}am riwayat.
+Dialogue: 0,0:00:50.33,0:00:50.38,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dala{\alpha&HFF&}m riwayat.
+Dialogue: 0,0:00:50.38,0:00:50.43,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam{\alpha&HFF&} riwayat.
+Dialogue: 0,0:00:50.43,0:00:50.53,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam r{\alpha&HFF&}iwayat.
+Dialogue: 0,0:00:50.53,0:00:50.58,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam ri{\alpha&HFF&}wayat.
+Dialogue: 0,0:00:50.58,0:00:50.63,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riw{\alpha&HFF&}ayat.
+Dialogue: 0,0:00:50.63,0:00:50.68,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwa{\alpha&HFF&}yat.
+Dialogue: 0,0:00:50.68,0:00:50.73,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riway{\alpha&HFF&}at.
+Dialogue: 0,0:00:50.73,0:00:50.78,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwaya{\alpha&HFF&}t.
+Dialogue: 0,0:00:50.78,0:00:50.83,Sub,,0,0,0,,Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat{\alpha&HFF&}.
+Dialogue: 0,0:00:50.83,0:00:54.99,Sub,,0,0,0,,{\fad(0,180)}Roh diangkat. Catatannya ditulis di Illiyyin. Kemudian ia dikembalikan ke bumi, sebagaimana disebut dalam riwayat.
+Dialogue: 0,0:00:55.87,0:00:55.92,Sub,,0,0,0,,J{\alpha&HFF&}enazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:55.92,0:00:55.97,Sub,,0,0,0,,Je{\alpha&HFF&}nazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:55.97,0:00:56.01,Sub,,0,0,0,,Jen{\alpha&HFF&}azah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.01,0:00:56.06,Sub,,0,0,0,,Jena{\alpha&HFF&}zah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.06,0:00:56.11,Sub,,0,0,0,,Jenaz{\alpha&HFF&}ah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.11,0:00:56.16,Sub,,0,0,0,,Jenaza{\alpha&HFF&}h dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.16,0:00:56.20,Sub,,0,0,0,,Jenazah{\alpha&HFF&} dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.20,0:00:56.30,Sub,,0,0,0,,Jenazah d{\alpha&HFF&}imandikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.30,0:00:56.34,Sub,,0,0,0,,Jenazah di{\alpha&HFF&}mandikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.34,0:00:56.39,Sub,,0,0,0,,Jenazah dim{\alpha&HFF&}andikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.39,0:00:56.44,Sub,,0,0,0,,Jenazah dima{\alpha&HFF&}ndikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.44,0:00:56.49,Sub,,0,0,0,,Jenazah diman{\alpha&HFF&}dikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.49,0:00:56.53,Sub,,0,0,0,,Jenazah dimand{\alpha&HFF&}ikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.53,0:00:56.58,Sub,,0,0,0,,Jenazah dimandi{\alpha&HFF&}kan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.58,0:00:56.63,Sub,,0,0,0,,Jenazah dimandik{\alpha&HFF&}an, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.63,0:00:56.68,Sub,,0,0,0,,Jenazah dimandika{\alpha&HFF&}n, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.68,0:00:56.72,Sub,,0,0,0,,Jenazah dimandikan{\alpha&HFF&}, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.72,0:00:56.77,Sub,,0,0,0,,Jenazah dimandikan,{\alpha&HFF&} dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.77,0:00:56.86,Sub,,0,0,0,,Jenazah dimandikan, d{\alpha&HFF&}ikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.86,0:00:56.91,Sub,,0,0,0,,Jenazah dimandikan, di{\alpha&HFF&}kafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.91,0:00:56.96,Sub,,0,0,0,,Jenazah dimandikan, dik{\alpha&HFF&}afankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:56.96,0:00:57.01,Sub,,0,0,0,,Jenazah dimandikan, dika{\alpha&HFF&}fankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.01,0:00:57.05,Sub,,0,0,0,,Jenazah dimandikan, dikaf{\alpha&HFF&}ankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.05,0:00:57.10,Sub,,0,0,0,,Jenazah dimandikan, dikafa{\alpha&HFF&}nkan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.10,0:00:57.15,Sub,,0,0,0,,Jenazah dimandikan, dikafan{\alpha&HFF&}kan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.15,0:00:57.19,Sub,,0,0,0,,Jenazah dimandikan, dikafank{\alpha&HFF&}an, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.19,0:00:57.24,Sub,,0,0,0,,Jenazah dimandikan, dikafanka{\alpha&HFF&}n, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.24,0:00:57.29,Sub,,0,0,0,,Jenazah dimandikan, dikafankan{\alpha&HFF&}, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.29,0:00:57.34,Sub,,0,0,0,,Jenazah dimandikan, dikafankan,{\alpha&HFF&} disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.34,0:00:57.43,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, d{\alpha&HFF&}isolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.43,0:00:57.48,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, di{\alpha&HFF&}solatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.48,0:00:57.52,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, dis{\alpha&HFF&}olatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.52,0:00:57.57,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, diso{\alpha&HFF&}latkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.57,0:00:57.62,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disol{\alpha&HFF&}atkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.62,0:00:57.67,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disola{\alpha&HFF&}tkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.67,0:00:57.71,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolat{\alpha&HFF&}kan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.71,0:00:57.76,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatk{\alpha&HFF&}an, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.76,0:00:57.81,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatka{\alpha&HFF&}n, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.81,0:00:57.86,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan{\alpha&HFF&}, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.86,0:00:57.90,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan,{\alpha&HFF&} lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:57.90,0:00:58.00,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, l{\alpha&HFF&}alu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:58.00,0:00:58.04,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, la{\alpha&HFF&}lu dihantar dengan penuh hormat.
+Dialogue: 0,0:00:58.04,0:00:58.09,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lal{\alpha&HFF&}u dihantar dengan penuh hormat.
+Dialogue: 0,0:00:58.09,0:00:58.14,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu{\alpha&HFF&} dihantar dengan penuh hormat.
+Dialogue: 0,0:00:58.14,0:00:58.23,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu d{\alpha&HFF&}ihantar dengan penuh hormat.
+Dialogue: 0,0:00:58.23,0:00:58.28,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu di{\alpha&HFF&}hantar dengan penuh hormat.
+Dialogue: 0,0:00:58.28,0:00:58.33,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dih{\alpha&HFF&}antar dengan penuh hormat.
+Dialogue: 0,0:00:58.33,0:00:58.37,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu diha{\alpha&HFF&}ntar dengan penuh hormat.
+Dialogue: 0,0:00:58.37,0:00:58.42,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihan{\alpha&HFF&}tar dengan penuh hormat.
+Dialogue: 0,0:00:58.42,0:00:58.47,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihant{\alpha&HFF&}ar dengan penuh hormat.
+Dialogue: 0,0:00:58.47,0:00:58.52,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihanta{\alpha&HFF&}r dengan penuh hormat.
+Dialogue: 0,0:00:58.52,0:00:58.56,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar{\alpha&HFF&} dengan penuh hormat.
+Dialogue: 0,0:00:58.56,0:00:58.66,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar d{\alpha&HFF&}engan penuh hormat.
+Dialogue: 0,0:00:58.66,0:00:58.70,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar de{\alpha&HFF&}ngan penuh hormat.
+Dialogue: 0,0:00:58.70,0:00:58.75,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar den{\alpha&HFF&}gan penuh hormat.
+Dialogue: 0,0:00:58.75,0:00:58.80,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar deng{\alpha&HFF&}an penuh hormat.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar denga{\alpha&HFF&}n penuh hormat.
+Dialogue: 0,0:00:58.85,0:00:58.89,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan{\alpha&HFF&} penuh hormat.
+Dialogue: 0,0:00:58.89,0:00:58.99,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan p{\alpha&HFF&}enuh hormat.
+Dialogue: 0,0:00:58.99,0:00:59.03,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan pe{\alpha&HFF&}nuh hormat.
+Dialogue: 0,0:00:59.03,0:00:59.08,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan pen{\alpha&HFF&}uh hormat.
+Dialogue: 0,0:00:59.08,0:00:59.13,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penu{\alpha&HFF&}h hormat.
+Dialogue: 0,0:00:59.13,0:00:59.18,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh{\alpha&HFF&} hormat.
+Dialogue: 0,0:00:59.18,0:00:59.27,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh h{\alpha&HFF&}ormat.
+Dialogue: 0,0:00:59.27,0:00:59.32,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh ho{\alpha&HFF&}rmat.
+Dialogue: 0,0:00:59.32,0:00:59.37,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh hor{\alpha&HFF&}mat.
+Dialogue: 0,0:00:59.37,0:00:59.41,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh horm{\alpha&HFF&}at.
+Dialogue: 0,0:00:59.41,0:00:59.46,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh horma{\alpha&HFF&}t.
+Dialogue: 0,0:00:59.46,0:00:59.51,Sub,,0,0,0,,Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat{\alpha&HFF&}.
+Dialogue: 0,0:00:59.51,0:01:01.60,Sub,,0,0,0,,{\fad(0,180)}Jenazah dimandikan, dikafankan, disolatkan, lalu dihantar dengan penuh hormat.
+Dialogue: 0,0:01:02.18,0:01:02.23,Sub,,0,0,0,,S{\alpha&HFF&}egerakanlah urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.23,0:01:02.28,Sub,,0,0,0,,Se{\alpha&HFF&}gerakanlah urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.28,0:01:02.33,Sub,,0,0,0,,Seg{\alpha&HFF&}erakanlah urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.33,0:01:02.38,Sub,,0,0,0,,Sege{\alpha&HFF&}rakanlah urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.38,0:01:02.43,Sub,,0,0,0,,Seger{\alpha&HFF&}akanlah urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.43,0:01:02.48,Sub,,0,0,0,,Segera{\alpha&HFF&}kanlah urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.48,0:01:02.53,Sub,,0,0,0,,Segerak{\alpha&HFF&}anlah urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.53,0:01:02.58,Sub,,0,0,0,,Segeraka{\alpha&HFF&}nlah urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.58,0:01:02.63,Sub,,0,0,0,,Segerakan{\alpha&HFF&}lah urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.63,0:01:02.68,Sub,,0,0,0,,Segerakanl{\alpha&HFF&}ah urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.68,0:01:02.73,Sub,,0,0,0,,Segerakanla{\alpha&HFF&}h urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.73,0:01:02.78,Sub,,0,0,0,,Segerakanlah{\alpha&HFF&} urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.78,0:01:02.88,Sub,,0,0,0,,Segerakanlah u{\alpha&HFF&}rusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.88,0:01:02.93,Sub,,0,0,0,,Segerakanlah ur{\alpha&HFF&}usan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.93,0:01:02.98,Sub,,0,0,0,,Segerakanlah uru{\alpha&HFF&}san jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:02.98,0:01:03.03,Sub,,0,0,0,,Segerakanlah urus{\alpha&HFF&}an jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:03.03,0:01:03.08,Sub,,0,0,0,,Segerakanlah urusa{\alpha&HFF&}n jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:03.08,0:01:03.13,Sub,,0,0,0,,Segerakanlah urusan{\alpha&HFF&} jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:03.13,0:01:03.23,Sub,,0,0,0,,Segerakanlah urusan j{\alpha&HFF&}enazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:03.23,0:01:03.28,Sub,,0,0,0,,Segerakanlah urusan je{\alpha&HFF&}nazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:03.28,0:01:03.33,Sub,,0,0,0,,Segerakanlah urusan jen{\alpha&HFF&}azah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:03.33,0:01:03.38,Sub,,0,0,0,,Segerakanlah urusan jena{\alpha&HFF&}zah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:03.38,0:01:03.43,Sub,,0,0,0,,Segerakanlah urusan jenaz{\alpha&HFF&}ah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:03.43,0:01:03.48,Sub,,0,0,0,,Segerakanlah urusan jenaza{\alpha&HFF&}h. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:03.48,0:01:03.53,Sub,,0,0,0,,Segerakanlah urusan jenazah{\alpha&HFF&}. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:03.53,0:01:03.58,Sub,,0,0,0,,Segerakanlah urusan jenazah.{\alpha&HFF&} Hadis riwayat Bukhari.
+Dialogue: 0,0:01:03.58,0:01:03.68,Sub,,0,0,0,,Segerakanlah urusan jenazah. H{\alpha&HFF&}adis riwayat Bukhari.
+Dialogue: 0,0:01:03.68,0:01:03.73,Sub,,0,0,0,,Segerakanlah urusan jenazah. Ha{\alpha&HFF&}dis riwayat Bukhari.
+Dialogue: 0,0:01:03.73,0:01:03.78,Sub,,0,0,0,,Segerakanlah urusan jenazah. Had{\alpha&HFF&}is riwayat Bukhari.
+Dialogue: 0,0:01:03.78,0:01:03.83,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadi{\alpha&HFF&}s riwayat Bukhari.
+Dialogue: 0,0:01:03.83,0:01:03.88,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis{\alpha&HFF&} riwayat Bukhari.
+Dialogue: 0,0:01:03.88,0:01:03.98,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis r{\alpha&HFF&}iwayat Bukhari.
+Dialogue: 0,0:01:03.98,0:01:04.03,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis ri{\alpha&HFF&}wayat Bukhari.
+Dialogue: 0,0:01:04.03,0:01:04.08,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis riw{\alpha&HFF&}ayat Bukhari.
+Dialogue: 0,0:01:04.08,0:01:04.13,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis riwa{\alpha&HFF&}yat Bukhari.
+Dialogue: 0,0:01:04.13,0:01:04.18,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis riway{\alpha&HFF&}at Bukhari.
+Dialogue: 0,0:01:04.18,0:01:04.23,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis riwaya{\alpha&HFF&}t Bukhari.
+Dialogue: 0,0:01:04.23,0:01:04.28,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis riwayat{\alpha&HFF&} Bukhari.
+Dialogue: 0,0:01:04.28,0:01:04.38,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis riwayat B{\alpha&HFF&}ukhari.
+Dialogue: 0,0:01:04.38,0:01:04.43,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis riwayat Bu{\alpha&HFF&}khari.
+Dialogue: 0,0:01:04.43,0:01:04.48,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis riwayat Buk{\alpha&HFF&}hari.
+Dialogue: 0,0:01:04.48,0:01:04.53,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis riwayat Bukh{\alpha&HFF&}ari.
+Dialogue: 0,0:01:04.53,0:01:04.58,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis riwayat Bukha{\alpha&HFF&}ri.
+Dialogue: 0,0:01:04.58,0:01:04.63,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis riwayat Bukhar{\alpha&HFF&}i.
+Dialogue: 0,0:01:04.63,0:01:04.68,Sub,,0,0,0,,Segerakanlah urusan jenazah. Hadis riwayat Bukhari{\alpha&HFF&}.
+Dialogue: 0,0:01:04.68,0:01:07.43,Sub,,0,0,0,,{\fad(0,180)}Segerakanlah urusan jenazah. Hadis riwayat Bukhari.
+Dialogue: 0,0:01:09.72,0:01:09.77,Sub,,0,0,0,,T{\alpha&HFF&}anah menutup liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:09.77,0:01:09.82,Sub,,0,0,0,,Ta{\alpha&HFF&}nah menutup liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:09.82,0:01:09.87,Sub,,0,0,0,,Tan{\alpha&HFF&}ah menutup liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:09.87,0:01:09.92,Sub,,0,0,0,,Tana{\alpha&HFF&}h menutup liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:09.92,0:01:09.97,Sub,,0,0,0,,Tanah{\alpha&HFF&} menutup liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:09.97,0:01:10.07,Sub,,0,0,0,,Tanah m{\alpha&HFF&}enutup liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:10.07,0:01:10.12,Sub,,0,0,0,,Tanah me{\alpha&HFF&}nutup liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:10.12,0:01:10.17,Sub,,0,0,0,,Tanah men{\alpha&HFF&}utup liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:10.17,0:01:10.22,Sub,,0,0,0,,Tanah menu{\alpha&HFF&}tup liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:10.22,0:01:10.27,Sub,,0,0,0,,Tanah menut{\alpha&HFF&}up liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:10.27,0:01:10.32,Sub,,0,0,0,,Tanah menutu{\alpha&HFF&}p liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:10.32,0:01:10.37,Sub,,0,0,0,,Tanah menutup{\alpha&HFF&} liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:10.37,0:01:10.47,Sub,,0,0,0,,Tanah menutup l{\alpha&HFF&}iang. Para penghantar mula pulang.
+Dialogue: 0,0:01:10.47,0:01:10.52,Sub,,0,0,0,,Tanah menutup li{\alpha&HFF&}ang. Para penghantar mula pulang.
+Dialogue: 0,0:01:10.52,0:01:10.57,Sub,,0,0,0,,Tanah menutup lia{\alpha&HFF&}ng. Para penghantar mula pulang.
+Dialogue: 0,0:01:10.57,0:01:10.62,Sub,,0,0,0,,Tanah menutup lian{\alpha&HFF&}g. Para penghantar mula pulang.
+Dialogue: 0,0:01:10.62,0:01:10.67,Sub,,0,0,0,,Tanah menutup liang{\alpha&HFF&}. Para penghantar mula pulang.
+Dialogue: 0,0:01:10.67,0:01:10.72,Sub,,0,0,0,,Tanah menutup liang.{\alpha&HFF&} Para penghantar mula pulang.
+Dialogue: 0,0:01:10.72,0:01:10.82,Sub,,0,0,0,,Tanah menutup liang. P{\alpha&HFF&}ara penghantar mula pulang.
+Dialogue: 0,0:01:10.82,0:01:10.87,Sub,,0,0,0,,Tanah menutup liang. Pa{\alpha&HFF&}ra penghantar mula pulang.
+Dialogue: 0,0:01:10.87,0:01:10.92,Sub,,0,0,0,,Tanah menutup liang. Par{\alpha&HFF&}a penghantar mula pulang.
+Dialogue: 0,0:01:10.92,0:01:10.97,Sub,,0,0,0,,Tanah menutup liang. Para{\alpha&HFF&} penghantar mula pulang.
+Dialogue: 0,0:01:10.97,0:01:11.07,Sub,,0,0,0,,Tanah menutup liang. Para p{\alpha&HFF&}enghantar mula pulang.
+Dialogue: 0,0:01:11.07,0:01:11.12,Sub,,0,0,0,,Tanah menutup liang. Para pe{\alpha&HFF&}nghantar mula pulang.
+Dialogue: 0,0:01:11.12,0:01:11.17,Sub,,0,0,0,,Tanah menutup liang. Para pen{\alpha&HFF&}ghantar mula pulang.
+Dialogue: 0,0:01:11.17,0:01:11.22,Sub,,0,0,0,,Tanah menutup liang. Para peng{\alpha&HFF&}hantar mula pulang.
+Dialogue: 0,0:01:11.22,0:01:11.27,Sub,,0,0,0,,Tanah menutup liang. Para pengh{\alpha&HFF&}antar mula pulang.
+Dialogue: 0,0:01:11.27,0:01:11.32,Sub,,0,0,0,,Tanah menutup liang. Para pengha{\alpha&HFF&}ntar mula pulang.
+Dialogue: 0,0:01:11.32,0:01:11.37,Sub,,0,0,0,,Tanah menutup liang. Para penghan{\alpha&HFF&}tar mula pulang.
+Dialogue: 0,0:01:11.37,0:01:11.42,Sub,,0,0,0,,Tanah menutup liang. Para penghant{\alpha&HFF&}ar mula pulang.
+Dialogue: 0,0:01:11.42,0:01:11.47,Sub,,0,0,0,,Tanah menutup liang. Para penghanta{\alpha&HFF&}r mula pulang.
+Dialogue: 0,0:01:11.47,0:01:11.52,Sub,,0,0,0,,Tanah menutup liang. Para penghantar{\alpha&HFF&} mula pulang.
+Dialogue: 0,0:01:11.52,0:01:11.62,Sub,,0,0,0,,Tanah menutup liang. Para penghantar m{\alpha&HFF&}ula pulang.
+Dialogue: 0,0:01:11.62,0:01:11.67,Sub,,0,0,0,,Tanah menutup liang. Para penghantar mu{\alpha&HFF&}la pulang.
+Dialogue: 0,0:01:11.67,0:01:11.72,Sub,,0,0,0,,Tanah menutup liang. Para penghantar mul{\alpha&HFF&}a pulang.
+Dialogue: 0,0:01:11.72,0:01:11.77,Sub,,0,0,0,,Tanah menutup liang. Para penghantar mula{\alpha&HFF&} pulang.
+Dialogue: 0,0:01:11.77,0:01:11.87,Sub,,0,0,0,,Tanah menutup liang. Para penghantar mula p{\alpha&HFF&}ulang.
+Dialogue: 0,0:01:11.87,0:01:11.92,Sub,,0,0,0,,Tanah menutup liang. Para penghantar mula pu{\alpha&HFF&}lang.
+Dialogue: 0,0:01:11.92,0:01:11.97,Sub,,0,0,0,,Tanah menutup liang. Para penghantar mula pul{\alpha&HFF&}ang.
+Dialogue: 0,0:01:11.97,0:01:12.02,Sub,,0,0,0,,Tanah menutup liang. Para penghantar mula pula{\alpha&HFF&}ng.
+Dialogue: 0,0:01:12.02,0:01:12.07,Sub,,0,0,0,,Tanah menutup liang. Para penghantar mula pulan{\alpha&HFF&}g.
+Dialogue: 0,0:01:12.07,0:01:12.12,Sub,,0,0,0,,Tanah menutup liang. Para penghantar mula pulang{\alpha&HFF&}.
+Dialogue: 0,0:01:12.12,0:01:14.73,Sub,,0,0,0,,{\fad(0,180)}Tanah menutup liang. Para penghantar mula pulang.
+Dialogue: 0,0:01:14.72,0:01:14.77,Sub,,0,0,0,,D{\alpha&HFF&}i belakang mereka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:14.77,0:01:14.81,Sub,,0,0,0,,Di{\alpha&HFF&} belakang mereka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:14.81,0:01:14.91,Sub,,0,0,0,,Di b{\alpha&HFF&}elakang mereka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:14.91,0:01:14.95,Sub,,0,0,0,,Di be{\alpha&HFF&}lakang mereka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:14.95,0:01:15.00,Sub,,0,0,0,,Di bel{\alpha&HFF&}akang mereka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.00,0:01:15.05,Sub,,0,0,0,,Di bela{\alpha&HFF&}kang mereka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.05,0:01:15.10,Sub,,0,0,0,,Di belak{\alpha&HFF&}ang mereka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.10,0:01:15.14,Sub,,0,0,0,,Di belaka{\alpha&HFF&}ng mereka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.14,0:01:15.19,Sub,,0,0,0,,Di belakan{\alpha&HFF&}g mereka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.19,0:01:15.24,Sub,,0,0,0,,Di belakang{\alpha&HFF&} mereka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.24,0:01:15.33,Sub,,0,0,0,,Di belakang m{\alpha&HFF&}ereka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.33,0:01:15.38,Sub,,0,0,0,,Di belakang me{\alpha&HFF&}reka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.38,0:01:15.43,Sub,,0,0,0,,Di belakang mer{\alpha&HFF&}eka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.43,0:01:15.47,Sub,,0,0,0,,Di belakang mere{\alpha&HFF&}ka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.47,0:01:15.52,Sub,,0,0,0,,Di belakang merek{\alpha&HFF&}a ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.52,0:01:15.57,Sub,,0,0,0,,Di belakang mereka{\alpha&HFF&} ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.57,0:01:15.66,Sub,,0,0,0,,Di belakang mereka a{\alpha&HFF&}da barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.66,0:01:15.71,Sub,,0,0,0,,Di belakang mereka ad{\alpha&HFF&}a barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.71,0:01:15.75,Sub,,0,0,0,,Di belakang mereka ada{\alpha&HFF&} barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.75,0:01:15.85,Sub,,0,0,0,,Di belakang mereka ada b{\alpha&HFF&}arzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.85,0:01:15.90,Sub,,0,0,0,,Di belakang mereka ada ba{\alpha&HFF&}rzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.90,0:01:15.94,Sub,,0,0,0,,Di belakang mereka ada bar{\alpha&HFF&}zakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.94,0:01:15.99,Sub,,0,0,0,,Di belakang mereka ada barz{\alpha&HFF&}akh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:15.99,0:01:16.04,Sub,,0,0,0,,Di belakang mereka ada barza{\alpha&HFF&}kh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:16.04,0:01:16.08,Sub,,0,0,0,,Di belakang mereka ada barzak{\alpha&HFF&}h, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:16.08,0:01:16.13,Sub,,0,0,0,,Di belakang mereka ada barzakh{\alpha&HFF&}, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:16.13,0:01:16.18,Sub,,0,0,0,,Di belakang mereka ada barzakh,{\alpha&HFF&} hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:16.18,0:01:16.27,Sub,,0,0,0,,Di belakang mereka ada barzakh, h{\alpha&HFF&}ingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:16.27,0:01:16.32,Sub,,0,0,0,,Di belakang mereka ada barzakh, hi{\alpha&HFF&}ngga hari mereka dibangkitkan.
+Dialogue: 0,0:01:16.32,0:01:16.37,Sub,,0,0,0,,Di belakang mereka ada barzakh, hin{\alpha&HFF&}gga hari mereka dibangkitkan.
+Dialogue: 0,0:01:16.37,0:01:16.41,Sub,,0,0,0,,Di belakang mereka ada barzakh, hing{\alpha&HFF&}ga hari mereka dibangkitkan.
+Dialogue: 0,0:01:16.41,0:01:16.46,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingg{\alpha&HFF&}a hari mereka dibangkitkan.
+Dialogue: 0,0:01:16.46,0:01:16.51,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga{\alpha&HFF&} hari mereka dibangkitkan.
+Dialogue: 0,0:01:16.51,0:01:16.60,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga h{\alpha&HFF&}ari mereka dibangkitkan.
+Dialogue: 0,0:01:16.60,0:01:16.65,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga ha{\alpha&HFF&}ri mereka dibangkitkan.
+Dialogue: 0,0:01:16.65,0:01:16.70,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga har{\alpha&HFF&}i mereka dibangkitkan.
+Dialogue: 0,0:01:16.70,0:01:16.74,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari{\alpha&HFF&} mereka dibangkitkan.
+Dialogue: 0,0:01:16.74,0:01:16.84,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari m{\alpha&HFF&}ereka dibangkitkan.
+Dialogue: 0,0:01:16.84,0:01:16.88,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari me{\alpha&HFF&}reka dibangkitkan.
+Dialogue: 0,0:01:16.88,0:01:16.93,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mer{\alpha&HFF&}eka dibangkitkan.
+Dialogue: 0,0:01:16.93,0:01:16.98,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mere{\alpha&HFF&}ka dibangkitkan.
+Dialogue: 0,0:01:16.98,0:01:17.02,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari merek{\alpha&HFF&}a dibangkitkan.
+Dialogue: 0,0:01:17.02,0:01:17.07,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka{\alpha&HFF&} dibangkitkan.
+Dialogue: 0,0:01:17.07,0:01:17.17,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka d{\alpha&HFF&}ibangkitkan.
+Dialogue: 0,0:01:17.17,0:01:17.21,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka di{\alpha&HFF&}bangkitkan.
+Dialogue: 0,0:01:17.21,0:01:17.26,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka dib{\alpha&HFF&}angkitkan.
+Dialogue: 0,0:01:17.26,0:01:17.31,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka diba{\alpha&HFF&}ngkitkan.
+Dialogue: 0,0:01:17.31,0:01:17.35,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka diban{\alpha&HFF&}gkitkan.
+Dialogue: 0,0:01:17.35,0:01:17.40,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka dibang{\alpha&HFF&}kitkan.
+Dialogue: 0,0:01:17.40,0:01:17.45,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka dibangk{\alpha&HFF&}itkan.
+Dialogue: 0,0:01:17.45,0:01:17.50,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka dibangki{\alpha&HFF&}tkan.
+Dialogue: 0,0:01:17.50,0:01:17.54,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka dibangkit{\alpha&HFF&}kan.
+Dialogue: 0,0:01:17.54,0:01:17.59,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka dibangkitk{\alpha&HFF&}an.
+Dialogue: 0,0:01:17.59,0:01:17.64,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka dibangkitka{\alpha&HFF&}n.
+Dialogue: 0,0:01:17.64,0:01:17.68,Sub,,0,0,0,,Di belakang mereka ada barzakh, hingga hari mereka dibangkitkan{\alpha&HFF&}.
+Dialogue: 0,0:01:17.68,0:01:19.66,Sub,,0,0,0,,{\fad(0,180)}Di belakang mereka ada barzakh, hingga hari mereka dibangkitkan.
+Dialogue: 0,0:01:21.26,0:01:21.31,Sub,,0,0,0,,K{\alpha&HFF&}etika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.31,0:01:21.35,Sub,,0,0,0,,Ke{\alpha&HFF&}tika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.35,0:01:21.40,Sub,,0,0,0,,Ket{\alpha&HFF&}ika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.40,0:01:21.45,Sub,,0,0,0,,Keti{\alpha&HFF&}ka mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.45,0:01:21.50,Sub,,0,0,0,,Ketik{\alpha&HFF&}a mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.50,0:01:21.54,Sub,,0,0,0,,Ketika{\alpha&HFF&} mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.54,0:01:21.64,Sub,,0,0,0,,Ketika m{\alpha&HFF&}ereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.64,0:01:21.69,Sub,,0,0,0,,Ketika me{\alpha&HFF&}reka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.69,0:01:21.73,Sub,,0,0,0,,Ketika mer{\alpha&HFF&}eka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.73,0:01:21.78,Sub,,0,0,0,,Ketika mere{\alpha&HFF&}ka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.78,0:01:21.83,Sub,,0,0,0,,Ketika merek{\alpha&HFF&}a berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.83,0:01:21.88,Sub,,0,0,0,,Ketika mereka{\alpha&HFF&} berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.88,0:01:21.97,Sub,,0,0,0,,Ketika mereka b{\alpha&HFF&}erpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:21.97,0:01:22.02,Sub,,0,0,0,,Ketika mereka be{\alpha&HFF&}rpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.02,0:01:22.07,Sub,,0,0,0,,Ketika mereka ber{\alpha&HFF&}paling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.07,0:01:22.12,Sub,,0,0,0,,Ketika mereka berp{\alpha&HFF&}aling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.12,0:01:22.16,Sub,,0,0,0,,Ketika mereka berpa{\alpha&HFF&}ling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.16,0:01:22.21,Sub,,0,0,0,,Ketika mereka berpal{\alpha&HFF&}ing, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.21,0:01:22.26,Sub,,0,0,0,,Ketika mereka berpali{\alpha&HFF&}ng, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.26,0:01:22.31,Sub,,0,0,0,,Ketika mereka berpalin{\alpha&HFF&}g, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.31,0:01:22.35,Sub,,0,0,0,,Ketika mereka berpaling{\alpha&HFF&}, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.35,0:01:22.40,Sub,,0,0,0,,Ketika mereka berpaling,{\alpha&HFF&} hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.40,0:01:22.50,Sub,,0,0,0,,Ketika mereka berpaling, h{\alpha&HFF&}adis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.50,0:01:22.55,Sub,,0,0,0,,Ketika mereka berpaling, ha{\alpha&HFF&}dis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.55,0:01:22.59,Sub,,0,0,0,,Ketika mereka berpaling, had{\alpha&HFF&}is sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.59,0:01:22.64,Sub,,0,0,0,,Ketika mereka berpaling, hadi{\alpha&HFF&}s sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.64,0:01:22.69,Sub,,0,0,0,,Ketika mereka berpaling, hadis{\alpha&HFF&} sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.69,0:01:22.78,Sub,,0,0,0,,Ketika mereka berpaling, hadis s{\alpha&HFF&}ahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.78,0:01:22.83,Sub,,0,0,0,,Ketika mereka berpaling, hadis sa{\alpha&HFF&}hih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.83,0:01:22.88,Sub,,0,0,0,,Ketika mereka berpaling, hadis sah{\alpha&HFF&}ih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.88,0:01:22.93,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahi{\alpha&HFF&}h menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.93,0:01:22.97,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih{\alpha&HFF&} menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:22.97,0:01:23.07,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih m{\alpha&HFF&}enyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.07,0:01:23.12,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih me{\alpha&HFF&}nyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.12,0:01:23.17,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih men{\alpha&HFF&}yebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.17,0:01:23.21,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih meny{\alpha&HFF&}ebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.21,0:01:23.26,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menye{\alpha&HFF&}but si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.26,0:01:23.31,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyeb{\alpha&HFF&}ut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.31,0:01:23.36,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebu{\alpha&HFF&}t si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.36,0:01:23.40,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut{\alpha&HFF&} si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.40,0:01:23.50,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut s{\alpha&HFF&}i mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.50,0:01:23.55,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si{\alpha&HFF&} mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.55,0:01:23.64,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si m{\alpha&HFF&}ati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.64,0:01:23.69,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si ma{\alpha&HFF&}ti mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.69,0:01:23.74,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mat{\alpha&HFF&}i mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.74,0:01:23.79,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati{\alpha&HFF&} mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.79,0:01:23.88,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati m{\alpha&HFF&}endengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.88,0:01:23.93,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati me{\alpha&HFF&}ndengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.93,0:01:23.98,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati men{\alpha&HFF&}dengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:23.98,0:01:24.02,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mend{\alpha&HFF&}engar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:24.02,0:01:24.07,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mende{\alpha&HFF&}ngar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:24.07,0:01:24.12,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati menden{\alpha&HFF&}gar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:24.12,0:01:24.17,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendeng{\alpha&HFF&}ar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:24.17,0:01:24.21,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendenga{\alpha&HFF&}r bunyi tapak kasut mereka.
+Dialogue: 0,0:01:24.21,0:01:24.26,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar{\alpha&HFF&} bunyi tapak kasut mereka.
+Dialogue: 0,0:01:24.26,0:01:24.36,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar b{\alpha&HFF&}unyi tapak kasut mereka.
+Dialogue: 0,0:01:24.36,0:01:24.41,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bu{\alpha&HFF&}nyi tapak kasut mereka.
+Dialogue: 0,0:01:24.41,0:01:24.45,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bun{\alpha&HFF&}yi tapak kasut mereka.
+Dialogue: 0,0:01:24.45,0:01:24.50,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar buny{\alpha&HFF&}i tapak kasut mereka.
+Dialogue: 0,0:01:24.50,0:01:24.55,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi{\alpha&HFF&} tapak kasut mereka.
+Dialogue: 0,0:01:24.55,0:01:24.64,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi t{\alpha&HFF&}apak kasut mereka.
+Dialogue: 0,0:01:24.64,0:01:24.69,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi ta{\alpha&HFF&}pak kasut mereka.
+Dialogue: 0,0:01:24.69,0:01:24.74,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tap{\alpha&HFF&}ak kasut mereka.
+Dialogue: 0,0:01:24.74,0:01:24.79,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapa{\alpha&HFF&}k kasut mereka.
+Dialogue: 0,0:01:24.79,0:01:24.83,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak{\alpha&HFF&} kasut mereka.
+Dialogue: 0,0:01:24.83,0:01:24.93,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak k{\alpha&HFF&}asut mereka.
+Dialogue: 0,0:01:24.93,0:01:24.98,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak ka{\alpha&HFF&}sut mereka.
+Dialogue: 0,0:01:24.98,0:01:25.03,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kas{\alpha&HFF&}ut mereka.
+Dialogue: 0,0:01:25.03,0:01:25.07,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasu{\alpha&HFF&}t mereka.
+Dialogue: 0,0:01:25.07,0:01:25.12,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut{\alpha&HFF&} mereka.
+Dialogue: 0,0:01:25.12,0:01:25.22,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut m{\alpha&HFF&}ereka.
+Dialogue: 0,0:01:25.22,0:01:25.26,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut me{\alpha&HFF&}reka.
+Dialogue: 0,0:01:25.26,0:01:25.31,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mer{\alpha&HFF&}eka.
+Dialogue: 0,0:01:25.31,0:01:25.36,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mere{\alpha&HFF&}ka.
+Dialogue: 0,0:01:25.36,0:01:25.41,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut merek{\alpha&HFF&}a.
+Dialogue: 0,0:01:25.41,0:01:25.45,Sub,,0,0,0,,Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka{\alpha&HFF&}.
+Dialogue: 0,0:01:25.45,0:01:27.65,Sub,,0,0,0,,{\fad(0,180)}Ketika mereka berpaling, hadis sahih menyebut si mati mendengar bunyi tapak kasut mereka.
+Dialogue: 0,0:01:32.80,0:01:32.84,Sub,,0,0,0,,L{\alpha&HFF&}alu dua malaikat datang dan bertanya.
+Dialogue: 0,0:01:32.84,0:01:32.89,Sub,,0,0,0,,La{\alpha&HFF&}lu dua malaikat datang dan bertanya.
+Dialogue: 0,0:01:32.89,0:01:32.94,Sub,,0,0,0,,Lal{\alpha&HFF&}u dua malaikat datang dan bertanya.
+Dialogue: 0,0:01:32.94,0:01:32.98,Sub,,0,0,0,,Lalu{\alpha&HFF&} dua malaikat datang dan bertanya.
+Dialogue: 0,0:01:32.98,0:01:33.08,Sub,,0,0,0,,Lalu d{\alpha&HFF&}ua malaikat datang dan bertanya.
+Dialogue: 0,0:01:33.08,0:01:33.12,Sub,,0,0,0,,Lalu du{\alpha&HFF&}a malaikat datang dan bertanya.
+Dialogue: 0,0:01:33.12,0:01:33.17,Sub,,0,0,0,,Lalu dua{\alpha&HFF&} malaikat datang dan bertanya.
+Dialogue: 0,0:01:33.17,0:01:33.26,Sub,,0,0,0,,Lalu dua m{\alpha&HFF&}alaikat datang dan bertanya.
+Dialogue: 0,0:01:33.26,0:01:33.31,Sub,,0,0,0,,Lalu dua ma{\alpha&HFF&}laikat datang dan bertanya.
+Dialogue: 0,0:01:33.31,0:01:33.35,Sub,,0,0,0,,Lalu dua mal{\alpha&HFF&}aikat datang dan bertanya.
+Dialogue: 0,0:01:33.35,0:01:33.40,Sub,,0,0,0,,Lalu dua mala{\alpha&HFF&}ikat datang dan bertanya.
+Dialogue: 0,0:01:33.40,0:01:33.45,Sub,,0,0,0,,Lalu dua malai{\alpha&HFF&}kat datang dan bertanya.
+Dialogue: 0,0:01:33.45,0:01:33.49,Sub,,0,0,0,,Lalu dua malaik{\alpha&HFF&}at datang dan bertanya.
+Dialogue: 0,0:01:33.49,0:01:33.54,Sub,,0,0,0,,Lalu dua malaika{\alpha&HFF&}t datang dan bertanya.
+Dialogue: 0,0:01:33.54,0:01:33.59,Sub,,0,0,0,,Lalu dua malaikat{\alpha&HFF&} datang dan bertanya.
+Dialogue: 0,0:01:33.59,0:01:33.68,Sub,,0,0,0,,Lalu dua malaikat d{\alpha&HFF&}atang dan bertanya.
+Dialogue: 0,0:01:33.68,0:01:33.73,Sub,,0,0,0,,Lalu dua malaikat da{\alpha&HFF&}tang dan bertanya.
+Dialogue: 0,0:01:33.73,0:01:33.77,Sub,,0,0,0,,Lalu dua malaikat dat{\alpha&HFF&}ang dan bertanya.
+Dialogue: 0,0:01:33.77,0:01:33.82,Sub,,0,0,0,,Lalu dua malaikat data{\alpha&HFF&}ng dan bertanya.
+Dialogue: 0,0:01:33.82,0:01:33.87,Sub,,0,0,0,,Lalu dua malaikat datan{\alpha&HFF&}g dan bertanya.
+Dialogue: 0,0:01:33.87,0:01:33.91,Sub,,0,0,0,,Lalu dua malaikat datang{\alpha&HFF&} dan bertanya.
+Dialogue: 0,0:01:33.91,0:01:34.00,Sub,,0,0,0,,Lalu dua malaikat datang d{\alpha&HFF&}an bertanya.
+Dialogue: 0,0:01:34.00,0:01:34.05,Sub,,0,0,0,,Lalu dua malaikat datang da{\alpha&HFF&}n bertanya.
+Dialogue: 0,0:01:34.05,0:01:34.10,Sub,,0,0,0,,Lalu dua malaikat datang dan{\alpha&HFF&} bertanya.
+Dialogue: 0,0:01:34.10,0:01:34.19,Sub,,0,0,0,,Lalu dua malaikat datang dan b{\alpha&HFF&}ertanya.
+Dialogue: 0,0:01:34.19,0:01:34.24,Sub,,0,0,0,,Lalu dua malaikat datang dan be{\alpha&HFF&}rtanya.
+Dialogue: 0,0:01:34.24,0:01:34.28,Sub,,0,0,0,,Lalu dua malaikat datang dan ber{\alpha&HFF&}tanya.
+Dialogue: 0,0:01:34.28,0:01:34.33,Sub,,0,0,0,,Lalu dua malaikat datang dan bert{\alpha&HFF&}anya.
+Dialogue: 0,0:01:34.33,0:01:34.38,Sub,,0,0,0,,Lalu dua malaikat datang dan berta{\alpha&HFF&}nya.
+Dialogue: 0,0:01:34.38,0:01:34.42,Sub,,0,0,0,,Lalu dua malaikat datang dan bertan{\alpha&HFF&}ya.
+Dialogue: 0,0:01:34.42,0:01:34.47,Sub,,0,0,0,,Lalu dua malaikat datang dan bertany{\alpha&HFF&}a.
+Dialogue: 0,0:01:34.47,0:01:34.52,Sub,,0,0,0,,Lalu dua malaikat datang dan bertanya{\alpha&HFF&}.
+Dialogue: 0,0:01:34.52,0:01:36.27,Sub,,0,0,0,,{\fad(0,180)}Lalu dua malaikat datang dan bertanya.
+Dialogue: 0,0:01:36.49,0:01:36.54,Sub,,0,0,0,,S{\alpha&HFF&}iapa Tuhanmu?
+Dialogue: 0,0:01:36.54,0:01:36.59,Sub,,0,0,0,,Si{\alpha&HFF&}apa Tuhanmu?
+Dialogue: 0,0:01:36.59,0:01:36.64,Sub,,0,0,0,,Sia{\alpha&HFF&}pa Tuhanmu?
+Dialogue: 0,0:01:36.64,0:01:36.69,Sub,,0,0,0,,Siap{\alpha&HFF&}a Tuhanmu?
+Dialogue: 0,0:01:36.69,0:01:36.74,Sub,,0,0,0,,Siapa{\alpha&HFF&} Tuhanmu?
+Dialogue: 0,0:01:36.74,0:01:36.84,Sub,,0,0,0,,Siapa T{\alpha&HFF&}uhanmu?
+Dialogue: 0,0:01:36.84,0:01:36.89,Sub,,0,0,0,,Siapa Tu{\alpha&HFF&}hanmu?
+Dialogue: 0,0:01:36.89,0:01:36.94,Sub,,0,0,0,,Siapa Tuh{\alpha&HFF&}anmu?
+Dialogue: 0,0:01:36.94,0:01:36.99,Sub,,0,0,0,,Siapa Tuha{\alpha&HFF&}nmu?
+Dialogue: 0,0:01:36.99,0:01:37.04,Sub,,0,0,0,,Siapa Tuhan{\alpha&HFF&}mu?
+Dialogue: 0,0:01:37.04,0:01:37.09,Sub,,0,0,0,,Siapa Tuhanm{\alpha&HFF&}u?
+Dialogue: 0,0:01:37.09,0:01:37.14,Sub,,0,0,0,,Siapa Tuhanmu{\alpha&HFF&}?
+Dialogue: 0,0:01:37.14,0:01:38.86,Sub,,0,0,0,,{\fad(0,180)}Siapa Tuhanmu?
+Dialogue: 0,0:01:40.03,0:01:40.08,Sub,,0,0,0,,A{\alpha&HFF&}pa agamamu?
+Dialogue: 0,0:01:40.08,0:01:40.13,Sub,,0,0,0,,Ap{\alpha&HFF&}a agamamu?
+Dialogue: 0,0:01:40.13,0:01:40.18,Sub,,0,0,0,,Apa{\alpha&HFF&} agamamu?
+Dialogue: 0,0:01:40.18,0:01:40.28,Sub,,0,0,0,,Apa a{\alpha&HFF&}gamamu?
+Dialogue: 0,0:01:40.28,0:01:40.33,Sub,,0,0,0,,Apa ag{\alpha&HFF&}amamu?
+Dialogue: 0,0:01:40.33,0:01:40.38,Sub,,0,0,0,,Apa aga{\alpha&HFF&}mamu?
+Dialogue: 0,0:01:40.38,0:01:40.43,Sub,,0,0,0,,Apa agam{\alpha&HFF&}amu?
+Dialogue: 0,0:01:40.43,0:01:40.48,Sub,,0,0,0,,Apa agama{\alpha&HFF&}mu?
+Dialogue: 0,0:01:40.48,0:01:40.53,Sub,,0,0,0,,Apa agamam{\alpha&HFF&}u?
+Dialogue: 0,0:01:40.53,0:01:40.58,Sub,,0,0,0,,Apa agamamu{\alpha&HFF&}?
+Dialogue: 0,0:01:40.58,0:01:42.46,Sub,,0,0,0,,{\fad(0,180)}Apa agamamu?
+Dialogue: 0,0:01:43.57,0:01:43.61,Sub,,0,0,0,,S{\alpha&HFF&}iapa rasul yang diutus kepadamu?
+Dialogue: 0,0:01:43.61,0:01:43.65,Sub,,0,0,0,,Si{\alpha&HFF&}apa rasul yang diutus kepadamu?
+Dialogue: 0,0:01:43.65,0:01:43.69,Sub,,0,0,0,,Sia{\alpha&HFF&}pa rasul yang diutus kepadamu?
+Dialogue: 0,0:01:43.69,0:01:43.73,Sub,,0,0,0,,Siap{\alpha&HFF&}a rasul yang diutus kepadamu?
+Dialogue: 0,0:01:43.73,0:01:43.77,Sub,,0,0,0,,Siapa{\alpha&HFF&} rasul yang diutus kepadamu?
+Dialogue: 0,0:01:43.77,0:01:43.86,Sub,,0,0,0,,Siapa r{\alpha&HFF&}asul yang diutus kepadamu?
+Dialogue: 0,0:01:43.86,0:01:43.90,Sub,,0,0,0,,Siapa ra{\alpha&HFF&}sul yang diutus kepadamu?
+Dialogue: 0,0:01:43.90,0:01:43.94,Sub,,0,0,0,,Siapa ras{\alpha&HFF&}ul yang diutus kepadamu?
+Dialogue: 0,0:01:43.94,0:01:43.98,Sub,,0,0,0,,Siapa rasu{\alpha&HFF&}l yang diutus kepadamu?
+Dialogue: 0,0:01:43.98,0:01:44.02,Sub,,0,0,0,,Siapa rasul{\alpha&HFF&} yang diutus kepadamu?
+Dialogue: 0,0:01:44.02,0:01:44.11,Sub,,0,0,0,,Siapa rasul y{\alpha&HFF&}ang diutus kepadamu?
+Dialogue: 0,0:01:44.11,0:01:44.15,Sub,,0,0,0,,Siapa rasul ya{\alpha&HFF&}ng diutus kepadamu?
+Dialogue: 0,0:01:44.15,0:01:44.19,Sub,,0,0,0,,Siapa rasul yan{\alpha&HFF&}g diutus kepadamu?
+Dialogue: 0,0:01:44.19,0:01:44.23,Sub,,0,0,0,,Siapa rasul yang{\alpha&HFF&} diutus kepadamu?
+Dialogue: 0,0:01:44.23,0:01:44.31,Sub,,0,0,0,,Siapa rasul yang d{\alpha&HFF&}iutus kepadamu?
+Dialogue: 0,0:01:44.31,0:01:44.35,Sub,,0,0,0,,Siapa rasul yang di{\alpha&HFF&}utus kepadamu?
+Dialogue: 0,0:01:44.35,0:01:44.40,Sub,,0,0,0,,Siapa rasul yang diu{\alpha&HFF&}tus kepadamu?
+Dialogue: 0,0:01:44.40,0:01:44.44,Sub,,0,0,0,,Siapa rasul yang diut{\alpha&HFF&}us kepadamu?
+Dialogue: 0,0:01:44.44,0:01:44.48,Sub,,0,0,0,,Siapa rasul yang diutu{\alpha&HFF&}s kepadamu?
+Dialogue: 0,0:01:44.48,0:01:44.52,Sub,,0,0,0,,Siapa rasul yang diutus{\alpha&HFF&} kepadamu?
+Dialogue: 0,0:01:44.52,0:01:44.60,Sub,,0,0,0,,Siapa rasul yang diutus k{\alpha&HFF&}epadamu?
+Dialogue: 0,0:01:44.60,0:01:44.64,Sub,,0,0,0,,Siapa rasul yang diutus ke{\alpha&HFF&}padamu?
+Dialogue: 0,0:01:44.64,0:01:44.69,Sub,,0,0,0,,Siapa rasul yang diutus kep{\alpha&HFF&}adamu?
+Dialogue: 0,0:01:44.69,0:01:44.73,Sub,,0,0,0,,Siapa rasul yang diutus kepa{\alpha&HFF&}damu?
+Dialogue: 0,0:01:44.73,0:01:44.77,Sub,,0,0,0,,Siapa rasul yang diutus kepad{\alpha&HFF&}amu?
+Dialogue: 0,0:01:44.77,0:01:44.81,Sub,,0,0,0,,Siapa rasul yang diutus kepada{\alpha&HFF&}mu?
+Dialogue: 0,0:01:44.81,0:01:44.85,Sub,,0,0,0,,Siapa rasul yang diutus kepadam{\alpha&HFF&}u?
+Dialogue: 0,0:01:44.85,0:01:44.89,Sub,,0,0,0,,Siapa rasul yang diutus kepadamu{\alpha&HFF&}?
+Dialogue: 0,0:01:44.89,0:01:46.58,Sub,,0,0,0,,{\fad(0,180)}Siapa rasul yang diutus kepadamu?
+Dialogue: 0,0:01:48.18,0:01:48.23,Sub,,0,0,0,,I{\alpha&HFF&}man yang benar menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.23,0:01:48.28,Sub,,0,0,0,,Im{\alpha&HFF&}an yang benar menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.28,0:01:48.33,Sub,,0,0,0,,Ima{\alpha&HFF&}n yang benar menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.33,0:01:48.38,Sub,,0,0,0,,Iman{\alpha&HFF&} yang benar menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.38,0:01:48.48,Sub,,0,0,0,,Iman y{\alpha&HFF&}ang benar menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.48,0:01:48.53,Sub,,0,0,0,,Iman ya{\alpha&HFF&}ng benar menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.53,0:01:48.58,Sub,,0,0,0,,Iman yan{\alpha&HFF&}g benar menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.58,0:01:48.63,Sub,,0,0,0,,Iman yang{\alpha&HFF&} benar menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.63,0:01:48.73,Sub,,0,0,0,,Iman yang b{\alpha&HFF&}enar menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.73,0:01:48.78,Sub,,0,0,0,,Iman yang be{\alpha&HFF&}nar menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.78,0:01:48.83,Sub,,0,0,0,,Iman yang ben{\alpha&HFF&}ar menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.83,0:01:48.88,Sub,,0,0,0,,Iman yang bena{\alpha&HFF&}r menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.88,0:01:48.93,Sub,,0,0,0,,Iman yang benar{\alpha&HFF&} menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:48.93,0:01:49.03,Sub,,0,0,0,,Iman yang benar m{\alpha&HFF&}enjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:49.03,0:01:49.08,Sub,,0,0,0,,Iman yang benar me{\alpha&HFF&}njadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:49.08,0:01:49.13,Sub,,0,0,0,,Iman yang benar men{\alpha&HFF&}jadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:49.13,0:01:49.18,Sub,,0,0,0,,Iman yang benar menj{\alpha&HFF&}adi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:49.18,0:01:49.23,Sub,,0,0,0,,Iman yang benar menja{\alpha&HFF&}di keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:49.23,0:01:49.28,Sub,,0,0,0,,Iman yang benar menjad{\alpha&HFF&}i keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:49.28,0:01:49.33,Sub,,0,0,0,,Iman yang benar menjadi{\alpha&HFF&} keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:49.33,0:01:49.43,Sub,,0,0,0,,Iman yang benar menjadi k{\alpha&HFF&}eteguhan, dengan izin Allah.
+Dialogue: 0,0:01:49.43,0:01:49.48,Sub,,0,0,0,,Iman yang benar menjadi ke{\alpha&HFF&}teguhan, dengan izin Allah.
+Dialogue: 0,0:01:49.48,0:01:49.53,Sub,,0,0,0,,Iman yang benar menjadi ket{\alpha&HFF&}eguhan, dengan izin Allah.
+Dialogue: 0,0:01:49.53,0:01:49.58,Sub,,0,0,0,,Iman yang benar menjadi kete{\alpha&HFF&}guhan, dengan izin Allah.
+Dialogue: 0,0:01:49.58,0:01:49.63,Sub,,0,0,0,,Iman yang benar menjadi keteg{\alpha&HFF&}uhan, dengan izin Allah.
+Dialogue: 0,0:01:49.63,0:01:49.68,Sub,,0,0,0,,Iman yang benar menjadi ketegu{\alpha&HFF&}han, dengan izin Allah.
+Dialogue: 0,0:01:49.68,0:01:49.73,Sub,,0,0,0,,Iman yang benar menjadi keteguh{\alpha&HFF&}an, dengan izin Allah.
+Dialogue: 0,0:01:49.73,0:01:49.78,Sub,,0,0,0,,Iman yang benar menjadi keteguha{\alpha&HFF&}n, dengan izin Allah.
+Dialogue: 0,0:01:49.78,0:01:49.83,Sub,,0,0,0,,Iman yang benar menjadi keteguhan{\alpha&HFF&}, dengan izin Allah.
+Dialogue: 0,0:01:49.83,0:01:49.88,Sub,,0,0,0,,Iman yang benar menjadi keteguhan,{\alpha&HFF&} dengan izin Allah.
+Dialogue: 0,0:01:49.88,0:01:49.98,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, d{\alpha&HFF&}engan izin Allah.
+Dialogue: 0,0:01:49.98,0:01:50.03,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, de{\alpha&HFF&}ngan izin Allah.
+Dialogue: 0,0:01:50.03,0:01:50.08,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, den{\alpha&HFF&}gan izin Allah.
+Dialogue: 0,0:01:50.08,0:01:50.13,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, deng{\alpha&HFF&}an izin Allah.
+Dialogue: 0,0:01:50.13,0:01:50.18,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, denga{\alpha&HFF&}n izin Allah.
+Dialogue: 0,0:01:50.18,0:01:50.23,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, dengan{\alpha&HFF&} izin Allah.
+Dialogue: 0,0:01:50.23,0:01:50.33,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, dengan i{\alpha&HFF&}zin Allah.
+Dialogue: 0,0:01:50.33,0:01:50.38,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, dengan iz{\alpha&HFF&}in Allah.
+Dialogue: 0,0:01:50.38,0:01:50.43,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, dengan izi{\alpha&HFF&}n Allah.
+Dialogue: 0,0:01:50.43,0:01:50.48,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, dengan izin{\alpha&HFF&} Allah.
+Dialogue: 0,0:01:50.48,0:01:50.58,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, dengan izin A{\alpha&HFF&}llah.
+Dialogue: 0,0:01:50.58,0:01:50.63,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, dengan izin Al{\alpha&HFF&}lah.
+Dialogue: 0,0:01:50.63,0:01:50.68,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, dengan izin All{\alpha&HFF&}ah.
+Dialogue: 0,0:01:50.68,0:01:50.73,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, dengan izin Alla{\alpha&HFF&}h.
+Dialogue: 0,0:01:50.73,0:01:50.78,Sub,,0,0,0,,Iman yang benar menjadi keteguhan, dengan izin Allah{\alpha&HFF&}.
+Dialogue: 0,0:01:50.78,0:01:52.34,Sub,,0,0,0,,{\fad(0,180)}Iman yang benar menjadi keteguhan, dengan izin Allah.
+Dialogue: 0,0:01:52.33,0:01:52.38,Sub,,0,0,0,,M{\alpha&HFF&}ohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:52.38,0:01:52.43,Sub,,0,0,0,,Mo{\alpha&HFF&}honlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:52.43,0:01:52.48,Sub,,0,0,0,,Moh{\alpha&HFF&}onlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:52.48,0:01:52.53,Sub,,0,0,0,,Moho{\alpha&HFF&}nlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:52.53,0:01:52.58,Sub,,0,0,0,,Mohon{\alpha&HFF&}lah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:52.58,0:01:52.63,Sub,,0,0,0,,Mohonl{\alpha&HFF&}ah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:52.63,0:01:52.68,Sub,,0,0,0,,Mohonla{\alpha&HFF&}h keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:52.68,0:01:52.73,Sub,,0,0,0,,Mohonlah{\alpha&HFF&} keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:52.73,0:01:52.83,Sub,,0,0,0,,Mohonlah k{\alpha&HFF&}eampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:52.83,0:01:52.88,Sub,,0,0,0,,Mohonlah ke{\alpha&HFF&}ampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:52.88,0:01:52.93,Sub,,0,0,0,,Mohonlah kea{\alpha&HFF&}mpunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:52.93,0:01:52.98,Sub,,0,0,0,,Mohonlah keam{\alpha&HFF&}punan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:52.98,0:01:53.03,Sub,,0,0,0,,Mohonlah keamp{\alpha&HFF&}unan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.03,0:01:53.08,Sub,,0,0,0,,Mohonlah keampu{\alpha&HFF&}nan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.08,0:01:53.13,Sub,,0,0,0,,Mohonlah keampun{\alpha&HFF&}an dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.13,0:01:53.18,Sub,,0,0,0,,Mohonlah keampuna{\alpha&HFF&}n dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.18,0:01:53.23,Sub,,0,0,0,,Mohonlah keampunan{\alpha&HFF&} dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.23,0:01:53.33,Sub,,0,0,0,,Mohonlah keampunan d{\alpha&HFF&}an keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.33,0:01:53.38,Sub,,0,0,0,,Mohonlah keampunan da{\alpha&HFF&}n keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.38,0:01:53.43,Sub,,0,0,0,,Mohonlah keampunan dan{\alpha&HFF&} keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.43,0:01:53.53,Sub,,0,0,0,,Mohonlah keampunan dan k{\alpha&HFF&}eteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.53,0:01:53.58,Sub,,0,0,0,,Mohonlah keampunan dan ke{\alpha&HFF&}teguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.58,0:01:53.63,Sub,,0,0,0,,Mohonlah keampunan dan ket{\alpha&HFF&}eguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.63,0:01:53.68,Sub,,0,0,0,,Mohonlah keampunan dan kete{\alpha&HFF&}guhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.68,0:01:53.73,Sub,,0,0,0,,Mohonlah keampunan dan keteg{\alpha&HFF&}uhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.73,0:01:53.78,Sub,,0,0,0,,Mohonlah keampunan dan ketegu{\alpha&HFF&}han untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.78,0:01:53.83,Sub,,0,0,0,,Mohonlah keampunan dan keteguh{\alpha&HFF&}an untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.83,0:01:53.88,Sub,,0,0,0,,Mohonlah keampunan dan keteguha{\alpha&HFF&}n untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.88,0:01:53.93,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan{\alpha&HFF&} untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:53.93,0:01:54.03,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan u{\alpha&HFF&}ntuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.03,0:01:54.08,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan un{\alpha&HFF&}tuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.08,0:01:54.13,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan unt{\alpha&HFF&}uk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.13,0:01:54.18,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untu{\alpha&HFF&}k saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.18,0:01:54.23,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk{\alpha&HFF&} saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.23,0:01:54.33,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk s{\alpha&HFF&}audaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.33,0:01:54.38,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk sa{\alpha&HFF&}udaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.38,0:01:54.43,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk sau{\alpha&HFF&}daramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.43,0:01:54.48,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saud{\alpha&HFF&}aramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.48,0:01:54.53,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk sauda{\alpha&HFF&}ramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.53,0:01:54.58,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudar{\alpha&HFF&}amu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.58,0:01:54.63,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudara{\alpha&HFF&}mu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.63,0:01:54.68,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaram{\alpha&HFF&}u, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.68,0:01:54.73,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu{\alpha&HFF&}, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.73,0:01:54.78,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu,{\alpha&HFF&} kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.78,0:01:54.88,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, k{\alpha&HFF&}erana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.88,0:01:54.93,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, ke{\alpha&HFF&}rana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.93,0:01:54.98,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, ker{\alpha&HFF&}ana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:54.98,0:01:55.03,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kera{\alpha&HFF&}na dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.03,0:01:55.08,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, keran{\alpha&HFF&}a dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.08,0:01:55.13,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana{\alpha&HFF&} dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.13,0:01:55.23,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana d{\alpha&HFF&}ia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.23,0:01:55.28,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana di{\alpha&HFF&}a sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.28,0:01:55.33,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia{\alpha&HFF&} sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.33,0:01:55.43,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia s{\alpha&HFF&}edang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.43,0:01:55.48,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia se{\alpha&HFF&}dang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.48,0:01:55.53,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sed{\alpha&HFF&}ang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.53,0:01:55.58,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia seda{\alpha&HFF&}ng disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.58,0:01:55.63,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedan{\alpha&HFF&}g disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.63,0:01:55.68,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang{\alpha&HFF&} disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.68,0:01:55.78,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang d{\alpha&HFF&}isoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.78,0:01:55.83,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang di{\alpha&HFF&}soal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.83,0:01:55.88,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang dis{\alpha&HFF&}oal. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.88,0:01:55.93,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang diso{\alpha&HFF&}al. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.93,0:01:55.98,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoa{\alpha&HFF&}l. Riwayat Abu Daud.
+Dialogue: 0,0:01:55.98,0:01:56.03,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal{\alpha&HFF&}. Riwayat Abu Daud.
+Dialogue: 0,0:01:56.03,0:01:56.08,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal.{\alpha&HFF&} Riwayat Abu Daud.
+Dialogue: 0,0:01:56.08,0:01:56.18,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. R{\alpha&HFF&}iwayat Abu Daud.
+Dialogue: 0,0:01:56.18,0:01:56.23,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Ri{\alpha&HFF&}wayat Abu Daud.
+Dialogue: 0,0:01:56.23,0:01:56.28,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riw{\alpha&HFF&}ayat Abu Daud.
+Dialogue: 0,0:01:56.28,0:01:56.33,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwa{\alpha&HFF&}yat Abu Daud.
+Dialogue: 0,0:01:56.33,0:01:56.38,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riway{\alpha&HFF&}at Abu Daud.
+Dialogue: 0,0:01:56.38,0:01:56.43,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwaya{\alpha&HFF&}t Abu Daud.
+Dialogue: 0,0:01:56.43,0:01:56.48,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat{\alpha&HFF&} Abu Daud.
+Dialogue: 0,0:01:56.48,0:01:56.58,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat A{\alpha&HFF&}bu Daud.
+Dialogue: 0,0:01:56.58,0:01:56.63,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Ab{\alpha&HFF&}u Daud.
+Dialogue: 0,0:01:56.63,0:01:56.68,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu{\alpha&HFF&} Daud.
+Dialogue: 0,0:01:56.68,0:01:56.78,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu D{\alpha&HFF&}aud.
+Dialogue: 0,0:01:56.78,0:01:56.83,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Da{\alpha&HFF&}ud.
+Dialogue: 0,0:01:56.83,0:01:56.88,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Dau{\alpha&HFF&}d.
+Dialogue: 0,0:01:56.88,0:01:56.93,Sub,,0,0,0,,Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud{\alpha&HFF&}.
+Dialogue: 0,0:01:56.93,0:01:59.73,Sub,,0,0,0,,{\fad(0,180)}Mohonlah keampunan dan keteguhan untuk saudaramu, kerana dia sedang disoal. Riwayat Abu Daud.
+Dialogue: 0,0:01:59.72,0:01:59.77,Sub,,0,0,0,,J{\alpha&HFF&}angan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:01:59.77,0:01:59.82,Sub,,0,0,0,,Ja{\alpha&HFF&}ngan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:01:59.82,0:01:59.87,Sub,,0,0,0,,Jan{\alpha&HFF&}gan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:01:59.87,0:01:59.92,Sub,,0,0,0,,Jang{\alpha&HFF&}an meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:01:59.92,0:01:59.97,Sub,,0,0,0,,Janga{\alpha&HFF&}n meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:01:59.97,0:02:00.02,Sub,,0,0,0,,Jangan{\alpha&HFF&} meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.02,0:02:00.12,Sub,,0,0,0,,Jangan m{\alpha&HFF&}eneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.12,0:02:00.17,Sub,,0,0,0,,Jangan me{\alpha&HFF&}neka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.17,0:02:00.22,Sub,,0,0,0,,Jangan men{\alpha&HFF&}eka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.22,0:02:00.27,Sub,,0,0,0,,Jangan mene{\alpha&HFF&}ka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.27,0:02:00.32,Sub,,0,0,0,,Jangan menek{\alpha&HFF&}a keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.32,0:02:00.37,Sub,,0,0,0,,Jangan meneka{\alpha&HFF&} keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.37,0:02:00.47,Sub,,0,0,0,,Jangan meneka k{\alpha&HFF&}eadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.47,0:02:00.52,Sub,,0,0,0,,Jangan meneka ke{\alpha&HFF&}adaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.52,0:02:00.57,Sub,,0,0,0,,Jangan meneka kea{\alpha&HFF&}daan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.57,0:02:00.62,Sub,,0,0,0,,Jangan meneka kead{\alpha&HFF&}aan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.62,0:02:00.67,Sub,,0,0,0,,Jangan meneka keada{\alpha&HFF&}an mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.67,0:02:00.72,Sub,,0,0,0,,Jangan meneka keadaa{\alpha&HFF&}n mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.72,0:02:00.77,Sub,,0,0,0,,Jangan meneka keadaan{\alpha&HFF&} mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.77,0:02:00.87,Sub,,0,0,0,,Jangan meneka keadaan m{\alpha&HFF&}ereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.87,0:02:00.92,Sub,,0,0,0,,Jangan meneka keadaan me{\alpha&HFF&}reka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.92,0:02:00.97,Sub,,0,0,0,,Jangan meneka keadaan mer{\alpha&HFF&}eka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:00.97,0:02:01.02,Sub,,0,0,0,,Jangan meneka keadaan mere{\alpha&HFF&}ka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.02,0:02:01.07,Sub,,0,0,0,,Jangan meneka keadaan merek{\alpha&HFF&}a. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.07,0:02:01.12,Sub,,0,0,0,,Jangan meneka keadaan mereka{\alpha&HFF&}. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.12,0:02:01.17,Sub,,0,0,0,,Jangan meneka keadaan mereka.{\alpha&HFF&} Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.17,0:02:01.27,Sub,,0,0,0,,Jangan meneka keadaan mereka. D{\alpha&HFF&}oakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.27,0:02:01.32,Sub,,0,0,0,,Jangan meneka keadaan mereka. Do{\alpha&HFF&}akan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.32,0:02:01.37,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doa{\alpha&HFF&}kan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.37,0:02:01.42,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doak{\alpha&HFF&}an yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.42,0:02:01.47,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doaka{\alpha&HFF&}n yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.47,0:02:01.52,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan{\alpha&HFF&} yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.52,0:02:01.62,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan y{\alpha&HFF&}ang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.62,0:02:01.67,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan ya{\alpha&HFF&}ng telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.67,0:02:01.72,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yan{\alpha&HFF&}g telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.72,0:02:01.77,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang{\alpha&HFF&} telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.77,0:02:01.87,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang t{\alpha&HFF&}elah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.87,0:02:01.92,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang te{\alpha&HFF&}lah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.92,0:02:01.97,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang tel{\alpha&HFF&}ah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:01.97,0:02:02.02,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang tela{\alpha&HFF&}h pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:02.02,0:02:02.07,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah{\alpha&HFF&} pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:02.07,0:02:02.17,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah p{\alpha&HFF&}ergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:02.17,0:02:02.22,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pe{\alpha&HFF&}rgi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:02.22,0:02:02.27,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah per{\alpha&HFF&}gi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:02.27,0:02:02.32,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah perg{\alpha&HFF&}i. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:02.32,0:02:02.37,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi{\alpha&HFF&}. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:02.37,0:02:02.42,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi.{\alpha&HFF&} Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:02.42,0:02:02.52,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. S{\alpha&HFF&}iapkan bekal kita sendiri.
+Dialogue: 0,0:02:02.52,0:02:02.57,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Si{\alpha&HFF&}apkan bekal kita sendiri.
+Dialogue: 0,0:02:02.57,0:02:02.62,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Sia{\alpha&HFF&}pkan bekal kita sendiri.
+Dialogue: 0,0:02:02.62,0:02:02.67,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siap{\alpha&HFF&}kan bekal kita sendiri.
+Dialogue: 0,0:02:02.67,0:02:02.72,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapk{\alpha&HFF&}an bekal kita sendiri.
+Dialogue: 0,0:02:02.72,0:02:02.77,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapka{\alpha&HFF&}n bekal kita sendiri.
+Dialogue: 0,0:02:02.77,0:02:02.82,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan{\alpha&HFF&} bekal kita sendiri.
+Dialogue: 0,0:02:02.82,0:02:02.92,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan b{\alpha&HFF&}ekal kita sendiri.
+Dialogue: 0,0:02:02.92,0:02:02.97,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan be{\alpha&HFF&}kal kita sendiri.
+Dialogue: 0,0:02:02.97,0:02:03.02,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bek{\alpha&HFF&}al kita sendiri.
+Dialogue: 0,0:02:03.02,0:02:03.07,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan beka{\alpha&HFF&}l kita sendiri.
+Dialogue: 0,0:02:03.07,0:02:03.12,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal{\alpha&HFF&} kita sendiri.
+Dialogue: 0,0:02:03.12,0:02:03.22,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal k{\alpha&HFF&}ita sendiri.
+Dialogue: 0,0:02:03.22,0:02:03.27,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal ki{\alpha&HFF&}ta sendiri.
+Dialogue: 0,0:02:03.27,0:02:03.32,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kit{\alpha&HFF&}a sendiri.
+Dialogue: 0,0:02:03.32,0:02:03.37,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita{\alpha&HFF&} sendiri.
+Dialogue: 0,0:02:03.37,0:02:03.47,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita s{\alpha&HFF&}endiri.
+Dialogue: 0,0:02:03.47,0:02:03.52,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita se{\alpha&HFF&}ndiri.
+Dialogue: 0,0:02:03.52,0:02:03.57,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sen{\alpha&HFF&}diri.
+Dialogue: 0,0:02:03.57,0:02:03.62,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita send{\alpha&HFF&}iri.
+Dialogue: 0,0:02:03.62,0:02:03.67,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendi{\alpha&HFF&}ri.
+Dialogue: 0,0:02:03.67,0:02:03.72,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendir{\alpha&HFF&}i.
+Dialogue: 0,0:02:03.72,0:02:03.77,Sub,,0,0,0,,Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri{\alpha&HFF&}.
+Dialogue: 0,0:02:03.77,0:02:05.81,Sub,,0,0,0,,{\fad(0,180)}Jangan meneka keadaan mereka. Doakan yang telah pergi. Siapkan bekal kita sendiri.
+Dialogue: 0,0:02:05.80,0:02:05.84,Sub,,0,0,0,,S{\alpha&HFF&}emoga Allah melimpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:05.84,0:02:05.88,Sub,,0,0,0,,Se{\alpha&HFF&}moga Allah melimpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:05.88,0:02:05.92,Sub,,0,0,0,,Sem{\alpha&HFF&}oga Allah melimpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:05.92,0:02:05.96,Sub,,0,0,0,,Semo{\alpha&HFF&}ga Allah melimpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:05.96,0:02:06.00,Sub,,0,0,0,,Semog{\alpha&HFF&}a Allah melimpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.00,0:02:06.03,Sub,,0,0,0,,Semoga{\alpha&HFF&} Allah melimpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.03,0:02:06.11,Sub,,0,0,0,,Semoga A{\alpha&HFF&}llah melimpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.11,0:02:06.15,Sub,,0,0,0,,Semoga Al{\alpha&HFF&}lah melimpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.15,0:02:06.19,Sub,,0,0,0,,Semoga All{\alpha&HFF&}ah melimpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.19,0:02:06.23,Sub,,0,0,0,,Semoga Alla{\alpha&HFF&}h melimpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.23,0:02:06.27,Sub,,0,0,0,,Semoga Allah{\alpha&HFF&} melimpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.27,0:02:06.35,Sub,,0,0,0,,Semoga Allah m{\alpha&HFF&}elimpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.35,0:02:06.39,Sub,,0,0,0,,Semoga Allah me{\alpha&HFF&}limpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.39,0:02:06.43,Sub,,0,0,0,,Semoga Allah mel{\alpha&HFF&}impahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.43,0:02:06.47,Sub,,0,0,0,,Semoga Allah meli{\alpha&HFF&}mpahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.47,0:02:06.51,Sub,,0,0,0,,Semoga Allah melim{\alpha&HFF&}pahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.51,0:02:06.55,Sub,,0,0,0,,Semoga Allah melimp{\alpha&HFF&}ahkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.55,0:02:06.59,Sub,,0,0,0,,Semoga Allah melimpa{\alpha&HFF&}hkan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.59,0:02:06.63,Sub,,0,0,0,,Semoga Allah melimpah{\alpha&HFF&}kan rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.63,0:02:06.67,Sub,,0,0,0,,Semoga Allah melimpahk{\alpha&HFF&}an rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.67,0:02:06.71,Sub,,0,0,0,,Semoga Allah melimpahka{\alpha&HFF&}n rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.71,0:02:06.75,Sub,,0,0,0,,Semoga Allah melimpahkan{\alpha&HFF&} rahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.75,0:02:06.83,Sub,,0,0,0,,Semoga Allah melimpahkan r{\alpha&HFF&}ahmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.83,0:02:06.87,Sub,,0,0,0,,Semoga Allah melimpahkan ra{\alpha&HFF&}hmat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.87,0:02:06.91,Sub,,0,0,0,,Semoga Allah melimpahkan rah{\alpha&HFF&}mat dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.91,0:02:06.95,Sub,,0,0,0,,Semoga Allah melimpahkan rahm{\alpha&HFF&}at dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.95,0:02:06.99,Sub,,0,0,0,,Semoga Allah melimpahkan rahma{\alpha&HFF&}t dan mengurniakan keteguhan.
+Dialogue: 0,0:02:06.99,0:02:07.03,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat{\alpha&HFF&} dan mengurniakan keteguhan.
+Dialogue: 0,0:02:07.03,0:02:07.11,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat d{\alpha&HFF&}an mengurniakan keteguhan.
+Dialogue: 0,0:02:07.11,0:02:07.15,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat da{\alpha&HFF&}n mengurniakan keteguhan.
+Dialogue: 0,0:02:07.15,0:02:07.19,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan{\alpha&HFF&} mengurniakan keteguhan.
+Dialogue: 0,0:02:07.19,0:02:07.27,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan m{\alpha&HFF&}engurniakan keteguhan.
+Dialogue: 0,0:02:07.27,0:02:07.31,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan me{\alpha&HFF&}ngurniakan keteguhan.
+Dialogue: 0,0:02:07.31,0:02:07.35,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan men{\alpha&HFF&}gurniakan keteguhan.
+Dialogue: 0,0:02:07.35,0:02:07.39,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan meng{\alpha&HFF&}urniakan keteguhan.
+Dialogue: 0,0:02:07.39,0:02:07.43,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengu{\alpha&HFF&}rniakan keteguhan.
+Dialogue: 0,0:02:07.43,0:02:07.47,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengur{\alpha&HFF&}niakan keteguhan.
+Dialogue: 0,0:02:07.47,0:02:07.51,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurn{\alpha&HFF&}iakan keteguhan.
+Dialogue: 0,0:02:07.51,0:02:07.55,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurni{\alpha&HFF&}akan keteguhan.
+Dialogue: 0,0:02:07.55,0:02:07.59,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurnia{\alpha&HFF&}kan keteguhan.
+Dialogue: 0,0:02:07.59,0:02:07.63,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurniak{\alpha&HFF&}an keteguhan.
+Dialogue: 0,0:02:07.63,0:02:07.67,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurniaka{\alpha&HFF&}n keteguhan.
+Dialogue: 0,0:02:07.67,0:02:07.71,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurniakan{\alpha&HFF&} keteguhan.
+Dialogue: 0,0:02:07.71,0:02:07.79,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurniakan k{\alpha&HFF&}eteguhan.
+Dialogue: 0,0:02:07.79,0:02:07.83,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurniakan ke{\alpha&HFF&}teguhan.
+Dialogue: 0,0:02:07.83,0:02:07.86,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurniakan ket{\alpha&HFF&}eguhan.
+Dialogue: 0,0:02:07.86,0:02:07.90,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurniakan kete{\alpha&HFF&}guhan.
+Dialogue: 0,0:02:07.90,0:02:07.94,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurniakan keteg{\alpha&HFF&}uhan.
+Dialogue: 0,0:02:07.94,0:02:07.98,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurniakan ketegu{\alpha&HFF&}han.
+Dialogue: 0,0:02:07.98,0:02:08.02,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurniakan keteguh{\alpha&HFF&}an.
+Dialogue: 0,0:02:08.02,0:02:08.06,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurniakan keteguha{\alpha&HFF&}n.
+Dialogue: 0,0:02:08.06,0:02:08.10,Sub,,0,0,0,,Semoga Allah melimpahkan rahmat dan mengurniakan keteguhan{\alpha&HFF&}.
+Dialogue: 0,0:02:08.10,0:02:09.96,Sub,,0,0,0,,{\fad(0,180)}Semoga Allah melimpahkan rahmat dan mengurniakan keteguhan.

@@ -1,0 +1,1314 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,50,&H00FFFFFF,&H00FFFFFF,&H50000000,&H78000000,0,0,0,0,100,100,0,0,1,3.2,2,2,100,100,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.05,Sub,,0,0,0,,T{\alpha&HFF&}imbangan menjadi sunyi.
+Dialogue: 0,0:00:00.05,0:00:00.10,Sub,,0,0,0,,Ti{\alpha&HFF&}mbangan menjadi sunyi.
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,Tim{\alpha&HFF&}bangan menjadi sunyi.
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Timb{\alpha&HFF&}angan menjadi sunyi.
+Dialogue: 0,0:00:00.20,0:00:00.25,Sub,,0,0,0,,Timba{\alpha&HFF&}ngan menjadi sunyi.
+Dialogue: 0,0:00:00.25,0:00:00.30,Sub,,0,0,0,,Timban{\alpha&HFF&}gan menjadi sunyi.
+Dialogue: 0,0:00:00.30,0:00:00.35,Sub,,0,0,0,,Timbang{\alpha&HFF&}an menjadi sunyi.
+Dialogue: 0,0:00:00.35,0:00:00.40,Sub,,0,0,0,,Timbanga{\alpha&HFF&}n menjadi sunyi.
+Dialogue: 0,0:00:00.40,0:00:00.45,Sub,,0,0,0,,Timbangan{\alpha&HFF&} menjadi sunyi.
+Dialogue: 0,0:00:00.45,0:00:00.55,Sub,,0,0,0,,Timbangan m{\alpha&HFF&}enjadi sunyi.
+Dialogue: 0,0:00:00.55,0:00:00.60,Sub,,0,0,0,,Timbangan me{\alpha&HFF&}njadi sunyi.
+Dialogue: 0,0:00:00.60,0:00:00.65,Sub,,0,0,0,,Timbangan men{\alpha&HFF&}jadi sunyi.
+Dialogue: 0,0:00:00.65,0:00:00.70,Sub,,0,0,0,,Timbangan menj{\alpha&HFF&}adi sunyi.
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Timbangan menja{\alpha&HFF&}di sunyi.
+Dialogue: 0,0:00:00.75,0:00:00.80,Sub,,0,0,0,,Timbangan menjad{\alpha&HFF&}i sunyi.
+Dialogue: 0,0:00:00.80,0:00:00.85,Sub,,0,0,0,,Timbangan menjadi{\alpha&HFF&} sunyi.
+Dialogue: 0,0:00:00.85,0:00:00.95,Sub,,0,0,0,,Timbangan menjadi s{\alpha&HFF&}unyi.
+Dialogue: 0,0:00:00.95,0:00:01.00,Sub,,0,0,0,,Timbangan menjadi su{\alpha&HFF&}nyi.
+Dialogue: 0,0:00:01.00,0:00:01.05,Sub,,0,0,0,,Timbangan menjadi sun{\alpha&HFF&}yi.
+Dialogue: 0,0:00:01.05,0:00:01.10,Sub,,0,0,0,,Timbangan menjadi suny{\alpha&HFF&}i.
+Dialogue: 0,0:00:01.10,0:00:01.15,Sub,,0,0,0,,Timbangan menjadi sunyi{\alpha&HFF&}.
+Dialogue: 0,0:00:01.15,0:00:03.52,Sub,,0,0,0,,{\fad(0,180)}Timbangan menjadi sunyi.
+Dialogue: 0,0:00:03.51,0:00:03.56,Sub,,0,0,0,,D{\alpha&HFF&}i hadapannya, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:03.56,0:00:03.61,Sub,,0,0,0,,Di{\alpha&HFF&} hadapannya, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:03.61,0:00:03.71,Sub,,0,0,0,,Di h{\alpha&HFF&}adapannya, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:03.71,0:00:03.76,Sub,,0,0,0,,Di ha{\alpha&HFF&}dapannya, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:03.76,0:00:03.81,Sub,,0,0,0,,Di had{\alpha&HFF&}apannya, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:03.81,0:00:03.86,Sub,,0,0,0,,Di hada{\alpha&HFF&}pannya, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:03.86,0:00:03.91,Sub,,0,0,0,,Di hadap{\alpha&HFF&}annya, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:03.91,0:00:03.96,Sub,,0,0,0,,Di hadapa{\alpha&HFF&}nnya, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:03.96,0:00:04.01,Sub,,0,0,0,,Di hadapan{\alpha&HFF&}nya, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.01,0:00:04.06,Sub,,0,0,0,,Di hadapann{\alpha&HFF&}ya, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.06,0:00:04.11,Sub,,0,0,0,,Di hadapanny{\alpha&HFF&}a, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.11,0:00:04.16,Sub,,0,0,0,,Di hadapannya{\alpha&HFF&}, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.16,0:00:04.21,Sub,,0,0,0,,Di hadapannya,{\alpha&HFF&} terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.21,0:00:04.31,Sub,,0,0,0,,Di hadapannya, t{\alpha&HFF&}erbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.31,0:00:04.36,Sub,,0,0,0,,Di hadapannya, te{\alpha&HFF&}rbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.36,0:00:04.41,Sub,,0,0,0,,Di hadapannya, ter{\alpha&HFF&}bentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.41,0:00:04.46,Sub,,0,0,0,,Di hadapannya, terb{\alpha&HFF&}entang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.46,0:00:04.51,Sub,,0,0,0,,Di hadapannya, terbe{\alpha&HFF&}ntang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.51,0:00:04.56,Sub,,0,0,0,,Di hadapannya, terben{\alpha&HFF&}tang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.56,0:00:04.61,Sub,,0,0,0,,Di hadapannya, terbent{\alpha&HFF&}ang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.61,0:00:04.66,Sub,,0,0,0,,Di hadapannya, terbenta{\alpha&HFF&}ng satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.66,0:00:04.71,Sub,,0,0,0,,Di hadapannya, terbentan{\alpha&HFF&}g satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.71,0:00:04.76,Sub,,0,0,0,,Di hadapannya, terbentang{\alpha&HFF&} satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.76,0:00:04.86,Sub,,0,0,0,,Di hadapannya, terbentang s{\alpha&HFF&}atu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.86,0:00:04.91,Sub,,0,0,0,,Di hadapannya, terbentang sa{\alpha&HFF&}tu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.91,0:00:04.96,Sub,,0,0,0,,Di hadapannya, terbentang sat{\alpha&HFF&}u laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:04.96,0:00:05.01,Sub,,0,0,0,,Di hadapannya, terbentang satu{\alpha&HFF&} laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.01,0:00:05.11,Sub,,0,0,0,,Di hadapannya, terbentang satu l{\alpha&HFF&}aluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.11,0:00:05.16,Sub,,0,0,0,,Di hadapannya, terbentang satu la{\alpha&HFF&}luan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.16,0:00:05.21,Sub,,0,0,0,,Di hadapannya, terbentang satu lal{\alpha&HFF&}uan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.21,0:00:05.26,Sub,,0,0,0,,Di hadapannya, terbentang satu lalu{\alpha&HFF&}an terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.26,0:00:05.31,Sub,,0,0,0,,Di hadapannya, terbentang satu lalua{\alpha&HFF&}n terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.31,0:00:05.36,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan{\alpha&HFF&} terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.36,0:00:05.46,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan t{\alpha&HFF&}erakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.46,0:00:05.51,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan te{\alpha&HFF&}rakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.51,0:00:05.56,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan ter{\alpha&HFF&}akhir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.56,0:00:05.61,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan tera{\alpha&HFF&}khir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.61,0:00:05.66,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terak{\alpha&HFF&}hir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.66,0:00:05.71,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakh{\alpha&HFF&}ir di atas neraka: Sirat.
+Dialogue: 0,0:00:05.71,0:00:05.76,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhi{\alpha&HFF&}r di atas neraka: Sirat.
+Dialogue: 0,0:00:05.76,0:00:05.81,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir{\alpha&HFF&} di atas neraka: Sirat.
+Dialogue: 0,0:00:05.81,0:00:05.91,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir d{\alpha&HFF&}i atas neraka: Sirat.
+Dialogue: 0,0:00:05.91,0:00:05.96,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di{\alpha&HFF&} atas neraka: Sirat.
+Dialogue: 0,0:00:05.96,0:00:06.06,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di a{\alpha&HFF&}tas neraka: Sirat.
+Dialogue: 0,0:00:06.06,0:00:06.11,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di at{\alpha&HFF&}as neraka: Sirat.
+Dialogue: 0,0:00:06.11,0:00:06.16,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di ata{\alpha&HFF&}s neraka: Sirat.
+Dialogue: 0,0:00:06.16,0:00:06.21,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas{\alpha&HFF&} neraka: Sirat.
+Dialogue: 0,0:00:06.21,0:00:06.31,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas n{\alpha&HFF&}eraka: Sirat.
+Dialogue: 0,0:00:06.31,0:00:06.36,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas ne{\alpha&HFF&}raka: Sirat.
+Dialogue: 0,0:00:06.36,0:00:06.41,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas ner{\alpha&HFF&}aka: Sirat.
+Dialogue: 0,0:00:06.41,0:00:06.46,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas nera{\alpha&HFF&}ka: Sirat.
+Dialogue: 0,0:00:06.46,0:00:06.51,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas nerak{\alpha&HFF&}a: Sirat.
+Dialogue: 0,0:00:06.51,0:00:06.56,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas neraka{\alpha&HFF&}: Sirat.
+Dialogue: 0,0:00:06.56,0:00:06.61,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas neraka:{\alpha&HFF&} Sirat.
+Dialogue: 0,0:00:06.61,0:00:06.71,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas neraka: S{\alpha&HFF&}irat.
+Dialogue: 0,0:00:06.71,0:00:06.76,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas neraka: Si{\alpha&HFF&}rat.
+Dialogue: 0,0:00:06.76,0:00:06.81,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas neraka: Sir{\alpha&HFF&}at.
+Dialogue: 0,0:00:06.81,0:00:06.86,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas neraka: Sira{\alpha&HFF&}t.
+Dialogue: 0,0:00:06.86,0:00:06.91,Sub,,0,0,0,,Di hadapannya, terbentang satu laluan terakhir di atas neraka: Sirat{\alpha&HFF&}.
+Dialogue: 0,0:00:06.91,0:00:10.64,Sub,,0,0,0,,{\fad(0,180)}Di hadapannya, terbentang satu laluan terakhir di atas neraka: Sirat.
+Dialogue: 0,0:00:10.63,0:00:10.68,Sub,,0,0,0,,A{\alpha&HFF&}l-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:10.68,0:00:10.73,Sub,,0,0,0,,Al{\alpha&HFF&}-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:10.73,0:00:10.78,Sub,,0,0,0,,Al-{\alpha&HFF&}Quran menyebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:10.78,0:00:10.83,Sub,,0,0,0,,Al-Q{\alpha&HFF&}uran menyebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:10.83,0:00:10.88,Sub,,0,0,0,,Al-Qu{\alpha&HFF&}ran menyebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:10.88,0:00:10.93,Sub,,0,0,0,,Al-Qur{\alpha&HFF&}an menyebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:10.93,0:00:10.98,Sub,,0,0,0,,Al-Qura{\alpha&HFF&}n menyebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:10.98,0:00:11.03,Sub,,0,0,0,,Al-Quran{\alpha&HFF&} menyebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.03,0:00:11.13,Sub,,0,0,0,,Al-Quran m{\alpha&HFF&}enyebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.13,0:00:11.18,Sub,,0,0,0,,Al-Quran me{\alpha&HFF&}nyebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.18,0:00:11.23,Sub,,0,0,0,,Al-Quran men{\alpha&HFF&}yebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.23,0:00:11.28,Sub,,0,0,0,,Al-Quran meny{\alpha&HFF&}ebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.28,0:00:11.33,Sub,,0,0,0,,Al-Quran menye{\alpha&HFF&}but: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.33,0:00:11.38,Sub,,0,0,0,,Al-Quran menyeb{\alpha&HFF&}ut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.38,0:00:11.43,Sub,,0,0,0,,Al-Quran menyebu{\alpha&HFF&}t: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.43,0:00:11.48,Sub,,0,0,0,,Al-Quran menyebut{\alpha&HFF&}: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.48,0:00:11.53,Sub,,0,0,0,,Al-Quran menyebut:{\alpha&HFF&} Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.53,0:00:11.63,Sub,,0,0,0,,Al-Quran menyebut: T{\alpha&HFF&}iada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.63,0:00:11.68,Sub,,0,0,0,,Al-Quran menyebut: Ti{\alpha&HFF&}ada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.68,0:00:11.73,Sub,,0,0,0,,Al-Quran menyebut: Tia{\alpha&HFF&}da seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.73,0:00:11.78,Sub,,0,0,0,,Al-Quran menyebut: Tiad{\alpha&HFF&}a seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.78,0:00:11.83,Sub,,0,0,0,,Al-Quran menyebut: Tiada{\alpha&HFF&} seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.83,0:00:11.93,Sub,,0,0,0,,Al-Quran menyebut: Tiada s{\alpha&HFF&}eorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.93,0:00:11.98,Sub,,0,0,0,,Al-Quran menyebut: Tiada se{\alpha&HFF&}orang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:11.98,0:00:12.03,Sub,,0,0,0,,Al-Quran menyebut: Tiada seo{\alpha&HFF&}rang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.03,0:00:12.08,Sub,,0,0,0,,Al-Quran menyebut: Tiada seor{\alpha&HFF&}ang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.08,0:00:12.13,Sub,,0,0,0,,Al-Quran menyebut: Tiada seora{\alpha&HFF&}ng pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.13,0:00:12.18,Sub,,0,0,0,,Al-Quran menyebut: Tiada seoran{\alpha&HFF&}g pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.18,0:00:12.23,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang{\alpha&HFF&} pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.23,0:00:12.33,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang p{\alpha&HFF&}un di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.33,0:00:12.38,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pu{\alpha&HFF&}n di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.38,0:00:12.43,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun{\alpha&HFF&} di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.43,0:00:12.53,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun d{\alpha&HFF&}i antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.53,0:00:12.58,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di{\alpha&HFF&} antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.58,0:00:12.68,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di a{\alpha&HFF&}ntara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.68,0:00:12.73,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di an{\alpha&HFF&}tara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.73,0:00:12.78,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di ant{\alpha&HFF&}ara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.78,0:00:12.83,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di anta{\alpha&HFF&}ra kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.83,0:00:12.88,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antar{\alpha&HFF&}a kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.88,0:00:12.93,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara{\alpha&HFF&} kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:12.93,0:00:13.03,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara k{\alpha&HFF&}amu melainkan akan melaluinya.
+Dialogue: 0,0:00:13.03,0:00:13.08,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara ka{\alpha&HFF&}mu melainkan akan melaluinya.
+Dialogue: 0,0:00:13.08,0:00:13.13,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kam{\alpha&HFF&}u melainkan akan melaluinya.
+Dialogue: 0,0:00:13.13,0:00:13.18,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu{\alpha&HFF&} melainkan akan melaluinya.
+Dialogue: 0,0:00:13.18,0:00:13.28,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu m{\alpha&HFF&}elainkan akan melaluinya.
+Dialogue: 0,0:00:13.28,0:00:13.33,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu me{\alpha&HFF&}lainkan akan melaluinya.
+Dialogue: 0,0:00:13.33,0:00:13.38,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu mel{\alpha&HFF&}ainkan akan melaluinya.
+Dialogue: 0,0:00:13.38,0:00:13.43,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu mela{\alpha&HFF&}inkan akan melaluinya.
+Dialogue: 0,0:00:13.43,0:00:13.48,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melai{\alpha&HFF&}nkan akan melaluinya.
+Dialogue: 0,0:00:13.48,0:00:13.53,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melain{\alpha&HFF&}kan akan melaluinya.
+Dialogue: 0,0:00:13.53,0:00:13.58,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melaink{\alpha&HFF&}an akan melaluinya.
+Dialogue: 0,0:00:13.58,0:00:13.63,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainka{\alpha&HFF&}n akan melaluinya.
+Dialogue: 0,0:00:13.63,0:00:13.68,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan{\alpha&HFF&} akan melaluinya.
+Dialogue: 0,0:00:13.68,0:00:13.78,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan a{\alpha&HFF&}kan melaluinya.
+Dialogue: 0,0:00:13.78,0:00:13.83,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan ak{\alpha&HFF&}an melaluinya.
+Dialogue: 0,0:00:13.83,0:00:13.88,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan aka{\alpha&HFF&}n melaluinya.
+Dialogue: 0,0:00:13.88,0:00:13.93,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan{\alpha&HFF&} melaluinya.
+Dialogue: 0,0:00:13.93,0:00:14.03,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan m{\alpha&HFF&}elaluinya.
+Dialogue: 0,0:00:14.03,0:00:14.08,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan me{\alpha&HFF&}laluinya.
+Dialogue: 0,0:00:14.08,0:00:14.13,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan mel{\alpha&HFF&}aluinya.
+Dialogue: 0,0:00:14.13,0:00:14.18,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan mela{\alpha&HFF&}luinya.
+Dialogue: 0,0:00:14.18,0:00:14.23,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan melal{\alpha&HFF&}uinya.
+Dialogue: 0,0:00:14.23,0:00:14.28,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan melalu{\alpha&HFF&}inya.
+Dialogue: 0,0:00:14.28,0:00:14.33,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan melalui{\alpha&HFF&}nya.
+Dialogue: 0,0:00:14.33,0:00:14.38,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan melaluin{\alpha&HFF&}ya.
+Dialogue: 0,0:00:14.38,0:00:14.43,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan melaluiny{\alpha&HFF&}a.
+Dialogue: 0,0:00:14.43,0:00:14.48,Sub,,0,0,0,,Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan melaluinya{\alpha&HFF&}.
+Dialogue: 0,0:00:14.48,0:00:16.06,Sub,,0,0,0,,{\fad(0,180)}Al-Quran menyebut: Tiada seorang pun di antara kamu melainkan akan melaluinya.
+Dialogue: 0,0:00:16.05,0:00:16.09,Sub,,0,0,0,,K{\alpha&HFF&}emudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.09,0:00:16.13,Sub,,0,0,0,,Ke{\alpha&HFF&}mudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.13,0:00:16.17,Sub,,0,0,0,,Kem{\alpha&HFF&}udian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.17,0:00:16.21,Sub,,0,0,0,,Kemu{\alpha&HFF&}dian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.21,0:00:16.25,Sub,,0,0,0,,Kemud{\alpha&HFF&}ian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.25,0:00:16.29,Sub,,0,0,0,,Kemudi{\alpha&HFF&}an Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.29,0:00:16.33,Sub,,0,0,0,,Kemudia{\alpha&HFF&}n Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.33,0:00:16.37,Sub,,0,0,0,,Kemudian{\alpha&HFF&} Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.37,0:00:16.45,Sub,,0,0,0,,Kemudian A{\alpha&HFF&}llah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.45,0:00:16.49,Sub,,0,0,0,,Kemudian Al{\alpha&HFF&}lah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.49,0:00:16.53,Sub,,0,0,0,,Kemudian All{\alpha&HFF&}ah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.53,0:00:16.57,Sub,,0,0,0,,Kemudian Alla{\alpha&HFF&}h berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.57,0:00:16.61,Sub,,0,0,0,,Kemudian Allah{\alpha&HFF&} berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.61,0:00:16.69,Sub,,0,0,0,,Kemudian Allah b{\alpha&HFF&}erfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.69,0:00:16.73,Sub,,0,0,0,,Kemudian Allah be{\alpha&HFF&}rfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.73,0:00:16.77,Sub,,0,0,0,,Kemudian Allah ber{\alpha&HFF&}firman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.77,0:00:16.81,Sub,,0,0,0,,Kemudian Allah berf{\alpha&HFF&}irman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.81,0:00:16.85,Sub,,0,0,0,,Kemudian Allah berfi{\alpha&HFF&}rman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.85,0:00:16.89,Sub,,0,0,0,,Kemudian Allah berfir{\alpha&HFF&}man bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.89,0:00:16.93,Sub,,0,0,0,,Kemudian Allah berfirm{\alpha&HFF&}an bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.93,0:00:16.97,Sub,,0,0,0,,Kemudian Allah berfirma{\alpha&HFF&}n bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:16.97,0:00:17.01,Sub,,0,0,0,,Kemudian Allah berfirman{\alpha&HFF&} bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.01,0:00:17.09,Sub,,0,0,0,,Kemudian Allah berfirman b{\alpha&HFF&}ahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.09,0:00:17.14,Sub,,0,0,0,,Kemudian Allah berfirman ba{\alpha&HFF&}hawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.14,0:00:17.18,Sub,,0,0,0,,Kemudian Allah berfirman bah{\alpha&HFF&}awa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.18,0:00:17.22,Sub,,0,0,0,,Kemudian Allah berfirman baha{\alpha&HFF&}wa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.22,0:00:17.26,Sub,,0,0,0,,Kemudian Allah berfirman bahaw{\alpha&HFF&}a Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.26,0:00:17.30,Sub,,0,0,0,,Kemudian Allah berfirman bahawa{\alpha&HFF&} Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.30,0:00:17.38,Sub,,0,0,0,,Kemudian Allah berfirman bahawa D{\alpha&HFF&}ia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.38,0:00:17.42,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Di{\alpha&HFF&}a akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.42,0:00:17.46,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia{\alpha&HFF&} akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.46,0:00:17.54,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia a{\alpha&HFF&}kan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.54,0:00:17.58,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia ak{\alpha&HFF&}an menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.58,0:00:17.62,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia aka{\alpha&HFF&}n menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.62,0:00:17.66,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan{\alpha&HFF&} menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.66,0:00:17.74,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan m{\alpha&HFF&}enyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.74,0:00:17.78,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan me{\alpha&HFF&}nyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.78,0:00:17.82,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan men{\alpha&HFF&}yelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.82,0:00:17.86,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan meny{\alpha&HFF&}elamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.86,0:00:17.90,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menye{\alpha&HFF&}lamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.90,0:00:17.94,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyel{\alpha&HFF&}amatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.94,0:00:17.98,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyela{\alpha&HFF&}matkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:17.98,0:00:18.02,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelam{\alpha&HFF&}atkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:18.02,0:00:18.06,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelama{\alpha&HFF&}tkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:18.06,0:00:18.10,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamat{\alpha&HFF&}kan orang-orang yang bertakwa.
+Dialogue: 0,0:00:18.10,0:00:18.14,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatk{\alpha&HFF&}an orang-orang yang bertakwa.
+Dialogue: 0,0:00:18.14,0:00:18.18,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatka{\alpha&HFF&}n orang-orang yang bertakwa.
+Dialogue: 0,0:00:18.18,0:00:18.22,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan{\alpha&HFF&} orang-orang yang bertakwa.
+Dialogue: 0,0:00:18.22,0:00:18.30,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan o{\alpha&HFF&}rang-orang yang bertakwa.
+Dialogue: 0,0:00:18.30,0:00:18.34,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan or{\alpha&HFF&}ang-orang yang bertakwa.
+Dialogue: 0,0:00:18.34,0:00:18.38,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan ora{\alpha&HFF&}ng-orang yang bertakwa.
+Dialogue: 0,0:00:18.38,0:00:18.42,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan oran{\alpha&HFF&}g-orang yang bertakwa.
+Dialogue: 0,0:00:18.42,0:00:18.46,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang{\alpha&HFF&}-orang yang bertakwa.
+Dialogue: 0,0:00:18.46,0:00:18.50,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-{\alpha&HFF&}orang yang bertakwa.
+Dialogue: 0,0:00:18.50,0:00:18.54,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-o{\alpha&HFF&}rang yang bertakwa.
+Dialogue: 0,0:00:18.54,0:00:18.58,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-or{\alpha&HFF&}ang yang bertakwa.
+Dialogue: 0,0:00:18.58,0:00:18.62,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-ora{\alpha&HFF&}ng yang bertakwa.
+Dialogue: 0,0:00:18.62,0:00:18.66,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-oran{\alpha&HFF&}g yang bertakwa.
+Dialogue: 0,0:00:18.66,0:00:18.70,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang{\alpha&HFF&} yang bertakwa.
+Dialogue: 0,0:00:18.70,0:00:18.78,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang y{\alpha&HFF&}ang bertakwa.
+Dialogue: 0,0:00:18.78,0:00:18.82,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang ya{\alpha&HFF&}ng bertakwa.
+Dialogue: 0,0:00:18.82,0:00:18.86,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yan{\alpha&HFF&}g bertakwa.
+Dialogue: 0,0:00:18.86,0:00:18.90,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang{\alpha&HFF&} bertakwa.
+Dialogue: 0,0:00:18.90,0:00:18.98,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang b{\alpha&HFF&}ertakwa.
+Dialogue: 0,0:00:18.98,0:00:19.02,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang be{\alpha&HFF&}rtakwa.
+Dialogue: 0,0:00:19.02,0:00:19.06,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang ber{\alpha&HFF&}takwa.
+Dialogue: 0,0:00:19.06,0:00:19.10,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bert{\alpha&HFF&}akwa.
+Dialogue: 0,0:00:19.10,0:00:19.14,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang berta{\alpha&HFF&}kwa.
+Dialogue: 0,0:00:19.14,0:00:19.18,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertak{\alpha&HFF&}wa.
+Dialogue: 0,0:00:19.18,0:00:19.23,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakw{\alpha&HFF&}a.
+Dialogue: 0,0:00:19.23,0:00:19.27,Sub,,0,0,0,,Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa{\alpha&HFF&}.
+Dialogue: 0,0:00:19.27,0:00:20.76,Sub,,0,0,0,,{\fad(0,180)}Kemudian Allah berfirman bahawa Dia akan menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:00:20.75,0:00:20.80,Sub,,0,0,0,,D{\alpha&HFF&}alam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:20.80,0:00:20.85,Sub,,0,0,0,,Da{\alpha&HFF&}lam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:20.85,0:00:20.90,Sub,,0,0,0,,Dal{\alpha&HFF&}am tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:20.90,0:00:20.95,Sub,,0,0,0,,Dala{\alpha&HFF&}m tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:20.95,0:00:21.00,Sub,,0,0,0,,Dalam{\alpha&HFF&} tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.00,0:00:21.10,Sub,,0,0,0,,Dalam t{\alpha&HFF&}afsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.10,0:00:21.15,Sub,,0,0,0,,Dalam ta{\alpha&HFF&}fsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.15,0:00:21.20,Sub,,0,0,0,,Dalam taf{\alpha&HFF&}sirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.20,0:00:21.25,Sub,,0,0,0,,Dalam tafs{\alpha&HFF&}irnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.25,0:00:21.30,Sub,,0,0,0,,Dalam tafsi{\alpha&HFF&}rnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.30,0:00:21.35,Sub,,0,0,0,,Dalam tafsir{\alpha&HFF&}nya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.35,0:00:21.40,Sub,,0,0,0,,Dalam tafsirn{\alpha&HFF&}ya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.40,0:00:21.45,Sub,,0,0,0,,Dalam tafsirny{\alpha&HFF&}a, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.45,0:00:21.50,Sub,,0,0,0,,Dalam tafsirnya{\alpha&HFF&}, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.50,0:00:21.55,Sub,,0,0,0,,Dalam tafsirnya,{\alpha&HFF&} Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.55,0:00:21.65,Sub,,0,0,0,,Dalam tafsirnya, I{\alpha&HFF&}bnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.65,0:00:21.70,Sub,,0,0,0,,Dalam tafsirnya, Ib{\alpha&HFF&}nu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.70,0:00:21.75,Sub,,0,0,0,,Dalam tafsirnya, Ibn{\alpha&HFF&}u Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.75,0:00:21.80,Sub,,0,0,0,,Dalam tafsirnya, Ibnu{\alpha&HFF&} Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.80,0:00:21.90,Sub,,0,0,0,,Dalam tafsirnya, Ibnu K{\alpha&HFF&}athir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.90,0:00:21.95,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Ka{\alpha&HFF&}thir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:21.95,0:00:22.00,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kat{\alpha&HFF&}hir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.00,0:00:22.05,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kath{\alpha&HFF&}ir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.05,0:00:22.10,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathi{\alpha&HFF&}r menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.10,0:00:22.15,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir{\alpha&HFF&} menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.15,0:00:22.25,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir m{\alpha&HFF&}enukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.25,0:00:22.30,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir me{\alpha&HFF&}nukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.30,0:00:22.35,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir men{\alpha&HFF&}ukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.35,0:00:22.40,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menu{\alpha&HFF&}kilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.40,0:00:22.45,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menuk{\alpha&HFF&}ilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.45,0:00:22.50,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menuki{\alpha&HFF&}lkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.50,0:00:22.55,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukil{\alpha&HFF&}kan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.55,0:00:22.60,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilk{\alpha&HFF&}an riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.60,0:00:22.65,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilka{\alpha&HFF&}n riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.65,0:00:22.70,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan{\alpha&HFF&} riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.70,0:00:22.80,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan r{\alpha&HFF&}iwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.80,0:00:22.85,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan ri{\alpha&HFF&}wayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.85,0:00:22.90,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riw{\alpha&HFF&}ayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwa{\alpha&HFF&}yat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:22.95,0:00:23.00,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riway{\alpha&HFF&}at awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.00,0:00:23.05,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwaya{\alpha&HFF&}t awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.05,0:00:23.10,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat{\alpha&HFF&} awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.10,0:00:23.20,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat a{\alpha&HFF&}wal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.20,0:00:23.25,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat aw{\alpha&HFF&}al yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.25,0:00:23.30,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awa{\alpha&HFF&}l yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.30,0:00:23.35,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal{\alpha&HFF&} yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.35,0:00:23.45,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal y{\alpha&HFF&}ang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.45,0:00:23.50,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal ya{\alpha&HFF&}ng menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.50,0:00:23.55,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yan{\alpha&HFF&}g menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.55,0:00:23.60,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang{\alpha&HFF&} menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.60,0:00:23.70,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang m{\alpha&HFF&}enjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.70,0:00:23.75,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang me{\alpha&HFF&}njelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.75,0:00:23.80,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang men{\alpha&HFF&}jelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.80,0:00:23.85,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menj{\alpha&HFF&}elaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.85,0:00:23.90,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menje{\alpha&HFF&}laskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.90,0:00:23.95,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjel{\alpha&HFF&}askan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:23.95,0:00:24.00,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjela{\alpha&HFF&}skan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.00,0:00:24.05,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelas{\alpha&HFF&}kan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.05,0:00:24.10,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelask{\alpha&HFF&}an ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.10,0:00:24.15,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaska{\alpha&HFF&}n ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.15,0:00:24.20,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan{\alpha&HFF&} ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.20,0:00:24.30,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan a{\alpha&HFF&}yat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.30,0:00:24.35,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ay{\alpha&HFF&}at ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.35,0:00:24.40,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan aya{\alpha&HFF&}t ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.40,0:00:24.45,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat{\alpha&HFF&} ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.45,0:00:24.55,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat i{\alpha&HFF&}ni sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.55,0:00:24.60,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat in{\alpha&HFF&}i sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.60,0:00:24.65,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini{\alpha&HFF&} sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.65,0:00:24.75,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini s{\alpha&HFF&}ebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.75,0:00:24.80,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini se{\alpha&HFF&}bagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.80,0:00:24.85,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini seb{\alpha&HFF&}agai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.85,0:00:24.90,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini seba{\alpha&HFF&}gai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.90,0:00:24.95,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebag{\alpha&HFF&}ai melintasi titian di atas neraka.
+Dialogue: 0,0:00:24.95,0:00:25.00,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebaga{\alpha&HFF&}i melintasi titian di atas neraka.
+Dialogue: 0,0:00:25.00,0:00:25.05,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai{\alpha&HFF&} melintasi titian di atas neraka.
+Dialogue: 0,0:00:25.05,0:00:25.15,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai m{\alpha&HFF&}elintasi titian di atas neraka.
+Dialogue: 0,0:00:25.15,0:00:25.20,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai me{\alpha&HFF&}lintasi titian di atas neraka.
+Dialogue: 0,0:00:25.20,0:00:25.25,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai mel{\alpha&HFF&}intasi titian di atas neraka.
+Dialogue: 0,0:00:25.25,0:00:25.30,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai meli{\alpha&HFF&}ntasi titian di atas neraka.
+Dialogue: 0,0:00:25.30,0:00:25.35,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melin{\alpha&HFF&}tasi titian di atas neraka.
+Dialogue: 0,0:00:25.35,0:00:25.40,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melint{\alpha&HFF&}asi titian di atas neraka.
+Dialogue: 0,0:00:25.40,0:00:25.45,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melinta{\alpha&HFF&}si titian di atas neraka.
+Dialogue: 0,0:00:25.45,0:00:25.50,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintas{\alpha&HFF&}i titian di atas neraka.
+Dialogue: 0,0:00:25.50,0:00:25.55,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi{\alpha&HFF&} titian di atas neraka.
+Dialogue: 0,0:00:25.55,0:00:25.65,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi t{\alpha&HFF&}itian di atas neraka.
+Dialogue: 0,0:00:25.65,0:00:25.70,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi ti{\alpha&HFF&}tian di atas neraka.
+Dialogue: 0,0:00:25.70,0:00:25.75,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi tit{\alpha&HFF&}ian di atas neraka.
+Dialogue: 0,0:00:25.75,0:00:25.80,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titi{\alpha&HFF&}an di atas neraka.
+Dialogue: 0,0:00:25.80,0:00:25.85,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titia{\alpha&HFF&}n di atas neraka.
+Dialogue: 0,0:00:25.85,0:00:25.90,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian{\alpha&HFF&} di atas neraka.
+Dialogue: 0,0:00:25.90,0:00:26.00,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian d{\alpha&HFF&}i atas neraka.
+Dialogue: 0,0:00:26.00,0:00:26.05,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di{\alpha&HFF&} atas neraka.
+Dialogue: 0,0:00:26.05,0:00:26.15,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di a{\alpha&HFF&}tas neraka.
+Dialogue: 0,0:00:26.15,0:00:26.20,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di at{\alpha&HFF&}as neraka.
+Dialogue: 0,0:00:26.20,0:00:26.25,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di ata{\alpha&HFF&}s neraka.
+Dialogue: 0,0:00:26.25,0:00:26.30,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas{\alpha&HFF&} neraka.
+Dialogue: 0,0:00:26.30,0:00:26.40,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas n{\alpha&HFF&}eraka.
+Dialogue: 0,0:00:26.40,0:00:26.45,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas ne{\alpha&HFF&}raka.
+Dialogue: 0,0:00:26.45,0:00:26.50,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas ner{\alpha&HFF&}aka.
+Dialogue: 0,0:00:26.50,0:00:26.55,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas nera{\alpha&HFF&}ka.
+Dialogue: 0,0:00:26.55,0:00:26.60,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas nerak{\alpha&HFF&}a.
+Dialogue: 0,0:00:26.60,0:00:26.65,Sub,,0,0,0,,Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka{\alpha&HFF&}.
+Dialogue: 0,0:00:26.65,0:00:28.84,Sub,,0,0,0,,{\fad(0,180)}Dalam tafsirnya, Ibnu Kathir menukilkan riwayat awal yang menjelaskan ayat ini sebagai melintasi titian di atas neraka.
+Dialogue: 0,0:00:28.83,0:00:28.86,Sub,,0,0,0,,N{\alpha&HFF&}abi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:28.86,0:00:28.89,Sub,,0,0,0,,Na{\alpha&HFF&}bi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:28.89,0:00:28.92,Sub,,0,0,0,,Nab{\alpha&HFF&}i sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:28.92,0:00:28.95,Sub,,0,0,0,,Nabi{\alpha&HFF&} sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:28.95,0:00:29.01,Sub,,0,0,0,,Nabi s{\alpha&HFF&}allallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.01,0:00:29.04,Sub,,0,0,0,,Nabi sa{\alpha&HFF&}llallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.04,0:00:29.07,Sub,,0,0,0,,Nabi sal{\alpha&HFF&}lallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.07,0:00:29.10,Sub,,0,0,0,,Nabi sall{\alpha&HFF&}allahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.10,0:00:29.13,Sub,,0,0,0,,Nabi salla{\alpha&HFF&}llahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.13,0:00:29.16,Sub,,0,0,0,,Nabi sallal{\alpha&HFF&}lahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.16,0:00:29.19,Sub,,0,0,0,,Nabi sallall{\alpha&HFF&}ahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.19,0:00:29.22,Sub,,0,0,0,,Nabi sallalla{\alpha&HFF&}hu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.22,0:00:29.25,Sub,,0,0,0,,Nabi sallallah{\alpha&HFF&}u alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.25,0:00:29.28,Sub,,0,0,0,,Nabi sallallahu{\alpha&HFF&} alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.28,0:00:29.34,Sub,,0,0,0,,Nabi sallallahu a{\alpha&HFF&}laihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.34,0:00:29.37,Sub,,0,0,0,,Nabi sallallahu al{\alpha&HFF&}aihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.37,0:00:29.40,Sub,,0,0,0,,Nabi sallallahu ala{\alpha&HFF&}ihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.40,0:00:29.43,Sub,,0,0,0,,Nabi sallallahu alai{\alpha&HFF&}hi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.43,0:00:29.46,Sub,,0,0,0,,Nabi sallallahu alaih{\alpha&HFF&}i wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.46,0:00:29.49,Sub,,0,0,0,,Nabi sallallahu alaihi{\alpha&HFF&} wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.49,0:00:29.55,Sub,,0,0,0,,Nabi sallallahu alaihi w{\alpha&HFF&}asallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.55,0:00:29.58,Sub,,0,0,0,,Nabi sallallahu alaihi wa{\alpha&HFF&}sallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.58,0:00:29.61,Sub,,0,0,0,,Nabi sallallahu alaihi was{\alpha&HFF&}allam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.61,0:00:29.64,Sub,,0,0,0,,Nabi sallallahu alaihi wasa{\alpha&HFF&}llam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.64,0:00:29.67,Sub,,0,0,0,,Nabi sallallahu alaihi wasal{\alpha&HFF&}lam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.67,0:00:29.70,Sub,,0,0,0,,Nabi sallallahu alaihi wasall{\alpha&HFF&}am menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.70,0:00:29.73,Sub,,0,0,0,,Nabi sallallahu alaihi wasalla{\alpha&HFF&}m menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.73,0:00:29.76,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam{\alpha&HFF&} menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.76,0:00:29.82,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam m{\alpha&HFF&}enggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.82,0:00:29.85,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam me{\alpha&HFF&}nggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.85,0:00:29.88,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam men{\alpha&HFF&}ggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.88,0:00:29.91,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam meng{\alpha&HFF&}gambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.91,0:00:29.94,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam mengg{\alpha&HFF&}ambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.94,0:00:29.97,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam mengga{\alpha&HFF&}mbarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:29.97,0:00:30.00,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggam{\alpha&HFF&}barkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.00,0:00:30.03,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggamb{\alpha&HFF&}arkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.03,0:00:30.06,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggamba{\alpha&HFF&}rkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.06,0:00:30.09,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambar{\alpha&HFF&}kan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.09,0:00:30.12,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambark{\alpha&HFF&}an sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.12,0:00:30.15,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarka{\alpha&HFF&}n sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.15,0:00:30.17,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan{\alpha&HFF&} sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.17,0:00:30.23,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan s{\alpha&HFF&}ebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.23,0:00:30.26,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan se{\alpha&HFF&}buah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.26,0:00:30.29,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan seb{\alpha&HFF&}uah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.29,0:00:30.32,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebu{\alpha&HFF&}ah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.32,0:00:30.35,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebua{\alpha&HFF&}h titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.35,0:00:30.38,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah{\alpha&HFF&} titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.38,0:00:30.44,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah t{\alpha&HFF&}itian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.44,0:00:30.47,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah ti{\alpha&HFF&}tian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.47,0:00:30.50,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah tit{\alpha&HFF&}ian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.50,0:00:30.53,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titi{\alpha&HFF&}an yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.53,0:00:30.56,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titia{\alpha&HFF&}n yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.56,0:00:30.59,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian{\alpha&HFF&} yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.59,0:00:30.65,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian y{\alpha&HFF&}ang dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.65,0:00:30.68,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian ya{\alpha&HFF&}ng dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.68,0:00:30.71,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yan{\alpha&HFF&}g dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.71,0:00:30.74,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang{\alpha&HFF&} dibentangkan di atas neraka,
+Dialogue: 0,0:00:30.74,0:00:30.80,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang d{\alpha&HFF&}ibentangkan di atas neraka,
+Dialogue: 0,0:00:30.80,0:00:30.83,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang di{\alpha&HFF&}bentangkan di atas neraka,
+Dialogue: 0,0:00:30.83,0:00:30.86,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dib{\alpha&HFF&}entangkan di atas neraka,
+Dialogue: 0,0:00:30.86,0:00:30.89,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibe{\alpha&HFF&}ntangkan di atas neraka,
+Dialogue: 0,0:00:30.89,0:00:30.92,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang diben{\alpha&HFF&}tangkan di atas neraka,
+Dialogue: 0,0:00:30.92,0:00:30.95,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibent{\alpha&HFF&}angkan di atas neraka,
+Dialogue: 0,0:00:30.95,0:00:30.98,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibenta{\alpha&HFF&}ngkan di atas neraka,
+Dialogue: 0,0:00:30.98,0:00:31.01,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentan{\alpha&HFF&}gkan di atas neraka,
+Dialogue: 0,0:00:31.01,0:00:31.04,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentang{\alpha&HFF&}kan di atas neraka,
+Dialogue: 0,0:00:31.04,0:00:31.07,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangk{\alpha&HFF&}an di atas neraka,
+Dialogue: 0,0:00:31.07,0:00:31.10,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangka{\alpha&HFF&}n di atas neraka,
+Dialogue: 0,0:00:31.10,0:00:31.13,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan{\alpha&HFF&} di atas neraka,
+Dialogue: 0,0:00:31.13,0:00:31.19,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan d{\alpha&HFF&}i atas neraka,
+Dialogue: 0,0:00:31.19,0:00:31.22,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di{\alpha&HFF&} atas neraka,
+Dialogue: 0,0:00:31.22,0:00:31.28,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di a{\alpha&HFF&}tas neraka,
+Dialogue: 0,0:00:31.28,0:00:31.31,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di at{\alpha&HFF&}as neraka,
+Dialogue: 0,0:00:31.31,0:00:31.34,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di ata{\alpha&HFF&}s neraka,
+Dialogue: 0,0:00:31.34,0:00:31.37,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas{\alpha&HFF&} neraka,
+Dialogue: 0,0:00:31.37,0:00:31.43,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas n{\alpha&HFF&}eraka,
+Dialogue: 0,0:00:31.43,0:00:31.46,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas ne{\alpha&HFF&}raka,
+Dialogue: 0,0:00:31.46,0:00:31.49,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas ner{\alpha&HFF&}aka,
+Dialogue: 0,0:00:31.49,0:00:31.52,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas nera{\alpha&HFF&}ka,
+Dialogue: 0,0:00:31.52,0:00:31.55,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas nerak{\alpha&HFF&}a,
+Dialogue: 0,0:00:31.55,0:00:31.58,Sub,,0,0,0,,Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka{\alpha&HFF&},
+Dialogue: 0,0:00:31.58,0:00:32.88,Sub,,0,0,0,,{\fad(0,180)}Nabi sallallahu alaihi wasallam menggambarkan sebuah titian yang dibentangkan di atas neraka,
+Dialogue: 0,0:00:32.87,0:00:32.92,Sub,,0,0,0,,l{\alpha&HFF&}icin, dengan pengait seperti duri.
+Dialogue: 0,0:00:32.92,0:00:32.97,Sub,,0,0,0,,li{\alpha&HFF&}cin, dengan pengait seperti duri.
+Dialogue: 0,0:00:32.97,0:00:33.02,Sub,,0,0,0,,lic{\alpha&HFF&}in, dengan pengait seperti duri.
+Dialogue: 0,0:00:33.02,0:00:33.07,Sub,,0,0,0,,lici{\alpha&HFF&}n, dengan pengait seperti duri.
+Dialogue: 0,0:00:33.07,0:00:33.12,Sub,,0,0,0,,licin{\alpha&HFF&}, dengan pengait seperti duri.
+Dialogue: 0,0:00:33.12,0:00:33.17,Sub,,0,0,0,,licin,{\alpha&HFF&} dengan pengait seperti duri.
+Dialogue: 0,0:00:33.17,0:00:33.27,Sub,,0,0,0,,licin, d{\alpha&HFF&}engan pengait seperti duri.
+Dialogue: 0,0:00:33.27,0:00:33.32,Sub,,0,0,0,,licin, de{\alpha&HFF&}ngan pengait seperti duri.
+Dialogue: 0,0:00:33.32,0:00:33.37,Sub,,0,0,0,,licin, den{\alpha&HFF&}gan pengait seperti duri.
+Dialogue: 0,0:00:33.37,0:00:33.42,Sub,,0,0,0,,licin, deng{\alpha&HFF&}an pengait seperti duri.
+Dialogue: 0,0:00:33.42,0:00:33.47,Sub,,0,0,0,,licin, denga{\alpha&HFF&}n pengait seperti duri.
+Dialogue: 0,0:00:33.47,0:00:33.52,Sub,,0,0,0,,licin, dengan{\alpha&HFF&} pengait seperti duri.
+Dialogue: 0,0:00:33.52,0:00:33.62,Sub,,0,0,0,,licin, dengan p{\alpha&HFF&}engait seperti duri.
+Dialogue: 0,0:00:33.62,0:00:33.67,Sub,,0,0,0,,licin, dengan pe{\alpha&HFF&}ngait seperti duri.
+Dialogue: 0,0:00:33.67,0:00:33.72,Sub,,0,0,0,,licin, dengan pen{\alpha&HFF&}gait seperti duri.
+Dialogue: 0,0:00:33.72,0:00:33.77,Sub,,0,0,0,,licin, dengan peng{\alpha&HFF&}ait seperti duri.
+Dialogue: 0,0:00:33.77,0:00:33.82,Sub,,0,0,0,,licin, dengan penga{\alpha&HFF&}it seperti duri.
+Dialogue: 0,0:00:33.82,0:00:33.87,Sub,,0,0,0,,licin, dengan pengai{\alpha&HFF&}t seperti duri.
+Dialogue: 0,0:00:33.87,0:00:33.92,Sub,,0,0,0,,licin, dengan pengait{\alpha&HFF&} seperti duri.
+Dialogue: 0,0:00:33.92,0:00:34.02,Sub,,0,0,0,,licin, dengan pengait s{\alpha&HFF&}eperti duri.
+Dialogue: 0,0:00:34.02,0:00:34.07,Sub,,0,0,0,,licin, dengan pengait se{\alpha&HFF&}perti duri.
+Dialogue: 0,0:00:34.07,0:00:34.12,Sub,,0,0,0,,licin, dengan pengait sep{\alpha&HFF&}erti duri.
+Dialogue: 0,0:00:34.12,0:00:34.17,Sub,,0,0,0,,licin, dengan pengait sepe{\alpha&HFF&}rti duri.
+Dialogue: 0,0:00:34.17,0:00:34.22,Sub,,0,0,0,,licin, dengan pengait seper{\alpha&HFF&}ti duri.
+Dialogue: 0,0:00:34.22,0:00:34.27,Sub,,0,0,0,,licin, dengan pengait sepert{\alpha&HFF&}i duri.
+Dialogue: 0,0:00:34.27,0:00:34.32,Sub,,0,0,0,,licin, dengan pengait seperti{\alpha&HFF&} duri.
+Dialogue: 0,0:00:34.32,0:00:34.42,Sub,,0,0,0,,licin, dengan pengait seperti d{\alpha&HFF&}uri.
+Dialogue: 0,0:00:34.42,0:00:34.47,Sub,,0,0,0,,licin, dengan pengait seperti du{\alpha&HFF&}ri.
+Dialogue: 0,0:00:34.47,0:00:34.52,Sub,,0,0,0,,licin, dengan pengait seperti dur{\alpha&HFF&}i.
+Dialogue: 0,0:00:34.52,0:00:34.57,Sub,,0,0,0,,licin, dengan pengait seperti duri{\alpha&HFF&}.
+Dialogue: 0,0:00:34.57,0:00:36.06,Sub,,0,0,0,,{\fad(0,180)}licin, dengan pengait seperti duri.
+Dialogue: 0,0:00:36.05,0:00:36.10,Sub,,0,0,0,,H{\alpha&HFF&}akikat sebenarnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.10,0:00:36.14,Sub,,0,0,0,,Ha{\alpha&HFF&}kikat sebenarnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.14,0:00:36.19,Sub,,0,0,0,,Hak{\alpha&HFF&}ikat sebenarnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.19,0:00:36.24,Sub,,0,0,0,,Haki{\alpha&HFF&}kat sebenarnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.24,0:00:36.29,Sub,,0,0,0,,Hakik{\alpha&HFF&}at sebenarnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.29,0:00:36.33,Sub,,0,0,0,,Hakika{\alpha&HFF&}t sebenarnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.33,0:00:36.38,Sub,,0,0,0,,Hakikat{\alpha&HFF&} sebenarnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.38,0:00:36.47,Sub,,0,0,0,,Hakikat s{\alpha&HFF&}ebenarnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.47,0:00:36.52,Sub,,0,0,0,,Hakikat se{\alpha&HFF&}benarnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.52,0:00:36.57,Sub,,0,0,0,,Hakikat seb{\alpha&HFF&}enarnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.57,0:00:36.62,Sub,,0,0,0,,Hakikat sebe{\alpha&HFF&}narnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.62,0:00:36.66,Sub,,0,0,0,,Hakikat seben{\alpha&HFF&}arnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.66,0:00:36.71,Sub,,0,0,0,,Hakikat sebena{\alpha&HFF&}rnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.71,0:00:36.76,Sub,,0,0,0,,Hakikat sebenar{\alpha&HFF&}nya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.76,0:00:36.81,Sub,,0,0,0,,Hakikat sebenarn{\alpha&HFF&}ya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.81,0:00:36.85,Sub,,0,0,0,,Hakikat sebenarny{\alpha&HFF&}a hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.85,0:00:36.90,Sub,,0,0,0,,Hakikat sebenarnya{\alpha&HFF&} hanya Allah yang mengetahui.
+Dialogue: 0,0:00:36.90,0:00:36.99,Sub,,0,0,0,,Hakikat sebenarnya h{\alpha&HFF&}anya Allah yang mengetahui.
+Dialogue: 0,0:00:36.99,0:00:37.04,Sub,,0,0,0,,Hakikat sebenarnya ha{\alpha&HFF&}nya Allah yang mengetahui.
+Dialogue: 0,0:00:37.04,0:00:37.09,Sub,,0,0,0,,Hakikat sebenarnya han{\alpha&HFF&}ya Allah yang mengetahui.
+Dialogue: 0,0:00:37.09,0:00:37.14,Sub,,0,0,0,,Hakikat sebenarnya hany{\alpha&HFF&}a Allah yang mengetahui.
+Dialogue: 0,0:00:37.14,0:00:37.18,Sub,,0,0,0,,Hakikat sebenarnya hanya{\alpha&HFF&} Allah yang mengetahui.
+Dialogue: 0,0:00:37.18,0:00:37.28,Sub,,0,0,0,,Hakikat sebenarnya hanya A{\alpha&HFF&}llah yang mengetahui.
+Dialogue: 0,0:00:37.28,0:00:37.32,Sub,,0,0,0,,Hakikat sebenarnya hanya Al{\alpha&HFF&}lah yang mengetahui.
+Dialogue: 0,0:00:37.32,0:00:37.37,Sub,,0,0,0,,Hakikat sebenarnya hanya All{\alpha&HFF&}ah yang mengetahui.
+Dialogue: 0,0:00:37.37,0:00:37.42,Sub,,0,0,0,,Hakikat sebenarnya hanya Alla{\alpha&HFF&}h yang mengetahui.
+Dialogue: 0,0:00:37.42,0:00:37.47,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah{\alpha&HFF&} yang mengetahui.
+Dialogue: 0,0:00:37.47,0:00:37.56,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah y{\alpha&HFF&}ang mengetahui.
+Dialogue: 0,0:00:37.56,0:00:37.61,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah ya{\alpha&HFF&}ng mengetahui.
+Dialogue: 0,0:00:37.61,0:00:37.65,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah yan{\alpha&HFF&}g mengetahui.
+Dialogue: 0,0:00:37.65,0:00:37.70,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah yang{\alpha&HFF&} mengetahui.
+Dialogue: 0,0:00:37.70,0:00:37.80,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah yang m{\alpha&HFF&}engetahui.
+Dialogue: 0,0:00:37.80,0:00:37.84,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah yang me{\alpha&HFF&}ngetahui.
+Dialogue: 0,0:00:37.84,0:00:37.89,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah yang men{\alpha&HFF&}getahui.
+Dialogue: 0,0:00:37.89,0:00:37.94,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah yang meng{\alpha&HFF&}etahui.
+Dialogue: 0,0:00:37.94,0:00:37.99,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah yang menge{\alpha&HFF&}tahui.
+Dialogue: 0,0:00:37.99,0:00:38.03,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah yang menget{\alpha&HFF&}ahui.
+Dialogue: 0,0:00:38.03,0:00:38.08,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah yang mengeta{\alpha&HFF&}hui.
+Dialogue: 0,0:00:38.08,0:00:38.13,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah yang mengetah{\alpha&HFF&}ui.
+Dialogue: 0,0:00:38.13,0:00:38.17,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah yang mengetahu{\alpha&HFF&}i.
+Dialogue: 0,0:00:38.17,0:00:38.22,Sub,,0,0,0,,Hakikat sebenarnya hanya Allah yang mengetahui{\alpha&HFF&}.
+Dialogue: 0,0:00:38.22,0:00:39.74,Sub,,0,0,0,,{\fad(0,180)}Hakikat sebenarnya hanya Allah yang mengetahui.
+Dialogue: 0,0:00:39.73,0:00:39.78,Sub,,0,0,0,,K{\alpha&HFF&}ini penyeberangan bermula.
+Dialogue: 0,0:00:39.78,0:00:39.83,Sub,,0,0,0,,Ki{\alpha&HFF&}ni penyeberangan bermula.
+Dialogue: 0,0:00:39.83,0:00:39.88,Sub,,0,0,0,,Kin{\alpha&HFF&}i penyeberangan bermula.
+Dialogue: 0,0:00:39.88,0:00:39.93,Sub,,0,0,0,,Kini{\alpha&HFF&} penyeberangan bermula.
+Dialogue: 0,0:00:39.93,0:00:40.03,Sub,,0,0,0,,Kini p{\alpha&HFF&}enyeberangan bermula.
+Dialogue: 0,0:00:40.03,0:00:40.08,Sub,,0,0,0,,Kini pe{\alpha&HFF&}nyeberangan bermula.
+Dialogue: 0,0:00:40.08,0:00:40.13,Sub,,0,0,0,,Kini pen{\alpha&HFF&}yeberangan bermula.
+Dialogue: 0,0:00:40.13,0:00:40.18,Sub,,0,0,0,,Kini peny{\alpha&HFF&}eberangan bermula.
+Dialogue: 0,0:00:40.18,0:00:40.23,Sub,,0,0,0,,Kini penye{\alpha&HFF&}berangan bermula.
+Dialogue: 0,0:00:40.23,0:00:40.28,Sub,,0,0,0,,Kini penyeb{\alpha&HFF&}erangan bermula.
+Dialogue: 0,0:00:40.28,0:00:40.33,Sub,,0,0,0,,Kini penyebe{\alpha&HFF&}rangan bermula.
+Dialogue: 0,0:00:40.33,0:00:40.38,Sub,,0,0,0,,Kini penyeber{\alpha&HFF&}angan bermula.
+Dialogue: 0,0:00:40.38,0:00:40.43,Sub,,0,0,0,,Kini penyebera{\alpha&HFF&}ngan bermula.
+Dialogue: 0,0:00:40.43,0:00:40.48,Sub,,0,0,0,,Kini penyeberan{\alpha&HFF&}gan bermula.
+Dialogue: 0,0:00:40.48,0:00:40.53,Sub,,0,0,0,,Kini penyeberang{\alpha&HFF&}an bermula.
+Dialogue: 0,0:00:40.53,0:00:40.58,Sub,,0,0,0,,Kini penyeberanga{\alpha&HFF&}n bermula.
+Dialogue: 0,0:00:40.58,0:00:40.63,Sub,,0,0,0,,Kini penyeberangan{\alpha&HFF&} bermula.
+Dialogue: 0,0:00:40.63,0:00:40.73,Sub,,0,0,0,,Kini penyeberangan b{\alpha&HFF&}ermula.
+Dialogue: 0,0:00:40.73,0:00:40.78,Sub,,0,0,0,,Kini penyeberangan be{\alpha&HFF&}rmula.
+Dialogue: 0,0:00:40.78,0:00:40.83,Sub,,0,0,0,,Kini penyeberangan ber{\alpha&HFF&}mula.
+Dialogue: 0,0:00:40.83,0:00:40.88,Sub,,0,0,0,,Kini penyeberangan berm{\alpha&HFF&}ula.
+Dialogue: 0,0:00:40.88,0:00:40.93,Sub,,0,0,0,,Kini penyeberangan bermu{\alpha&HFF&}la.
+Dialogue: 0,0:00:40.93,0:00:40.98,Sub,,0,0,0,,Kini penyeberangan bermul{\alpha&HFF&}a.
+Dialogue: 0,0:00:40.98,0:00:41.03,Sub,,0,0,0,,Kini penyeberangan bermula{\alpha&HFF&}.
+Dialogue: 0,0:00:41.03,0:00:42.56,Sub,,0,0,0,,{\fad(0,180)}Kini penyeberangan bermula.
+Dialogue: 0,0:00:42.55,0:00:42.60,Sub,,0,0,0,,A{\alpha&HFF&}da yang melintas sepantas kilat,
+Dialogue: 0,0:00:42.60,0:00:42.65,Sub,,0,0,0,,Ad{\alpha&HFF&}a yang melintas sepantas kilat,
+Dialogue: 0,0:00:42.65,0:00:42.70,Sub,,0,0,0,,Ada{\alpha&HFF&} yang melintas sepantas kilat,
+Dialogue: 0,0:00:42.70,0:00:42.80,Sub,,0,0,0,,Ada y{\alpha&HFF&}ang melintas sepantas kilat,
+Dialogue: 0,0:00:42.80,0:00:42.85,Sub,,0,0,0,,Ada ya{\alpha&HFF&}ng melintas sepantas kilat,
+Dialogue: 0,0:00:42.85,0:00:42.90,Sub,,0,0,0,,Ada yan{\alpha&HFF&}g melintas sepantas kilat,
+Dialogue: 0,0:00:42.90,0:00:42.95,Sub,,0,0,0,,Ada yang{\alpha&HFF&} melintas sepantas kilat,
+Dialogue: 0,0:00:42.95,0:00:43.05,Sub,,0,0,0,,Ada yang m{\alpha&HFF&}elintas sepantas kilat,
+Dialogue: 0,0:00:43.05,0:00:43.10,Sub,,0,0,0,,Ada yang me{\alpha&HFF&}lintas sepantas kilat,
+Dialogue: 0,0:00:43.10,0:00:43.15,Sub,,0,0,0,,Ada yang mel{\alpha&HFF&}intas sepantas kilat,
+Dialogue: 0,0:00:43.15,0:00:43.20,Sub,,0,0,0,,Ada yang meli{\alpha&HFF&}ntas sepantas kilat,
+Dialogue: 0,0:00:43.20,0:00:43.25,Sub,,0,0,0,,Ada yang melin{\alpha&HFF&}tas sepantas kilat,
+Dialogue: 0,0:00:43.25,0:00:43.30,Sub,,0,0,0,,Ada yang melint{\alpha&HFF&}as sepantas kilat,
+Dialogue: 0,0:00:43.30,0:00:43.35,Sub,,0,0,0,,Ada yang melinta{\alpha&HFF&}s sepantas kilat,
+Dialogue: 0,0:00:43.35,0:00:43.40,Sub,,0,0,0,,Ada yang melintas{\alpha&HFF&} sepantas kilat,
+Dialogue: 0,0:00:43.40,0:00:43.50,Sub,,0,0,0,,Ada yang melintas s{\alpha&HFF&}epantas kilat,
+Dialogue: 0,0:00:43.50,0:00:43.55,Sub,,0,0,0,,Ada yang melintas se{\alpha&HFF&}pantas kilat,
+Dialogue: 0,0:00:43.55,0:00:43.60,Sub,,0,0,0,,Ada yang melintas sep{\alpha&HFF&}antas kilat,
+Dialogue: 0,0:00:43.60,0:00:43.65,Sub,,0,0,0,,Ada yang melintas sepa{\alpha&HFF&}ntas kilat,
+Dialogue: 0,0:00:43.65,0:00:43.70,Sub,,0,0,0,,Ada yang melintas sepan{\alpha&HFF&}tas kilat,
+Dialogue: 0,0:00:43.70,0:00:43.75,Sub,,0,0,0,,Ada yang melintas sepant{\alpha&HFF&}as kilat,
+Dialogue: 0,0:00:43.75,0:00:43.80,Sub,,0,0,0,,Ada yang melintas sepanta{\alpha&HFF&}s kilat,
+Dialogue: 0,0:00:43.80,0:00:43.85,Sub,,0,0,0,,Ada yang melintas sepantas{\alpha&HFF&} kilat,
+Dialogue: 0,0:00:43.85,0:00:43.95,Sub,,0,0,0,,Ada yang melintas sepantas k{\alpha&HFF&}ilat,
+Dialogue: 0,0:00:43.95,0:00:44.00,Sub,,0,0,0,,Ada yang melintas sepantas ki{\alpha&HFF&}lat,
+Dialogue: 0,0:00:44.00,0:00:44.05,Sub,,0,0,0,,Ada yang melintas sepantas kil{\alpha&HFF&}at,
+Dialogue: 0,0:00:44.05,0:00:44.10,Sub,,0,0,0,,Ada yang melintas sepantas kila{\alpha&HFF&}t,
+Dialogue: 0,0:00:44.10,0:00:44.15,Sub,,0,0,0,,Ada yang melintas sepantas kilat{\alpha&HFF&},
+Dialogue: 0,0:00:44.15,0:00:45.36,Sub,,0,0,0,,{\fad(0,180)}Ada yang melintas sepantas kilat,
+Dialogue: 0,0:00:45.35,0:00:45.39,Sub,,0,0,0,,a{\alpha&HFF&}da yang seperti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.39,0:00:45.43,Sub,,0,0,0,,ad{\alpha&HFF&}a yang seperti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.43,0:00:45.47,Sub,,0,0,0,,ada{\alpha&HFF&} yang seperti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.47,0:00:45.56,Sub,,0,0,0,,ada y{\alpha&HFF&}ang seperti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.56,0:00:45.60,Sub,,0,0,0,,ada ya{\alpha&HFF&}ng seperti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.60,0:00:45.64,Sub,,0,0,0,,ada yan{\alpha&HFF&}g seperti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.64,0:00:45.68,Sub,,0,0,0,,ada yang{\alpha&HFF&} seperti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.68,0:00:45.76,Sub,,0,0,0,,ada yang s{\alpha&HFF&}eperti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.76,0:00:45.80,Sub,,0,0,0,,ada yang se{\alpha&HFF&}perti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,ada yang sep{\alpha&HFF&}erti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.85,0:00:45.89,Sub,,0,0,0,,ada yang sepe{\alpha&HFF&}rti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.89,0:00:45.93,Sub,,0,0,0,,ada yang seper{\alpha&HFF&}ti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.93,0:00:45.97,Sub,,0,0,0,,ada yang sepert{\alpha&HFF&}i angin, seperti burung yang terbang,
+Dialogue: 0,0:00:45.97,0:00:46.01,Sub,,0,0,0,,ada yang seperti{\alpha&HFF&} angin, seperti burung yang terbang,
+Dialogue: 0,0:00:46.01,0:00:46.09,Sub,,0,0,0,,ada yang seperti a{\alpha&HFF&}ngin, seperti burung yang terbang,
+Dialogue: 0,0:00:46.09,0:00:46.14,Sub,,0,0,0,,ada yang seperti an{\alpha&HFF&}gin, seperti burung yang terbang,
+Dialogue: 0,0:00:46.14,0:00:46.18,Sub,,0,0,0,,ada yang seperti ang{\alpha&HFF&}in, seperti burung yang terbang,
+Dialogue: 0,0:00:46.18,0:00:46.22,Sub,,0,0,0,,ada yang seperti angi{\alpha&HFF&}n, seperti burung yang terbang,
+Dialogue: 0,0:00:46.22,0:00:46.26,Sub,,0,0,0,,ada yang seperti angin{\alpha&HFF&}, seperti burung yang terbang,
+Dialogue: 0,0:00:46.26,0:00:46.30,Sub,,0,0,0,,ada yang seperti angin,{\alpha&HFF&} seperti burung yang terbang,
+Dialogue: 0,0:00:46.30,0:00:46.38,Sub,,0,0,0,,ada yang seperti angin, s{\alpha&HFF&}eperti burung yang terbang,
+Dialogue: 0,0:00:46.38,0:00:46.43,Sub,,0,0,0,,ada yang seperti angin, se{\alpha&HFF&}perti burung yang terbang,
+Dialogue: 0,0:00:46.43,0:00:46.47,Sub,,0,0,0,,ada yang seperti angin, sep{\alpha&HFF&}erti burung yang terbang,
+Dialogue: 0,0:00:46.47,0:00:46.51,Sub,,0,0,0,,ada yang seperti angin, sepe{\alpha&HFF&}rti burung yang terbang,
+Dialogue: 0,0:00:46.51,0:00:46.55,Sub,,0,0,0,,ada yang seperti angin, seper{\alpha&HFF&}ti burung yang terbang,
+Dialogue: 0,0:00:46.55,0:00:46.59,Sub,,0,0,0,,ada yang seperti angin, sepert{\alpha&HFF&}i burung yang terbang,
+Dialogue: 0,0:00:46.59,0:00:46.63,Sub,,0,0,0,,ada yang seperti angin, seperti{\alpha&HFF&} burung yang terbang,
+Dialogue: 0,0:00:46.63,0:00:46.71,Sub,,0,0,0,,ada yang seperti angin, seperti b{\alpha&HFF&}urung yang terbang,
+Dialogue: 0,0:00:46.71,0:00:46.76,Sub,,0,0,0,,ada yang seperti angin, seperti bu{\alpha&HFF&}rung yang terbang,
+Dialogue: 0,0:00:46.76,0:00:46.80,Sub,,0,0,0,,ada yang seperti angin, seperti bur{\alpha&HFF&}ung yang terbang,
+Dialogue: 0,0:00:46.80,0:00:46.84,Sub,,0,0,0,,ada yang seperti angin, seperti buru{\alpha&HFF&}ng yang terbang,
+Dialogue: 0,0:00:46.84,0:00:46.88,Sub,,0,0,0,,ada yang seperti angin, seperti burun{\alpha&HFF&}g yang terbang,
+Dialogue: 0,0:00:46.88,0:00:46.92,Sub,,0,0,0,,ada yang seperti angin, seperti burung{\alpha&HFF&} yang terbang,
+Dialogue: 0,0:00:46.92,0:00:47.00,Sub,,0,0,0,,ada yang seperti angin, seperti burung y{\alpha&HFF&}ang terbang,
+Dialogue: 0,0:00:47.00,0:00:47.05,Sub,,0,0,0,,ada yang seperti angin, seperti burung ya{\alpha&HFF&}ng terbang,
+Dialogue: 0,0:00:47.05,0:00:47.09,Sub,,0,0,0,,ada yang seperti angin, seperti burung yan{\alpha&HFF&}g terbang,
+Dialogue: 0,0:00:47.09,0:00:47.13,Sub,,0,0,0,,ada yang seperti angin, seperti burung yang{\alpha&HFF&} terbang,
+Dialogue: 0,0:00:47.13,0:00:47.21,Sub,,0,0,0,,ada yang seperti angin, seperti burung yang t{\alpha&HFF&}erbang,
+Dialogue: 0,0:00:47.21,0:00:47.25,Sub,,0,0,0,,ada yang seperti angin, seperti burung yang te{\alpha&HFF&}rbang,
+Dialogue: 0,0:00:47.25,0:00:47.29,Sub,,0,0,0,,ada yang seperti angin, seperti burung yang ter{\alpha&HFF&}bang,
+Dialogue: 0,0:00:47.29,0:00:47.34,Sub,,0,0,0,,ada yang seperti angin, seperti burung yang terb{\alpha&HFF&}ang,
+Dialogue: 0,0:00:47.34,0:00:47.38,Sub,,0,0,0,,ada yang seperti angin, seperti burung yang terba{\alpha&HFF&}ng,
+Dialogue: 0,0:00:47.38,0:00:47.42,Sub,,0,0,0,,ada yang seperti angin, seperti burung yang terban{\alpha&HFF&}g,
+Dialogue: 0,0:00:47.42,0:00:47.46,Sub,,0,0,0,,ada yang seperti angin, seperti burung yang terbang{\alpha&HFF&},
+Dialogue: 0,0:00:47.46,0:00:48.44,Sub,,0,0,0,,{\fad(0,180)}ada yang seperti angin, seperti burung yang terbang,
+Dialogue: 0,0:00:48.43,0:00:48.47,Sub,,0,0,0,,s{\alpha&HFF&}eperti kuda atau unta yang laju.
+Dialogue: 0,0:00:48.47,0:00:48.51,Sub,,0,0,0,,se{\alpha&HFF&}perti kuda atau unta yang laju.
+Dialogue: 0,0:00:48.51,0:00:48.55,Sub,,0,0,0,,sep{\alpha&HFF&}erti kuda atau unta yang laju.
+Dialogue: 0,0:00:48.55,0:00:48.59,Sub,,0,0,0,,sepe{\alpha&HFF&}rti kuda atau unta yang laju.
+Dialogue: 0,0:00:48.59,0:00:48.63,Sub,,0,0,0,,seper{\alpha&HFF&}ti kuda atau unta yang laju.
+Dialogue: 0,0:00:48.63,0:00:48.67,Sub,,0,0,0,,sepert{\alpha&HFF&}i kuda atau unta yang laju.
+Dialogue: 0,0:00:48.67,0:00:48.71,Sub,,0,0,0,,seperti{\alpha&HFF&} kuda atau unta yang laju.
+Dialogue: 0,0:00:48.71,0:00:48.78,Sub,,0,0,0,,seperti k{\alpha&HFF&}uda atau unta yang laju.
+Dialogue: 0,0:00:48.78,0:00:48.82,Sub,,0,0,0,,seperti ku{\alpha&HFF&}da atau unta yang laju.
+Dialogue: 0,0:00:48.82,0:00:48.86,Sub,,0,0,0,,seperti kud{\alpha&HFF&}a atau unta yang laju.
+Dialogue: 0,0:00:48.86,0:00:48.90,Sub,,0,0,0,,seperti kuda{\alpha&HFF&} atau unta yang laju.
+Dialogue: 0,0:00:48.90,0:00:48.98,Sub,,0,0,0,,seperti kuda a{\alpha&HFF&}tau unta yang laju.
+Dialogue: 0,0:00:48.98,0:00:49.02,Sub,,0,0,0,,seperti kuda at{\alpha&HFF&}au unta yang laju.
+Dialogue: 0,0:00:49.02,0:00:49.06,Sub,,0,0,0,,seperti kuda ata{\alpha&HFF&}u unta yang laju.
+Dialogue: 0,0:00:49.06,0:00:49.10,Sub,,0,0,0,,seperti kuda atau{\alpha&HFF&} unta yang laju.
+Dialogue: 0,0:00:49.10,0:00:49.18,Sub,,0,0,0,,seperti kuda atau u{\alpha&HFF&}nta yang laju.
+Dialogue: 0,0:00:49.18,0:00:49.22,Sub,,0,0,0,,seperti kuda atau un{\alpha&HFF&}ta yang laju.
+Dialogue: 0,0:00:49.22,0:00:49.26,Sub,,0,0,0,,seperti kuda atau unt{\alpha&HFF&}a yang laju.
+Dialogue: 0,0:00:49.26,0:00:49.30,Sub,,0,0,0,,seperti kuda atau unta{\alpha&HFF&} yang laju.
+Dialogue: 0,0:00:49.30,0:00:49.38,Sub,,0,0,0,,seperti kuda atau unta y{\alpha&HFF&}ang laju.
+Dialogue: 0,0:00:49.38,0:00:49.42,Sub,,0,0,0,,seperti kuda atau unta ya{\alpha&HFF&}ng laju.
+Dialogue: 0,0:00:49.42,0:00:49.45,Sub,,0,0,0,,seperti kuda atau unta yan{\alpha&HFF&}g laju.
+Dialogue: 0,0:00:49.45,0:00:49.49,Sub,,0,0,0,,seperti kuda atau unta yang{\alpha&HFF&} laju.
+Dialogue: 0,0:00:49.49,0:00:49.57,Sub,,0,0,0,,seperti kuda atau unta yang l{\alpha&HFF&}aju.
+Dialogue: 0,0:00:49.57,0:00:49.61,Sub,,0,0,0,,seperti kuda atau unta yang la{\alpha&HFF&}ju.
+Dialogue: 0,0:00:49.61,0:00:49.65,Sub,,0,0,0,,seperti kuda atau unta yang laj{\alpha&HFF&}u.
+Dialogue: 0,0:00:49.65,0:00:49.69,Sub,,0,0,0,,seperti kuda atau unta yang laju{\alpha&HFF&}.
+Dialogue: 0,0:00:49.69,0:00:50.86,Sub,,0,0,0,,{\fad(0,180)}seperti kuda atau unta yang laju.
+Dialogue: 0,0:00:50.85,0:00:50.90,Sub,,0,0,0,,A{\alpha&HFF&}da yang selamat sepenuhnya.
+Dialogue: 0,0:00:50.90,0:00:50.95,Sub,,0,0,0,,Ad{\alpha&HFF&}a yang selamat sepenuhnya.
+Dialogue: 0,0:00:50.95,0:00:51.00,Sub,,0,0,0,,Ada{\alpha&HFF&} yang selamat sepenuhnya.
+Dialogue: 0,0:00:51.00,0:00:51.09,Sub,,0,0,0,,Ada y{\alpha&HFF&}ang selamat sepenuhnya.
+Dialogue: 0,0:00:51.09,0:00:51.14,Sub,,0,0,0,,Ada ya{\alpha&HFF&}ng selamat sepenuhnya.
+Dialogue: 0,0:00:51.14,0:00:51.19,Sub,,0,0,0,,Ada yan{\alpha&HFF&}g selamat sepenuhnya.
+Dialogue: 0,0:00:51.19,0:00:51.24,Sub,,0,0,0,,Ada yang{\alpha&HFF&} selamat sepenuhnya.
+Dialogue: 0,0:00:51.24,0:00:51.34,Sub,,0,0,0,,Ada yang s{\alpha&HFF&}elamat sepenuhnya.
+Dialogue: 0,0:00:51.34,0:00:51.39,Sub,,0,0,0,,Ada yang se{\alpha&HFF&}lamat sepenuhnya.
+Dialogue: 0,0:00:51.39,0:00:51.44,Sub,,0,0,0,,Ada yang sel{\alpha&HFF&}amat sepenuhnya.
+Dialogue: 0,0:00:51.44,0:00:51.49,Sub,,0,0,0,,Ada yang sela{\alpha&HFF&}mat sepenuhnya.
+Dialogue: 0,0:00:51.49,0:00:51.53,Sub,,0,0,0,,Ada yang selam{\alpha&HFF&}at sepenuhnya.
+Dialogue: 0,0:00:51.53,0:00:51.58,Sub,,0,0,0,,Ada yang selama{\alpha&HFF&}t sepenuhnya.
+Dialogue: 0,0:00:51.58,0:00:51.63,Sub,,0,0,0,,Ada yang selamat{\alpha&HFF&} sepenuhnya.
+Dialogue: 0,0:00:51.63,0:00:51.73,Sub,,0,0,0,,Ada yang selamat s{\alpha&HFF&}epenuhnya.
+Dialogue: 0,0:00:51.73,0:00:51.78,Sub,,0,0,0,,Ada yang selamat se{\alpha&HFF&}penuhnya.
+Dialogue: 0,0:00:51.78,0:00:51.83,Sub,,0,0,0,,Ada yang selamat sep{\alpha&HFF&}enuhnya.
+Dialogue: 0,0:00:51.83,0:00:51.88,Sub,,0,0,0,,Ada yang selamat sepe{\alpha&HFF&}nuhnya.
+Dialogue: 0,0:00:51.88,0:00:51.93,Sub,,0,0,0,,Ada yang selamat sepen{\alpha&HFF&}uhnya.
+Dialogue: 0,0:00:51.93,0:00:51.97,Sub,,0,0,0,,Ada yang selamat sepenu{\alpha&HFF&}hnya.
+Dialogue: 0,0:00:51.97,0:00:52.02,Sub,,0,0,0,,Ada yang selamat sepenuh{\alpha&HFF&}nya.
+Dialogue: 0,0:00:52.02,0:00:52.07,Sub,,0,0,0,,Ada yang selamat sepenuhn{\alpha&HFF&}ya.
+Dialogue: 0,0:00:52.07,0:00:52.12,Sub,,0,0,0,,Ada yang selamat sepenuhny{\alpha&HFF&}a.
+Dialogue: 0,0:00:52.12,0:00:52.17,Sub,,0,0,0,,Ada yang selamat sepenuhnya{\alpha&HFF&}.
+Dialogue: 0,0:00:52.17,0:00:53.30,Sub,,0,0,0,,{\fad(0,180)}Ada yang selamat sepenuhnya.
+Dialogue: 0,0:00:53.29,0:00:53.33,Sub,,0,0,0,,A{\alpha&HFF&}da yang tersangkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.33,0:00:53.37,Sub,,0,0,0,,Ad{\alpha&HFF&}a yang tersangkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.37,0:00:53.41,Sub,,0,0,0,,Ada{\alpha&HFF&} yang tersangkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.41,0:00:53.49,Sub,,0,0,0,,Ada y{\alpha&HFF&}ang tersangkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.49,0:00:53.53,Sub,,0,0,0,,Ada ya{\alpha&HFF&}ng tersangkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.53,0:00:53.57,Sub,,0,0,0,,Ada yan{\alpha&HFF&}g tersangkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.57,0:00:53.62,Sub,,0,0,0,,Ada yang{\alpha&HFF&} tersangkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.62,0:00:53.70,Sub,,0,0,0,,Ada yang t{\alpha&HFF&}ersangkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.70,0:00:53.74,Sub,,0,0,0,,Ada yang te{\alpha&HFF&}rsangkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.74,0:00:53.78,Sub,,0,0,0,,Ada yang ter{\alpha&HFF&}sangkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.78,0:00:53.82,Sub,,0,0,0,,Ada yang ters{\alpha&HFF&}angkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.82,0:00:53.86,Sub,,0,0,0,,Ada yang tersa{\alpha&HFF&}ngkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.86,0:00:53.90,Sub,,0,0,0,,Ada yang tersan{\alpha&HFF&}gkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.90,0:00:53.94,Sub,,0,0,0,,Ada yang tersang{\alpha&HFF&}kut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.94,0:00:53.98,Sub,,0,0,0,,Ada yang tersangk{\alpha&HFF&}ut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:53.98,0:00:54.02,Sub,,0,0,0,,Ada yang tersangku{\alpha&HFF&}t, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:54.02,0:00:54.06,Sub,,0,0,0,,Ada yang tersangkut{\alpha&HFF&}, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:54.06,0:00:54.10,Sub,,0,0,0,,Ada yang tersangkut,{\alpha&HFF&} lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:54.10,0:00:54.18,Sub,,0,0,0,,Ada yang tersangkut, l{\alpha&HFF&}alu dilepaskan dengan calar.
+Dialogue: 0,0:00:54.18,0:00:54.22,Sub,,0,0,0,,Ada yang tersangkut, la{\alpha&HFF&}lu dilepaskan dengan calar.
+Dialogue: 0,0:00:54.22,0:00:54.27,Sub,,0,0,0,,Ada yang tersangkut, lal{\alpha&HFF&}u dilepaskan dengan calar.
+Dialogue: 0,0:00:54.27,0:00:54.31,Sub,,0,0,0,,Ada yang tersangkut, lalu{\alpha&HFF&} dilepaskan dengan calar.
+Dialogue: 0,0:00:54.31,0:00:54.39,Sub,,0,0,0,,Ada yang tersangkut, lalu d{\alpha&HFF&}ilepaskan dengan calar.
+Dialogue: 0,0:00:54.39,0:00:54.43,Sub,,0,0,0,,Ada yang tersangkut, lalu di{\alpha&HFF&}lepaskan dengan calar.
+Dialogue: 0,0:00:54.43,0:00:54.47,Sub,,0,0,0,,Ada yang tersangkut, lalu dil{\alpha&HFF&}epaskan dengan calar.
+Dialogue: 0,0:00:54.47,0:00:54.51,Sub,,0,0,0,,Ada yang tersangkut, lalu dile{\alpha&HFF&}paskan dengan calar.
+Dialogue: 0,0:00:54.51,0:00:54.55,Sub,,0,0,0,,Ada yang tersangkut, lalu dilep{\alpha&HFF&}askan dengan calar.
+Dialogue: 0,0:00:54.55,0:00:54.59,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepa{\alpha&HFF&}skan dengan calar.
+Dialogue: 0,0:00:54.59,0:00:54.63,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepas{\alpha&HFF&}kan dengan calar.
+Dialogue: 0,0:00:54.63,0:00:54.67,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepask{\alpha&HFF&}an dengan calar.
+Dialogue: 0,0:00:54.67,0:00:54.71,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaska{\alpha&HFF&}n dengan calar.
+Dialogue: 0,0:00:54.71,0:00:54.75,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaskan{\alpha&HFF&} dengan calar.
+Dialogue: 0,0:00:54.75,0:00:54.83,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaskan d{\alpha&HFF&}engan calar.
+Dialogue: 0,0:00:54.83,0:00:54.87,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaskan de{\alpha&HFF&}ngan calar.
+Dialogue: 0,0:00:54.87,0:00:54.92,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaskan den{\alpha&HFF&}gan calar.
+Dialogue: 0,0:00:54.92,0:00:54.96,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaskan deng{\alpha&HFF&}an calar.
+Dialogue: 0,0:00:54.96,0:00:55.00,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaskan denga{\alpha&HFF&}n calar.
+Dialogue: 0,0:00:55.00,0:00:55.04,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaskan dengan{\alpha&HFF&} calar.
+Dialogue: 0,0:00:55.04,0:00:55.12,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaskan dengan c{\alpha&HFF&}alar.
+Dialogue: 0,0:00:55.12,0:00:55.16,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaskan dengan ca{\alpha&HFF&}lar.
+Dialogue: 0,0:00:55.16,0:00:55.20,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaskan dengan cal{\alpha&HFF&}ar.
+Dialogue: 0,0:00:55.20,0:00:55.24,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaskan dengan cala{\alpha&HFF&}r.
+Dialogue: 0,0:00:55.24,0:00:55.28,Sub,,0,0,0,,Ada yang tersangkut, lalu dilepaskan dengan calar{\alpha&HFF&}.
+Dialogue: 0,0:00:55.28,0:00:56.76,Sub,,0,0,0,,{\fad(0,180)}Ada yang tersangkut, lalu dilepaskan dengan calar.
+Dialogue: 0,0:00:56.75,0:00:56.80,Sub,,0,0,0,,A{\alpha&HFF&}da yang jatuh.
+Dialogue: 0,0:00:56.80,0:00:56.85,Sub,,0,0,0,,Ad{\alpha&HFF&}a yang jatuh.
+Dialogue: 0,0:00:56.85,0:00:56.90,Sub,,0,0,0,,Ada{\alpha&HFF&} yang jatuh.
+Dialogue: 0,0:00:56.90,0:00:57.00,Sub,,0,0,0,,Ada y{\alpha&HFF&}ang jatuh.
+Dialogue: 0,0:00:57.00,0:00:57.05,Sub,,0,0,0,,Ada ya{\alpha&HFF&}ng jatuh.
+Dialogue: 0,0:00:57.05,0:00:57.10,Sub,,0,0,0,,Ada yan{\alpha&HFF&}g jatuh.
+Dialogue: 0,0:00:57.10,0:00:57.15,Sub,,0,0,0,,Ada yang{\alpha&HFF&} jatuh.
+Dialogue: 0,0:00:57.15,0:00:57.25,Sub,,0,0,0,,Ada yang j{\alpha&HFF&}atuh.
+Dialogue: 0,0:00:57.25,0:00:57.30,Sub,,0,0,0,,Ada yang ja{\alpha&HFF&}tuh.
+Dialogue: 0,0:00:57.30,0:00:57.35,Sub,,0,0,0,,Ada yang jat{\alpha&HFF&}uh.
+Dialogue: 0,0:00:57.35,0:00:57.40,Sub,,0,0,0,,Ada yang jatu{\alpha&HFF&}h.
+Dialogue: 0,0:00:57.40,0:00:57.45,Sub,,0,0,0,,Ada yang jatuh{\alpha&HFF&}.
+Dialogue: 0,0:00:57.45,0:00:59.26,Sub,,0,0,0,,{\fad(0,180)}Ada yang jatuh.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,D{\alpha&HFF&}i sepanjang titian, doa para nabi:
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Di{\alpha&HFF&} sepanjang titian, doa para nabi:
+Dialogue: 0,0:00:59.35,0:00:59.45,Sub,,0,0,0,,Di s{\alpha&HFF&}epanjang titian, doa para nabi:
+Dialogue: 0,0:00:59.45,0:00:59.50,Sub,,0,0,0,,Di se{\alpha&HFF&}panjang titian, doa para nabi:
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Di sep{\alpha&HFF&}anjang titian, doa para nabi:
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Di sepa{\alpha&HFF&}njang titian, doa para nabi:
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Di sepan{\alpha&HFF&}jang titian, doa para nabi:
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Di sepanj{\alpha&HFF&}ang titian, doa para nabi:
+Dialogue: 0,0:00:59.70,0:00:59.75,Sub,,0,0,0,,Di sepanja{\alpha&HFF&}ng titian, doa para nabi:
+Dialogue: 0,0:00:59.75,0:00:59.80,Sub,,0,0,0,,Di sepanjan{\alpha&HFF&}g titian, doa para nabi:
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Di sepanjang{\alpha&HFF&} titian, doa para nabi:
+Dialogue: 0,0:00:59.85,0:00:59.95,Sub,,0,0,0,,Di sepanjang t{\alpha&HFF&}itian, doa para nabi:
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Di sepanjang ti{\alpha&HFF&}tian, doa para nabi:
+Dialogue: 0,0:01:00.00,0:01:00.05,Sub,,0,0,0,,Di sepanjang tit{\alpha&HFF&}ian, doa para nabi:
+Dialogue: 0,0:01:00.05,0:01:00.10,Sub,,0,0,0,,Di sepanjang titi{\alpha&HFF&}an, doa para nabi:
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Di sepanjang titia{\alpha&HFF&}n, doa para nabi:
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Di sepanjang titian{\alpha&HFF&}, doa para nabi:
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Di sepanjang titian,{\alpha&HFF&} doa para nabi:
+Dialogue: 0,0:01:00.25,0:01:00.35,Sub,,0,0,0,,Di sepanjang titian, d{\alpha&HFF&}oa para nabi:
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Di sepanjang titian, do{\alpha&HFF&}a para nabi:
+Dialogue: 0,0:01:00.40,0:01:00.45,Sub,,0,0,0,,Di sepanjang titian, doa{\alpha&HFF&} para nabi:
+Dialogue: 0,0:01:00.45,0:01:00.55,Sub,,0,0,0,,Di sepanjang titian, doa p{\alpha&HFF&}ara nabi:
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Di sepanjang titian, doa pa{\alpha&HFF&}ra nabi:
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Di sepanjang titian, doa par{\alpha&HFF&}a nabi:
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Di sepanjang titian, doa para{\alpha&HFF&} nabi:
+Dialogue: 0,0:01:00.70,0:01:00.80,Sub,,0,0,0,,Di sepanjang titian, doa para n{\alpha&HFF&}abi:
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Di sepanjang titian, doa para na{\alpha&HFF&}bi:
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Di sepanjang titian, doa para nab{\alpha&HFF&}i:
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Di sepanjang titian, doa para nabi{\alpha&HFF&}:
+Dialogue: 0,0:01:00.95,0:01:02.42,Sub,,0,0,0,,{\fad(0,180)}Di sepanjang titian, doa para nabi:
+Dialogue: 0,0:01:02.41,0:01:02.46,Sub,,0,0,0,,Y{\alpha&HFF&}a Allah, selamatkanlah.
+Dialogue: 0,0:01:02.46,0:01:02.50,Sub,,0,0,0,,Ya{\alpha&HFF&} Allah, selamatkanlah.
+Dialogue: 0,0:01:02.50,0:01:02.59,Sub,,0,0,0,,Ya A{\alpha&HFF&}llah, selamatkanlah.
+Dialogue: 0,0:01:02.59,0:01:02.64,Sub,,0,0,0,,Ya Al{\alpha&HFF&}lah, selamatkanlah.
+Dialogue: 0,0:01:02.64,0:01:02.68,Sub,,0,0,0,,Ya All{\alpha&HFF&}ah, selamatkanlah.
+Dialogue: 0,0:01:02.68,0:01:02.73,Sub,,0,0,0,,Ya Alla{\alpha&HFF&}h, selamatkanlah.
+Dialogue: 0,0:01:02.73,0:01:02.78,Sub,,0,0,0,,Ya Allah{\alpha&HFF&}, selamatkanlah.
+Dialogue: 0,0:01:02.78,0:01:02.82,Sub,,0,0,0,,Ya Allah,{\alpha&HFF&} selamatkanlah.
+Dialogue: 0,0:01:02.82,0:01:02.91,Sub,,0,0,0,,Ya Allah, s{\alpha&HFF&}elamatkanlah.
+Dialogue: 0,0:01:02.91,0:01:02.96,Sub,,0,0,0,,Ya Allah, se{\alpha&HFF&}lamatkanlah.
+Dialogue: 0,0:01:02.96,0:01:03.00,Sub,,0,0,0,,Ya Allah, sel{\alpha&HFF&}amatkanlah.
+Dialogue: 0,0:01:03.00,0:01:03.05,Sub,,0,0,0,,Ya Allah, sela{\alpha&HFF&}matkanlah.
+Dialogue: 0,0:01:03.05,0:01:03.10,Sub,,0,0,0,,Ya Allah, selam{\alpha&HFF&}atkanlah.
+Dialogue: 0,0:01:03.10,0:01:03.14,Sub,,0,0,0,,Ya Allah, selama{\alpha&HFF&}tkanlah.
+Dialogue: 0,0:01:03.14,0:01:03.19,Sub,,0,0,0,,Ya Allah, selamat{\alpha&HFF&}kanlah.
+Dialogue: 0,0:01:03.19,0:01:03.23,Sub,,0,0,0,,Ya Allah, selamatk{\alpha&HFF&}anlah.
+Dialogue: 0,0:01:03.23,0:01:03.28,Sub,,0,0,0,,Ya Allah, selamatka{\alpha&HFF&}nlah.
+Dialogue: 0,0:01:03.28,0:01:03.32,Sub,,0,0,0,,Ya Allah, selamatkan{\alpha&HFF&}lah.
+Dialogue: 0,0:01:03.32,0:01:03.37,Sub,,0,0,0,,Ya Allah, selamatkanl{\alpha&HFF&}ah.
+Dialogue: 0,0:01:03.37,0:01:03.42,Sub,,0,0,0,,Ya Allah, selamatkanla{\alpha&HFF&}h.
+Dialogue: 0,0:01:03.42,0:01:03.46,Sub,,0,0,0,,Ya Allah, selamatkanlah{\alpha&HFF&}.
+Dialogue: 0,0:01:03.46,0:01:04.16,Sub,,0,0,0,,{\fad(0,180)}Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:04.15,0:01:04.20,Sub,,0,0,0,,Y{\alpha&HFF&}a Allah, selamatkanlah.
+Dialogue: 0,0:01:04.20,0:01:04.25,Sub,,0,0,0,,Ya{\alpha&HFF&} Allah, selamatkanlah.
+Dialogue: 0,0:01:04.25,0:01:04.34,Sub,,0,0,0,,Ya A{\alpha&HFF&}llah, selamatkanlah.
+Dialogue: 0,0:01:04.34,0:01:04.39,Sub,,0,0,0,,Ya Al{\alpha&HFF&}lah, selamatkanlah.
+Dialogue: 0,0:01:04.39,0:01:04.44,Sub,,0,0,0,,Ya All{\alpha&HFF&}ah, selamatkanlah.
+Dialogue: 0,0:01:04.44,0:01:04.48,Sub,,0,0,0,,Ya Alla{\alpha&HFF&}h, selamatkanlah.
+Dialogue: 0,0:01:04.48,0:01:04.53,Sub,,0,0,0,,Ya Allah{\alpha&HFF&}, selamatkanlah.
+Dialogue: 0,0:01:04.53,0:01:04.58,Sub,,0,0,0,,Ya Allah,{\alpha&HFF&} selamatkanlah.
+Dialogue: 0,0:01:04.58,0:01:04.68,Sub,,0,0,0,,Ya Allah, s{\alpha&HFF&}elamatkanlah.
+Dialogue: 0,0:01:04.68,0:01:04.72,Sub,,0,0,0,,Ya Allah, se{\alpha&HFF&}lamatkanlah.
+Dialogue: 0,0:01:04.72,0:01:04.77,Sub,,0,0,0,,Ya Allah, sel{\alpha&HFF&}amatkanlah.
+Dialogue: 0,0:01:04.77,0:01:04.82,Sub,,0,0,0,,Ya Allah, sela{\alpha&HFF&}matkanlah.
+Dialogue: 0,0:01:04.82,0:01:04.87,Sub,,0,0,0,,Ya Allah, selam{\alpha&HFF&}atkanlah.
+Dialogue: 0,0:01:04.87,0:01:04.92,Sub,,0,0,0,,Ya Allah, selama{\alpha&HFF&}tkanlah.
+Dialogue: 0,0:01:04.92,0:01:04.96,Sub,,0,0,0,,Ya Allah, selamat{\alpha&HFF&}kanlah.
+Dialogue: 0,0:01:04.96,0:01:05.01,Sub,,0,0,0,,Ya Allah, selamatk{\alpha&HFF&}anlah.
+Dialogue: 0,0:01:05.01,0:01:05.06,Sub,,0,0,0,,Ya Allah, selamatka{\alpha&HFF&}nlah.
+Dialogue: 0,0:01:05.06,0:01:05.11,Sub,,0,0,0,,Ya Allah, selamatkan{\alpha&HFF&}lah.
+Dialogue: 0,0:01:05.11,0:01:05.15,Sub,,0,0,0,,Ya Allah, selamatkanl{\alpha&HFF&}ah.
+Dialogue: 0,0:01:05.15,0:01:05.20,Sub,,0,0,0,,Ya Allah, selamatkanla{\alpha&HFF&}h.
+Dialogue: 0,0:01:05.20,0:01:05.25,Sub,,0,0,0,,Ya Allah, selamatkanlah{\alpha&HFF&}.
+Dialogue: 0,0:01:05.25,0:01:06.32,Sub,,0,0,0,,{\fad(0,180)}Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:06.31,0:01:06.35,Sub,,0,0,0,,H{\alpha&HFF&}adis menyebut, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.35,0:01:06.40,Sub,,0,0,0,,Ha{\alpha&HFF&}dis menyebut, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.40,0:01:06.44,Sub,,0,0,0,,Had{\alpha&HFF&}is menyebut, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.44,0:01:06.49,Sub,,0,0,0,,Hadi{\alpha&HFF&}s menyebut, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.49,0:01:06.53,Sub,,0,0,0,,Hadis{\alpha&HFF&} menyebut, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.53,0:01:06.62,Sub,,0,0,0,,Hadis m{\alpha&HFF&}enyebut, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.62,0:01:06.67,Sub,,0,0,0,,Hadis me{\alpha&HFF&}nyebut, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.67,0:01:06.71,Sub,,0,0,0,,Hadis men{\alpha&HFF&}yebut, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.71,0:01:06.76,Sub,,0,0,0,,Hadis meny{\alpha&HFF&}ebut, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.76,0:01:06.80,Sub,,0,0,0,,Hadis menye{\alpha&HFF&}but, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.80,0:01:06.85,Sub,,0,0,0,,Hadis menyeb{\alpha&HFF&}ut, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.85,0:01:06.89,Sub,,0,0,0,,Hadis menyebu{\alpha&HFF&}t, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.89,0:01:06.94,Sub,,0,0,0,,Hadis menyebut{\alpha&HFF&}, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.94,0:01:06.98,Sub,,0,0,0,,Hadis menyebut,{\alpha&HFF&} pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:06.98,0:01:07.07,Sub,,0,0,0,,Hadis menyebut, p{\alpha&HFF&}engait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.07,0:01:07.12,Sub,,0,0,0,,Hadis menyebut, pe{\alpha&HFF&}ngait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.12,0:01:07.16,Sub,,0,0,0,,Hadis menyebut, pen{\alpha&HFF&}gait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.16,0:01:07.21,Sub,,0,0,0,,Hadis menyebut, peng{\alpha&HFF&}ait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.21,0:01:07.25,Sub,,0,0,0,,Hadis menyebut, penga{\alpha&HFF&}it itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.25,0:01:07.30,Sub,,0,0,0,,Hadis menyebut, pengai{\alpha&HFF&}t itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.30,0:01:07.34,Sub,,0,0,0,,Hadis menyebut, pengait{\alpha&HFF&} itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.34,0:01:07.43,Sub,,0,0,0,,Hadis menyebut, pengait i{\alpha&HFF&}tu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.43,0:01:07.48,Sub,,0,0,0,,Hadis menyebut, pengait it{\alpha&HFF&}u menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.48,0:01:07.52,Sub,,0,0,0,,Hadis menyebut, pengait itu{\alpha&HFF&} menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.52,0:01:07.61,Sub,,0,0,0,,Hadis menyebut, pengait itu m{\alpha&HFF&}enyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.61,0:01:07.66,Sub,,0,0,0,,Hadis menyebut, pengait itu me{\alpha&HFF&}nyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.66,0:01:07.70,Sub,,0,0,0,,Hadis menyebut, pengait itu men{\alpha&HFF&}yambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.70,0:01:07.75,Sub,,0,0,0,,Hadis menyebut, pengait itu meny{\alpha&HFF&}ambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.75,0:01:07.79,Sub,,0,0,0,,Hadis menyebut, pengait itu menya{\alpha&HFF&}mbar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.79,0:01:07.84,Sub,,0,0,0,,Hadis menyebut, pengait itu menyam{\alpha&HFF&}bar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.84,0:01:07.88,Sub,,0,0,0,,Hadis menyebut, pengait itu menyamb{\alpha&HFF&}ar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.88,0:01:07.93,Sub,,0,0,0,,Hadis menyebut, pengait itu menyamba{\alpha&HFF&}r manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.93,0:01:07.97,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar{\alpha&HFF&} manusia mengikut amalan mereka.
+Dialogue: 0,0:01:07.97,0:01:08.06,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar m{\alpha&HFF&}anusia mengikut amalan mereka.
+Dialogue: 0,0:01:08.06,0:01:08.11,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar ma{\alpha&HFF&}nusia mengikut amalan mereka.
+Dialogue: 0,0:01:08.11,0:01:08.15,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar man{\alpha&HFF&}usia mengikut amalan mereka.
+Dialogue: 0,0:01:08.15,0:01:08.20,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manu{\alpha&HFF&}sia mengikut amalan mereka.
+Dialogue: 0,0:01:08.20,0:01:08.24,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manus{\alpha&HFF&}ia mengikut amalan mereka.
+Dialogue: 0,0:01:08.24,0:01:08.29,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusi{\alpha&HFF&}a mengikut amalan mereka.
+Dialogue: 0,0:01:08.29,0:01:08.33,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia{\alpha&HFF&} mengikut amalan mereka.
+Dialogue: 0,0:01:08.33,0:01:08.42,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia m{\alpha&HFF&}engikut amalan mereka.
+Dialogue: 0,0:01:08.42,0:01:08.47,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia me{\alpha&HFF&}ngikut amalan mereka.
+Dialogue: 0,0:01:08.47,0:01:08.51,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia men{\alpha&HFF&}gikut amalan mereka.
+Dialogue: 0,0:01:08.51,0:01:08.56,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia meng{\alpha&HFF&}ikut amalan mereka.
+Dialogue: 0,0:01:08.56,0:01:08.60,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengi{\alpha&HFF&}kut amalan mereka.
+Dialogue: 0,0:01:08.60,0:01:08.65,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengik{\alpha&HFF&}ut amalan mereka.
+Dialogue: 0,0:01:08.65,0:01:08.69,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengiku{\alpha&HFF&}t amalan mereka.
+Dialogue: 0,0:01:08.69,0:01:08.74,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut{\alpha&HFF&} amalan mereka.
+Dialogue: 0,0:01:08.74,0:01:08.83,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut a{\alpha&HFF&}malan mereka.
+Dialogue: 0,0:01:08.83,0:01:08.87,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut am{\alpha&HFF&}alan mereka.
+Dialogue: 0,0:01:08.87,0:01:08.92,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut ama{\alpha&HFF&}lan mereka.
+Dialogue: 0,0:01:08.92,0:01:08.96,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut amal{\alpha&HFF&}an mereka.
+Dialogue: 0,0:01:08.96,0:01:09.01,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut amala{\alpha&HFF&}n mereka.
+Dialogue: 0,0:01:09.01,0:01:09.05,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut amalan{\alpha&HFF&} mereka.
+Dialogue: 0,0:01:09.05,0:01:09.14,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut amalan m{\alpha&HFF&}ereka.
+Dialogue: 0,0:01:09.14,0:01:09.19,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut amalan me{\alpha&HFF&}reka.
+Dialogue: 0,0:01:09.19,0:01:09.23,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut amalan mer{\alpha&HFF&}eka.
+Dialogue: 0,0:01:09.23,0:01:09.28,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut amalan mere{\alpha&HFF&}ka.
+Dialogue: 0,0:01:09.28,0:01:09.32,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut amalan merek{\alpha&HFF&}a.
+Dialogue: 0,0:01:09.32,0:01:09.37,Sub,,0,0,0,,Hadis menyebut, pengait itu menyambar manusia mengikut amalan mereka{\alpha&HFF&}.
+Dialogue: 0,0:01:09.37,0:01:10.68,Sub,,0,0,0,,{\fad(0,180)}Hadis menyebut, pengait itu menyambar manusia mengikut amalan mereka.
+Dialogue: 0,0:01:10.67,0:01:10.72,Sub,,0,0,0,,I{\alpha&HFF&}ni bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:10.72,0:01:10.77,Sub,,0,0,0,,In{\alpha&HFF&}i bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:10.77,0:01:10.82,Sub,,0,0,0,,Ini{\alpha&HFF&} bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:10.82,0:01:10.92,Sub,,0,0,0,,Ini b{\alpha&HFF&}ukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:10.92,0:01:10.97,Sub,,0,0,0,,Ini bu{\alpha&HFF&}kan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:10.97,0:01:11.01,Sub,,0,0,0,,Ini buk{\alpha&HFF&}an gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.01,0:01:11.06,Sub,,0,0,0,,Ini buka{\alpha&HFF&}n gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.06,0:01:11.11,Sub,,0,0,0,,Ini bukan{\alpha&HFF&} gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.11,0:01:11.21,Sub,,0,0,0,,Ini bukan g{\alpha&HFF&}ambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.21,0:01:11.26,Sub,,0,0,0,,Ini bukan ga{\alpha&HFF&}mbaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.26,0:01:11.31,Sub,,0,0,0,,Ini bukan gam{\alpha&HFF&}baran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.31,0:01:11.36,Sub,,0,0,0,,Ini bukan gamb{\alpha&HFF&}aran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.36,0:01:11.41,Sub,,0,0,0,,Ini bukan gamba{\alpha&HFF&}ran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.41,0:01:11.46,Sub,,0,0,0,,Ini bukan gambar{\alpha&HFF&}an untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.46,0:01:11.51,Sub,,0,0,0,,Ini bukan gambara{\alpha&HFF&}n untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.51,0:01:11.56,Sub,,0,0,0,,Ini bukan gambaran{\alpha&HFF&} untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.56,0:01:11.66,Sub,,0,0,0,,Ini bukan gambaran u{\alpha&HFF&}ntuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.66,0:01:11.70,Sub,,0,0,0,,Ini bukan gambaran un{\alpha&HFF&}tuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.70,0:01:11.75,Sub,,0,0,0,,Ini bukan gambaran unt{\alpha&HFF&}uk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.75,0:01:11.80,Sub,,0,0,0,,Ini bukan gambaran untu{\alpha&HFF&}k kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.80,0:01:11.85,Sub,,0,0,0,,Ini bukan gambaran untuk{\alpha&HFF&} kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.85,0:01:11.95,Sub,,0,0,0,,Ini bukan gambaran untuk k{\alpha&HFF&}ita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:11.95,0:01:12.00,Sub,,0,0,0,,Ini bukan gambaran untuk ki{\alpha&HFF&}ta menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.00,0:01:12.05,Sub,,0,0,0,,Ini bukan gambaran untuk kit{\alpha&HFF&}a menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.05,0:01:12.10,Sub,,0,0,0,,Ini bukan gambaran untuk kita{\alpha&HFF&} menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.10,0:01:12.20,Sub,,0,0,0,,Ini bukan gambaran untuk kita m{\alpha&HFF&}enghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.20,0:01:12.25,Sub,,0,0,0,,Ini bukan gambaran untuk kita me{\alpha&HFF&}nghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.25,0:01:12.30,Sub,,0,0,0,,Ini bukan gambaran untuk kita men{\alpha&HFF&}ghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.30,0:01:12.34,Sub,,0,0,0,,Ini bukan gambaran untuk kita meng{\alpha&HFF&}hukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.34,0:01:12.39,Sub,,0,0,0,,Ini bukan gambaran untuk kita mengh{\alpha&HFF&}ukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.39,0:01:12.44,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghu{\alpha&HFF&}kum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.44,0:01:12.49,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghuk{\alpha&HFF&}um nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.49,0:01:12.54,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghuku{\alpha&HFF&}m nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.54,0:01:12.59,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum{\alpha&HFF&} nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.59,0:01:12.69,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum n{\alpha&HFF&}asib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.69,0:01:12.74,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum na{\alpha&HFF&}sib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.74,0:01:12.79,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nas{\alpha&HFF&}ib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.79,0:01:12.84,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasi{\alpha&HFF&}b orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.84,0:01:12.89,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib{\alpha&HFF&} orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.89,0:01:12.99,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib o{\alpha&HFF&}rang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:12.99,0:01:13.03,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib or{\alpha&HFF&}ang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.03,0:01:13.08,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib ora{\alpha&HFF&}ng lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.08,0:01:13.13,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib oran{\alpha&HFF&}g lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.13,0:01:13.18,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang{\alpha&HFF&} lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.18,0:01:13.28,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang l{\alpha&HFF&}ain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.28,0:01:13.33,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang la{\alpha&HFF&}in, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.33,0:01:13.38,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lai{\alpha&HFF&}n, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.38,0:01:13.43,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain{\alpha&HFF&}, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.43,0:01:13.48,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain,{\alpha&HFF&} tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.48,0:01:13.58,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, t{\alpha&HFF&}etapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.58,0:01:13.63,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, te{\alpha&HFF&}tapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.63,0:01:13.68,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tet{\alpha&HFF&}api peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.68,0:01:13.72,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, teta{\alpha&HFF&}pi peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.72,0:01:13.77,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetap{\alpha&HFF&}i peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.77,0:01:13.82,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi{\alpha&HFF&} peringatan bagi setiap hati.
+Dialogue: 0,0:01:13.82,0:01:13.92,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi p{\alpha&HFF&}eringatan bagi setiap hati.
+Dialogue: 0,0:01:13.92,0:01:13.97,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi pe{\alpha&HFF&}ringatan bagi setiap hati.
+Dialogue: 0,0:01:13.97,0:01:14.02,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi per{\alpha&HFF&}ingatan bagi setiap hati.
+Dialogue: 0,0:01:14.02,0:01:14.07,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peri{\alpha&HFF&}ngatan bagi setiap hati.
+Dialogue: 0,0:01:14.07,0:01:14.12,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi perin{\alpha&HFF&}gatan bagi setiap hati.
+Dialogue: 0,0:01:14.12,0:01:14.17,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi pering{\alpha&HFF&}atan bagi setiap hati.
+Dialogue: 0,0:01:14.17,0:01:14.22,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringa{\alpha&HFF&}tan bagi setiap hati.
+Dialogue: 0,0:01:14.22,0:01:14.27,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringat{\alpha&HFF&}an bagi setiap hati.
+Dialogue: 0,0:01:14.27,0:01:14.32,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringata{\alpha&HFF&}n bagi setiap hati.
+Dialogue: 0,0:01:14.32,0:01:14.36,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan{\alpha&HFF&} bagi setiap hati.
+Dialogue: 0,0:01:14.36,0:01:14.46,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan b{\alpha&HFF&}agi setiap hati.
+Dialogue: 0,0:01:14.46,0:01:14.51,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan ba{\alpha&HFF&}gi setiap hati.
+Dialogue: 0,0:01:14.51,0:01:14.56,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bag{\alpha&HFF&}i setiap hati.
+Dialogue: 0,0:01:14.56,0:01:14.61,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi{\alpha&HFF&} setiap hati.
+Dialogue: 0,0:01:14.61,0:01:14.71,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi s{\alpha&HFF&}etiap hati.
+Dialogue: 0,0:01:14.71,0:01:14.76,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi se{\alpha&HFF&}tiap hati.
+Dialogue: 0,0:01:14.76,0:01:14.81,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi set{\alpha&HFF&}iap hati.
+Dialogue: 0,0:01:14.81,0:01:14.86,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi seti{\alpha&HFF&}ap hati.
+Dialogue: 0,0:01:14.86,0:01:14.91,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setia{\alpha&HFF&}p hati.
+Dialogue: 0,0:01:14.91,0:01:14.96,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap{\alpha&HFF&} hati.
+Dialogue: 0,0:01:14.96,0:01:15.05,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap h{\alpha&HFF&}ati.
+Dialogue: 0,0:01:15.05,0:01:15.10,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap ha{\alpha&HFF&}ti.
+Dialogue: 0,0:01:15.10,0:01:15.15,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hat{\alpha&HFF&}i.
+Dialogue: 0,0:01:15.15,0:01:15.20,Sub,,0,0,0,,Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati{\alpha&HFF&}.
+Dialogue: 0,0:01:15.20,0:01:16.50,Sub,,0,0,0,,{\fad(0,180)}Ini bukan gambaran untuk kita menghukum nasib orang lain, tetapi peringatan bagi setiap hati.
+Dialogue: 0,0:01:16.49,0:01:16.53,Sub,,0,0,0,,J{\alpha&HFF&}angan tunggu saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:16.53,0:01:16.56,Sub,,0,0,0,,Ja{\alpha&HFF&}ngan tunggu saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:16.56,0:01:16.60,Sub,,0,0,0,,Jan{\alpha&HFF&}gan tunggu saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:16.60,0:01:16.64,Sub,,0,0,0,,Jang{\alpha&HFF&}an tunggu saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:16.64,0:01:16.68,Sub,,0,0,0,,Janga{\alpha&HFF&}n tunggu saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:16.68,0:01:16.71,Sub,,0,0,0,,Jangan{\alpha&HFF&} tunggu saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:16.71,0:01:16.79,Sub,,0,0,0,,Jangan t{\alpha&HFF&}unggu saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:16.79,0:01:16.82,Sub,,0,0,0,,Jangan tu{\alpha&HFF&}nggu saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:16.82,0:01:16.86,Sub,,0,0,0,,Jangan tun{\alpha&HFF&}ggu saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:16.86,0:01:16.90,Sub,,0,0,0,,Jangan tung{\alpha&HFF&}gu saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:16.90,0:01:16.93,Sub,,0,0,0,,Jangan tungg{\alpha&HFF&}u saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:16.93,0:01:16.97,Sub,,0,0,0,,Jangan tunggu{\alpha&HFF&} saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:16.97,0:01:17.05,Sub,,0,0,0,,Jangan tunggu s{\alpha&HFF&}aat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.05,0:01:17.08,Sub,,0,0,0,,Jangan tunggu sa{\alpha&HFF&}at penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.08,0:01:17.12,Sub,,0,0,0,,Jangan tunggu saa{\alpha&HFF&}t penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.12,0:01:17.16,Sub,,0,0,0,,Jangan tunggu saat{\alpha&HFF&} penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.16,0:01:17.23,Sub,,0,0,0,,Jangan tunggu saat p{\alpha&HFF&}enyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.23,0:01:17.27,Sub,,0,0,0,,Jangan tunggu saat pe{\alpha&HFF&}nyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.27,0:01:17.31,Sub,,0,0,0,,Jangan tunggu saat pen{\alpha&HFF&}yeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.31,0:01:17.34,Sub,,0,0,0,,Jangan tunggu saat peny{\alpha&HFF&}eberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.34,0:01:17.38,Sub,,0,0,0,,Jangan tunggu saat penye{\alpha&HFF&}berangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.38,0:01:17.42,Sub,,0,0,0,,Jangan tunggu saat penyeb{\alpha&HFF&}erangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.42,0:01:17.45,Sub,,0,0,0,,Jangan tunggu saat penyebe{\alpha&HFF&}rangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.45,0:01:17.49,Sub,,0,0,0,,Jangan tunggu saat penyeber{\alpha&HFF&}angan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.49,0:01:17.53,Sub,,0,0,0,,Jangan tunggu saat penyebera{\alpha&HFF&}ngan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.53,0:01:17.56,Sub,,0,0,0,,Jangan tunggu saat penyeberan{\alpha&HFF&}gan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.56,0:01:17.60,Sub,,0,0,0,,Jangan tunggu saat penyeberang{\alpha&HFF&}an itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.60,0:01:17.64,Sub,,0,0,0,,Jangan tunggu saat penyeberanga{\alpha&HFF&}n itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.64,0:01:17.68,Sub,,0,0,0,,Jangan tunggu saat penyeberangan{\alpha&HFF&} itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.68,0:01:17.75,Sub,,0,0,0,,Jangan tunggu saat penyeberangan i{\alpha&HFF&}tu untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.75,0:01:17.79,Sub,,0,0,0,,Jangan tunggu saat penyeberangan it{\alpha&HFF&}u untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.79,0:01:17.82,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu{\alpha&HFF&} untuk kembali kepada Allah.
+Dialogue: 0,0:01:17.82,0:01:17.90,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu u{\alpha&HFF&}ntuk kembali kepada Allah.
+Dialogue: 0,0:01:17.90,0:01:17.94,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu un{\alpha&HFF&}tuk kembali kepada Allah.
+Dialogue: 0,0:01:17.94,0:01:17.97,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu unt{\alpha&HFF&}uk kembali kepada Allah.
+Dialogue: 0,0:01:17.97,0:01:18.01,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untu{\alpha&HFF&}k kembali kepada Allah.
+Dialogue: 0,0:01:18.01,0:01:18.05,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk{\alpha&HFF&} kembali kepada Allah.
+Dialogue: 0,0:01:18.05,0:01:18.12,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk k{\alpha&HFF&}embali kepada Allah.
+Dialogue: 0,0:01:18.12,0:01:18.16,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk ke{\alpha&HFF&}mbali kepada Allah.
+Dialogue: 0,0:01:18.16,0:01:18.19,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kem{\alpha&HFF&}bali kepada Allah.
+Dialogue: 0,0:01:18.19,0:01:18.23,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kemb{\alpha&HFF&}ali kepada Allah.
+Dialogue: 0,0:01:18.23,0:01:18.27,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kemba{\alpha&HFF&}li kepada Allah.
+Dialogue: 0,0:01:18.27,0:01:18.31,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembal{\alpha&HFF&}i kepada Allah.
+Dialogue: 0,0:01:18.31,0:01:18.34,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembali{\alpha&HFF&} kepada Allah.
+Dialogue: 0,0:01:18.34,0:01:18.42,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembali k{\alpha&HFF&}epada Allah.
+Dialogue: 0,0:01:18.42,0:01:18.45,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembali ke{\alpha&HFF&}pada Allah.
+Dialogue: 0,0:01:18.45,0:01:18.49,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembali kep{\alpha&HFF&}ada Allah.
+Dialogue: 0,0:01:18.49,0:01:18.53,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembali kepa{\alpha&HFF&}da Allah.
+Dialogue: 0,0:01:18.53,0:01:18.57,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembali kepad{\alpha&HFF&}a Allah.
+Dialogue: 0,0:01:18.57,0:01:18.60,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembali kepada{\alpha&HFF&} Allah.
+Dialogue: 0,0:01:18.60,0:01:18.68,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembali kepada A{\alpha&HFF&}llah.
+Dialogue: 0,0:01:18.68,0:01:18.71,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembali kepada Al{\alpha&HFF&}lah.
+Dialogue: 0,0:01:18.71,0:01:18.75,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembali kepada All{\alpha&HFF&}ah.
+Dialogue: 0,0:01:18.75,0:01:18.79,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembali kepada Alla{\alpha&HFF&}h.
+Dialogue: 0,0:01:18.79,0:01:18.82,Sub,,0,0,0,,Jangan tunggu saat penyeberangan itu untuk kembali kepada Allah{\alpha&HFF&}.
+Dialogue: 0,0:01:18.82,0:01:20.18,Sub,,0,0,0,,{\fad(0,180)}Jangan tunggu saat penyeberangan itu untuk kembali kepada Allah.
+Dialogue: 0,0:01:20.17,0:01:20.22,Sub,,0,0,0,,K{\alpha&HFF&}ehidupan inilah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.22,0:01:20.27,Sub,,0,0,0,,Ke{\alpha&HFF&}hidupan inilah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.27,0:01:20.32,Sub,,0,0,0,,Keh{\alpha&HFF&}idupan inilah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.32,0:01:20.37,Sub,,0,0,0,,Kehi{\alpha&HFF&}dupan inilah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.37,0:01:20.42,Sub,,0,0,0,,Kehid{\alpha&HFF&}upan inilah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.42,0:01:20.47,Sub,,0,0,0,,Kehidu{\alpha&HFF&}pan inilah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.47,0:01:20.52,Sub,,0,0,0,,Kehidup{\alpha&HFF&}an inilah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.52,0:01:20.57,Sub,,0,0,0,,Kehidupa{\alpha&HFF&}n inilah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.57,0:01:20.62,Sub,,0,0,0,,Kehidupan{\alpha&HFF&} inilah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.62,0:01:20.72,Sub,,0,0,0,,Kehidupan i{\alpha&HFF&}nilah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.72,0:01:20.77,Sub,,0,0,0,,Kehidupan in{\alpha&HFF&}ilah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.77,0:01:20.82,Sub,,0,0,0,,Kehidupan ini{\alpha&HFF&}lah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.82,0:01:20.87,Sub,,0,0,0,,Kehidupan inil{\alpha&HFF&}ah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.87,0:01:20.92,Sub,,0,0,0,,Kehidupan inila{\alpha&HFF&}h tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.92,0:01:20.97,Sub,,0,0,0,,Kehidupan inilah{\alpha&HFF&} tempat iman dan amal dipilih.
+Dialogue: 0,0:01:20.97,0:01:21.06,Sub,,0,0,0,,Kehidupan inilah t{\alpha&HFF&}empat iman dan amal dipilih.
+Dialogue: 0,0:01:21.06,0:01:21.11,Sub,,0,0,0,,Kehidupan inilah te{\alpha&HFF&}mpat iman dan amal dipilih.
+Dialogue: 0,0:01:21.11,0:01:21.16,Sub,,0,0,0,,Kehidupan inilah tem{\alpha&HFF&}pat iman dan amal dipilih.
+Dialogue: 0,0:01:21.16,0:01:21.21,Sub,,0,0,0,,Kehidupan inilah temp{\alpha&HFF&}at iman dan amal dipilih.
+Dialogue: 0,0:01:21.21,0:01:21.26,Sub,,0,0,0,,Kehidupan inilah tempa{\alpha&HFF&}t iman dan amal dipilih.
+Dialogue: 0,0:01:21.26,0:01:21.31,Sub,,0,0,0,,Kehidupan inilah tempat{\alpha&HFF&} iman dan amal dipilih.
+Dialogue: 0,0:01:21.31,0:01:21.41,Sub,,0,0,0,,Kehidupan inilah tempat i{\alpha&HFF&}man dan amal dipilih.
+Dialogue: 0,0:01:21.41,0:01:21.46,Sub,,0,0,0,,Kehidupan inilah tempat im{\alpha&HFF&}an dan amal dipilih.
+Dialogue: 0,0:01:21.46,0:01:21.51,Sub,,0,0,0,,Kehidupan inilah tempat ima{\alpha&HFF&}n dan amal dipilih.
+Dialogue: 0,0:01:21.51,0:01:21.56,Sub,,0,0,0,,Kehidupan inilah tempat iman{\alpha&HFF&} dan amal dipilih.
+Dialogue: 0,0:01:21.56,0:01:21.66,Sub,,0,0,0,,Kehidupan inilah tempat iman d{\alpha&HFF&}an amal dipilih.
+Dialogue: 0,0:01:21.66,0:01:21.71,Sub,,0,0,0,,Kehidupan inilah tempat iman da{\alpha&HFF&}n amal dipilih.
+Dialogue: 0,0:01:21.71,0:01:21.76,Sub,,0,0,0,,Kehidupan inilah tempat iman dan{\alpha&HFF&} amal dipilih.
+Dialogue: 0,0:01:21.76,0:01:21.86,Sub,,0,0,0,,Kehidupan inilah tempat iman dan a{\alpha&HFF&}mal dipilih.
+Dialogue: 0,0:01:21.86,0:01:21.91,Sub,,0,0,0,,Kehidupan inilah tempat iman dan am{\alpha&HFF&}al dipilih.
+Dialogue: 0,0:01:21.91,0:01:21.96,Sub,,0,0,0,,Kehidupan inilah tempat iman dan ama{\alpha&HFF&}l dipilih.
+Dialogue: 0,0:01:21.96,0:01:22.01,Sub,,0,0,0,,Kehidupan inilah tempat iman dan amal{\alpha&HFF&} dipilih.
+Dialogue: 0,0:01:22.01,0:01:22.11,Sub,,0,0,0,,Kehidupan inilah tempat iman dan amal d{\alpha&HFF&}ipilih.
+Dialogue: 0,0:01:22.11,0:01:22.16,Sub,,0,0,0,,Kehidupan inilah tempat iman dan amal di{\alpha&HFF&}pilih.
+Dialogue: 0,0:01:22.16,0:01:22.21,Sub,,0,0,0,,Kehidupan inilah tempat iman dan amal dip{\alpha&HFF&}ilih.
+Dialogue: 0,0:01:22.21,0:01:22.26,Sub,,0,0,0,,Kehidupan inilah tempat iman dan amal dipi{\alpha&HFF&}lih.
+Dialogue: 0,0:01:22.26,0:01:22.31,Sub,,0,0,0,,Kehidupan inilah tempat iman dan amal dipil{\alpha&HFF&}ih.
+Dialogue: 0,0:01:22.31,0:01:22.36,Sub,,0,0,0,,Kehidupan inilah tempat iman dan amal dipili{\alpha&HFF&}h.
+Dialogue: 0,0:01:22.36,0:01:22.41,Sub,,0,0,0,,Kehidupan inilah tempat iman dan amal dipilih{\alpha&HFF&}.
+Dialogue: 0,0:01:22.41,0:01:22.82,Sub,,0,0,0,,{\fad(0,180)}Kehidupan inilah tempat iman dan amal dipilih.
+Dialogue: 0,0:01:22.81,0:01:22.86,Sub,,0,0,0,,B{\alpha&HFF&}erpeganglah pada iman.
+Dialogue: 0,0:01:22.86,0:01:22.91,Sub,,0,0,0,,Be{\alpha&HFF&}rpeganglah pada iman.
+Dialogue: 0,0:01:22.91,0:01:22.96,Sub,,0,0,0,,Ber{\alpha&HFF&}peganglah pada iman.
+Dialogue: 0,0:01:22.96,0:01:23.01,Sub,,0,0,0,,Berp{\alpha&HFF&}eganglah pada iman.
+Dialogue: 0,0:01:23.01,0:01:23.06,Sub,,0,0,0,,Berpe{\alpha&HFF&}ganglah pada iman.
+Dialogue: 0,0:01:23.06,0:01:23.11,Sub,,0,0,0,,Berpeg{\alpha&HFF&}anglah pada iman.
+Dialogue: 0,0:01:23.11,0:01:23.16,Sub,,0,0,0,,Berpega{\alpha&HFF&}nglah pada iman.
+Dialogue: 0,0:01:23.16,0:01:23.21,Sub,,0,0,0,,Berpegan{\alpha&HFF&}glah pada iman.
+Dialogue: 0,0:01:23.21,0:01:23.26,Sub,,0,0,0,,Berpegang{\alpha&HFF&}lah pada iman.
+Dialogue: 0,0:01:23.26,0:01:23.31,Sub,,0,0,0,,Berpegangl{\alpha&HFF&}ah pada iman.
+Dialogue: 0,0:01:23.31,0:01:23.36,Sub,,0,0,0,,Berpegangla{\alpha&HFF&}h pada iman.
+Dialogue: 0,0:01:23.36,0:01:23.41,Sub,,0,0,0,,Berpeganglah{\alpha&HFF&} pada iman.
+Dialogue: 0,0:01:23.41,0:01:23.51,Sub,,0,0,0,,Berpeganglah p{\alpha&HFF&}ada iman.
+Dialogue: 0,0:01:23.51,0:01:23.56,Sub,,0,0,0,,Berpeganglah pa{\alpha&HFF&}da iman.
+Dialogue: 0,0:01:23.56,0:01:23.61,Sub,,0,0,0,,Berpeganglah pad{\alpha&HFF&}a iman.
+Dialogue: 0,0:01:23.61,0:01:23.66,Sub,,0,0,0,,Berpeganglah pada{\alpha&HFF&} iman.
+Dialogue: 0,0:01:23.66,0:01:23.76,Sub,,0,0,0,,Berpeganglah pada i{\alpha&HFF&}man.
+Dialogue: 0,0:01:23.76,0:01:23.81,Sub,,0,0,0,,Berpeganglah pada im{\alpha&HFF&}an.
+Dialogue: 0,0:01:23.81,0:01:23.86,Sub,,0,0,0,,Berpeganglah pada ima{\alpha&HFF&}n.
+Dialogue: 0,0:01:23.86,0:01:23.91,Sub,,0,0,0,,Berpeganglah pada iman{\alpha&HFF&}.
+Dialogue: 0,0:01:23.91,0:01:25.62,Sub,,0,0,0,,{\fad(0,180)}Berpeganglah pada iman.
+Dialogue: 0,0:01:25.61,0:01:25.64,Sub,,0,0,0,,M{\alpha&HFF&}ohonlah keampunan.
+Dialogue: 0,0:01:25.64,0:01:25.68,Sub,,0,0,0,,Mo{\alpha&HFF&}honlah keampunan.
+Dialogue: 0,0:01:25.68,0:01:25.71,Sub,,0,0,0,,Moh{\alpha&HFF&}onlah keampunan.
+Dialogue: 0,0:01:25.71,0:01:25.74,Sub,,0,0,0,,Moho{\alpha&HFF&}nlah keampunan.
+Dialogue: 0,0:01:25.74,0:01:25.78,Sub,,0,0,0,,Mohon{\alpha&HFF&}lah keampunan.
+Dialogue: 0,0:01:25.78,0:01:25.81,Sub,,0,0,0,,Mohonl{\alpha&HFF&}ah keampunan.
+Dialogue: 0,0:01:25.81,0:01:25.84,Sub,,0,0,0,,Mohonla{\alpha&HFF&}h keampunan.
+Dialogue: 0,0:01:25.84,0:01:25.88,Sub,,0,0,0,,Mohonlah{\alpha&HFF&} keampunan.
+Dialogue: 0,0:01:25.88,0:01:25.95,Sub,,0,0,0,,Mohonlah k{\alpha&HFF&}eampunan.
+Dialogue: 0,0:01:25.95,0:01:25.98,Sub,,0,0,0,,Mohonlah ke{\alpha&HFF&}ampunan.
+Dialogue: 0,0:01:25.98,0:01:26.01,Sub,,0,0,0,,Mohonlah kea{\alpha&HFF&}mpunan.
+Dialogue: 0,0:01:26.01,0:01:26.05,Sub,,0,0,0,,Mohonlah keam{\alpha&HFF&}punan.
+Dialogue: 0,0:01:26.05,0:01:26.08,Sub,,0,0,0,,Mohonlah keamp{\alpha&HFF&}unan.
+Dialogue: 0,0:01:26.08,0:01:26.11,Sub,,0,0,0,,Mohonlah keampu{\alpha&HFF&}nan.
+Dialogue: 0,0:01:26.11,0:01:26.15,Sub,,0,0,0,,Mohonlah keampun{\alpha&HFF&}an.
+Dialogue: 0,0:01:26.15,0:01:26.18,Sub,,0,0,0,,Mohonlah keampuna{\alpha&HFF&}n.
+Dialogue: 0,0:01:26.18,0:01:26.21,Sub,,0,0,0,,Mohonlah keampunan{\alpha&HFF&}.
+Dialogue: 0,0:01:26.21,0:01:27.14,Sub,,0,0,0,,{\fad(0,180)}Mohonlah keampunan.
+Dialogue: 0,0:01:27.13,0:01:27.16,Sub,,0,0,0,,P{\alpha&HFF&}erbaikilah apa yang mampu.
+Dialogue: 0,0:01:27.16,0:01:27.18,Sub,,0,0,0,,Pe{\alpha&HFF&}rbaikilah apa yang mampu.
+Dialogue: 0,0:01:27.18,0:01:27.21,Sub,,0,0,0,,Per{\alpha&HFF&}baikilah apa yang mampu.
+Dialogue: 0,0:01:27.21,0:01:27.23,Sub,,0,0,0,,Perb{\alpha&HFF&}aikilah apa yang mampu.
+Dialogue: 0,0:01:27.23,0:01:27.26,Sub,,0,0,0,,Perba{\alpha&HFF&}ikilah apa yang mampu.
+Dialogue: 0,0:01:27.26,0:01:27.29,Sub,,0,0,0,,Perbai{\alpha&HFF&}kilah apa yang mampu.
+Dialogue: 0,0:01:27.29,0:01:27.31,Sub,,0,0,0,,Perbaik{\alpha&HFF&}ilah apa yang mampu.
+Dialogue: 0,0:01:27.31,0:01:27.34,Sub,,0,0,0,,Perbaiki{\alpha&HFF&}lah apa yang mampu.
+Dialogue: 0,0:01:27.34,0:01:27.37,Sub,,0,0,0,,Perbaikil{\alpha&HFF&}ah apa yang mampu.
+Dialogue: 0,0:01:27.37,0:01:27.39,Sub,,0,0,0,,Perbaikila{\alpha&HFF&}h apa yang mampu.
+Dialogue: 0,0:01:27.39,0:01:27.42,Sub,,0,0,0,,Perbaikilah{\alpha&HFF&} apa yang mampu.
+Dialogue: 0,0:01:27.42,0:01:27.47,Sub,,0,0,0,,Perbaikilah a{\alpha&HFF&}pa yang mampu.
+Dialogue: 0,0:01:27.47,0:01:27.50,Sub,,0,0,0,,Perbaikilah ap{\alpha&HFF&}a yang mampu.
+Dialogue: 0,0:01:27.50,0:01:27.52,Sub,,0,0,0,,Perbaikilah apa{\alpha&HFF&} yang mampu.
+Dialogue: 0,0:01:27.52,0:01:27.57,Sub,,0,0,0,,Perbaikilah apa y{\alpha&HFF&}ang mampu.
+Dialogue: 0,0:01:27.57,0:01:27.60,Sub,,0,0,0,,Perbaikilah apa ya{\alpha&HFF&}ng mampu.
+Dialogue: 0,0:01:27.60,0:01:27.63,Sub,,0,0,0,,Perbaikilah apa yan{\alpha&HFF&}g mampu.
+Dialogue: 0,0:01:27.63,0:01:27.65,Sub,,0,0,0,,Perbaikilah apa yang{\alpha&HFF&} mampu.
+Dialogue: 0,0:01:27.65,0:01:27.70,Sub,,0,0,0,,Perbaikilah apa yang m{\alpha&HFF&}ampu.
+Dialogue: 0,0:01:27.70,0:01:27.73,Sub,,0,0,0,,Perbaikilah apa yang ma{\alpha&HFF&}mpu.
+Dialogue: 0,0:01:27.73,0:01:27.76,Sub,,0,0,0,,Perbaikilah apa yang mam{\alpha&HFF&}pu.
+Dialogue: 0,0:01:27.76,0:01:27.78,Sub,,0,0,0,,Perbaikilah apa yang mamp{\alpha&HFF&}u.
+Dialogue: 0,0:01:27.78,0:01:27.81,Sub,,0,0,0,,Perbaikilah apa yang mampu{\alpha&HFF&}.
+Dialogue: 0,0:01:27.81,0:01:28.58,Sub,,0,0,0,,{\fad(0,180)}Perbaikilah apa yang mampu.
+Dialogue: 0,0:01:28.57,0:01:28.61,Sub,,0,0,0,,B{\alpha&HFF&}uatlah kebaikan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:28.61,0:01:28.64,Sub,,0,0,0,,Bu{\alpha&HFF&}atlah kebaikan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:28.64,0:01:28.68,Sub,,0,0,0,,Bua{\alpha&HFF&}tlah kebaikan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:28.68,0:01:28.71,Sub,,0,0,0,,Buat{\alpha&HFF&}lah kebaikan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:28.71,0:01:28.75,Sub,,0,0,0,,Buatl{\alpha&HFF&}ah kebaikan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:28.75,0:01:28.78,Sub,,0,0,0,,Buatla{\alpha&HFF&}h kebaikan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:28.78,0:01:28.82,Sub,,0,0,0,,Buatlah{\alpha&HFF&} kebaikan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:28.82,0:01:28.89,Sub,,0,0,0,,Buatlah k{\alpha&HFF&}ebaikan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:28.89,0:01:28.92,Sub,,0,0,0,,Buatlah ke{\alpha&HFF&}baikan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:28.92,0:01:28.96,Sub,,0,0,0,,Buatlah keb{\alpha&HFF&}aikan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:28.96,0:01:29.00,Sub,,0,0,0,,Buatlah keba{\alpha&HFF&}ikan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:29.00,0:01:29.03,Sub,,0,0,0,,Buatlah kebai{\alpha&HFF&}kan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:29.03,0:01:29.07,Sub,,0,0,0,,Buatlah kebaik{\alpha&HFF&}an, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:29.07,0:01:29.10,Sub,,0,0,0,,Buatlah kebaika{\alpha&HFF&}n, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:29.10,0:01:29.14,Sub,,0,0,0,,Buatlah kebaikan{\alpha&HFF&}, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:29.14,0:01:29.17,Sub,,0,0,0,,Buatlah kebaikan,{\alpha&HFF&} walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:29.17,0:01:29.24,Sub,,0,0,0,,Buatlah kebaikan, w{\alpha&HFF&}alaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:29.24,0:01:29.28,Sub,,0,0,0,,Buatlah kebaikan, wa{\alpha&HFF&}laupun tiada siapa yang melihat.
+Dialogue: 0,0:01:29.28,0:01:29.31,Sub,,0,0,0,,Buatlah kebaikan, wal{\alpha&HFF&}aupun tiada siapa yang melihat.
+Dialogue: 0,0:01:29.31,0:01:29.35,Sub,,0,0,0,,Buatlah kebaikan, wala{\alpha&HFF&}upun tiada siapa yang melihat.
+Dialogue: 0,0:01:29.35,0:01:29.39,Sub,,0,0,0,,Buatlah kebaikan, walau{\alpha&HFF&}pun tiada siapa yang melihat.
+Dialogue: 0,0:01:29.39,0:01:29.42,Sub,,0,0,0,,Buatlah kebaikan, walaup{\alpha&HFF&}un tiada siapa yang melihat.
+Dialogue: 0,0:01:29.42,0:01:29.46,Sub,,0,0,0,,Buatlah kebaikan, walaupu{\alpha&HFF&}n tiada siapa yang melihat.
+Dialogue: 0,0:01:29.46,0:01:29.49,Sub,,0,0,0,,Buatlah kebaikan, walaupun{\alpha&HFF&} tiada siapa yang melihat.
+Dialogue: 0,0:01:29.49,0:01:29.56,Sub,,0,0,0,,Buatlah kebaikan, walaupun t{\alpha&HFF&}iada siapa yang melihat.
+Dialogue: 0,0:01:29.56,0:01:29.60,Sub,,0,0,0,,Buatlah kebaikan, walaupun ti{\alpha&HFF&}ada siapa yang melihat.
+Dialogue: 0,0:01:29.60,0:01:29.63,Sub,,0,0,0,,Buatlah kebaikan, walaupun tia{\alpha&HFF&}da siapa yang melihat.
+Dialogue: 0,0:01:29.63,0:01:29.67,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiad{\alpha&HFF&}a siapa yang melihat.
+Dialogue: 0,0:01:29.67,0:01:29.71,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada{\alpha&HFF&} siapa yang melihat.
+Dialogue: 0,0:01:29.71,0:01:29.78,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada s{\alpha&HFF&}iapa yang melihat.
+Dialogue: 0,0:01:29.78,0:01:29.81,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada si{\alpha&HFF&}apa yang melihat.
+Dialogue: 0,0:01:29.81,0:01:29.85,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada sia{\alpha&HFF&}pa yang melihat.
+Dialogue: 0,0:01:29.85,0:01:29.88,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siap{\alpha&HFF&}a yang melihat.
+Dialogue: 0,0:01:29.88,0:01:29.92,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siapa{\alpha&HFF&} yang melihat.
+Dialogue: 0,0:01:29.92,0:01:29.99,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siapa y{\alpha&HFF&}ang melihat.
+Dialogue: 0,0:01:29.99,0:01:30.02,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siapa ya{\alpha&HFF&}ng melihat.
+Dialogue: 0,0:01:30.02,0:01:30.06,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siapa yan{\alpha&HFF&}g melihat.
+Dialogue: 0,0:01:30.06,0:01:30.10,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siapa yang{\alpha&HFF&} melihat.
+Dialogue: 0,0:01:30.10,0:01:30.17,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siapa yang m{\alpha&HFF&}elihat.
+Dialogue: 0,0:01:30.17,0:01:30.20,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siapa yang me{\alpha&HFF&}lihat.
+Dialogue: 0,0:01:30.20,0:01:30.24,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siapa yang mel{\alpha&HFF&}ihat.
+Dialogue: 0,0:01:30.24,0:01:30.27,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siapa yang meli{\alpha&HFF&}hat.
+Dialogue: 0,0:01:30.27,0:01:30.31,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siapa yang melih{\alpha&HFF&}at.
+Dialogue: 0,0:01:30.31,0:01:30.34,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siapa yang meliha{\alpha&HFF&}t.
+Dialogue: 0,0:01:30.34,0:01:30.38,Sub,,0,0,0,,Buatlah kebaikan, walaupun tiada siapa yang melihat{\alpha&HFF&}.
+Dialogue: 0,0:01:30.38,0:01:31.58,Sub,,0,0,0,,{\fad(0,180)}Buatlah kebaikan, walaupun tiada siapa yang melihat.
+Dialogue: 0,0:01:31.57,0:01:31.61,Sub,,0,0,0,,K{\alpha&HFF&}ita tidak dapat memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:31.61,0:01:31.66,Sub,,0,0,0,,Ki{\alpha&HFF&}ta tidak dapat memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:31.66,0:01:31.70,Sub,,0,0,0,,Kit{\alpha&HFF&}a tidak dapat memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:31.70,0:01:31.75,Sub,,0,0,0,,Kita{\alpha&HFF&} tidak dapat memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:31.75,0:01:31.84,Sub,,0,0,0,,Kita t{\alpha&HFF&}idak dapat memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:31.84,0:01:31.88,Sub,,0,0,0,,Kita ti{\alpha&HFF&}dak dapat memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:31.88,0:01:31.93,Sub,,0,0,0,,Kita tid{\alpha&HFF&}ak dapat memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:31.93,0:01:31.97,Sub,,0,0,0,,Kita tida{\alpha&HFF&}k dapat memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:31.97,0:01:32.02,Sub,,0,0,0,,Kita tidak{\alpha&HFF&} dapat memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:32.02,0:01:32.10,Sub,,0,0,0,,Kita tidak d{\alpha&HFF&}apat memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:32.10,0:01:32.15,Sub,,0,0,0,,Kita tidak da{\alpha&HFF&}pat memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:32.15,0:01:32.19,Sub,,0,0,0,,Kita tidak dap{\alpha&HFF&}at memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:32.19,0:01:32.24,Sub,,0,0,0,,Kita tidak dapa{\alpha&HFF&}t memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:32.24,0:01:32.28,Sub,,0,0,0,,Kita tidak dapat{\alpha&HFF&} memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:32.28,0:01:32.37,Sub,,0,0,0,,Kita tidak dapat m{\alpha&HFF&}emastikan nasib sesiapa pun.
+Dialogue: 0,0:01:32.37,0:01:32.42,Sub,,0,0,0,,Kita tidak dapat me{\alpha&HFF&}mastikan nasib sesiapa pun.
+Dialogue: 0,0:01:32.42,0:01:32.46,Sub,,0,0,0,,Kita tidak dapat mem{\alpha&HFF&}astikan nasib sesiapa pun.
+Dialogue: 0,0:01:32.46,0:01:32.51,Sub,,0,0,0,,Kita tidak dapat mema{\alpha&HFF&}stikan nasib sesiapa pun.
+Dialogue: 0,0:01:32.51,0:01:32.55,Sub,,0,0,0,,Kita tidak dapat memas{\alpha&HFF&}tikan nasib sesiapa pun.
+Dialogue: 0,0:01:32.55,0:01:32.59,Sub,,0,0,0,,Kita tidak dapat memast{\alpha&HFF&}ikan nasib sesiapa pun.
+Dialogue: 0,0:01:32.59,0:01:32.64,Sub,,0,0,0,,Kita tidak dapat memasti{\alpha&HFF&}kan nasib sesiapa pun.
+Dialogue: 0,0:01:32.64,0:01:32.68,Sub,,0,0,0,,Kita tidak dapat memastik{\alpha&HFF&}an nasib sesiapa pun.
+Dialogue: 0,0:01:32.68,0:01:32.73,Sub,,0,0,0,,Kita tidak dapat memastika{\alpha&HFF&}n nasib sesiapa pun.
+Dialogue: 0,0:01:32.73,0:01:32.77,Sub,,0,0,0,,Kita tidak dapat memastikan{\alpha&HFF&} nasib sesiapa pun.
+Dialogue: 0,0:01:32.77,0:01:32.86,Sub,,0,0,0,,Kita tidak dapat memastikan n{\alpha&HFF&}asib sesiapa pun.
+Dialogue: 0,0:01:32.86,0:01:32.91,Sub,,0,0,0,,Kita tidak dapat memastikan na{\alpha&HFF&}sib sesiapa pun.
+Dialogue: 0,0:01:32.91,0:01:32.95,Sub,,0,0,0,,Kita tidak dapat memastikan nas{\alpha&HFF&}ib sesiapa pun.
+Dialogue: 0,0:01:32.95,0:01:33.00,Sub,,0,0,0,,Kita tidak dapat memastikan nasi{\alpha&HFF&}b sesiapa pun.
+Dialogue: 0,0:01:33.00,0:01:33.04,Sub,,0,0,0,,Kita tidak dapat memastikan nasib{\alpha&HFF&} sesiapa pun.
+Dialogue: 0,0:01:33.04,0:01:33.13,Sub,,0,0,0,,Kita tidak dapat memastikan nasib s{\alpha&HFF&}esiapa pun.
+Dialogue: 0,0:01:33.13,0:01:33.17,Sub,,0,0,0,,Kita tidak dapat memastikan nasib se{\alpha&HFF&}siapa pun.
+Dialogue: 0,0:01:33.17,0:01:33.22,Sub,,0,0,0,,Kita tidak dapat memastikan nasib ses{\alpha&HFF&}iapa pun.
+Dialogue: 0,0:01:33.22,0:01:33.26,Sub,,0,0,0,,Kita tidak dapat memastikan nasib sesi{\alpha&HFF&}apa pun.
+Dialogue: 0,0:01:33.26,0:01:33.31,Sub,,0,0,0,,Kita tidak dapat memastikan nasib sesia{\alpha&HFF&}pa pun.
+Dialogue: 0,0:01:33.31,0:01:33.35,Sub,,0,0,0,,Kita tidak dapat memastikan nasib sesiap{\alpha&HFF&}a pun.
+Dialogue: 0,0:01:33.35,0:01:33.40,Sub,,0,0,0,,Kita tidak dapat memastikan nasib sesiapa{\alpha&HFF&} pun.
+Dialogue: 0,0:01:33.40,0:01:33.48,Sub,,0,0,0,,Kita tidak dapat memastikan nasib sesiapa p{\alpha&HFF&}un.
+Dialogue: 0,0:01:33.48,0:01:33.53,Sub,,0,0,0,,Kita tidak dapat memastikan nasib sesiapa pu{\alpha&HFF&}n.
+Dialogue: 0,0:01:33.53,0:01:33.57,Sub,,0,0,0,,Kita tidak dapat memastikan nasib sesiapa pun{\alpha&HFF&}.
+Dialogue: 0,0:01:33.57,0:01:34.46,Sub,,0,0,0,,{\fad(0,180)}Kita tidak dapat memastikan nasib sesiapa pun.
+Dialogue: 0,0:01:34.45,0:01:34.50,Sub,,0,0,0,,P{\alpha&HFF&}erkara ghaib milik Allah.
+Dialogue: 0,0:01:34.50,0:01:34.55,Sub,,0,0,0,,Pe{\alpha&HFF&}rkara ghaib milik Allah.
+Dialogue: 0,0:01:34.55,0:01:34.60,Sub,,0,0,0,,Per{\alpha&HFF&}kara ghaib milik Allah.
+Dialogue: 0,0:01:34.60,0:01:34.65,Sub,,0,0,0,,Perk{\alpha&HFF&}ara ghaib milik Allah.
+Dialogue: 0,0:01:34.65,0:01:34.70,Sub,,0,0,0,,Perka{\alpha&HFF&}ra ghaib milik Allah.
+Dialogue: 0,0:01:34.70,0:01:34.75,Sub,,0,0,0,,Perkar{\alpha&HFF&}a ghaib milik Allah.
+Dialogue: 0,0:01:34.75,0:01:34.80,Sub,,0,0,0,,Perkara{\alpha&HFF&} ghaib milik Allah.
+Dialogue: 0,0:01:34.80,0:01:34.90,Sub,,0,0,0,,Perkara g{\alpha&HFF&}haib milik Allah.
+Dialogue: 0,0:01:34.90,0:01:34.95,Sub,,0,0,0,,Perkara gh{\alpha&HFF&}aib milik Allah.
+Dialogue: 0,0:01:34.95,0:01:35.00,Sub,,0,0,0,,Perkara gha{\alpha&HFF&}ib milik Allah.
+Dialogue: 0,0:01:35.00,0:01:35.05,Sub,,0,0,0,,Perkara ghai{\alpha&HFF&}b milik Allah.
+Dialogue: 0,0:01:35.05,0:01:35.10,Sub,,0,0,0,,Perkara ghaib{\alpha&HFF&} milik Allah.
+Dialogue: 0,0:01:35.10,0:01:35.20,Sub,,0,0,0,,Perkara ghaib m{\alpha&HFF&}ilik Allah.
+Dialogue: 0,0:01:35.20,0:01:35.25,Sub,,0,0,0,,Perkara ghaib mi{\alpha&HFF&}lik Allah.
+Dialogue: 0,0:01:35.25,0:01:35.30,Sub,,0,0,0,,Perkara ghaib mil{\alpha&HFF&}ik Allah.
+Dialogue: 0,0:01:35.30,0:01:35.35,Sub,,0,0,0,,Perkara ghaib mili{\alpha&HFF&}k Allah.
+Dialogue: 0,0:01:35.35,0:01:35.40,Sub,,0,0,0,,Perkara ghaib milik{\alpha&HFF&} Allah.
+Dialogue: 0,0:01:35.40,0:01:35.50,Sub,,0,0,0,,Perkara ghaib milik A{\alpha&HFF&}llah.
+Dialogue: 0,0:01:35.50,0:01:35.55,Sub,,0,0,0,,Perkara ghaib milik Al{\alpha&HFF&}lah.
+Dialogue: 0,0:01:35.55,0:01:35.60,Sub,,0,0,0,,Perkara ghaib milik All{\alpha&HFF&}ah.
+Dialogue: 0,0:01:35.60,0:01:35.65,Sub,,0,0,0,,Perkara ghaib milik Alla{\alpha&HFF&}h.
+Dialogue: 0,0:01:35.65,0:01:35.70,Sub,,0,0,0,,Perkara ghaib milik Allah{\alpha&HFF&}.
+Dialogue: 0,0:01:35.70,0:01:36.74,Sub,,0,0,0,,{\fad(0,180)}Perkara ghaib milik Allah.
+Dialogue: 0,0:01:36.73,0:01:36.77,Sub,,0,0,0,,A{\alpha&HFF&}l-Quran memberi kita harapan ini:
+Dialogue: 0,0:01:36.77,0:01:36.81,Sub,,0,0,0,,Al{\alpha&HFF&}-Quran memberi kita harapan ini:
+Dialogue: 0,0:01:36.81,0:01:36.86,Sub,,0,0,0,,Al-{\alpha&HFF&}Quran memberi kita harapan ini:
+Dialogue: 0,0:01:36.86,0:01:36.90,Sub,,0,0,0,,Al-Q{\alpha&HFF&}uran memberi kita harapan ini:
+Dialogue: 0,0:01:36.90,0:01:36.94,Sub,,0,0,0,,Al-Qu{\alpha&HFF&}ran memberi kita harapan ini:
+Dialogue: 0,0:01:36.94,0:01:36.98,Sub,,0,0,0,,Al-Qur{\alpha&HFF&}an memberi kita harapan ini:
+Dialogue: 0,0:01:36.98,0:01:37.02,Sub,,0,0,0,,Al-Qura{\alpha&HFF&}n memberi kita harapan ini:
+Dialogue: 0,0:01:37.02,0:01:37.06,Sub,,0,0,0,,Al-Quran{\alpha&HFF&} memberi kita harapan ini:
+Dialogue: 0,0:01:37.06,0:01:37.15,Sub,,0,0,0,,Al-Quran m{\alpha&HFF&}emberi kita harapan ini:
+Dialogue: 0,0:01:37.15,0:01:37.19,Sub,,0,0,0,,Al-Quran me{\alpha&HFF&}mberi kita harapan ini:
+Dialogue: 0,0:01:37.19,0:01:37.23,Sub,,0,0,0,,Al-Quran mem{\alpha&HFF&}beri kita harapan ini:
+Dialogue: 0,0:01:37.23,0:01:37.27,Sub,,0,0,0,,Al-Quran memb{\alpha&HFF&}eri kita harapan ini:
+Dialogue: 0,0:01:37.27,0:01:37.31,Sub,,0,0,0,,Al-Quran membe{\alpha&HFF&}ri kita harapan ini:
+Dialogue: 0,0:01:37.31,0:01:37.36,Sub,,0,0,0,,Al-Quran member{\alpha&HFF&}i kita harapan ini:
+Dialogue: 0,0:01:37.36,0:01:37.40,Sub,,0,0,0,,Al-Quran memberi{\alpha&HFF&} kita harapan ini:
+Dialogue: 0,0:01:37.40,0:01:37.48,Sub,,0,0,0,,Al-Quran memberi k{\alpha&HFF&}ita harapan ini:
+Dialogue: 0,0:01:37.48,0:01:37.52,Sub,,0,0,0,,Al-Quran memberi ki{\alpha&HFF&}ta harapan ini:
+Dialogue: 0,0:01:37.52,0:01:37.56,Sub,,0,0,0,,Al-Quran memberi kit{\alpha&HFF&}a harapan ini:
+Dialogue: 0,0:01:37.56,0:01:37.61,Sub,,0,0,0,,Al-Quran memberi kita{\alpha&HFF&} harapan ini:
+Dialogue: 0,0:01:37.61,0:01:37.69,Sub,,0,0,0,,Al-Quran memberi kita h{\alpha&HFF&}arapan ini:
+Dialogue: 0,0:01:37.69,0:01:37.73,Sub,,0,0,0,,Al-Quran memberi kita ha{\alpha&HFF&}rapan ini:
+Dialogue: 0,0:01:37.73,0:01:37.77,Sub,,0,0,0,,Al-Quran memberi kita har{\alpha&HFF&}apan ini:
+Dialogue: 0,0:01:37.77,0:01:37.82,Sub,,0,0,0,,Al-Quran memberi kita hara{\alpha&HFF&}pan ini:
+Dialogue: 0,0:01:37.82,0:01:37.86,Sub,,0,0,0,,Al-Quran memberi kita harap{\alpha&HFF&}an ini:
+Dialogue: 0,0:01:37.86,0:01:37.90,Sub,,0,0,0,,Al-Quran memberi kita harapa{\alpha&HFF&}n ini:
+Dialogue: 0,0:01:37.90,0:01:37.94,Sub,,0,0,0,,Al-Quran memberi kita harapan{\alpha&HFF&} ini:
+Dialogue: 0,0:01:37.94,0:01:38.02,Sub,,0,0,0,,Al-Quran memberi kita harapan i{\alpha&HFF&}ni:
+Dialogue: 0,0:01:38.02,0:01:38.07,Sub,,0,0,0,,Al-Quran memberi kita harapan in{\alpha&HFF&}i:
+Dialogue: 0,0:01:38.07,0:01:38.11,Sub,,0,0,0,,Al-Quran memberi kita harapan ini{\alpha&HFF&}:
+Dialogue: 0,0:01:38.11,0:01:39.14,Sub,,0,0,0,,{\fad(0,180)}Al-Quran memberi kita harapan ini:
+Dialogue: 0,0:01:39.13,0:01:39.17,Sub,,0,0,0,,A{\alpha&HFF&}llah menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.17,0:01:39.21,Sub,,0,0,0,,Al{\alpha&HFF&}lah menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.21,0:01:39.26,Sub,,0,0,0,,All{\alpha&HFF&}ah menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.26,0:01:39.30,Sub,,0,0,0,,Alla{\alpha&HFF&}h menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.30,0:01:39.34,Sub,,0,0,0,,Allah{\alpha&HFF&} menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.34,0:01:39.43,Sub,,0,0,0,,Allah m{\alpha&HFF&}enyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.43,0:01:39.47,Sub,,0,0,0,,Allah me{\alpha&HFF&}nyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.47,0:01:39.51,Sub,,0,0,0,,Allah men{\alpha&HFF&}yelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.51,0:01:39.55,Sub,,0,0,0,,Allah meny{\alpha&HFF&}elamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.55,0:01:39.60,Sub,,0,0,0,,Allah menye{\alpha&HFF&}lamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.60,0:01:39.64,Sub,,0,0,0,,Allah menyel{\alpha&HFF&}amatkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.64,0:01:39.68,Sub,,0,0,0,,Allah menyela{\alpha&HFF&}matkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.68,0:01:39.72,Sub,,0,0,0,,Allah menyelam{\alpha&HFF&}atkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.72,0:01:39.76,Sub,,0,0,0,,Allah menyelama{\alpha&HFF&}tkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.76,0:01:39.81,Sub,,0,0,0,,Allah menyelamat{\alpha&HFF&}kan orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.81,0:01:39.85,Sub,,0,0,0,,Allah menyelamatk{\alpha&HFF&}an orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.85,0:01:39.89,Sub,,0,0,0,,Allah menyelamatka{\alpha&HFF&}n orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.89,0:01:39.93,Sub,,0,0,0,,Allah menyelamatkan{\alpha&HFF&} orang-orang yang bertakwa.
+Dialogue: 0,0:01:39.93,0:01:40.02,Sub,,0,0,0,,Allah menyelamatkan o{\alpha&HFF&}rang-orang yang bertakwa.
+Dialogue: 0,0:01:40.02,0:01:40.06,Sub,,0,0,0,,Allah menyelamatkan or{\alpha&HFF&}ang-orang yang bertakwa.
+Dialogue: 0,0:01:40.06,0:01:40.10,Sub,,0,0,0,,Allah menyelamatkan ora{\alpha&HFF&}ng-orang yang bertakwa.
+Dialogue: 0,0:01:40.10,0:01:40.15,Sub,,0,0,0,,Allah menyelamatkan oran{\alpha&HFF&}g-orang yang bertakwa.
+Dialogue: 0,0:01:40.15,0:01:40.19,Sub,,0,0,0,,Allah menyelamatkan orang{\alpha&HFF&}-orang yang bertakwa.
+Dialogue: 0,0:01:40.19,0:01:40.23,Sub,,0,0,0,,Allah menyelamatkan orang-{\alpha&HFF&}orang yang bertakwa.
+Dialogue: 0,0:01:40.23,0:01:40.27,Sub,,0,0,0,,Allah menyelamatkan orang-o{\alpha&HFF&}rang yang bertakwa.
+Dialogue: 0,0:01:40.27,0:01:40.31,Sub,,0,0,0,,Allah menyelamatkan orang-or{\alpha&HFF&}ang yang bertakwa.
+Dialogue: 0,0:01:40.31,0:01:40.36,Sub,,0,0,0,,Allah menyelamatkan orang-ora{\alpha&HFF&}ng yang bertakwa.
+Dialogue: 0,0:01:40.36,0:01:40.40,Sub,,0,0,0,,Allah menyelamatkan orang-oran{\alpha&HFF&}g yang bertakwa.
+Dialogue: 0,0:01:40.40,0:01:40.44,Sub,,0,0,0,,Allah menyelamatkan orang-orang{\alpha&HFF&} yang bertakwa.
+Dialogue: 0,0:01:40.44,0:01:40.53,Sub,,0,0,0,,Allah menyelamatkan orang-orang y{\alpha&HFF&}ang bertakwa.
+Dialogue: 0,0:01:40.53,0:01:40.57,Sub,,0,0,0,,Allah menyelamatkan orang-orang ya{\alpha&HFF&}ng bertakwa.
+Dialogue: 0,0:01:40.57,0:01:40.61,Sub,,0,0,0,,Allah menyelamatkan orang-orang yan{\alpha&HFF&}g bertakwa.
+Dialogue: 0,0:01:40.61,0:01:40.65,Sub,,0,0,0,,Allah menyelamatkan orang-orang yang{\alpha&HFF&} bertakwa.
+Dialogue: 0,0:01:40.65,0:01:40.74,Sub,,0,0,0,,Allah menyelamatkan orang-orang yang b{\alpha&HFF&}ertakwa.
+Dialogue: 0,0:01:40.74,0:01:40.78,Sub,,0,0,0,,Allah menyelamatkan orang-orang yang be{\alpha&HFF&}rtakwa.
+Dialogue: 0,0:01:40.78,0:01:40.82,Sub,,0,0,0,,Allah menyelamatkan orang-orang yang ber{\alpha&HFF&}takwa.
+Dialogue: 0,0:01:40.82,0:01:40.86,Sub,,0,0,0,,Allah menyelamatkan orang-orang yang bert{\alpha&HFF&}akwa.
+Dialogue: 0,0:01:40.86,0:01:40.91,Sub,,0,0,0,,Allah menyelamatkan orang-orang yang berta{\alpha&HFF&}kwa.
+Dialogue: 0,0:01:40.91,0:01:40.95,Sub,,0,0,0,,Allah menyelamatkan orang-orang yang bertak{\alpha&HFF&}wa.
+Dialogue: 0,0:01:40.95,0:01:40.99,Sub,,0,0,0,,Allah menyelamatkan orang-orang yang bertakw{\alpha&HFF&}a.
+Dialogue: 0,0:01:40.99,0:01:41.03,Sub,,0,0,0,,Allah menyelamatkan orang-orang yang bertakwa{\alpha&HFF&}.
+Dialogue: 0,0:01:41.03,0:01:42.04,Sub,,0,0,0,,{\fad(0,180)}Allah menyelamatkan orang-orang yang bertakwa.
+Dialogue: 0,0:01:42.03,0:01:42.08,Sub,,0,0,0,,D{\alpha&HFF&}an doa yang diajarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.08,0:01:42.12,Sub,,0,0,0,,Da{\alpha&HFF&}n doa yang diajarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.12,0:01:42.17,Sub,,0,0,0,,Dan{\alpha&HFF&} doa yang diajarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.17,0:01:42.26,Sub,,0,0,0,,Dan d{\alpha&HFF&}oa yang diajarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.26,0:01:42.31,Sub,,0,0,0,,Dan do{\alpha&HFF&}a yang diajarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.31,0:01:42.35,Sub,,0,0,0,,Dan doa{\alpha&HFF&} yang diajarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.35,0:01:42.45,Sub,,0,0,0,,Dan doa y{\alpha&HFF&}ang diajarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.45,0:01:42.49,Sub,,0,0,0,,Dan doa ya{\alpha&HFF&}ng diajarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.49,0:01:42.54,Sub,,0,0,0,,Dan doa yan{\alpha&HFF&}g diajarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.54,0:01:42.58,Sub,,0,0,0,,Dan doa yang{\alpha&HFF&} diajarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.58,0:01:42.68,Sub,,0,0,0,,Dan doa yang d{\alpha&HFF&}iajarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.68,0:01:42.72,Sub,,0,0,0,,Dan doa yang di{\alpha&HFF&}ajarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.72,0:01:42.77,Sub,,0,0,0,,Dan doa yang dia{\alpha&HFF&}jarkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.77,0:01:42.82,Sub,,0,0,0,,Dan doa yang diaj{\alpha&HFF&}arkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.82,0:01:42.86,Sub,,0,0,0,,Dan doa yang diaja{\alpha&HFF&}rkan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.86,0:01:42.91,Sub,,0,0,0,,Dan doa yang diajar{\alpha&HFF&}kan kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.91,0:01:42.95,Sub,,0,0,0,,Dan doa yang diajark{\alpha&HFF&}an kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:42.95,0:01:43.00,Sub,,0,0,0,,Dan doa yang diajarka{\alpha&HFF&}n kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.00,0:01:43.05,Sub,,0,0,0,,Dan doa yang diajarkan{\alpha&HFF&} kepada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.05,0:01:43.14,Sub,,0,0,0,,Dan doa yang diajarkan k{\alpha&HFF&}epada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.14,0:01:43.19,Sub,,0,0,0,,Dan doa yang diajarkan ke{\alpha&HFF&}pada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.19,0:01:43.23,Sub,,0,0,0,,Dan doa yang diajarkan kep{\alpha&HFF&}ada kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.23,0:01:43.28,Sub,,0,0,0,,Dan doa yang diajarkan kepa{\alpha&HFF&}da kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.28,0:01:43.32,Sub,,0,0,0,,Dan doa yang diajarkan kepad{\alpha&HFF&}a kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.32,0:01:43.37,Sub,,0,0,0,,Dan doa yang diajarkan kepada{\alpha&HFF&} kita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.37,0:01:43.46,Sub,,0,0,0,,Dan doa yang diajarkan kepada k{\alpha&HFF&}ita ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.46,0:01:43.51,Sub,,0,0,0,,Dan doa yang diajarkan kepada ki{\alpha&HFF&}ta ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.51,0:01:43.56,Sub,,0,0,0,,Dan doa yang diajarkan kepada kit{\alpha&HFF&}a ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.56,0:01:43.60,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita{\alpha&HFF&} ialah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.60,0:01:43.69,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita i{\alpha&HFF&}alah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.69,0:01:43.74,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ia{\alpha&HFF&}lah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.74,0:01:43.79,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ial{\alpha&HFF&}ah: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.79,0:01:43.83,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita iala{\alpha&HFF&}h: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.83,0:01:43.88,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah{\alpha&HFF&}: Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.88,0:01:43.93,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah:{\alpha&HFF&} Ya Allah, selamatkanlah.
+Dialogue: 0,0:01:43.93,0:01:44.02,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Y{\alpha&HFF&}a Allah, selamatkanlah.
+Dialogue: 0,0:01:44.02,0:01:44.06,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya{\alpha&HFF&} Allah, selamatkanlah.
+Dialogue: 0,0:01:44.06,0:01:44.16,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya A{\alpha&HFF&}llah, selamatkanlah.
+Dialogue: 0,0:01:44.16,0:01:44.20,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Al{\alpha&HFF&}lah, selamatkanlah.
+Dialogue: 0,0:01:44.20,0:01:44.25,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya All{\alpha&HFF&}ah, selamatkanlah.
+Dialogue: 0,0:01:44.25,0:01:44.30,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Alla{\alpha&HFF&}h, selamatkanlah.
+Dialogue: 0,0:01:44.30,0:01:44.34,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah{\alpha&HFF&}, selamatkanlah.
+Dialogue: 0,0:01:44.34,0:01:44.39,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah,{\alpha&HFF&} selamatkanlah.
+Dialogue: 0,0:01:44.39,0:01:44.48,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, s{\alpha&HFF&}elamatkanlah.
+Dialogue: 0,0:01:44.48,0:01:44.53,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, se{\alpha&HFF&}lamatkanlah.
+Dialogue: 0,0:01:44.53,0:01:44.57,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, sel{\alpha&HFF&}amatkanlah.
+Dialogue: 0,0:01:44.57,0:01:44.62,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, sela{\alpha&HFF&}matkanlah.
+Dialogue: 0,0:01:44.62,0:01:44.67,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, selam{\alpha&HFF&}atkanlah.
+Dialogue: 0,0:01:44.67,0:01:44.71,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, selama{\alpha&HFF&}tkanlah.
+Dialogue: 0,0:01:44.71,0:01:44.76,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, selamat{\alpha&HFF&}kanlah.
+Dialogue: 0,0:01:44.76,0:01:44.80,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, selamatk{\alpha&HFF&}anlah.
+Dialogue: 0,0:01:44.80,0:01:44.85,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, selamatka{\alpha&HFF&}nlah.
+Dialogue: 0,0:01:44.85,0:01:44.90,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, selamatkan{\alpha&HFF&}lah.
+Dialogue: 0,0:01:44.90,0:01:44.94,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, selamatkanl{\alpha&HFF&}ah.
+Dialogue: 0,0:01:44.94,0:01:44.99,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, selamatkanla{\alpha&HFF&}h.
+Dialogue: 0,0:01:44.99,0:01:45.04,Sub,,0,0,0,,Dan doa yang diajarkan kepada kita ialah: Ya Allah, selamatkanlah{\alpha&HFF&}.
+Dialogue: 0,0:01:45.04,0:01:47.02,Sub,,0,0,0,,{\fad(0,180)}Dan doa yang diajarkan kepada kita ialah: Ya Allah, selamatkanlah.

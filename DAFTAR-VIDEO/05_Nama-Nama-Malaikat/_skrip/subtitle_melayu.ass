@@ -1,0 +1,983 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,50,&H00FFFFFF,&H00FFFFFF,&H50000000,&H78000000,0,0,0,0,100,100,0,0,1,3.2,2,2,100,100,130,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:00.30,Sub,,0,0,0,,K{\alpha&HFF&}enali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.30,0:00:00.35,Sub,,0,0,0,,Ke{\alpha&HFF&}nali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.35,0:00:00.40,Sub,,0,0,0,,Ken{\alpha&HFF&}ali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.40,0:00:00.45,Sub,,0,0,0,,Kena{\alpha&HFF&}li nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.45,0:00:00.50,Sub,,0,0,0,,Kenal{\alpha&HFF&}i nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.50,0:00:00.55,Sub,,0,0,0,,Kenali{\alpha&HFF&} nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.55,0:00:00.64,Sub,,0,0,0,,Kenali n{\alpha&HFF&}ama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.64,0:00:00.69,Sub,,0,0,0,,Kenali na{\alpha&HFF&}ma-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.69,0:00:00.74,Sub,,0,0,0,,Kenali nam{\alpha&HFF&}a-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.74,0:00:00.79,Sub,,0,0,0,,Kenali nama{\alpha&HFF&}-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.79,0:00:00.84,Sub,,0,0,0,,Kenali nama-{\alpha&HFF&}nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.84,0:00:00.89,Sub,,0,0,0,,Kenali nama-n{\alpha&HFF&}ama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.89,0:00:00.94,Sub,,0,0,0,,Kenali nama-na{\alpha&HFF&}ma malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.94,0:00:00.99,Sub,,0,0,0,,Kenali nama-nam{\alpha&HFF&}a malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:00.99,0:00:01.04,Sub,,0,0,0,,Kenali nama-nama{\alpha&HFF&} malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.04,0:00:01.14,Sub,,0,0,0,,Kenali nama-nama m{\alpha&HFF&}alaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.14,0:00:01.19,Sub,,0,0,0,,Kenali nama-nama ma{\alpha&HFF&}laikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.19,0:00:01.24,Sub,,0,0,0,,Kenali nama-nama mal{\alpha&HFF&}aikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.24,0:00:01.29,Sub,,0,0,0,,Kenali nama-nama mala{\alpha&HFF&}ikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.29,0:00:01.34,Sub,,0,0,0,,Kenali nama-nama malai{\alpha&HFF&}kat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.34,0:00:01.39,Sub,,0,0,0,,Kenali nama-nama malaik{\alpha&HFF&}at dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.39,0:00:01.43,Sub,,0,0,0,,Kenali nama-nama malaika{\alpha&HFF&}t dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.43,0:00:01.48,Sub,,0,0,0,,Kenali nama-nama malaikat{\alpha&HFF&} dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.48,0:00:01.58,Sub,,0,0,0,,Kenali nama-nama malaikat d{\alpha&HFF&}an tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.58,0:00:01.63,Sub,,0,0,0,,Kenali nama-nama malaikat da{\alpha&HFF&}n tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.63,0:00:01.68,Sub,,0,0,0,,Kenali nama-nama malaikat dan{\alpha&HFF&} tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.68,0:00:01.78,Sub,,0,0,0,,Kenali nama-nama malaikat dan t{\alpha&HFF&}ugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.78,0:00:01.83,Sub,,0,0,0,,Kenali nama-nama malaikat dan tu{\alpha&HFF&}gas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.83,0:00:01.88,Sub,,0,0,0,,Kenali nama-nama malaikat dan tug{\alpha&HFF&}as mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.88,0:00:01.93,Sub,,0,0,0,,Kenali nama-nama malaikat dan tuga{\alpha&HFF&}s mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.93,0:00:01.98,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas{\alpha&HFF&} mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:01.98,0:00:02.08,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas m{\alpha&HFF&}ereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.08,0:00:02.13,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas me{\alpha&HFF&}reka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.13,0:00:02.18,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mer{\alpha&HFF&}eka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.18,0:00:02.22,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mere{\alpha&HFF&}ka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.22,0:00:02.27,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas merek{\alpha&HFF&}a. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.27,0:00:02.32,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka{\alpha&HFF&}. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.32,0:00:02.37,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka.{\alpha&HFF&} Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.37,0:00:02.47,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. B{\alpha&HFF&}eriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.47,0:00:02.52,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Be{\alpha&HFF&}riman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.52,0:00:02.57,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Ber{\alpha&HFF&}iman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.57,0:00:02.62,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beri{\alpha&HFF&}man kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.62,0:00:02.67,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Berim{\alpha&HFF&}an kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.67,0:00:02.72,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Berima{\alpha&HFF&}n kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.72,0:00:02.77,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman{\alpha&HFF&} kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.77,0:00:02.87,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman k{\alpha&HFF&}epada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.87,0:00:02.92,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman ke{\alpha&HFF&}pada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.92,0:00:02.97,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kep{\alpha&HFF&}ada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:02.97,0:00:03.01,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepa{\alpha&HFF&}da malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:03.01,0:00:03.06,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepad{\alpha&HFF&}a malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:03.06,0:00:03.11,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada{\alpha&HFF&} malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:03.11,0:00:03.21,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada m{\alpha&HFF&}alaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:03.21,0:00:03.26,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada ma{\alpha&HFF&}laikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:03.26,0:00:03.31,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada mal{\alpha&HFF&}aikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:03.31,0:00:03.36,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada mala{\alpha&HFF&}ikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:03.36,0:00:03.41,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malai{\alpha&HFF&}kat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:03.41,0:00:03.46,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaik{\alpha&HFF&}at ialah rukun iman yang kedua.
+Dialogue: 0,0:00:03.46,0:00:03.51,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaika{\alpha&HFF&}t ialah rukun iman yang kedua.
+Dialogue: 0,0:00:03.51,0:00:03.56,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat{\alpha&HFF&} ialah rukun iman yang kedua.
+Dialogue: 0,0:00:03.56,0:00:03.66,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat i{\alpha&HFF&}alah rukun iman yang kedua.
+Dialogue: 0,0:00:03.66,0:00:03.71,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ia{\alpha&HFF&}lah rukun iman yang kedua.
+Dialogue: 0,0:00:03.71,0:00:03.76,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ial{\alpha&HFF&}ah rukun iman yang kedua.
+Dialogue: 0,0:00:03.76,0:00:03.80,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat iala{\alpha&HFF&}h rukun iman yang kedua.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah{\alpha&HFF&} rukun iman yang kedua.
+Dialogue: 0,0:00:03.85,0:00:03.95,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah r{\alpha&HFF&}ukun iman yang kedua.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah ru{\alpha&HFF&}kun iman yang kedua.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah ruk{\alpha&HFF&}un iman yang kedua.
+Dialogue: 0,0:00:04.05,0:00:04.10,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah ruku{\alpha&HFF&}n iman yang kedua.
+Dialogue: 0,0:00:04.10,0:00:04.15,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun{\alpha&HFF&} iman yang kedua.
+Dialogue: 0,0:00:04.15,0:00:04.25,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun i{\alpha&HFF&}man yang kedua.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun im{\alpha&HFF&}an yang kedua.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun ima{\alpha&HFF&}n yang kedua.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman{\alpha&HFF&} yang kedua.
+Dialogue: 0,0:00:04.40,0:00:04.50,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman y{\alpha&HFF&}ang kedua.
+Dialogue: 0,0:00:04.50,0:00:04.55,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman ya{\alpha&HFF&}ng kedua.
+Dialogue: 0,0:00:04.55,0:00:04.59,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yan{\alpha&HFF&}g kedua.
+Dialogue: 0,0:00:04.59,0:00:04.64,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang{\alpha&HFF&} kedua.
+Dialogue: 0,0:00:04.64,0:00:04.74,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang k{\alpha&HFF&}edua.
+Dialogue: 0,0:00:04.74,0:00:04.79,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang ke{\alpha&HFF&}dua.
+Dialogue: 0,0:00:04.79,0:00:04.84,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang ked{\alpha&HFF&}ua.
+Dialogue: 0,0:00:04.84,0:00:04.89,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedu{\alpha&HFF&}a.
+Dialogue: 0,0:00:04.89,0:00:04.94,Sub,,0,0,0,,Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua{\alpha&HFF&}.
+Dialogue: 0,0:00:04.94,0:00:06.26,Sub,,0,0,0,,{\fad(0,180)}Kenali nama-nama malaikat dan tugas mereka. Beriman kepada malaikat ialah rukun iman yang kedua.
+Dialogue: 0,0:00:06.25,0:00:06.30,Sub,,0,0,0,,J{\alpha&HFF&}ibril. Menyampaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.30,0:00:06.35,Sub,,0,0,0,,Ji{\alpha&HFF&}bril. Menyampaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.35,0:00:06.40,Sub,,0,0,0,,Jib{\alpha&HFF&}ril. Menyampaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.40,0:00:06.45,Sub,,0,0,0,,Jibr{\alpha&HFF&}il. Menyampaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.45,0:00:06.50,Sub,,0,0,0,,Jibri{\alpha&HFF&}l. Menyampaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.50,0:00:06.55,Sub,,0,0,0,,Jibril{\alpha&HFF&}. Menyampaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.55,0:00:06.60,Sub,,0,0,0,,Jibril.{\alpha&HFF&} Menyampaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.60,0:00:06.70,Sub,,0,0,0,,Jibril. M{\alpha&HFF&}enyampaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.70,0:00:06.75,Sub,,0,0,0,,Jibril. Me{\alpha&HFF&}nyampaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.75,0:00:06.80,Sub,,0,0,0,,Jibril. Men{\alpha&HFF&}yampaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.80,0:00:06.85,Sub,,0,0,0,,Jibril. Meny{\alpha&HFF&}ampaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.85,0:00:06.90,Sub,,0,0,0,,Jibril. Menya{\alpha&HFF&}mpaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.90,0:00:06.95,Sub,,0,0,0,,Jibril. Menyam{\alpha&HFF&}paikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:06.95,0:00:07.00,Sub,,0,0,0,,Jibril. Menyamp{\alpha&HFF&}aikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:07.00,0:00:07.05,Sub,,0,0,0,,Jibril. Menyampa{\alpha&HFF&}ikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:07.05,0:00:07.10,Sub,,0,0,0,,Jibril. Menyampai{\alpha&HFF&}kan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:07.10,0:00:07.15,Sub,,0,0,0,,Jibril. Menyampaik{\alpha&HFF&}an wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:07.15,0:00:07.20,Sub,,0,0,0,,Jibril. Menyampaika{\alpha&HFF&}n wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:07.20,0:00:07.25,Sub,,0,0,0,,Jibril. Menyampaikan{\alpha&HFF&} wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:07.25,0:00:07.35,Sub,,0,0,0,,Jibril. Menyampaikan w{\alpha&HFF&}ahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:07.35,0:00:07.40,Sub,,0,0,0,,Jibril. Menyampaikan wa{\alpha&HFF&}hyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:07.40,0:00:07.45,Sub,,0,0,0,,Jibril. Menyampaikan wah{\alpha&HFF&}yu kepada para nabi dan rasul.
+Dialogue: 0,0:00:07.45,0:00:07.50,Sub,,0,0,0,,Jibril. Menyampaikan wahy{\alpha&HFF&}u kepada para nabi dan rasul.
+Dialogue: 0,0:00:07.50,0:00:07.55,Sub,,0,0,0,,Jibril. Menyampaikan wahyu{\alpha&HFF&} kepada para nabi dan rasul.
+Dialogue: 0,0:00:07.55,0:00:07.65,Sub,,0,0,0,,Jibril. Menyampaikan wahyu k{\alpha&HFF&}epada para nabi dan rasul.
+Dialogue: 0,0:00:07.65,0:00:07.70,Sub,,0,0,0,,Jibril. Menyampaikan wahyu ke{\alpha&HFF&}pada para nabi dan rasul.
+Dialogue: 0,0:00:07.70,0:00:07.75,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kep{\alpha&HFF&}ada para nabi dan rasul.
+Dialogue: 0,0:00:07.75,0:00:07.80,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepa{\alpha&HFF&}da para nabi dan rasul.
+Dialogue: 0,0:00:07.80,0:00:07.85,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepad{\alpha&HFF&}a para nabi dan rasul.
+Dialogue: 0,0:00:07.85,0:00:07.90,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada{\alpha&HFF&} para nabi dan rasul.
+Dialogue: 0,0:00:07.90,0:00:08.00,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada p{\alpha&HFF&}ara nabi dan rasul.
+Dialogue: 0,0:00:08.00,0:00:08.05,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada pa{\alpha&HFF&}ra nabi dan rasul.
+Dialogue: 0,0:00:08.05,0:00:08.10,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada par{\alpha&HFF&}a nabi dan rasul.
+Dialogue: 0,0:00:08.10,0:00:08.15,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para{\alpha&HFF&} nabi dan rasul.
+Dialogue: 0,0:00:08.15,0:00:08.25,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para n{\alpha&HFF&}abi dan rasul.
+Dialogue: 0,0:00:08.25,0:00:08.30,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para na{\alpha&HFF&}bi dan rasul.
+Dialogue: 0,0:00:08.30,0:00:08.35,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para nab{\alpha&HFF&}i dan rasul.
+Dialogue: 0,0:00:08.35,0:00:08.40,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para nabi{\alpha&HFF&} dan rasul.
+Dialogue: 0,0:00:08.40,0:00:08.50,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para nabi d{\alpha&HFF&}an rasul.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para nabi da{\alpha&HFF&}n rasul.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para nabi dan{\alpha&HFF&} rasul.
+Dialogue: 0,0:00:08.60,0:00:08.70,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para nabi dan r{\alpha&HFF&}asul.
+Dialogue: 0,0:00:08.70,0:00:08.75,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para nabi dan ra{\alpha&HFF&}sul.
+Dialogue: 0,0:00:08.75,0:00:08.80,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para nabi dan ras{\alpha&HFF&}ul.
+Dialogue: 0,0:00:08.80,0:00:08.85,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para nabi dan rasu{\alpha&HFF&}l.
+Dialogue: 0,0:00:08.85,0:00:08.90,Sub,,0,0,0,,Jibril. Menyampaikan wahyu kepada para nabi dan rasul{\alpha&HFF&}.
+Dialogue: 0,0:00:08.90,0:00:12.26,Sub,,0,0,0,,{\fad(0,180)}Jibril. Menyampaikan wahyu kepada para nabi dan rasul.
+Dialogue: 0,0:00:12.25,0:00:12.30,Sub,,0,0,0,,M{\alpha&HFF&}ikail. Mengatur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.30,0:00:12.35,Sub,,0,0,0,,Mi{\alpha&HFF&}kail. Mengatur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.35,0:00:12.40,Sub,,0,0,0,,Mik{\alpha&HFF&}ail. Mengatur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.40,0:00:12.45,Sub,,0,0,0,,Mika{\alpha&HFF&}il. Mengatur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.45,0:00:12.50,Sub,,0,0,0,,Mikai{\alpha&HFF&}l. Mengatur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.50,0:00:12.55,Sub,,0,0,0,,Mikail{\alpha&HFF&}. Mengatur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.55,0:00:12.60,Sub,,0,0,0,,Mikail.{\alpha&HFF&} Mengatur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.60,0:00:12.70,Sub,,0,0,0,,Mikail. M{\alpha&HFF&}engatur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.70,0:00:12.75,Sub,,0,0,0,,Mikail. Me{\alpha&HFF&}ngatur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.75,0:00:12.80,Sub,,0,0,0,,Mikail. Men{\alpha&HFF&}gatur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.80,0:00:12.85,Sub,,0,0,0,,Mikail. Meng{\alpha&HFF&}atur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.85,0:00:12.90,Sub,,0,0,0,,Mikail. Menga{\alpha&HFF&}tur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.90,0:00:12.95,Sub,,0,0,0,,Mikail. Mengat{\alpha&HFF&}ur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:12.95,0:00:13.00,Sub,,0,0,0,,Mikail. Mengatu{\alpha&HFF&}r rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:13.00,0:00:13.05,Sub,,0,0,0,,Mikail. Mengatur{\alpha&HFF&} rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:13.05,0:00:13.15,Sub,,0,0,0,,Mikail. Mengatur r{\alpha&HFF&}ezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:13.15,0:00:13.20,Sub,,0,0,0,,Mikail. Mengatur re{\alpha&HFF&}zeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:13.20,0:00:13.25,Sub,,0,0,0,,Mikail. Mengatur rez{\alpha&HFF&}eki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:13.25,0:00:13.30,Sub,,0,0,0,,Mikail. Mengatur reze{\alpha&HFF&}ki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:13.30,0:00:13.35,Sub,,0,0,0,,Mikail. Mengatur rezek{\alpha&HFF&}i makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:13.35,0:00:13.40,Sub,,0,0,0,,Mikail. Mengatur rezeki{\alpha&HFF&} makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:13.40,0:00:13.50,Sub,,0,0,0,,Mikail. Mengatur rezeki m{\alpha&HFF&}akhluk dan menurunkan hujan.
+Dialogue: 0,0:00:13.50,0:00:13.55,Sub,,0,0,0,,Mikail. Mengatur rezeki ma{\alpha&HFF&}khluk dan menurunkan hujan.
+Dialogue: 0,0:00:13.55,0:00:13.60,Sub,,0,0,0,,Mikail. Mengatur rezeki mak{\alpha&HFF&}hluk dan menurunkan hujan.
+Dialogue: 0,0:00:13.60,0:00:13.65,Sub,,0,0,0,,Mikail. Mengatur rezeki makh{\alpha&HFF&}luk dan menurunkan hujan.
+Dialogue: 0,0:00:13.65,0:00:13.70,Sub,,0,0,0,,Mikail. Mengatur rezeki makhl{\alpha&HFF&}uk dan menurunkan hujan.
+Dialogue: 0,0:00:13.70,0:00:13.75,Sub,,0,0,0,,Mikail. Mengatur rezeki makhlu{\alpha&HFF&}k dan menurunkan hujan.
+Dialogue: 0,0:00:13.75,0:00:13.80,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk{\alpha&HFF&} dan menurunkan hujan.
+Dialogue: 0,0:00:13.80,0:00:13.90,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk d{\alpha&HFF&}an menurunkan hujan.
+Dialogue: 0,0:00:13.90,0:00:13.95,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk da{\alpha&HFF&}n menurunkan hujan.
+Dialogue: 0,0:00:13.95,0:00:14.00,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan{\alpha&HFF&} menurunkan hujan.
+Dialogue: 0,0:00:14.00,0:00:14.10,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan m{\alpha&HFF&}enurunkan hujan.
+Dialogue: 0,0:00:14.10,0:00:14.15,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan me{\alpha&HFF&}nurunkan hujan.
+Dialogue: 0,0:00:14.15,0:00:14.20,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan men{\alpha&HFF&}urunkan hujan.
+Dialogue: 0,0:00:14.20,0:00:14.25,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan menu{\alpha&HFF&}runkan hujan.
+Dialogue: 0,0:00:14.25,0:00:14.30,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan menur{\alpha&HFF&}unkan hujan.
+Dialogue: 0,0:00:14.30,0:00:14.35,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan menuru{\alpha&HFF&}nkan hujan.
+Dialogue: 0,0:00:14.35,0:00:14.40,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan menurun{\alpha&HFF&}kan hujan.
+Dialogue: 0,0:00:14.40,0:00:14.45,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan menurunk{\alpha&HFF&}an hujan.
+Dialogue: 0,0:00:14.45,0:00:14.50,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan menurunka{\alpha&HFF&}n hujan.
+Dialogue: 0,0:00:14.50,0:00:14.55,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan menurunkan{\alpha&HFF&} hujan.
+Dialogue: 0,0:00:14.55,0:00:14.65,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan menurunkan h{\alpha&HFF&}ujan.
+Dialogue: 0,0:00:14.65,0:00:14.70,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan menurunkan hu{\alpha&HFF&}jan.
+Dialogue: 0,0:00:14.70,0:00:14.75,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan menurunkan huj{\alpha&HFF&}an.
+Dialogue: 0,0:00:14.75,0:00:14.80,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan menurunkan huja{\alpha&HFF&}n.
+Dialogue: 0,0:00:14.80,0:00:14.85,Sub,,0,0,0,,Mikail. Mengatur rezeki makhluk dan menurunkan hujan{\alpha&HFF&}.
+Dialogue: 0,0:00:14.85,0:00:18.07,Sub,,0,0,0,,{\fad(0,180)}Mikail. Mengatur rezeki makhluk dan menurunkan hujan.
+Dialogue: 0,0:00:18.25,0:00:18.30,Sub,,0,0,0,,I{\alpha&HFF&}srafil. Meniup sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.30,0:00:18.35,Sub,,0,0,0,,Is{\alpha&HFF&}rafil. Meniup sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.35,0:00:18.40,Sub,,0,0,0,,Isr{\alpha&HFF&}afil. Meniup sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.40,0:00:18.45,Sub,,0,0,0,,Isra{\alpha&HFF&}fil. Meniup sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.45,0:00:18.50,Sub,,0,0,0,,Israf{\alpha&HFF&}il. Meniup sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.50,0:00:18.55,Sub,,0,0,0,,Israfi{\alpha&HFF&}l. Meniup sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.55,0:00:18.60,Sub,,0,0,0,,Israfil{\alpha&HFF&}. Meniup sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.60,0:00:18.65,Sub,,0,0,0,,Israfil.{\alpha&HFF&} Meniup sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.65,0:00:18.75,Sub,,0,0,0,,Israfil. M{\alpha&HFF&}eniup sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.75,0:00:18.80,Sub,,0,0,0,,Israfil. Me{\alpha&HFF&}niup sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.80,0:00:18.85,Sub,,0,0,0,,Israfil. Men{\alpha&HFF&}iup sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.85,0:00:18.90,Sub,,0,0,0,,Israfil. Meni{\alpha&HFF&}up sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.90,0:00:18.95,Sub,,0,0,0,,Israfil. Meniu{\alpha&HFF&}p sangkakala pada hari kiamat.
+Dialogue: 0,0:00:18.95,0:00:19.00,Sub,,0,0,0,,Israfil. Meniup{\alpha&HFF&} sangkakala pada hari kiamat.
+Dialogue: 0,0:00:19.00,0:00:19.10,Sub,,0,0,0,,Israfil. Meniup s{\alpha&HFF&}angkakala pada hari kiamat.
+Dialogue: 0,0:00:19.10,0:00:19.15,Sub,,0,0,0,,Israfil. Meniup sa{\alpha&HFF&}ngkakala pada hari kiamat.
+Dialogue: 0,0:00:19.15,0:00:19.20,Sub,,0,0,0,,Israfil. Meniup san{\alpha&HFF&}gkakala pada hari kiamat.
+Dialogue: 0,0:00:19.20,0:00:19.25,Sub,,0,0,0,,Israfil. Meniup sang{\alpha&HFF&}kakala pada hari kiamat.
+Dialogue: 0,0:00:19.25,0:00:19.30,Sub,,0,0,0,,Israfil. Meniup sangk{\alpha&HFF&}akala pada hari kiamat.
+Dialogue: 0,0:00:19.30,0:00:19.35,Sub,,0,0,0,,Israfil. Meniup sangka{\alpha&HFF&}kala pada hari kiamat.
+Dialogue: 0,0:00:19.35,0:00:19.40,Sub,,0,0,0,,Israfil. Meniup sangkak{\alpha&HFF&}ala pada hari kiamat.
+Dialogue: 0,0:00:19.40,0:00:19.45,Sub,,0,0,0,,Israfil. Meniup sangkaka{\alpha&HFF&}la pada hari kiamat.
+Dialogue: 0,0:00:19.45,0:00:19.50,Sub,,0,0,0,,Israfil. Meniup sangkakal{\alpha&HFF&}a pada hari kiamat.
+Dialogue: 0,0:00:19.50,0:00:19.55,Sub,,0,0,0,,Israfil. Meniup sangkakala{\alpha&HFF&} pada hari kiamat.
+Dialogue: 0,0:00:19.55,0:00:19.65,Sub,,0,0,0,,Israfil. Meniup sangkakala p{\alpha&HFF&}ada hari kiamat.
+Dialogue: 0,0:00:19.65,0:00:19.70,Sub,,0,0,0,,Israfil. Meniup sangkakala pa{\alpha&HFF&}da hari kiamat.
+Dialogue: 0,0:00:19.70,0:00:19.75,Sub,,0,0,0,,Israfil. Meniup sangkakala pad{\alpha&HFF&}a hari kiamat.
+Dialogue: 0,0:00:19.75,0:00:19.80,Sub,,0,0,0,,Israfil. Meniup sangkakala pada{\alpha&HFF&} hari kiamat.
+Dialogue: 0,0:00:19.80,0:00:19.90,Sub,,0,0,0,,Israfil. Meniup sangkakala pada h{\alpha&HFF&}ari kiamat.
+Dialogue: 0,0:00:19.90,0:00:19.95,Sub,,0,0,0,,Israfil. Meniup sangkakala pada ha{\alpha&HFF&}ri kiamat.
+Dialogue: 0,0:00:19.95,0:00:20.00,Sub,,0,0,0,,Israfil. Meniup sangkakala pada har{\alpha&HFF&}i kiamat.
+Dialogue: 0,0:00:20.00,0:00:20.05,Sub,,0,0,0,,Israfil. Meniup sangkakala pada hari{\alpha&HFF&} kiamat.
+Dialogue: 0,0:00:20.05,0:00:20.15,Sub,,0,0,0,,Israfil. Meniup sangkakala pada hari k{\alpha&HFF&}iamat.
+Dialogue: 0,0:00:20.15,0:00:20.20,Sub,,0,0,0,,Israfil. Meniup sangkakala pada hari ki{\alpha&HFF&}amat.
+Dialogue: 0,0:00:20.20,0:00:20.25,Sub,,0,0,0,,Israfil. Meniup sangkakala pada hari kia{\alpha&HFF&}mat.
+Dialogue: 0,0:00:20.25,0:00:20.30,Sub,,0,0,0,,Israfil. Meniup sangkakala pada hari kiam{\alpha&HFF&}at.
+Dialogue: 0,0:00:20.30,0:00:20.35,Sub,,0,0,0,,Israfil. Meniup sangkakala pada hari kiama{\alpha&HFF&}t.
+Dialogue: 0,0:00:20.35,0:00:20.40,Sub,,0,0,0,,Israfil. Meniup sangkakala pada hari kiamat{\alpha&HFF&}.
+Dialogue: 0,0:00:20.40,0:00:23.80,Sub,,0,0,0,,{\fad(0,180)}Israfil. Meniup sangkakala pada hari kiamat.
+Dialogue: 0,0:00:24.25,0:00:24.30,Sub,,0,0,0,,I{\alpha&HFF&}zrail. Mencabut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.30,0:00:24.35,Sub,,0,0,0,,Iz{\alpha&HFF&}rail. Mencabut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.35,0:00:24.40,Sub,,0,0,0,,Izr{\alpha&HFF&}ail. Mencabut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.40,0:00:24.45,Sub,,0,0,0,,Izra{\alpha&HFF&}il. Mencabut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.45,0:00:24.50,Sub,,0,0,0,,Izrai{\alpha&HFF&}l. Mencabut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.50,0:00:24.55,Sub,,0,0,0,,Izrail{\alpha&HFF&}. Mencabut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.55,0:00:24.60,Sub,,0,0,0,,Izrail.{\alpha&HFF&} Mencabut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.60,0:00:24.70,Sub,,0,0,0,,Izrail. M{\alpha&HFF&}encabut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.70,0:00:24.75,Sub,,0,0,0,,Izrail. Me{\alpha&HFF&}ncabut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.75,0:00:24.80,Sub,,0,0,0,,Izrail. Men{\alpha&HFF&}cabut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.80,0:00:24.85,Sub,,0,0,0,,Izrail. Menc{\alpha&HFF&}abut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.85,0:00:24.90,Sub,,0,0,0,,Izrail. Menca{\alpha&HFF&}but nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.90,0:00:24.95,Sub,,0,0,0,,Izrail. Mencab{\alpha&HFF&}ut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:24.95,0:00:25.00,Sub,,0,0,0,,Izrail. Mencabu{\alpha&HFF&}t nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:25.00,0:00:25.05,Sub,,0,0,0,,Izrail. Mencabut{\alpha&HFF&} nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:25.05,0:00:25.15,Sub,,0,0,0,,Izrail. Mencabut n{\alpha&HFF&}yawa apabila tiba ajalnya.
+Dialogue: 0,0:00:25.15,0:00:25.20,Sub,,0,0,0,,Izrail. Mencabut ny{\alpha&HFF&}awa apabila tiba ajalnya.
+Dialogue: 0,0:00:25.20,0:00:25.25,Sub,,0,0,0,,Izrail. Mencabut nya{\alpha&HFF&}wa apabila tiba ajalnya.
+Dialogue: 0,0:00:25.25,0:00:25.30,Sub,,0,0,0,,Izrail. Mencabut nyaw{\alpha&HFF&}a apabila tiba ajalnya.
+Dialogue: 0,0:00:25.30,0:00:25.35,Sub,,0,0,0,,Izrail. Mencabut nyawa{\alpha&HFF&} apabila tiba ajalnya.
+Dialogue: 0,0:00:25.35,0:00:25.45,Sub,,0,0,0,,Izrail. Mencabut nyawa a{\alpha&HFF&}pabila tiba ajalnya.
+Dialogue: 0,0:00:25.45,0:00:25.50,Sub,,0,0,0,,Izrail. Mencabut nyawa ap{\alpha&HFF&}abila tiba ajalnya.
+Dialogue: 0,0:00:25.50,0:00:25.55,Sub,,0,0,0,,Izrail. Mencabut nyawa apa{\alpha&HFF&}bila tiba ajalnya.
+Dialogue: 0,0:00:25.55,0:00:25.60,Sub,,0,0,0,,Izrail. Mencabut nyawa apab{\alpha&HFF&}ila tiba ajalnya.
+Dialogue: 0,0:00:25.60,0:00:25.65,Sub,,0,0,0,,Izrail. Mencabut nyawa apabi{\alpha&HFF&}la tiba ajalnya.
+Dialogue: 0,0:00:25.65,0:00:25.70,Sub,,0,0,0,,Izrail. Mencabut nyawa apabil{\alpha&HFF&}a tiba ajalnya.
+Dialogue: 0,0:00:25.70,0:00:25.75,Sub,,0,0,0,,Izrail. Mencabut nyawa apabila{\alpha&HFF&} tiba ajalnya.
+Dialogue: 0,0:00:25.75,0:00:25.85,Sub,,0,0,0,,Izrail. Mencabut nyawa apabila t{\alpha&HFF&}iba ajalnya.
+Dialogue: 0,0:00:25.85,0:00:25.90,Sub,,0,0,0,,Izrail. Mencabut nyawa apabila ti{\alpha&HFF&}ba ajalnya.
+Dialogue: 0,0:00:25.90,0:00:25.95,Sub,,0,0,0,,Izrail. Mencabut nyawa apabila tib{\alpha&HFF&}a ajalnya.
+Dialogue: 0,0:00:25.95,0:00:26.00,Sub,,0,0,0,,Izrail. Mencabut nyawa apabila tiba{\alpha&HFF&} ajalnya.
+Dialogue: 0,0:00:26.00,0:00:26.10,Sub,,0,0,0,,Izrail. Mencabut nyawa apabila tiba a{\alpha&HFF&}jalnya.
+Dialogue: 0,0:00:26.10,0:00:26.15,Sub,,0,0,0,,Izrail. Mencabut nyawa apabila tiba aj{\alpha&HFF&}alnya.
+Dialogue: 0,0:00:26.15,0:00:26.20,Sub,,0,0,0,,Izrail. Mencabut nyawa apabila tiba aja{\alpha&HFF&}lnya.
+Dialogue: 0,0:00:26.20,0:00:26.25,Sub,,0,0,0,,Izrail. Mencabut nyawa apabila tiba ajal{\alpha&HFF&}nya.
+Dialogue: 0,0:00:26.25,0:00:26.30,Sub,,0,0,0,,Izrail. Mencabut nyawa apabila tiba ajaln{\alpha&HFF&}ya.
+Dialogue: 0,0:00:26.30,0:00:26.35,Sub,,0,0,0,,Izrail. Mencabut nyawa apabila tiba ajalny{\alpha&HFF&}a.
+Dialogue: 0,0:00:26.35,0:00:26.40,Sub,,0,0,0,,Izrail. Mencabut nyawa apabila tiba ajalnya{\alpha&HFF&}.
+Dialogue: 0,0:00:26.40,0:00:29.73,Sub,,0,0,0,,{\fad(0,180)}Izrail. Mencabut nyawa apabila tiba ajalnya.
+Dialogue: 0,0:00:30.25,0:00:30.30,Sub,,0,0,0,,M{\alpha&HFF&}unkar. Menyoal manusia di alam kubur.
+Dialogue: 0,0:00:30.30,0:00:30.35,Sub,,0,0,0,,Mu{\alpha&HFF&}nkar. Menyoal manusia di alam kubur.
+Dialogue: 0,0:00:30.35,0:00:30.40,Sub,,0,0,0,,Mun{\alpha&HFF&}kar. Menyoal manusia di alam kubur.
+Dialogue: 0,0:00:30.40,0:00:30.45,Sub,,0,0,0,,Munk{\alpha&HFF&}ar. Menyoal manusia di alam kubur.
+Dialogue: 0,0:00:30.45,0:00:30.50,Sub,,0,0,0,,Munka{\alpha&HFF&}r. Menyoal manusia di alam kubur.
+Dialogue: 0,0:00:30.50,0:00:30.55,Sub,,0,0,0,,Munkar{\alpha&HFF&}. Menyoal manusia di alam kubur.
+Dialogue: 0,0:00:30.55,0:00:30.60,Sub,,0,0,0,,Munkar.{\alpha&HFF&} Menyoal manusia di alam kubur.
+Dialogue: 0,0:00:30.60,0:00:30.70,Sub,,0,0,0,,Munkar. M{\alpha&HFF&}enyoal manusia di alam kubur.
+Dialogue: 0,0:00:30.70,0:00:30.75,Sub,,0,0,0,,Munkar. Me{\alpha&HFF&}nyoal manusia di alam kubur.
+Dialogue: 0,0:00:30.75,0:00:30.80,Sub,,0,0,0,,Munkar. Men{\alpha&HFF&}yoal manusia di alam kubur.
+Dialogue: 0,0:00:30.80,0:00:30.85,Sub,,0,0,0,,Munkar. Meny{\alpha&HFF&}oal manusia di alam kubur.
+Dialogue: 0,0:00:30.85,0:00:30.90,Sub,,0,0,0,,Munkar. Menyo{\alpha&HFF&}al manusia di alam kubur.
+Dialogue: 0,0:00:30.90,0:00:30.95,Sub,,0,0,0,,Munkar. Menyoa{\alpha&HFF&}l manusia di alam kubur.
+Dialogue: 0,0:00:30.95,0:00:31.00,Sub,,0,0,0,,Munkar. Menyoal{\alpha&HFF&} manusia di alam kubur.
+Dialogue: 0,0:00:31.00,0:00:31.10,Sub,,0,0,0,,Munkar. Menyoal m{\alpha&HFF&}anusia di alam kubur.
+Dialogue: 0,0:00:31.10,0:00:31.15,Sub,,0,0,0,,Munkar. Menyoal ma{\alpha&HFF&}nusia di alam kubur.
+Dialogue: 0,0:00:31.15,0:00:31.20,Sub,,0,0,0,,Munkar. Menyoal man{\alpha&HFF&}usia di alam kubur.
+Dialogue: 0,0:00:31.20,0:00:31.25,Sub,,0,0,0,,Munkar. Menyoal manu{\alpha&HFF&}sia di alam kubur.
+Dialogue: 0,0:00:31.25,0:00:31.30,Sub,,0,0,0,,Munkar. Menyoal manus{\alpha&HFF&}ia di alam kubur.
+Dialogue: 0,0:00:31.30,0:00:31.35,Sub,,0,0,0,,Munkar. Menyoal manusi{\alpha&HFF&}a di alam kubur.
+Dialogue: 0,0:00:31.35,0:00:31.40,Sub,,0,0,0,,Munkar. Menyoal manusia{\alpha&HFF&} di alam kubur.
+Dialogue: 0,0:00:31.40,0:00:31.50,Sub,,0,0,0,,Munkar. Menyoal manusia d{\alpha&HFF&}i alam kubur.
+Dialogue: 0,0:00:31.50,0:00:31.55,Sub,,0,0,0,,Munkar. Menyoal manusia di{\alpha&HFF&} alam kubur.
+Dialogue: 0,0:00:31.55,0:00:31.65,Sub,,0,0,0,,Munkar. Menyoal manusia di a{\alpha&HFF&}lam kubur.
+Dialogue: 0,0:00:31.65,0:00:31.70,Sub,,0,0,0,,Munkar. Menyoal manusia di al{\alpha&HFF&}am kubur.
+Dialogue: 0,0:00:31.70,0:00:31.75,Sub,,0,0,0,,Munkar. Menyoal manusia di ala{\alpha&HFF&}m kubur.
+Dialogue: 0,0:00:31.75,0:00:31.80,Sub,,0,0,0,,Munkar. Menyoal manusia di alam{\alpha&HFF&} kubur.
+Dialogue: 0,0:00:31.80,0:00:31.90,Sub,,0,0,0,,Munkar. Menyoal manusia di alam k{\alpha&HFF&}ubur.
+Dialogue: 0,0:00:31.90,0:00:31.95,Sub,,0,0,0,,Munkar. Menyoal manusia di alam ku{\alpha&HFF&}bur.
+Dialogue: 0,0:00:31.95,0:00:32.00,Sub,,0,0,0,,Munkar. Menyoal manusia di alam kub{\alpha&HFF&}ur.
+Dialogue: 0,0:00:32.00,0:00:32.05,Sub,,0,0,0,,Munkar. Menyoal manusia di alam kubu{\alpha&HFF&}r.
+Dialogue: 0,0:00:32.05,0:00:32.10,Sub,,0,0,0,,Munkar. Menyoal manusia di alam kubur{\alpha&HFF&}.
+Dialogue: 0,0:00:32.10,0:00:35.15,Sub,,0,0,0,,{\fad(0,180)}Munkar. Menyoal manusia di alam kubur.
+Dialogue: 0,0:00:36.25,0:00:36.30,Sub,,0,0,0,,N{\alpha&HFF&}akir. Menyoal manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.30,0:00:36.35,Sub,,0,0,0,,Na{\alpha&HFF&}kir. Menyoal manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.35,0:00:36.40,Sub,,0,0,0,,Nak{\alpha&HFF&}ir. Menyoal manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.40,0:00:36.45,Sub,,0,0,0,,Naki{\alpha&HFF&}r. Menyoal manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.45,0:00:36.50,Sub,,0,0,0,,Nakir{\alpha&HFF&}. Menyoal manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.50,0:00:36.55,Sub,,0,0,0,,Nakir.{\alpha&HFF&} Menyoal manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.55,0:00:36.65,Sub,,0,0,0,,Nakir. M{\alpha&HFF&}enyoal manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.65,0:00:36.70,Sub,,0,0,0,,Nakir. Me{\alpha&HFF&}nyoal manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.70,0:00:36.75,Sub,,0,0,0,,Nakir. Men{\alpha&HFF&}yoal manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.75,0:00:36.80,Sub,,0,0,0,,Nakir. Meny{\alpha&HFF&}oal manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.80,0:00:36.85,Sub,,0,0,0,,Nakir. Menyo{\alpha&HFF&}al manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.85,0:00:36.90,Sub,,0,0,0,,Nakir. Menyoa{\alpha&HFF&}l manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.90,0:00:36.95,Sub,,0,0,0,,Nakir. Menyoal{\alpha&HFF&} manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:36.95,0:00:37.05,Sub,,0,0,0,,Nakir. Menyoal m{\alpha&HFF&}anusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:37.05,0:00:37.10,Sub,,0,0,0,,Nakir. Menyoal ma{\alpha&HFF&}nusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:37.10,0:00:37.15,Sub,,0,0,0,,Nakir. Menyoal man{\alpha&HFF&}usia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:37.15,0:00:37.20,Sub,,0,0,0,,Nakir. Menyoal manu{\alpha&HFF&}sia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:37.20,0:00:37.25,Sub,,0,0,0,,Nakir. Menyoal manus{\alpha&HFF&}ia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:37.25,0:00:37.30,Sub,,0,0,0,,Nakir. Menyoal manusi{\alpha&HFF&}a di alam kubur bersama Munkar.
+Dialogue: 0,0:00:37.30,0:00:37.35,Sub,,0,0,0,,Nakir. Menyoal manusia{\alpha&HFF&} di alam kubur bersama Munkar.
+Dialogue: 0,0:00:37.35,0:00:37.45,Sub,,0,0,0,,Nakir. Menyoal manusia d{\alpha&HFF&}i alam kubur bersama Munkar.
+Dialogue: 0,0:00:37.45,0:00:37.50,Sub,,0,0,0,,Nakir. Menyoal manusia di{\alpha&HFF&} alam kubur bersama Munkar.
+Dialogue: 0,0:00:37.50,0:00:37.60,Sub,,0,0,0,,Nakir. Menyoal manusia di a{\alpha&HFF&}lam kubur bersama Munkar.
+Dialogue: 0,0:00:37.60,0:00:37.65,Sub,,0,0,0,,Nakir. Menyoal manusia di al{\alpha&HFF&}am kubur bersama Munkar.
+Dialogue: 0,0:00:37.65,0:00:37.70,Sub,,0,0,0,,Nakir. Menyoal manusia di ala{\alpha&HFF&}m kubur bersama Munkar.
+Dialogue: 0,0:00:37.70,0:00:37.75,Sub,,0,0,0,,Nakir. Menyoal manusia di alam{\alpha&HFF&} kubur bersama Munkar.
+Dialogue: 0,0:00:37.75,0:00:37.85,Sub,,0,0,0,,Nakir. Menyoal manusia di alam k{\alpha&HFF&}ubur bersama Munkar.
+Dialogue: 0,0:00:37.85,0:00:37.90,Sub,,0,0,0,,Nakir. Menyoal manusia di alam ku{\alpha&HFF&}bur bersama Munkar.
+Dialogue: 0,0:00:37.90,0:00:37.95,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kub{\alpha&HFF&}ur bersama Munkar.
+Dialogue: 0,0:00:37.95,0:00:38.00,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubu{\alpha&HFF&}r bersama Munkar.
+Dialogue: 0,0:00:38.00,0:00:38.05,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur{\alpha&HFF&} bersama Munkar.
+Dialogue: 0,0:00:38.05,0:00:38.15,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur b{\alpha&HFF&}ersama Munkar.
+Dialogue: 0,0:00:38.15,0:00:38.20,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur be{\alpha&HFF&}rsama Munkar.
+Dialogue: 0,0:00:38.20,0:00:38.25,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur ber{\alpha&HFF&}sama Munkar.
+Dialogue: 0,0:00:38.25,0:00:38.30,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur bers{\alpha&HFF&}ama Munkar.
+Dialogue: 0,0:00:38.30,0:00:38.35,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur bersa{\alpha&HFF&}ma Munkar.
+Dialogue: 0,0:00:38.35,0:00:38.40,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur bersam{\alpha&HFF&}a Munkar.
+Dialogue: 0,0:00:38.40,0:00:38.45,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur bersama{\alpha&HFF&} Munkar.
+Dialogue: 0,0:00:38.45,0:00:38.55,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur bersama M{\alpha&HFF&}unkar.
+Dialogue: 0,0:00:38.55,0:00:38.60,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur bersama Mu{\alpha&HFF&}nkar.
+Dialogue: 0,0:00:38.60,0:00:38.65,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur bersama Mun{\alpha&HFF&}kar.
+Dialogue: 0,0:00:38.65,0:00:38.70,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur bersama Munk{\alpha&HFF&}ar.
+Dialogue: 0,0:00:38.70,0:00:38.75,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur bersama Munka{\alpha&HFF&}r.
+Dialogue: 0,0:00:38.75,0:00:38.80,Sub,,0,0,0,,Nakir. Menyoal manusia di alam kubur bersama Munkar{\alpha&HFF&}.
+Dialogue: 0,0:00:38.80,0:00:41.56,Sub,,0,0,0,,{\fad(0,180)}Nakir. Menyoal manusia di alam kubur bersama Munkar.
+Dialogue: 0,0:00:42.25,0:00:42.30,Sub,,0,0,0,,R{\alpha&HFF&}aqib. Mencatat amal kebaikan manusia.
+Dialogue: 0,0:00:42.30,0:00:42.35,Sub,,0,0,0,,Ra{\alpha&HFF&}qib. Mencatat amal kebaikan manusia.
+Dialogue: 0,0:00:42.35,0:00:42.40,Sub,,0,0,0,,Raq{\alpha&HFF&}ib. Mencatat amal kebaikan manusia.
+Dialogue: 0,0:00:42.40,0:00:42.45,Sub,,0,0,0,,Raqi{\alpha&HFF&}b. Mencatat amal kebaikan manusia.
+Dialogue: 0,0:00:42.45,0:00:42.50,Sub,,0,0,0,,Raqib{\alpha&HFF&}. Mencatat amal kebaikan manusia.
+Dialogue: 0,0:00:42.50,0:00:42.55,Sub,,0,0,0,,Raqib.{\alpha&HFF&} Mencatat amal kebaikan manusia.
+Dialogue: 0,0:00:42.55,0:00:42.65,Sub,,0,0,0,,Raqib. M{\alpha&HFF&}encatat amal kebaikan manusia.
+Dialogue: 0,0:00:42.65,0:00:42.70,Sub,,0,0,0,,Raqib. Me{\alpha&HFF&}ncatat amal kebaikan manusia.
+Dialogue: 0,0:00:42.70,0:00:42.75,Sub,,0,0,0,,Raqib. Men{\alpha&HFF&}catat amal kebaikan manusia.
+Dialogue: 0,0:00:42.75,0:00:42.80,Sub,,0,0,0,,Raqib. Menc{\alpha&HFF&}atat amal kebaikan manusia.
+Dialogue: 0,0:00:42.80,0:00:42.85,Sub,,0,0,0,,Raqib. Menca{\alpha&HFF&}tat amal kebaikan manusia.
+Dialogue: 0,0:00:42.85,0:00:42.90,Sub,,0,0,0,,Raqib. Mencat{\alpha&HFF&}at amal kebaikan manusia.
+Dialogue: 0,0:00:42.90,0:00:42.95,Sub,,0,0,0,,Raqib. Mencata{\alpha&HFF&}t amal kebaikan manusia.
+Dialogue: 0,0:00:42.95,0:00:43.00,Sub,,0,0,0,,Raqib. Mencatat{\alpha&HFF&} amal kebaikan manusia.
+Dialogue: 0,0:00:43.00,0:00:43.10,Sub,,0,0,0,,Raqib. Mencatat a{\alpha&HFF&}mal kebaikan manusia.
+Dialogue: 0,0:00:43.10,0:00:43.15,Sub,,0,0,0,,Raqib. Mencatat am{\alpha&HFF&}al kebaikan manusia.
+Dialogue: 0,0:00:43.15,0:00:43.20,Sub,,0,0,0,,Raqib. Mencatat ama{\alpha&HFF&}l kebaikan manusia.
+Dialogue: 0,0:00:43.20,0:00:43.25,Sub,,0,0,0,,Raqib. Mencatat amal{\alpha&HFF&} kebaikan manusia.
+Dialogue: 0,0:00:43.25,0:00:43.35,Sub,,0,0,0,,Raqib. Mencatat amal k{\alpha&HFF&}ebaikan manusia.
+Dialogue: 0,0:00:43.35,0:00:43.40,Sub,,0,0,0,,Raqib. Mencatat amal ke{\alpha&HFF&}baikan manusia.
+Dialogue: 0,0:00:43.40,0:00:43.45,Sub,,0,0,0,,Raqib. Mencatat amal keb{\alpha&HFF&}aikan manusia.
+Dialogue: 0,0:00:43.45,0:00:43.50,Sub,,0,0,0,,Raqib. Mencatat amal keba{\alpha&HFF&}ikan manusia.
+Dialogue: 0,0:00:43.50,0:00:43.55,Sub,,0,0,0,,Raqib. Mencatat amal kebai{\alpha&HFF&}kan manusia.
+Dialogue: 0,0:00:43.55,0:00:43.60,Sub,,0,0,0,,Raqib. Mencatat amal kebaik{\alpha&HFF&}an manusia.
+Dialogue: 0,0:00:43.60,0:00:43.65,Sub,,0,0,0,,Raqib. Mencatat amal kebaika{\alpha&HFF&}n manusia.
+Dialogue: 0,0:00:43.65,0:00:43.70,Sub,,0,0,0,,Raqib. Mencatat amal kebaikan{\alpha&HFF&} manusia.
+Dialogue: 0,0:00:43.70,0:00:43.80,Sub,,0,0,0,,Raqib. Mencatat amal kebaikan m{\alpha&HFF&}anusia.
+Dialogue: 0,0:00:43.80,0:00:43.85,Sub,,0,0,0,,Raqib. Mencatat amal kebaikan ma{\alpha&HFF&}nusia.
+Dialogue: 0,0:00:43.85,0:00:43.90,Sub,,0,0,0,,Raqib. Mencatat amal kebaikan man{\alpha&HFF&}usia.
+Dialogue: 0,0:00:43.90,0:00:43.95,Sub,,0,0,0,,Raqib. Mencatat amal kebaikan manu{\alpha&HFF&}sia.
+Dialogue: 0,0:00:43.95,0:00:44.00,Sub,,0,0,0,,Raqib. Mencatat amal kebaikan manus{\alpha&HFF&}ia.
+Dialogue: 0,0:00:44.00,0:00:44.05,Sub,,0,0,0,,Raqib. Mencatat amal kebaikan manusi{\alpha&HFF&}a.
+Dialogue: 0,0:00:44.05,0:00:44.10,Sub,,0,0,0,,Raqib. Mencatat amal kebaikan manusia{\alpha&HFF&}.
+Dialogue: 0,0:00:44.10,0:00:47.22,Sub,,0,0,0,,{\fad(0,180)}Raqib. Mencatat amal kebaikan manusia.
+Dialogue: 0,0:00:48.25,0:00:48.30,Sub,,0,0,0,,A{\alpha&HFF&}tid. Mencatat amal buruk manusia.
+Dialogue: 0,0:00:48.30,0:00:48.35,Sub,,0,0,0,,At{\alpha&HFF&}id. Mencatat amal buruk manusia.
+Dialogue: 0,0:00:48.35,0:00:48.40,Sub,,0,0,0,,Ati{\alpha&HFF&}d. Mencatat amal buruk manusia.
+Dialogue: 0,0:00:48.40,0:00:48.45,Sub,,0,0,0,,Atid{\alpha&HFF&}. Mencatat amal buruk manusia.
+Dialogue: 0,0:00:48.45,0:00:48.50,Sub,,0,0,0,,Atid.{\alpha&HFF&} Mencatat amal buruk manusia.
+Dialogue: 0,0:00:48.50,0:00:48.60,Sub,,0,0,0,,Atid. M{\alpha&HFF&}encatat amal buruk manusia.
+Dialogue: 0,0:00:48.60,0:00:48.65,Sub,,0,0,0,,Atid. Me{\alpha&HFF&}ncatat amal buruk manusia.
+Dialogue: 0,0:00:48.65,0:00:48.70,Sub,,0,0,0,,Atid. Men{\alpha&HFF&}catat amal buruk manusia.
+Dialogue: 0,0:00:48.70,0:00:48.75,Sub,,0,0,0,,Atid. Menc{\alpha&HFF&}atat amal buruk manusia.
+Dialogue: 0,0:00:48.75,0:00:48.80,Sub,,0,0,0,,Atid. Menca{\alpha&HFF&}tat amal buruk manusia.
+Dialogue: 0,0:00:48.80,0:00:48.85,Sub,,0,0,0,,Atid. Mencat{\alpha&HFF&}at amal buruk manusia.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Atid. Mencata{\alpha&HFF&}t amal buruk manusia.
+Dialogue: 0,0:00:48.90,0:00:48.95,Sub,,0,0,0,,Atid. Mencatat{\alpha&HFF&} amal buruk manusia.
+Dialogue: 0,0:00:48.95,0:00:49.05,Sub,,0,0,0,,Atid. Mencatat a{\alpha&HFF&}mal buruk manusia.
+Dialogue: 0,0:00:49.05,0:00:49.10,Sub,,0,0,0,,Atid. Mencatat am{\alpha&HFF&}al buruk manusia.
+Dialogue: 0,0:00:49.10,0:00:49.15,Sub,,0,0,0,,Atid. Mencatat ama{\alpha&HFF&}l buruk manusia.
+Dialogue: 0,0:00:49.15,0:00:49.20,Sub,,0,0,0,,Atid. Mencatat amal{\alpha&HFF&} buruk manusia.
+Dialogue: 0,0:00:49.20,0:00:49.30,Sub,,0,0,0,,Atid. Mencatat amal b{\alpha&HFF&}uruk manusia.
+Dialogue: 0,0:00:49.30,0:00:49.35,Sub,,0,0,0,,Atid. Mencatat amal bu{\alpha&HFF&}ruk manusia.
+Dialogue: 0,0:00:49.35,0:00:49.40,Sub,,0,0,0,,Atid. Mencatat amal bur{\alpha&HFF&}uk manusia.
+Dialogue: 0,0:00:49.40,0:00:49.45,Sub,,0,0,0,,Atid. Mencatat amal buru{\alpha&HFF&}k manusia.
+Dialogue: 0,0:00:49.45,0:00:49.50,Sub,,0,0,0,,Atid. Mencatat amal buruk{\alpha&HFF&} manusia.
+Dialogue: 0,0:00:49.50,0:00:49.60,Sub,,0,0,0,,Atid. Mencatat amal buruk m{\alpha&HFF&}anusia.
+Dialogue: 0,0:00:49.60,0:00:49.65,Sub,,0,0,0,,Atid. Mencatat amal buruk ma{\alpha&HFF&}nusia.
+Dialogue: 0,0:00:49.65,0:00:49.70,Sub,,0,0,0,,Atid. Mencatat amal buruk man{\alpha&HFF&}usia.
+Dialogue: 0,0:00:49.70,0:00:49.75,Sub,,0,0,0,,Atid. Mencatat amal buruk manu{\alpha&HFF&}sia.
+Dialogue: 0,0:00:49.75,0:00:49.80,Sub,,0,0,0,,Atid. Mencatat amal buruk manus{\alpha&HFF&}ia.
+Dialogue: 0,0:00:49.80,0:00:49.85,Sub,,0,0,0,,Atid. Mencatat amal buruk manusi{\alpha&HFF&}a.
+Dialogue: 0,0:00:49.85,0:00:49.90,Sub,,0,0,0,,Atid. Mencatat amal buruk manusia{\alpha&HFF&}.
+Dialogue: 0,0:00:49.90,0:00:53.17,Sub,,0,0,0,,{\fad(0,180)}Atid. Mencatat amal buruk manusia.
+Dialogue: 0,0:00:54.25,0:00:54.30,Sub,,0,0,0,,M{\alpha&HFF&}alik. Menjaga pintu neraka.
+Dialogue: 0,0:00:54.30,0:00:54.35,Sub,,0,0,0,,Ma{\alpha&HFF&}lik. Menjaga pintu neraka.
+Dialogue: 0,0:00:54.35,0:00:54.40,Sub,,0,0,0,,Mal{\alpha&HFF&}ik. Menjaga pintu neraka.
+Dialogue: 0,0:00:54.40,0:00:54.45,Sub,,0,0,0,,Mali{\alpha&HFF&}k. Menjaga pintu neraka.
+Dialogue: 0,0:00:54.45,0:00:54.50,Sub,,0,0,0,,Malik{\alpha&HFF&}. Menjaga pintu neraka.
+Dialogue: 0,0:00:54.50,0:00:54.55,Sub,,0,0,0,,Malik.{\alpha&HFF&} Menjaga pintu neraka.
+Dialogue: 0,0:00:54.55,0:00:54.65,Sub,,0,0,0,,Malik. M{\alpha&HFF&}enjaga pintu neraka.
+Dialogue: 0,0:00:54.65,0:00:54.70,Sub,,0,0,0,,Malik. Me{\alpha&HFF&}njaga pintu neraka.
+Dialogue: 0,0:00:54.70,0:00:54.75,Sub,,0,0,0,,Malik. Men{\alpha&HFF&}jaga pintu neraka.
+Dialogue: 0,0:00:54.75,0:00:54.80,Sub,,0,0,0,,Malik. Menj{\alpha&HFF&}aga pintu neraka.
+Dialogue: 0,0:00:54.80,0:00:54.85,Sub,,0,0,0,,Malik. Menja{\alpha&HFF&}ga pintu neraka.
+Dialogue: 0,0:00:54.85,0:00:54.90,Sub,,0,0,0,,Malik. Menjag{\alpha&HFF&}a pintu neraka.
+Dialogue: 0,0:00:54.90,0:00:54.95,Sub,,0,0,0,,Malik. Menjaga{\alpha&HFF&} pintu neraka.
+Dialogue: 0,0:00:54.95,0:00:55.05,Sub,,0,0,0,,Malik. Menjaga p{\alpha&HFF&}intu neraka.
+Dialogue: 0,0:00:55.05,0:00:55.10,Sub,,0,0,0,,Malik. Menjaga pi{\alpha&HFF&}ntu neraka.
+Dialogue: 0,0:00:55.10,0:00:55.15,Sub,,0,0,0,,Malik. Menjaga pin{\alpha&HFF&}tu neraka.
+Dialogue: 0,0:00:55.15,0:00:55.20,Sub,,0,0,0,,Malik. Menjaga pint{\alpha&HFF&}u neraka.
+Dialogue: 0,0:00:55.20,0:00:55.25,Sub,,0,0,0,,Malik. Menjaga pintu{\alpha&HFF&} neraka.
+Dialogue: 0,0:00:55.25,0:00:55.35,Sub,,0,0,0,,Malik. Menjaga pintu n{\alpha&HFF&}eraka.
+Dialogue: 0,0:00:55.35,0:00:55.40,Sub,,0,0,0,,Malik. Menjaga pintu ne{\alpha&HFF&}raka.
+Dialogue: 0,0:00:55.40,0:00:55.45,Sub,,0,0,0,,Malik. Menjaga pintu ner{\alpha&HFF&}aka.
+Dialogue: 0,0:00:55.45,0:00:55.50,Sub,,0,0,0,,Malik. Menjaga pintu nera{\alpha&HFF&}ka.
+Dialogue: 0,0:00:55.50,0:00:55.55,Sub,,0,0,0,,Malik. Menjaga pintu nerak{\alpha&HFF&}a.
+Dialogue: 0,0:00:55.55,0:00:55.60,Sub,,0,0,0,,Malik. Menjaga pintu neraka{\alpha&HFF&}.
+Dialogue: 0,0:00:55.60,0:00:58.80,Sub,,0,0,0,,{\fad(0,180)}Malik. Menjaga pintu neraka.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,R{\alpha&HFF&}idwan. Menjaga pintu syurga.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ri{\alpha&HFF&}dwan. Menjaga pintu syurga.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Rid{\alpha&HFF&}wan. Menjaga pintu syurga.
+Dialogue: 0,0:01:00.40,0:01:00.45,Sub,,0,0,0,,Ridw{\alpha&HFF&}an. Menjaga pintu syurga.
+Dialogue: 0,0:01:00.45,0:01:00.50,Sub,,0,0,0,,Ridwa{\alpha&HFF&}n. Menjaga pintu syurga.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ridwan{\alpha&HFF&}. Menjaga pintu syurga.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ridwan.{\alpha&HFF&} Menjaga pintu syurga.
+Dialogue: 0,0:01:00.60,0:01:00.70,Sub,,0,0,0,,Ridwan. M{\alpha&HFF&}enjaga pintu syurga.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ridwan. Me{\alpha&HFF&}njaga pintu syurga.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ridwan. Men{\alpha&HFF&}jaga pintu syurga.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ridwan. Menj{\alpha&HFF&}aga pintu syurga.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ridwan. Menja{\alpha&HFF&}ga pintu syurga.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ridwan. Menjag{\alpha&HFF&}a pintu syurga.
+Dialogue: 0,0:01:00.95,0:01:01.00,Sub,,0,0,0,,Ridwan. Menjaga{\alpha&HFF&} pintu syurga.
+Dialogue: 0,0:01:01.00,0:01:01.10,Sub,,0,0,0,,Ridwan. Menjaga p{\alpha&HFF&}intu syurga.
+Dialogue: 0,0:01:01.10,0:01:01.15,Sub,,0,0,0,,Ridwan. Menjaga pi{\alpha&HFF&}ntu syurga.
+Dialogue: 0,0:01:01.15,0:01:01.20,Sub,,0,0,0,,Ridwan. Menjaga pin{\alpha&HFF&}tu syurga.
+Dialogue: 0,0:01:01.20,0:01:01.25,Sub,,0,0,0,,Ridwan. Menjaga pint{\alpha&HFF&}u syurga.
+Dialogue: 0,0:01:01.25,0:01:01.30,Sub,,0,0,0,,Ridwan. Menjaga pintu{\alpha&HFF&} syurga.
+Dialogue: 0,0:01:01.30,0:01:01.40,Sub,,0,0,0,,Ridwan. Menjaga pintu s{\alpha&HFF&}yurga.
+Dialogue: 0,0:01:01.40,0:01:01.45,Sub,,0,0,0,,Ridwan. Menjaga pintu sy{\alpha&HFF&}urga.
+Dialogue: 0,0:01:01.45,0:01:01.50,Sub,,0,0,0,,Ridwan. Menjaga pintu syu{\alpha&HFF&}rga.
+Dialogue: 0,0:01:01.50,0:01:01.55,Sub,,0,0,0,,Ridwan. Menjaga pintu syur{\alpha&HFF&}ga.
+Dialogue: 0,0:01:01.55,0:01:01.60,Sub,,0,0,0,,Ridwan. Menjaga pintu syurg{\alpha&HFF&}a.
+Dialogue: 0,0:01:01.60,0:01:01.65,Sub,,0,0,0,,Ridwan. Menjaga pintu syurga{\alpha&HFF&}.
+Dialogue: 0,0:01:01.65,0:01:05.16,Sub,,0,0,0,,{\fad(0,180)}Ridwan. Menjaga pintu syurga.
+Dialogue: 0,0:01:06.25,0:01:06.30,Sub,,0,0,0,,K{\alpha&HFF&}iraman Katibin. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.30,0:01:06.35,Sub,,0,0,0,,Ki{\alpha&HFF&}raman Katibin. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.35,0:01:06.40,Sub,,0,0,0,,Kir{\alpha&HFF&}aman Katibin. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.40,0:01:06.45,Sub,,0,0,0,,Kira{\alpha&HFF&}man Katibin. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.45,0:01:06.50,Sub,,0,0,0,,Kiram{\alpha&HFF&}an Katibin. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.50,0:01:06.55,Sub,,0,0,0,,Kirama{\alpha&HFF&}n Katibin. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.55,0:01:06.60,Sub,,0,0,0,,Kiraman{\alpha&HFF&} Katibin. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.60,0:01:06.70,Sub,,0,0,0,,Kiraman K{\alpha&HFF&}atibin. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.70,0:01:06.75,Sub,,0,0,0,,Kiraman Ka{\alpha&HFF&}tibin. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.75,0:01:06.80,Sub,,0,0,0,,Kiraman Kat{\alpha&HFF&}ibin. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.80,0:01:06.85,Sub,,0,0,0,,Kiraman Kati{\alpha&HFF&}bin. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.85,0:01:06.90,Sub,,0,0,0,,Kiraman Katib{\alpha&HFF&}in. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.90,0:01:06.95,Sub,,0,0,0,,Kiraman Katibi{\alpha&HFF&}n. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:06.95,0:01:07.00,Sub,,0,0,0,,Kiraman Katibin{\alpha&HFF&}. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.00,0:01:07.05,Sub,,0,0,0,,Kiraman Katibin.{\alpha&HFF&} Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.05,0:01:07.15,Sub,,0,0,0,,Kiraman Katibin. P{\alpha&HFF&}ara pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.15,0:01:07.20,Sub,,0,0,0,,Kiraman Katibin. Pa{\alpha&HFF&}ra pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.20,0:01:07.25,Sub,,0,0,0,,Kiraman Katibin. Par{\alpha&HFF&}a pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.25,0:01:07.30,Sub,,0,0,0,,Kiraman Katibin. Para{\alpha&HFF&} pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.30,0:01:07.40,Sub,,0,0,0,,Kiraman Katibin. Para p{\alpha&HFF&}encatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.40,0:01:07.45,Sub,,0,0,0,,Kiraman Katibin. Para pe{\alpha&HFF&}ncatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.45,0:01:07.50,Sub,,0,0,0,,Kiraman Katibin. Para pen{\alpha&HFF&}catat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.50,0:01:07.55,Sub,,0,0,0,,Kiraman Katibin. Para penc{\alpha&HFF&}atat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.55,0:01:07.60,Sub,,0,0,0,,Kiraman Katibin. Para penca{\alpha&HFF&}tat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.60,0:01:07.65,Sub,,0,0,0,,Kiraman Katibin. Para pencat{\alpha&HFF&}at mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.65,0:01:07.70,Sub,,0,0,0,,Kiraman Katibin. Para pencata{\alpha&HFF&}t mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.70,0:01:07.75,Sub,,0,0,0,,Kiraman Katibin. Para pencatat{\alpha&HFF&} mulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.75,0:01:07.85,Sub,,0,0,0,,Kiraman Katibin. Para pencatat m{\alpha&HFF&}ulia seluruh amalan manusia.
+Dialogue: 0,0:01:07.85,0:01:07.90,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mu{\alpha&HFF&}lia seluruh amalan manusia.
+Dialogue: 0,0:01:07.90,0:01:07.95,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mul{\alpha&HFF&}ia seluruh amalan manusia.
+Dialogue: 0,0:01:07.95,0:01:08.00,Sub,,0,0,0,,Kiraman Katibin. Para pencatat muli{\alpha&HFF&}a seluruh amalan manusia.
+Dialogue: 0,0:01:08.00,0:01:08.05,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia{\alpha&HFF&} seluruh amalan manusia.
+Dialogue: 0,0:01:08.05,0:01:08.15,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia s{\alpha&HFF&}eluruh amalan manusia.
+Dialogue: 0,0:01:08.15,0:01:08.20,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia se{\alpha&HFF&}luruh amalan manusia.
+Dialogue: 0,0:01:08.20,0:01:08.25,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia sel{\alpha&HFF&}uruh amalan manusia.
+Dialogue: 0,0:01:08.25,0:01:08.30,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia selu{\alpha&HFF&}ruh amalan manusia.
+Dialogue: 0,0:01:08.30,0:01:08.35,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia selur{\alpha&HFF&}uh amalan manusia.
+Dialogue: 0,0:01:08.35,0:01:08.40,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluru{\alpha&HFF&}h amalan manusia.
+Dialogue: 0,0:01:08.40,0:01:08.45,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh{\alpha&HFF&} amalan manusia.
+Dialogue: 0,0:01:08.45,0:01:08.55,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh a{\alpha&HFF&}malan manusia.
+Dialogue: 0,0:01:08.55,0:01:08.60,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh am{\alpha&HFF&}alan manusia.
+Dialogue: 0,0:01:08.60,0:01:08.65,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh ama{\alpha&HFF&}lan manusia.
+Dialogue: 0,0:01:08.65,0:01:08.70,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh amal{\alpha&HFF&}an manusia.
+Dialogue: 0,0:01:08.70,0:01:08.75,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh amala{\alpha&HFF&}n manusia.
+Dialogue: 0,0:01:08.75,0:01:08.80,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh amalan{\alpha&HFF&} manusia.
+Dialogue: 0,0:01:08.80,0:01:08.90,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh amalan m{\alpha&HFF&}anusia.
+Dialogue: 0,0:01:08.90,0:01:08.95,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh amalan ma{\alpha&HFF&}nusia.
+Dialogue: 0,0:01:08.95,0:01:09.00,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh amalan man{\alpha&HFF&}usia.
+Dialogue: 0,0:01:09.00,0:01:09.05,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh amalan manu{\alpha&HFF&}sia.
+Dialogue: 0,0:01:09.05,0:01:09.10,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh amalan manus{\alpha&HFF&}ia.
+Dialogue: 0,0:01:09.10,0:01:09.15,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh amalan manusi{\alpha&HFF&}a.
+Dialogue: 0,0:01:09.15,0:01:09.20,Sub,,0,0,0,,Kiraman Katibin. Para pencatat mulia seluruh amalan manusia{\alpha&HFF&}.
+Dialogue: 0,0:01:09.20,0:01:12.39,Sub,,0,0,0,,{\fad(0,180)}Kiraman Katibin. Para pencatat mulia seluruh amalan manusia.
+Dialogue: 0,0:01:13.28,0:01:13.33,Sub,,0,0,0,,Z{\alpha&HFF&}abaniyah. Para malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.33,0:01:13.38,Sub,,0,0,0,,Za{\alpha&HFF&}baniyah. Para malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.38,0:01:13.43,Sub,,0,0,0,,Zab{\alpha&HFF&}aniyah. Para malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.43,0:01:13.48,Sub,,0,0,0,,Zaba{\alpha&HFF&}niyah. Para malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.48,0:01:13.53,Sub,,0,0,0,,Zaban{\alpha&HFF&}iyah. Para malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.53,0:01:13.58,Sub,,0,0,0,,Zabani{\alpha&HFF&}yah. Para malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.58,0:01:13.62,Sub,,0,0,0,,Zabaniy{\alpha&HFF&}ah. Para malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.62,0:01:13.68,Sub,,0,0,0,,Zabaniya{\alpha&HFF&}h. Para malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.68,0:01:13.73,Sub,,0,0,0,,Zabaniyah{\alpha&HFF&}. Para malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.73,0:01:13.78,Sub,,0,0,0,,Zabaniyah.{\alpha&HFF&} Para malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.78,0:01:13.88,Sub,,0,0,0,,Zabaniyah. P{\alpha&HFF&}ara malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.88,0:01:13.93,Sub,,0,0,0,,Zabaniyah. Pa{\alpha&HFF&}ra malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.93,0:01:13.98,Sub,,0,0,0,,Zabaniyah. Par{\alpha&HFF&}a malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:13.98,0:01:14.03,Sub,,0,0,0,,Zabaniyah. Para{\alpha&HFF&} malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:14.03,0:01:14.12,Sub,,0,0,0,,Zabaniyah. Para m{\alpha&HFF&}alaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:14.12,0:01:14.18,Sub,,0,0,0,,Zabaniyah. Para ma{\alpha&HFF&}laikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:14.18,0:01:14.23,Sub,,0,0,0,,Zabaniyah. Para mal{\alpha&HFF&}aikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:14.23,0:01:14.28,Sub,,0,0,0,,Zabaniyah. Para mala{\alpha&HFF&}ikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:14.28,0:01:14.33,Sub,,0,0,0,,Zabaniyah. Para malai{\alpha&HFF&}kat penyeksa di dalam neraka.
+Dialogue: 0,0:01:14.33,0:01:14.38,Sub,,0,0,0,,Zabaniyah. Para malaik{\alpha&HFF&}at penyeksa di dalam neraka.
+Dialogue: 0,0:01:14.38,0:01:14.43,Sub,,0,0,0,,Zabaniyah. Para malaika{\alpha&HFF&}t penyeksa di dalam neraka.
+Dialogue: 0,0:01:14.43,0:01:14.48,Sub,,0,0,0,,Zabaniyah. Para malaikat{\alpha&HFF&} penyeksa di dalam neraka.
+Dialogue: 0,0:01:14.48,0:01:14.58,Sub,,0,0,0,,Zabaniyah. Para malaikat p{\alpha&HFF&}enyeksa di dalam neraka.
+Dialogue: 0,0:01:14.58,0:01:14.62,Sub,,0,0,0,,Zabaniyah. Para malaikat pe{\alpha&HFF&}nyeksa di dalam neraka.
+Dialogue: 0,0:01:14.62,0:01:14.68,Sub,,0,0,0,,Zabaniyah. Para malaikat pen{\alpha&HFF&}yeksa di dalam neraka.
+Dialogue: 0,0:01:14.68,0:01:14.73,Sub,,0,0,0,,Zabaniyah. Para malaikat peny{\alpha&HFF&}eksa di dalam neraka.
+Dialogue: 0,0:01:14.73,0:01:14.78,Sub,,0,0,0,,Zabaniyah. Para malaikat penye{\alpha&HFF&}ksa di dalam neraka.
+Dialogue: 0,0:01:14.78,0:01:14.83,Sub,,0,0,0,,Zabaniyah. Para malaikat penyek{\alpha&HFF&}sa di dalam neraka.
+Dialogue: 0,0:01:14.83,0:01:14.88,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeks{\alpha&HFF&}a di dalam neraka.
+Dialogue: 0,0:01:14.88,0:01:14.93,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa{\alpha&HFF&} di dalam neraka.
+Dialogue: 0,0:01:14.93,0:01:15.03,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa d{\alpha&HFF&}i dalam neraka.
+Dialogue: 0,0:01:15.03,0:01:15.08,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa di{\alpha&HFF&} dalam neraka.
+Dialogue: 0,0:01:15.08,0:01:15.18,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa di d{\alpha&HFF&}alam neraka.
+Dialogue: 0,0:01:15.18,0:01:15.23,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa di da{\alpha&HFF&}lam neraka.
+Dialogue: 0,0:01:15.23,0:01:15.28,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa di dal{\alpha&HFF&}am neraka.
+Dialogue: 0,0:01:15.28,0:01:15.33,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa di dala{\alpha&HFF&}m neraka.
+Dialogue: 0,0:01:15.33,0:01:15.38,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa di dalam{\alpha&HFF&} neraka.
+Dialogue: 0,0:01:15.38,0:01:15.48,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa di dalam n{\alpha&HFF&}eraka.
+Dialogue: 0,0:01:15.48,0:01:15.53,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa di dalam ne{\alpha&HFF&}raka.
+Dialogue: 0,0:01:15.53,0:01:15.58,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa di dalam ner{\alpha&HFF&}aka.
+Dialogue: 0,0:01:15.58,0:01:15.62,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa di dalam nera{\alpha&HFF&}ka.
+Dialogue: 0,0:01:15.62,0:01:15.68,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa di dalam nerak{\alpha&HFF&}a.
+Dialogue: 0,0:01:15.68,0:01:15.73,Sub,,0,0,0,,Zabaniyah. Para malaikat penyeksa di dalam neraka{\alpha&HFF&}.
+Dialogue: 0,0:01:15.73,0:01:18.48,Sub,,0,0,0,,{\fad(0,180)}Zabaniyah. Para malaikat penyeksa di dalam neraka.
+Dialogue: 0,0:01:20.10,0:01:20.15,Sub,,0,0,0,,H{\alpha&HFF&}arut dan Marut. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.15,0:01:20.20,Sub,,0,0,0,,Ha{\alpha&HFF&}rut dan Marut. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.20,0:01:20.25,Sub,,0,0,0,,Har{\alpha&HFF&}ut dan Marut. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.25,0:01:20.30,Sub,,0,0,0,,Haru{\alpha&HFF&}t dan Marut. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.30,0:01:20.35,Sub,,0,0,0,,Harut{\alpha&HFF&} dan Marut. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.35,0:01:20.45,Sub,,0,0,0,,Harut d{\alpha&HFF&}an Marut. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.45,0:01:20.50,Sub,,0,0,0,,Harut da{\alpha&HFF&}n Marut. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.50,0:01:20.55,Sub,,0,0,0,,Harut dan{\alpha&HFF&} Marut. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.55,0:01:20.65,Sub,,0,0,0,,Harut dan M{\alpha&HFF&}arut. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.65,0:01:20.70,Sub,,0,0,0,,Harut dan Ma{\alpha&HFF&}rut. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.70,0:01:20.75,Sub,,0,0,0,,Harut dan Mar{\alpha&HFF&}ut. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.75,0:01:20.80,Sub,,0,0,0,,Harut dan Maru{\alpha&HFF&}t. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.80,0:01:20.85,Sub,,0,0,0,,Harut dan Marut{\alpha&HFF&}. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.85,0:01:20.90,Sub,,0,0,0,,Harut dan Marut.{\alpha&HFF&} Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:20.90,0:01:21.00,Sub,,0,0,0,,Harut dan Marut. D{\alpha&HFF&}iturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.00,0:01:21.05,Sub,,0,0,0,,Harut dan Marut. Di{\alpha&HFF&}turunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.05,0:01:21.10,Sub,,0,0,0,,Harut dan Marut. Dit{\alpha&HFF&}urunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.10,0:01:21.15,Sub,,0,0,0,,Harut dan Marut. Ditu{\alpha&HFF&}runkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.15,0:01:21.20,Sub,,0,0,0,,Harut dan Marut. Ditur{\alpha&HFF&}unkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.20,0:01:21.25,Sub,,0,0,0,,Harut dan Marut. Dituru{\alpha&HFF&}nkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.25,0:01:21.30,Sub,,0,0,0,,Harut dan Marut. Diturun{\alpha&HFF&}kan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.30,0:01:21.35,Sub,,0,0,0,,Harut dan Marut. Diturunk{\alpha&HFF&}an di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.35,0:01:21.40,Sub,,0,0,0,,Harut dan Marut. Diturunka{\alpha&HFF&}n di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.40,0:01:21.45,Sub,,0,0,0,,Harut dan Marut. Diturunkan{\alpha&HFF&} di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.45,0:01:21.55,Sub,,0,0,0,,Harut dan Marut. Diturunkan d{\alpha&HFF&}i Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.55,0:01:21.60,Sub,,0,0,0,,Harut dan Marut. Diturunkan di{\alpha&HFF&} Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.60,0:01:21.70,Sub,,0,0,0,,Harut dan Marut. Diturunkan di B{\alpha&HFF&}abil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.70,0:01:21.75,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Ba{\alpha&HFF&}bil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.75,0:01:21.80,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Bab{\alpha&HFF&}il sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.80,0:01:21.85,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babi{\alpha&HFF&}l sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.85,0:01:21.90,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil{\alpha&HFF&} sebagai ujian bagi manusia.
+Dialogue: 0,0:01:21.90,0:01:22.00,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil s{\alpha&HFF&}ebagai ujian bagi manusia.
+Dialogue: 0,0:01:22.00,0:01:22.05,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil se{\alpha&HFF&}bagai ujian bagi manusia.
+Dialogue: 0,0:01:22.05,0:01:22.10,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil seb{\alpha&HFF&}agai ujian bagi manusia.
+Dialogue: 0,0:01:22.10,0:01:22.15,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil seba{\alpha&HFF&}gai ujian bagi manusia.
+Dialogue: 0,0:01:22.15,0:01:22.20,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebag{\alpha&HFF&}ai ujian bagi manusia.
+Dialogue: 0,0:01:22.20,0:01:22.25,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebaga{\alpha&HFF&}i ujian bagi manusia.
+Dialogue: 0,0:01:22.25,0:01:22.30,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai{\alpha&HFF&} ujian bagi manusia.
+Dialogue: 0,0:01:22.30,0:01:22.40,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai u{\alpha&HFF&}jian bagi manusia.
+Dialogue: 0,0:01:22.40,0:01:22.45,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai uj{\alpha&HFF&}ian bagi manusia.
+Dialogue: 0,0:01:22.45,0:01:22.50,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai uji{\alpha&HFF&}an bagi manusia.
+Dialogue: 0,0:01:22.50,0:01:22.55,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujia{\alpha&HFF&}n bagi manusia.
+Dialogue: 0,0:01:22.55,0:01:22.60,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujian{\alpha&HFF&} bagi manusia.
+Dialogue: 0,0:01:22.60,0:01:22.70,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujian b{\alpha&HFF&}agi manusia.
+Dialogue: 0,0:01:22.70,0:01:22.75,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujian ba{\alpha&HFF&}gi manusia.
+Dialogue: 0,0:01:22.75,0:01:22.80,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujian bag{\alpha&HFF&}i manusia.
+Dialogue: 0,0:01:22.80,0:01:22.85,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujian bagi{\alpha&HFF&} manusia.
+Dialogue: 0,0:01:22.85,0:01:22.95,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujian bagi m{\alpha&HFF&}anusia.
+Dialogue: 0,0:01:22.95,0:01:23.00,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujian bagi ma{\alpha&HFF&}nusia.
+Dialogue: 0,0:01:23.00,0:01:23.05,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujian bagi man{\alpha&HFF&}usia.
+Dialogue: 0,0:01:23.05,0:01:23.10,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujian bagi manu{\alpha&HFF&}sia.
+Dialogue: 0,0:01:23.10,0:01:23.15,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujian bagi manus{\alpha&HFF&}ia.
+Dialogue: 0,0:01:23.15,0:01:23.20,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujian bagi manusi{\alpha&HFF&}a.
+Dialogue: 0,0:01:23.20,0:01:23.25,Sub,,0,0,0,,Harut dan Marut. Diturunkan di Babil sebagai ujian bagi manusia{\alpha&HFF&}.
+Dialogue: 0,0:01:23.25,0:01:26.59,Sub,,0,0,0,,{\fad(0,180)}Harut dan Marut. Diturunkan di Babil sebagai ujian bagi manusia.
+Dialogue: 0,0:01:26.93,0:01:26.98,Sub,,0,0,0,,D{\alpha&HFF&}arda'il. Mencari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:26.98,0:01:27.03,Sub,,0,0,0,,Da{\alpha&HFF&}rda'il. Mencari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.03,0:01:27.08,Sub,,0,0,0,,Dar{\alpha&HFF&}da'il. Mencari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.08,0:01:27.13,Sub,,0,0,0,,Dard{\alpha&HFF&}a'il. Mencari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.13,0:01:27.18,Sub,,0,0,0,,Darda{\alpha&HFF&}'il. Mencari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.18,0:01:27.23,Sub,,0,0,0,,Darda'{\alpha&HFF&}il. Mencari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.23,0:01:27.28,Sub,,0,0,0,,Darda'i{\alpha&HFF&}l. Mencari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.28,0:01:27.33,Sub,,0,0,0,,Darda'il{\alpha&HFF&}. Mencari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.33,0:01:27.38,Sub,,0,0,0,,Darda'il.{\alpha&HFF&} Mencari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.38,0:01:27.48,Sub,,0,0,0,,Darda'il. M{\alpha&HFF&}encari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.48,0:01:27.53,Sub,,0,0,0,,Darda'il. Me{\alpha&HFF&}ncari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.53,0:01:27.58,Sub,,0,0,0,,Darda'il. Men{\alpha&HFF&}cari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.58,0:01:27.63,Sub,,0,0,0,,Darda'il. Menc{\alpha&HFF&}ari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.63,0:01:27.68,Sub,,0,0,0,,Darda'il. Menca{\alpha&HFF&}ri hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.68,0:01:27.73,Sub,,0,0,0,,Darda'il. Mencar{\alpha&HFF&}i hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.73,0:01:27.78,Sub,,0,0,0,,Darda'il. Mencari{\alpha&HFF&} hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.78,0:01:27.88,Sub,,0,0,0,,Darda'il. Mencari h{\alpha&HFF&}amba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.88,0:01:27.93,Sub,,0,0,0,,Darda'il. Mencari ha{\alpha&HFF&}mba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.93,0:01:27.98,Sub,,0,0,0,,Darda'il. Mencari ham{\alpha&HFF&}ba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:27.98,0:01:28.03,Sub,,0,0,0,,Darda'il. Mencari hamb{\alpha&HFF&}a yang berdoa dan bertaubat.
+Dialogue: 0,0:01:28.03,0:01:28.08,Sub,,0,0,0,,Darda'il. Mencari hamba{\alpha&HFF&} yang berdoa dan bertaubat.
+Dialogue: 0,0:01:28.08,0:01:28.18,Sub,,0,0,0,,Darda'il. Mencari hamba y{\alpha&HFF&}ang berdoa dan bertaubat.
+Dialogue: 0,0:01:28.18,0:01:28.23,Sub,,0,0,0,,Darda'il. Mencari hamba ya{\alpha&HFF&}ng berdoa dan bertaubat.
+Dialogue: 0,0:01:28.23,0:01:28.28,Sub,,0,0,0,,Darda'il. Mencari hamba yan{\alpha&HFF&}g berdoa dan bertaubat.
+Dialogue: 0,0:01:28.28,0:01:28.33,Sub,,0,0,0,,Darda'il. Mencari hamba yang{\alpha&HFF&} berdoa dan bertaubat.
+Dialogue: 0,0:01:28.33,0:01:28.43,Sub,,0,0,0,,Darda'il. Mencari hamba yang b{\alpha&HFF&}erdoa dan bertaubat.
+Dialogue: 0,0:01:28.43,0:01:28.48,Sub,,0,0,0,,Darda'il. Mencari hamba yang be{\alpha&HFF&}rdoa dan bertaubat.
+Dialogue: 0,0:01:28.48,0:01:28.53,Sub,,0,0,0,,Darda'il. Mencari hamba yang ber{\alpha&HFF&}doa dan bertaubat.
+Dialogue: 0,0:01:28.53,0:01:28.58,Sub,,0,0,0,,Darda'il. Mencari hamba yang berd{\alpha&HFF&}oa dan bertaubat.
+Dialogue: 0,0:01:28.58,0:01:28.63,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdo{\alpha&HFF&}a dan bertaubat.
+Dialogue: 0,0:01:28.63,0:01:28.68,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa{\alpha&HFF&} dan bertaubat.
+Dialogue: 0,0:01:28.68,0:01:28.78,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa d{\alpha&HFF&}an bertaubat.
+Dialogue: 0,0:01:28.78,0:01:28.83,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa da{\alpha&HFF&}n bertaubat.
+Dialogue: 0,0:01:28.83,0:01:28.88,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa dan{\alpha&HFF&} bertaubat.
+Dialogue: 0,0:01:28.88,0:01:28.98,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa dan b{\alpha&HFF&}ertaubat.
+Dialogue: 0,0:01:28.98,0:01:29.03,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa dan be{\alpha&HFF&}rtaubat.
+Dialogue: 0,0:01:29.03,0:01:29.08,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa dan ber{\alpha&HFF&}taubat.
+Dialogue: 0,0:01:29.08,0:01:29.13,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa dan bert{\alpha&HFF&}aubat.
+Dialogue: 0,0:01:29.13,0:01:29.18,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa dan berta{\alpha&HFF&}ubat.
+Dialogue: 0,0:01:29.18,0:01:29.23,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa dan bertau{\alpha&HFF&}bat.
+Dialogue: 0,0:01:29.23,0:01:29.28,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa dan bertaub{\alpha&HFF&}at.
+Dialogue: 0,0:01:29.28,0:01:29.33,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa dan bertauba{\alpha&HFF&}t.
+Dialogue: 0,0:01:29.33,0:01:29.38,Sub,,0,0,0,,Darda'il. Mencari hamba yang berdoa dan bertaubat{\alpha&HFF&}.
+Dialogue: 0,0:01:29.38,0:01:32.46,Sub,,0,0,0,,{\fad(0,180)}Darda'il. Mencari hamba yang berdoa dan bertaubat.
+Dialogue: 0,0:01:33.35,0:01:33.40,Sub,,0,0,0,,H{\alpha&HFF&}amalatul Arasy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:33.40,0:01:33.45,Sub,,0,0,0,,Ha{\alpha&HFF&}malatul Arasy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:33.45,0:01:33.50,Sub,,0,0,0,,Ham{\alpha&HFF&}alatul Arasy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:33.50,0:01:33.55,Sub,,0,0,0,,Hama{\alpha&HFF&}latul Arasy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:33.55,0:01:33.60,Sub,,0,0,0,,Hamal{\alpha&HFF&}atul Arasy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:33.60,0:01:33.65,Sub,,0,0,0,,Hamala{\alpha&HFF&}tul Arasy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:33.65,0:01:33.70,Sub,,0,0,0,,Hamalat{\alpha&HFF&}ul Arasy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:33.70,0:01:33.75,Sub,,0,0,0,,Hamalatu{\alpha&HFF&}l Arasy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:33.75,0:01:33.80,Sub,,0,0,0,,Hamalatul{\alpha&HFF&} Arasy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:33.80,0:01:33.90,Sub,,0,0,0,,Hamalatul A{\alpha&HFF&}rasy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:33.90,0:01:33.95,Sub,,0,0,0,,Hamalatul Ar{\alpha&HFF&}asy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:33.95,0:01:34.00,Sub,,0,0,0,,Hamalatul Ara{\alpha&HFF&}sy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:34.00,0:01:34.05,Sub,,0,0,0,,Hamalatul Aras{\alpha&HFF&}y. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:34.05,0:01:34.10,Sub,,0,0,0,,Hamalatul Arasy{\alpha&HFF&}. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:34.10,0:01:34.15,Sub,,0,0,0,,Hamalatul Arasy.{\alpha&HFF&} Para pemikul Arasy Allah.
+Dialogue: 0,0:01:34.15,0:01:34.25,Sub,,0,0,0,,Hamalatul Arasy. P{\alpha&HFF&}ara pemikul Arasy Allah.
+Dialogue: 0,0:01:34.25,0:01:34.30,Sub,,0,0,0,,Hamalatul Arasy. Pa{\alpha&HFF&}ra pemikul Arasy Allah.
+Dialogue: 0,0:01:34.30,0:01:34.35,Sub,,0,0,0,,Hamalatul Arasy. Par{\alpha&HFF&}a pemikul Arasy Allah.
+Dialogue: 0,0:01:34.35,0:01:34.40,Sub,,0,0,0,,Hamalatul Arasy. Para{\alpha&HFF&} pemikul Arasy Allah.
+Dialogue: 0,0:01:34.40,0:01:34.50,Sub,,0,0,0,,Hamalatul Arasy. Para p{\alpha&HFF&}emikul Arasy Allah.
+Dialogue: 0,0:01:34.50,0:01:34.55,Sub,,0,0,0,,Hamalatul Arasy. Para pe{\alpha&HFF&}mikul Arasy Allah.
+Dialogue: 0,0:01:34.55,0:01:34.60,Sub,,0,0,0,,Hamalatul Arasy. Para pem{\alpha&HFF&}ikul Arasy Allah.
+Dialogue: 0,0:01:34.60,0:01:34.65,Sub,,0,0,0,,Hamalatul Arasy. Para pemi{\alpha&HFF&}kul Arasy Allah.
+Dialogue: 0,0:01:34.65,0:01:34.70,Sub,,0,0,0,,Hamalatul Arasy. Para pemik{\alpha&HFF&}ul Arasy Allah.
+Dialogue: 0,0:01:34.70,0:01:34.75,Sub,,0,0,0,,Hamalatul Arasy. Para pemiku{\alpha&HFF&}l Arasy Allah.
+Dialogue: 0,0:01:34.75,0:01:34.80,Sub,,0,0,0,,Hamalatul Arasy. Para pemikul{\alpha&HFF&} Arasy Allah.
+Dialogue: 0,0:01:34.80,0:01:34.90,Sub,,0,0,0,,Hamalatul Arasy. Para pemikul A{\alpha&HFF&}rasy Allah.
+Dialogue: 0,0:01:34.90,0:01:34.95,Sub,,0,0,0,,Hamalatul Arasy. Para pemikul Ar{\alpha&HFF&}asy Allah.
+Dialogue: 0,0:01:34.95,0:01:35.00,Sub,,0,0,0,,Hamalatul Arasy. Para pemikul Ara{\alpha&HFF&}sy Allah.
+Dialogue: 0,0:01:35.00,0:01:35.05,Sub,,0,0,0,,Hamalatul Arasy. Para pemikul Aras{\alpha&HFF&}y Allah.
+Dialogue: 0,0:01:35.05,0:01:35.10,Sub,,0,0,0,,Hamalatul Arasy. Para pemikul Arasy{\alpha&HFF&} Allah.
+Dialogue: 0,0:01:35.10,0:01:35.20,Sub,,0,0,0,,Hamalatul Arasy. Para pemikul Arasy A{\alpha&HFF&}llah.
+Dialogue: 0,0:01:35.20,0:01:35.25,Sub,,0,0,0,,Hamalatul Arasy. Para pemikul Arasy Al{\alpha&HFF&}lah.
+Dialogue: 0,0:01:35.25,0:01:35.30,Sub,,0,0,0,,Hamalatul Arasy. Para pemikul Arasy All{\alpha&HFF&}ah.
+Dialogue: 0,0:01:35.30,0:01:35.35,Sub,,0,0,0,,Hamalatul Arasy. Para pemikul Arasy Alla{\alpha&HFF&}h.
+Dialogue: 0,0:01:35.35,0:01:35.40,Sub,,0,0,0,,Hamalatul Arasy. Para pemikul Arasy Allah{\alpha&HFF&}.
+Dialogue: 0,0:01:35.40,0:01:38.82,Sub,,0,0,0,,{\fad(0,180)}Hamalatul Arasy. Para pemikul Arasy Allah.
+Dialogue: 0,0:01:39.65,0:01:39.70,Sub,,0,0,0,,H{\alpha&HFF&}afazah. Menjaga manusia, siang dan malam.
+Dialogue: 0,0:01:39.70,0:01:39.75,Sub,,0,0,0,,Ha{\alpha&HFF&}fazah. Menjaga manusia, siang dan malam.
+Dialogue: 0,0:01:39.75,0:01:39.80,Sub,,0,0,0,,Haf{\alpha&HFF&}azah. Menjaga manusia, siang dan malam.
+Dialogue: 0,0:01:39.80,0:01:39.85,Sub,,0,0,0,,Hafa{\alpha&HFF&}zah. Menjaga manusia, siang dan malam.
+Dialogue: 0,0:01:39.85,0:01:39.90,Sub,,0,0,0,,Hafaz{\alpha&HFF&}ah. Menjaga manusia, siang dan malam.
+Dialogue: 0,0:01:39.90,0:01:39.95,Sub,,0,0,0,,Hafaza{\alpha&HFF&}h. Menjaga manusia, siang dan malam.
+Dialogue: 0,0:01:39.95,0:01:40.00,Sub,,0,0,0,,Hafazah{\alpha&HFF&}. Menjaga manusia, siang dan malam.
+Dialogue: 0,0:01:40.00,0:01:40.05,Sub,,0,0,0,,Hafazah.{\alpha&HFF&} Menjaga manusia, siang dan malam.
+Dialogue: 0,0:01:40.05,0:01:40.15,Sub,,0,0,0,,Hafazah. M{\alpha&HFF&}enjaga manusia, siang dan malam.
+Dialogue: 0,0:01:40.15,0:01:40.20,Sub,,0,0,0,,Hafazah. Me{\alpha&HFF&}njaga manusia, siang dan malam.
+Dialogue: 0,0:01:40.20,0:01:40.25,Sub,,0,0,0,,Hafazah. Men{\alpha&HFF&}jaga manusia, siang dan malam.
+Dialogue: 0,0:01:40.25,0:01:40.30,Sub,,0,0,0,,Hafazah. Menj{\alpha&HFF&}aga manusia, siang dan malam.
+Dialogue: 0,0:01:40.30,0:01:40.35,Sub,,0,0,0,,Hafazah. Menja{\alpha&HFF&}ga manusia, siang dan malam.
+Dialogue: 0,0:01:40.35,0:01:40.40,Sub,,0,0,0,,Hafazah. Menjag{\alpha&HFF&}a manusia, siang dan malam.
+Dialogue: 0,0:01:40.40,0:01:40.45,Sub,,0,0,0,,Hafazah. Menjaga{\alpha&HFF&} manusia, siang dan malam.
+Dialogue: 0,0:01:40.45,0:01:40.55,Sub,,0,0,0,,Hafazah. Menjaga m{\alpha&HFF&}anusia, siang dan malam.
+Dialogue: 0,0:01:40.55,0:01:40.60,Sub,,0,0,0,,Hafazah. Menjaga ma{\alpha&HFF&}nusia, siang dan malam.
+Dialogue: 0,0:01:40.60,0:01:40.65,Sub,,0,0,0,,Hafazah. Menjaga man{\alpha&HFF&}usia, siang dan malam.
+Dialogue: 0,0:01:40.65,0:01:40.70,Sub,,0,0,0,,Hafazah. Menjaga manu{\alpha&HFF&}sia, siang dan malam.
+Dialogue: 0,0:01:40.70,0:01:40.75,Sub,,0,0,0,,Hafazah. Menjaga manus{\alpha&HFF&}ia, siang dan malam.
+Dialogue: 0,0:01:40.75,0:01:40.80,Sub,,0,0,0,,Hafazah. Menjaga manusi{\alpha&HFF&}a, siang dan malam.
+Dialogue: 0,0:01:40.80,0:01:40.85,Sub,,0,0,0,,Hafazah. Menjaga manusia{\alpha&HFF&}, siang dan malam.
+Dialogue: 0,0:01:40.85,0:01:40.90,Sub,,0,0,0,,Hafazah. Menjaga manusia,{\alpha&HFF&} siang dan malam.
+Dialogue: 0,0:01:40.90,0:01:41.00,Sub,,0,0,0,,Hafazah. Menjaga manusia, s{\alpha&HFF&}iang dan malam.
+Dialogue: 0,0:01:41.00,0:01:41.05,Sub,,0,0,0,,Hafazah. Menjaga manusia, si{\alpha&HFF&}ang dan malam.
+Dialogue: 0,0:01:41.05,0:01:41.10,Sub,,0,0,0,,Hafazah. Menjaga manusia, sia{\alpha&HFF&}ng dan malam.
+Dialogue: 0,0:01:41.10,0:01:41.15,Sub,,0,0,0,,Hafazah. Menjaga manusia, sian{\alpha&HFF&}g dan malam.
+Dialogue: 0,0:01:41.15,0:01:41.20,Sub,,0,0,0,,Hafazah. Menjaga manusia, siang{\alpha&HFF&} dan malam.
+Dialogue: 0,0:01:41.20,0:01:41.30,Sub,,0,0,0,,Hafazah. Menjaga manusia, siang d{\alpha&HFF&}an malam.
+Dialogue: 0,0:01:41.30,0:01:41.35,Sub,,0,0,0,,Hafazah. Menjaga manusia, siang da{\alpha&HFF&}n malam.
+Dialogue: 0,0:01:41.35,0:01:41.40,Sub,,0,0,0,,Hafazah. Menjaga manusia, siang dan{\alpha&HFF&} malam.
+Dialogue: 0,0:01:41.40,0:01:41.50,Sub,,0,0,0,,Hafazah. Menjaga manusia, siang dan m{\alpha&HFF&}alam.
+Dialogue: 0,0:01:41.50,0:01:41.55,Sub,,0,0,0,,Hafazah. Menjaga manusia, siang dan ma{\alpha&HFF&}lam.
+Dialogue: 0,0:01:41.55,0:01:41.60,Sub,,0,0,0,,Hafazah. Menjaga manusia, siang dan mal{\alpha&HFF&}am.
+Dialogue: 0,0:01:41.60,0:01:41.65,Sub,,0,0,0,,Hafazah. Menjaga manusia, siang dan mala{\alpha&HFF&}m.
+Dialogue: 0,0:01:41.65,0:01:41.70,Sub,,0,0,0,,Hafazah. Menjaga manusia, siang dan malam{\alpha&HFF&}.
+Dialogue: 0,0:01:41.70,0:01:45.58,Sub,,0,0,0,,{\fad(0,180)}Hafazah. Menjaga manusia, siang dan malam.
+Dialogue: 0,0:01:45.70,0:01:45.75,Sub,,0,0,0,,J{\alpha&HFF&}undullah. Bala tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:45.75,0:01:45.80,Sub,,0,0,0,,Ju{\alpha&HFF&}ndullah. Bala tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:45.80,0:01:45.85,Sub,,0,0,0,,Jun{\alpha&HFF&}dullah. Bala tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:45.85,0:01:45.90,Sub,,0,0,0,,Jund{\alpha&HFF&}ullah. Bala tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:45.90,0:01:45.95,Sub,,0,0,0,,Jundu{\alpha&HFF&}llah. Bala tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:45.95,0:01:46.00,Sub,,0,0,0,,Jundul{\alpha&HFF&}lah. Bala tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.00,0:01:46.05,Sub,,0,0,0,,Jundull{\alpha&HFF&}ah. Bala tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.05,0:01:46.10,Sub,,0,0,0,,Jundulla{\alpha&HFF&}h. Bala tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.10,0:01:46.15,Sub,,0,0,0,,Jundullah{\alpha&HFF&}. Bala tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.15,0:01:46.20,Sub,,0,0,0,,Jundullah.{\alpha&HFF&} Bala tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.20,0:01:46.30,Sub,,0,0,0,,Jundullah. B{\alpha&HFF&}ala tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.30,0:01:46.35,Sub,,0,0,0,,Jundullah. Ba{\alpha&HFF&}la tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.35,0:01:46.40,Sub,,0,0,0,,Jundullah. Bal{\alpha&HFF&}a tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.40,0:01:46.45,Sub,,0,0,0,,Jundullah. Bala{\alpha&HFF&} tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.45,0:01:46.55,Sub,,0,0,0,,Jundullah. Bala t{\alpha&HFF&}entera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.55,0:01:46.60,Sub,,0,0,0,,Jundullah. Bala te{\alpha&HFF&}ntera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.60,0:01:46.65,Sub,,0,0,0,,Jundullah. Bala ten{\alpha&HFF&}tera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.65,0:01:46.70,Sub,,0,0,0,,Jundullah. Bala tent{\alpha&HFF&}era Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.70,0:01:46.75,Sub,,0,0,0,,Jundullah. Bala tente{\alpha&HFF&}ra Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.75,0:01:46.80,Sub,,0,0,0,,Jundullah. Bala tenter{\alpha&HFF&}a Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.80,0:01:46.85,Sub,,0,0,0,,Jundullah. Bala tentera{\alpha&HFF&} Allah yang membantu orang beriman.
+Dialogue: 0,0:01:46.85,0:01:46.95,Sub,,0,0,0,,Jundullah. Bala tentera A{\alpha&HFF&}llah yang membantu orang beriman.
+Dialogue: 0,0:01:46.95,0:01:47.00,Sub,,0,0,0,,Jundullah. Bala tentera Al{\alpha&HFF&}lah yang membantu orang beriman.
+Dialogue: 0,0:01:47.00,0:01:47.05,Sub,,0,0,0,,Jundullah. Bala tentera All{\alpha&HFF&}ah yang membantu orang beriman.
+Dialogue: 0,0:01:47.05,0:01:47.10,Sub,,0,0,0,,Jundullah. Bala tentera Alla{\alpha&HFF&}h yang membantu orang beriman.
+Dialogue: 0,0:01:47.10,0:01:47.15,Sub,,0,0,0,,Jundullah. Bala tentera Allah{\alpha&HFF&} yang membantu orang beriman.
+Dialogue: 0,0:01:47.15,0:01:47.25,Sub,,0,0,0,,Jundullah. Bala tentera Allah y{\alpha&HFF&}ang membantu orang beriman.
+Dialogue: 0,0:01:47.25,0:01:47.30,Sub,,0,0,0,,Jundullah. Bala tentera Allah ya{\alpha&HFF&}ng membantu orang beriman.
+Dialogue: 0,0:01:47.30,0:01:47.35,Sub,,0,0,0,,Jundullah. Bala tentera Allah yan{\alpha&HFF&}g membantu orang beriman.
+Dialogue: 0,0:01:47.35,0:01:47.40,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang{\alpha&HFF&} membantu orang beriman.
+Dialogue: 0,0:01:47.40,0:01:47.50,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang m{\alpha&HFF&}embantu orang beriman.
+Dialogue: 0,0:01:47.50,0:01:47.55,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang me{\alpha&HFF&}mbantu orang beriman.
+Dialogue: 0,0:01:47.55,0:01:47.60,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang mem{\alpha&HFF&}bantu orang beriman.
+Dialogue: 0,0:01:47.60,0:01:47.65,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang memb{\alpha&HFF&}antu orang beriman.
+Dialogue: 0,0:01:47.65,0:01:47.70,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang memba{\alpha&HFF&}ntu orang beriman.
+Dialogue: 0,0:01:47.70,0:01:47.75,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang memban{\alpha&HFF&}tu orang beriman.
+Dialogue: 0,0:01:47.75,0:01:47.80,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membant{\alpha&HFF&}u orang beriman.
+Dialogue: 0,0:01:47.80,0:01:47.85,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu{\alpha&HFF&} orang beriman.
+Dialogue: 0,0:01:47.85,0:01:47.95,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu o{\alpha&HFF&}rang beriman.
+Dialogue: 0,0:01:47.95,0:01:48.00,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu or{\alpha&HFF&}ang beriman.
+Dialogue: 0,0:01:48.00,0:01:48.05,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu ora{\alpha&HFF&}ng beriman.
+Dialogue: 0,0:01:48.05,0:01:48.10,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu oran{\alpha&HFF&}g beriman.
+Dialogue: 0,0:01:48.10,0:01:48.15,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu orang{\alpha&HFF&} beriman.
+Dialogue: 0,0:01:48.15,0:01:48.25,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu orang b{\alpha&HFF&}eriman.
+Dialogue: 0,0:01:48.25,0:01:48.30,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu orang be{\alpha&HFF&}riman.
+Dialogue: 0,0:01:48.30,0:01:48.35,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu orang ber{\alpha&HFF&}iman.
+Dialogue: 0,0:01:48.35,0:01:48.40,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu orang beri{\alpha&HFF&}man.
+Dialogue: 0,0:01:48.40,0:01:48.45,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu orang berim{\alpha&HFF&}an.
+Dialogue: 0,0:01:48.45,0:01:48.50,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu orang berima{\alpha&HFF&}n.
+Dialogue: 0,0:01:48.50,0:01:48.55,Sub,,0,0,0,,Jundullah. Bala tentera Allah yang membantu orang beriman{\alpha&HFF&}.
+Dialogue: 0,0:01:48.55,0:01:51.37,Sub,,0,0,0,,{\fad(0,180)}Jundullah. Bala tentera Allah yang membantu orang beriman.
+Dialogue: 0,0:01:52.48,0:01:52.53,Sub,,0,0,0,,M{\alpha&HFF&}alaikat Rahim. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:52.53,0:01:52.58,Sub,,0,0,0,,Ma{\alpha&HFF&}laikat Rahim. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:52.58,0:01:52.63,Sub,,0,0,0,,Mal{\alpha&HFF&}aikat Rahim. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:52.63,0:01:52.68,Sub,,0,0,0,,Mala{\alpha&HFF&}ikat Rahim. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:52.68,0:01:52.73,Sub,,0,0,0,,Malai{\alpha&HFF&}kat Rahim. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:52.73,0:01:52.78,Sub,,0,0,0,,Malaik{\alpha&HFF&}at Rahim. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:52.78,0:01:52.83,Sub,,0,0,0,,Malaika{\alpha&HFF&}t Rahim. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:52.83,0:01:52.88,Sub,,0,0,0,,Malaikat{\alpha&HFF&} Rahim. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:52.88,0:01:52.98,Sub,,0,0,0,,Malaikat R{\alpha&HFF&}ahim. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:52.98,0:01:53.03,Sub,,0,0,0,,Malaikat Ra{\alpha&HFF&}him. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.03,0:01:53.08,Sub,,0,0,0,,Malaikat Rah{\alpha&HFF&}im. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.08,0:01:53.13,Sub,,0,0,0,,Malaikat Rahi{\alpha&HFF&}m. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.13,0:01:53.18,Sub,,0,0,0,,Malaikat Rahim{\alpha&HFF&}. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.18,0:01:53.23,Sub,,0,0,0,,Malaikat Rahim.{\alpha&HFF&} Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.23,0:01:53.33,Sub,,0,0,0,,Malaikat Rahim. M{\alpha&HFF&}eniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.33,0:01:53.38,Sub,,0,0,0,,Malaikat Rahim. Me{\alpha&HFF&}niupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.38,0:01:53.43,Sub,,0,0,0,,Malaikat Rahim. Men{\alpha&HFF&}iupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.43,0:01:53.48,Sub,,0,0,0,,Malaikat Rahim. Meni{\alpha&HFF&}upkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.48,0:01:53.53,Sub,,0,0,0,,Malaikat Rahim. Meniu{\alpha&HFF&}pkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.53,0:01:53.58,Sub,,0,0,0,,Malaikat Rahim. Meniup{\alpha&HFF&}kan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.58,0:01:53.63,Sub,,0,0,0,,Malaikat Rahim. Meniupk{\alpha&HFF&}an roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.63,0:01:53.68,Sub,,0,0,0,,Malaikat Rahim. Meniupka{\alpha&HFF&}n roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.68,0:01:53.73,Sub,,0,0,0,,Malaikat Rahim. Meniupkan{\alpha&HFF&} roh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.73,0:01:53.83,Sub,,0,0,0,,Malaikat Rahim. Meniupkan r{\alpha&HFF&}oh dan mencatat takdir janin.
+Dialogue: 0,0:01:53.83,0:01:53.88,Sub,,0,0,0,,Malaikat Rahim. Meniupkan ro{\alpha&HFF&}h dan mencatat takdir janin.
+Dialogue: 0,0:01:53.88,0:01:53.93,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh{\alpha&HFF&} dan mencatat takdir janin.
+Dialogue: 0,0:01:53.93,0:01:54.03,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh d{\alpha&HFF&}an mencatat takdir janin.
+Dialogue: 0,0:01:54.03,0:01:54.08,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh da{\alpha&HFF&}n mencatat takdir janin.
+Dialogue: 0,0:01:54.08,0:01:54.13,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan{\alpha&HFF&} mencatat takdir janin.
+Dialogue: 0,0:01:54.13,0:01:54.23,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan m{\alpha&HFF&}encatat takdir janin.
+Dialogue: 0,0:01:54.23,0:01:54.28,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan me{\alpha&HFF&}ncatat takdir janin.
+Dialogue: 0,0:01:54.28,0:01:54.33,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan men{\alpha&HFF&}catat takdir janin.
+Dialogue: 0,0:01:54.33,0:01:54.38,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan menc{\alpha&HFF&}atat takdir janin.
+Dialogue: 0,0:01:54.38,0:01:54.43,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan menca{\alpha&HFF&}tat takdir janin.
+Dialogue: 0,0:01:54.43,0:01:54.48,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencat{\alpha&HFF&}at takdir janin.
+Dialogue: 0,0:01:54.48,0:01:54.53,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencata{\alpha&HFF&}t takdir janin.
+Dialogue: 0,0:01:54.53,0:01:54.58,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencatat{\alpha&HFF&} takdir janin.
+Dialogue: 0,0:01:54.58,0:01:54.68,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencatat t{\alpha&HFF&}akdir janin.
+Dialogue: 0,0:01:54.68,0:01:54.73,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencatat ta{\alpha&HFF&}kdir janin.
+Dialogue: 0,0:01:54.73,0:01:54.78,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencatat tak{\alpha&HFF&}dir janin.
+Dialogue: 0,0:01:54.78,0:01:54.83,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencatat takd{\alpha&HFF&}ir janin.
+Dialogue: 0,0:01:54.83,0:01:54.88,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencatat takdi{\alpha&HFF&}r janin.
+Dialogue: 0,0:01:54.88,0:01:54.93,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencatat takdir{\alpha&HFF&} janin.
+Dialogue: 0,0:01:54.93,0:01:55.03,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencatat takdir j{\alpha&HFF&}anin.
+Dialogue: 0,0:01:55.03,0:01:55.08,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencatat takdir ja{\alpha&HFF&}nin.
+Dialogue: 0,0:01:55.08,0:01:55.13,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencatat takdir jan{\alpha&HFF&}in.
+Dialogue: 0,0:01:55.13,0:01:55.18,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencatat takdir jani{\alpha&HFF&}n.
+Dialogue: 0,0:01:55.18,0:01:55.23,Sub,,0,0,0,,Malaikat Rahim. Meniupkan roh dan mencatat takdir janin{\alpha&HFF&}.
+Dialogue: 0,0:01:55.23,0:01:58.81,Sub,,0,0,0,,{\fad(0,180)}Malaikat Rahim. Meniupkan roh dan mencatat takdir janin.
+Dialogue: 0,0:01:59.13,0:01:59.18,Sub,,0,0,0,,H{\alpha&HFF&}affun. Mengelilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.18,0:01:59.23,Sub,,0,0,0,,Ha{\alpha&HFF&}ffun. Mengelilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.23,0:01:59.28,Sub,,0,0,0,,Haf{\alpha&HFF&}fun. Mengelilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.28,0:01:59.33,Sub,,0,0,0,,Haff{\alpha&HFF&}un. Mengelilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.33,0:01:59.38,Sub,,0,0,0,,Haffu{\alpha&HFF&}n. Mengelilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.38,0:01:59.43,Sub,,0,0,0,,Haffun{\alpha&HFF&}. Mengelilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.43,0:01:59.48,Sub,,0,0,0,,Haffun.{\alpha&HFF&} Mengelilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.48,0:01:59.58,Sub,,0,0,0,,Haffun. M{\alpha&HFF&}engelilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.58,0:01:59.63,Sub,,0,0,0,,Haffun. Me{\alpha&HFF&}ngelilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.63,0:01:59.68,Sub,,0,0,0,,Haffun. Men{\alpha&HFF&}gelilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.68,0:01:59.73,Sub,,0,0,0,,Haffun. Meng{\alpha&HFF&}elilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.73,0:01:59.78,Sub,,0,0,0,,Haffun. Menge{\alpha&HFF&}lilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.78,0:01:59.83,Sub,,0,0,0,,Haffun. Mengel{\alpha&HFF&}ilingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.83,0:01:59.88,Sub,,0,0,0,,Haffun. Mengeli{\alpha&HFF&}lingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.88,0:01:59.93,Sub,,0,0,0,,Haffun. Mengelil{\alpha&HFF&}ingi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.93,0:01:59.98,Sub,,0,0,0,,Haffun. Mengelili{\alpha&HFF&}ngi Arasy sambil bertasbih.
+Dialogue: 0,0:01:59.98,0:02:00.03,Sub,,0,0,0,,Haffun. Mengelilin{\alpha&HFF&}gi Arasy sambil bertasbih.
+Dialogue: 0,0:02:00.03,0:02:00.08,Sub,,0,0,0,,Haffun. Mengeliling{\alpha&HFF&}i Arasy sambil bertasbih.
+Dialogue: 0,0:02:00.08,0:02:00.13,Sub,,0,0,0,,Haffun. Mengelilingi{\alpha&HFF&} Arasy sambil bertasbih.
+Dialogue: 0,0:02:00.13,0:02:00.23,Sub,,0,0,0,,Haffun. Mengelilingi A{\alpha&HFF&}rasy sambil bertasbih.
+Dialogue: 0,0:02:00.23,0:02:00.28,Sub,,0,0,0,,Haffun. Mengelilingi Ar{\alpha&HFF&}asy sambil bertasbih.
+Dialogue: 0,0:02:00.28,0:02:00.33,Sub,,0,0,0,,Haffun. Mengelilingi Ara{\alpha&HFF&}sy sambil bertasbih.
+Dialogue: 0,0:02:00.33,0:02:00.38,Sub,,0,0,0,,Haffun. Mengelilingi Aras{\alpha&HFF&}y sambil bertasbih.
+Dialogue: 0,0:02:00.38,0:02:00.43,Sub,,0,0,0,,Haffun. Mengelilingi Arasy{\alpha&HFF&} sambil bertasbih.
+Dialogue: 0,0:02:00.43,0:02:00.53,Sub,,0,0,0,,Haffun. Mengelilingi Arasy s{\alpha&HFF&}ambil bertasbih.
+Dialogue: 0,0:02:00.53,0:02:00.58,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sa{\alpha&HFF&}mbil bertasbih.
+Dialogue: 0,0:02:00.58,0:02:00.63,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sam{\alpha&HFF&}bil bertasbih.
+Dialogue: 0,0:02:00.63,0:02:00.68,Sub,,0,0,0,,Haffun. Mengelilingi Arasy samb{\alpha&HFF&}il bertasbih.
+Dialogue: 0,0:02:00.68,0:02:00.73,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sambi{\alpha&HFF&}l bertasbih.
+Dialogue: 0,0:02:00.73,0:02:00.78,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sambil{\alpha&HFF&} bertasbih.
+Dialogue: 0,0:02:00.78,0:02:00.88,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sambil b{\alpha&HFF&}ertasbih.
+Dialogue: 0,0:02:00.88,0:02:00.93,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sambil be{\alpha&HFF&}rtasbih.
+Dialogue: 0,0:02:00.93,0:02:00.98,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sambil ber{\alpha&HFF&}tasbih.
+Dialogue: 0,0:02:00.98,0:02:01.03,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sambil bert{\alpha&HFF&}asbih.
+Dialogue: 0,0:02:01.03,0:02:01.08,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sambil berta{\alpha&HFF&}sbih.
+Dialogue: 0,0:02:01.08,0:02:01.13,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sambil bertas{\alpha&HFF&}bih.
+Dialogue: 0,0:02:01.13,0:02:01.18,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sambil bertasb{\alpha&HFF&}ih.
+Dialogue: 0,0:02:01.18,0:02:01.23,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sambil bertasbi{\alpha&HFF&}h.
+Dialogue: 0,0:02:01.23,0:02:01.28,Sub,,0,0,0,,Haffun. Mengelilingi Arasy sambil bertasbih{\alpha&HFF&}.
+Dialogue: 0,0:02:01.28,0:02:04.76,Sub,,0,0,0,,{\fad(0,180)}Haffun. Mengelilingi Arasy sambil bertasbih.
+Dialogue: 0,0:02:05.13,0:02:05.18,Sub,,0,0,0,,K{\alpha&HFF&}hazanah. Para penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.18,0:02:05.23,Sub,,0,0,0,,Kh{\alpha&HFF&}azanah. Para penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.23,0:02:05.28,Sub,,0,0,0,,Kha{\alpha&HFF&}zanah. Para penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.28,0:02:05.33,Sub,,0,0,0,,Khaz{\alpha&HFF&}anah. Para penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.33,0:02:05.38,Sub,,0,0,0,,Khaza{\alpha&HFF&}nah. Para penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.38,0:02:05.43,Sub,,0,0,0,,Khazan{\alpha&HFF&}ah. Para penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.43,0:02:05.48,Sub,,0,0,0,,Khazana{\alpha&HFF&}h. Para penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.48,0:02:05.53,Sub,,0,0,0,,Khazanah{\alpha&HFF&}. Para penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.53,0:02:05.58,Sub,,0,0,0,,Khazanah.{\alpha&HFF&} Para penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.58,0:02:05.68,Sub,,0,0,0,,Khazanah. P{\alpha&HFF&}ara penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.68,0:02:05.73,Sub,,0,0,0,,Khazanah. Pa{\alpha&HFF&}ra penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.73,0:02:05.78,Sub,,0,0,0,,Khazanah. Par{\alpha&HFF&}a penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.78,0:02:05.83,Sub,,0,0,0,,Khazanah. Para{\alpha&HFF&} penjaga syurga dan neraka.
+Dialogue: 0,0:02:05.83,0:02:05.93,Sub,,0,0,0,,Khazanah. Para p{\alpha&HFF&}enjaga syurga dan neraka.
+Dialogue: 0,0:02:05.93,0:02:05.98,Sub,,0,0,0,,Khazanah. Para pe{\alpha&HFF&}njaga syurga dan neraka.
+Dialogue: 0,0:02:05.98,0:02:06.03,Sub,,0,0,0,,Khazanah. Para pen{\alpha&HFF&}jaga syurga dan neraka.
+Dialogue: 0,0:02:06.03,0:02:06.08,Sub,,0,0,0,,Khazanah. Para penj{\alpha&HFF&}aga syurga dan neraka.
+Dialogue: 0,0:02:06.08,0:02:06.13,Sub,,0,0,0,,Khazanah. Para penja{\alpha&HFF&}ga syurga dan neraka.
+Dialogue: 0,0:02:06.13,0:02:06.18,Sub,,0,0,0,,Khazanah. Para penjag{\alpha&HFF&}a syurga dan neraka.
+Dialogue: 0,0:02:06.18,0:02:06.23,Sub,,0,0,0,,Khazanah. Para penjaga{\alpha&HFF&} syurga dan neraka.
+Dialogue: 0,0:02:06.23,0:02:06.33,Sub,,0,0,0,,Khazanah. Para penjaga s{\alpha&HFF&}yurga dan neraka.
+Dialogue: 0,0:02:06.33,0:02:06.38,Sub,,0,0,0,,Khazanah. Para penjaga sy{\alpha&HFF&}urga dan neraka.
+Dialogue: 0,0:02:06.38,0:02:06.43,Sub,,0,0,0,,Khazanah. Para penjaga syu{\alpha&HFF&}rga dan neraka.
+Dialogue: 0,0:02:06.43,0:02:06.48,Sub,,0,0,0,,Khazanah. Para penjaga syur{\alpha&HFF&}ga dan neraka.
+Dialogue: 0,0:02:06.48,0:02:06.53,Sub,,0,0,0,,Khazanah. Para penjaga syurg{\alpha&HFF&}a dan neraka.
+Dialogue: 0,0:02:06.53,0:02:06.58,Sub,,0,0,0,,Khazanah. Para penjaga syurga{\alpha&HFF&} dan neraka.
+Dialogue: 0,0:02:06.58,0:02:06.68,Sub,,0,0,0,,Khazanah. Para penjaga syurga d{\alpha&HFF&}an neraka.
+Dialogue: 0,0:02:06.68,0:02:06.73,Sub,,0,0,0,,Khazanah. Para penjaga syurga da{\alpha&HFF&}n neraka.
+Dialogue: 0,0:02:06.73,0:02:06.78,Sub,,0,0,0,,Khazanah. Para penjaga syurga dan{\alpha&HFF&} neraka.
+Dialogue: 0,0:02:06.78,0:02:06.88,Sub,,0,0,0,,Khazanah. Para penjaga syurga dan n{\alpha&HFF&}eraka.
+Dialogue: 0,0:02:06.88,0:02:06.93,Sub,,0,0,0,,Khazanah. Para penjaga syurga dan ne{\alpha&HFF&}raka.
+Dialogue: 0,0:02:06.93,0:02:06.98,Sub,,0,0,0,,Khazanah. Para penjaga syurga dan ner{\alpha&HFF&}aka.
+Dialogue: 0,0:02:06.98,0:02:07.03,Sub,,0,0,0,,Khazanah. Para penjaga syurga dan nera{\alpha&HFF&}ka.
+Dialogue: 0,0:02:07.03,0:02:07.08,Sub,,0,0,0,,Khazanah. Para penjaga syurga dan nerak{\alpha&HFF&}a.
+Dialogue: 0,0:02:07.08,0:02:07.13,Sub,,0,0,0,,Khazanah. Para penjaga syurga dan neraka{\alpha&HFF&}.
+Dialogue: 0,0:02:07.13,0:02:10.17,Sub,,0,0,0,,{\fad(0,180)}Khazanah. Para penjaga syurga dan neraka.
+Dialogue: 0,0:02:11.22,0:02:11.28,Sub,,0,0,0,,S{\alpha&HFF&}impan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.28,0:02:11.32,Sub,,0,0,0,,Si{\alpha&HFF&}mpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.32,0:02:11.38,Sub,,0,0,0,,Sim{\alpha&HFF&}pan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.38,0:02:11.42,Sub,,0,0,0,,Simp{\alpha&HFF&}an dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.42,0:02:11.47,Sub,,0,0,0,,Simpa{\alpha&HFF&}n dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.47,0:02:11.53,Sub,,0,0,0,,Simpan{\alpha&HFF&} dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.53,0:02:11.62,Sub,,0,0,0,,Simpan d{\alpha&HFF&}an kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.62,0:02:11.67,Sub,,0,0,0,,Simpan da{\alpha&HFF&}n kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.67,0:02:11.72,Sub,,0,0,0,,Simpan dan{\alpha&HFF&} kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.72,0:02:11.82,Sub,,0,0,0,,Simpan dan k{\alpha&HFF&}ongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.82,0:02:11.88,Sub,,0,0,0,,Simpan dan ko{\alpha&HFF&}ngsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.88,0:02:11.92,Sub,,0,0,0,,Simpan dan kon{\alpha&HFF&}gsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.92,0:02:11.97,Sub,,0,0,0,,Simpan dan kong{\alpha&HFF&}sikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:11.97,0:02:12.03,Sub,,0,0,0,,Simpan dan kongs{\alpha&HFF&}ikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.03,0:02:12.07,Sub,,0,0,0,,Simpan dan kongsi{\alpha&HFF&}kan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.07,0:02:12.12,Sub,,0,0,0,,Simpan dan kongsik{\alpha&HFF&}an sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.12,0:02:12.17,Sub,,0,0,0,,Simpan dan kongsika{\alpha&HFF&}n sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.17,0:02:12.22,Sub,,0,0,0,,Simpan dan kongsikan{\alpha&HFF&} sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.22,0:02:12.32,Sub,,0,0,0,,Simpan dan kongsikan s{\alpha&HFF&}ebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.32,0:02:12.38,Sub,,0,0,0,,Simpan dan kongsikan se{\alpha&HFF&}bagai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.38,0:02:12.42,Sub,,0,0,0,,Simpan dan kongsikan seb{\alpha&HFF&}agai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.42,0:02:12.47,Sub,,0,0,0,,Simpan dan kongsikan seba{\alpha&HFF&}gai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.47,0:02:12.53,Sub,,0,0,0,,Simpan dan kongsikan sebag{\alpha&HFF&}ai peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.53,0:02:12.57,Sub,,0,0,0,,Simpan dan kongsikan sebaga{\alpha&HFF&}i peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.57,0:02:12.62,Sub,,0,0,0,,Simpan dan kongsikan sebagai{\alpha&HFF&} peringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.62,0:02:12.72,Sub,,0,0,0,,Simpan dan kongsikan sebagai p{\alpha&HFF&}eringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.72,0:02:12.78,Sub,,0,0,0,,Simpan dan kongsikan sebagai pe{\alpha&HFF&}ringatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.78,0:02:12.82,Sub,,0,0,0,,Simpan dan kongsikan sebagai per{\alpha&HFF&}ingatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.82,0:02:12.88,Sub,,0,0,0,,Simpan dan kongsikan sebagai peri{\alpha&HFF&}ngatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.88,0:02:12.92,Sub,,0,0,0,,Simpan dan kongsikan sebagai perin{\alpha&HFF&}gatan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.92,0:02:12.97,Sub,,0,0,0,,Simpan dan kongsikan sebagai pering{\alpha&HFF&}atan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:12.97,0:02:13.03,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringa{\alpha&HFF&}tan. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.03,0:02:13.07,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringat{\alpha&HFF&}an. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.07,0:02:13.12,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringata{\alpha&HFF&}n. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.12,0:02:13.17,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan{\alpha&HFF&}. Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.17,0:02:13.22,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan.{\alpha&HFF&} Ikuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.22,0:02:13.32,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. I{\alpha&HFF&}kuti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.32,0:02:13.38,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ik{\alpha&HFF&}uti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.38,0:02:13.42,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Iku{\alpha&HFF&}ti alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.42,0:02:13.47,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikut{\alpha&HFF&}i alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.47,0:02:13.53,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti{\alpha&HFF&} alurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.53,0:02:13.62,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti a{\alpha&HFF&}lurziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.62,0:02:13.67,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti al{\alpha&HFF&}urziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.67,0:02:13.72,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alu{\alpha&HFF&}rziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.72,0:02:13.78,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alur{\alpha&HFF&}ziyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.78,0:02:13.82,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurz{\alpha&HFF&}iyadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.82,0:02:13.88,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurzi{\alpha&HFF&}yadahku untuk peringatan harian.
+Dialogue: 0,0:02:13.88,0:02:13.92,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziy{\alpha&HFF&}adahku untuk peringatan harian.
+Dialogue: 0,0:02:13.92,0:02:13.97,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziya{\alpha&HFF&}dahku untuk peringatan harian.
+Dialogue: 0,0:02:13.97,0:02:14.03,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyad{\alpha&HFF&}ahku untuk peringatan harian.
+Dialogue: 0,0:02:14.03,0:02:14.07,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyada{\alpha&HFF&}hku untuk peringatan harian.
+Dialogue: 0,0:02:14.07,0:02:14.12,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadah{\alpha&HFF&}ku untuk peringatan harian.
+Dialogue: 0,0:02:14.12,0:02:14.17,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahk{\alpha&HFF&}u untuk peringatan harian.
+Dialogue: 0,0:02:14.17,0:02:14.22,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku{\alpha&HFF&} untuk peringatan harian.
+Dialogue: 0,0:02:14.22,0:02:14.32,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku u{\alpha&HFF&}ntuk peringatan harian.
+Dialogue: 0,0:02:14.32,0:02:14.38,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku un{\alpha&HFF&}tuk peringatan harian.
+Dialogue: 0,0:02:14.38,0:02:14.42,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku unt{\alpha&HFF&}uk peringatan harian.
+Dialogue: 0,0:02:14.42,0:02:14.47,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untu{\alpha&HFF&}k peringatan harian.
+Dialogue: 0,0:02:14.47,0:02:14.53,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk{\alpha&HFF&} peringatan harian.
+Dialogue: 0,0:02:14.53,0:02:14.62,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk p{\alpha&HFF&}eringatan harian.
+Dialogue: 0,0:02:14.62,0:02:14.67,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk pe{\alpha&HFF&}ringatan harian.
+Dialogue: 0,0:02:14.67,0:02:14.72,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk per{\alpha&HFF&}ingatan harian.
+Dialogue: 0,0:02:14.72,0:02:14.78,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peri{\alpha&HFF&}ngatan harian.
+Dialogue: 0,0:02:14.78,0:02:14.82,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk perin{\alpha&HFF&}gatan harian.
+Dialogue: 0,0:02:14.82,0:02:14.88,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk pering{\alpha&HFF&}atan harian.
+Dialogue: 0,0:02:14.88,0:02:14.92,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringa{\alpha&HFF&}tan harian.
+Dialogue: 0,0:02:14.92,0:02:14.97,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringat{\alpha&HFF&}an harian.
+Dialogue: 0,0:02:14.97,0:02:15.03,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringata{\alpha&HFF&}n harian.
+Dialogue: 0,0:02:15.03,0:02:15.07,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan{\alpha&HFF&} harian.
+Dialogue: 0,0:02:15.07,0:02:15.17,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan h{\alpha&HFF&}arian.
+Dialogue: 0,0:02:15.17,0:02:15.22,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan ha{\alpha&HFF&}rian.
+Dialogue: 0,0:02:15.22,0:02:15.28,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan har{\alpha&HFF&}ian.
+Dialogue: 0,0:02:15.28,0:02:15.32,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan hari{\alpha&HFF&}an.
+Dialogue: 0,0:02:15.32,0:02:15.38,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan haria{\alpha&HFF&}n.
+Dialogue: 0,0:02:15.38,0:02:15.42,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian{\alpha&HFF&}.
+Dialogue: 0,0:02:15.42,0:02:18.48,Sub,,0,0,0,,{\fad(0,180)}Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku untuk peringatan harian.

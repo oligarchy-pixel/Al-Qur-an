@@ -1,0 +1,627 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.14,Sub,,0,0,0,,B{\alpha&HFF&}ilangan yang ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.14,0:00:00.18,Sub,,0,0,0,,Bi{\alpha&HFF&}langan yang ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.18,0:00:00.22,Sub,,0,0,0,,Bil{\alpha&HFF&}angan yang ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.22,0:00:00.27,Sub,,0,0,0,,Bila{\alpha&HFF&}ngan yang ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.27,0:00:00.31,Sub,,0,0,0,,Bilan{\alpha&HFF&}gan yang ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.31,0:00:00.35,Sub,,0,0,0,,Bilang{\alpha&HFF&}an yang ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.35,0:00:00.39,Sub,,0,0,0,,Bilanga{\alpha&HFF&}n yang ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.39,0:00:00.43,Sub,,0,0,0,,Bilangan{\alpha&HFF&} yang ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.43,0:00:00.51,Sub,,0,0,0,,Bilangan y{\alpha&HFF&}ang ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.51,0:00:00.55,Sub,,0,0,0,,Bilangan ya{\alpha&HFF&}ng ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.55,0:00:00.60,Sub,,0,0,0,,Bilangan yan{\alpha&HFF&}g ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.60,0:00:00.64,Sub,,0,0,0,,Bilangan yang{\alpha&HFF&} ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.64,0:00:00.72,Sub,,0,0,0,,Bilangan yang r{\alpha&HFF&}amai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.72,0:00:00.76,Sub,,0,0,0,,Bilangan yang ra{\alpha&HFF&}mai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.76,0:00:00.80,Sub,,0,0,0,,Bilangan yang ram{\alpha&HFF&}ai tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.80,0:00:00.84,Sub,,0,0,0,,Bilangan yang rama{\alpha&HFF&}i tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.84,0:00:00.88,Sub,,0,0,0,,Bilangan yang ramai{\alpha&HFF&} tidak menjamin kemenangan.
+Dialogue: 0,0:00:00.88,0:00:00.97,Sub,,0,0,0,,Bilangan yang ramai t{\alpha&HFF&}idak menjamin kemenangan.
+Dialogue: 0,0:00:00.97,0:00:01.01,Sub,,0,0,0,,Bilangan yang ramai ti{\alpha&HFF&}dak menjamin kemenangan.
+Dialogue: 0,0:00:01.01,0:00:01.05,Sub,,0,0,0,,Bilangan yang ramai tid{\alpha&HFF&}ak menjamin kemenangan.
+Dialogue: 0,0:00:01.05,0:00:01.09,Sub,,0,0,0,,Bilangan yang ramai tida{\alpha&HFF&}k menjamin kemenangan.
+Dialogue: 0,0:00:01.09,0:00:01.13,Sub,,0,0,0,,Bilangan yang ramai tidak{\alpha&HFF&} menjamin kemenangan.
+Dialogue: 0,0:00:01.13,0:00:01.22,Sub,,0,0,0,,Bilangan yang ramai tidak m{\alpha&HFF&}enjamin kemenangan.
+Dialogue: 0,0:00:01.22,0:00:01.26,Sub,,0,0,0,,Bilangan yang ramai tidak me{\alpha&HFF&}njamin kemenangan.
+Dialogue: 0,0:00:01.26,0:00:01.30,Sub,,0,0,0,,Bilangan yang ramai tidak men{\alpha&HFF&}jamin kemenangan.
+Dialogue: 0,0:00:01.30,0:00:01.34,Sub,,0,0,0,,Bilangan yang ramai tidak menj{\alpha&HFF&}amin kemenangan.
+Dialogue: 0,0:00:01.34,0:00:01.38,Sub,,0,0,0,,Bilangan yang ramai tidak menja{\alpha&HFF&}min kemenangan.
+Dialogue: 0,0:00:01.38,0:00:01.42,Sub,,0,0,0,,Bilangan yang ramai tidak menjam{\alpha&HFF&}in kemenangan.
+Dialogue: 0,0:00:01.42,0:00:01.46,Sub,,0,0,0,,Bilangan yang ramai tidak menjami{\alpha&HFF&}n kemenangan.
+Dialogue: 0,0:00:01.46,0:00:01.50,Sub,,0,0,0,,Bilangan yang ramai tidak menjamin{\alpha&HFF&} kemenangan.
+Dialogue: 0,0:00:01.50,0:00:01.59,Sub,,0,0,0,,Bilangan yang ramai tidak menjamin k{\alpha&HFF&}emenangan.
+Dialogue: 0,0:00:01.59,0:00:01.63,Sub,,0,0,0,,Bilangan yang ramai tidak menjamin ke{\alpha&HFF&}menangan.
+Dialogue: 0,0:00:01.63,0:00:01.67,Sub,,0,0,0,,Bilangan yang ramai tidak menjamin kem{\alpha&HFF&}enangan.
+Dialogue: 0,0:00:01.67,0:00:01.71,Sub,,0,0,0,,Bilangan yang ramai tidak menjamin keme{\alpha&HFF&}nangan.
+Dialogue: 0,0:00:01.71,0:00:01.75,Sub,,0,0,0,,Bilangan yang ramai tidak menjamin kemen{\alpha&HFF&}angan.
+Dialogue: 0,0:00:01.75,0:00:01.79,Sub,,0,0,0,,Bilangan yang ramai tidak menjamin kemena{\alpha&HFF&}ngan.
+Dialogue: 0,0:00:01.79,0:00:01.84,Sub,,0,0,0,,Bilangan yang ramai tidak menjamin kemenan{\alpha&HFF&}gan.
+Dialogue: 0,0:00:01.84,0:00:01.88,Sub,,0,0,0,,Bilangan yang ramai tidak menjamin kemenang{\alpha&HFF&}an.
+Dialogue: 0,0:00:01.88,0:00:01.92,Sub,,0,0,0,,Bilangan yang ramai tidak menjamin kemenanga{\alpha&HFF&}n.
+Dialogue: 0,0:00:01.92,0:00:01.96,Sub,,0,0,0,,Bilangan yang ramai tidak menjamin kemenangan{\alpha&HFF&}.
+Dialogue: 0,0:00:01.96,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Bilangan yang ramai tidak menjamin kemenangan.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,P{\alpha&HFF&}erang Hunain. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Pe{\alpha&HFF&}rang Hunain. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Per{\alpha&HFF&}ang Hunain. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Pera{\alpha&HFF&}ng Hunain. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Peran{\alpha&HFF&}g Hunain. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Perang{\alpha&HFF&} Hunain. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:03.70,0:00:03.80,Sub,,0,0,0,,Perang H{\alpha&HFF&}unain. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Perang Hu{\alpha&HFF&}nain. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:03.85,0:00:03.90,Sub,,0,0,0,,Perang Hun{\alpha&HFF&}ain. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:03.90,0:00:03.95,Sub,,0,0,0,,Perang Huna{\alpha&HFF&}in. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Perang Hunai{\alpha&HFF&}n. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Perang Hunain{\alpha&HFF&}. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:04.05,0:00:04.10,Sub,,0,0,0,,Perang Hunain.{\alpha&HFF&} Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:04.10,0:00:04.20,Sub,,0,0,0,,Perang Hunain. K{\alpha&HFF&}etika bilangan membuatkan bangga.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Perang Hunain. Ke{\alpha&HFF&}tika bilangan membuatkan bangga.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Perang Hunain. Ket{\alpha&HFF&}ika bilangan membuatkan bangga.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Perang Hunain. Keti{\alpha&HFF&}ka bilangan membuatkan bangga.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Perang Hunain. Ketik{\alpha&HFF&}a bilangan membuatkan bangga.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Perang Hunain. Ketika{\alpha&HFF&} bilangan membuatkan bangga.
+Dialogue: 0,0:00:04.45,0:00:04.55,Sub,,0,0,0,,Perang Hunain. Ketika b{\alpha&HFF&}ilangan membuatkan bangga.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Perang Hunain. Ketika bi{\alpha&HFF&}langan membuatkan bangga.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Perang Hunain. Ketika bil{\alpha&HFF&}angan membuatkan bangga.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Perang Hunain. Ketika bila{\alpha&HFF&}ngan membuatkan bangga.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Perang Hunain. Ketika bilan{\alpha&HFF&}gan membuatkan bangga.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Perang Hunain. Ketika bilang{\alpha&HFF&}an membuatkan bangga.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Perang Hunain. Ketika bilanga{\alpha&HFF&}n membuatkan bangga.
+Dialogue: 0,0:00:04.85,0:00:04.90,Sub,,0,0,0,,Perang Hunain. Ketika bilangan{\alpha&HFF&} membuatkan bangga.
+Dialogue: 0,0:00:04.90,0:00:05.00,Sub,,0,0,0,,Perang Hunain. Ketika bilangan m{\alpha&HFF&}embuatkan bangga.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Perang Hunain. Ketika bilangan me{\alpha&HFF&}mbuatkan bangga.
+Dialogue: 0,0:00:05.05,0:00:05.10,Sub,,0,0,0,,Perang Hunain. Ketika bilangan mem{\alpha&HFF&}buatkan bangga.
+Dialogue: 0,0:00:05.10,0:00:05.15,Sub,,0,0,0,,Perang Hunain. Ketika bilangan memb{\alpha&HFF&}uatkan bangga.
+Dialogue: 0,0:00:05.15,0:00:05.20,Sub,,0,0,0,,Perang Hunain. Ketika bilangan membu{\alpha&HFF&}atkan bangga.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Perang Hunain. Ketika bilangan membua{\alpha&HFF&}tkan bangga.
+Dialogue: 0,0:00:05.25,0:00:05.30,Sub,,0,0,0,,Perang Hunain. Ketika bilangan membuat{\alpha&HFF&}kan bangga.
+Dialogue: 0,0:00:05.30,0:00:05.35,Sub,,0,0,0,,Perang Hunain. Ketika bilangan membuatk{\alpha&HFF&}an bangga.
+Dialogue: 0,0:00:05.35,0:00:05.40,Sub,,0,0,0,,Perang Hunain. Ketika bilangan membuatka{\alpha&HFF&}n bangga.
+Dialogue: 0,0:00:05.40,0:00:05.45,Sub,,0,0,0,,Perang Hunain. Ketika bilangan membuatkan{\alpha&HFF&} bangga.
+Dialogue: 0,0:00:05.45,0:00:05.55,Sub,,0,0,0,,Perang Hunain. Ketika bilangan membuatkan b{\alpha&HFF&}angga.
+Dialogue: 0,0:00:05.55,0:00:05.60,Sub,,0,0,0,,Perang Hunain. Ketika bilangan membuatkan ba{\alpha&HFF&}ngga.
+Dialogue: 0,0:00:05.60,0:00:05.65,Sub,,0,0,0,,Perang Hunain. Ketika bilangan membuatkan ban{\alpha&HFF&}gga.
+Dialogue: 0,0:00:05.65,0:00:05.70,Sub,,0,0,0,,Perang Hunain. Ketika bilangan membuatkan bang{\alpha&HFF&}ga.
+Dialogue: 0,0:00:05.70,0:00:05.75,Sub,,0,0,0,,Perang Hunain. Ketika bilangan membuatkan bangg{\alpha&HFF&}a.
+Dialogue: 0,0:00:05.75,0:00:05.80,Sub,,0,0,0,,Perang Hunain. Ketika bilangan membuatkan bangga{\alpha&HFF&}.
+Dialogue: 0,0:00:05.80,0:00:08.51,Sub,,0,0,0,,{\fad(0,180)}Perang Hunain. Ketika bilangan membuatkan bangga.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,S{\alpha&HFF&}elepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,Se{\alpha&HFF&}lepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:08.60,0:00:08.64,Sub,,0,0,0,,Sel{\alpha&HFF&}epas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:08.64,0:00:08.69,Sub,,0,0,0,,Sele{\alpha&HFF&}pas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:08.69,0:00:08.74,Sub,,0,0,0,,Selep{\alpha&HFF&}as Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:08.74,0:00:08.79,Sub,,0,0,0,,Selepa{\alpha&HFF&}s Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:08.79,0:00:08.83,Sub,,0,0,0,,Selepas{\alpha&HFF&} Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:08.83,0:00:08.93,Sub,,0,0,0,,Selepas F{\alpha&HFF&}athu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:08.93,0:00:08.98,Sub,,0,0,0,,Selepas Fa{\alpha&HFF&}thu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:08.98,0:00:09.03,Sub,,0,0,0,,Selepas Fat{\alpha&HFF&}hu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.03,0:00:09.07,Sub,,0,0,0,,Selepas Fath{\alpha&HFF&}u Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.07,0:00:09.12,Sub,,0,0,0,,Selepas Fathu{\alpha&HFF&} Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.12,0:00:09.22,Sub,,0,0,0,,Selepas Fathu M{\alpha&HFF&}akkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.22,0:00:09.26,Sub,,0,0,0,,Selepas Fathu Ma{\alpha&HFF&}kkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.26,0:00:09.31,Sub,,0,0,0,,Selepas Fathu Mak{\alpha&HFF&}kah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.31,0:00:09.36,Sub,,0,0,0,,Selepas Fathu Makk{\alpha&HFF&}ah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.36,0:00:09.41,Sub,,0,0,0,,Selepas Fathu Makka{\alpha&HFF&}h, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.41,0:00:09.45,Sub,,0,0,0,,Selepas Fathu Makkah{\alpha&HFF&}, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.45,0:00:09.50,Sub,,0,0,0,,Selepas Fathu Makkah,{\alpha&HFF&} kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.50,0:00:09.60,Sub,,0,0,0,,Selepas Fathu Makkah, k{\alpha&HFF&}aum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.60,0:00:09.65,Sub,,0,0,0,,Selepas Fathu Makkah, ka{\alpha&HFF&}um muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.65,0:00:09.69,Sub,,0,0,0,,Selepas Fathu Makkah, kau{\alpha&HFF&}m muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.69,0:00:09.74,Sub,,0,0,0,,Selepas Fathu Makkah, kaum{\alpha&HFF&} muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.74,0:00:09.84,Sub,,0,0,0,,Selepas Fathu Makkah, kaum m{\alpha&HFF&}uslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.84,0:00:09.88,Sub,,0,0,0,,Selepas Fathu Makkah, kaum mu{\alpha&HFF&}slimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.88,0:00:09.93,Sub,,0,0,0,,Selepas Fathu Makkah, kaum mus{\alpha&HFF&}limin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.93,0:00:09.98,Sub,,0,0,0,,Selepas Fathu Makkah, kaum musl{\alpha&HFF&}imin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:09.98,0:00:10.03,Sub,,0,0,0,,Selepas Fathu Makkah, kaum musli{\alpha&HFF&}min berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.03,0:00:10.08,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslim{\alpha&HFF&}in berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.08,0:00:10.12,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimi{\alpha&HFF&}n berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.12,0:00:10.17,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin{\alpha&HFF&} berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.17,0:00:10.27,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin b{\alpha&HFF&}erangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.27,0:00:10.31,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin be{\alpha&HFF&}rangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.31,0:00:10.36,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin ber{\alpha&HFF&}angkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.36,0:00:10.41,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin bera{\alpha&HFF&}ngkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.41,0:00:10.46,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin beran{\alpha&HFF&}gkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.46,0:00:10.50,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berang{\alpha&HFF&}kat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangk{\alpha&HFF&}at ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.55,0:00:10.60,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangka{\alpha&HFF&}t ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.60,0:00:10.65,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat{\alpha&HFF&} ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.65,0:00:10.74,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat k{\alpha&HFF&}e Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.74,0:00:10.79,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke{\alpha&HFF&} Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.79,0:00:10.89,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke H{\alpha&HFF&}unain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.89,0:00:10.93,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hu{\alpha&HFF&}nain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.93,0:00:10.98,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hun{\alpha&HFF&}ain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:10.98,0:00:11.03,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Huna{\alpha&HFF&}in dengan tentera yang sangat besar.
+Dialogue: 0,0:00:11.03,0:00:11.08,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunai{\alpha&HFF&}n dengan tentera yang sangat besar.
+Dialogue: 0,0:00:11.08,0:00:11.13,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain{\alpha&HFF&} dengan tentera yang sangat besar.
+Dialogue: 0,0:00:11.13,0:00:11.22,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain d{\alpha&HFF&}engan tentera yang sangat besar.
+Dialogue: 0,0:00:11.22,0:00:11.27,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain de{\alpha&HFF&}ngan tentera yang sangat besar.
+Dialogue: 0,0:00:11.27,0:00:11.32,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain den{\alpha&HFF&}gan tentera yang sangat besar.
+Dialogue: 0,0:00:11.32,0:00:11.36,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain deng{\alpha&HFF&}an tentera yang sangat besar.
+Dialogue: 0,0:00:11.36,0:00:11.41,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain denga{\alpha&HFF&}n tentera yang sangat besar.
+Dialogue: 0,0:00:11.41,0:00:11.46,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan{\alpha&HFF&} tentera yang sangat besar.
+Dialogue: 0,0:00:11.46,0:00:11.55,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan t{\alpha&HFF&}entera yang sangat besar.
+Dialogue: 0,0:00:11.55,0:00:11.60,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan te{\alpha&HFF&}ntera yang sangat besar.
+Dialogue: 0,0:00:11.60,0:00:11.65,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan ten{\alpha&HFF&}tera yang sangat besar.
+Dialogue: 0,0:00:11.65,0:00:11.70,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tent{\alpha&HFF&}era yang sangat besar.
+Dialogue: 0,0:00:11.70,0:00:11.75,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tente{\alpha&HFF&}ra yang sangat besar.
+Dialogue: 0,0:00:11.75,0:00:11.79,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tenter{\alpha&HFF&}a yang sangat besar.
+Dialogue: 0,0:00:11.79,0:00:11.84,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera{\alpha&HFF&} yang sangat besar.
+Dialogue: 0,0:00:11.84,0:00:11.94,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera y{\alpha&HFF&}ang sangat besar.
+Dialogue: 0,0:00:11.94,0:00:11.98,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera ya{\alpha&HFF&}ng sangat besar.
+Dialogue: 0,0:00:11.98,0:00:12.03,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yan{\alpha&HFF&}g sangat besar.
+Dialogue: 0,0:00:12.03,0:00:12.08,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang{\alpha&HFF&} sangat besar.
+Dialogue: 0,0:00:12.08,0:00:12.18,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang s{\alpha&HFF&}angat besar.
+Dialogue: 0,0:00:12.18,0:00:12.22,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sa{\alpha&HFF&}ngat besar.
+Dialogue: 0,0:00:12.22,0:00:12.27,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang san{\alpha&HFF&}gat besar.
+Dialogue: 0,0:00:12.27,0:00:12.32,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sang{\alpha&HFF&}at besar.
+Dialogue: 0,0:00:12.32,0:00:12.37,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sanga{\alpha&HFF&}t besar.
+Dialogue: 0,0:00:12.37,0:00:12.41,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat{\alpha&HFF&} besar.
+Dialogue: 0,0:00:12.41,0:00:12.51,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat b{\alpha&HFF&}esar.
+Dialogue: 0,0:00:12.51,0:00:12.56,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat be{\alpha&HFF&}sar.
+Dialogue: 0,0:00:12.56,0:00:12.61,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat bes{\alpha&HFF&}ar.
+Dialogue: 0,0:00:12.61,0:00:12.65,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besa{\alpha&HFF&}r.
+Dialogue: 0,0:00:12.65,0:00:12.70,Sub,,0,0,0,,Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar{\alpha&HFF&}.
+Dialogue: 0,0:00:12.70,0:00:14.90,Sub,,0,0,0,,{\fad(0,180)}Selepas Fathu Makkah, kaum muslimin berangkat ke Hunain dengan tentera yang sangat besar.
+Dialogue: 0,0:00:15.70,0:00:15.73,Sub,,0,0,0,,S{\alpha&HFF&}ebahagian mereka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:15.73,0:00:15.76,Sub,,0,0,0,,Se{\alpha&HFF&}bahagian mereka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:15.76,0:00:15.79,Sub,,0,0,0,,Seb{\alpha&HFF&}ahagian mereka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:15.79,0:00:15.82,Sub,,0,0,0,,Seba{\alpha&HFF&}hagian mereka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:15.82,0:00:15.86,Sub,,0,0,0,,Sebah{\alpha&HFF&}agian mereka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:15.86,0:00:15.89,Sub,,0,0,0,,Sebaha{\alpha&HFF&}gian mereka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:15.89,0:00:15.92,Sub,,0,0,0,,Sebahag{\alpha&HFF&}ian mereka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:15.92,0:00:15.95,Sub,,0,0,0,,Sebahagi{\alpha&HFF&}an mereka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:15.95,0:00:15.98,Sub,,0,0,0,,Sebahagia{\alpha&HFF&}n mereka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:15.98,0:00:16.01,Sub,,0,0,0,,Sebahagian{\alpha&HFF&} mereka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.01,0:00:16.07,Sub,,0,0,0,,Sebahagian m{\alpha&HFF&}ereka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.07,0:00:16.10,Sub,,0,0,0,,Sebahagian me{\alpha&HFF&}reka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.10,0:00:16.14,Sub,,0,0,0,,Sebahagian mer{\alpha&HFF&}eka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.14,0:00:16.17,Sub,,0,0,0,,Sebahagian mere{\alpha&HFF&}ka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.17,0:00:16.20,Sub,,0,0,0,,Sebahagian merek{\alpha&HFF&}a berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.20,0:00:16.23,Sub,,0,0,0,,Sebahagian mereka{\alpha&HFF&} berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.23,0:00:16.29,Sub,,0,0,0,,Sebahagian mereka b{\alpha&HFF&}erasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.29,0:00:16.32,Sub,,0,0,0,,Sebahagian mereka be{\alpha&HFF&}rasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.32,0:00:16.35,Sub,,0,0,0,,Sebahagian mereka ber{\alpha&HFF&}asa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.35,0:00:16.38,Sub,,0,0,0,,Sebahagian mereka bera{\alpha&HFF&}sa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.38,0:00:16.42,Sub,,0,0,0,,Sebahagian mereka beras{\alpha&HFF&}a bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.42,0:00:16.45,Sub,,0,0,0,,Sebahagian mereka berasa{\alpha&HFF&} bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.45,0:00:16.51,Sub,,0,0,0,,Sebahagian mereka berasa b{\alpha&HFF&}angga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.51,0:00:16.54,Sub,,0,0,0,,Sebahagian mereka berasa ba{\alpha&HFF&}ngga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.54,0:00:16.57,Sub,,0,0,0,,Sebahagian mereka berasa ban{\alpha&HFF&}gga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.57,0:00:16.60,Sub,,0,0,0,,Sebahagian mereka berasa bang{\alpha&HFF&}ga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.60,0:00:16.63,Sub,,0,0,0,,Sebahagian mereka berasa bangg{\alpha&HFF&}a dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.63,0:00:16.66,Sub,,0,0,0,,Sebahagian mereka berasa bangga{\alpha&HFF&} dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.66,0:00:16.73,Sub,,0,0,0,,Sebahagian mereka berasa bangga d{\alpha&HFF&}engan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.73,0:00:16.76,Sub,,0,0,0,,Sebahagian mereka berasa bangga de{\alpha&HFF&}ngan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.76,0:00:16.79,Sub,,0,0,0,,Sebahagian mereka berasa bangga den{\alpha&HFF&}gan bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.79,0:00:16.82,Sub,,0,0,0,,Sebahagian mereka berasa bangga deng{\alpha&HFF&}an bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.82,0:00:16.85,Sub,,0,0,0,,Sebahagian mereka berasa bangga denga{\alpha&HFF&}n bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.85,0:00:16.88,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan{\alpha&HFF&} bilangan mereka yang ramai.
+Dialogue: 0,0:00:16.88,0:00:16.94,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan b{\alpha&HFF&}ilangan mereka yang ramai.
+Dialogue: 0,0:00:16.94,0:00:16.97,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bi{\alpha&HFF&}langan mereka yang ramai.
+Dialogue: 0,0:00:16.97,0:00:17.01,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bil{\alpha&HFF&}angan mereka yang ramai.
+Dialogue: 0,0:00:17.01,0:00:17.04,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bila{\alpha&HFF&}ngan mereka yang ramai.
+Dialogue: 0,0:00:17.04,0:00:17.07,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilan{\alpha&HFF&}gan mereka yang ramai.
+Dialogue: 0,0:00:17.07,0:00:17.10,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilang{\alpha&HFF&}an mereka yang ramai.
+Dialogue: 0,0:00:17.10,0:00:17.13,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilanga{\alpha&HFF&}n mereka yang ramai.
+Dialogue: 0,0:00:17.13,0:00:17.16,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan{\alpha&HFF&} mereka yang ramai.
+Dialogue: 0,0:00:17.16,0:00:17.22,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan m{\alpha&HFF&}ereka yang ramai.
+Dialogue: 0,0:00:17.22,0:00:17.25,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan me{\alpha&HFF&}reka yang ramai.
+Dialogue: 0,0:00:17.25,0:00:17.29,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan mer{\alpha&HFF&}eka yang ramai.
+Dialogue: 0,0:00:17.29,0:00:17.32,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan mere{\alpha&HFF&}ka yang ramai.
+Dialogue: 0,0:00:17.32,0:00:17.35,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan merek{\alpha&HFF&}a yang ramai.
+Dialogue: 0,0:00:17.35,0:00:17.38,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan mereka{\alpha&HFF&} yang ramai.
+Dialogue: 0,0:00:17.38,0:00:17.44,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan mereka y{\alpha&HFF&}ang ramai.
+Dialogue: 0,0:00:17.44,0:00:17.47,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan mereka ya{\alpha&HFF&}ng ramai.
+Dialogue: 0,0:00:17.47,0:00:17.50,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan mereka yan{\alpha&HFF&}g ramai.
+Dialogue: 0,0:00:17.50,0:00:17.53,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan mereka yang{\alpha&HFF&} ramai.
+Dialogue: 0,0:00:17.53,0:00:17.60,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan mereka yang r{\alpha&HFF&}amai.
+Dialogue: 0,0:00:17.60,0:00:17.63,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan mereka yang ra{\alpha&HFF&}mai.
+Dialogue: 0,0:00:17.63,0:00:17.66,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan mereka yang ram{\alpha&HFF&}ai.
+Dialogue: 0,0:00:17.66,0:00:17.69,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan mereka yang rama{\alpha&HFF&}i.
+Dialogue: 0,0:00:17.69,0:00:17.72,Sub,,0,0,0,,Sebahagian mereka berasa bangga dengan bilangan mereka yang ramai{\alpha&HFF&}.
+Dialogue: 0,0:00:17.72,0:00:19.51,Sub,,0,0,0,,{\fad(0,180)}Sebahagian mereka berasa bangga dengan bilangan mereka yang ramai.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,D{\alpha&HFF&}i lembah Hunain, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:22.95,0:00:23.00,Sub,,0,0,0,,Di{\alpha&HFF&} lembah Hunain, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.00,0:00:23.09,Sub,,0,0,0,,Di l{\alpha&HFF&}embah Hunain, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.09,0:00:23.14,Sub,,0,0,0,,Di le{\alpha&HFF&}mbah Hunain, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.14,0:00:23.19,Sub,,0,0,0,,Di lem{\alpha&HFF&}bah Hunain, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.19,0:00:23.24,Sub,,0,0,0,,Di lemb{\alpha&HFF&}ah Hunain, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.24,0:00:23.28,Sub,,0,0,0,,Di lemba{\alpha&HFF&}h Hunain, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.28,0:00:23.33,Sub,,0,0,0,,Di lembah{\alpha&HFF&} Hunain, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.33,0:00:23.43,Sub,,0,0,0,,Di lembah H{\alpha&HFF&}unain, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.43,0:00:23.48,Sub,,0,0,0,,Di lembah Hu{\alpha&HFF&}nain, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.48,0:00:23.52,Sub,,0,0,0,,Di lembah Hun{\alpha&HFF&}ain, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.52,0:00:23.57,Sub,,0,0,0,,Di lembah Huna{\alpha&HFF&}in, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.57,0:00:23.62,Sub,,0,0,0,,Di lembah Hunai{\alpha&HFF&}n, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.62,0:00:23.67,Sub,,0,0,0,,Di lembah Hunain{\alpha&HFF&}, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.67,0:00:23.72,Sub,,0,0,0,,Di lembah Hunain,{\alpha&HFF&} mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.72,0:00:23.81,Sub,,0,0,0,,Di lembah Hunain, m{\alpha&HFF&}ereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.81,0:00:23.86,Sub,,0,0,0,,Di lembah Hunain, me{\alpha&HFF&}reka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.86,0:00:23.91,Sub,,0,0,0,,Di lembah Hunain, mer{\alpha&HFF&}eka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.91,0:00:23.95,Sub,,0,0,0,,Di lembah Hunain, mere{\alpha&HFF&}ka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:23.95,0:00:24.00,Sub,,0,0,0,,Di lembah Hunain, merek{\alpha&HFF&}a diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.00,0:00:24.05,Sub,,0,0,0,,Di lembah Hunain, mereka{\alpha&HFF&} diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.05,0:00:24.15,Sub,,0,0,0,,Di lembah Hunain, mereka d{\alpha&HFF&}iserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.15,0:00:24.19,Sub,,0,0,0,,Di lembah Hunain, mereka di{\alpha&HFF&}serang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.19,0:00:24.24,Sub,,0,0,0,,Di lembah Hunain, mereka dis{\alpha&HFF&}erang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.24,0:00:24.29,Sub,,0,0,0,,Di lembah Hunain, mereka dise{\alpha&HFF&}rang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.29,0:00:24.34,Sub,,0,0,0,,Di lembah Hunain, mereka diser{\alpha&HFF&}ang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.34,0:00:24.39,Sub,,0,0,0,,Di lembah Hunain, mereka disera{\alpha&HFF&}ng hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.39,0:00:24.43,Sub,,0,0,0,,Di lembah Hunain, mereka diseran{\alpha&HFF&}g hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.43,0:00:24.48,Sub,,0,0,0,,Di lembah Hunain, mereka diserang{\alpha&HFF&} hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.48,0:00:24.58,Sub,,0,0,0,,Di lembah Hunain, mereka diserang h{\alpha&HFF&}endap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.58,0:00:24.63,Sub,,0,0,0,,Di lembah Hunain, mereka diserang he{\alpha&HFF&}ndap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.63,0:00:24.67,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hen{\alpha&HFF&}dap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.67,0:00:24.72,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hend{\alpha&HFF&}ap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.72,0:00:24.77,Sub,,0,0,0,,Di lembah Hunain, mereka diserang henda{\alpha&HFF&}p dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.77,0:00:24.82,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap{\alpha&HFF&} dan ramai yang bertempiaran.
+Dialogue: 0,0:00:24.82,0:00:24.91,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap d{\alpha&HFF&}an ramai yang bertempiaran.
+Dialogue: 0,0:00:24.91,0:00:24.96,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap da{\alpha&HFF&}n ramai yang bertempiaran.
+Dialogue: 0,0:00:24.96,0:00:25.01,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan{\alpha&HFF&} ramai yang bertempiaran.
+Dialogue: 0,0:00:25.01,0:00:25.11,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan r{\alpha&HFF&}amai yang bertempiaran.
+Dialogue: 0,0:00:25.11,0:00:25.15,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ra{\alpha&HFF&}mai yang bertempiaran.
+Dialogue: 0,0:00:25.15,0:00:25.20,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ram{\alpha&HFF&}ai yang bertempiaran.
+Dialogue: 0,0:00:25.20,0:00:25.25,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan rama{\alpha&HFF&}i yang bertempiaran.
+Dialogue: 0,0:00:25.25,0:00:25.30,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai{\alpha&HFF&} yang bertempiaran.
+Dialogue: 0,0:00:25.30,0:00:25.39,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai y{\alpha&HFF&}ang bertempiaran.
+Dialogue: 0,0:00:25.39,0:00:25.44,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai ya{\alpha&HFF&}ng bertempiaran.
+Dialogue: 0,0:00:25.44,0:00:25.49,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yan{\alpha&HFF&}g bertempiaran.
+Dialogue: 0,0:00:25.49,0:00:25.54,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang{\alpha&HFF&} bertempiaran.
+Dialogue: 0,0:00:25.54,0:00:25.63,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang b{\alpha&HFF&}ertempiaran.
+Dialogue: 0,0:00:25.63,0:00:25.68,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang be{\alpha&HFF&}rtempiaran.
+Dialogue: 0,0:00:25.68,0:00:25.73,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang ber{\alpha&HFF&}tempiaran.
+Dialogue: 0,0:00:25.73,0:00:25.78,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang bert{\alpha&HFF&}empiaran.
+Dialogue: 0,0:00:25.78,0:00:25.82,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang berte{\alpha&HFF&}mpiaran.
+Dialogue: 0,0:00:25.82,0:00:25.87,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang bertem{\alpha&HFF&}piaran.
+Dialogue: 0,0:00:25.87,0:00:25.92,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang bertemp{\alpha&HFF&}iaran.
+Dialogue: 0,0:00:25.92,0:00:25.97,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang bertempi{\alpha&HFF&}aran.
+Dialogue: 0,0:00:25.97,0:00:26.02,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang bertempia{\alpha&HFF&}ran.
+Dialogue: 0,0:00:26.02,0:00:26.06,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang bertempiar{\alpha&HFF&}an.
+Dialogue: 0,0:00:26.06,0:00:26.11,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang bertempiara{\alpha&HFF&}n.
+Dialogue: 0,0:00:26.11,0:00:26.16,Sub,,0,0,0,,Di lembah Hunain, mereka diserang hendap dan ramai yang bertempiaran{\alpha&HFF&}.
+Dialogue: 0,0:00:26.16,0:00:28.19,Sub,,0,0,0,,{\fad(0,180)}Di lembah Hunain, mereka diserang hendap dan ramai yang bertempiaran.
+Dialogue: 0,0:00:30.10,0:00:30.15,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.15,0:00:30.20,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.20,0:00:30.25,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.25,0:00:30.30,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.30,0:00:30.35,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.35,0:00:30.40,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.40,0:00:30.45,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.45,0:00:30.50,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.50,0:00:30.55,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.55,0:00:30.60,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.60,0:00:30.70,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.70,0:00:30.75,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.75,0:00:30.80,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.80,0:00:30.85,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.85,0:00:30.90,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.90,0:00:30.95,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:30.95,0:00:31.00,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.00,0:00:31.05,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.05,0:00:31.10,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.10,0:00:31.15,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.15,0:00:31.25,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.25,0:00:31.30,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.30,0:00:31.35,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.35,0:00:31.40,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.40,0:00:31.45,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.45,0:00:31.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.50,0:00:31.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.60,0:00:31.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.65,0:00:31.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.70,0:00:31.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.75,0:00:31.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.80,0:00:31.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.85,0:00:31.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.90,0:00:31.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:31.95,0:00:32.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam t{\alpha&HFF&}etap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.05,0:00:32.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam te{\alpha&HFF&}tap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.10,0:00:32.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tet{\alpha&HFF&}ap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.15,0:00:32.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam teta{\alpha&HFF&}p teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.20,0:00:32.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap{\alpha&HFF&} teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.25,0:00:32.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap t{\alpha&HFF&}eguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.35,0:00:32.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap te{\alpha&HFF&}guh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.40,0:00:32.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teg{\alpha&HFF&}uh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.45,0:00:32.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap tegu{\alpha&HFF&}h dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.50,0:00:32.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh{\alpha&HFF&} dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.55,0:00:32.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh d{\alpha&HFF&}an memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.65,0:00:32.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh da{\alpha&HFF&}n memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.70,0:00:32.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan{\alpha&HFF&} memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.75,0:00:32.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan m{\alpha&HFF&}emanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.85,0:00:32.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan me{\alpha&HFF&}manggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.90,0:00:32.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan mem{\alpha&HFF&}anggil para sahabat supaya kembali.
+Dialogue: 0,0:00:32.95,0:00:33.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan mema{\alpha&HFF&}nggil para sahabat supaya kembali.
+Dialogue: 0,0:00:33.00,0:00:33.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan meman{\alpha&HFF&}ggil para sahabat supaya kembali.
+Dialogue: 0,0:00:33.05,0:00:33.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memang{\alpha&HFF&}gil para sahabat supaya kembali.
+Dialogue: 0,0:00:33.10,0:00:33.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memangg{\alpha&HFF&}il para sahabat supaya kembali.
+Dialogue: 0,0:00:33.15,0:00:33.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggi{\alpha&HFF&}l para sahabat supaya kembali.
+Dialogue: 0,0:00:33.20,0:00:33.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil{\alpha&HFF&} para sahabat supaya kembali.
+Dialogue: 0,0:00:33.25,0:00:33.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil p{\alpha&HFF&}ara sahabat supaya kembali.
+Dialogue: 0,0:00:33.35,0:00:33.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil pa{\alpha&HFF&}ra sahabat supaya kembali.
+Dialogue: 0,0:00:33.40,0:00:33.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil par{\alpha&HFF&}a sahabat supaya kembali.
+Dialogue: 0,0:00:33.45,0:00:33.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para{\alpha&HFF&} sahabat supaya kembali.
+Dialogue: 0,0:00:33.50,0:00:33.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para s{\alpha&HFF&}ahabat supaya kembali.
+Dialogue: 0,0:00:33.60,0:00:33.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sa{\alpha&HFF&}habat supaya kembali.
+Dialogue: 0,0:00:33.65,0:00:33.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sah{\alpha&HFF&}abat supaya kembali.
+Dialogue: 0,0:00:33.70,0:00:33.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para saha{\alpha&HFF&}bat supaya kembali.
+Dialogue: 0,0:00:33.75,0:00:33.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahab{\alpha&HFF&}at supaya kembali.
+Dialogue: 0,0:00:33.80,0:00:33.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahaba{\alpha&HFF&}t supaya kembali.
+Dialogue: 0,0:00:33.85,0:00:33.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat{\alpha&HFF&} supaya kembali.
+Dialogue: 0,0:00:33.90,0:00:34.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat s{\alpha&HFF&}upaya kembali.
+Dialogue: 0,0:00:34.00,0:00:34.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat su{\alpha&HFF&}paya kembali.
+Dialogue: 0,0:00:34.05,0:00:34.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat sup{\alpha&HFF&}aya kembali.
+Dialogue: 0,0:00:34.10,0:00:34.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supa{\alpha&HFF&}ya kembali.
+Dialogue: 0,0:00:34.15,0:00:34.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supay{\alpha&HFF&}a kembali.
+Dialogue: 0,0:00:34.20,0:00:34.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya{\alpha&HFF&} kembali.
+Dialogue: 0,0:00:34.25,0:00:34.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya k{\alpha&HFF&}embali.
+Dialogue: 0,0:00:34.35,0:00:34.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya ke{\alpha&HFF&}mbali.
+Dialogue: 0,0:00:34.40,0:00:34.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kem{\alpha&HFF&}bali.
+Dialogue: 0,0:00:34.45,0:00:34.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kemb{\alpha&HFF&}ali.
+Dialogue: 0,0:00:34.50,0:00:34.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kemba{\alpha&HFF&}li.
+Dialogue: 0,0:00:34.55,0:00:34.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembal{\alpha&HFF&}i.
+Dialogue: 0,0:00:34.60,0:00:34.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali{\alpha&HFF&}.
+Dialogue: 0,0:00:34.65,0:00:37.31,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam tetap teguh dan memanggil para sahabat supaya kembali.
+Dialogue: 0,0:00:37.30,0:00:37.35,Sub,,0,0,0,,A{\alpha&HFF&}llah menurunkan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:37.35,0:00:37.40,Sub,,0,0,0,,Al{\alpha&HFF&}lah menurunkan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:37.40,0:00:37.45,Sub,,0,0,0,,All{\alpha&HFF&}ah menurunkan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:37.45,0:00:37.50,Sub,,0,0,0,,Alla{\alpha&HFF&}h menurunkan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:37.50,0:00:37.55,Sub,,0,0,0,,Allah{\alpha&HFF&} menurunkan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:37.55,0:00:37.65,Sub,,0,0,0,,Allah m{\alpha&HFF&}enurunkan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:37.65,0:00:37.70,Sub,,0,0,0,,Allah me{\alpha&HFF&}nurunkan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:37.70,0:00:37.75,Sub,,0,0,0,,Allah men{\alpha&HFF&}urunkan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:37.75,0:00:37.80,Sub,,0,0,0,,Allah menu{\alpha&HFF&}runkan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:37.80,0:00:37.85,Sub,,0,0,0,,Allah menur{\alpha&HFF&}unkan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:37.85,0:00:37.90,Sub,,0,0,0,,Allah menuru{\alpha&HFF&}nkan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:37.90,0:00:37.95,Sub,,0,0,0,,Allah menurun{\alpha&HFF&}kan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:37.95,0:00:38.00,Sub,,0,0,0,,Allah menurunk{\alpha&HFF&}an ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.00,0:00:38.05,Sub,,0,0,0,,Allah menurunka{\alpha&HFF&}n ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.05,0:00:38.10,Sub,,0,0,0,,Allah menurunkan{\alpha&HFF&} ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.10,0:00:38.20,Sub,,0,0,0,,Allah menurunkan k{\alpha&HFF&}etenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.20,0:00:38.25,Sub,,0,0,0,,Allah menurunkan ke{\alpha&HFF&}tenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.25,0:00:38.30,Sub,,0,0,0,,Allah menurunkan ket{\alpha&HFF&}enangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.30,0:00:38.35,Sub,,0,0,0,,Allah menurunkan kete{\alpha&HFF&}nangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.35,0:00:38.40,Sub,,0,0,0,,Allah menurunkan keten{\alpha&HFF&}angan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.40,0:00:38.45,Sub,,0,0,0,,Allah menurunkan ketena{\alpha&HFF&}ngan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.45,0:00:38.50,Sub,,0,0,0,,Allah menurunkan ketenan{\alpha&HFF&}gan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.50,0:00:38.55,Sub,,0,0,0,,Allah menurunkan ketenang{\alpha&HFF&}an, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.55,0:00:38.60,Sub,,0,0,0,,Allah menurunkan ketenanga{\alpha&HFF&}n, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.60,0:00:38.65,Sub,,0,0,0,,Allah menurunkan ketenangan{\alpha&HFF&}, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.65,0:00:38.70,Sub,,0,0,0,,Allah menurunkan ketenangan,{\alpha&HFF&} dan kemenangan pun dicapai.
+Dialogue: 0,0:00:38.70,0:00:38.80,Sub,,0,0,0,,Allah menurunkan ketenangan, d{\alpha&HFF&}an kemenangan pun dicapai.
+Dialogue: 0,0:00:38.80,0:00:38.85,Sub,,0,0,0,,Allah menurunkan ketenangan, da{\alpha&HFF&}n kemenangan pun dicapai.
+Dialogue: 0,0:00:38.85,0:00:38.90,Sub,,0,0,0,,Allah menurunkan ketenangan, dan{\alpha&HFF&} kemenangan pun dicapai.
+Dialogue: 0,0:00:38.90,0:00:39.00,Sub,,0,0,0,,Allah menurunkan ketenangan, dan k{\alpha&HFF&}emenangan pun dicapai.
+Dialogue: 0,0:00:39.00,0:00:39.05,Sub,,0,0,0,,Allah menurunkan ketenangan, dan ke{\alpha&HFF&}menangan pun dicapai.
+Dialogue: 0,0:00:39.05,0:00:39.10,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kem{\alpha&HFF&}enangan pun dicapai.
+Dialogue: 0,0:00:39.10,0:00:39.15,Sub,,0,0,0,,Allah menurunkan ketenangan, dan keme{\alpha&HFF&}nangan pun dicapai.
+Dialogue: 0,0:00:39.15,0:00:39.20,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemen{\alpha&HFF&}angan pun dicapai.
+Dialogue: 0,0:00:39.20,0:00:39.25,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemena{\alpha&HFF&}ngan pun dicapai.
+Dialogue: 0,0:00:39.25,0:00:39.30,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenan{\alpha&HFF&}gan pun dicapai.
+Dialogue: 0,0:00:39.30,0:00:39.35,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenang{\alpha&HFF&}an pun dicapai.
+Dialogue: 0,0:00:39.35,0:00:39.40,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenanga{\alpha&HFF&}n pun dicapai.
+Dialogue: 0,0:00:39.40,0:00:39.45,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenangan{\alpha&HFF&} pun dicapai.
+Dialogue: 0,0:00:39.45,0:00:39.55,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenangan p{\alpha&HFF&}un dicapai.
+Dialogue: 0,0:00:39.55,0:00:39.60,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenangan pu{\alpha&HFF&}n dicapai.
+Dialogue: 0,0:00:39.60,0:00:39.65,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenangan pun{\alpha&HFF&} dicapai.
+Dialogue: 0,0:00:39.65,0:00:39.75,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenangan pun d{\alpha&HFF&}icapai.
+Dialogue: 0,0:00:39.75,0:00:39.80,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenangan pun di{\alpha&HFF&}capai.
+Dialogue: 0,0:00:39.80,0:00:39.85,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenangan pun dic{\alpha&HFF&}apai.
+Dialogue: 0,0:00:39.85,0:00:39.90,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenangan pun dica{\alpha&HFF&}pai.
+Dialogue: 0,0:00:39.90,0:00:39.95,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenangan pun dicap{\alpha&HFF&}ai.
+Dialogue: 0,0:00:39.95,0:00:40.00,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenangan pun dicapa{\alpha&HFF&}i.
+Dialogue: 0,0:00:40.00,0:00:40.05,Sub,,0,0,0,,Allah menurunkan ketenangan, dan kemenangan pun dicapai{\alpha&HFF&}.
+Dialogue: 0,0:00:40.05,0:00:42.13,Sub,,0,0,0,,{\fad(0,180)}Allah menurunkan ketenangan, dan kemenangan pun dicapai.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,D{\alpha&HFF&}an ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Da{\alpha&HFF&}n ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:44.65,0:00:44.69,Sub,,0,0,0,,Dan{\alpha&HFF&} ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:44.69,0:00:44.79,Sub,,0,0,0,,Dan i{\alpha&HFF&}ngatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:44.79,0:00:44.84,Sub,,0,0,0,,Dan in{\alpha&HFF&}gatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:44.84,0:00:44.88,Sub,,0,0,0,,Dan ing{\alpha&HFF&}atlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:44.88,0:00:44.93,Sub,,0,0,0,,Dan inga{\alpha&HFF&}tlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:44.93,0:00:44.98,Sub,,0,0,0,,Dan ingat{\alpha&HFF&}lah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:44.98,0:00:45.03,Sub,,0,0,0,,Dan ingatl{\alpha&HFF&}ah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.03,0:00:45.07,Sub,,0,0,0,,Dan ingatla{\alpha&HFF&}h Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.07,0:00:45.12,Sub,,0,0,0,,Dan ingatlah{\alpha&HFF&} Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.12,0:00:45.22,Sub,,0,0,0,,Dan ingatlah P{\alpha&HFF&}erang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.22,0:00:45.26,Sub,,0,0,0,,Dan ingatlah Pe{\alpha&HFF&}rang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.26,0:00:45.31,Sub,,0,0,0,,Dan ingatlah Per{\alpha&HFF&}ang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.31,0:00:45.36,Sub,,0,0,0,,Dan ingatlah Pera{\alpha&HFF&}ng Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.36,0:00:45.41,Sub,,0,0,0,,Dan ingatlah Peran{\alpha&HFF&}g Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.41,0:00:45.45,Sub,,0,0,0,,Dan ingatlah Perang{\alpha&HFF&} Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.45,0:00:45.55,Sub,,0,0,0,,Dan ingatlah Perang H{\alpha&HFF&}unain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.55,0:00:45.60,Sub,,0,0,0,,Dan ingatlah Perang Hu{\alpha&HFF&}nain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.60,0:00:45.64,Sub,,0,0,0,,Dan ingatlah Perang Hun{\alpha&HFF&}ain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.64,0:00:45.69,Sub,,0,0,0,,Dan ingatlah Perang Huna{\alpha&HFF&}in, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.69,0:00:45.74,Sub,,0,0,0,,Dan ingatlah Perang Hunai{\alpha&HFF&}n, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.74,0:00:45.79,Sub,,0,0,0,,Dan ingatlah Perang Hunain{\alpha&HFF&}, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.79,0:00:45.84,Sub,,0,0,0,,Dan ingatlah Perang Hunain,{\alpha&HFF&} ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.84,0:00:45.93,Sub,,0,0,0,,Dan ingatlah Perang Hunain, k{\alpha&HFF&}etika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.93,0:00:45.98,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ke{\alpha&HFF&}tika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:45.98,0:00:46.03,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ket{\alpha&HFF&}ika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.03,0:00:46.07,Sub,,0,0,0,,Dan ingatlah Perang Hunain, keti{\alpha&HFF&}ka bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.07,0:00:46.12,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketik{\alpha&HFF&}a bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.12,0:00:46.17,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika{\alpha&HFF&} bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.17,0:00:46.26,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika b{\alpha&HFF&}ilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.26,0:00:46.31,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bi{\alpha&HFF&}langan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.31,0:00:46.36,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bil{\alpha&HFF&}angan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.36,0:00:46.41,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bila{\alpha&HFF&}ngan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.41,0:00:46.45,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilan{\alpha&HFF&}gan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilang{\alpha&HFF&}an kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.50,0:00:46.55,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilanga{\alpha&HFF&}n kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.55,0:00:46.60,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan{\alpha&HFF&} kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.60,0:00:46.69,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan k{\alpha&HFF&}amu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.69,0:00:46.74,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan ka{\alpha&HFF&}mu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.74,0:00:46.79,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kam{\alpha&HFF&}u yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.79,0:00:46.83,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu{\alpha&HFF&} yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.83,0:00:46.93,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu y{\alpha&HFF&}ang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.93,0:00:46.98,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu ya{\alpha&HFF&}ng ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:46.98,0:00:47.03,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yan{\alpha&HFF&}g ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.03,0:00:47.07,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang{\alpha&HFF&} ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.07,0:00:47.17,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang r{\alpha&HFF&}amai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.17,0:00:47.22,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ra{\alpha&HFF&}mai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.22,0:00:47.26,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ram{\alpha&HFF&}ai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.26,0:00:47.31,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang rama{\alpha&HFF&}i itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.31,0:00:47.36,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai{\alpha&HFF&} itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.36,0:00:47.45,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai i{\alpha&HFF&}tu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai it{\alpha&HFF&}u membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.50,0:00:47.55,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu{\alpha&HFF&} membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.55,0:00:47.64,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu m{\alpha&HFF&}embuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.64,0:00:47.69,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu me{\alpha&HFF&}mbuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.69,0:00:47.74,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu mem{\alpha&HFF&}buatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.74,0:00:47.79,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu memb{\alpha&HFF&}uatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.79,0:00:47.83,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membu{\alpha&HFF&}atkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.83,0:00:47.88,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membua{\alpha&HFF&}tkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.88,0:00:47.93,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuat{\alpha&HFF&}kan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.93,0:00:47.98,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatk{\alpha&HFF&}an kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:47.98,0:00:48.02,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatka{\alpha&HFF&}n kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.02,0:00:48.07,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan{\alpha&HFF&} kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.07,0:00:48.17,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan k{\alpha&HFF&}amu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.17,0:00:48.22,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan ka{\alpha&HFF&}mu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.22,0:00:48.26,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kam{\alpha&HFF&}u bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.26,0:00:48.31,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu{\alpha&HFF&} bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.31,0:00:48.41,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu b{\alpha&HFF&}angga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.41,0:00:48.45,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu ba{\alpha&HFF&}ngga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.45,0:00:48.50,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu ban{\alpha&HFF&}gga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.50,0:00:48.55,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bang{\alpha&HFF&}ga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.55,0:00:48.60,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangg{\alpha&HFF&}a. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.60,0:00:48.64,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga{\alpha&HFF&}. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.64,0:00:48.69,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga.{\alpha&HFF&} Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.69,0:00:48.79,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. S{\alpha&HFF&}urah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.79,0:00:48.83,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Su{\alpha&HFF&}rah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.83,0:00:48.88,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Sur{\alpha&HFF&}ah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.88,0:00:48.93,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Sura{\alpha&HFF&}h at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.93,0:00:48.98,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah{\alpha&HFF&} at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:48.98,0:00:49.07,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah a{\alpha&HFF&}t-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:49.07,0:00:49.12,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at{\alpha&HFF&}-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:49.12,0:00:49.17,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-{\alpha&HFF&}Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:49.17,0:00:49.21,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-T{\alpha&HFF&}aubah, ayat dua puluh lima.
+Dialogue: 0,0:00:49.21,0:00:49.26,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Ta{\alpha&HFF&}ubah, ayat dua puluh lima.
+Dialogue: 0,0:00:49.26,0:00:49.31,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Tau{\alpha&HFF&}bah, ayat dua puluh lima.
+Dialogue: 0,0:00:49.31,0:00:49.36,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taub{\alpha&HFF&}ah, ayat dua puluh lima.
+Dialogue: 0,0:00:49.36,0:00:49.40,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Tauba{\alpha&HFF&}h, ayat dua puluh lima.
+Dialogue: 0,0:00:49.40,0:00:49.45,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah{\alpha&HFF&}, ayat dua puluh lima.
+Dialogue: 0,0:00:49.45,0:00:49.50,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah,{\alpha&HFF&} ayat dua puluh lima.
+Dialogue: 0,0:00:49.50,0:00:49.60,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, a{\alpha&HFF&}yat dua puluh lima.
+Dialogue: 0,0:00:49.60,0:00:49.64,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ay{\alpha&HFF&}at dua puluh lima.
+Dialogue: 0,0:00:49.64,0:00:49.69,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, aya{\alpha&HFF&}t dua puluh lima.
+Dialogue: 0,0:00:49.69,0:00:49.74,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat{\alpha&HFF&} dua puluh lima.
+Dialogue: 0,0:00:49.74,0:00:49.83,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat d{\alpha&HFF&}ua puluh lima.
+Dialogue: 0,0:00:49.83,0:00:49.88,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat du{\alpha&HFF&}a puluh lima.
+Dialogue: 0,0:00:49.88,0:00:49.93,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua{\alpha&HFF&} puluh lima.
+Dialogue: 0,0:00:49.93,0:00:50.02,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua p{\alpha&HFF&}uluh lima.
+Dialogue: 0,0:00:50.02,0:00:50.07,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua pu{\alpha&HFF&}luh lima.
+Dialogue: 0,0:00:50.07,0:00:50.12,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua pul{\alpha&HFF&}uh lima.
+Dialogue: 0,0:00:50.12,0:00:50.17,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua pulu{\alpha&HFF&}h lima.
+Dialogue: 0,0:00:50.17,0:00:50.21,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh{\alpha&HFF&} lima.
+Dialogue: 0,0:00:50.21,0:00:50.31,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh l{\alpha&HFF&}ima.
+Dialogue: 0,0:00:50.31,0:00:50.36,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh li{\alpha&HFF&}ma.
+Dialogue: 0,0:00:50.36,0:00:50.40,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lim{\alpha&HFF&}a.
+Dialogue: 0,0:00:50.40,0:00:50.45,Sub,,0,0,0,,Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima{\alpha&HFF&}.
+Dialogue: 0,0:00:50.45,0:00:52.95,Sub,,0,0,0,,{\fad(0,180)}Dan ingatlah Perang Hunain, ketika bilangan kamu yang ramai itu membuatkan kamu bangga. Surah at-Taubah, ayat dua puluh lima.
+Dialogue: 0,0:00:54.35,0:00:54.39,Sub,,0,0,0,,B{\alpha&HFF&}ergantunglah hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.39,0:00:54.43,Sub,,0,0,0,,Be{\alpha&HFF&}rgantunglah hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.43,0:00:54.48,Sub,,0,0,0,,Ber{\alpha&HFF&}gantunglah hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.48,0:00:54.52,Sub,,0,0,0,,Berg{\alpha&HFF&}antunglah hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.52,0:00:54.56,Sub,,0,0,0,,Berga{\alpha&HFF&}ntunglah hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.56,0:00:54.60,Sub,,0,0,0,,Bergan{\alpha&HFF&}tunglah hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.60,0:00:54.64,Sub,,0,0,0,,Bergant{\alpha&HFF&}unglah hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.64,0:00:54.68,Sub,,0,0,0,,Bergantu{\alpha&HFF&}nglah hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.68,0:00:54.73,Sub,,0,0,0,,Bergantun{\alpha&HFF&}glah hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.73,0:00:54.77,Sub,,0,0,0,,Bergantung{\alpha&HFF&}lah hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.77,0:00:54.81,Sub,,0,0,0,,Bergantungl{\alpha&HFF&}ah hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.81,0:00:54.85,Sub,,0,0,0,,Bergantungla{\alpha&HFF&}h hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.85,0:00:54.89,Sub,,0,0,0,,Bergantunglah{\alpha&HFF&} hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.89,0:00:54.98,Sub,,0,0,0,,Bergantunglah h{\alpha&HFF&}anya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:54.98,0:00:55.02,Sub,,0,0,0,,Bergantunglah ha{\alpha&HFF&}nya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.02,0:00:55.06,Sub,,0,0,0,,Bergantunglah han{\alpha&HFF&}ya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.06,0:00:55.10,Sub,,0,0,0,,Bergantunglah hany{\alpha&HFF&}a kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.10,0:00:55.14,Sub,,0,0,0,,Bergantunglah hanya{\alpha&HFF&} kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.14,0:00:55.23,Sub,,0,0,0,,Bergantunglah hanya k{\alpha&HFF&}epada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.23,0:00:55.27,Sub,,0,0,0,,Bergantunglah hanya ke{\alpha&HFF&}pada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.27,0:00:55.31,Sub,,0,0,0,,Bergantunglah hanya kep{\alpha&HFF&}ada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.31,0:00:55.35,Sub,,0,0,0,,Bergantunglah hanya kepa{\alpha&HFF&}da Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.35,0:00:55.40,Sub,,0,0,0,,Bergantunglah hanya kepad{\alpha&HFF&}a Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.40,0:00:55.44,Sub,,0,0,0,,Bergantunglah hanya kepada{\alpha&HFF&} Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.44,0:00:55.52,Sub,,0,0,0,,Bergantunglah hanya kepada A{\alpha&HFF&}llah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.52,0:00:55.56,Sub,,0,0,0,,Bergantunglah hanya kepada Al{\alpha&HFF&}lah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.56,0:00:55.60,Sub,,0,0,0,,Bergantunglah hanya kepada All{\alpha&HFF&}ah, bukan kepada bilangan.
+Dialogue: 0,0:00:55.60,0:00:55.65,Sub,,0,0,0,,Bergantunglah hanya kepada Alla{\alpha&HFF&}h, bukan kepada bilangan.
+Dialogue: 0,0:00:55.65,0:00:55.69,Sub,,0,0,0,,Bergantunglah hanya kepada Allah{\alpha&HFF&}, bukan kepada bilangan.
+Dialogue: 0,0:00:55.69,0:00:55.73,Sub,,0,0,0,,Bergantunglah hanya kepada Allah,{\alpha&HFF&} bukan kepada bilangan.
+Dialogue: 0,0:00:55.73,0:00:55.81,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, b{\alpha&HFF&}ukan kepada bilangan.
+Dialogue: 0,0:00:55.81,0:00:55.86,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bu{\alpha&HFF&}kan kepada bilangan.
+Dialogue: 0,0:00:55.86,0:00:55.90,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, buk{\alpha&HFF&}an kepada bilangan.
+Dialogue: 0,0:00:55.90,0:00:55.94,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, buka{\alpha&HFF&}n kepada bilangan.
+Dialogue: 0,0:00:55.94,0:00:55.98,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan{\alpha&HFF&} kepada bilangan.
+Dialogue: 0,0:00:55.98,0:00:56.06,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan k{\alpha&HFF&}epada bilangan.
+Dialogue: 0,0:00:56.06,0:00:56.11,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan ke{\alpha&HFF&}pada bilangan.
+Dialogue: 0,0:00:56.11,0:00:56.15,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan kep{\alpha&HFF&}ada bilangan.
+Dialogue: 0,0:00:56.15,0:00:56.19,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan kepa{\alpha&HFF&}da bilangan.
+Dialogue: 0,0:00:56.19,0:00:56.23,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan kepad{\alpha&HFF&}a bilangan.
+Dialogue: 0,0:00:56.23,0:00:56.27,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan kepada{\alpha&HFF&} bilangan.
+Dialogue: 0,0:00:56.27,0:00:56.36,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan kepada b{\alpha&HFF&}ilangan.
+Dialogue: 0,0:00:56.36,0:00:56.40,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan kepada bi{\alpha&HFF&}langan.
+Dialogue: 0,0:00:56.40,0:00:56.44,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan kepada bil{\alpha&HFF&}angan.
+Dialogue: 0,0:00:56.44,0:00:56.48,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan kepada bila{\alpha&HFF&}ngan.
+Dialogue: 0,0:00:56.48,0:00:56.52,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan kepada bilan{\alpha&HFF&}gan.
+Dialogue: 0,0:00:56.52,0:00:56.57,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan kepada bilang{\alpha&HFF&}an.
+Dialogue: 0,0:00:56.57,0:00:56.61,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan kepada bilanga{\alpha&HFF&}n.
+Dialogue: 0,0:00:56.61,0:00:56.65,Sub,,0,0,0,,Bergantunglah hanya kepada Allah, bukan kepada bilangan{\alpha&HFF&}.
+Dialogue: 0,0:00:56.65,0:00:58.46,Sub,,0,0,0,,{\fad(0,180)}Bergantunglah hanya kepada Allah, bukan kepada bilangan.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

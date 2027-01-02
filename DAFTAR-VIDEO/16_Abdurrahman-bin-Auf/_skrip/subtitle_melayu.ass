@@ -1,0 +1,606 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,D{\alpha&HFF&}itawarkan separuh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Di{\alpha&HFF&}tawarkan separuh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.20,0:00:00.25,Sub,,0,0,0,,Dit{\alpha&HFF&}awarkan separuh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.25,0:00:00.30,Sub,,0,0,0,,Dita{\alpha&HFF&}warkan separuh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.30,0:00:00.35,Sub,,0,0,0,,Ditaw{\alpha&HFF&}arkan separuh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.35,0:00:00.40,Sub,,0,0,0,,Ditawa{\alpha&HFF&}rkan separuh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.40,0:00:00.45,Sub,,0,0,0,,Ditawar{\alpha&HFF&}kan separuh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.45,0:00:00.50,Sub,,0,0,0,,Ditawark{\alpha&HFF&}an separuh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.50,0:00:00.55,Sub,,0,0,0,,Ditawarka{\alpha&HFF&}n separuh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.55,0:00:00.60,Sub,,0,0,0,,Ditawarkan{\alpha&HFF&} separuh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.60,0:00:00.70,Sub,,0,0,0,,Ditawarkan s{\alpha&HFF&}eparuh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Ditawarkan se{\alpha&HFF&}paruh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.75,0:00:00.80,Sub,,0,0,0,,Ditawarkan sep{\alpha&HFF&}aruh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.80,0:00:00.85,Sub,,0,0,0,,Ditawarkan sepa{\alpha&HFF&}ruh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Ditawarkan separ{\alpha&HFF&}uh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.90,0:00:00.95,Sub,,0,0,0,,Ditawarkan separu{\alpha&HFF&}h harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:00.95,0:00:01.00,Sub,,0,0,0,,Ditawarkan separuh{\alpha&HFF&} harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:01.00,0:00:01.10,Sub,,0,0,0,,Ditawarkan separuh h{\alpha&HFF&}arta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:01.10,0:00:01.15,Sub,,0,0,0,,Ditawarkan separuh ha{\alpha&HFF&}rta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:01.15,0:00:01.20,Sub,,0,0,0,,Ditawarkan separuh har{\alpha&HFF&}ta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:01.20,0:00:01.25,Sub,,0,0,0,,Ditawarkan separuh hart{\alpha&HFF&}a, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:01.25,0:00:01.30,Sub,,0,0,0,,Ditawarkan separuh harta{\alpha&HFF&}, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:01.30,0:00:01.35,Sub,,0,0,0,,Ditawarkan separuh harta,{\alpha&HFF&} dia memilih jalan ke pasar.
+Dialogue: 0,0:00:01.35,0:00:01.45,Sub,,0,0,0,,Ditawarkan separuh harta, d{\alpha&HFF&}ia memilih jalan ke pasar.
+Dialogue: 0,0:00:01.45,0:00:01.50,Sub,,0,0,0,,Ditawarkan separuh harta, di{\alpha&HFF&}a memilih jalan ke pasar.
+Dialogue: 0,0:00:01.50,0:00:01.55,Sub,,0,0,0,,Ditawarkan separuh harta, dia{\alpha&HFF&} memilih jalan ke pasar.
+Dialogue: 0,0:00:01.55,0:00:01.65,Sub,,0,0,0,,Ditawarkan separuh harta, dia m{\alpha&HFF&}emilih jalan ke pasar.
+Dialogue: 0,0:00:01.65,0:00:01.70,Sub,,0,0,0,,Ditawarkan separuh harta, dia me{\alpha&HFF&}milih jalan ke pasar.
+Dialogue: 0,0:00:01.70,0:00:01.75,Sub,,0,0,0,,Ditawarkan separuh harta, dia mem{\alpha&HFF&}ilih jalan ke pasar.
+Dialogue: 0,0:00:01.75,0:00:01.80,Sub,,0,0,0,,Ditawarkan separuh harta, dia memi{\alpha&HFF&}lih jalan ke pasar.
+Dialogue: 0,0:00:01.80,0:00:01.85,Sub,,0,0,0,,Ditawarkan separuh harta, dia memil{\alpha&HFF&}ih jalan ke pasar.
+Dialogue: 0,0:00:01.85,0:00:01.90,Sub,,0,0,0,,Ditawarkan separuh harta, dia memili{\alpha&HFF&}h jalan ke pasar.
+Dialogue: 0,0:00:01.90,0:00:01.95,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih{\alpha&HFF&} jalan ke pasar.
+Dialogue: 0,0:00:01.95,0:00:02.05,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih j{\alpha&HFF&}alan ke pasar.
+Dialogue: 0,0:00:02.05,0:00:02.10,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih ja{\alpha&HFF&}lan ke pasar.
+Dialogue: 0,0:00:02.10,0:00:02.15,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih jal{\alpha&HFF&}an ke pasar.
+Dialogue: 0,0:00:02.15,0:00:02.20,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih jala{\alpha&HFF&}n ke pasar.
+Dialogue: 0,0:00:02.20,0:00:02.25,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih jalan{\alpha&HFF&} ke pasar.
+Dialogue: 0,0:00:02.25,0:00:02.35,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih jalan k{\alpha&HFF&}e pasar.
+Dialogue: 0,0:00:02.35,0:00:02.40,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih jalan ke{\alpha&HFF&} pasar.
+Dialogue: 0,0:00:02.40,0:00:02.50,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih jalan ke p{\alpha&HFF&}asar.
+Dialogue: 0,0:00:02.50,0:00:02.55,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih jalan ke pa{\alpha&HFF&}sar.
+Dialogue: 0,0:00:02.55,0:00:02.60,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih jalan ke pas{\alpha&HFF&}ar.
+Dialogue: 0,0:00:02.60,0:00:02.65,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih jalan ke pasa{\alpha&HFF&}r.
+Dialogue: 0,0:00:02.65,0:00:02.70,Sub,,0,0,0,,Ditawarkan separuh harta, dia memilih jalan ke pasar{\alpha&HFF&}.
+Dialogue: 0,0:00:02.70,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Ditawarkan separuh harta, dia memilih jalan ke pasar.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,A{\alpha&HFF&}bdul Rahman bin Auf, radhiallahu anhu.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Ab{\alpha&HFF&}dul Rahman bin Auf, radhiallahu anhu.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Abd{\alpha&HFF&}ul Rahman bin Auf, radhiallahu anhu.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Abdu{\alpha&HFF&}l Rahman bin Auf, radhiallahu anhu.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Abdul{\alpha&HFF&} Rahman bin Auf, radhiallahu anhu.
+Dialogue: 0,0:00:03.65,0:00:03.75,Sub,,0,0,0,,Abdul R{\alpha&HFF&}ahman bin Auf, radhiallahu anhu.
+Dialogue: 0,0:00:03.75,0:00:03.80,Sub,,0,0,0,,Abdul Ra{\alpha&HFF&}hman bin Auf, radhiallahu anhu.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Abdul Rah{\alpha&HFF&}man bin Auf, radhiallahu anhu.
+Dialogue: 0,0:00:03.85,0:00:03.90,Sub,,0,0,0,,Abdul Rahm{\alpha&HFF&}an bin Auf, radhiallahu anhu.
+Dialogue: 0,0:00:03.90,0:00:03.95,Sub,,0,0,0,,Abdul Rahma{\alpha&HFF&}n bin Auf, radhiallahu anhu.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Abdul Rahman{\alpha&HFF&} bin Auf, radhiallahu anhu.
+Dialogue: 0,0:00:04.00,0:00:04.10,Sub,,0,0,0,,Abdul Rahman b{\alpha&HFF&}in Auf, radhiallahu anhu.
+Dialogue: 0,0:00:04.10,0:00:04.15,Sub,,0,0,0,,Abdul Rahman bi{\alpha&HFF&}n Auf, radhiallahu anhu.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Abdul Rahman bin{\alpha&HFF&} Auf, radhiallahu anhu.
+Dialogue: 0,0:00:04.20,0:00:04.30,Sub,,0,0,0,,Abdul Rahman bin A{\alpha&HFF&}uf, radhiallahu anhu.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Abdul Rahman bin Au{\alpha&HFF&}f, radhiallahu anhu.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Abdul Rahman bin Auf{\alpha&HFF&}, radhiallahu anhu.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Abdul Rahman bin Auf,{\alpha&HFF&} radhiallahu anhu.
+Dialogue: 0,0:00:04.45,0:00:04.55,Sub,,0,0,0,,Abdul Rahman bin Auf, r{\alpha&HFF&}adhiallahu anhu.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Abdul Rahman bin Auf, ra{\alpha&HFF&}dhiallahu anhu.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Abdul Rahman bin Auf, rad{\alpha&HFF&}hiallahu anhu.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Abdul Rahman bin Auf, radh{\alpha&HFF&}iallahu anhu.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Abdul Rahman bin Auf, radhi{\alpha&HFF&}allahu anhu.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Abdul Rahman bin Auf, radhia{\alpha&HFF&}llahu anhu.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Abdul Rahman bin Auf, radhial{\alpha&HFF&}lahu anhu.
+Dialogue: 0,0:00:04.85,0:00:04.90,Sub,,0,0,0,,Abdul Rahman bin Auf, radhiall{\alpha&HFF&}ahu anhu.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Abdul Rahman bin Auf, radhialla{\alpha&HFF&}hu anhu.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Abdul Rahman bin Auf, radhiallah{\alpha&HFF&}u anhu.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Abdul Rahman bin Auf, radhiallahu{\alpha&HFF&} anhu.
+Dialogue: 0,0:00:05.05,0:00:05.15,Sub,,0,0,0,,Abdul Rahman bin Auf, radhiallahu a{\alpha&HFF&}nhu.
+Dialogue: 0,0:00:05.15,0:00:05.20,Sub,,0,0,0,,Abdul Rahman bin Auf, radhiallahu an{\alpha&HFF&}hu.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Abdul Rahman bin Auf, radhiallahu anh{\alpha&HFF&}u.
+Dialogue: 0,0:00:05.25,0:00:05.30,Sub,,0,0,0,,Abdul Rahman bin Auf, radhiallahu anhu{\alpha&HFF&}.
+Dialogue: 0,0:00:05.30,0:00:08.51,Sub,,0,0,0,,{\fad(0,180)}Abdul Rahman bin Auf, radhiallahu anhu.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,A{\alpha&HFF&}bdul Rahman bin Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,Ab{\alpha&HFF&}dul Rahman bin Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:08.60,0:00:08.65,Sub,,0,0,0,,Abd{\alpha&HFF&}ul Rahman bin Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:08.65,0:00:08.70,Sub,,0,0,0,,Abdu{\alpha&HFF&}l Rahman bin Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:08.70,0:00:08.75,Sub,,0,0,0,,Abdul{\alpha&HFF&} Rahman bin Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:08.75,0:00:08.85,Sub,,0,0,0,,Abdul R{\alpha&HFF&}ahman bin Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:08.85,0:00:08.90,Sub,,0,0,0,,Abdul Ra{\alpha&HFF&}hman bin Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:08.90,0:00:08.95,Sub,,0,0,0,,Abdul Rah{\alpha&HFF&}man bin Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:08.95,0:00:09.00,Sub,,0,0,0,,Abdul Rahm{\alpha&HFF&}an bin Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.00,0:00:09.05,Sub,,0,0,0,,Abdul Rahma{\alpha&HFF&}n bin Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.05,0:00:09.10,Sub,,0,0,0,,Abdul Rahman{\alpha&HFF&} bin Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.10,0:00:09.20,Sub,,0,0,0,,Abdul Rahman b{\alpha&HFF&}in Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.20,0:00:09.25,Sub,,0,0,0,,Abdul Rahman bi{\alpha&HFF&}n Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.25,0:00:09.30,Sub,,0,0,0,,Abdul Rahman bin{\alpha&HFF&} Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.30,0:00:09.40,Sub,,0,0,0,,Abdul Rahman bin A{\alpha&HFF&}uf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.40,0:00:09.45,Sub,,0,0,0,,Abdul Rahman bin Au{\alpha&HFF&}f tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.45,0:00:09.50,Sub,,0,0,0,,Abdul Rahman bin Auf{\alpha&HFF&} tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.50,0:00:09.60,Sub,,0,0,0,,Abdul Rahman bin Auf t{\alpha&HFF&}iba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.60,0:00:09.65,Sub,,0,0,0,,Abdul Rahman bin Auf ti{\alpha&HFF&}ba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.65,0:00:09.70,Sub,,0,0,0,,Abdul Rahman bin Auf tib{\alpha&HFF&}a di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.70,0:00:09.75,Sub,,0,0,0,,Abdul Rahman bin Auf tiba{\alpha&HFF&} di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.75,0:00:09.85,Sub,,0,0,0,,Abdul Rahman bin Auf tiba d{\alpha&HFF&}i Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.85,0:00:09.90,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di{\alpha&HFF&} Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:09.90,0:00:10.00,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di M{\alpha&HFF&}adinah tanpa membawa hartanya.
+Dialogue: 0,0:00:10.00,0:00:10.05,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Ma{\alpha&HFF&}dinah tanpa membawa hartanya.
+Dialogue: 0,0:00:10.05,0:00:10.10,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Mad{\alpha&HFF&}inah tanpa membawa hartanya.
+Dialogue: 0,0:00:10.10,0:00:10.15,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madi{\alpha&HFF&}nah tanpa membawa hartanya.
+Dialogue: 0,0:00:10.15,0:00:10.20,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madin{\alpha&HFF&}ah tanpa membawa hartanya.
+Dialogue: 0,0:00:10.20,0:00:10.25,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madina{\alpha&HFF&}h tanpa membawa hartanya.
+Dialogue: 0,0:00:10.25,0:00:10.30,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah{\alpha&HFF&} tanpa membawa hartanya.
+Dialogue: 0,0:00:10.30,0:00:10.40,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah t{\alpha&HFF&}anpa membawa hartanya.
+Dialogue: 0,0:00:10.40,0:00:10.45,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah ta{\alpha&HFF&}npa membawa hartanya.
+Dialogue: 0,0:00:10.45,0:00:10.50,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tan{\alpha&HFF&}pa membawa hartanya.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanp{\alpha&HFF&}a membawa hartanya.
+Dialogue: 0,0:00:10.55,0:00:10.60,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa{\alpha&HFF&} membawa hartanya.
+Dialogue: 0,0:00:10.60,0:00:10.70,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa m{\alpha&HFF&}embawa hartanya.
+Dialogue: 0,0:00:10.70,0:00:10.75,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa me{\alpha&HFF&}mbawa hartanya.
+Dialogue: 0,0:00:10.75,0:00:10.80,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa mem{\alpha&HFF&}bawa hartanya.
+Dialogue: 0,0:00:10.80,0:00:10.85,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa memb{\alpha&HFF&}awa hartanya.
+Dialogue: 0,0:00:10.85,0:00:10.90,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa memba{\alpha&HFF&}wa hartanya.
+Dialogue: 0,0:00:10.90,0:00:10.95,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa membaw{\alpha&HFF&}a hartanya.
+Dialogue: 0,0:00:10.95,0:00:11.00,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa membawa{\alpha&HFF&} hartanya.
+Dialogue: 0,0:00:11.00,0:00:11.10,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa membawa h{\alpha&HFF&}artanya.
+Dialogue: 0,0:00:11.10,0:00:11.15,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa membawa ha{\alpha&HFF&}rtanya.
+Dialogue: 0,0:00:11.15,0:00:11.20,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa membawa har{\alpha&HFF&}tanya.
+Dialogue: 0,0:00:11.20,0:00:11.25,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa membawa hart{\alpha&HFF&}anya.
+Dialogue: 0,0:00:11.25,0:00:11.30,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa membawa harta{\alpha&HFF&}nya.
+Dialogue: 0,0:00:11.30,0:00:11.35,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa membawa hartan{\alpha&HFF&}ya.
+Dialogue: 0,0:00:11.35,0:00:11.40,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa membawa hartany{\alpha&HFF&}a.
+Dialogue: 0,0:00:11.40,0:00:11.45,Sub,,0,0,0,,Abdul Rahman bin Auf tiba di Madinah tanpa membawa hartanya{\alpha&HFF&}.
+Dialogue: 0,0:00:11.45,0:00:14.58,Sub,,0,0,0,,{\fad(0,180)}Abdul Rahman bin Auf tiba di Madinah tanpa membawa hartanya.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:15.75,0:00:15.80,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:15.80,0:00:15.85,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:15.85,0:00:15.90,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:15.90,0:00:15.95,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:15.95,0:00:16.00,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.00,0:00:16.05,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.05,0:00:16.10,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.10,0:00:16.15,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.15,0:00:16.20,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.20,0:00:16.30,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.30,0:00:16.35,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.35,0:00:16.40,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.40,0:00:16.45,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.45,0:00:16.50,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.50,0:00:16.55,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.55,0:00:16.60,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.60,0:00:16.65,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.65,0:00:16.70,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.70,0:00:16.75,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.75,0:00:16.85,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.85,0:00:16.90,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.90,0:00:16.95,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:16.95,0:00:17.00,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.00,0:00:17.05,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.05,0:00:17.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.10,0:00:17.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.20,0:00:17.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.25,0:00:17.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.30,0:00:17.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.35,0:00:17.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.40,0:00:17.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.45,0:00:17.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.50,0:00:17.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.55,0:00:17.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam m{\alpha&HFF&}empersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.65,0:00:17.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam me{\alpha&HFF&}mpersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.70,0:00:17.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mem{\alpha&HFF&}persaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.75,0:00:17.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memp{\alpha&HFF&}ersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.80,0:00:17.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempe{\alpha&HFF&}rsaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.85,0:00:17.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memper{\alpha&HFF&}saudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.90,0:00:17.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempers{\alpha&HFF&}audarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:17.95,0:00:18.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersa{\alpha&HFF&}udarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.00,0:00:18.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersau{\alpha&HFF&}darakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.05,0:00:18.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaud{\alpha&HFF&}arakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.10,0:00:18.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersauda{\alpha&HFF&}rakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.15,0:00:18.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudar{\alpha&HFF&}akannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.20,0:00:18.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudara{\alpha&HFF&}kannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.25,0:00:18.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarak{\alpha&HFF&}annya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.30,0:00:18.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudaraka{\alpha&HFF&}nnya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.35,0:00:18.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakan{\alpha&HFF&}nya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.40,0:00:18.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakann{\alpha&HFF&}ya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.45,0:00:18.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakanny{\alpha&HFF&}a dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.50,0:00:18.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya{\alpha&HFF&} dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.55,0:00:18.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya d{\alpha&HFF&}engan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.65,0:00:18.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya de{\alpha&HFF&}ngan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.70,0:00:18.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya den{\alpha&HFF&}gan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.75,0:00:18.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya deng{\alpha&HFF&}an Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.80,0:00:18.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya denga{\alpha&HFF&}n Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.85,0:00:18.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan{\alpha&HFF&} Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:18.90,0:00:19.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan S{\alpha&HFF&}a'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.00,0:00:19.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa{\alpha&HFF&}'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.05,0:00:19.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'{\alpha&HFF&}ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.10,0:00:19.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'a{\alpha&HFF&}d bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.15,0:00:19.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad{\alpha&HFF&} bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.20,0:00:19.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad b{\alpha&HFF&}in ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.30,0:00:19.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bi{\alpha&HFF&}n ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.35,0:00:19.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin{\alpha&HFF&} ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.40,0:00:19.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin a{\alpha&HFF&}r-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.50,0:00:19.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar{\alpha&HFF&}-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.55,0:00:19.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-{\alpha&HFF&}Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.60,0:00:19.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-R{\alpha&HFF&}abi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.65,0:00:19.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Ra{\alpha&HFF&}bi' daripada kaum Ansar.
+Dialogue: 0,0:00:19.70,0:00:19.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rab{\alpha&HFF&}i' daripada kaum Ansar.
+Dialogue: 0,0:00:19.75,0:00:19.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi{\alpha&HFF&}' daripada kaum Ansar.
+Dialogue: 0,0:00:19.80,0:00:19.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi'{\alpha&HFF&} daripada kaum Ansar.
+Dialogue: 0,0:00:19.85,0:00:19.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' d{\alpha&HFF&}aripada kaum Ansar.
+Dialogue: 0,0:00:19.95,0:00:20.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' da{\alpha&HFF&}ripada kaum Ansar.
+Dialogue: 0,0:00:20.00,0:00:20.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' dar{\alpha&HFF&}ipada kaum Ansar.
+Dialogue: 0,0:00:20.05,0:00:20.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' dari{\alpha&HFF&}pada kaum Ansar.
+Dialogue: 0,0:00:20.10,0:00:20.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' darip{\alpha&HFF&}ada kaum Ansar.
+Dialogue: 0,0:00:20.15,0:00:20.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripa{\alpha&HFF&}da kaum Ansar.
+Dialogue: 0,0:00:20.20,0:00:20.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripad{\alpha&HFF&}a kaum Ansar.
+Dialogue: 0,0:00:20.25,0:00:20.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada{\alpha&HFF&} kaum Ansar.
+Dialogue: 0,0:00:20.30,0:00:20.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada k{\alpha&HFF&}aum Ansar.
+Dialogue: 0,0:00:20.40,0:00:20.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada ka{\alpha&HFF&}um Ansar.
+Dialogue: 0,0:00:20.45,0:00:20.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kau{\alpha&HFF&}m Ansar.
+Dialogue: 0,0:00:20.50,0:00:20.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum{\alpha&HFF&} Ansar.
+Dialogue: 0,0:00:20.55,0:00:20.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum A{\alpha&HFF&}nsar.
+Dialogue: 0,0:00:20.65,0:00:20.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum An{\alpha&HFF&}sar.
+Dialogue: 0,0:00:20.70,0:00:20.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ans{\alpha&HFF&}ar.
+Dialogue: 0,0:00:20.75,0:00:20.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansa{\alpha&HFF&}r.
+Dialogue: 0,0:00:20.80,0:00:20.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar{\alpha&HFF&}.
+Dialogue: 0,0:00:20.85,0:00:22.91,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam mempersaudarakannya dengan Sa'ad bin ar-Rabi' daripada kaum Ansar.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,S{\alpha&HFF&}a'ad menawarkan separuh hartanya.
+Dialogue: 0,0:00:22.95,0:00:23.00,Sub,,0,0,0,,Sa{\alpha&HFF&}'ad menawarkan separuh hartanya.
+Dialogue: 0,0:00:23.00,0:00:23.05,Sub,,0,0,0,,Sa'{\alpha&HFF&}ad menawarkan separuh hartanya.
+Dialogue: 0,0:00:23.05,0:00:23.10,Sub,,0,0,0,,Sa'a{\alpha&HFF&}d menawarkan separuh hartanya.
+Dialogue: 0,0:00:23.10,0:00:23.15,Sub,,0,0,0,,Sa'ad{\alpha&HFF&} menawarkan separuh hartanya.
+Dialogue: 0,0:00:23.15,0:00:23.25,Sub,,0,0,0,,Sa'ad m{\alpha&HFF&}enawarkan separuh hartanya.
+Dialogue: 0,0:00:23.25,0:00:23.30,Sub,,0,0,0,,Sa'ad me{\alpha&HFF&}nawarkan separuh hartanya.
+Dialogue: 0,0:00:23.30,0:00:23.35,Sub,,0,0,0,,Sa'ad men{\alpha&HFF&}awarkan separuh hartanya.
+Dialogue: 0,0:00:23.35,0:00:23.40,Sub,,0,0,0,,Sa'ad mena{\alpha&HFF&}warkan separuh hartanya.
+Dialogue: 0,0:00:23.40,0:00:23.45,Sub,,0,0,0,,Sa'ad menaw{\alpha&HFF&}arkan separuh hartanya.
+Dialogue: 0,0:00:23.45,0:00:23.50,Sub,,0,0,0,,Sa'ad menawa{\alpha&HFF&}rkan separuh hartanya.
+Dialogue: 0,0:00:23.50,0:00:23.55,Sub,,0,0,0,,Sa'ad menawar{\alpha&HFF&}kan separuh hartanya.
+Dialogue: 0,0:00:23.55,0:00:23.60,Sub,,0,0,0,,Sa'ad menawark{\alpha&HFF&}an separuh hartanya.
+Dialogue: 0,0:00:23.60,0:00:23.65,Sub,,0,0,0,,Sa'ad menawarka{\alpha&HFF&}n separuh hartanya.
+Dialogue: 0,0:00:23.65,0:00:23.70,Sub,,0,0,0,,Sa'ad menawarkan{\alpha&HFF&} separuh hartanya.
+Dialogue: 0,0:00:23.70,0:00:23.80,Sub,,0,0,0,,Sa'ad menawarkan s{\alpha&HFF&}eparuh hartanya.
+Dialogue: 0,0:00:23.80,0:00:23.85,Sub,,0,0,0,,Sa'ad menawarkan se{\alpha&HFF&}paruh hartanya.
+Dialogue: 0,0:00:23.85,0:00:23.90,Sub,,0,0,0,,Sa'ad menawarkan sep{\alpha&HFF&}aruh hartanya.
+Dialogue: 0,0:00:23.90,0:00:23.95,Sub,,0,0,0,,Sa'ad menawarkan sepa{\alpha&HFF&}ruh hartanya.
+Dialogue: 0,0:00:23.95,0:00:24.00,Sub,,0,0,0,,Sa'ad menawarkan separ{\alpha&HFF&}uh hartanya.
+Dialogue: 0,0:00:24.00,0:00:24.05,Sub,,0,0,0,,Sa'ad menawarkan separu{\alpha&HFF&}h hartanya.
+Dialogue: 0,0:00:24.05,0:00:24.10,Sub,,0,0,0,,Sa'ad menawarkan separuh{\alpha&HFF&} hartanya.
+Dialogue: 0,0:00:24.10,0:00:24.20,Sub,,0,0,0,,Sa'ad menawarkan separuh h{\alpha&HFF&}artanya.
+Dialogue: 0,0:00:24.20,0:00:24.25,Sub,,0,0,0,,Sa'ad menawarkan separuh ha{\alpha&HFF&}rtanya.
+Dialogue: 0,0:00:24.25,0:00:24.30,Sub,,0,0,0,,Sa'ad menawarkan separuh har{\alpha&HFF&}tanya.
+Dialogue: 0,0:00:24.30,0:00:24.35,Sub,,0,0,0,,Sa'ad menawarkan separuh hart{\alpha&HFF&}anya.
+Dialogue: 0,0:00:24.35,0:00:24.40,Sub,,0,0,0,,Sa'ad menawarkan separuh harta{\alpha&HFF&}nya.
+Dialogue: 0,0:00:24.40,0:00:24.45,Sub,,0,0,0,,Sa'ad menawarkan separuh hartan{\alpha&HFF&}ya.
+Dialogue: 0,0:00:24.45,0:00:24.50,Sub,,0,0,0,,Sa'ad menawarkan separuh hartany{\alpha&HFF&}a.
+Dialogue: 0,0:00:24.50,0:00:24.55,Sub,,0,0,0,,Sa'ad menawarkan separuh hartanya{\alpha&HFF&}.
+Dialogue: 0,0:00:24.55,0:00:26.30,Sub,,0,0,0,,{\fad(0,180)}Sa'ad menawarkan separuh hartanya.
+Dialogue: 0,0:00:30.10,0:00:30.15,Sub,,0,0,0,,A{\alpha&HFF&}bdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.15,0:00:30.20,Sub,,0,0,0,,Ab{\alpha&HFF&}dul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.20,0:00:30.25,Sub,,0,0,0,,Abd{\alpha&HFF&}ul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.25,0:00:30.30,Sub,,0,0,0,,Abdu{\alpha&HFF&}l Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.30,0:00:30.35,Sub,,0,0,0,,Abdul{\alpha&HFF&} Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.35,0:00:30.45,Sub,,0,0,0,,Abdul R{\alpha&HFF&}ahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.45,0:00:30.50,Sub,,0,0,0,,Abdul Ra{\alpha&HFF&}hman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.50,0:00:30.55,Sub,,0,0,0,,Abdul Rah{\alpha&HFF&}man menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.55,0:00:30.60,Sub,,0,0,0,,Abdul Rahm{\alpha&HFF&}an menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.60,0:00:30.65,Sub,,0,0,0,,Abdul Rahma{\alpha&HFF&}n menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.65,0:00:30.70,Sub,,0,0,0,,Abdul Rahman{\alpha&HFF&} menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.70,0:00:30.80,Sub,,0,0,0,,Abdul Rahman m{\alpha&HFF&}enjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.80,0:00:30.85,Sub,,0,0,0,,Abdul Rahman me{\alpha&HFF&}njawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.85,0:00:30.90,Sub,,0,0,0,,Abdul Rahman men{\alpha&HFF&}jawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.90,0:00:30.95,Sub,,0,0,0,,Abdul Rahman menj{\alpha&HFF&}awab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:30.95,0:00:31.00,Sub,,0,0,0,,Abdul Rahman menja{\alpha&HFF&}wab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.00,0:00:31.05,Sub,,0,0,0,,Abdul Rahman menjaw{\alpha&HFF&}ab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.05,0:00:31.10,Sub,,0,0,0,,Abdul Rahman menjawa{\alpha&HFF&}b: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.10,0:00:31.15,Sub,,0,0,0,,Abdul Rahman menjawab{\alpha&HFF&}: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.15,0:00:31.20,Sub,,0,0,0,,Abdul Rahman menjawab:{\alpha&HFF&} Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.20,0:00:31.30,Sub,,0,0,0,,Abdul Rahman menjawab: S{\alpha&HFF&}emoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.30,0:00:31.35,Sub,,0,0,0,,Abdul Rahman menjawab: Se{\alpha&HFF&}moga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.35,0:00:31.40,Sub,,0,0,0,,Abdul Rahman menjawab: Sem{\alpha&HFF&}oga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.40,0:00:31.45,Sub,,0,0,0,,Abdul Rahman menjawab: Semo{\alpha&HFF&}ga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.45,0:00:31.50,Sub,,0,0,0,,Abdul Rahman menjawab: Semog{\alpha&HFF&}a Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.50,0:00:31.55,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga{\alpha&HFF&} Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.55,0:00:31.65,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga A{\alpha&HFF&}llah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.65,0:00:31.70,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Al{\alpha&HFF&}lah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.70,0:00:31.75,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga All{\alpha&HFF&}ah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.75,0:00:31.80,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Alla{\alpha&HFF&}h memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.80,0:00:31.85,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah{\alpha&HFF&} memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.85,0:00:31.95,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah m{\alpha&HFF&}emberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:31.95,0:00:32.00,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah me{\alpha&HFF&}mberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.00,0:00:32.05,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah mem{\alpha&HFF&}berkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.05,0:00:32.10,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memb{\alpha&HFF&}erkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.10,0:00:32.15,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah membe{\alpha&HFF&}rkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.15,0:00:32.20,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah member{\alpha&HFF&}kati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.20,0:00:32.25,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberk{\alpha&HFF&}ati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.25,0:00:32.30,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberka{\alpha&HFF&}ti keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.30,0:00:32.35,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkat{\alpha&HFF&}i keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.35,0:00:32.40,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati{\alpha&HFF&} keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.40,0:00:32.50,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati k{\alpha&HFF&}eluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.50,0:00:32.55,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati ke{\alpha&HFF&}luarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.55,0:00:32.60,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati kel{\alpha&HFF&}uarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.60,0:00:32.65,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati kelu{\alpha&HFF&}arga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.65,0:00:32.70,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati kelua{\alpha&HFF&}rga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.70,0:00:32.75,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluar{\alpha&HFF&}ga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.75,0:00:32.80,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarg{\alpha&HFF&}a dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.80,0:00:32.85,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga{\alpha&HFF&} dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.85,0:00:32.95,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga d{\alpha&HFF&}an hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:32.95,0:00:33.00,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga da{\alpha&HFF&}n hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.00,0:00:33.05,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan{\alpha&HFF&} hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.05,0:00:33.15,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan h{\alpha&HFF&}artamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.15,0:00:33.20,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan ha{\alpha&HFF&}rtamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.20,0:00:33.25,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan har{\alpha&HFF&}tamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.25,0:00:33.30,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hart{\alpha&HFF&}amu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.30,0:00:33.35,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan harta{\alpha&HFF&}mu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.35,0:00:33.40,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartam{\alpha&HFF&}u. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.40,0:00:33.45,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu{\alpha&HFF&}. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.45,0:00:33.50,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu.{\alpha&HFF&} Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.50,0:00:33.60,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. T{\alpha&HFF&}unjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.60,0:00:33.65,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tu{\alpha&HFF&}njukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.65,0:00:33.70,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tun{\alpha&HFF&}jukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.70,0:00:33.75,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunj{\alpha&HFF&}ukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.75,0:00:33.80,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunju{\alpha&HFF&}kkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.80,0:00:33.85,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjuk{\alpha&HFF&}kan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.85,0:00:33.90,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukk{\alpha&HFF&}an sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.90,0:00:33.95,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukka{\alpha&HFF&}n sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:33.95,0:00:34.00,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan{\alpha&HFF&} sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:34.00,0:00:34.10,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan s{\alpha&HFF&}ahaja aku jalan ke pasar.
+Dialogue: 0,0:00:34.10,0:00:34.15,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sa{\alpha&HFF&}haja aku jalan ke pasar.
+Dialogue: 0,0:00:34.15,0:00:34.20,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sah{\alpha&HFF&}aja aku jalan ke pasar.
+Dialogue: 0,0:00:34.20,0:00:34.25,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan saha{\alpha&HFF&}ja aku jalan ke pasar.
+Dialogue: 0,0:00:34.25,0:00:34.30,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaj{\alpha&HFF&}a aku jalan ke pasar.
+Dialogue: 0,0:00:34.30,0:00:34.35,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja{\alpha&HFF&} aku jalan ke pasar.
+Dialogue: 0,0:00:34.35,0:00:34.45,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja a{\alpha&HFF&}ku jalan ke pasar.
+Dialogue: 0,0:00:34.45,0:00:34.50,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja ak{\alpha&HFF&}u jalan ke pasar.
+Dialogue: 0,0:00:34.50,0:00:34.55,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku{\alpha&HFF&} jalan ke pasar.
+Dialogue: 0,0:00:34.55,0:00:34.65,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku j{\alpha&HFF&}alan ke pasar.
+Dialogue: 0,0:00:34.65,0:00:34.70,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku ja{\alpha&HFF&}lan ke pasar.
+Dialogue: 0,0:00:34.70,0:00:34.75,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jal{\alpha&HFF&}an ke pasar.
+Dialogue: 0,0:00:34.75,0:00:34.80,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jala{\alpha&HFF&}n ke pasar.
+Dialogue: 0,0:00:34.80,0:00:34.85,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan{\alpha&HFF&} ke pasar.
+Dialogue: 0,0:00:34.85,0:00:34.95,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan k{\alpha&HFF&}e pasar.
+Dialogue: 0,0:00:34.95,0:00:35.00,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke{\alpha&HFF&} pasar.
+Dialogue: 0,0:00:35.00,0:00:35.10,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke p{\alpha&HFF&}asar.
+Dialogue: 0,0:00:35.10,0:00:35.15,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pa{\alpha&HFF&}sar.
+Dialogue: 0,0:00:35.15,0:00:35.20,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pas{\alpha&HFF&}ar.
+Dialogue: 0,0:00:35.20,0:00:35.25,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasa{\alpha&HFF&}r.
+Dialogue: 0,0:00:35.25,0:00:35.30,Sub,,0,0,0,,Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar{\alpha&HFF&}.
+Dialogue: 0,0:00:35.30,0:00:37.31,Sub,,0,0,0,,{\fad(0,180)}Abdul Rahman menjawab: Semoga Allah memberkati keluarga dan hartamu. Tunjukkan sahaja aku jalan ke pasar.
+Dialogue: 0,0:00:37.30,0:00:37.34,Sub,,0,0,0,,D{\alpha&HFF&}engan berniaga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.34,0:00:37.39,Sub,,0,0,0,,De{\alpha&HFF&}ngan berniaga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.39,0:00:37.43,Sub,,0,0,0,,Den{\alpha&HFF&}gan berniaga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.43,0:00:37.47,Sub,,0,0,0,,Deng{\alpha&HFF&}an berniaga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.47,0:00:37.51,Sub,,0,0,0,,Denga{\alpha&HFF&}n berniaga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.51,0:00:37.56,Sub,,0,0,0,,Dengan{\alpha&HFF&} berniaga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.56,0:00:37.64,Sub,,0,0,0,,Dengan b{\alpha&HFF&}erniaga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.64,0:00:37.69,Sub,,0,0,0,,Dengan be{\alpha&HFF&}rniaga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.69,0:00:37.73,Sub,,0,0,0,,Dengan ber{\alpha&HFF&}niaga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.73,0:00:37.77,Sub,,0,0,0,,Dengan bern{\alpha&HFF&}iaga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.77,0:00:37.82,Sub,,0,0,0,,Dengan berni{\alpha&HFF&}aga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.82,0:00:37.86,Sub,,0,0,0,,Dengan bernia{\alpha&HFF&}ga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.86,0:00:37.90,Sub,,0,0,0,,Dengan berniag{\alpha&HFF&}a secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.90,0:00:37.94,Sub,,0,0,0,,Dengan berniaga{\alpha&HFF&} secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:37.94,0:00:38.03,Sub,,0,0,0,,Dengan berniaga s{\alpha&HFF&}ecara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.03,0:00:38.07,Sub,,0,0,0,,Dengan berniaga se{\alpha&HFF&}cara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.07,0:00:38.12,Sub,,0,0,0,,Dengan berniaga sec{\alpha&HFF&}ara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.12,0:00:38.16,Sub,,0,0,0,,Dengan berniaga seca{\alpha&HFF&}ra jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.16,0:00:38.20,Sub,,0,0,0,,Dengan berniaga secar{\alpha&HFF&}a jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.20,0:00:38.24,Sub,,0,0,0,,Dengan berniaga secara{\alpha&HFF&} jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.24,0:00:38.33,Sub,,0,0,0,,Dengan berniaga secara j{\alpha&HFF&}ujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.33,0:00:38.37,Sub,,0,0,0,,Dengan berniaga secara ju{\alpha&HFF&}jur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.37,0:00:38.42,Sub,,0,0,0,,Dengan berniaga secara juj{\alpha&HFF&}ur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.42,0:00:38.46,Sub,,0,0,0,,Dengan berniaga secara juju{\alpha&HFF&}r, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.46,0:00:38.50,Sub,,0,0,0,,Dengan berniaga secara jujur{\alpha&HFF&}, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.50,0:00:38.55,Sub,,0,0,0,,Dengan berniaga secara jujur,{\alpha&HFF&} dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.55,0:00:38.63,Sub,,0,0,0,,Dengan berniaga secara jujur, d{\alpha&HFF&}ia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.63,0:00:38.67,Sub,,0,0,0,,Dengan berniaga secara jujur, di{\alpha&HFF&}a menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.67,0:00:38.72,Sub,,0,0,0,,Dengan berniaga secara jujur, dia{\alpha&HFF&} menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.72,0:00:38.80,Sub,,0,0,0,,Dengan berniaga secara jujur, dia m{\alpha&HFF&}enjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.80,0:00:38.85,Sub,,0,0,0,,Dengan berniaga secara jujur, dia me{\alpha&HFF&}njadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.85,0:00:38.89,Sub,,0,0,0,,Dengan berniaga secara jujur, dia men{\alpha&HFF&}jadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.89,0:00:38.93,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menj{\alpha&HFF&}adi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.93,0:00:38.97,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menja{\alpha&HFF&}di antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:38.97,0:00:39.02,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjad{\alpha&HFF&}i antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:39.02,0:00:39.06,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi{\alpha&HFF&} antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:39.06,0:00:39.15,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi a{\alpha&HFF&}ntara sahabat yang paling pemurah.
+Dialogue: 0,0:00:39.15,0:00:39.19,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi an{\alpha&HFF&}tara sahabat yang paling pemurah.
+Dialogue: 0,0:00:39.19,0:00:39.23,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi ant{\alpha&HFF&}ara sahabat yang paling pemurah.
+Dialogue: 0,0:00:39.23,0:00:39.28,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi anta{\alpha&HFF&}ra sahabat yang paling pemurah.
+Dialogue: 0,0:00:39.28,0:00:39.32,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antar{\alpha&HFF&}a sahabat yang paling pemurah.
+Dialogue: 0,0:00:39.32,0:00:39.36,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara{\alpha&HFF&} sahabat yang paling pemurah.
+Dialogue: 0,0:00:39.36,0:00:39.45,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara s{\alpha&HFF&}ahabat yang paling pemurah.
+Dialogue: 0,0:00:39.45,0:00:39.49,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sa{\alpha&HFF&}habat yang paling pemurah.
+Dialogue: 0,0:00:39.49,0:00:39.53,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sah{\alpha&HFF&}abat yang paling pemurah.
+Dialogue: 0,0:00:39.53,0:00:39.58,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara saha{\alpha&HFF&}bat yang paling pemurah.
+Dialogue: 0,0:00:39.58,0:00:39.62,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahab{\alpha&HFF&}at yang paling pemurah.
+Dialogue: 0,0:00:39.62,0:00:39.66,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahaba{\alpha&HFF&}t yang paling pemurah.
+Dialogue: 0,0:00:39.66,0:00:39.70,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat{\alpha&HFF&} yang paling pemurah.
+Dialogue: 0,0:00:39.70,0:00:39.79,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat y{\alpha&HFF&}ang paling pemurah.
+Dialogue: 0,0:00:39.79,0:00:39.83,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat ya{\alpha&HFF&}ng paling pemurah.
+Dialogue: 0,0:00:39.83,0:00:39.88,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yan{\alpha&HFF&}g paling pemurah.
+Dialogue: 0,0:00:39.88,0:00:39.92,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang{\alpha&HFF&} paling pemurah.
+Dialogue: 0,0:00:39.92,0:00:40.01,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang p{\alpha&HFF&}aling pemurah.
+Dialogue: 0,0:00:40.01,0:00:40.05,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang pa{\alpha&HFF&}ling pemurah.
+Dialogue: 0,0:00:40.05,0:00:40.09,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang pal{\alpha&HFF&}ing pemurah.
+Dialogue: 0,0:00:40.09,0:00:40.13,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang pali{\alpha&HFF&}ng pemurah.
+Dialogue: 0,0:00:40.13,0:00:40.18,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang palin{\alpha&HFF&}g pemurah.
+Dialogue: 0,0:00:40.18,0:00:40.22,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang paling{\alpha&HFF&} pemurah.
+Dialogue: 0,0:00:40.22,0:00:40.31,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang paling p{\alpha&HFF&}emurah.
+Dialogue: 0,0:00:40.31,0:00:40.35,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang paling pe{\alpha&HFF&}murah.
+Dialogue: 0,0:00:40.35,0:00:40.39,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang paling pem{\alpha&HFF&}urah.
+Dialogue: 0,0:00:40.39,0:00:40.43,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang paling pemu{\alpha&HFF&}rah.
+Dialogue: 0,0:00:40.43,0:00:40.48,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang paling pemur{\alpha&HFF&}ah.
+Dialogue: 0,0:00:40.48,0:00:40.52,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang paling pemura{\alpha&HFF&}h.
+Dialogue: 0,0:00:40.52,0:00:40.56,Sub,,0,0,0,,Dengan berniaga secara jujur, dia menjadi antara sahabat yang paling pemurah{\alpha&HFF&}.
+Dialogue: 0,0:00:40.56,0:00:42.59,Sub,,0,0,0,,{\fad(0,180)}Dengan berniaga secara jujur, dia menjadi antara sahabat yang paling pemurah.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,S{\alpha&HFF&}emoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Se{\alpha&HFF&}moga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Sem{\alpha&HFF&}oga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.70,0:00:44.75,Sub,,0,0,0,,Semo{\alpha&HFF&}ga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.75,0:00:44.80,Sub,,0,0,0,,Semog{\alpha&HFF&}a Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.80,0:00:44.85,Sub,,0,0,0,,Semoga{\alpha&HFF&} Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.85,0:00:44.95,Sub,,0,0,0,,Semoga A{\alpha&HFF&}llah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.95,0:00:45.00,Sub,,0,0,0,,Semoga Al{\alpha&HFF&}lah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.00,0:00:45.05,Sub,,0,0,0,,Semoga All{\alpha&HFF&}ah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.05,0:00:45.10,Sub,,0,0,0,,Semoga Alla{\alpha&HFF&}h memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.10,0:00:45.15,Sub,,0,0,0,,Semoga Allah{\alpha&HFF&} memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.15,0:00:45.25,Sub,,0,0,0,,Semoga Allah m{\alpha&HFF&}emberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.25,0:00:45.30,Sub,,0,0,0,,Semoga Allah me{\alpha&HFF&}mberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.30,0:00:45.35,Sub,,0,0,0,,Semoga Allah mem{\alpha&HFF&}berkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.35,0:00:45.40,Sub,,0,0,0,,Semoga Allah memb{\alpha&HFF&}erkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.40,0:00:45.45,Sub,,0,0,0,,Semoga Allah membe{\alpha&HFF&}rkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.45,0:00:45.50,Sub,,0,0,0,,Semoga Allah member{\alpha&HFF&}katimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.50,0:00:45.55,Sub,,0,0,0,,Semoga Allah memberk{\alpha&HFF&}atimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.55,0:00:45.60,Sub,,0,0,0,,Semoga Allah memberka{\alpha&HFF&}timu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.60,0:00:45.65,Sub,,0,0,0,,Semoga Allah memberkat{\alpha&HFF&}imu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.65,0:00:45.70,Sub,,0,0,0,,Semoga Allah memberkati{\alpha&HFF&}mu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.70,0:00:45.75,Sub,,0,0,0,,Semoga Allah memberkatim{\alpha&HFF&}u pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.75,0:00:45.80,Sub,,0,0,0,,Semoga Allah memberkatimu{\alpha&HFF&} pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.80,0:00:45.90,Sub,,0,0,0,,Semoga Allah memberkatimu p{\alpha&HFF&}ada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.90,0:00:45.95,Sub,,0,0,0,,Semoga Allah memberkatimu pa{\alpha&HFF&}da keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.95,0:00:46.00,Sub,,0,0,0,,Semoga Allah memberkatimu pad{\alpha&HFF&}a keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.00,0:00:46.05,Sub,,0,0,0,,Semoga Allah memberkatimu pada{\alpha&HFF&} keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.05,0:00:46.15,Sub,,0,0,0,,Semoga Allah memberkatimu pada k{\alpha&HFF&}eluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Semoga Allah memberkatimu pada ke{\alpha&HFF&}luarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.20,0:00:46.25,Sub,,0,0,0,,Semoga Allah memberkatimu pada kel{\alpha&HFF&}uarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.25,0:00:46.30,Sub,,0,0,0,,Semoga Allah memberkatimu pada kelu{\alpha&HFF&}arga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.30,0:00:46.35,Sub,,0,0,0,,Semoga Allah memberkatimu pada kelua{\alpha&HFF&}rga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.35,0:00:46.40,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluar{\alpha&HFF&}ga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.40,0:00:46.45,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarg{\alpha&HFF&}a dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga{\alpha&HFF&} dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.50,0:00:46.60,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga d{\alpha&HFF&}an hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.60,0:00:46.65,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga da{\alpha&HFF&}n hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.65,0:00:46.70,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan{\alpha&HFF&} hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.70,0:00:46.80,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan h{\alpha&HFF&}artamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.80,0:00:46.85,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan ha{\alpha&HFF&}rtamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.85,0:00:46.90,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan har{\alpha&HFF&}tamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.90,0:00:46.95,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hart{\alpha&HFF&}amu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.95,0:00:47.00,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan harta{\alpha&HFF&}mu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.00,0:00:47.05,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartam{\alpha&HFF&}u. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.05,0:00:47.10,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu{\alpha&HFF&}. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.10,0:00:47.15,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu.{\alpha&HFF&} Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.15,0:00:47.25,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. T{\alpha&HFF&}unjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.25,0:00:47.30,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tu{\alpha&HFF&}njukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tun{\alpha&HFF&}jukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.35,0:00:47.40,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunj{\alpha&HFF&}ukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.40,0:00:47.45,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunju{\alpha&HFF&}kkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjuk{\alpha&HFF&}kan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.50,0:00:47.55,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukk{\alpha&HFF&}an aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.55,0:00:47.60,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukka{\alpha&HFF&}n aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.60,0:00:47.65,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan{\alpha&HFF&} aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.65,0:00:47.75,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan a{\alpha&HFF&}ku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.75,0:00:47.80,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan ak{\alpha&HFF&}u jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.80,0:00:47.85,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku{\alpha&HFF&} jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.85,0:00:47.95,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku j{\alpha&HFF&}alan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.95,0:00:48.00,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku ja{\alpha&HFF&}lan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.00,0:00:48.05,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jal{\alpha&HFF&}an ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.05,0:00:48.10,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jala{\alpha&HFF&}n ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.10,0:00:48.15,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan{\alpha&HFF&} ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.15,0:00:48.25,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan k{\alpha&HFF&}e pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.25,0:00:48.30,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke{\alpha&HFF&} pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.30,0:00:48.40,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke p{\alpha&HFF&}asar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.40,0:00:48.45,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pa{\alpha&HFF&}sar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.45,0:00:48.50,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pas{\alpha&HFF&}ar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.50,0:00:48.55,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasa{\alpha&HFF&}r. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.55,0:00:48.60,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar{\alpha&HFF&}. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.60,0:00:48.65,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar.{\alpha&HFF&} Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.65,0:00:48.75,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. H{\alpha&HFF&}adis riwayat Bukhari.
+Dialogue: 0,0:00:48.75,0:00:48.80,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Ha{\alpha&HFF&}dis riwayat Bukhari.
+Dialogue: 0,0:00:48.80,0:00:48.85,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Had{\alpha&HFF&}is riwayat Bukhari.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadi{\alpha&HFF&}s riwayat Bukhari.
+Dialogue: 0,0:00:48.90,0:00:48.95,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis{\alpha&HFF&} riwayat Bukhari.
+Dialogue: 0,0:00:48.95,0:00:49.05,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis r{\alpha&HFF&}iwayat Bukhari.
+Dialogue: 0,0:00:49.05,0:00:49.10,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis ri{\alpha&HFF&}wayat Bukhari.
+Dialogue: 0,0:00:49.10,0:00:49.15,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riw{\alpha&HFF&}ayat Bukhari.
+Dialogue: 0,0:00:49.15,0:00:49.20,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwa{\alpha&HFF&}yat Bukhari.
+Dialogue: 0,0:00:49.20,0:00:49.25,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riway{\alpha&HFF&}at Bukhari.
+Dialogue: 0,0:00:49.25,0:00:49.30,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwaya{\alpha&HFF&}t Bukhari.
+Dialogue: 0,0:00:49.30,0:00:49.35,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat{\alpha&HFF&} Bukhari.
+Dialogue: 0,0:00:49.35,0:00:49.45,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat B{\alpha&HFF&}ukhari.
+Dialogue: 0,0:00:49.45,0:00:49.50,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bu{\alpha&HFF&}khari.
+Dialogue: 0,0:00:49.50,0:00:49.55,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Buk{\alpha&HFF&}hari.
+Dialogue: 0,0:00:49.55,0:00:49.60,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukh{\alpha&HFF&}ari.
+Dialogue: 0,0:00:49.60,0:00:49.65,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukha{\alpha&HFF&}ri.
+Dialogue: 0,0:00:49.65,0:00:49.70,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhar{\alpha&HFF&}i.
+Dialogue: 0,0:00:49.70,0:00:49.75,Sub,,0,0,0,,Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari{\alpha&HFF&}.
+Dialogue: 0,0:00:49.75,0:00:53.48,Sub,,0,0,0,,{\fad(0,180)}Semoga Allah memberkatimu pada keluarga dan hartamu. Tunjukkan aku jalan ke pasar. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:54.35,0:00:54.39,Sub,,0,0,0,,B{\alpha&HFF&}erdikari dan bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.39,0:00:54.44,Sub,,0,0,0,,Be{\alpha&HFF&}rdikari dan bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.44,0:00:54.48,Sub,,0,0,0,,Ber{\alpha&HFF&}dikari dan bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.48,0:00:54.52,Sub,,0,0,0,,Berd{\alpha&HFF&}ikari dan bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.52,0:00:54.56,Sub,,0,0,0,,Berdi{\alpha&HFF&}kari dan bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.56,0:00:54.61,Sub,,0,0,0,,Berdik{\alpha&HFF&}ari dan bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.61,0:00:54.65,Sub,,0,0,0,,Berdika{\alpha&HFF&}ri dan bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.65,0:00:54.69,Sub,,0,0,0,,Berdikar{\alpha&HFF&}i dan bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.69,0:00:54.73,Sub,,0,0,0,,Berdikari{\alpha&HFF&} dan bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.73,0:00:54.82,Sub,,0,0,0,,Berdikari d{\alpha&HFF&}an bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.82,0:00:54.86,Sub,,0,0,0,,Berdikari da{\alpha&HFF&}n bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.86,0:00:54.90,Sub,,0,0,0,,Berdikari dan{\alpha&HFF&} bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.90,0:00:54.99,Sub,,0,0,0,,Berdikari dan b{\alpha&HFF&}ekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:54.99,0:00:55.03,Sub,,0,0,0,,Berdikari dan be{\alpha&HFF&}kerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:55.03,0:00:55.07,Sub,,0,0,0,,Berdikari dan bek{\alpha&HFF&}erja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:55.07,0:00:55.12,Sub,,0,0,0,,Berdikari dan beke{\alpha&HFF&}rja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:55.12,0:00:55.16,Sub,,0,0,0,,Berdikari dan beker{\alpha&HFF&}ja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:55.16,0:00:55.20,Sub,,0,0,0,,Berdikari dan bekerj{\alpha&HFF&}a keras ialah satu kemuliaan.
+Dialogue: 0,0:00:55.20,0:00:55.24,Sub,,0,0,0,,Berdikari dan bekerja{\alpha&HFF&} keras ialah satu kemuliaan.
+Dialogue: 0,0:00:55.24,0:00:55.33,Sub,,0,0,0,,Berdikari dan bekerja k{\alpha&HFF&}eras ialah satu kemuliaan.
+Dialogue: 0,0:00:55.33,0:00:55.37,Sub,,0,0,0,,Berdikari dan bekerja ke{\alpha&HFF&}ras ialah satu kemuliaan.
+Dialogue: 0,0:00:55.37,0:00:55.41,Sub,,0,0,0,,Berdikari dan bekerja ker{\alpha&HFF&}as ialah satu kemuliaan.
+Dialogue: 0,0:00:55.41,0:00:55.46,Sub,,0,0,0,,Berdikari dan bekerja kera{\alpha&HFF&}s ialah satu kemuliaan.
+Dialogue: 0,0:00:55.46,0:00:55.50,Sub,,0,0,0,,Berdikari dan bekerja keras{\alpha&HFF&} ialah satu kemuliaan.
+Dialogue: 0,0:00:55.50,0:00:55.58,Sub,,0,0,0,,Berdikari dan bekerja keras i{\alpha&HFF&}alah satu kemuliaan.
+Dialogue: 0,0:00:55.58,0:00:55.63,Sub,,0,0,0,,Berdikari dan bekerja keras ia{\alpha&HFF&}lah satu kemuliaan.
+Dialogue: 0,0:00:55.63,0:00:55.67,Sub,,0,0,0,,Berdikari dan bekerja keras ial{\alpha&HFF&}ah satu kemuliaan.
+Dialogue: 0,0:00:55.67,0:00:55.71,Sub,,0,0,0,,Berdikari dan bekerja keras iala{\alpha&HFF&}h satu kemuliaan.
+Dialogue: 0,0:00:55.71,0:00:55.75,Sub,,0,0,0,,Berdikari dan bekerja keras ialah{\alpha&HFF&} satu kemuliaan.
+Dialogue: 0,0:00:55.75,0:00:55.84,Sub,,0,0,0,,Berdikari dan bekerja keras ialah s{\alpha&HFF&}atu kemuliaan.
+Dialogue: 0,0:00:55.84,0:00:55.88,Sub,,0,0,0,,Berdikari dan bekerja keras ialah sa{\alpha&HFF&}tu kemuliaan.
+Dialogue: 0,0:00:55.88,0:00:55.92,Sub,,0,0,0,,Berdikari dan bekerja keras ialah sat{\alpha&HFF&}u kemuliaan.
+Dialogue: 0,0:00:55.92,0:00:55.97,Sub,,0,0,0,,Berdikari dan bekerja keras ialah satu{\alpha&HFF&} kemuliaan.
+Dialogue: 0,0:00:55.97,0:00:56.05,Sub,,0,0,0,,Berdikari dan bekerja keras ialah satu k{\alpha&HFF&}emuliaan.
+Dialogue: 0,0:00:56.05,0:00:56.10,Sub,,0,0,0,,Berdikari dan bekerja keras ialah satu ke{\alpha&HFF&}muliaan.
+Dialogue: 0,0:00:56.10,0:00:56.14,Sub,,0,0,0,,Berdikari dan bekerja keras ialah satu kem{\alpha&HFF&}uliaan.
+Dialogue: 0,0:00:56.14,0:00:56.18,Sub,,0,0,0,,Berdikari dan bekerja keras ialah satu kemu{\alpha&HFF&}liaan.
+Dialogue: 0,0:00:56.18,0:00:56.22,Sub,,0,0,0,,Berdikari dan bekerja keras ialah satu kemul{\alpha&HFF&}iaan.
+Dialogue: 0,0:00:56.22,0:00:56.27,Sub,,0,0,0,,Berdikari dan bekerja keras ialah satu kemuli{\alpha&HFF&}aan.
+Dialogue: 0,0:00:56.27,0:00:56.31,Sub,,0,0,0,,Berdikari dan bekerja keras ialah satu kemulia{\alpha&HFF&}an.
+Dialogue: 0,0:00:56.31,0:00:56.35,Sub,,0,0,0,,Berdikari dan bekerja keras ialah satu kemuliaa{\alpha&HFF&}n.
+Dialogue: 0,0:00:56.35,0:00:56.39,Sub,,0,0,0,,Berdikari dan bekerja keras ialah satu kemuliaan{\alpha&HFF&}.
+Dialogue: 0,0:00:56.39,0:00:58.20,Sub,,0,0,0,,{\fad(0,180)}Berdikari dan bekerja keras ialah satu kemuliaan.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

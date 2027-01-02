@@ -1,4 +1,6 @@
 """Produksi berurutan seluruh episode seri, lalu arsipkan ke DAFTAR-VIDEO dan commit + push per episode.
+Setiap episode otomatis mendapat: narasi AI bahasa Inggris + subtitle Melayu mengetik, cover 9:16, caption + hashtag EN,
+poster daftar, dan ARSIP.html. Unggah ke halaman arsip claude.ai: lihat ANIMASI/narasi/NARASI.md."""
 Pakai: python3 batch.py [nomor_awal] [nomor_akhir]"""
 import os, re, sys, shutil, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -23,6 +25,12 @@ for ep in EPISODES:
     out = os.path.join(SCR, f"ep{n:02d}")
     os.makedirs(folder, exist_ok=True)
     shutil.copy(os.path.join(out, "video.mp4"), vid)
+    # narasi AI bahasa Inggeris + subtitle Melayu mengetik (wajib untuk setiap episode; lihat ANIMASI/narasi/NARASI.md)
+    sys.path.insert(0, os.path.join(REPO, "ANIMASI", "narasi"))
+    from jalankan import lines_seri
+    from inti import narasikan
+    _, lewat = narasikan(vid, lines_seri(n), margin_v=120, kotak=True, asli=os.path.join(out, "video.mp4"))
+    if lewat: print(f"  perhatian: {lewat} baris narasi melebihi slot, pendekkan teksnya", flush=True)
     shutil.copy(os.path.join(out, "cover.png"), os.path.join(folder, f"{n:02d}_cover_9x16.png"))
     shutil.copy(os.path.join(out, "caption.txt"), os.path.join(folder, f"{n:02d}_caption_EN.txt"))
     os.makedirs(os.path.join(folder, "_skrip"), exist_ok=True)

@@ -1,0 +1,608 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,M{\alpha&HFF&}eninggalkan kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.15,0:00:00.19,Sub,,0,0,0,,Me{\alpha&HFF&}ninggalkan kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.19,0:00:00.24,Sub,,0,0,0,,Men{\alpha&HFF&}inggalkan kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.24,0:00:00.28,Sub,,0,0,0,,Meni{\alpha&HFF&}nggalkan kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.28,0:00:00.33,Sub,,0,0,0,,Menin{\alpha&HFF&}ggalkan kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.33,0:00:00.37,Sub,,0,0,0,,Mening{\alpha&HFF&}galkan kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.37,0:00:00.42,Sub,,0,0,0,,Meningg{\alpha&HFF&}alkan kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.42,0:00:00.46,Sub,,0,0,0,,Meningga{\alpha&HFF&}lkan kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.46,0:00:00.51,Sub,,0,0,0,,Meninggal{\alpha&HFF&}kan kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.51,0:00:00.55,Sub,,0,0,0,,Meninggalk{\alpha&HFF&}an kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.55,0:00:00.60,Sub,,0,0,0,,Meninggalka{\alpha&HFF&}n kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.60,0:00:00.64,Sub,,0,0,0,,Meninggalkan{\alpha&HFF&} kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.64,0:00:00.73,Sub,,0,0,0,,Meninggalkan k{\alpha&HFF&}emewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.73,0:00:00.78,Sub,,0,0,0,,Meninggalkan ke{\alpha&HFF&}mewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.78,0:00:00.82,Sub,,0,0,0,,Meninggalkan kem{\alpha&HFF&}ewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.82,0:00:00.87,Sub,,0,0,0,,Meninggalkan keme{\alpha&HFF&}wahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.87,0:00:00.91,Sub,,0,0,0,,Meninggalkan kemew{\alpha&HFF&}ahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.91,0:00:00.96,Sub,,0,0,0,,Meninggalkan kemewa{\alpha&HFF&}han demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.96,0:00:01.00,Sub,,0,0,0,,Meninggalkan kemewah{\alpha&HFF&}an demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.00,0:00:01.05,Sub,,0,0,0,,Meninggalkan kemewaha{\alpha&HFF&}n demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.05,0:00:01.09,Sub,,0,0,0,,Meninggalkan kemewahan{\alpha&HFF&} demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.09,0:00:01.18,Sub,,0,0,0,,Meninggalkan kemewahan d{\alpha&HFF&}emi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.18,0:00:01.23,Sub,,0,0,0,,Meninggalkan kemewahan de{\alpha&HFF&}mi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.23,0:00:01.27,Sub,,0,0,0,,Meninggalkan kemewahan dem{\alpha&HFF&}i Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.27,0:00:01.32,Sub,,0,0,0,,Meninggalkan kemewahan demi{\alpha&HFF&} Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.32,0:00:01.41,Sub,,0,0,0,,Meninggalkan kemewahan demi A{\alpha&HFF&}llah dan Rasul-Nya.
+Dialogue: 0,0:00:01.41,0:00:01.45,Sub,,0,0,0,,Meninggalkan kemewahan demi Al{\alpha&HFF&}lah dan Rasul-Nya.
+Dialogue: 0,0:00:01.45,0:00:01.50,Sub,,0,0,0,,Meninggalkan kemewahan demi All{\alpha&HFF&}ah dan Rasul-Nya.
+Dialogue: 0,0:00:01.50,0:00:01.54,Sub,,0,0,0,,Meninggalkan kemewahan demi Alla{\alpha&HFF&}h dan Rasul-Nya.
+Dialogue: 0,0:00:01.54,0:00:01.59,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah{\alpha&HFF&} dan Rasul-Nya.
+Dialogue: 0,0:00:01.59,0:00:01.68,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah d{\alpha&HFF&}an Rasul-Nya.
+Dialogue: 0,0:00:01.68,0:00:01.72,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah da{\alpha&HFF&}n Rasul-Nya.
+Dialogue: 0,0:00:01.72,0:00:01.77,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah dan{\alpha&HFF&} Rasul-Nya.
+Dialogue: 0,0:00:01.77,0:00:01.86,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah dan R{\alpha&HFF&}asul-Nya.
+Dialogue: 0,0:00:01.86,0:00:01.90,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah dan Ra{\alpha&HFF&}sul-Nya.
+Dialogue: 0,0:00:01.90,0:00:01.95,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah dan Ras{\alpha&HFF&}ul-Nya.
+Dialogue: 0,0:00:01.95,0:00:01.99,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah dan Rasu{\alpha&HFF&}l-Nya.
+Dialogue: 0,0:00:01.99,0:00:02.04,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah dan Rasul{\alpha&HFF&}-Nya.
+Dialogue: 0,0:00:02.04,0:00:02.08,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah dan Rasul-{\alpha&HFF&}Nya.
+Dialogue: 0,0:00:02.08,0:00:02.13,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah dan Rasul-N{\alpha&HFF&}ya.
+Dialogue: 0,0:00:02.13,0:00:02.17,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah dan Rasul-Ny{\alpha&HFF&}a.
+Dialogue: 0,0:00:02.17,0:00:02.22,Sub,,0,0,0,,Meninggalkan kemewahan demi Allah dan Rasul-Nya{\alpha&HFF&}.
+Dialogue: 0,0:00:02.22,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Meninggalkan kemewahan demi Allah dan Rasul-Nya.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,M{\alpha&HFF&}us'ab bin Umair, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Mu{\alpha&HFF&}s'ab bin Umair, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Mus{\alpha&HFF&}'ab bin Umair, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Mus'{\alpha&HFF&}ab bin Umair, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Mus'a{\alpha&HFF&}b bin Umair, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Mus'ab{\alpha&HFF&} bin Umair, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:03.70,0:00:03.80,Sub,,0,0,0,,Mus'ab b{\alpha&HFF&}in Umair, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Mus'ab bi{\alpha&HFF&}n Umair, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:03.85,0:00:03.90,Sub,,0,0,0,,Mus'ab bin{\alpha&HFF&} Umair, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:03.90,0:00:04.00,Sub,,0,0,0,,Mus'ab bin U{\alpha&HFF&}mair, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Mus'ab bin Um{\alpha&HFF&}air, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.05,0:00:04.10,Sub,,0,0,0,,Mus'ab bin Uma{\alpha&HFF&}ir, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.10,0:00:04.15,Sub,,0,0,0,,Mus'ab bin Umai{\alpha&HFF&}r, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Mus'ab bin Umair{\alpha&HFF&}, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Mus'ab bin Umair,{\alpha&HFF&} radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.25,0:00:04.35,Sub,,0,0,0,,Mus'ab bin Umair, r{\alpha&HFF&}adhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Mus'ab bin Umair, ra{\alpha&HFF&}dhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Mus'ab bin Umair, rad{\alpha&HFF&}hiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.45,0:00:04.50,Sub,,0,0,0,,Mus'ab bin Umair, radh{\alpha&HFF&}iallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.50,0:00:04.55,Sub,,0,0,0,,Mus'ab bin Umair, radhi{\alpha&HFF&}allahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Mus'ab bin Umair, radhia{\alpha&HFF&}llahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Mus'ab bin Umair, radhial{\alpha&HFF&}lahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Mus'ab bin Umair, radhiall{\alpha&HFF&}ahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Mus'ab bin Umair, radhialla{\alpha&HFF&}hu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Mus'ab bin Umair, radhiallah{\alpha&HFF&}u anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu{\alpha&HFF&} anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.85,0:00:04.95,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu a{\alpha&HFF&}nhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu an{\alpha&HFF&}hu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anh{\alpha&HFF&}u. Duta pertama ke Madinah.
+Dialogue: 0,0:00:05.05,0:00:05.10,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu{\alpha&HFF&}. Duta pertama ke Madinah.
+Dialogue: 0,0:00:05.10,0:00:05.15,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu.{\alpha&HFF&} Duta pertama ke Madinah.
+Dialogue: 0,0:00:05.15,0:00:05.25,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. D{\alpha&HFF&}uta pertama ke Madinah.
+Dialogue: 0,0:00:05.25,0:00:05.30,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Du{\alpha&HFF&}ta pertama ke Madinah.
+Dialogue: 0,0:00:05.30,0:00:05.35,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Dut{\alpha&HFF&}a pertama ke Madinah.
+Dialogue: 0,0:00:05.35,0:00:05.40,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta{\alpha&HFF&} pertama ke Madinah.
+Dialogue: 0,0:00:05.40,0:00:05.50,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta p{\alpha&HFF&}ertama ke Madinah.
+Dialogue: 0,0:00:05.50,0:00:05.55,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pe{\alpha&HFF&}rtama ke Madinah.
+Dialogue: 0,0:00:05.55,0:00:05.60,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta per{\alpha&HFF&}tama ke Madinah.
+Dialogue: 0,0:00:05.60,0:00:05.65,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pert{\alpha&HFF&}ama ke Madinah.
+Dialogue: 0,0:00:05.65,0:00:05.70,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta perta{\alpha&HFF&}ma ke Madinah.
+Dialogue: 0,0:00:05.70,0:00:05.75,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pertam{\alpha&HFF&}a ke Madinah.
+Dialogue: 0,0:00:05.75,0:00:05.80,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pertama{\alpha&HFF&} ke Madinah.
+Dialogue: 0,0:00:05.80,0:00:05.90,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pertama k{\alpha&HFF&}e Madinah.
+Dialogue: 0,0:00:05.90,0:00:05.95,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pertama ke{\alpha&HFF&} Madinah.
+Dialogue: 0,0:00:05.95,0:00:06.05,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pertama ke M{\alpha&HFF&}adinah.
+Dialogue: 0,0:00:06.05,0:00:06.10,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pertama ke Ma{\alpha&HFF&}dinah.
+Dialogue: 0,0:00:06.10,0:00:06.15,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pertama ke Mad{\alpha&HFF&}inah.
+Dialogue: 0,0:00:06.15,0:00:06.20,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pertama ke Madi{\alpha&HFF&}nah.
+Dialogue: 0,0:00:06.20,0:00:06.25,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pertama ke Madin{\alpha&HFF&}ah.
+Dialogue: 0,0:00:06.25,0:00:06.30,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pertama ke Madina{\alpha&HFF&}h.
+Dialogue: 0,0:00:06.30,0:00:06.35,Sub,,0,0,0,,Mus'ab bin Umair, radhiallahu anhu. Duta pertama ke Madinah{\alpha&HFF&}.
+Dialogue: 0,0:00:06.35,0:00:08.51,Sub,,0,0,0,,{\fad(0,180)}Mus'ab bin Umair, radhiallahu anhu. Duta pertama ke Madinah.
+Dialogue: 0,0:00:08.50,0:00:08.54,Sub,,0,0,0,,M{\alpha&HFF&}us'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:08.54,0:00:08.59,Sub,,0,0,0,,Mu{\alpha&HFF&}s'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:08.59,0:00:08.63,Sub,,0,0,0,,Mus{\alpha&HFF&}'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:08.63,0:00:08.67,Sub,,0,0,0,,Mus'{\alpha&HFF&}ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:08.67,0:00:08.72,Sub,,0,0,0,,Mus'a{\alpha&HFF&}b ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:08.72,0:00:08.76,Sub,,0,0,0,,Mus'ab{\alpha&HFF&} ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:08.76,0:00:08.85,Sub,,0,0,0,,Mus'ab i{\alpha&HFF&}alah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:08.85,0:00:08.89,Sub,,0,0,0,,Mus'ab ia{\alpha&HFF&}lah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:08.89,0:00:08.94,Sub,,0,0,0,,Mus'ab ial{\alpha&HFF&}ah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:08.94,0:00:08.98,Sub,,0,0,0,,Mus'ab iala{\alpha&HFF&}h pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:08.98,0:00:09.02,Sub,,0,0,0,,Mus'ab ialah{\alpha&HFF&} pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.02,0:00:09.11,Sub,,0,0,0,,Mus'ab ialah p{\alpha&HFF&}emuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.11,0:00:09.15,Sub,,0,0,0,,Mus'ab ialah pe{\alpha&HFF&}muda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.15,0:00:09.20,Sub,,0,0,0,,Mus'ab ialah pem{\alpha&HFF&}uda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.20,0:00:09.24,Sub,,0,0,0,,Mus'ab ialah pemu{\alpha&HFF&}da Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.24,0:00:09.28,Sub,,0,0,0,,Mus'ab ialah pemud{\alpha&HFF&}a Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.28,0:00:09.33,Sub,,0,0,0,,Mus'ab ialah pemuda{\alpha&HFF&} Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.33,0:00:09.41,Sub,,0,0,0,,Mus'ab ialah pemuda M{\alpha&HFF&}akkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.41,0:00:09.46,Sub,,0,0,0,,Mus'ab ialah pemuda Ma{\alpha&HFF&}kkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.46,0:00:09.50,Sub,,0,0,0,,Mus'ab ialah pemuda Mak{\alpha&HFF&}kah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.50,0:00:09.54,Sub,,0,0,0,,Mus'ab ialah pemuda Makk{\alpha&HFF&}ah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.54,0:00:09.59,Sub,,0,0,0,,Mus'ab ialah pemuda Makka{\alpha&HFF&}h yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.59,0:00:09.63,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah{\alpha&HFF&} yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.63,0:00:09.72,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah y{\alpha&HFF&}ang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.72,0:00:09.76,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah ya{\alpha&HFF&}ng hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.76,0:00:09.81,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yan{\alpha&HFF&}g hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.81,0:00:09.85,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang{\alpha&HFF&} hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.85,0:00:09.94,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang h{\alpha&HFF&}idup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.94,0:00:09.98,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hi{\alpha&HFF&}dup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:09.98,0:00:10.02,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hid{\alpha&HFF&}up mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.02,0:00:10.07,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidu{\alpha&HFF&}p mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.07,0:00:10.11,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup{\alpha&HFF&} mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.11,0:00:10.20,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup m{\alpha&HFF&}ewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.20,0:00:10.24,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup me{\alpha&HFF&}wah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.24,0:00:10.29,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mew{\alpha&HFF&}ah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.29,0:00:10.33,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewa{\alpha&HFF&}h dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.33,0:00:10.37,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah{\alpha&HFF&} dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.37,0:00:10.46,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah d{\alpha&HFF&}an terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.46,0:00:10.50,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah da{\alpha&HFF&}n terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan{\alpha&HFF&} terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.55,0:00:10.63,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan t{\alpha&HFF&}erkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.63,0:00:10.68,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan te{\alpha&HFF&}rkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.68,0:00:10.72,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan ter{\alpha&HFF&}kenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.72,0:00:10.76,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terk{\alpha&HFF&}enal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.76,0:00:10.81,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terke{\alpha&HFF&}nal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.81,0:00:10.85,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terken{\alpha&HFF&}al dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.85,0:00:10.89,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkena{\alpha&HFF&}l dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.89,0:00:10.94,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal{\alpha&HFF&} dengan pakaiannya yang indah.
+Dialogue: 0,0:00:10.94,0:00:11.03,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal d{\alpha&HFF&}engan pakaiannya yang indah.
+Dialogue: 0,0:00:11.03,0:00:11.07,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal de{\alpha&HFF&}ngan pakaiannya yang indah.
+Dialogue: 0,0:00:11.07,0:00:11.11,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal den{\alpha&HFF&}gan pakaiannya yang indah.
+Dialogue: 0,0:00:11.11,0:00:11.16,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal deng{\alpha&HFF&}an pakaiannya yang indah.
+Dialogue: 0,0:00:11.16,0:00:11.20,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal denga{\alpha&HFF&}n pakaiannya yang indah.
+Dialogue: 0,0:00:11.20,0:00:11.24,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan{\alpha&HFF&} pakaiannya yang indah.
+Dialogue: 0,0:00:11.24,0:00:11.33,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan p{\alpha&HFF&}akaiannya yang indah.
+Dialogue: 0,0:00:11.33,0:00:11.37,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pa{\alpha&HFF&}kaiannya yang indah.
+Dialogue: 0,0:00:11.37,0:00:11.42,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pak{\alpha&HFF&}aiannya yang indah.
+Dialogue: 0,0:00:11.42,0:00:11.46,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan paka{\alpha&HFF&}iannya yang indah.
+Dialogue: 0,0:00:11.46,0:00:11.50,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakai{\alpha&HFF&}annya yang indah.
+Dialogue: 0,0:00:11.50,0:00:11.55,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaia{\alpha&HFF&}nnya yang indah.
+Dialogue: 0,0:00:11.55,0:00:11.59,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaian{\alpha&HFF&}nya yang indah.
+Dialogue: 0,0:00:11.59,0:00:11.63,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiann{\alpha&HFF&}ya yang indah.
+Dialogue: 0,0:00:11.63,0:00:11.68,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaianny{\alpha&HFF&}a yang indah.
+Dialogue: 0,0:00:11.68,0:00:11.72,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya{\alpha&HFF&} yang indah.
+Dialogue: 0,0:00:11.72,0:00:11.81,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya y{\alpha&HFF&}ang indah.
+Dialogue: 0,0:00:11.81,0:00:11.85,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya ya{\alpha&HFF&}ng indah.
+Dialogue: 0,0:00:11.85,0:00:11.90,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yan{\alpha&HFF&}g indah.
+Dialogue: 0,0:00:11.90,0:00:11.94,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang{\alpha&HFF&} indah.
+Dialogue: 0,0:00:11.94,0:00:12.03,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang i{\alpha&HFF&}ndah.
+Dialogue: 0,0:00:12.03,0:00:12.07,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang in{\alpha&HFF&}dah.
+Dialogue: 0,0:00:12.07,0:00:12.11,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang ind{\alpha&HFF&}ah.
+Dialogue: 0,0:00:12.11,0:00:12.16,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang inda{\alpha&HFF&}h.
+Dialogue: 0,0:00:12.16,0:00:12.20,Sub,,0,0,0,,Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah{\alpha&HFF&}.
+Dialogue: 0,0:00:12.20,0:00:14.31,Sub,,0,0,0,,{\fad(0,180)}Mus'ab ialah pemuda Makkah yang hidup mewah dan terkenal dengan pakaiannya yang indah.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,D{\alpha&HFF&}ia meninggalkan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:15.75,0:00:15.79,Sub,,0,0,0,,Di{\alpha&HFF&}a meninggalkan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:15.79,0:00:15.84,Sub,,0,0,0,,Dia{\alpha&HFF&} meninggalkan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:15.84,0:00:15.93,Sub,,0,0,0,,Dia m{\alpha&HFF&}eninggalkan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:15.93,0:00:15.98,Sub,,0,0,0,,Dia me{\alpha&HFF&}ninggalkan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:15.98,0:00:16.03,Sub,,0,0,0,,Dia men{\alpha&HFF&}inggalkan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.03,0:00:16.08,Sub,,0,0,0,,Dia meni{\alpha&HFF&}nggalkan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.08,0:00:16.12,Sub,,0,0,0,,Dia menin{\alpha&HFF&}ggalkan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.12,0:00:16.17,Sub,,0,0,0,,Dia mening{\alpha&HFF&}galkan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.17,0:00:16.22,Sub,,0,0,0,,Dia meningg{\alpha&HFF&}alkan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.22,0:00:16.26,Sub,,0,0,0,,Dia meningga{\alpha&HFF&}lkan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.26,0:00:16.31,Sub,,0,0,0,,Dia meninggal{\alpha&HFF&}kan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.31,0:00:16.36,Sub,,0,0,0,,Dia meninggalk{\alpha&HFF&}an semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.36,0:00:16.40,Sub,,0,0,0,,Dia meninggalka{\alpha&HFF&}n semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.40,0:00:16.45,Sub,,0,0,0,,Dia meninggalkan{\alpha&HFF&} semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.45,0:00:16.55,Sub,,0,0,0,,Dia meninggalkan s{\alpha&HFF&}emua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.55,0:00:16.59,Sub,,0,0,0,,Dia meninggalkan se{\alpha&HFF&}mua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.59,0:00:16.64,Sub,,0,0,0,,Dia meninggalkan sem{\alpha&HFF&}ua kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.64,0:00:16.69,Sub,,0,0,0,,Dia meninggalkan semu{\alpha&HFF&}a kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.69,0:00:16.73,Sub,,0,0,0,,Dia meninggalkan semua{\alpha&HFF&} kemewahan itu demi Islam.
+Dialogue: 0,0:00:16.73,0:00:16.83,Sub,,0,0,0,,Dia meninggalkan semua k{\alpha&HFF&}emewahan itu demi Islam.
+Dialogue: 0,0:00:16.83,0:00:16.87,Sub,,0,0,0,,Dia meninggalkan semua ke{\alpha&HFF&}mewahan itu demi Islam.
+Dialogue: 0,0:00:16.87,0:00:16.92,Sub,,0,0,0,,Dia meninggalkan semua kem{\alpha&HFF&}ewahan itu demi Islam.
+Dialogue: 0,0:00:16.92,0:00:16.97,Sub,,0,0,0,,Dia meninggalkan semua keme{\alpha&HFF&}wahan itu demi Islam.
+Dialogue: 0,0:00:16.97,0:00:17.02,Sub,,0,0,0,,Dia meninggalkan semua kemew{\alpha&HFF&}ahan itu demi Islam.
+Dialogue: 0,0:00:17.02,0:00:17.06,Sub,,0,0,0,,Dia meninggalkan semua kemewa{\alpha&HFF&}han itu demi Islam.
+Dialogue: 0,0:00:17.06,0:00:17.11,Sub,,0,0,0,,Dia meninggalkan semua kemewah{\alpha&HFF&}an itu demi Islam.
+Dialogue: 0,0:00:17.11,0:00:17.16,Sub,,0,0,0,,Dia meninggalkan semua kemewaha{\alpha&HFF&}n itu demi Islam.
+Dialogue: 0,0:00:17.16,0:00:17.20,Sub,,0,0,0,,Dia meninggalkan semua kemewahan{\alpha&HFF&} itu demi Islam.
+Dialogue: 0,0:00:17.20,0:00:17.30,Sub,,0,0,0,,Dia meninggalkan semua kemewahan i{\alpha&HFF&}tu demi Islam.
+Dialogue: 0,0:00:17.30,0:00:17.34,Sub,,0,0,0,,Dia meninggalkan semua kemewahan it{\alpha&HFF&}u demi Islam.
+Dialogue: 0,0:00:17.34,0:00:17.39,Sub,,0,0,0,,Dia meninggalkan semua kemewahan itu{\alpha&HFF&} demi Islam.
+Dialogue: 0,0:00:17.39,0:00:17.49,Sub,,0,0,0,,Dia meninggalkan semua kemewahan itu d{\alpha&HFF&}emi Islam.
+Dialogue: 0,0:00:17.49,0:00:17.53,Sub,,0,0,0,,Dia meninggalkan semua kemewahan itu de{\alpha&HFF&}mi Islam.
+Dialogue: 0,0:00:17.53,0:00:17.58,Sub,,0,0,0,,Dia meninggalkan semua kemewahan itu dem{\alpha&HFF&}i Islam.
+Dialogue: 0,0:00:17.58,0:00:17.63,Sub,,0,0,0,,Dia meninggalkan semua kemewahan itu demi{\alpha&HFF&} Islam.
+Dialogue: 0,0:00:17.63,0:00:17.72,Sub,,0,0,0,,Dia meninggalkan semua kemewahan itu demi I{\alpha&HFF&}slam.
+Dialogue: 0,0:00:17.72,0:00:17.77,Sub,,0,0,0,,Dia meninggalkan semua kemewahan itu demi Is{\alpha&HFF&}lam.
+Dialogue: 0,0:00:17.77,0:00:17.81,Sub,,0,0,0,,Dia meninggalkan semua kemewahan itu demi Isl{\alpha&HFF&}am.
+Dialogue: 0,0:00:17.81,0:00:17.86,Sub,,0,0,0,,Dia meninggalkan semua kemewahan itu demi Isla{\alpha&HFF&}m.
+Dialogue: 0,0:00:17.86,0:00:17.91,Sub,,0,0,0,,Dia meninggalkan semua kemewahan itu demi Islam{\alpha&HFF&}.
+Dialogue: 0,0:00:17.91,0:00:19.75,Sub,,0,0,0,,{\fad(0,180)}Dia meninggalkan semua kemewahan itu demi Islam.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:22.95,0:00:23.00,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.00,0:00:23.05,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.05,0:00:23.10,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.10,0:00:23.15,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.15,0:00:23.20,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.20,0:00:23.25,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.25,0:00:23.30,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.30,0:00:23.35,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.35,0:00:23.40,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.40,0:00:23.50,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.50,0:00:23.55,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.55,0:00:23.60,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.60,0:00:23.65,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.65,0:00:23.70,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.70,0:00:23.75,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.75,0:00:23.80,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.80,0:00:23.85,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.85,0:00:23.90,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.90,0:00:23.95,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:23.95,0:00:24.05,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.05,0:00:24.10,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.10,0:00:24.15,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.15,0:00:24.20,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.20,0:00:24.25,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.25,0:00:24.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.30,0:00:24.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.40,0:00:24.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.45,0:00:24.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.50,0:00:24.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.55,0:00:24.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.60,0:00:24.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.65,0:00:24.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.70,0:00:24.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.75,0:00:24.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam m{\alpha&HFF&}engutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.85,0:00:24.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam me{\alpha&HFF&}ngutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.90,0:00:24.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam men{\alpha&HFF&}gutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:24.95,0:00:25.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam meng{\alpha&HFF&}utusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.00,0:00:25.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengu{\alpha&HFF&}tusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.05,0:00:25.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengut{\alpha&HFF&}usnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.10,0:00:25.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutu{\alpha&HFF&}snya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.15,0:00:25.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutus{\alpha&HFF&}nya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.20,0:00:25.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusn{\alpha&HFF&}ya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.25,0:00:25.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusny{\alpha&HFF&}a ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.30,0:00:25.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya{\alpha&HFF&} ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.35,0:00:25.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya k{\alpha&HFF&}e Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.45,0:00:25.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke{\alpha&HFF&} Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.50,0:00:25.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke M{\alpha&HFF&}adinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.60,0:00:25.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Ma{\alpha&HFF&}dinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.65,0:00:25.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Mad{\alpha&HFF&}inah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.70,0:00:25.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madi{\alpha&HFF&}nah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.75,0:00:25.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madin{\alpha&HFF&}ah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.80,0:00:25.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madina{\alpha&HFF&}h untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.85,0:00:25.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah{\alpha&HFF&} untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:25.90,0:00:26.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah u{\alpha&HFF&}ntuk mengajarkan al-Quran.
+Dialogue: 0,0:00:26.00,0:00:26.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah un{\alpha&HFF&}tuk mengajarkan al-Quran.
+Dialogue: 0,0:00:26.05,0:00:26.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah unt{\alpha&HFF&}uk mengajarkan al-Quran.
+Dialogue: 0,0:00:26.10,0:00:26.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untu{\alpha&HFF&}k mengajarkan al-Quran.
+Dialogue: 0,0:00:26.15,0:00:26.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk{\alpha&HFF&} mengajarkan al-Quran.
+Dialogue: 0,0:00:26.20,0:00:26.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk m{\alpha&HFF&}engajarkan al-Quran.
+Dialogue: 0,0:00:26.30,0:00:26.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk me{\alpha&HFF&}ngajarkan al-Quran.
+Dialogue: 0,0:00:26.35,0:00:26.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk men{\alpha&HFF&}gajarkan al-Quran.
+Dialogue: 0,0:00:26.40,0:00:26.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk meng{\alpha&HFF&}ajarkan al-Quran.
+Dialogue: 0,0:00:26.45,0:00:26.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk menga{\alpha&HFF&}jarkan al-Quran.
+Dialogue: 0,0:00:26.50,0:00:26.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengaj{\alpha&HFF&}arkan al-Quran.
+Dialogue: 0,0:00:26.55,0:00:26.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengaja{\alpha&HFF&}rkan al-Quran.
+Dialogue: 0,0:00:26.60,0:00:26.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajar{\alpha&HFF&}kan al-Quran.
+Dialogue: 0,0:00:26.65,0:00:26.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajark{\alpha&HFF&}an al-Quran.
+Dialogue: 0,0:00:26.70,0:00:26.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarka{\alpha&HFF&}n al-Quran.
+Dialogue: 0,0:00:26.75,0:00:26.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan{\alpha&HFF&} al-Quran.
+Dialogue: 0,0:00:26.80,0:00:26.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan a{\alpha&HFF&}l-Quran.
+Dialogue: 0,0:00:26.90,0:00:26.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al{\alpha&HFF&}-Quran.
+Dialogue: 0,0:00:26.95,0:00:27.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-{\alpha&HFF&}Quran.
+Dialogue: 0,0:00:27.00,0:00:27.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Q{\alpha&HFF&}uran.
+Dialogue: 0,0:00:27.05,0:00:27.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Qu{\alpha&HFF&}ran.
+Dialogue: 0,0:00:27.10,0:00:27.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Qur{\alpha&HFF&}an.
+Dialogue: 0,0:00:27.15,0:00:27.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Qura{\alpha&HFF&}n.
+Dialogue: 0,0:00:27.20,0:00:27.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran{\alpha&HFF&}.
+Dialogue: 0,0:00:27.25,0:00:30.06,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam mengutusnya ke Madinah untuk mengajarkan al-Quran.
+Dialogue: 0,0:00:30.10,0:00:30.15,Sub,,0,0,0,,M{\alpha&HFF&}elalui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.15,0:00:30.20,Sub,,0,0,0,,Me{\alpha&HFF&}lalui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.20,0:00:30.25,Sub,,0,0,0,,Mel{\alpha&HFF&}alui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.25,0:00:30.30,Sub,,0,0,0,,Mela{\alpha&HFF&}lui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.30,0:00:30.35,Sub,,0,0,0,,Melal{\alpha&HFF&}ui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.35,0:00:30.40,Sub,,0,0,0,,Melalu{\alpha&HFF&}i dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.40,0:00:30.45,Sub,,0,0,0,,Melalui{\alpha&HFF&} dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.45,0:00:30.55,Sub,,0,0,0,,Melalui d{\alpha&HFF&}akwahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.55,0:00:30.60,Sub,,0,0,0,,Melalui da{\alpha&HFF&}kwahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.60,0:00:30.65,Sub,,0,0,0,,Melalui dak{\alpha&HFF&}wahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.65,0:00:30.70,Sub,,0,0,0,,Melalui dakw{\alpha&HFF&}ahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.70,0:00:30.75,Sub,,0,0,0,,Melalui dakwa{\alpha&HFF&}hnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.75,0:00:30.80,Sub,,0,0,0,,Melalui dakwah{\alpha&HFF&}nya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.80,0:00:30.85,Sub,,0,0,0,,Melalui dakwahn{\alpha&HFF&}ya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.85,0:00:30.90,Sub,,0,0,0,,Melalui dakwahny{\alpha&HFF&}a, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.90,0:00:30.95,Sub,,0,0,0,,Melalui dakwahnya{\alpha&HFF&}, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:30.95,0:00:31.00,Sub,,0,0,0,,Melalui dakwahnya,{\alpha&HFF&} ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.00,0:00:31.10,Sub,,0,0,0,,Melalui dakwahnya, r{\alpha&HFF&}amai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.10,0:00:31.15,Sub,,0,0,0,,Melalui dakwahnya, ra{\alpha&HFF&}mai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.15,0:00:31.20,Sub,,0,0,0,,Melalui dakwahnya, ram{\alpha&HFF&}ai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.20,0:00:31.25,Sub,,0,0,0,,Melalui dakwahnya, rama{\alpha&HFF&}i penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.25,0:00:31.30,Sub,,0,0,0,,Melalui dakwahnya, ramai{\alpha&HFF&} penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.30,0:00:31.40,Sub,,0,0,0,,Melalui dakwahnya, ramai p{\alpha&HFF&}enduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.40,0:00:31.45,Sub,,0,0,0,,Melalui dakwahnya, ramai pe{\alpha&HFF&}nduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.45,0:00:31.50,Sub,,0,0,0,,Melalui dakwahnya, ramai pen{\alpha&HFF&}duduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.50,0:00:31.55,Sub,,0,0,0,,Melalui dakwahnya, ramai pend{\alpha&HFF&}uduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.55,0:00:31.60,Sub,,0,0,0,,Melalui dakwahnya, ramai pendu{\alpha&HFF&}duk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.60,0:00:31.65,Sub,,0,0,0,,Melalui dakwahnya, ramai pendud{\alpha&HFF&}uk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.65,0:00:31.70,Sub,,0,0,0,,Melalui dakwahnya, ramai pendudu{\alpha&HFF&}k Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.70,0:00:31.75,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk{\alpha&HFF&} Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.75,0:00:31.85,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk M{\alpha&HFF&}adinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.85,0:00:31.90,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Ma{\alpha&HFF&}dinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.90,0:00:31.95,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Mad{\alpha&HFF&}inah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:31.95,0:00:32.00,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madi{\alpha&HFF&}nah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:32.00,0:00:32.05,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madin{\alpha&HFF&}ah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:32.05,0:00:32.10,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madina{\alpha&HFF&}h memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:32.10,0:00:32.15,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah{\alpha&HFF&} memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:32.15,0:00:32.25,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah m{\alpha&HFF&}emeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:32.25,0:00:32.30,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah me{\alpha&HFF&}meluk Islam sebelum hijrah.
+Dialogue: 0,0:00:32.30,0:00:32.35,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah mem{\alpha&HFF&}eluk Islam sebelum hijrah.
+Dialogue: 0,0:00:32.35,0:00:32.40,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah meme{\alpha&HFF&}luk Islam sebelum hijrah.
+Dialogue: 0,0:00:32.40,0:00:32.45,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memel{\alpha&HFF&}uk Islam sebelum hijrah.
+Dialogue: 0,0:00:32.45,0:00:32.50,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memelu{\alpha&HFF&}k Islam sebelum hijrah.
+Dialogue: 0,0:00:32.50,0:00:32.55,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk{\alpha&HFF&} Islam sebelum hijrah.
+Dialogue: 0,0:00:32.55,0:00:32.65,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk I{\alpha&HFF&}slam sebelum hijrah.
+Dialogue: 0,0:00:32.65,0:00:32.70,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Is{\alpha&HFF&}lam sebelum hijrah.
+Dialogue: 0,0:00:32.70,0:00:32.75,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Isl{\alpha&HFF&}am sebelum hijrah.
+Dialogue: 0,0:00:32.75,0:00:32.80,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Isla{\alpha&HFF&}m sebelum hijrah.
+Dialogue: 0,0:00:32.80,0:00:32.85,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam{\alpha&HFF&} sebelum hijrah.
+Dialogue: 0,0:00:32.85,0:00:32.95,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam s{\alpha&HFF&}ebelum hijrah.
+Dialogue: 0,0:00:32.95,0:00:33.00,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam se{\alpha&HFF&}belum hijrah.
+Dialogue: 0,0:00:33.00,0:00:33.05,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam seb{\alpha&HFF&}elum hijrah.
+Dialogue: 0,0:00:33.05,0:00:33.10,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam sebe{\alpha&HFF&}lum hijrah.
+Dialogue: 0,0:00:33.10,0:00:33.15,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam sebel{\alpha&HFF&}um hijrah.
+Dialogue: 0,0:00:33.15,0:00:33.20,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam sebelu{\alpha&HFF&}m hijrah.
+Dialogue: 0,0:00:33.20,0:00:33.25,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum{\alpha&HFF&} hijrah.
+Dialogue: 0,0:00:33.25,0:00:33.35,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum h{\alpha&HFF&}ijrah.
+Dialogue: 0,0:00:33.35,0:00:33.40,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hi{\alpha&HFF&}jrah.
+Dialogue: 0,0:00:33.40,0:00:33.45,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hij{\alpha&HFF&}rah.
+Dialogue: 0,0:00:33.45,0:00:33.50,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hijr{\alpha&HFF&}ah.
+Dialogue: 0,0:00:33.50,0:00:33.55,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hijra{\alpha&HFF&}h.
+Dialogue: 0,0:00:33.55,0:00:33.60,Sub,,0,0,0,,Melalui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah{\alpha&HFF&}.
+Dialogue: 0,0:00:33.60,0:00:35.94,Sub,,0,0,0,,{\fad(0,180)}Melalui dakwahnya, ramai penduduk Madinah memeluk Islam sebelum hijrah.
+Dialogue: 0,0:00:37.30,0:00:37.34,Sub,,0,0,0,,D{\alpha&HFF&}ia gugur syahid di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.34,0:00:37.38,Sub,,0,0,0,,Di{\alpha&HFF&}a gugur syahid di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.38,0:00:37.43,Sub,,0,0,0,,Dia{\alpha&HFF&} gugur syahid di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.43,0:00:37.51,Sub,,0,0,0,,Dia g{\alpha&HFF&}ugur syahid di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.51,0:00:37.55,Sub,,0,0,0,,Dia gu{\alpha&HFF&}gur syahid di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.55,0:00:37.60,Sub,,0,0,0,,Dia gug{\alpha&HFF&}ur syahid di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.60,0:00:37.64,Sub,,0,0,0,,Dia gugu{\alpha&HFF&}r syahid di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.64,0:00:37.68,Sub,,0,0,0,,Dia gugur{\alpha&HFF&} syahid di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.68,0:00:37.77,Sub,,0,0,0,,Dia gugur s{\alpha&HFF&}yahid di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.77,0:00:37.81,Sub,,0,0,0,,Dia gugur sy{\alpha&HFF&}ahid di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.81,0:00:37.85,Sub,,0,0,0,,Dia gugur sya{\alpha&HFF&}hid di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.85,0:00:37.89,Sub,,0,0,0,,Dia gugur syah{\alpha&HFF&}id di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.89,0:00:37.93,Sub,,0,0,0,,Dia gugur syahi{\alpha&HFF&}d di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.93,0:00:37.98,Sub,,0,0,0,,Dia gugur syahid{\alpha&HFF&} di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:37.98,0:00:38.06,Sub,,0,0,0,,Dia gugur syahid d{\alpha&HFF&}i Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.06,0:00:38.10,Sub,,0,0,0,,Dia gugur syahid di{\alpha&HFF&} Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.10,0:00:38.19,Sub,,0,0,0,,Dia gugur syahid di P{\alpha&HFF&}erang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.19,0:00:38.23,Sub,,0,0,0,,Dia gugur syahid di Pe{\alpha&HFF&}rang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.23,0:00:38.27,Sub,,0,0,0,,Dia gugur syahid di Per{\alpha&HFF&}ang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.27,0:00:38.32,Sub,,0,0,0,,Dia gugur syahid di Pera{\alpha&HFF&}ng Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.32,0:00:38.36,Sub,,0,0,0,,Dia gugur syahid di Peran{\alpha&HFF&}g Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.36,0:00:38.40,Sub,,0,0,0,,Dia gugur syahid di Perang{\alpha&HFF&} Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.40,0:00:38.49,Sub,,0,0,0,,Dia gugur syahid di Perang U{\alpha&HFF&}hud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.49,0:00:38.53,Sub,,0,0,0,,Dia gugur syahid di Perang Uh{\alpha&HFF&}ud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.53,0:00:38.57,Sub,,0,0,0,,Dia gugur syahid di Perang Uhu{\alpha&HFF&}d sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.57,0:00:38.61,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud{\alpha&HFF&} sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.61,0:00:38.70,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud s{\alpha&HFF&}ambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.70,0:00:38.74,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sa{\alpha&HFF&}mbil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.74,0:00:38.78,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sam{\alpha&HFF&}bil memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.78,0:00:38.82,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud samb{\alpha&HFF&}il memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.82,0:00:38.87,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambi{\alpha&HFF&}l memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.87,0:00:38.91,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil{\alpha&HFF&} memegang panji kaum muslimin.
+Dialogue: 0,0:00:38.91,0:00:38.99,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil m{\alpha&HFF&}emegang panji kaum muslimin.
+Dialogue: 0,0:00:38.99,0:00:39.04,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil me{\alpha&HFF&}megang panji kaum muslimin.
+Dialogue: 0,0:00:39.04,0:00:39.08,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil mem{\alpha&HFF&}egang panji kaum muslimin.
+Dialogue: 0,0:00:39.08,0:00:39.12,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil meme{\alpha&HFF&}gang panji kaum muslimin.
+Dialogue: 0,0:00:39.12,0:00:39.16,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memeg{\alpha&HFF&}ang panji kaum muslimin.
+Dialogue: 0,0:00:39.16,0:00:39.20,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memega{\alpha&HFF&}ng panji kaum muslimin.
+Dialogue: 0,0:00:39.20,0:00:39.25,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegan{\alpha&HFF&}g panji kaum muslimin.
+Dialogue: 0,0:00:39.25,0:00:39.29,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang{\alpha&HFF&} panji kaum muslimin.
+Dialogue: 0,0:00:39.29,0:00:39.37,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang p{\alpha&HFF&}anji kaum muslimin.
+Dialogue: 0,0:00:39.37,0:00:39.42,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang pa{\alpha&HFF&}nji kaum muslimin.
+Dialogue: 0,0:00:39.42,0:00:39.46,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang pan{\alpha&HFF&}ji kaum muslimin.
+Dialogue: 0,0:00:39.46,0:00:39.50,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panj{\alpha&HFF&}i kaum muslimin.
+Dialogue: 0,0:00:39.50,0:00:39.54,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji{\alpha&HFF&} kaum muslimin.
+Dialogue: 0,0:00:39.54,0:00:39.63,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji k{\alpha&HFF&}aum muslimin.
+Dialogue: 0,0:00:39.63,0:00:39.67,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji ka{\alpha&HFF&}um muslimin.
+Dialogue: 0,0:00:39.67,0:00:39.71,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji kau{\alpha&HFF&}m muslimin.
+Dialogue: 0,0:00:39.71,0:00:39.76,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji kaum{\alpha&HFF&} muslimin.
+Dialogue: 0,0:00:39.76,0:00:39.84,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji kaum m{\alpha&HFF&}uslimin.
+Dialogue: 0,0:00:39.84,0:00:39.88,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji kaum mu{\alpha&HFF&}slimin.
+Dialogue: 0,0:00:39.88,0:00:39.92,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji kaum mus{\alpha&HFF&}limin.
+Dialogue: 0,0:00:39.92,0:00:39.97,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji kaum musl{\alpha&HFF&}imin.
+Dialogue: 0,0:00:39.97,0:00:40.01,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji kaum musli{\alpha&HFF&}min.
+Dialogue: 0,0:00:40.01,0:00:40.05,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji kaum muslim{\alpha&HFF&}in.
+Dialogue: 0,0:00:40.05,0:00:40.09,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji kaum muslimi{\alpha&HFF&}n.
+Dialogue: 0,0:00:40.09,0:00:40.14,Sub,,0,0,0,,Dia gugur syahid di Perang Uhud sambil memegang panji kaum muslimin{\alpha&HFF&}.
+Dialogue: 0,0:00:40.14,0:00:42.09,Sub,,0,0,0,,{\fad(0,180)}Dia gugur syahid di Perang Uhud sambil memegang panji kaum muslimin.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,K{\alpha&HFF&}habbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Kh{\alpha&HFF&}abbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Kha{\alpha&HFF&}bbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.70,0:00:44.75,Sub,,0,0,0,,Khab{\alpha&HFF&}bab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.75,0:00:44.80,Sub,,0,0,0,,Khabb{\alpha&HFF&}ab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.80,0:00:44.85,Sub,,0,0,0,,Khabba{\alpha&HFF&}b berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.85,0:00:44.90,Sub,,0,0,0,,Khabbab{\alpha&HFF&} berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.90,0:00:45.00,Sub,,0,0,0,,Khabbab b{\alpha&HFF&}erkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.00,0:00:45.05,Sub,,0,0,0,,Khabbab be{\alpha&HFF&}rkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.05,0:00:45.10,Sub,,0,0,0,,Khabbab ber{\alpha&HFF&}kata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.10,0:00:45.15,Sub,,0,0,0,,Khabbab berk{\alpha&HFF&}ata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.15,0:00:45.20,Sub,,0,0,0,,Khabbab berka{\alpha&HFF&}ta: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.20,0:00:45.25,Sub,,0,0,0,,Khabbab berkat{\alpha&HFF&}a: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.25,0:00:45.30,Sub,,0,0,0,,Khabbab berkata{\alpha&HFF&}: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.30,0:00:45.35,Sub,,0,0,0,,Khabbab berkata:{\alpha&HFF&} Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.35,0:00:45.45,Sub,,0,0,0,,Khabbab berkata: K{\alpha&HFF&}ami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.45,0:00:45.50,Sub,,0,0,0,,Khabbab berkata: Ka{\alpha&HFF&}mi tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.50,0:00:45.55,Sub,,0,0,0,,Khabbab berkata: Kam{\alpha&HFF&}i tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.55,0:00:45.60,Sub,,0,0,0,,Khabbab berkata: Kami{\alpha&HFF&} tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.60,0:00:45.70,Sub,,0,0,0,,Khabbab berkata: Kami t{\alpha&HFF&}idak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.70,0:00:45.75,Sub,,0,0,0,,Khabbab berkata: Kami ti{\alpha&HFF&}dak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.75,0:00:45.80,Sub,,0,0,0,,Khabbab berkata: Kami tid{\alpha&HFF&}ak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,Khabbab berkata: Kami tida{\alpha&HFF&}k menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.85,0:00:45.90,Sub,,0,0,0,,Khabbab berkata: Kami tidak{\alpha&HFF&} menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.90,0:00:46.00,Sub,,0,0,0,,Khabbab berkata: Kami tidak m{\alpha&HFF&}enemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.00,0:00:46.05,Sub,,0,0,0,,Khabbab berkata: Kami tidak me{\alpha&HFF&}nemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.05,0:00:46.10,Sub,,0,0,0,,Khabbab berkata: Kami tidak men{\alpha&HFF&}emui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.10,0:00:46.15,Sub,,0,0,0,,Khabbab berkata: Kami tidak mene{\alpha&HFF&}mui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Khabbab berkata: Kami tidak menem{\alpha&HFF&}ui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.20,0:00:46.25,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemu{\alpha&HFF&}i kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.25,0:00:46.30,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui{\alpha&HFF&} kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.30,0:00:46.40,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui k{\alpha&HFF&}ain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.40,0:00:46.45,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui ka{\alpha&HFF&}in untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kai{\alpha&HFF&}n untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.50,0:00:46.55,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain{\alpha&HFF&} untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.55,0:00:46.65,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain u{\alpha&HFF&}ntuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.65,0:00:46.70,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain un{\alpha&HFF&}tuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.70,0:00:46.75,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain unt{\alpha&HFF&}uk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.75,0:00:46.80,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untu{\alpha&HFF&}k mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.80,0:00:46.85,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk{\alpha&HFF&} mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.85,0:00:46.95,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk m{\alpha&HFF&}engkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.95,0:00:47.00,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk me{\alpha&HFF&}ngkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.00,0:00:47.05,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk men{\alpha&HFF&}gkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.05,0:00:47.10,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk meng{\alpha&HFF&}kafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.10,0:00:47.15,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengk{\alpha&HFF&}afaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.15,0:00:47.20,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengka{\alpha&HFF&}faninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.20,0:00:47.25,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkaf{\alpha&HFF&}aninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.25,0:00:47.30,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafa{\alpha&HFF&}ninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafan{\alpha&HFF&}inya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.35,0:00:47.40,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafani{\alpha&HFF&}nya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.40,0:00:47.45,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafanin{\alpha&HFF&}ya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaniny{\alpha&HFF&}a selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.50,0:00:47.55,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya{\alpha&HFF&} selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.55,0:00:47.65,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya s{\alpha&HFF&}elain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.65,0:00:47.70,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya se{\alpha&HFF&}lain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.70,0:00:47.75,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya sel{\alpha&HFF&}ain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.75,0:00:47.80,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya sela{\alpha&HFF&}in sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.80,0:00:47.85,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selai{\alpha&HFF&}n sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.85,0:00:47.90,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain{\alpha&HFF&} sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.90,0:00:48.00,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain s{\alpha&HFF&}ehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.00,0:00:48.05,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain se{\alpha&HFF&}helai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.05,0:00:48.10,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain seh{\alpha&HFF&}elai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.10,0:00:48.15,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehe{\alpha&HFF&}lai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.15,0:00:48.20,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehel{\alpha&HFF&}ai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.20,0:00:48.25,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehela{\alpha&HFF&}i burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.25,0:00:48.30,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai{\alpha&HFF&} burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.30,0:00:48.40,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai b{\alpha&HFF&}urdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.40,0:00:48.45,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai bu{\alpha&HFF&}rdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.45,0:00:48.50,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai bur{\alpha&HFF&}dah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.50,0:00:48.55,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burd{\alpha&HFF&}ah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.55,0:00:48.60,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burda{\alpha&HFF&}h. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.60,0:00:48.65,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah{\alpha&HFF&}. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.65,0:00:48.70,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah.{\alpha&HFF&} Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.70,0:00:48.80,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. H{\alpha&HFF&}adis riwayat Bukhari.
+Dialogue: 0,0:00:48.80,0:00:48.85,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Ha{\alpha&HFF&}dis riwayat Bukhari.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Had{\alpha&HFF&}is riwayat Bukhari.
+Dialogue: 0,0:00:48.90,0:00:48.95,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadi{\alpha&HFF&}s riwayat Bukhari.
+Dialogue: 0,0:00:48.95,0:00:49.00,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis{\alpha&HFF&} riwayat Bukhari.
+Dialogue: 0,0:00:49.00,0:00:49.10,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis r{\alpha&HFF&}iwayat Bukhari.
+Dialogue: 0,0:00:49.10,0:00:49.15,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis ri{\alpha&HFF&}wayat Bukhari.
+Dialogue: 0,0:00:49.15,0:00:49.20,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riw{\alpha&HFF&}ayat Bukhari.
+Dialogue: 0,0:00:49.20,0:00:49.25,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwa{\alpha&HFF&}yat Bukhari.
+Dialogue: 0,0:00:49.25,0:00:49.30,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riway{\alpha&HFF&}at Bukhari.
+Dialogue: 0,0:00:49.30,0:00:49.35,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwaya{\alpha&HFF&}t Bukhari.
+Dialogue: 0,0:00:49.35,0:00:49.40,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat{\alpha&HFF&} Bukhari.
+Dialogue: 0,0:00:49.40,0:00:49.50,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat B{\alpha&HFF&}ukhari.
+Dialogue: 0,0:00:49.50,0:00:49.55,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bu{\alpha&HFF&}khari.
+Dialogue: 0,0:00:49.55,0:00:49.60,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Buk{\alpha&HFF&}hari.
+Dialogue: 0,0:00:49.60,0:00:49.65,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukh{\alpha&HFF&}ari.
+Dialogue: 0,0:00:49.65,0:00:49.70,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukha{\alpha&HFF&}ri.
+Dialogue: 0,0:00:49.70,0:00:49.75,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhar{\alpha&HFF&}i.
+Dialogue: 0,0:00:49.75,0:00:49.80,Sub,,0,0,0,,Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari{\alpha&HFF&}.
+Dialogue: 0,0:00:49.80,0:00:52.86,Sub,,0,0,0,,{\fad(0,180)}Khabbab berkata: Kami tidak menemui kain untuk mengkafaninya selain sehelai burdah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:54.35,0:00:54.40,Sub,,0,0,0,,H{\alpha&HFF&}arta ditinggalkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:54.40,0:00:54.45,Sub,,0,0,0,,Ha{\alpha&HFF&}rta ditinggalkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:54.45,0:00:54.50,Sub,,0,0,0,,Har{\alpha&HFF&}ta ditinggalkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:54.50,0:00:54.55,Sub,,0,0,0,,Hart{\alpha&HFF&}a ditinggalkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:54.55,0:00:54.60,Sub,,0,0,0,,Harta{\alpha&HFF&} ditinggalkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:54.60,0:00:54.70,Sub,,0,0,0,,Harta d{\alpha&HFF&}itinggalkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:54.70,0:00:54.75,Sub,,0,0,0,,Harta di{\alpha&HFF&}tinggalkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:54.75,0:00:54.80,Sub,,0,0,0,,Harta dit{\alpha&HFF&}inggalkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:54.80,0:00:54.85,Sub,,0,0,0,,Harta diti{\alpha&HFF&}nggalkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:54.85,0:00:54.90,Sub,,0,0,0,,Harta ditin{\alpha&HFF&}ggalkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:54.90,0:00:54.95,Sub,,0,0,0,,Harta diting{\alpha&HFF&}galkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:54.95,0:00:55.00,Sub,,0,0,0,,Harta ditingg{\alpha&HFF&}alkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.00,0:00:55.05,Sub,,0,0,0,,Harta ditingga{\alpha&HFF&}lkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.05,0:00:55.10,Sub,,0,0,0,,Harta ditinggal{\alpha&HFF&}kan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.10,0:00:55.15,Sub,,0,0,0,,Harta ditinggalk{\alpha&HFF&}an di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.15,0:00:55.20,Sub,,0,0,0,,Harta ditinggalka{\alpha&HFF&}n di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.20,0:00:55.25,Sub,,0,0,0,,Harta ditinggalkan{\alpha&HFF&} di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.25,0:00:55.35,Sub,,0,0,0,,Harta ditinggalkan d{\alpha&HFF&}i dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.35,0:00:55.40,Sub,,0,0,0,,Harta ditinggalkan di{\alpha&HFF&} dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.40,0:00:55.50,Sub,,0,0,0,,Harta ditinggalkan di d{\alpha&HFF&}unia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.50,0:00:55.55,Sub,,0,0,0,,Harta ditinggalkan di du{\alpha&HFF&}nia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.55,0:00:55.60,Sub,,0,0,0,,Harta ditinggalkan di dun{\alpha&HFF&}ia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.60,0:00:55.65,Sub,,0,0,0,,Harta ditinggalkan di duni{\alpha&HFF&}a, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.65,0:00:55.70,Sub,,0,0,0,,Harta ditinggalkan di dunia{\alpha&HFF&}, amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.70,0:00:55.75,Sub,,0,0,0,,Harta ditinggalkan di dunia,{\alpha&HFF&} amal dibawa ke akhirat.
+Dialogue: 0,0:00:55.75,0:00:55.85,Sub,,0,0,0,,Harta ditinggalkan di dunia, a{\alpha&HFF&}mal dibawa ke akhirat.
+Dialogue: 0,0:00:55.85,0:00:55.90,Sub,,0,0,0,,Harta ditinggalkan di dunia, am{\alpha&HFF&}al dibawa ke akhirat.
+Dialogue: 0,0:00:55.90,0:00:55.95,Sub,,0,0,0,,Harta ditinggalkan di dunia, ama{\alpha&HFF&}l dibawa ke akhirat.
+Dialogue: 0,0:00:55.95,0:00:56.00,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal{\alpha&HFF&} dibawa ke akhirat.
+Dialogue: 0,0:00:56.00,0:00:56.10,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal d{\alpha&HFF&}ibawa ke akhirat.
+Dialogue: 0,0:00:56.10,0:00:56.15,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal di{\alpha&HFF&}bawa ke akhirat.
+Dialogue: 0,0:00:56.15,0:00:56.20,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal dib{\alpha&HFF&}awa ke akhirat.
+Dialogue: 0,0:00:56.20,0:00:56.25,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal diba{\alpha&HFF&}wa ke akhirat.
+Dialogue: 0,0:00:56.25,0:00:56.30,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal dibaw{\alpha&HFF&}a ke akhirat.
+Dialogue: 0,0:00:56.30,0:00:56.35,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal dibawa{\alpha&HFF&} ke akhirat.
+Dialogue: 0,0:00:56.35,0:00:56.45,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal dibawa k{\alpha&HFF&}e akhirat.
+Dialogue: 0,0:00:56.45,0:00:56.50,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal dibawa ke{\alpha&HFF&} akhirat.
+Dialogue: 0,0:00:56.50,0:00:56.60,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal dibawa ke a{\alpha&HFF&}khirat.
+Dialogue: 0,0:00:56.60,0:00:56.65,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal dibawa ke ak{\alpha&HFF&}hirat.
+Dialogue: 0,0:00:56.65,0:00:56.70,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal dibawa ke akh{\alpha&HFF&}irat.
+Dialogue: 0,0:00:56.70,0:00:56.75,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal dibawa ke akhi{\alpha&HFF&}rat.
+Dialogue: 0,0:00:56.75,0:00:56.80,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal dibawa ke akhir{\alpha&HFF&}at.
+Dialogue: 0,0:00:56.80,0:00:56.85,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal dibawa ke akhira{\alpha&HFF&}t.
+Dialogue: 0,0:00:56.85,0:00:56.90,Sub,,0,0,0,,Harta ditinggalkan di dunia, amal dibawa ke akhirat{\alpha&HFF&}.
+Dialogue: 0,0:00:56.90,0:00:58.46,Sub,,0,0,0,,{\fad(0,180)}Harta ditinggalkan di dunia, amal dibawa ke akhirat.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

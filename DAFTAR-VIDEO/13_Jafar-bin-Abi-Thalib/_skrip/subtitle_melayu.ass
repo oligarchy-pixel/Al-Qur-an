@@ -1,0 +1,576 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.14,Sub,,0,0,0,,S{\alpha&HFF&}eorang raja menangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.14,0:00:00.19,Sub,,0,0,0,,Se{\alpha&HFF&}orang raja menangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.19,0:00:00.23,Sub,,0,0,0,,Seo{\alpha&HFF&}rang raja menangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.23,0:00:00.28,Sub,,0,0,0,,Seor{\alpha&HFF&}ang raja menangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.28,0:00:00.32,Sub,,0,0,0,,Seora{\alpha&HFF&}ng raja menangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.32,0:00:00.37,Sub,,0,0,0,,Seoran{\alpha&HFF&}g raja menangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.37,0:00:00.41,Sub,,0,0,0,,Seorang{\alpha&HFF&} raja menangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.41,0:00:00.50,Sub,,0,0,0,,Seorang r{\alpha&HFF&}aja menangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.50,0:00:00.54,Sub,,0,0,0,,Seorang ra{\alpha&HFF&}ja menangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.54,0:00:00.59,Sub,,0,0,0,,Seorang raj{\alpha&HFF&}a menangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.59,0:00:00.63,Sub,,0,0,0,,Seorang raja{\alpha&HFF&} menangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.63,0:00:00.72,Sub,,0,0,0,,Seorang raja m{\alpha&HFF&}enangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.72,0:00:00.76,Sub,,0,0,0,,Seorang raja me{\alpha&HFF&}nangis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.76,0:00:00.81,Sub,,0,0,0,,Seorang raja men{\alpha&HFF&}angis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.81,0:00:00.85,Sub,,0,0,0,,Seorang raja mena{\alpha&HFF&}ngis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Seorang raja menan{\alpha&HFF&}gis mendengar Surah Maryam.
+Dialogue: 0,0:00:00.90,0:00:00.94,Sub,,0,0,0,,Seorang raja menang{\alpha&HFF&}is mendengar Surah Maryam.
+Dialogue: 0,0:00:00.94,0:00:00.98,Sub,,0,0,0,,Seorang raja menangi{\alpha&HFF&}s mendengar Surah Maryam.
+Dialogue: 0,0:00:00.98,0:00:01.03,Sub,,0,0,0,,Seorang raja menangis{\alpha&HFF&} mendengar Surah Maryam.
+Dialogue: 0,0:00:01.03,0:00:01.12,Sub,,0,0,0,,Seorang raja menangis m{\alpha&HFF&}endengar Surah Maryam.
+Dialogue: 0,0:00:01.12,0:00:01.16,Sub,,0,0,0,,Seorang raja menangis me{\alpha&HFF&}ndengar Surah Maryam.
+Dialogue: 0,0:00:01.16,0:00:01.20,Sub,,0,0,0,,Seorang raja menangis men{\alpha&HFF&}dengar Surah Maryam.
+Dialogue: 0,0:00:01.20,0:00:01.25,Sub,,0,0,0,,Seorang raja menangis mend{\alpha&HFF&}engar Surah Maryam.
+Dialogue: 0,0:00:01.25,0:00:01.29,Sub,,0,0,0,,Seorang raja menangis mende{\alpha&HFF&}ngar Surah Maryam.
+Dialogue: 0,0:00:01.29,0:00:01.34,Sub,,0,0,0,,Seorang raja menangis menden{\alpha&HFF&}gar Surah Maryam.
+Dialogue: 0,0:00:01.34,0:00:01.38,Sub,,0,0,0,,Seorang raja menangis mendeng{\alpha&HFF&}ar Surah Maryam.
+Dialogue: 0,0:00:01.38,0:00:01.43,Sub,,0,0,0,,Seorang raja menangis mendenga{\alpha&HFF&}r Surah Maryam.
+Dialogue: 0,0:00:01.43,0:00:01.47,Sub,,0,0,0,,Seorang raja menangis mendengar{\alpha&HFF&} Surah Maryam.
+Dialogue: 0,0:00:01.47,0:00:01.56,Sub,,0,0,0,,Seorang raja menangis mendengar S{\alpha&HFF&}urah Maryam.
+Dialogue: 0,0:00:01.56,0:00:01.60,Sub,,0,0,0,,Seorang raja menangis mendengar Su{\alpha&HFF&}rah Maryam.
+Dialogue: 0,0:00:01.60,0:00:01.65,Sub,,0,0,0,,Seorang raja menangis mendengar Sur{\alpha&HFF&}ah Maryam.
+Dialogue: 0,0:00:01.65,0:00:01.69,Sub,,0,0,0,,Seorang raja menangis mendengar Sura{\alpha&HFF&}h Maryam.
+Dialogue: 0,0:00:01.69,0:00:01.73,Sub,,0,0,0,,Seorang raja menangis mendengar Surah{\alpha&HFF&} Maryam.
+Dialogue: 0,0:00:01.73,0:00:01.82,Sub,,0,0,0,,Seorang raja menangis mendengar Surah M{\alpha&HFF&}aryam.
+Dialogue: 0,0:00:01.82,0:00:01.87,Sub,,0,0,0,,Seorang raja menangis mendengar Surah Ma{\alpha&HFF&}ryam.
+Dialogue: 0,0:00:01.87,0:00:01.91,Sub,,0,0,0,,Seorang raja menangis mendengar Surah Mar{\alpha&HFF&}yam.
+Dialogue: 0,0:00:01.91,0:00:01.96,Sub,,0,0,0,,Seorang raja menangis mendengar Surah Mary{\alpha&HFF&}am.
+Dialogue: 0,0:00:01.96,0:00:02.00,Sub,,0,0,0,,Seorang raja menangis mendengar Surah Marya{\alpha&HFF&}m.
+Dialogue: 0,0:00:02.00,0:00:02.04,Sub,,0,0,0,,Seorang raja menangis mendengar Surah Maryam{\alpha&HFF&}.
+Dialogue: 0,0:00:02.04,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Seorang raja menangis mendengar Surah Maryam.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,J{\alpha&HFF&}a'far bin Abi Talib, radhiallahu anhu.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Ja{\alpha&HFF&}'far bin Abi Talib, radhiallahu anhu.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Ja'{\alpha&HFF&}far bin Abi Talib, radhiallahu anhu.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Ja'f{\alpha&HFF&}ar bin Abi Talib, radhiallahu anhu.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Ja'fa{\alpha&HFF&}r bin Abi Talib, radhiallahu anhu.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Ja'far{\alpha&HFF&} bin Abi Talib, radhiallahu anhu.
+Dialogue: 0,0:00:03.70,0:00:03.80,Sub,,0,0,0,,Ja'far b{\alpha&HFF&}in Abi Talib, radhiallahu anhu.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Ja'far bi{\alpha&HFF&}n Abi Talib, radhiallahu anhu.
+Dialogue: 0,0:00:03.85,0:00:03.90,Sub,,0,0,0,,Ja'far bin{\alpha&HFF&} Abi Talib, radhiallahu anhu.
+Dialogue: 0,0:00:03.90,0:00:04.00,Sub,,0,0,0,,Ja'far bin A{\alpha&HFF&}bi Talib, radhiallahu anhu.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Ja'far bin Ab{\alpha&HFF&}i Talib, radhiallahu anhu.
+Dialogue: 0,0:00:04.05,0:00:04.10,Sub,,0,0,0,,Ja'far bin Abi{\alpha&HFF&} Talib, radhiallahu anhu.
+Dialogue: 0,0:00:04.10,0:00:04.20,Sub,,0,0,0,,Ja'far bin Abi T{\alpha&HFF&}alib, radhiallahu anhu.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Ja'far bin Abi Ta{\alpha&HFF&}lib, radhiallahu anhu.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Ja'far bin Abi Tal{\alpha&HFF&}ib, radhiallahu anhu.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Ja'far bin Abi Tali{\alpha&HFF&}b, radhiallahu anhu.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Ja'far bin Abi Talib{\alpha&HFF&}, radhiallahu anhu.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Ja'far bin Abi Talib,{\alpha&HFF&} radhiallahu anhu.
+Dialogue: 0,0:00:04.45,0:00:04.55,Sub,,0,0,0,,Ja'far bin Abi Talib, r{\alpha&HFF&}adhiallahu anhu.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Ja'far bin Abi Talib, ra{\alpha&HFF&}dhiallahu anhu.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Ja'far bin Abi Talib, rad{\alpha&HFF&}hiallahu anhu.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Ja'far bin Abi Talib, radh{\alpha&HFF&}iallahu anhu.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Ja'far bin Abi Talib, radhi{\alpha&HFF&}allahu anhu.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Ja'far bin Abi Talib, radhia{\alpha&HFF&}llahu anhu.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Ja'far bin Abi Talib, radhial{\alpha&HFF&}lahu anhu.
+Dialogue: 0,0:00:04.85,0:00:04.90,Sub,,0,0,0,,Ja'far bin Abi Talib, radhiall{\alpha&HFF&}ahu anhu.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Ja'far bin Abi Talib, radhialla{\alpha&HFF&}hu anhu.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Ja'far bin Abi Talib, radhiallah{\alpha&HFF&}u anhu.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Ja'far bin Abi Talib, radhiallahu{\alpha&HFF&} anhu.
+Dialogue: 0,0:00:05.05,0:00:05.15,Sub,,0,0,0,,Ja'far bin Abi Talib, radhiallahu a{\alpha&HFF&}nhu.
+Dialogue: 0,0:00:05.15,0:00:05.20,Sub,,0,0,0,,Ja'far bin Abi Talib, radhiallahu an{\alpha&HFF&}hu.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Ja'far bin Abi Talib, radhiallahu anh{\alpha&HFF&}u.
+Dialogue: 0,0:00:05.25,0:00:05.30,Sub,,0,0,0,,Ja'far bin Abi Talib, radhiallahu anhu{\alpha&HFF&}.
+Dialogue: 0,0:00:05.30,0:00:08.22,Sub,,0,0,0,,{\fad(0,180)}Ja'far bin Abi Talib, radhiallahu anhu.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,D{\alpha&HFF&}emi menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,De{\alpha&HFF&}mi menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:08.60,0:00:08.65,Sub,,0,0,0,,Dem{\alpha&HFF&}i menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:08.65,0:00:08.70,Sub,,0,0,0,,Demi{\alpha&HFF&} menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:08.70,0:00:08.79,Sub,,0,0,0,,Demi m{\alpha&HFF&}enyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:08.79,0:00:08.84,Sub,,0,0,0,,Demi me{\alpha&HFF&}nyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:08.84,0:00:08.89,Sub,,0,0,0,,Demi men{\alpha&HFF&}yelamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:08.89,0:00:08.94,Sub,,0,0,0,,Demi meny{\alpha&HFF&}elamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:08.94,0:00:08.99,Sub,,0,0,0,,Demi menye{\alpha&HFF&}lamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:08.99,0:00:09.04,Sub,,0,0,0,,Demi menyel{\alpha&HFF&}amatkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.04,0:00:09.09,Sub,,0,0,0,,Demi menyela{\alpha&HFF&}matkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.09,0:00:09.13,Sub,,0,0,0,,Demi menyelam{\alpha&HFF&}atkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.13,0:00:09.18,Sub,,0,0,0,,Demi menyelama{\alpha&HFF&}tkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.18,0:00:09.23,Sub,,0,0,0,,Demi menyelamat{\alpha&HFF&}kan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.23,0:00:09.28,Sub,,0,0,0,,Demi menyelamatk{\alpha&HFF&}an iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.28,0:00:09.33,Sub,,0,0,0,,Demi menyelamatka{\alpha&HFF&}n iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.33,0:00:09.38,Sub,,0,0,0,,Demi menyelamatkan{\alpha&HFF&} iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.38,0:00:09.48,Sub,,0,0,0,,Demi menyelamatkan i{\alpha&HFF&}man, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.48,0:00:09.52,Sub,,0,0,0,,Demi menyelamatkan im{\alpha&HFF&}an, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.52,0:00:09.57,Sub,,0,0,0,,Demi menyelamatkan ima{\alpha&HFF&}n, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.57,0:00:09.62,Sub,,0,0,0,,Demi menyelamatkan iman{\alpha&HFF&}, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.62,0:00:09.67,Sub,,0,0,0,,Demi menyelamatkan iman,{\alpha&HFF&} sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.67,0:00:09.77,Sub,,0,0,0,,Demi menyelamatkan iman, s{\alpha&HFF&}ekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.77,0:00:09.82,Sub,,0,0,0,,Demi menyelamatkan iman, se{\alpha&HFF&}kumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.82,0:00:09.87,Sub,,0,0,0,,Demi menyelamatkan iman, sek{\alpha&HFF&}umpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.87,0:00:09.91,Sub,,0,0,0,,Demi menyelamatkan iman, seku{\alpha&HFF&}mpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.91,0:00:09.96,Sub,,0,0,0,,Demi menyelamatkan iman, sekum{\alpha&HFF&}pulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:09.96,0:00:10.01,Sub,,0,0,0,,Demi menyelamatkan iman, sekump{\alpha&HFF&}ulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.01,0:00:10.06,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpu{\alpha&HFF&}lan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.06,0:00:10.11,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpul{\alpha&HFF&}an sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.11,0:00:10.16,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpula{\alpha&HFF&}n sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.16,0:00:10.21,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan{\alpha&HFF&} sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.21,0:00:10.31,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan s{\alpha&HFF&}ahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.31,0:00:10.35,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sa{\alpha&HFF&}habat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.35,0:00:10.40,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sah{\alpha&HFF&}abat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.40,0:00:10.45,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan saha{\alpha&HFF&}bat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.45,0:00:10.50,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahab{\alpha&HFF&}at berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahaba{\alpha&HFF&}t berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.55,0:00:10.60,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat{\alpha&HFF&} berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.60,0:00:10.70,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat b{\alpha&HFF&}erhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.70,0:00:10.74,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat be{\alpha&HFF&}rhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.74,0:00:10.79,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat ber{\alpha&HFF&}hijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.79,0:00:10.84,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berh{\alpha&HFF&}ijrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.84,0:00:10.89,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhi{\alpha&HFF&}jrah ke negeri Habsyah.
+Dialogue: 0,0:00:10.89,0:00:10.94,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhij{\alpha&HFF&}rah ke negeri Habsyah.
+Dialogue: 0,0:00:10.94,0:00:10.99,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijr{\alpha&HFF&}ah ke negeri Habsyah.
+Dialogue: 0,0:00:10.99,0:00:11.04,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijra{\alpha&HFF&}h ke negeri Habsyah.
+Dialogue: 0,0:00:11.04,0:00:11.09,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah{\alpha&HFF&} ke negeri Habsyah.
+Dialogue: 0,0:00:11.09,0:00:11.18,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah k{\alpha&HFF&}e negeri Habsyah.
+Dialogue: 0,0:00:11.18,0:00:11.23,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke{\alpha&HFF&} negeri Habsyah.
+Dialogue: 0,0:00:11.23,0:00:11.33,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke n{\alpha&HFF&}egeri Habsyah.
+Dialogue: 0,0:00:11.33,0:00:11.38,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke ne{\alpha&HFF&}geri Habsyah.
+Dialogue: 0,0:00:11.38,0:00:11.43,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke neg{\alpha&HFF&}eri Habsyah.
+Dialogue: 0,0:00:11.43,0:00:11.48,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke nege{\alpha&HFF&}ri Habsyah.
+Dialogue: 0,0:00:11.48,0:00:11.53,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke neger{\alpha&HFF&}i Habsyah.
+Dialogue: 0,0:00:11.53,0:00:11.57,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri{\alpha&HFF&} Habsyah.
+Dialogue: 0,0:00:11.57,0:00:11.67,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri H{\alpha&HFF&}absyah.
+Dialogue: 0,0:00:11.67,0:00:11.72,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Ha{\alpha&HFF&}bsyah.
+Dialogue: 0,0:00:11.72,0:00:11.77,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Hab{\alpha&HFF&}syah.
+Dialogue: 0,0:00:11.77,0:00:11.82,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Habs{\alpha&HFF&}yah.
+Dialogue: 0,0:00:11.82,0:00:11.87,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsy{\alpha&HFF&}ah.
+Dialogue: 0,0:00:11.87,0:00:11.92,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsya{\alpha&HFF&}h.
+Dialogue: 0,0:00:11.92,0:00:11.96,Sub,,0,0,0,,Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah{\alpha&HFF&}.
+Dialogue: 0,0:00:11.96,0:00:14.03,Sub,,0,0,0,,{\fad(0,180)}Demi menyelamatkan iman, sekumpulan sahabat berhijrah ke negeri Habsyah.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,Q{\alpha&HFF&}uraisy menghantar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:15.75,0:00:15.80,Sub,,0,0,0,,Qu{\alpha&HFF&}raisy menghantar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:15.80,0:00:15.85,Sub,,0,0,0,,Qur{\alpha&HFF&}aisy menghantar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:15.85,0:00:15.89,Sub,,0,0,0,,Qura{\alpha&HFF&}isy menghantar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:15.89,0:00:15.94,Sub,,0,0,0,,Qurai{\alpha&HFF&}sy menghantar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:15.94,0:00:15.99,Sub,,0,0,0,,Qurais{\alpha&HFF&}y menghantar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:15.99,0:00:16.04,Sub,,0,0,0,,Quraisy{\alpha&HFF&} menghantar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.04,0:00:16.14,Sub,,0,0,0,,Quraisy m{\alpha&HFF&}enghantar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.14,0:00:16.18,Sub,,0,0,0,,Quraisy me{\alpha&HFF&}nghantar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.18,0:00:16.23,Sub,,0,0,0,,Quraisy men{\alpha&HFF&}ghantar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.23,0:00:16.28,Sub,,0,0,0,,Quraisy meng{\alpha&HFF&}hantar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.28,0:00:16.33,Sub,,0,0,0,,Quraisy mengh{\alpha&HFF&}antar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.33,0:00:16.38,Sub,,0,0,0,,Quraisy mengha{\alpha&HFF&}ntar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.38,0:00:16.43,Sub,,0,0,0,,Quraisy menghan{\alpha&HFF&}tar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.43,0:00:16.48,Sub,,0,0,0,,Quraisy menghant{\alpha&HFF&}ar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.48,0:00:16.52,Sub,,0,0,0,,Quraisy menghanta{\alpha&HFF&}r utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.52,0:00:16.57,Sub,,0,0,0,,Quraisy menghantar{\alpha&HFF&} utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.57,0:00:16.67,Sub,,0,0,0,,Quraisy menghantar u{\alpha&HFF&}tusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.67,0:00:16.72,Sub,,0,0,0,,Quraisy menghantar ut{\alpha&HFF&}usan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.72,0:00:16.77,Sub,,0,0,0,,Quraisy menghantar utu{\alpha&HFF&}san supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.77,0:00:16.82,Sub,,0,0,0,,Quraisy menghantar utus{\alpha&HFF&}an supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.82,0:00:16.86,Sub,,0,0,0,,Quraisy menghantar utusa{\alpha&HFF&}n supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.86,0:00:16.91,Sub,,0,0,0,,Quraisy menghantar utusan{\alpha&HFF&} supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:16.91,0:00:17.01,Sub,,0,0,0,,Quraisy menghantar utusan s{\alpha&HFF&}upaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:17.01,0:00:17.06,Sub,,0,0,0,,Quraisy menghantar utusan su{\alpha&HFF&}paya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:17.06,0:00:17.11,Sub,,0,0,0,,Quraisy menghantar utusan sup{\alpha&HFF&}aya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:17.11,0:00:17.15,Sub,,0,0,0,,Quraisy menghantar utusan supa{\alpha&HFF&}ya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:17.15,0:00:17.20,Sub,,0,0,0,,Quraisy menghantar utusan supay{\alpha&HFF&}a Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:17.20,0:00:17.25,Sub,,0,0,0,,Quraisy menghantar utusan supaya{\alpha&HFF&} Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:17.25,0:00:17.35,Sub,,0,0,0,,Quraisy menghantar utusan supaya R{\alpha&HFF&}aja Najasyi mengusir mereka.
+Dialogue: 0,0:00:17.35,0:00:17.40,Sub,,0,0,0,,Quraisy menghantar utusan supaya Ra{\alpha&HFF&}ja Najasyi mengusir mereka.
+Dialogue: 0,0:00:17.40,0:00:17.45,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raj{\alpha&HFF&}a Najasyi mengusir mereka.
+Dialogue: 0,0:00:17.45,0:00:17.49,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja{\alpha&HFF&} Najasyi mengusir mereka.
+Dialogue: 0,0:00:17.49,0:00:17.59,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja N{\alpha&HFF&}ajasyi mengusir mereka.
+Dialogue: 0,0:00:17.59,0:00:17.64,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Na{\alpha&HFF&}jasyi mengusir mereka.
+Dialogue: 0,0:00:17.64,0:00:17.69,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Naj{\alpha&HFF&}asyi mengusir mereka.
+Dialogue: 0,0:00:17.69,0:00:17.74,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Naja{\alpha&HFF&}syi mengusir mereka.
+Dialogue: 0,0:00:17.74,0:00:17.79,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najas{\alpha&HFF&}yi mengusir mereka.
+Dialogue: 0,0:00:17.79,0:00:17.83,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasy{\alpha&HFF&}i mengusir mereka.
+Dialogue: 0,0:00:17.83,0:00:17.88,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi{\alpha&HFF&} mengusir mereka.
+Dialogue: 0,0:00:17.88,0:00:17.98,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi m{\alpha&HFF&}engusir mereka.
+Dialogue: 0,0:00:17.98,0:00:18.03,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi me{\alpha&HFF&}ngusir mereka.
+Dialogue: 0,0:00:18.03,0:00:18.08,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi men{\alpha&HFF&}gusir mereka.
+Dialogue: 0,0:00:18.08,0:00:18.12,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi meng{\alpha&HFF&}usir mereka.
+Dialogue: 0,0:00:18.12,0:00:18.17,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi mengu{\alpha&HFF&}sir mereka.
+Dialogue: 0,0:00:18.17,0:00:18.22,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi mengus{\alpha&HFF&}ir mereka.
+Dialogue: 0,0:00:18.22,0:00:18.27,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi mengusi{\alpha&HFF&}r mereka.
+Dialogue: 0,0:00:18.27,0:00:18.32,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi mengusir{\alpha&HFF&} mereka.
+Dialogue: 0,0:00:18.32,0:00:18.42,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi mengusir m{\alpha&HFF&}ereka.
+Dialogue: 0,0:00:18.42,0:00:18.46,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi mengusir me{\alpha&HFF&}reka.
+Dialogue: 0,0:00:18.46,0:00:18.51,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi mengusir mer{\alpha&HFF&}eka.
+Dialogue: 0,0:00:18.51,0:00:18.56,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi mengusir mere{\alpha&HFF&}ka.
+Dialogue: 0,0:00:18.56,0:00:18.61,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi mengusir merek{\alpha&HFF&}a.
+Dialogue: 0,0:00:18.61,0:00:18.66,Sub,,0,0,0,,Quraisy menghantar utusan supaya Raja Najasyi mengusir mereka{\alpha&HFF&}.
+Dialogue: 0,0:00:18.66,0:00:20.64,Sub,,0,0,0,,{\fad(0,180)}Quraisy menghantar utusan supaya Raja Najasyi mengusir mereka.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,J{\alpha&HFF&}a'far bin Abi Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:22.95,0:00:23.00,Sub,,0,0,0,,Ja{\alpha&HFF&}'far bin Abi Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.00,0:00:23.05,Sub,,0,0,0,,Ja'{\alpha&HFF&}far bin Abi Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.05,0:00:23.10,Sub,,0,0,0,,Ja'f{\alpha&HFF&}ar bin Abi Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.10,0:00:23.15,Sub,,0,0,0,,Ja'fa{\alpha&HFF&}r bin Abi Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.15,0:00:23.20,Sub,,0,0,0,,Ja'far{\alpha&HFF&} bin Abi Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.20,0:00:23.30,Sub,,0,0,0,,Ja'far b{\alpha&HFF&}in Abi Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.30,0:00:23.35,Sub,,0,0,0,,Ja'far bi{\alpha&HFF&}n Abi Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.35,0:00:23.40,Sub,,0,0,0,,Ja'far bin{\alpha&HFF&} Abi Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.40,0:00:23.50,Sub,,0,0,0,,Ja'far bin A{\alpha&HFF&}bi Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.50,0:00:23.55,Sub,,0,0,0,,Ja'far bin Ab{\alpha&HFF&}i Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.55,0:00:23.60,Sub,,0,0,0,,Ja'far bin Abi{\alpha&HFF&} Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.60,0:00:23.70,Sub,,0,0,0,,Ja'far bin Abi T{\alpha&HFF&}alib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.70,0:00:23.75,Sub,,0,0,0,,Ja'far bin Abi Ta{\alpha&HFF&}lib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.75,0:00:23.80,Sub,,0,0,0,,Ja'far bin Abi Tal{\alpha&HFF&}ib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.80,0:00:23.85,Sub,,0,0,0,,Ja'far bin Abi Tali{\alpha&HFF&}b bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.85,0:00:23.90,Sub,,0,0,0,,Ja'far bin Abi Talib{\alpha&HFF&} bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:23.90,0:00:24.00,Sub,,0,0,0,,Ja'far bin Abi Talib b{\alpha&HFF&}angun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.00,0:00:24.05,Sub,,0,0,0,,Ja'far bin Abi Talib ba{\alpha&HFF&}ngun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.05,0:00:24.10,Sub,,0,0,0,,Ja'far bin Abi Talib ban{\alpha&HFF&}gun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.10,0:00:24.15,Sub,,0,0,0,,Ja'far bin Abi Talib bang{\alpha&HFF&}un menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.15,0:00:24.20,Sub,,0,0,0,,Ja'far bin Abi Talib bangu{\alpha&HFF&}n menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.20,0:00:24.25,Sub,,0,0,0,,Ja'far bin Abi Talib bangun{\alpha&HFF&} menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.25,0:00:24.35,Sub,,0,0,0,,Ja'far bin Abi Talib bangun m{\alpha&HFF&}enerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.35,0:00:24.40,Sub,,0,0,0,,Ja'far bin Abi Talib bangun me{\alpha&HFF&}nerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.40,0:00:24.45,Sub,,0,0,0,,Ja'far bin Abi Talib bangun men{\alpha&HFF&}erangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.45,0:00:24.50,Sub,,0,0,0,,Ja'far bin Abi Talib bangun mene{\alpha&HFF&}rangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.50,0:00:24.55,Sub,,0,0,0,,Ja'far bin Abi Talib bangun mener{\alpha&HFF&}angkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.55,0:00:24.60,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menera{\alpha&HFF&}ngkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.60,0:00:24.65,Sub,,0,0,0,,Ja'far bin Abi Talib bangun meneran{\alpha&HFF&}gkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.65,0:00:24.70,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerang{\alpha&HFF&}kan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.70,0:00:24.75,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangk{\alpha&HFF&}an ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.75,0:00:24.80,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangka{\alpha&HFF&}n ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.80,0:00:24.85,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan{\alpha&HFF&} ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.85,0:00:24.95,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan a{\alpha&HFF&}jaran Islam di hadapan raja.
+Dialogue: 0,0:00:24.95,0:00:25.00,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan aj{\alpha&HFF&}aran Islam di hadapan raja.
+Dialogue: 0,0:00:25.00,0:00:25.05,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan aja{\alpha&HFF&}ran Islam di hadapan raja.
+Dialogue: 0,0:00:25.05,0:00:25.10,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajar{\alpha&HFF&}an Islam di hadapan raja.
+Dialogue: 0,0:00:25.10,0:00:25.15,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajara{\alpha&HFF&}n Islam di hadapan raja.
+Dialogue: 0,0:00:25.15,0:00:25.20,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran{\alpha&HFF&} Islam di hadapan raja.
+Dialogue: 0,0:00:25.20,0:00:25.30,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran I{\alpha&HFF&}slam di hadapan raja.
+Dialogue: 0,0:00:25.30,0:00:25.35,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Is{\alpha&HFF&}lam di hadapan raja.
+Dialogue: 0,0:00:25.35,0:00:25.40,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Isl{\alpha&HFF&}am di hadapan raja.
+Dialogue: 0,0:00:25.40,0:00:25.45,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Isla{\alpha&HFF&}m di hadapan raja.
+Dialogue: 0,0:00:25.45,0:00:25.50,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam{\alpha&HFF&} di hadapan raja.
+Dialogue: 0,0:00:25.50,0:00:25.60,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam d{\alpha&HFF&}i hadapan raja.
+Dialogue: 0,0:00:25.60,0:00:25.65,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam di{\alpha&HFF&} hadapan raja.
+Dialogue: 0,0:00:25.65,0:00:25.75,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam di h{\alpha&HFF&}adapan raja.
+Dialogue: 0,0:00:25.75,0:00:25.80,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam di ha{\alpha&HFF&}dapan raja.
+Dialogue: 0,0:00:25.80,0:00:25.85,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam di had{\alpha&HFF&}apan raja.
+Dialogue: 0,0:00:25.85,0:00:25.90,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam di hada{\alpha&HFF&}pan raja.
+Dialogue: 0,0:00:25.90,0:00:25.95,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam di hadap{\alpha&HFF&}an raja.
+Dialogue: 0,0:00:25.95,0:00:26.00,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam di hadapa{\alpha&HFF&}n raja.
+Dialogue: 0,0:00:26.00,0:00:26.05,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam di hadapan{\alpha&HFF&} raja.
+Dialogue: 0,0:00:26.05,0:00:26.15,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam di hadapan r{\alpha&HFF&}aja.
+Dialogue: 0,0:00:26.15,0:00:26.20,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam di hadapan ra{\alpha&HFF&}ja.
+Dialogue: 0,0:00:26.20,0:00:26.25,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam di hadapan raj{\alpha&HFF&}a.
+Dialogue: 0,0:00:26.25,0:00:26.30,Sub,,0,0,0,,Ja'far bin Abi Talib bangun menerangkan ajaran Islam di hadapan raja{\alpha&HFF&}.
+Dialogue: 0,0:00:26.30,0:00:28.57,Sub,,0,0,0,,{\fad(0,180)}Ja'far bin Abi Talib bangun menerangkan ajaran Islam di hadapan raja.
+Dialogue: 0,0:00:30.10,0:00:30.15,Sub,,0,0,0,,D{\alpha&HFF&}ia membacakan awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.15,0:00:30.20,Sub,,0,0,0,,Di{\alpha&HFF&}a membacakan awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.20,0:00:30.25,Sub,,0,0,0,,Dia{\alpha&HFF&} membacakan awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.25,0:00:30.35,Sub,,0,0,0,,Dia m{\alpha&HFF&}embacakan awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.35,0:00:30.40,Sub,,0,0,0,,Dia me{\alpha&HFF&}mbacakan awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.40,0:00:30.45,Sub,,0,0,0,,Dia mem{\alpha&HFF&}bacakan awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.45,0:00:30.50,Sub,,0,0,0,,Dia memb{\alpha&HFF&}acakan awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.50,0:00:30.55,Sub,,0,0,0,,Dia memba{\alpha&HFF&}cakan awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.55,0:00:30.60,Sub,,0,0,0,,Dia membac{\alpha&HFF&}akan awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.60,0:00:30.65,Sub,,0,0,0,,Dia membaca{\alpha&HFF&}kan awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.65,0:00:30.70,Sub,,0,0,0,,Dia membacak{\alpha&HFF&}an awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.70,0:00:30.75,Sub,,0,0,0,,Dia membacaka{\alpha&HFF&}n awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.75,0:00:30.80,Sub,,0,0,0,,Dia membacakan{\alpha&HFF&} awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.80,0:00:30.90,Sub,,0,0,0,,Dia membacakan a{\alpha&HFF&}wal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.90,0:00:30.95,Sub,,0,0,0,,Dia membacakan aw{\alpha&HFF&}al Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:30.95,0:00:31.00,Sub,,0,0,0,,Dia membacakan awa{\alpha&HFF&}l Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.00,0:00:31.05,Sub,,0,0,0,,Dia membacakan awal{\alpha&HFF&} Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.05,0:00:31.15,Sub,,0,0,0,,Dia membacakan awal S{\alpha&HFF&}urah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.15,0:00:31.20,Sub,,0,0,0,,Dia membacakan awal Su{\alpha&HFF&}rah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.20,0:00:31.25,Sub,,0,0,0,,Dia membacakan awal Sur{\alpha&HFF&}ah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.25,0:00:31.30,Sub,,0,0,0,,Dia membacakan awal Sura{\alpha&HFF&}h Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.30,0:00:31.35,Sub,,0,0,0,,Dia membacakan awal Surah{\alpha&HFF&} Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.35,0:00:31.45,Sub,,0,0,0,,Dia membacakan awal Surah M{\alpha&HFF&}aryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.45,0:00:31.50,Sub,,0,0,0,,Dia membacakan awal Surah Ma{\alpha&HFF&}ryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.50,0:00:31.55,Sub,,0,0,0,,Dia membacakan awal Surah Mar{\alpha&HFF&}yam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.55,0:00:31.60,Sub,,0,0,0,,Dia membacakan awal Surah Mary{\alpha&HFF&}am. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.60,0:00:31.65,Sub,,0,0,0,,Dia membacakan awal Surah Marya{\alpha&HFF&}m. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.65,0:00:31.70,Sub,,0,0,0,,Dia membacakan awal Surah Maryam{\alpha&HFF&}. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.70,0:00:31.75,Sub,,0,0,0,,Dia membacakan awal Surah Maryam.{\alpha&HFF&} Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.75,0:00:31.85,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. N{\alpha&HFF&}ajasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.85,0:00:31.90,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Na{\alpha&HFF&}jasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.90,0:00:31.95,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Naj{\alpha&HFF&}asyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:31.95,0:00:32.00,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Naja{\alpha&HFF&}syi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:32.00,0:00:32.05,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najas{\alpha&HFF&}yi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:32.05,0:00:32.10,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasy{\alpha&HFF&}i menangis hingga janggutnya basah.
+Dialogue: 0,0:00:32.10,0:00:32.15,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi{\alpha&HFF&} menangis hingga janggutnya basah.
+Dialogue: 0,0:00:32.15,0:00:32.25,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi m{\alpha&HFF&}enangis hingga janggutnya basah.
+Dialogue: 0,0:00:32.25,0:00:32.30,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi me{\alpha&HFF&}nangis hingga janggutnya basah.
+Dialogue: 0,0:00:32.30,0:00:32.35,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi men{\alpha&HFF&}angis hingga janggutnya basah.
+Dialogue: 0,0:00:32.35,0:00:32.40,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi mena{\alpha&HFF&}ngis hingga janggutnya basah.
+Dialogue: 0,0:00:32.40,0:00:32.45,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menan{\alpha&HFF&}gis hingga janggutnya basah.
+Dialogue: 0,0:00:32.45,0:00:32.50,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menang{\alpha&HFF&}is hingga janggutnya basah.
+Dialogue: 0,0:00:32.50,0:00:32.55,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangi{\alpha&HFF&}s hingga janggutnya basah.
+Dialogue: 0,0:00:32.55,0:00:32.60,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis{\alpha&HFF&} hingga janggutnya basah.
+Dialogue: 0,0:00:32.60,0:00:32.70,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis h{\alpha&HFF&}ingga janggutnya basah.
+Dialogue: 0,0:00:32.70,0:00:32.75,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hi{\alpha&HFF&}ngga janggutnya basah.
+Dialogue: 0,0:00:32.75,0:00:32.80,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hin{\alpha&HFF&}gga janggutnya basah.
+Dialogue: 0,0:00:32.80,0:00:32.85,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hing{\alpha&HFF&}ga janggutnya basah.
+Dialogue: 0,0:00:32.85,0:00:32.90,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingg{\alpha&HFF&}a janggutnya basah.
+Dialogue: 0,0:00:32.90,0:00:32.95,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga{\alpha&HFF&} janggutnya basah.
+Dialogue: 0,0:00:32.95,0:00:33.05,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga j{\alpha&HFF&}anggutnya basah.
+Dialogue: 0,0:00:33.05,0:00:33.10,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga ja{\alpha&HFF&}nggutnya basah.
+Dialogue: 0,0:00:33.10,0:00:33.15,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga jan{\alpha&HFF&}ggutnya basah.
+Dialogue: 0,0:00:33.15,0:00:33.20,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga jang{\alpha&HFF&}gutnya basah.
+Dialogue: 0,0:00:33.20,0:00:33.25,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga jangg{\alpha&HFF&}utnya basah.
+Dialogue: 0,0:00:33.25,0:00:33.30,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga janggu{\alpha&HFF&}tnya basah.
+Dialogue: 0,0:00:33.30,0:00:33.35,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga janggut{\alpha&HFF&}nya basah.
+Dialogue: 0,0:00:33.35,0:00:33.40,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga janggutn{\alpha&HFF&}ya basah.
+Dialogue: 0,0:00:33.40,0:00:33.45,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga janggutny{\alpha&HFF&}a basah.
+Dialogue: 0,0:00:33.45,0:00:33.50,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga janggutnya{\alpha&HFF&} basah.
+Dialogue: 0,0:00:33.50,0:00:33.60,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga janggutnya b{\alpha&HFF&}asah.
+Dialogue: 0,0:00:33.60,0:00:33.65,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga janggutnya ba{\alpha&HFF&}sah.
+Dialogue: 0,0:00:33.65,0:00:33.70,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga janggutnya bas{\alpha&HFF&}ah.
+Dialogue: 0,0:00:33.70,0:00:33.75,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga janggutnya basa{\alpha&HFF&}h.
+Dialogue: 0,0:00:33.75,0:00:33.80,Sub,,0,0,0,,Dia membacakan awal Surah Maryam. Najasyi menangis hingga janggutnya basah{\alpha&HFF&}.
+Dialogue: 0,0:00:33.80,0:00:37.13,Sub,,0,0,0,,{\fad(0,180)}Dia membacakan awal Surah Maryam. Najasyi menangis hingga janggutnya basah.
+Dialogue: 0,0:00:37.30,0:00:37.34,Sub,,0,0,0,,N{\alpha&HFF&}ajasyi melindungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.34,0:00:37.38,Sub,,0,0,0,,Na{\alpha&HFF&}jasyi melindungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.38,0:00:37.43,Sub,,0,0,0,,Naj{\alpha&HFF&}asyi melindungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.43,0:00:37.47,Sub,,0,0,0,,Naja{\alpha&HFF&}syi melindungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.47,0:00:37.51,Sub,,0,0,0,,Najas{\alpha&HFF&}yi melindungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.51,0:00:37.55,Sub,,0,0,0,,Najasy{\alpha&HFF&}i melindungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.55,0:00:37.60,Sub,,0,0,0,,Najasyi{\alpha&HFF&} melindungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.60,0:00:37.68,Sub,,0,0,0,,Najasyi m{\alpha&HFF&}elindungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.68,0:00:37.72,Sub,,0,0,0,,Najasyi me{\alpha&HFF&}lindungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.72,0:00:37.76,Sub,,0,0,0,,Najasyi mel{\alpha&HFF&}indungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.76,0:00:37.81,Sub,,0,0,0,,Najasyi meli{\alpha&HFF&}ndungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.81,0:00:37.85,Sub,,0,0,0,,Najasyi melin{\alpha&HFF&}dungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.85,0:00:37.89,Sub,,0,0,0,,Najasyi melind{\alpha&HFF&}ungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.89,0:00:37.93,Sub,,0,0,0,,Najasyi melindu{\alpha&HFF&}ngi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.93,0:00:37.98,Sub,,0,0,0,,Najasyi melindun{\alpha&HFF&}gi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:37.98,0:00:38.02,Sub,,0,0,0,,Najasyi melindung{\alpha&HFF&}i kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.02,0:00:38.06,Sub,,0,0,0,,Najasyi melindungi{\alpha&HFF&} kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.06,0:00:38.14,Sub,,0,0,0,,Najasyi melindungi k{\alpha&HFF&}aum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.14,0:00:38.19,Sub,,0,0,0,,Najasyi melindungi ka{\alpha&HFF&}um muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.19,0:00:38.23,Sub,,0,0,0,,Najasyi melindungi kau{\alpha&HFF&}m muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.23,0:00:38.27,Sub,,0,0,0,,Najasyi melindungi kaum{\alpha&HFF&} muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.27,0:00:38.36,Sub,,0,0,0,,Najasyi melindungi kaum m{\alpha&HFF&}uslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.36,0:00:38.40,Sub,,0,0,0,,Najasyi melindungi kaum mu{\alpha&HFF&}slimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.40,0:00:38.44,Sub,,0,0,0,,Najasyi melindungi kaum mus{\alpha&HFF&}limin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.44,0:00:38.48,Sub,,0,0,0,,Najasyi melindungi kaum musl{\alpha&HFF&}imin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.48,0:00:38.52,Sub,,0,0,0,,Najasyi melindungi kaum musli{\alpha&HFF&}min dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.52,0:00:38.57,Sub,,0,0,0,,Najasyi melindungi kaum muslim{\alpha&HFF&}in dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.57,0:00:38.61,Sub,,0,0,0,,Najasyi melindungi kaum muslimi{\alpha&HFF&}n dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.61,0:00:38.65,Sub,,0,0,0,,Najasyi melindungi kaum muslimin{\alpha&HFF&} dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.65,0:00:38.74,Sub,,0,0,0,,Najasyi melindungi kaum muslimin d{\alpha&HFF&}an menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.74,0:00:38.78,Sub,,0,0,0,,Najasyi melindungi kaum muslimin da{\alpha&HFF&}n menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.78,0:00:38.82,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan{\alpha&HFF&} menolak permintaan Quraisy.
+Dialogue: 0,0:00:38.82,0:00:38.90,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan m{\alpha&HFF&}enolak permintaan Quraisy.
+Dialogue: 0,0:00:38.90,0:00:38.95,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan me{\alpha&HFF&}nolak permintaan Quraisy.
+Dialogue: 0,0:00:38.95,0:00:38.99,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan men{\alpha&HFF&}olak permintaan Quraisy.
+Dialogue: 0,0:00:38.99,0:00:39.03,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan meno{\alpha&HFF&}lak permintaan Quraisy.
+Dialogue: 0,0:00:39.03,0:00:39.07,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menol{\alpha&HFF&}ak permintaan Quraisy.
+Dialogue: 0,0:00:39.07,0:00:39.12,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menola{\alpha&HFF&}k permintaan Quraisy.
+Dialogue: 0,0:00:39.12,0:00:39.16,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak{\alpha&HFF&} permintaan Quraisy.
+Dialogue: 0,0:00:39.16,0:00:39.24,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak p{\alpha&HFF&}ermintaan Quraisy.
+Dialogue: 0,0:00:39.24,0:00:39.28,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak pe{\alpha&HFF&}rmintaan Quraisy.
+Dialogue: 0,0:00:39.28,0:00:39.33,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak per{\alpha&HFF&}mintaan Quraisy.
+Dialogue: 0,0:00:39.33,0:00:39.37,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak perm{\alpha&HFF&}intaan Quraisy.
+Dialogue: 0,0:00:39.37,0:00:39.41,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak permi{\alpha&HFF&}ntaan Quraisy.
+Dialogue: 0,0:00:39.41,0:00:39.45,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak permin{\alpha&HFF&}taan Quraisy.
+Dialogue: 0,0:00:39.45,0:00:39.50,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak permint{\alpha&HFF&}aan Quraisy.
+Dialogue: 0,0:00:39.50,0:00:39.54,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak perminta{\alpha&HFF&}an Quraisy.
+Dialogue: 0,0:00:39.54,0:00:39.58,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak permintaa{\alpha&HFF&}n Quraisy.
+Dialogue: 0,0:00:39.58,0:00:39.62,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak permintaan{\alpha&HFF&} Quraisy.
+Dialogue: 0,0:00:39.62,0:00:39.71,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak permintaan Q{\alpha&HFF&}uraisy.
+Dialogue: 0,0:00:39.71,0:00:39.75,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak permintaan Qu{\alpha&HFF&}raisy.
+Dialogue: 0,0:00:39.75,0:00:39.79,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak permintaan Qur{\alpha&HFF&}aisy.
+Dialogue: 0,0:00:39.79,0:00:39.83,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak permintaan Qura{\alpha&HFF&}isy.
+Dialogue: 0,0:00:39.83,0:00:39.88,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak permintaan Qurai{\alpha&HFF&}sy.
+Dialogue: 0,0:00:39.88,0:00:39.92,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak permintaan Qurais{\alpha&HFF&}y.
+Dialogue: 0,0:00:39.92,0:00:39.96,Sub,,0,0,0,,Najasyi melindungi kaum muslimin dan menolak permintaan Quraisy{\alpha&HFF&}.
+Dialogue: 0,0:00:39.96,0:00:41.88,Sub,,0,0,0,,{\fad(0,180)}Najasyi melindungi kaum muslimin dan menolak permintaan Quraisy.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,S{\alpha&HFF&}urah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Su{\alpha&HFF&}rah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Sur{\alpha&HFF&}ah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:44.70,0:00:44.75,Sub,,0,0,0,,Sura{\alpha&HFF&}h Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:44.75,0:00:44.80,Sub,,0,0,0,,Surah{\alpha&HFF&} Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:44.80,0:00:44.90,Sub,,0,0,0,,Surah M{\alpha&HFF&}aryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:44.90,0:00:44.95,Sub,,0,0,0,,Surah Ma{\alpha&HFF&}ryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:44.95,0:00:45.00,Sub,,0,0,0,,Surah Mar{\alpha&HFF&}yam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.00,0:00:45.05,Sub,,0,0,0,,Surah Mary{\alpha&HFF&}am dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.05,0:00:45.10,Sub,,0,0,0,,Surah Marya{\alpha&HFF&}m dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.10,0:00:45.15,Sub,,0,0,0,,Surah Maryam{\alpha&HFF&} dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.15,0:00:45.25,Sub,,0,0,0,,Surah Maryam d{\alpha&HFF&}ibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.25,0:00:45.30,Sub,,0,0,0,,Surah Maryam di{\alpha&HFF&}buka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.30,0:00:45.35,Sub,,0,0,0,,Surah Maryam dib{\alpha&HFF&}uka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.35,0:00:45.40,Sub,,0,0,0,,Surah Maryam dibu{\alpha&HFF&}ka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.40,0:00:45.45,Sub,,0,0,0,,Surah Maryam dibuk{\alpha&HFF&}a dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.45,0:00:45.50,Sub,,0,0,0,,Surah Maryam dibuka{\alpha&HFF&} dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.50,0:00:45.60,Sub,,0,0,0,,Surah Maryam dibuka d{\alpha&HFF&}engan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.60,0:00:45.65,Sub,,0,0,0,,Surah Maryam dibuka de{\alpha&HFF&}ngan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.65,0:00:45.70,Sub,,0,0,0,,Surah Maryam dibuka den{\alpha&HFF&}gan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.70,0:00:45.75,Sub,,0,0,0,,Surah Maryam dibuka deng{\alpha&HFF&}an Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.75,0:00:45.80,Sub,,0,0,0,,Surah Maryam dibuka denga{\alpha&HFF&}n Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,Surah Maryam dibuka dengan{\alpha&HFF&} Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.85,0:00:45.95,Sub,,0,0,0,,Surah Maryam dibuka dengan K{\alpha&HFF&}af Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:45.95,0:00:46.00,Sub,,0,0,0,,Surah Maryam dibuka dengan Ka{\alpha&HFF&}f Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.00,0:00:46.05,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf{\alpha&HFF&} Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.05,0:00:46.15,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf H{\alpha&HFF&}a Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha{\alpha&HFF&} Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.20,0:00:46.30,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Y{\alpha&HFF&}a Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.30,0:00:46.35,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya{\alpha&HFF&} Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.35,0:00:46.45,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya A{\alpha&HFF&}in Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ai{\alpha&HFF&}n Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.50,0:00:46.55,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain{\alpha&HFF&} Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.55,0:00:46.65,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain S{\alpha&HFF&}ad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.65,0:00:46.70,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sa{\alpha&HFF&}d, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.70,0:00:46.75,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad{\alpha&HFF&}, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.75,0:00:46.80,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad,{\alpha&HFF&} ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.80,0:00:46.90,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, a{\alpha&HFF&}yat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.90,0:00:46.95,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ay{\alpha&HFF&}at yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:46.95,0:00:47.00,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, aya{\alpha&HFF&}t yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.00,0:00:47.05,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat{\alpha&HFF&} yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.05,0:00:47.15,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat y{\alpha&HFF&}ang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.15,0:00:47.20,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat ya{\alpha&HFF&}ng dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.20,0:00:47.25,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yan{\alpha&HFF&}g dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.25,0:00:47.30,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang{\alpha&HFF&} dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.30,0:00:47.40,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang d{\alpha&HFF&}ibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.40,0:00:47.45,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang di{\alpha&HFF&}bacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dib{\alpha&HFF&}acakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.50,0:00:47.55,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang diba{\alpha&HFF&}cakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.55,0:00:47.60,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibac{\alpha&HFF&}akan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.60,0:00:47.65,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibaca{\alpha&HFF&}kan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.65,0:00:47.70,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacak{\alpha&HFF&}an Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.70,0:00:47.75,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacaka{\alpha&HFF&}n Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.75,0:00:47.80,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan{\alpha&HFF&} Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.80,0:00:47.90,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan J{\alpha&HFF&}a'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.90,0:00:47.95,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja{\alpha&HFF&}'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:47.95,0:00:48.00,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'{\alpha&HFF&}far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.00,0:00:48.05,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'f{\alpha&HFF&}ar di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.05,0:00:48.10,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'fa{\alpha&HFF&}r di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.10,0:00:48.15,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far{\alpha&HFF&} di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.15,0:00:48.25,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far d{\alpha&HFF&}i istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.25,0:00:48.30,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di{\alpha&HFF&} istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.30,0:00:48.40,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di i{\alpha&HFF&}stana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.40,0:00:48.45,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di is{\alpha&HFF&}tana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.45,0:00:48.50,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di ist{\alpha&HFF&}ana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.50,0:00:48.55,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di ista{\alpha&HFF&}na Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.55,0:00:48.60,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istan{\alpha&HFF&}a Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.60,0:00:48.65,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana{\alpha&HFF&} Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.65,0:00:48.75,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana N{\alpha&HFF&}ajasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.75,0:00:48.80,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Na{\alpha&HFF&}jasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.80,0:00:48.85,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Naj{\alpha&HFF&}asyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Naja{\alpha&HFF&}syi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.90,0:00:48.95,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najas{\alpha&HFF&}yi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:48.95,0:00:49.00,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasy{\alpha&HFF&}i. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:49.00,0:00:49.05,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi{\alpha&HFF&}. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:49.05,0:00:49.10,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi.{\alpha&HFF&} Riwayat Imam Ahmad.
+Dialogue: 0,0:00:49.10,0:00:49.20,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. R{\alpha&HFF&}iwayat Imam Ahmad.
+Dialogue: 0,0:00:49.20,0:00:49.25,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Ri{\alpha&HFF&}wayat Imam Ahmad.
+Dialogue: 0,0:00:49.25,0:00:49.30,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riw{\alpha&HFF&}ayat Imam Ahmad.
+Dialogue: 0,0:00:49.30,0:00:49.35,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwa{\alpha&HFF&}yat Imam Ahmad.
+Dialogue: 0,0:00:49.35,0:00:49.40,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riway{\alpha&HFF&}at Imam Ahmad.
+Dialogue: 0,0:00:49.40,0:00:49.45,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwaya{\alpha&HFF&}t Imam Ahmad.
+Dialogue: 0,0:00:49.45,0:00:49.50,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat{\alpha&HFF&} Imam Ahmad.
+Dialogue: 0,0:00:49.50,0:00:49.60,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat I{\alpha&HFF&}mam Ahmad.
+Dialogue: 0,0:00:49.60,0:00:49.65,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Im{\alpha&HFF&}am Ahmad.
+Dialogue: 0,0:00:49.65,0:00:49.70,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Ima{\alpha&HFF&}m Ahmad.
+Dialogue: 0,0:00:49.70,0:00:49.75,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam{\alpha&HFF&} Ahmad.
+Dialogue: 0,0:00:49.75,0:00:49.85,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam A{\alpha&HFF&}hmad.
+Dialogue: 0,0:00:49.85,0:00:49.90,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ah{\alpha&HFF&}mad.
+Dialogue: 0,0:00:49.90,0:00:49.95,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahm{\alpha&HFF&}ad.
+Dialogue: 0,0:00:49.95,0:00:50.00,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahma{\alpha&HFF&}d.
+Dialogue: 0,0:00:50.00,0:00:50.05,Sub,,0,0,0,,Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad{\alpha&HFF&}.
+Dialogue: 0,0:00:50.05,0:00:54.36,Sub,,0,0,0,,{\fad(0,180)}Surah Maryam dibuka dengan Kaf Ha Ya Ain Sad, ayat yang dibacakan Ja'far di istana Najasyi. Riwayat Imam Ahmad.
+Dialogue: 0,0:00:54.35,0:00:54.39,Sub,,0,0,0,,K{\alpha&HFF&}ejujuran dan al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.39,0:00:54.43,Sub,,0,0,0,,Ke{\alpha&HFF&}jujuran dan al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.43,0:00:54.46,Sub,,0,0,0,,Kej{\alpha&HFF&}ujuran dan al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.46,0:00:54.50,Sub,,0,0,0,,Keju{\alpha&HFF&}juran dan al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.50,0:00:54.54,Sub,,0,0,0,,Kejuj{\alpha&HFF&}uran dan al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.54,0:00:54.58,Sub,,0,0,0,,Kejuju{\alpha&HFF&}ran dan al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.58,0:00:54.62,Sub,,0,0,0,,Kejujur{\alpha&HFF&}an dan al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.62,0:00:54.65,Sub,,0,0,0,,Kejujura{\alpha&HFF&}n dan al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.65,0:00:54.69,Sub,,0,0,0,,Kejujuran{\alpha&HFF&} dan al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.69,0:00:54.77,Sub,,0,0,0,,Kejujuran d{\alpha&HFF&}an al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.77,0:00:54.81,Sub,,0,0,0,,Kejujuran da{\alpha&HFF&}n al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.81,0:00:54.84,Sub,,0,0,0,,Kejujuran dan{\alpha&HFF&} al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.84,0:00:54.92,Sub,,0,0,0,,Kejujuran dan a{\alpha&HFF&}l-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.92,0:00:54.96,Sub,,0,0,0,,Kejujuran dan al{\alpha&HFF&}-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:54.96,0:00:55.00,Sub,,0,0,0,,Kejujuran dan al-{\alpha&HFF&}Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.00,0:00:55.03,Sub,,0,0,0,,Kejujuran dan al-Q{\alpha&HFF&}uran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.03,0:00:55.07,Sub,,0,0,0,,Kejujuran dan al-Qu{\alpha&HFF&}ran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.07,0:00:55.11,Sub,,0,0,0,,Kejujuran dan al-Qur{\alpha&HFF&}an mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.11,0:00:55.15,Sub,,0,0,0,,Kejujuran dan al-Qura{\alpha&HFF&}n mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.15,0:00:55.19,Sub,,0,0,0,,Kejujuran dan al-Quran{\alpha&HFF&} mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.19,0:00:55.26,Sub,,0,0,0,,Kejujuran dan al-Quran m{\alpha&HFF&}ampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.26,0:00:55.30,Sub,,0,0,0,,Kejujuran dan al-Quran ma{\alpha&HFF&}mpu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.30,0:00:55.34,Sub,,0,0,0,,Kejujuran dan al-Quran mam{\alpha&HFF&}pu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.34,0:00:55.38,Sub,,0,0,0,,Kejujuran dan al-Quran mamp{\alpha&HFF&}u menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.38,0:00:55.41,Sub,,0,0,0,,Kejujuran dan al-Quran mampu{\alpha&HFF&} menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.41,0:00:55.49,Sub,,0,0,0,,Kejujuran dan al-Quran mampu m{\alpha&HFF&}enyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.49,0:00:55.53,Sub,,0,0,0,,Kejujuran dan al-Quran mampu me{\alpha&HFF&}nyentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.53,0:00:55.57,Sub,,0,0,0,,Kejujuran dan al-Quran mampu men{\alpha&HFF&}yentuh hati sesiapa pun.
+Dialogue: 0,0:00:55.57,0:00:55.60,Sub,,0,0,0,,Kejujuran dan al-Quran mampu meny{\alpha&HFF&}entuh hati sesiapa pun.
+Dialogue: 0,0:00:55.60,0:00:55.64,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menye{\alpha&HFF&}ntuh hati sesiapa pun.
+Dialogue: 0,0:00:55.64,0:00:55.68,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyen{\alpha&HFF&}tuh hati sesiapa pun.
+Dialogue: 0,0:00:55.68,0:00:55.72,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyent{\alpha&HFF&}uh hati sesiapa pun.
+Dialogue: 0,0:00:55.72,0:00:55.76,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentu{\alpha&HFF&}h hati sesiapa pun.
+Dialogue: 0,0:00:55.76,0:00:55.79,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh{\alpha&HFF&} hati sesiapa pun.
+Dialogue: 0,0:00:55.79,0:00:55.87,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh h{\alpha&HFF&}ati sesiapa pun.
+Dialogue: 0,0:00:55.87,0:00:55.91,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh ha{\alpha&HFF&}ti sesiapa pun.
+Dialogue: 0,0:00:55.91,0:00:55.95,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh hat{\alpha&HFF&}i sesiapa pun.
+Dialogue: 0,0:00:55.95,0:00:55.98,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh hati{\alpha&HFF&} sesiapa pun.
+Dialogue: 0,0:00:55.98,0:00:56.06,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh hati s{\alpha&HFF&}esiapa pun.
+Dialogue: 0,0:00:56.06,0:00:56.10,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh hati se{\alpha&HFF&}siapa pun.
+Dialogue: 0,0:00:56.10,0:00:56.14,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh hati ses{\alpha&HFF&}iapa pun.
+Dialogue: 0,0:00:56.14,0:00:56.17,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh hati sesi{\alpha&HFF&}apa pun.
+Dialogue: 0,0:00:56.17,0:00:56.21,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh hati sesia{\alpha&HFF&}pa pun.
+Dialogue: 0,0:00:56.21,0:00:56.25,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh hati sesiap{\alpha&HFF&}a pun.
+Dialogue: 0,0:00:56.25,0:00:56.29,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh hati sesiapa{\alpha&HFF&} pun.
+Dialogue: 0,0:00:56.29,0:00:56.36,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh hati sesiapa p{\alpha&HFF&}un.
+Dialogue: 0,0:00:56.36,0:00:56.40,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh hati sesiapa pu{\alpha&HFF&}n.
+Dialogue: 0,0:00:56.40,0:00:56.44,Sub,,0,0,0,,Kejujuran dan al-Quran mampu menyentuh hati sesiapa pun{\alpha&HFF&}.
+Dialogue: 0,0:00:56.44,0:00:58.25,Sub,,0,0,0,,{\fad(0,180)}Kejujuran dan al-Quran mampu menyentuh hati sesiapa pun.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

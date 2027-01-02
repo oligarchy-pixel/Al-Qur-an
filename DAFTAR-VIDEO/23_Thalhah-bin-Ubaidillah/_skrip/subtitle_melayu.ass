@@ -1,0 +1,562 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.14,Sub,,0,0,0,,T{\alpha&HFF&}angannya menjadi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.14,0:00:00.18,Sub,,0,0,0,,Ta{\alpha&HFF&}ngannya menjadi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.18,0:00:00.23,Sub,,0,0,0,,Tan{\alpha&HFF&}gannya menjadi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.23,0:00:00.27,Sub,,0,0,0,,Tang{\alpha&HFF&}annya menjadi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.27,0:00:00.31,Sub,,0,0,0,,Tanga{\alpha&HFF&}nnya menjadi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.31,0:00:00.35,Sub,,0,0,0,,Tangan{\alpha&HFF&}nya menjadi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.35,0:00:00.39,Sub,,0,0,0,,Tangann{\alpha&HFF&}ya menjadi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.39,0:00:00.44,Sub,,0,0,0,,Tanganny{\alpha&HFF&}a menjadi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.44,0:00:00.48,Sub,,0,0,0,,Tangannya{\alpha&HFF&} menjadi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.48,0:00:00.56,Sub,,0,0,0,,Tangannya m{\alpha&HFF&}enjadi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.56,0:00:00.60,Sub,,0,0,0,,Tangannya me{\alpha&HFF&}njadi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.60,0:00:00.65,Sub,,0,0,0,,Tangannya men{\alpha&HFF&}jadi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.65,0:00:00.69,Sub,,0,0,0,,Tangannya menj{\alpha&HFF&}adi perisai di Perang Uhud.
+Dialogue: 0,0:00:00.69,0:00:00.73,Sub,,0,0,0,,Tangannya menja{\alpha&HFF&}di perisai di Perang Uhud.
+Dialogue: 0,0:00:00.73,0:00:00.77,Sub,,0,0,0,,Tangannya menjad{\alpha&HFF&}i perisai di Perang Uhud.
+Dialogue: 0,0:00:00.77,0:00:00.81,Sub,,0,0,0,,Tangannya menjadi{\alpha&HFF&} perisai di Perang Uhud.
+Dialogue: 0,0:00:00.81,0:00:00.90,Sub,,0,0,0,,Tangannya menjadi p{\alpha&HFF&}erisai di Perang Uhud.
+Dialogue: 0,0:00:00.90,0:00:00.94,Sub,,0,0,0,,Tangannya menjadi pe{\alpha&HFF&}risai di Perang Uhud.
+Dialogue: 0,0:00:00.94,0:00:00.98,Sub,,0,0,0,,Tangannya menjadi per{\alpha&HFF&}isai di Perang Uhud.
+Dialogue: 0,0:00:00.98,0:00:01.02,Sub,,0,0,0,,Tangannya menjadi peri{\alpha&HFF&}sai di Perang Uhud.
+Dialogue: 0,0:00:01.02,0:00:01.07,Sub,,0,0,0,,Tangannya menjadi peris{\alpha&HFF&}ai di Perang Uhud.
+Dialogue: 0,0:00:01.07,0:00:01.11,Sub,,0,0,0,,Tangannya menjadi perisa{\alpha&HFF&}i di Perang Uhud.
+Dialogue: 0,0:00:01.11,0:00:01.15,Sub,,0,0,0,,Tangannya menjadi perisai{\alpha&HFF&} di Perang Uhud.
+Dialogue: 0,0:00:01.15,0:00:01.23,Sub,,0,0,0,,Tangannya menjadi perisai d{\alpha&HFF&}i Perang Uhud.
+Dialogue: 0,0:00:01.23,0:00:01.28,Sub,,0,0,0,,Tangannya menjadi perisai di{\alpha&HFF&} Perang Uhud.
+Dialogue: 0,0:00:01.28,0:00:01.36,Sub,,0,0,0,,Tangannya menjadi perisai di P{\alpha&HFF&}erang Uhud.
+Dialogue: 0,0:00:01.36,0:00:01.40,Sub,,0,0,0,,Tangannya menjadi perisai di Pe{\alpha&HFF&}rang Uhud.
+Dialogue: 0,0:00:01.40,0:00:01.44,Sub,,0,0,0,,Tangannya menjadi perisai di Per{\alpha&HFF&}ang Uhud.
+Dialogue: 0,0:00:01.44,0:00:01.49,Sub,,0,0,0,,Tangannya menjadi perisai di Pera{\alpha&HFF&}ng Uhud.
+Dialogue: 0,0:00:01.49,0:00:01.53,Sub,,0,0,0,,Tangannya menjadi perisai di Peran{\alpha&HFF&}g Uhud.
+Dialogue: 0,0:00:01.53,0:00:01.57,Sub,,0,0,0,,Tangannya menjadi perisai di Perang{\alpha&HFF&} Uhud.
+Dialogue: 0,0:00:01.57,0:00:01.65,Sub,,0,0,0,,Tangannya menjadi perisai di Perang U{\alpha&HFF&}hud.
+Dialogue: 0,0:00:01.65,0:00:01.69,Sub,,0,0,0,,Tangannya menjadi perisai di Perang Uh{\alpha&HFF&}ud.
+Dialogue: 0,0:00:01.69,0:00:01.74,Sub,,0,0,0,,Tangannya menjadi perisai di Perang Uhu{\alpha&HFF&}d.
+Dialogue: 0,0:00:01.74,0:00:01.78,Sub,,0,0,0,,Tangannya menjadi perisai di Perang Uhud{\alpha&HFF&}.
+Dialogue: 0,0:00:01.78,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Tangannya menjadi perisai di Perang Uhud.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,T{\alpha&HFF&}alhah bin Ubaidillah, radhiallahu anhu.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Ta{\alpha&HFF&}lhah bin Ubaidillah, radhiallahu anhu.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Tal{\alpha&HFF&}hah bin Ubaidillah, radhiallahu anhu.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Talh{\alpha&HFF&}ah bin Ubaidillah, radhiallahu anhu.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Talha{\alpha&HFF&}h bin Ubaidillah, radhiallahu anhu.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Talhah{\alpha&HFF&} bin Ubaidillah, radhiallahu anhu.
+Dialogue: 0,0:00:03.70,0:00:03.80,Sub,,0,0,0,,Talhah b{\alpha&HFF&}in Ubaidillah, radhiallahu anhu.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Talhah bi{\alpha&HFF&}n Ubaidillah, radhiallahu anhu.
+Dialogue: 0,0:00:03.85,0:00:03.90,Sub,,0,0,0,,Talhah bin{\alpha&HFF&} Ubaidillah, radhiallahu anhu.
+Dialogue: 0,0:00:03.90,0:00:04.00,Sub,,0,0,0,,Talhah bin U{\alpha&HFF&}baidillah, radhiallahu anhu.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Talhah bin Ub{\alpha&HFF&}aidillah, radhiallahu anhu.
+Dialogue: 0,0:00:04.05,0:00:04.10,Sub,,0,0,0,,Talhah bin Uba{\alpha&HFF&}idillah, radhiallahu anhu.
+Dialogue: 0,0:00:04.10,0:00:04.15,Sub,,0,0,0,,Talhah bin Ubai{\alpha&HFF&}dillah, radhiallahu anhu.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Talhah bin Ubaid{\alpha&HFF&}illah, radhiallahu anhu.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Talhah bin Ubaidi{\alpha&HFF&}llah, radhiallahu anhu.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Talhah bin Ubaidil{\alpha&HFF&}lah, radhiallahu anhu.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Talhah bin Ubaidill{\alpha&HFF&}ah, radhiallahu anhu.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Talhah bin Ubaidilla{\alpha&HFF&}h, radhiallahu anhu.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Talhah bin Ubaidillah{\alpha&HFF&}, radhiallahu anhu.
+Dialogue: 0,0:00:04.45,0:00:04.50,Sub,,0,0,0,,Talhah bin Ubaidillah,{\alpha&HFF&} radhiallahu anhu.
+Dialogue: 0,0:00:04.50,0:00:04.60,Sub,,0,0,0,,Talhah bin Ubaidillah, r{\alpha&HFF&}adhiallahu anhu.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Talhah bin Ubaidillah, ra{\alpha&HFF&}dhiallahu anhu.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Talhah bin Ubaidillah, rad{\alpha&HFF&}hiallahu anhu.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Talhah bin Ubaidillah, radh{\alpha&HFF&}iallahu anhu.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Talhah bin Ubaidillah, radhi{\alpha&HFF&}allahu anhu.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Talhah bin Ubaidillah, radhia{\alpha&HFF&}llahu anhu.
+Dialogue: 0,0:00:04.85,0:00:04.90,Sub,,0,0,0,,Talhah bin Ubaidillah, radhial{\alpha&HFF&}lahu anhu.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Talhah bin Ubaidillah, radhiall{\alpha&HFF&}ahu anhu.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Talhah bin Ubaidillah, radhialla{\alpha&HFF&}hu anhu.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Talhah bin Ubaidillah, radhiallah{\alpha&HFF&}u anhu.
+Dialogue: 0,0:00:05.05,0:00:05.10,Sub,,0,0,0,,Talhah bin Ubaidillah, radhiallahu{\alpha&HFF&} anhu.
+Dialogue: 0,0:00:05.10,0:00:05.20,Sub,,0,0,0,,Talhah bin Ubaidillah, radhiallahu a{\alpha&HFF&}nhu.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Talhah bin Ubaidillah, radhiallahu an{\alpha&HFF&}hu.
+Dialogue: 0,0:00:05.25,0:00:05.30,Sub,,0,0,0,,Talhah bin Ubaidillah, radhiallahu anh{\alpha&HFF&}u.
+Dialogue: 0,0:00:05.30,0:00:05.35,Sub,,0,0,0,,Talhah bin Ubaidillah, radhiallahu anhu{\alpha&HFF&}.
+Dialogue: 0,0:00:05.35,0:00:08.09,Sub,,0,0,0,,{\fad(0,180)}Talhah bin Ubaidillah, radhiallahu anhu.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,P{\alpha&HFF&}ada saat genting Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,Pa{\alpha&HFF&}da saat genting Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:08.60,0:00:08.65,Sub,,0,0,0,,Pad{\alpha&HFF&}a saat genting Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:08.65,0:00:08.70,Sub,,0,0,0,,Pada{\alpha&HFF&} saat genting Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:08.70,0:00:08.80,Sub,,0,0,0,,Pada s{\alpha&HFF&}aat genting Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:08.80,0:00:08.85,Sub,,0,0,0,,Pada sa{\alpha&HFF&}at genting Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:08.85,0:00:08.90,Sub,,0,0,0,,Pada saa{\alpha&HFF&}t genting Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:08.90,0:00:08.95,Sub,,0,0,0,,Pada saat{\alpha&HFF&} genting Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:08.95,0:00:09.05,Sub,,0,0,0,,Pada saat g{\alpha&HFF&}enting Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.05,0:00:09.10,Sub,,0,0,0,,Pada saat ge{\alpha&HFF&}nting Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.10,0:00:09.14,Sub,,0,0,0,,Pada saat gen{\alpha&HFF&}ting Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.14,0:00:09.19,Sub,,0,0,0,,Pada saat gent{\alpha&HFF&}ing Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.19,0:00:09.24,Sub,,0,0,0,,Pada saat genti{\alpha&HFF&}ng Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.24,0:00:09.29,Sub,,0,0,0,,Pada saat gentin{\alpha&HFF&}g Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.29,0:00:09.34,Sub,,0,0,0,,Pada saat genting{\alpha&HFF&} Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.34,0:00:09.44,Sub,,0,0,0,,Pada saat genting P{\alpha&HFF&}erang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.44,0:00:09.49,Sub,,0,0,0,,Pada saat genting Pe{\alpha&HFF&}rang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.49,0:00:09.54,Sub,,0,0,0,,Pada saat genting Per{\alpha&HFF&}ang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.54,0:00:09.59,Sub,,0,0,0,,Pada saat genting Pera{\alpha&HFF&}ng Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.59,0:00:09.64,Sub,,0,0,0,,Pada saat genting Peran{\alpha&HFF&}g Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.64,0:00:09.69,Sub,,0,0,0,,Pada saat genting Perang{\alpha&HFF&} Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.69,0:00:09.79,Sub,,0,0,0,,Pada saat genting Perang U{\alpha&HFF&}hud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.79,0:00:09.84,Sub,,0,0,0,,Pada saat genting Perang Uh{\alpha&HFF&}ud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.84,0:00:09.89,Sub,,0,0,0,,Pada saat genting Perang Uhu{\alpha&HFF&}d, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.89,0:00:09.94,Sub,,0,0,0,,Pada saat genting Perang Uhud{\alpha&HFF&}, serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.94,0:00:09.99,Sub,,0,0,0,,Pada saat genting Perang Uhud,{\alpha&HFF&} serangan musuh semakin hampir.
+Dialogue: 0,0:00:09.99,0:00:10.09,Sub,,0,0,0,,Pada saat genting Perang Uhud, s{\alpha&HFF&}erangan musuh semakin hampir.
+Dialogue: 0,0:00:10.09,0:00:10.14,Sub,,0,0,0,,Pada saat genting Perang Uhud, se{\alpha&HFF&}rangan musuh semakin hampir.
+Dialogue: 0,0:00:10.14,0:00:10.19,Sub,,0,0,0,,Pada saat genting Perang Uhud, ser{\alpha&HFF&}angan musuh semakin hampir.
+Dialogue: 0,0:00:10.19,0:00:10.24,Sub,,0,0,0,,Pada saat genting Perang Uhud, sera{\alpha&HFF&}ngan musuh semakin hampir.
+Dialogue: 0,0:00:10.24,0:00:10.29,Sub,,0,0,0,,Pada saat genting Perang Uhud, seran{\alpha&HFF&}gan musuh semakin hampir.
+Dialogue: 0,0:00:10.29,0:00:10.33,Sub,,0,0,0,,Pada saat genting Perang Uhud, serang{\alpha&HFF&}an musuh semakin hampir.
+Dialogue: 0,0:00:10.33,0:00:10.38,Sub,,0,0,0,,Pada saat genting Perang Uhud, seranga{\alpha&HFF&}n musuh semakin hampir.
+Dialogue: 0,0:00:10.38,0:00:10.43,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan{\alpha&HFF&} musuh semakin hampir.
+Dialogue: 0,0:00:10.43,0:00:10.53,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan m{\alpha&HFF&}usuh semakin hampir.
+Dialogue: 0,0:00:10.53,0:00:10.58,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan mu{\alpha&HFF&}suh semakin hampir.
+Dialogue: 0,0:00:10.58,0:00:10.63,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan mus{\alpha&HFF&}uh semakin hampir.
+Dialogue: 0,0:00:10.63,0:00:10.68,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musu{\alpha&HFF&}h semakin hampir.
+Dialogue: 0,0:00:10.68,0:00:10.73,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh{\alpha&HFF&} semakin hampir.
+Dialogue: 0,0:00:10.73,0:00:10.83,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh s{\alpha&HFF&}emakin hampir.
+Dialogue: 0,0:00:10.83,0:00:10.88,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh se{\alpha&HFF&}makin hampir.
+Dialogue: 0,0:00:10.88,0:00:10.93,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh sem{\alpha&HFF&}akin hampir.
+Dialogue: 0,0:00:10.93,0:00:10.98,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh sema{\alpha&HFF&}kin hampir.
+Dialogue: 0,0:00:10.98,0:00:11.03,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh semak{\alpha&HFF&}in hampir.
+Dialogue: 0,0:00:11.03,0:00:11.08,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh semaki{\alpha&HFF&}n hampir.
+Dialogue: 0,0:00:11.08,0:00:11.13,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh semakin{\alpha&HFF&} hampir.
+Dialogue: 0,0:00:11.13,0:00:11.23,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh semakin h{\alpha&HFF&}ampir.
+Dialogue: 0,0:00:11.23,0:00:11.28,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh semakin ha{\alpha&HFF&}mpir.
+Dialogue: 0,0:00:11.28,0:00:11.33,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh semakin ham{\alpha&HFF&}pir.
+Dialogue: 0,0:00:11.33,0:00:11.38,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh semakin hamp{\alpha&HFF&}ir.
+Dialogue: 0,0:00:11.38,0:00:11.43,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh semakin hampi{\alpha&HFF&}r.
+Dialogue: 0,0:00:11.43,0:00:11.48,Sub,,0,0,0,,Pada saat genting Perang Uhud, serangan musuh semakin hampir{\alpha&HFF&}.
+Dialogue: 0,0:00:11.48,0:00:13.46,Sub,,0,0,0,,{\fad(0,180)}Pada saat genting Perang Uhud, serangan musuh semakin hampir.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,T{\alpha&HFF&}alhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:15.75,0:00:15.80,Sub,,0,0,0,,Ta{\alpha&HFF&}lhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:15.80,0:00:15.85,Sub,,0,0,0,,Tal{\alpha&HFF&}hah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:15.85,0:00:15.90,Sub,,0,0,0,,Talh{\alpha&HFF&}ah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:15.90,0:00:15.95,Sub,,0,0,0,,Talha{\alpha&HFF&}h bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:15.95,0:00:16.00,Sub,,0,0,0,,Talhah{\alpha&HFF&} bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.00,0:00:16.10,Sub,,0,0,0,,Talhah b{\alpha&HFF&}in Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.10,0:00:16.15,Sub,,0,0,0,,Talhah bi{\alpha&HFF&}n Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.15,0:00:16.20,Sub,,0,0,0,,Talhah bin{\alpha&HFF&} Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.20,0:00:16.30,Sub,,0,0,0,,Talhah bin U{\alpha&HFF&}baidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.30,0:00:16.35,Sub,,0,0,0,,Talhah bin Ub{\alpha&HFF&}aidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.35,0:00:16.40,Sub,,0,0,0,,Talhah bin Uba{\alpha&HFF&}idillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.40,0:00:16.45,Sub,,0,0,0,,Talhah bin Ubai{\alpha&HFF&}dillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.45,0:00:16.50,Sub,,0,0,0,,Talhah bin Ubaid{\alpha&HFF&}illah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.50,0:00:16.55,Sub,,0,0,0,,Talhah bin Ubaidi{\alpha&HFF&}llah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.55,0:00:16.60,Sub,,0,0,0,,Talhah bin Ubaidil{\alpha&HFF&}lah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.60,0:00:16.65,Sub,,0,0,0,,Talhah bin Ubaidill{\alpha&HFF&}ah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.65,0:00:16.70,Sub,,0,0,0,,Talhah bin Ubaidilla{\alpha&HFF&}h melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.70,0:00:16.75,Sub,,0,0,0,,Talhah bin Ubaidillah{\alpha&HFF&} melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.75,0:00:16.85,Sub,,0,0,0,,Talhah bin Ubaidillah m{\alpha&HFF&}elindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.85,0:00:16.90,Sub,,0,0,0,,Talhah bin Ubaidillah me{\alpha&HFF&}lindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.90,0:00:16.95,Sub,,0,0,0,,Talhah bin Ubaidillah mel{\alpha&HFF&}indungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:16.95,0:00:17.00,Sub,,0,0,0,,Talhah bin Ubaidillah meli{\alpha&HFF&}ndungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.00,0:00:17.05,Sub,,0,0,0,,Talhah bin Ubaidillah melin{\alpha&HFF&}dungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.05,0:00:17.10,Sub,,0,0,0,,Talhah bin Ubaidillah melind{\alpha&HFF&}ungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.10,0:00:17.15,Sub,,0,0,0,,Talhah bin Ubaidillah melindu{\alpha&HFF&}ngi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.15,0:00:17.20,Sub,,0,0,0,,Talhah bin Ubaidillah melindun{\alpha&HFF&}gi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.20,0:00:17.25,Sub,,0,0,0,,Talhah bin Ubaidillah melindung{\alpha&HFF&}i Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.25,0:00:17.30,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi{\alpha&HFF&} Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.30,0:00:17.40,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi R{\alpha&HFF&}asulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.40,0:00:17.45,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.45,0:00:17.50,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.50,0:00:17.55,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.55,0:00:17.60,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.60,0:00:17.65,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.65,0:00:17.70,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.70,0:00:17.75,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.75,0:00:17.80,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.80,0:00:17.85,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.85,0:00:17.95,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:17.95,0:00:18.00,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.00,0:00:18.05,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.05,0:00:18.10,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.10,0:00:18.15,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.15,0:00:18.20,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.20,0:00:18.25,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.25,0:00:18.30,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.30,0:00:18.35,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.35,0:00:18.40,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.40,0:00:18.50,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.50,0:00:18.55,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.55,0:00:18.60,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.60,0:00:18.65,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.65,0:00:18.70,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.70,0:00:18.75,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.75,0:00:18.85,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.85,0:00:18.90,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.90,0:00:18.95,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi was{\alpha&HFF&}allam dengan tangannya sendiri.
+Dialogue: 0,0:00:18.95,0:00:19.00,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam dengan tangannya sendiri.
+Dialogue: 0,0:00:19.00,0:00:19.05,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam dengan tangannya sendiri.
+Dialogue: 0,0:00:19.05,0:00:19.10,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am dengan tangannya sendiri.
+Dialogue: 0,0:00:19.10,0:00:19.15,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m dengan tangannya sendiri.
+Dialogue: 0,0:00:19.15,0:00:19.20,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} dengan tangannya sendiri.
+Dialogue: 0,0:00:19.20,0:00:19.30,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam d{\alpha&HFF&}engan tangannya sendiri.
+Dialogue: 0,0:00:19.30,0:00:19.35,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam de{\alpha&HFF&}ngan tangannya sendiri.
+Dialogue: 0,0:00:19.35,0:00:19.40,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam den{\alpha&HFF&}gan tangannya sendiri.
+Dialogue: 0,0:00:19.40,0:00:19.45,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam deng{\alpha&HFF&}an tangannya sendiri.
+Dialogue: 0,0:00:19.45,0:00:19.50,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam denga{\alpha&HFF&}n tangannya sendiri.
+Dialogue: 0,0:00:19.50,0:00:19.55,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan{\alpha&HFF&} tangannya sendiri.
+Dialogue: 0,0:00:19.55,0:00:19.65,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan t{\alpha&HFF&}angannya sendiri.
+Dialogue: 0,0:00:19.65,0:00:19.70,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan ta{\alpha&HFF&}ngannya sendiri.
+Dialogue: 0,0:00:19.70,0:00:19.75,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tan{\alpha&HFF&}gannya sendiri.
+Dialogue: 0,0:00:19.75,0:00:19.80,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tang{\alpha&HFF&}annya sendiri.
+Dialogue: 0,0:00:19.80,0:00:19.85,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tanga{\alpha&HFF&}nnya sendiri.
+Dialogue: 0,0:00:19.85,0:00:19.90,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangan{\alpha&HFF&}nya sendiri.
+Dialogue: 0,0:00:19.90,0:00:19.95,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangann{\alpha&HFF&}ya sendiri.
+Dialogue: 0,0:00:19.95,0:00:20.00,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tanganny{\alpha&HFF&}a sendiri.
+Dialogue: 0,0:00:20.00,0:00:20.05,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya{\alpha&HFF&} sendiri.
+Dialogue: 0,0:00:20.05,0:00:20.15,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya s{\alpha&HFF&}endiri.
+Dialogue: 0,0:00:20.15,0:00:20.20,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya se{\alpha&HFF&}ndiri.
+Dialogue: 0,0:00:20.20,0:00:20.25,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sen{\alpha&HFF&}diri.
+Dialogue: 0,0:00:20.25,0:00:20.30,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya send{\alpha&HFF&}iri.
+Dialogue: 0,0:00:20.30,0:00:20.35,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendi{\alpha&HFF&}ri.
+Dialogue: 0,0:00:20.35,0:00:20.40,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendir{\alpha&HFF&}i.
+Dialogue: 0,0:00:20.40,0:00:20.45,Sub,,0,0,0,,Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri{\alpha&HFF&}.
+Dialogue: 0,0:00:20.45,0:00:22.91,Sub,,0,0,0,,{\fad(0,180)}Talhah bin Ubaidillah melindungi Rasulullah sallallahu alaihi wasallam dengan tangannya sendiri.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,A{\alpha&HFF&}nak panah demi anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:22.95,0:00:23.00,Sub,,0,0,0,,An{\alpha&HFF&}ak panah demi anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.00,0:00:23.05,Sub,,0,0,0,,Ana{\alpha&HFF&}k panah demi anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.05,0:00:23.10,Sub,,0,0,0,,Anak{\alpha&HFF&} panah demi anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.10,0:00:23.20,Sub,,0,0,0,,Anak p{\alpha&HFF&}anah demi anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.20,0:00:23.25,Sub,,0,0,0,,Anak pa{\alpha&HFF&}nah demi anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.25,0:00:23.30,Sub,,0,0,0,,Anak pan{\alpha&HFF&}ah demi anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.30,0:00:23.35,Sub,,0,0,0,,Anak pana{\alpha&HFF&}h demi anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.35,0:00:23.40,Sub,,0,0,0,,Anak panah{\alpha&HFF&} demi anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.40,0:00:23.50,Sub,,0,0,0,,Anak panah d{\alpha&HFF&}emi anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.50,0:00:23.55,Sub,,0,0,0,,Anak panah de{\alpha&HFF&}mi anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.55,0:00:23.60,Sub,,0,0,0,,Anak panah dem{\alpha&HFF&}i anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.60,0:00:23.65,Sub,,0,0,0,,Anak panah demi{\alpha&HFF&} anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.65,0:00:23.75,Sub,,0,0,0,,Anak panah demi a{\alpha&HFF&}nak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.75,0:00:23.80,Sub,,0,0,0,,Anak panah demi an{\alpha&HFF&}ak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.80,0:00:23.85,Sub,,0,0,0,,Anak panah demi ana{\alpha&HFF&}k panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.85,0:00:23.90,Sub,,0,0,0,,Anak panah demi anak{\alpha&HFF&} panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:23.90,0:00:24.00,Sub,,0,0,0,,Anak panah demi anak p{\alpha&HFF&}anah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.00,0:00:24.05,Sub,,0,0,0,,Anak panah demi anak pa{\alpha&HFF&}nah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.05,0:00:24.10,Sub,,0,0,0,,Anak panah demi anak pan{\alpha&HFF&}ah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.10,0:00:24.15,Sub,,0,0,0,,Anak panah demi anak pana{\alpha&HFF&}h ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.15,0:00:24.20,Sub,,0,0,0,,Anak panah demi anak panah{\alpha&HFF&} ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.20,0:00:24.30,Sub,,0,0,0,,Anak panah demi anak panah d{\alpha&HFF&}itahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.30,0:00:24.35,Sub,,0,0,0,,Anak panah demi anak panah di{\alpha&HFF&}tahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.35,0:00:24.40,Sub,,0,0,0,,Anak panah demi anak panah dit{\alpha&HFF&}ahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.40,0:00:24.45,Sub,,0,0,0,,Anak panah demi anak panah dita{\alpha&HFF&}hannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.45,0:00:24.50,Sub,,0,0,0,,Anak panah demi anak panah ditah{\alpha&HFF&}annya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.50,0:00:24.55,Sub,,0,0,0,,Anak panah demi anak panah ditaha{\alpha&HFF&}nnya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.55,0:00:24.60,Sub,,0,0,0,,Anak panah demi anak panah ditahan{\alpha&HFF&}nya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.60,0:00:24.65,Sub,,0,0,0,,Anak panah demi anak panah ditahann{\alpha&HFF&}ya hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.65,0:00:24.70,Sub,,0,0,0,,Anak panah demi anak panah ditahanny{\alpha&HFF&}a hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.70,0:00:24.75,Sub,,0,0,0,,Anak panah demi anak panah ditahannya{\alpha&HFF&} hingga tangannya lumpuh.
+Dialogue: 0,0:00:24.75,0:00:24.85,Sub,,0,0,0,,Anak panah demi anak panah ditahannya h{\alpha&HFF&}ingga tangannya lumpuh.
+Dialogue: 0,0:00:24.85,0:00:24.90,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hi{\alpha&HFF&}ngga tangannya lumpuh.
+Dialogue: 0,0:00:24.90,0:00:24.95,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hin{\alpha&HFF&}gga tangannya lumpuh.
+Dialogue: 0,0:00:24.95,0:00:25.00,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hing{\alpha&HFF&}ga tangannya lumpuh.
+Dialogue: 0,0:00:25.00,0:00:25.05,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingg{\alpha&HFF&}a tangannya lumpuh.
+Dialogue: 0,0:00:25.05,0:00:25.10,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga{\alpha&HFF&} tangannya lumpuh.
+Dialogue: 0,0:00:25.10,0:00:25.20,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga t{\alpha&HFF&}angannya lumpuh.
+Dialogue: 0,0:00:25.20,0:00:25.25,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga ta{\alpha&HFF&}ngannya lumpuh.
+Dialogue: 0,0:00:25.25,0:00:25.30,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tan{\alpha&HFF&}gannya lumpuh.
+Dialogue: 0,0:00:25.30,0:00:25.35,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tang{\alpha&HFF&}annya lumpuh.
+Dialogue: 0,0:00:25.35,0:00:25.40,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tanga{\alpha&HFF&}nnya lumpuh.
+Dialogue: 0,0:00:25.40,0:00:25.45,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tangan{\alpha&HFF&}nya lumpuh.
+Dialogue: 0,0:00:25.45,0:00:25.50,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tangann{\alpha&HFF&}ya lumpuh.
+Dialogue: 0,0:00:25.50,0:00:25.55,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tanganny{\alpha&HFF&}a lumpuh.
+Dialogue: 0,0:00:25.55,0:00:25.60,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tangannya{\alpha&HFF&} lumpuh.
+Dialogue: 0,0:00:25.60,0:00:25.70,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tangannya l{\alpha&HFF&}umpuh.
+Dialogue: 0,0:00:25.70,0:00:25.75,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tangannya lu{\alpha&HFF&}mpuh.
+Dialogue: 0,0:00:25.75,0:00:25.80,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tangannya lum{\alpha&HFF&}puh.
+Dialogue: 0,0:00:25.80,0:00:25.85,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tangannya lump{\alpha&HFF&}uh.
+Dialogue: 0,0:00:25.85,0:00:25.90,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tangannya lumpu{\alpha&HFF&}h.
+Dialogue: 0,0:00:25.90,0:00:25.95,Sub,,0,0,0,,Anak panah demi anak panah ditahannya hingga tangannya lumpuh{\alpha&HFF&}.
+Dialogue: 0,0:00:25.95,0:00:28.31,Sub,,0,0,0,,{\fad(0,180)}Anak panah demi anak panah ditahannya hingga tangannya lumpuh.
+Dialogue: 0,0:00:30.10,0:00:30.15,Sub,,0,0,0,,T{\alpha&HFF&}ubuhnya penuh luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.15,0:00:30.20,Sub,,0,0,0,,Tu{\alpha&HFF&}buhnya penuh luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.20,0:00:30.25,Sub,,0,0,0,,Tub{\alpha&HFF&}uhnya penuh luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.25,0:00:30.30,Sub,,0,0,0,,Tubu{\alpha&HFF&}hnya penuh luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.30,0:00:30.35,Sub,,0,0,0,,Tubuh{\alpha&HFF&}nya penuh luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.35,0:00:30.40,Sub,,0,0,0,,Tubuhn{\alpha&HFF&}ya penuh luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.40,0:00:30.45,Sub,,0,0,0,,Tubuhny{\alpha&HFF&}a penuh luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.45,0:00:30.50,Sub,,0,0,0,,Tubuhnya{\alpha&HFF&} penuh luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.50,0:00:30.60,Sub,,0,0,0,,Tubuhnya p{\alpha&HFF&}enuh luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.60,0:00:30.65,Sub,,0,0,0,,Tubuhnya pe{\alpha&HFF&}nuh luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.65,0:00:30.70,Sub,,0,0,0,,Tubuhnya pen{\alpha&HFF&}uh luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.70,0:00:30.75,Sub,,0,0,0,,Tubuhnya penu{\alpha&HFF&}h luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.75,0:00:30.80,Sub,,0,0,0,,Tubuhnya penuh{\alpha&HFF&} luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.80,0:00:30.90,Sub,,0,0,0,,Tubuhnya penuh l{\alpha&HFF&}uka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.90,0:00:30.95,Sub,,0,0,0,,Tubuhnya penuh lu{\alpha&HFF&}ka, namun dia tidak berganjak.
+Dialogue: 0,0:00:30.95,0:00:31.00,Sub,,0,0,0,,Tubuhnya penuh luk{\alpha&HFF&}a, namun dia tidak berganjak.
+Dialogue: 0,0:00:31.00,0:00:31.05,Sub,,0,0,0,,Tubuhnya penuh luka{\alpha&HFF&}, namun dia tidak berganjak.
+Dialogue: 0,0:00:31.05,0:00:31.10,Sub,,0,0,0,,Tubuhnya penuh luka,{\alpha&HFF&} namun dia tidak berganjak.
+Dialogue: 0,0:00:31.10,0:00:31.20,Sub,,0,0,0,,Tubuhnya penuh luka, n{\alpha&HFF&}amun dia tidak berganjak.
+Dialogue: 0,0:00:31.20,0:00:31.25,Sub,,0,0,0,,Tubuhnya penuh luka, na{\alpha&HFF&}mun dia tidak berganjak.
+Dialogue: 0,0:00:31.25,0:00:31.30,Sub,,0,0,0,,Tubuhnya penuh luka, nam{\alpha&HFF&}un dia tidak berganjak.
+Dialogue: 0,0:00:31.30,0:00:31.35,Sub,,0,0,0,,Tubuhnya penuh luka, namu{\alpha&HFF&}n dia tidak berganjak.
+Dialogue: 0,0:00:31.35,0:00:31.40,Sub,,0,0,0,,Tubuhnya penuh luka, namun{\alpha&HFF&} dia tidak berganjak.
+Dialogue: 0,0:00:31.40,0:00:31.50,Sub,,0,0,0,,Tubuhnya penuh luka, namun d{\alpha&HFF&}ia tidak berganjak.
+Dialogue: 0,0:00:31.50,0:00:31.55,Sub,,0,0,0,,Tubuhnya penuh luka, namun di{\alpha&HFF&}a tidak berganjak.
+Dialogue: 0,0:00:31.55,0:00:31.60,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia{\alpha&HFF&} tidak berganjak.
+Dialogue: 0,0:00:31.60,0:00:31.70,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia t{\alpha&HFF&}idak berganjak.
+Dialogue: 0,0:00:31.70,0:00:31.75,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia ti{\alpha&HFF&}dak berganjak.
+Dialogue: 0,0:00:31.75,0:00:31.80,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia tid{\alpha&HFF&}ak berganjak.
+Dialogue: 0,0:00:31.80,0:00:31.85,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia tida{\alpha&HFF&}k berganjak.
+Dialogue: 0,0:00:31.85,0:00:31.90,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia tidak{\alpha&HFF&} berganjak.
+Dialogue: 0,0:00:31.90,0:00:32.00,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia tidak b{\alpha&HFF&}erganjak.
+Dialogue: 0,0:00:32.00,0:00:32.05,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia tidak be{\alpha&HFF&}rganjak.
+Dialogue: 0,0:00:32.05,0:00:32.10,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia tidak ber{\alpha&HFF&}ganjak.
+Dialogue: 0,0:00:32.10,0:00:32.15,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia tidak berg{\alpha&HFF&}anjak.
+Dialogue: 0,0:00:32.15,0:00:32.20,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia tidak berga{\alpha&HFF&}njak.
+Dialogue: 0,0:00:32.20,0:00:32.25,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia tidak bergan{\alpha&HFF&}jak.
+Dialogue: 0,0:00:32.25,0:00:32.30,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia tidak berganj{\alpha&HFF&}ak.
+Dialogue: 0,0:00:32.30,0:00:32.35,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia tidak berganja{\alpha&HFF&}k.
+Dialogue: 0,0:00:32.35,0:00:32.40,Sub,,0,0,0,,Tubuhnya penuh luka, namun dia tidak berganjak{\alpha&HFF&}.
+Dialogue: 0,0:00:32.40,0:00:34.84,Sub,,0,0,0,,{\fad(0,180)}Tubuhnya penuh luka, namun dia tidak berganjak.
+Dialogue: 0,0:00:37.30,0:00:37.35,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:37.35,0:00:37.40,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:37.40,0:00:37.45,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:37.45,0:00:37.50,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:37.50,0:00:37.55,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:37.55,0:00:37.60,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:37.60,0:00:37.65,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:37.65,0:00:37.70,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:37.70,0:00:37.75,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:37.75,0:00:37.80,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:37.80,0:00:37.90,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:37.90,0:00:37.95,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:37.95,0:00:38.00,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.00,0:00:38.05,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.05,0:00:38.10,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.10,0:00:38.15,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.15,0:00:38.20,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.20,0:00:38.25,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.25,0:00:38.30,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.30,0:00:38.35,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.35,0:00:38.45,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.45,0:00:38.50,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.50,0:00:38.55,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.55,0:00:38.60,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.60,0:00:38.65,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.65,0:00:38.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.70,0:00:38.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.80,0:00:38.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.85,0:00:38.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.90,0:00:38.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:38.95,0:00:39.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.00,0:00:39.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.05,0:00:39.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.10,0:00:39.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.15,0:00:39.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam b{\alpha&HFF&}ersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.25,0:00:39.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam be{\alpha&HFF&}rsabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.30,0:00:39.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam ber{\alpha&HFF&}sabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.35,0:00:39.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bers{\alpha&HFF&}abda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.40,0:00:39.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersa{\alpha&HFF&}bda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.45,0:00:39.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersab{\alpha&HFF&}da bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.50,0:00:39.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabd{\alpha&HFF&}a bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.55,0:00:39.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda{\alpha&HFF&} bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.60,0:00:39.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda b{\alpha&HFF&}ahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.70,0:00:39.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda ba{\alpha&HFF&}hawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.75,0:00:39.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bah{\alpha&HFF&}awa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.80,0:00:39.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda baha{\alpha&HFF&}wa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.85,0:00:39.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahaw{\alpha&HFF&}a Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.90,0:00:39.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa{\alpha&HFF&} Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:39.95,0:00:40.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa T{\alpha&HFF&}alhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:40.05,0:00:40.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Ta{\alpha&HFF&}lhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:40.10,0:00:40.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Tal{\alpha&HFF&}hah telah memastikan syurga baginya.
+Dialogue: 0,0:00:40.15,0:00:40.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talh{\alpha&HFF&}ah telah memastikan syurga baginya.
+Dialogue: 0,0:00:40.20,0:00:40.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talha{\alpha&HFF&}h telah memastikan syurga baginya.
+Dialogue: 0,0:00:40.25,0:00:40.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah{\alpha&HFF&} telah memastikan syurga baginya.
+Dialogue: 0,0:00:40.30,0:00:40.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah t{\alpha&HFF&}elah memastikan syurga baginya.
+Dialogue: 0,0:00:40.40,0:00:40.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah te{\alpha&HFF&}lah memastikan syurga baginya.
+Dialogue: 0,0:00:40.45,0:00:40.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah tel{\alpha&HFF&}ah memastikan syurga baginya.
+Dialogue: 0,0:00:40.50,0:00:40.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah tela{\alpha&HFF&}h memastikan syurga baginya.
+Dialogue: 0,0:00:40.55,0:00:40.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah{\alpha&HFF&} memastikan syurga baginya.
+Dialogue: 0,0:00:40.60,0:00:40.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah m{\alpha&HFF&}emastikan syurga baginya.
+Dialogue: 0,0:00:40.70,0:00:40.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah me{\alpha&HFF&}mastikan syurga baginya.
+Dialogue: 0,0:00:40.75,0:00:40.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah mem{\alpha&HFF&}astikan syurga baginya.
+Dialogue: 0,0:00:40.80,0:00:40.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah mema{\alpha&HFF&}stikan syurga baginya.
+Dialogue: 0,0:00:40.85,0:00:40.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memas{\alpha&HFF&}tikan syurga baginya.
+Dialogue: 0,0:00:40.90,0:00:40.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memast{\alpha&HFF&}ikan syurga baginya.
+Dialogue: 0,0:00:40.95,0:00:41.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memasti{\alpha&HFF&}kan syurga baginya.
+Dialogue: 0,0:00:41.00,0:00:41.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastik{\alpha&HFF&}an syurga baginya.
+Dialogue: 0,0:00:41.05,0:00:41.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastika{\alpha&HFF&}n syurga baginya.
+Dialogue: 0,0:00:41.10,0:00:41.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan{\alpha&HFF&} syurga baginya.
+Dialogue: 0,0:00:41.15,0:00:41.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan s{\alpha&HFF&}yurga baginya.
+Dialogue: 0,0:00:41.25,0:00:41.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan sy{\alpha&HFF&}urga baginya.
+Dialogue: 0,0:00:41.30,0:00:41.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syu{\alpha&HFF&}rga baginya.
+Dialogue: 0,0:00:41.35,0:00:41.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syur{\alpha&HFF&}ga baginya.
+Dialogue: 0,0:00:41.40,0:00:41.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurg{\alpha&HFF&}a baginya.
+Dialogue: 0,0:00:41.45,0:00:41.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga{\alpha&HFF&} baginya.
+Dialogue: 0,0:00:41.50,0:00:41.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga b{\alpha&HFF&}aginya.
+Dialogue: 0,0:00:41.60,0:00:41.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga ba{\alpha&HFF&}ginya.
+Dialogue: 0,0:00:41.65,0:00:41.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga bag{\alpha&HFF&}inya.
+Dialogue: 0,0:00:41.70,0:00:41.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga bagi{\alpha&HFF&}nya.
+Dialogue: 0,0:00:41.75,0:00:41.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga bagin{\alpha&HFF&}ya.
+Dialogue: 0,0:00:41.80,0:00:41.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginy{\alpha&HFF&}a.
+Dialogue: 0,0:00:41.85,0:00:41.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya{\alpha&HFF&}.
+Dialogue: 0,0:00:41.90,0:00:44.56,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam bersabda bahawa Talhah telah memastikan syurga baginya.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,T{\alpha&HFF&}alhah telah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Ta{\alpha&HFF&}lhah telah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Tal{\alpha&HFF&}hah telah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:44.70,0:00:44.75,Sub,,0,0,0,,Talh{\alpha&HFF&}ah telah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:44.75,0:00:44.80,Sub,,0,0,0,,Talha{\alpha&HFF&}h telah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:44.80,0:00:44.85,Sub,,0,0,0,,Talhah{\alpha&HFF&} telah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:44.85,0:00:44.95,Sub,,0,0,0,,Talhah t{\alpha&HFF&}elah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:44.95,0:00:45.00,Sub,,0,0,0,,Talhah te{\alpha&HFF&}lah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.00,0:00:45.05,Sub,,0,0,0,,Talhah tel{\alpha&HFF&}ah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.05,0:00:45.10,Sub,,0,0,0,,Talhah tela{\alpha&HFF&}h memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.10,0:00:45.15,Sub,,0,0,0,,Talhah telah{\alpha&HFF&} memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.15,0:00:45.25,Sub,,0,0,0,,Talhah telah m{\alpha&HFF&}emastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.25,0:00:45.30,Sub,,0,0,0,,Talhah telah me{\alpha&HFF&}mastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.30,0:00:45.35,Sub,,0,0,0,,Talhah telah mem{\alpha&HFF&}astikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.35,0:00:45.40,Sub,,0,0,0,,Talhah telah mema{\alpha&HFF&}stikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.40,0:00:45.45,Sub,,0,0,0,,Talhah telah memas{\alpha&HFF&}tikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.45,0:00:45.50,Sub,,0,0,0,,Talhah telah memast{\alpha&HFF&}ikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.50,0:00:45.55,Sub,,0,0,0,,Talhah telah memasti{\alpha&HFF&}kan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.55,0:00:45.60,Sub,,0,0,0,,Talhah telah memastik{\alpha&HFF&}an syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.60,0:00:45.65,Sub,,0,0,0,,Talhah telah memastika{\alpha&HFF&}n syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.65,0:00:45.70,Sub,,0,0,0,,Talhah telah memastikan{\alpha&HFF&} syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.70,0:00:45.80,Sub,,0,0,0,,Talhah telah memastikan s{\alpha&HFF&}yurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,Talhah telah memastikan sy{\alpha&HFF&}urga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.85,0:00:45.90,Sub,,0,0,0,,Talhah telah memastikan syu{\alpha&HFF&}rga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.90,0:00:45.95,Sub,,0,0,0,,Talhah telah memastikan syur{\alpha&HFF&}ga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:45.95,0:00:46.00,Sub,,0,0,0,,Talhah telah memastikan syurg{\alpha&HFF&}a baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.00,0:00:46.05,Sub,,0,0,0,,Talhah telah memastikan syurga{\alpha&HFF&} baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.05,0:00:46.15,Sub,,0,0,0,,Talhah telah memastikan syurga b{\alpha&HFF&}aginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Talhah telah memastikan syurga ba{\alpha&HFF&}ginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.20,0:00:46.25,Sub,,0,0,0,,Talhah telah memastikan syurga bag{\alpha&HFF&}inya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.25,0:00:46.30,Sub,,0,0,0,,Talhah telah memastikan syurga bagi{\alpha&HFF&}nya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.30,0:00:46.35,Sub,,0,0,0,,Talhah telah memastikan syurga bagin{\alpha&HFF&}ya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.35,0:00:46.40,Sub,,0,0,0,,Talhah telah memastikan syurga baginy{\alpha&HFF&}a. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.40,0:00:46.45,Sub,,0,0,0,,Talhah telah memastikan syurga baginya{\alpha&HFF&}. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Talhah telah memastikan syurga baginya.{\alpha&HFF&} Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.50,0:00:46.60,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. H{\alpha&HFF&}adis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.60,0:00:46.65,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Ha{\alpha&HFF&}dis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.65,0:00:46.70,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Had{\alpha&HFF&}is riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.70,0:00:46.75,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadi{\alpha&HFF&}s riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.75,0:00:46.80,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis{\alpha&HFF&} riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.80,0:00:46.90,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis r{\alpha&HFF&}iwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.90,0:00:46.95,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis ri{\alpha&HFF&}wayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:46.95,0:00:47.00,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riw{\alpha&HFF&}ayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:47.00,0:00:47.05,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwa{\alpha&HFF&}yat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:47.05,0:00:47.10,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riway{\alpha&HFF&}at Bukhari dan Tirmizi.
+Dialogue: 0,0:00:47.10,0:00:47.15,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwaya{\alpha&HFF&}t Bukhari dan Tirmizi.
+Dialogue: 0,0:00:47.15,0:00:47.20,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat{\alpha&HFF&} Bukhari dan Tirmizi.
+Dialogue: 0,0:00:47.20,0:00:47.30,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat B{\alpha&HFF&}ukhari dan Tirmizi.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bu{\alpha&HFF&}khari dan Tirmizi.
+Dialogue: 0,0:00:47.35,0:00:47.40,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Buk{\alpha&HFF&}hari dan Tirmizi.
+Dialogue: 0,0:00:47.40,0:00:47.45,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukh{\alpha&HFF&}ari dan Tirmizi.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukha{\alpha&HFF&}ri dan Tirmizi.
+Dialogue: 0,0:00:47.50,0:00:47.55,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukhar{\alpha&HFF&}i dan Tirmizi.
+Dialogue: 0,0:00:47.55,0:00:47.60,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukhari{\alpha&HFF&} dan Tirmizi.
+Dialogue: 0,0:00:47.60,0:00:47.70,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukhari d{\alpha&HFF&}an Tirmizi.
+Dialogue: 0,0:00:47.70,0:00:47.75,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukhari da{\alpha&HFF&}n Tirmizi.
+Dialogue: 0,0:00:47.75,0:00:47.80,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukhari dan{\alpha&HFF&} Tirmizi.
+Dialogue: 0,0:00:47.80,0:00:47.90,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukhari dan T{\alpha&HFF&}irmizi.
+Dialogue: 0,0:00:47.90,0:00:47.95,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukhari dan Ti{\alpha&HFF&}rmizi.
+Dialogue: 0,0:00:47.95,0:00:48.00,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukhari dan Tir{\alpha&HFF&}mizi.
+Dialogue: 0,0:00:48.00,0:00:48.05,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirm{\alpha&HFF&}izi.
+Dialogue: 0,0:00:48.05,0:00:48.10,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmi{\alpha&HFF&}zi.
+Dialogue: 0,0:00:48.10,0:00:48.15,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmiz{\alpha&HFF&}i.
+Dialogue: 0,0:00:48.15,0:00:48.20,Sub,,0,0,0,,Talhah telah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi{\alpha&HFF&}.
+Dialogue: 0,0:00:48.20,0:00:51.91,Sub,,0,0,0,,{\fad(0,180)}Talhah telah memastikan syurga baginya. Hadis riwayat Bukhari dan Tirmizi.
+Dialogue: 0,0:00:54.35,0:00:54.40,Sub,,0,0,0,,C{\alpha&HFF&}inta kepada Rasulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:54.40,0:00:54.44,Sub,,0,0,0,,Ci{\alpha&HFF&}nta kepada Rasulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:54.44,0:00:54.49,Sub,,0,0,0,,Cin{\alpha&HFF&}ta kepada Rasulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:54.49,0:00:54.53,Sub,,0,0,0,,Cint{\alpha&HFF&}a kepada Rasulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:54.53,0:00:54.58,Sub,,0,0,0,,Cinta{\alpha&HFF&} kepada Rasulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:54.58,0:00:54.67,Sub,,0,0,0,,Cinta k{\alpha&HFF&}epada Rasulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:54.67,0:00:54.72,Sub,,0,0,0,,Cinta ke{\alpha&HFF&}pada Rasulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:54.72,0:00:54.76,Sub,,0,0,0,,Cinta kep{\alpha&HFF&}ada Rasulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:54.76,0:00:54.81,Sub,,0,0,0,,Cinta kepa{\alpha&HFF&}da Rasulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:54.81,0:00:54.85,Sub,,0,0,0,,Cinta kepad{\alpha&HFF&}a Rasulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:54.85,0:00:54.90,Sub,,0,0,0,,Cinta kepada{\alpha&HFF&} Rasulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:54.90,0:00:54.99,Sub,,0,0,0,,Cinta kepada R{\alpha&HFF&}asulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:54.99,0:00:55.04,Sub,,0,0,0,,Cinta kepada Ra{\alpha&HFF&}sulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.04,0:00:55.08,Sub,,0,0,0,,Cinta kepada Ras{\alpha&HFF&}ulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.08,0:00:55.13,Sub,,0,0,0,,Cinta kepada Rasu{\alpha&HFF&}lullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.13,0:00:55.17,Sub,,0,0,0,,Cinta kepada Rasul{\alpha&HFF&}ullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.17,0:00:55.22,Sub,,0,0,0,,Cinta kepada Rasulu{\alpha&HFF&}llah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.22,0:00:55.26,Sub,,0,0,0,,Cinta kepada Rasulul{\alpha&HFF&}lah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.26,0:00:55.31,Sub,,0,0,0,,Cinta kepada Rasulull{\alpha&HFF&}ah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.31,0:00:55.36,Sub,,0,0,0,,Cinta kepada Rasululla{\alpha&HFF&}h dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.36,0:00:55.40,Sub,,0,0,0,,Cinta kepada Rasulullah{\alpha&HFF&} dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.40,0:00:55.49,Sub,,0,0,0,,Cinta kepada Rasulullah d{\alpha&HFF&}ibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.49,0:00:55.54,Sub,,0,0,0,,Cinta kepada Rasulullah di{\alpha&HFF&}buktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.54,0:00:55.59,Sub,,0,0,0,,Cinta kepada Rasulullah dib{\alpha&HFF&}uktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.59,0:00:55.63,Sub,,0,0,0,,Cinta kepada Rasulullah dibu{\alpha&HFF&}ktikan dengan pengorbanan.
+Dialogue: 0,0:00:55.63,0:00:55.68,Sub,,0,0,0,,Cinta kepada Rasulullah dibuk{\alpha&HFF&}tikan dengan pengorbanan.
+Dialogue: 0,0:00:55.68,0:00:55.72,Sub,,0,0,0,,Cinta kepada Rasulullah dibukt{\alpha&HFF&}ikan dengan pengorbanan.
+Dialogue: 0,0:00:55.72,0:00:55.77,Sub,,0,0,0,,Cinta kepada Rasulullah dibukti{\alpha&HFF&}kan dengan pengorbanan.
+Dialogue: 0,0:00:55.77,0:00:55.81,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktik{\alpha&HFF&}an dengan pengorbanan.
+Dialogue: 0,0:00:55.81,0:00:55.86,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktika{\alpha&HFF&}n dengan pengorbanan.
+Dialogue: 0,0:00:55.86,0:00:55.91,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan{\alpha&HFF&} dengan pengorbanan.
+Dialogue: 0,0:00:55.91,0:00:56.00,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan d{\alpha&HFF&}engan pengorbanan.
+Dialogue: 0,0:00:56.00,0:00:56.04,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan de{\alpha&HFF&}ngan pengorbanan.
+Dialogue: 0,0:00:56.04,0:00:56.09,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan den{\alpha&HFF&}gan pengorbanan.
+Dialogue: 0,0:00:56.09,0:00:56.13,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan deng{\alpha&HFF&}an pengorbanan.
+Dialogue: 0,0:00:56.13,0:00:56.18,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan denga{\alpha&HFF&}n pengorbanan.
+Dialogue: 0,0:00:56.18,0:00:56.23,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan dengan{\alpha&HFF&} pengorbanan.
+Dialogue: 0,0:00:56.23,0:00:56.32,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan dengan p{\alpha&HFF&}engorbanan.
+Dialogue: 0,0:00:56.32,0:00:56.36,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan dengan pe{\alpha&HFF&}ngorbanan.
+Dialogue: 0,0:00:56.36,0:00:56.41,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan dengan pen{\alpha&HFF&}gorbanan.
+Dialogue: 0,0:00:56.41,0:00:56.45,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan dengan peng{\alpha&HFF&}orbanan.
+Dialogue: 0,0:00:56.45,0:00:56.50,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan dengan pengo{\alpha&HFF&}rbanan.
+Dialogue: 0,0:00:56.50,0:00:56.55,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan dengan pengor{\alpha&HFF&}banan.
+Dialogue: 0,0:00:56.55,0:00:56.59,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan dengan pengorb{\alpha&HFF&}anan.
+Dialogue: 0,0:00:56.59,0:00:56.64,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan dengan pengorba{\alpha&HFF&}nan.
+Dialogue: 0,0:00:56.64,0:00:56.68,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan dengan pengorban{\alpha&HFF&}an.
+Dialogue: 0,0:00:56.68,0:00:56.73,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan dengan pengorbana{\alpha&HFF&}n.
+Dialogue: 0,0:00:56.73,0:00:56.77,Sub,,0,0,0,,Cinta kepada Rasulullah dibuktikan dengan pengorbanan{\alpha&HFF&}.
+Dialogue: 0,0:00:56.77,0:00:58.46,Sub,,0,0,0,,{\fad(0,180)}Cinta kepada Rasulullah dibuktikan dengan pengorbanan.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

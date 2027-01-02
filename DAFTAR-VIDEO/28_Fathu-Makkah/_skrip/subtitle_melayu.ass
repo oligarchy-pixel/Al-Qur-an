@@ -1,0 +1,537 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,T{\alpha&HFF&}anpa dendam, Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Ta{\alpha&HFF&}npa dendam, Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.20,0:00:00.25,Sub,,0,0,0,,Tan{\alpha&HFF&}pa dendam, Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.25,0:00:00.30,Sub,,0,0,0,,Tanp{\alpha&HFF&}a dendam, Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.30,0:00:00.35,Sub,,0,0,0,,Tanpa{\alpha&HFF&} dendam, Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.35,0:00:00.45,Sub,,0,0,0,,Tanpa d{\alpha&HFF&}endam, Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.45,0:00:00.50,Sub,,0,0,0,,Tanpa de{\alpha&HFF&}ndam, Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.50,0:00:00.55,Sub,,0,0,0,,Tanpa den{\alpha&HFF&}dam, Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.55,0:00:00.60,Sub,,0,0,0,,Tanpa dend{\alpha&HFF&}am, Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.60,0:00:00.65,Sub,,0,0,0,,Tanpa denda{\alpha&HFF&}m, Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.65,0:00:00.70,Sub,,0,0,0,,Tanpa dendam{\alpha&HFF&}, Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Tanpa dendam,{\alpha&HFF&} Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.75,0:00:00.85,Sub,,0,0,0,,Tanpa dendam, M{\alpha&HFF&}akkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Tanpa dendam, Ma{\alpha&HFF&}kkah kembali kepada tauhid.
+Dialogue: 0,0:00:00.90,0:00:00.95,Sub,,0,0,0,,Tanpa dendam, Mak{\alpha&HFF&}kah kembali kepada tauhid.
+Dialogue: 0,0:00:00.95,0:00:01.00,Sub,,0,0,0,,Tanpa dendam, Makk{\alpha&HFF&}ah kembali kepada tauhid.
+Dialogue: 0,0:00:01.00,0:00:01.05,Sub,,0,0,0,,Tanpa dendam, Makka{\alpha&HFF&}h kembali kepada tauhid.
+Dialogue: 0,0:00:01.05,0:00:01.10,Sub,,0,0,0,,Tanpa dendam, Makkah{\alpha&HFF&} kembali kepada tauhid.
+Dialogue: 0,0:00:01.10,0:00:01.20,Sub,,0,0,0,,Tanpa dendam, Makkah k{\alpha&HFF&}embali kepada tauhid.
+Dialogue: 0,0:00:01.20,0:00:01.25,Sub,,0,0,0,,Tanpa dendam, Makkah ke{\alpha&HFF&}mbali kepada tauhid.
+Dialogue: 0,0:00:01.25,0:00:01.30,Sub,,0,0,0,,Tanpa dendam, Makkah kem{\alpha&HFF&}bali kepada tauhid.
+Dialogue: 0,0:00:01.30,0:00:01.35,Sub,,0,0,0,,Tanpa dendam, Makkah kemb{\alpha&HFF&}ali kepada tauhid.
+Dialogue: 0,0:00:01.35,0:00:01.40,Sub,,0,0,0,,Tanpa dendam, Makkah kemba{\alpha&HFF&}li kepada tauhid.
+Dialogue: 0,0:00:01.40,0:00:01.45,Sub,,0,0,0,,Tanpa dendam, Makkah kembal{\alpha&HFF&}i kepada tauhid.
+Dialogue: 0,0:00:01.45,0:00:01.50,Sub,,0,0,0,,Tanpa dendam, Makkah kembali{\alpha&HFF&} kepada tauhid.
+Dialogue: 0,0:00:01.50,0:00:01.60,Sub,,0,0,0,,Tanpa dendam, Makkah kembali k{\alpha&HFF&}epada tauhid.
+Dialogue: 0,0:00:01.60,0:00:01.65,Sub,,0,0,0,,Tanpa dendam, Makkah kembali ke{\alpha&HFF&}pada tauhid.
+Dialogue: 0,0:00:01.65,0:00:01.70,Sub,,0,0,0,,Tanpa dendam, Makkah kembali kep{\alpha&HFF&}ada tauhid.
+Dialogue: 0,0:00:01.70,0:00:01.75,Sub,,0,0,0,,Tanpa dendam, Makkah kembali kepa{\alpha&HFF&}da tauhid.
+Dialogue: 0,0:00:01.75,0:00:01.80,Sub,,0,0,0,,Tanpa dendam, Makkah kembali kepad{\alpha&HFF&}a tauhid.
+Dialogue: 0,0:00:01.80,0:00:01.85,Sub,,0,0,0,,Tanpa dendam, Makkah kembali kepada{\alpha&HFF&} tauhid.
+Dialogue: 0,0:00:01.85,0:00:01.95,Sub,,0,0,0,,Tanpa dendam, Makkah kembali kepada t{\alpha&HFF&}auhid.
+Dialogue: 0,0:00:01.95,0:00:02.00,Sub,,0,0,0,,Tanpa dendam, Makkah kembali kepada ta{\alpha&HFF&}uhid.
+Dialogue: 0,0:00:02.00,0:00:02.05,Sub,,0,0,0,,Tanpa dendam, Makkah kembali kepada tau{\alpha&HFF&}hid.
+Dialogue: 0,0:00:02.05,0:00:02.10,Sub,,0,0,0,,Tanpa dendam, Makkah kembali kepada tauh{\alpha&HFF&}id.
+Dialogue: 0,0:00:02.10,0:00:02.15,Sub,,0,0,0,,Tanpa dendam, Makkah kembali kepada tauhi{\alpha&HFF&}d.
+Dialogue: 0,0:00:02.15,0:00:02.20,Sub,,0,0,0,,Tanpa dendam, Makkah kembali kepada tauhid{\alpha&HFF&}.
+Dialogue: 0,0:00:02.20,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Tanpa dendam, Makkah kembali kepada tauhid.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,F{\alpha&HFF&}athu Makkah. Kebenaran telah datang.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Fa{\alpha&HFF&}thu Makkah. Kebenaran telah datang.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Fat{\alpha&HFF&}hu Makkah. Kebenaran telah datang.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Fath{\alpha&HFF&}u Makkah. Kebenaran telah datang.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Fathu{\alpha&HFF&} Makkah. Kebenaran telah datang.
+Dialogue: 0,0:00:03.65,0:00:03.75,Sub,,0,0,0,,Fathu M{\alpha&HFF&}akkah. Kebenaran telah datang.
+Dialogue: 0,0:00:03.75,0:00:03.80,Sub,,0,0,0,,Fathu Ma{\alpha&HFF&}kkah. Kebenaran telah datang.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Fathu Mak{\alpha&HFF&}kah. Kebenaran telah datang.
+Dialogue: 0,0:00:03.85,0:00:03.90,Sub,,0,0,0,,Fathu Makk{\alpha&HFF&}ah. Kebenaran telah datang.
+Dialogue: 0,0:00:03.90,0:00:03.95,Sub,,0,0,0,,Fathu Makka{\alpha&HFF&}h. Kebenaran telah datang.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Fathu Makkah{\alpha&HFF&}. Kebenaran telah datang.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Fathu Makkah.{\alpha&HFF&} Kebenaran telah datang.
+Dialogue: 0,0:00:04.05,0:00:04.15,Sub,,0,0,0,,Fathu Makkah. K{\alpha&HFF&}ebenaran telah datang.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Fathu Makkah. Ke{\alpha&HFF&}benaran telah datang.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Fathu Makkah. Keb{\alpha&HFF&}enaran telah datang.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Fathu Makkah. Kebe{\alpha&HFF&}naran telah datang.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Fathu Makkah. Keben{\alpha&HFF&}aran telah datang.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Fathu Makkah. Kebena{\alpha&HFF&}ran telah datang.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Fathu Makkah. Kebenar{\alpha&HFF&}an telah datang.
+Dialogue: 0,0:00:04.45,0:00:04.50,Sub,,0,0,0,,Fathu Makkah. Kebenara{\alpha&HFF&}n telah datang.
+Dialogue: 0,0:00:04.50,0:00:04.55,Sub,,0,0,0,,Fathu Makkah. Kebenaran{\alpha&HFF&} telah datang.
+Dialogue: 0,0:00:04.55,0:00:04.65,Sub,,0,0,0,,Fathu Makkah. Kebenaran t{\alpha&HFF&}elah datang.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Fathu Makkah. Kebenaran te{\alpha&HFF&}lah datang.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Fathu Makkah. Kebenaran tel{\alpha&HFF&}ah datang.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Fathu Makkah. Kebenaran tela{\alpha&HFF&}h datang.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Fathu Makkah. Kebenaran telah{\alpha&HFF&} datang.
+Dialogue: 0,0:00:04.85,0:00:04.95,Sub,,0,0,0,,Fathu Makkah. Kebenaran telah d{\alpha&HFF&}atang.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Fathu Makkah. Kebenaran telah da{\alpha&HFF&}tang.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Fathu Makkah. Kebenaran telah dat{\alpha&HFF&}ang.
+Dialogue: 0,0:00:05.05,0:00:05.10,Sub,,0,0,0,,Fathu Makkah. Kebenaran telah data{\alpha&HFF&}ng.
+Dialogue: 0,0:00:05.10,0:00:05.15,Sub,,0,0,0,,Fathu Makkah. Kebenaran telah datan{\alpha&HFF&}g.
+Dialogue: 0,0:00:05.15,0:00:05.20,Sub,,0,0,0,,Fathu Makkah. Kebenaran telah datang{\alpha&HFF&}.
+Dialogue: 0,0:00:05.20,0:00:08.41,Sub,,0,0,0,,{\fad(0,180)}Fathu Makkah. Kebenaran telah datang.
+Dialogue: 0,0:00:08.50,0:00:08.54,Sub,,0,0,0,,R{\alpha&HFF&}amadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:08.54,0:00:08.59,Sub,,0,0,0,,Ra{\alpha&HFF&}madan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:08.59,0:00:08.63,Sub,,0,0,0,,Ram{\alpha&HFF&}adan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:08.63,0:00:08.67,Sub,,0,0,0,,Rama{\alpha&HFF&}dan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:08.67,0:00:08.72,Sub,,0,0,0,,Ramad{\alpha&HFF&}an tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:08.72,0:00:08.76,Sub,,0,0,0,,Ramada{\alpha&HFF&}n tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:08.76,0:00:08.81,Sub,,0,0,0,,Ramadan{\alpha&HFF&} tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:08.81,0:00:08.89,Sub,,0,0,0,,Ramadan t{\alpha&HFF&}ahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:08.89,0:00:08.94,Sub,,0,0,0,,Ramadan ta{\alpha&HFF&}hun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:08.94,0:00:08.98,Sub,,0,0,0,,Ramadan tah{\alpha&HFF&}un kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:08.98,0:00:09.02,Sub,,0,0,0,,Ramadan tahu{\alpha&HFF&}n kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.02,0:00:09.07,Sub,,0,0,0,,Ramadan tahun{\alpha&HFF&} kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.07,0:00:09.15,Sub,,0,0,0,,Ramadan tahun k{\alpha&HFF&}elapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.15,0:00:09.20,Sub,,0,0,0,,Ramadan tahun ke{\alpha&HFF&}lapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.20,0:00:09.24,Sub,,0,0,0,,Ramadan tahun kel{\alpha&HFF&}apan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.24,0:00:09.29,Sub,,0,0,0,,Ramadan tahun kela{\alpha&HFF&}pan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.29,0:00:09.33,Sub,,0,0,0,,Ramadan tahun kelap{\alpha&HFF&}an Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.33,0:00:09.37,Sub,,0,0,0,,Ramadan tahun kelapa{\alpha&HFF&}n Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.37,0:00:09.42,Sub,,0,0,0,,Ramadan tahun kelapan{\alpha&HFF&} Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.42,0:00:09.50,Sub,,0,0,0,,Ramadan tahun kelapan H{\alpha&HFF&}ijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.50,0:00:09.55,Sub,,0,0,0,,Ramadan tahun kelapan Hi{\alpha&HFF&}jrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.55,0:00:09.59,Sub,,0,0,0,,Ramadan tahun kelapan Hij{\alpha&HFF&}rah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.59,0:00:09.63,Sub,,0,0,0,,Ramadan tahun kelapan Hijr{\alpha&HFF&}ah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.63,0:00:09.68,Sub,,0,0,0,,Ramadan tahun kelapan Hijra{\alpha&HFF&}h, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.68,0:00:09.72,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah{\alpha&HFF&}, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.72,0:00:09.77,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah,{\alpha&HFF&} kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.77,0:00:09.85,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, k{\alpha&HFF&}ira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.85,0:00:09.90,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, ki{\alpha&HFF&}ra-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.90,0:00:09.94,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kir{\alpha&HFF&}a-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.94,0:00:09.98,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira{\alpha&HFF&}-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:09.98,0:00:10.03,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-{\alpha&HFF&}kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.03,0:00:10.07,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-k{\alpha&HFF&}ira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.07,0:00:10.11,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-ki{\alpha&HFF&}ra sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.11,0:00:10.16,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kir{\alpha&HFF&}a sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.16,0:00:10.20,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira{\alpha&HFF&} sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.20,0:00:10.29,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira s{\alpha&HFF&}epuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.29,0:00:10.33,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira se{\alpha&HFF&}puluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.33,0:00:10.38,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sep{\alpha&HFF&}uluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.38,0:00:10.42,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepu{\alpha&HFF&}luh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.42,0:00:10.46,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepul{\alpha&HFF&}uh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.46,0:00:10.51,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepulu{\alpha&HFF&}h ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.51,0:00:10.55,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh{\alpha&HFF&} ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.55,0:00:10.64,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh r{\alpha&HFF&}ibu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.64,0:00:10.68,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ri{\alpha&HFF&}bu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.68,0:00:10.72,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh rib{\alpha&HFF&}u kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.72,0:00:10.77,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu{\alpha&HFF&} kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.77,0:00:10.86,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu k{\alpha&HFF&}aum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.86,0:00:10.90,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu ka{\alpha&HFF&}um muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.90,0:00:10.94,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kau{\alpha&HFF&}m muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.94,0:00:10.99,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum{\alpha&HFF&} muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:10.99,0:00:11.07,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum m{\alpha&HFF&}uslimin bergerak ke Makkah.
+Dialogue: 0,0:00:11.07,0:00:11.12,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum mu{\alpha&HFF&}slimin bergerak ke Makkah.
+Dialogue: 0,0:00:11.12,0:00:11.16,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum mus{\alpha&HFF&}limin bergerak ke Makkah.
+Dialogue: 0,0:00:11.16,0:00:11.20,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum musl{\alpha&HFF&}imin bergerak ke Makkah.
+Dialogue: 0,0:00:11.20,0:00:11.25,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum musli{\alpha&HFF&}min bergerak ke Makkah.
+Dialogue: 0,0:00:11.25,0:00:11.29,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslim{\alpha&HFF&}in bergerak ke Makkah.
+Dialogue: 0,0:00:11.29,0:00:11.34,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimi{\alpha&HFF&}n bergerak ke Makkah.
+Dialogue: 0,0:00:11.34,0:00:11.38,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin{\alpha&HFF&} bergerak ke Makkah.
+Dialogue: 0,0:00:11.38,0:00:11.47,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin b{\alpha&HFF&}ergerak ke Makkah.
+Dialogue: 0,0:00:11.47,0:00:11.51,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin be{\alpha&HFF&}rgerak ke Makkah.
+Dialogue: 0,0:00:11.51,0:00:11.55,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin ber{\alpha&HFF&}gerak ke Makkah.
+Dialogue: 0,0:00:11.55,0:00:11.60,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin berg{\alpha&HFF&}erak ke Makkah.
+Dialogue: 0,0:00:11.60,0:00:11.64,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin berge{\alpha&HFF&}rak ke Makkah.
+Dialogue: 0,0:00:11.64,0:00:11.68,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin berger{\alpha&HFF&}ak ke Makkah.
+Dialogue: 0,0:00:11.68,0:00:11.73,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergera{\alpha&HFF&}k ke Makkah.
+Dialogue: 0,0:00:11.73,0:00:11.77,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak{\alpha&HFF&} ke Makkah.
+Dialogue: 0,0:00:11.77,0:00:11.86,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak k{\alpha&HFF&}e Makkah.
+Dialogue: 0,0:00:11.86,0:00:11.90,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke{\alpha&HFF&} Makkah.
+Dialogue: 0,0:00:11.90,0:00:11.99,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke M{\alpha&HFF&}akkah.
+Dialogue: 0,0:00:11.99,0:00:12.03,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Ma{\alpha&HFF&}kkah.
+Dialogue: 0,0:00:12.03,0:00:12.08,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Mak{\alpha&HFF&}kah.
+Dialogue: 0,0:00:12.08,0:00:12.12,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makk{\alpha&HFF&}ah.
+Dialogue: 0,0:00:12.12,0:00:12.16,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makka{\alpha&HFF&}h.
+Dialogue: 0,0:00:12.16,0:00:12.21,Sub,,0,0,0,,Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah{\alpha&HFF&}.
+Dialogue: 0,0:00:12.21,0:00:14.31,Sub,,0,0,0,,{\fad(0,180)}Ramadan tahun kelapan Hijrah, kira-kira sepuluh ribu kaum muslimin bergerak ke Makkah.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,M{\alpha&HFF&}akkah dibuka hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:15.75,0:00:15.79,Sub,,0,0,0,,Ma{\alpha&HFF&}kkah dibuka hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:15.79,0:00:15.84,Sub,,0,0,0,,Mak{\alpha&HFF&}kah dibuka hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:15.84,0:00:15.89,Sub,,0,0,0,,Makk{\alpha&HFF&}ah dibuka hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:15.89,0:00:15.93,Sub,,0,0,0,,Makka{\alpha&HFF&}h dibuka hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:15.93,0:00:15.98,Sub,,0,0,0,,Makkah{\alpha&HFF&} dibuka hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:15.98,0:00:16.07,Sub,,0,0,0,,Makkah d{\alpha&HFF&}ibuka hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:16.07,0:00:16.12,Sub,,0,0,0,,Makkah di{\alpha&HFF&}buka hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:16.12,0:00:16.17,Sub,,0,0,0,,Makkah dib{\alpha&HFF&}uka hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:16.17,0:00:16.21,Sub,,0,0,0,,Makkah dibu{\alpha&HFF&}ka hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:16.21,0:00:16.26,Sub,,0,0,0,,Makkah dibuk{\alpha&HFF&}a hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:16.26,0:00:16.30,Sub,,0,0,0,,Makkah dibuka{\alpha&HFF&} hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:16.30,0:00:16.40,Sub,,0,0,0,,Makkah dibuka h{\alpha&HFF&}ampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:16.40,0:00:16.44,Sub,,0,0,0,,Makkah dibuka ha{\alpha&HFF&}mpir tanpa pertumpahan darah.
+Dialogue: 0,0:00:16.44,0:00:16.49,Sub,,0,0,0,,Makkah dibuka ham{\alpha&HFF&}pir tanpa pertumpahan darah.
+Dialogue: 0,0:00:16.49,0:00:16.54,Sub,,0,0,0,,Makkah dibuka hamp{\alpha&HFF&}ir tanpa pertumpahan darah.
+Dialogue: 0,0:00:16.54,0:00:16.58,Sub,,0,0,0,,Makkah dibuka hampi{\alpha&HFF&}r tanpa pertumpahan darah.
+Dialogue: 0,0:00:16.58,0:00:16.63,Sub,,0,0,0,,Makkah dibuka hampir{\alpha&HFF&} tanpa pertumpahan darah.
+Dialogue: 0,0:00:16.63,0:00:16.72,Sub,,0,0,0,,Makkah dibuka hampir t{\alpha&HFF&}anpa pertumpahan darah.
+Dialogue: 0,0:00:16.72,0:00:16.77,Sub,,0,0,0,,Makkah dibuka hampir ta{\alpha&HFF&}npa pertumpahan darah.
+Dialogue: 0,0:00:16.77,0:00:16.82,Sub,,0,0,0,,Makkah dibuka hampir tan{\alpha&HFF&}pa pertumpahan darah.
+Dialogue: 0,0:00:16.82,0:00:16.86,Sub,,0,0,0,,Makkah dibuka hampir tanp{\alpha&HFF&}a pertumpahan darah.
+Dialogue: 0,0:00:16.86,0:00:16.91,Sub,,0,0,0,,Makkah dibuka hampir tanpa{\alpha&HFF&} pertumpahan darah.
+Dialogue: 0,0:00:16.91,0:00:17.00,Sub,,0,0,0,,Makkah dibuka hampir tanpa p{\alpha&HFF&}ertumpahan darah.
+Dialogue: 0,0:00:17.00,0:00:17.05,Sub,,0,0,0,,Makkah dibuka hampir tanpa pe{\alpha&HFF&}rtumpahan darah.
+Dialogue: 0,0:00:17.05,0:00:17.10,Sub,,0,0,0,,Makkah dibuka hampir tanpa per{\alpha&HFF&}tumpahan darah.
+Dialogue: 0,0:00:17.10,0:00:17.14,Sub,,0,0,0,,Makkah dibuka hampir tanpa pert{\alpha&HFF&}umpahan darah.
+Dialogue: 0,0:00:17.14,0:00:17.19,Sub,,0,0,0,,Makkah dibuka hampir tanpa pertu{\alpha&HFF&}mpahan darah.
+Dialogue: 0,0:00:17.19,0:00:17.24,Sub,,0,0,0,,Makkah dibuka hampir tanpa pertum{\alpha&HFF&}pahan darah.
+Dialogue: 0,0:00:17.24,0:00:17.28,Sub,,0,0,0,,Makkah dibuka hampir tanpa pertump{\alpha&HFF&}ahan darah.
+Dialogue: 0,0:00:17.28,0:00:17.33,Sub,,0,0,0,,Makkah dibuka hampir tanpa pertumpa{\alpha&HFF&}han darah.
+Dialogue: 0,0:00:17.33,0:00:17.38,Sub,,0,0,0,,Makkah dibuka hampir tanpa pertumpah{\alpha&HFF&}an darah.
+Dialogue: 0,0:00:17.38,0:00:17.42,Sub,,0,0,0,,Makkah dibuka hampir tanpa pertumpaha{\alpha&HFF&}n darah.
+Dialogue: 0,0:00:17.42,0:00:17.47,Sub,,0,0,0,,Makkah dibuka hampir tanpa pertumpahan{\alpha&HFF&} darah.
+Dialogue: 0,0:00:17.47,0:00:17.56,Sub,,0,0,0,,Makkah dibuka hampir tanpa pertumpahan d{\alpha&HFF&}arah.
+Dialogue: 0,0:00:17.56,0:00:17.61,Sub,,0,0,0,,Makkah dibuka hampir tanpa pertumpahan da{\alpha&HFF&}rah.
+Dialogue: 0,0:00:17.61,0:00:17.65,Sub,,0,0,0,,Makkah dibuka hampir tanpa pertumpahan dar{\alpha&HFF&}ah.
+Dialogue: 0,0:00:17.65,0:00:17.70,Sub,,0,0,0,,Makkah dibuka hampir tanpa pertumpahan dara{\alpha&HFF&}h.
+Dialogue: 0,0:00:17.70,0:00:17.75,Sub,,0,0,0,,Makkah dibuka hampir tanpa pertumpahan darah{\alpha&HFF&}.
+Dialogue: 0,0:00:17.75,0:00:19.56,Sub,,0,0,0,,{\fad(0,180)}Makkah dibuka hampir tanpa pertumpahan darah.
+Dialogue: 0,0:00:22.90,0:00:22.94,Sub,,0,0,0,,B{\alpha&HFF&}erhala-berhala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:22.94,0:00:22.98,Sub,,0,0,0,,Be{\alpha&HFF&}rhala-berhala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:22.98,0:00:23.02,Sub,,0,0,0,,Ber{\alpha&HFF&}hala-berhala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.02,0:00:23.07,Sub,,0,0,0,,Berh{\alpha&HFF&}ala-berhala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.07,0:00:23.11,Sub,,0,0,0,,Berha{\alpha&HFF&}la-berhala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.11,0:00:23.15,Sub,,0,0,0,,Berhal{\alpha&HFF&}a-berhala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.15,0:00:23.19,Sub,,0,0,0,,Berhala{\alpha&HFF&}-berhala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.19,0:00:23.23,Sub,,0,0,0,,Berhala-{\alpha&HFF&}berhala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.23,0:00:23.27,Sub,,0,0,0,,Berhala-b{\alpha&HFF&}erhala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.27,0:00:23.31,Sub,,0,0,0,,Berhala-be{\alpha&HFF&}rhala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.31,0:00:23.36,Sub,,0,0,0,,Berhala-ber{\alpha&HFF&}hala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.36,0:00:23.40,Sub,,0,0,0,,Berhala-berh{\alpha&HFF&}ala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.40,0:00:23.44,Sub,,0,0,0,,Berhala-berha{\alpha&HFF&}la di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.44,0:00:23.48,Sub,,0,0,0,,Berhala-berhal{\alpha&HFF&}a di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.48,0:00:23.52,Sub,,0,0,0,,Berhala-berhala{\alpha&HFF&} di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.52,0:00:23.60,Sub,,0,0,0,,Berhala-berhala d{\alpha&HFF&}i sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.60,0:00:23.64,Sub,,0,0,0,,Berhala-berhala di{\alpha&HFF&} sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.64,0:00:23.73,Sub,,0,0,0,,Berhala-berhala di s{\alpha&HFF&}ekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.73,0:00:23.77,Sub,,0,0,0,,Berhala-berhala di se{\alpha&HFF&}keliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.77,0:00:23.81,Sub,,0,0,0,,Berhala-berhala di sek{\alpha&HFF&}eliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.81,0:00:23.85,Sub,,0,0,0,,Berhala-berhala di seke{\alpha&HFF&}liling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.85,0:00:23.89,Sub,,0,0,0,,Berhala-berhala di sekel{\alpha&HFF&}iling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.89,0:00:23.93,Sub,,0,0,0,,Berhala-berhala di sekeli{\alpha&HFF&}ling Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.93,0:00:23.98,Sub,,0,0,0,,Berhala-berhala di sekelil{\alpha&HFF&}ing Kaabah dimusnahkan.
+Dialogue: 0,0:00:23.98,0:00:24.02,Sub,,0,0,0,,Berhala-berhala di sekelili{\alpha&HFF&}ng Kaabah dimusnahkan.
+Dialogue: 0,0:00:24.02,0:00:24.06,Sub,,0,0,0,,Berhala-berhala di sekelilin{\alpha&HFF&}g Kaabah dimusnahkan.
+Dialogue: 0,0:00:24.06,0:00:24.10,Sub,,0,0,0,,Berhala-berhala di sekeliling{\alpha&HFF&} Kaabah dimusnahkan.
+Dialogue: 0,0:00:24.10,0:00:24.18,Sub,,0,0,0,,Berhala-berhala di sekeliling K{\alpha&HFF&}aabah dimusnahkan.
+Dialogue: 0,0:00:24.18,0:00:24.22,Sub,,0,0,0,,Berhala-berhala di sekeliling Ka{\alpha&HFF&}abah dimusnahkan.
+Dialogue: 0,0:00:24.22,0:00:24.27,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaa{\alpha&HFF&}bah dimusnahkan.
+Dialogue: 0,0:00:24.27,0:00:24.31,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaab{\alpha&HFF&}ah dimusnahkan.
+Dialogue: 0,0:00:24.31,0:00:24.35,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaaba{\alpha&HFF&}h dimusnahkan.
+Dialogue: 0,0:00:24.35,0:00:24.39,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaabah{\alpha&HFF&} dimusnahkan.
+Dialogue: 0,0:00:24.39,0:00:24.47,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaabah d{\alpha&HFF&}imusnahkan.
+Dialogue: 0,0:00:24.47,0:00:24.51,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaabah di{\alpha&HFF&}musnahkan.
+Dialogue: 0,0:00:24.51,0:00:24.55,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaabah dim{\alpha&HFF&}usnahkan.
+Dialogue: 0,0:00:24.55,0:00:24.60,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaabah dimu{\alpha&HFF&}snahkan.
+Dialogue: 0,0:00:24.60,0:00:24.64,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaabah dimus{\alpha&HFF&}nahkan.
+Dialogue: 0,0:00:24.64,0:00:24.68,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaabah dimusn{\alpha&HFF&}ahkan.
+Dialogue: 0,0:00:24.68,0:00:24.72,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaabah dimusna{\alpha&HFF&}hkan.
+Dialogue: 0,0:00:24.72,0:00:24.76,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaabah dimusnah{\alpha&HFF&}kan.
+Dialogue: 0,0:00:24.76,0:00:24.80,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaabah dimusnahk{\alpha&HFF&}an.
+Dialogue: 0,0:00:24.80,0:00:24.84,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaabah dimusnahka{\alpha&HFF&}n.
+Dialogue: 0,0:00:24.84,0:00:24.89,Sub,,0,0,0,,Berhala-berhala di sekeliling Kaabah dimusnahkan{\alpha&HFF&}.
+Dialogue: 0,0:00:24.89,0:00:26.68,Sub,,0,0,0,,{\fad(0,180)}Berhala-berhala di sekeliling Kaabah dimusnahkan.
+Dialogue: 0,0:00:30.10,0:00:30.15,Sub,,0,0,0,,K{\alpha&HFF&}aabah kembali menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.15,0:00:30.20,Sub,,0,0,0,,Ka{\alpha&HFF&}abah kembali menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.20,0:00:30.25,Sub,,0,0,0,,Kaa{\alpha&HFF&}bah kembali menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.25,0:00:30.30,Sub,,0,0,0,,Kaab{\alpha&HFF&}ah kembali menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.30,0:00:30.35,Sub,,0,0,0,,Kaaba{\alpha&HFF&}h kembali menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.35,0:00:30.40,Sub,,0,0,0,,Kaabah{\alpha&HFF&} kembali menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.40,0:00:30.50,Sub,,0,0,0,,Kaabah k{\alpha&HFF&}embali menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.50,0:00:30.55,Sub,,0,0,0,,Kaabah ke{\alpha&HFF&}mbali menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.55,0:00:30.60,Sub,,0,0,0,,Kaabah kem{\alpha&HFF&}bali menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.60,0:00:30.65,Sub,,0,0,0,,Kaabah kemb{\alpha&HFF&}ali menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.65,0:00:30.70,Sub,,0,0,0,,Kaabah kemba{\alpha&HFF&}li menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.70,0:00:30.75,Sub,,0,0,0,,Kaabah kembal{\alpha&HFF&}i menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.75,0:00:30.80,Sub,,0,0,0,,Kaabah kembali{\alpha&HFF&} menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.80,0:00:30.90,Sub,,0,0,0,,Kaabah kembali m{\alpha&HFF&}enjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.90,0:00:30.95,Sub,,0,0,0,,Kaabah kembali me{\alpha&HFF&}njadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:30.95,0:00:31.00,Sub,,0,0,0,,Kaabah kembali men{\alpha&HFF&}jadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.00,0:00:31.05,Sub,,0,0,0,,Kaabah kembali menj{\alpha&HFF&}adi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.05,0:00:31.10,Sub,,0,0,0,,Kaabah kembali menja{\alpha&HFF&}di pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.10,0:00:31.15,Sub,,0,0,0,,Kaabah kembali menjad{\alpha&HFF&}i pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.15,0:00:31.20,Sub,,0,0,0,,Kaabah kembali menjadi{\alpha&HFF&} pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.20,0:00:31.30,Sub,,0,0,0,,Kaabah kembali menjadi p{\alpha&HFF&}usat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.30,0:00:31.35,Sub,,0,0,0,,Kaabah kembali menjadi pu{\alpha&HFF&}sat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.35,0:00:31.40,Sub,,0,0,0,,Kaabah kembali menjadi pus{\alpha&HFF&}at ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.40,0:00:31.45,Sub,,0,0,0,,Kaabah kembali menjadi pusa{\alpha&HFF&}t ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.45,0:00:31.50,Sub,,0,0,0,,Kaabah kembali menjadi pusat{\alpha&HFF&} ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.50,0:00:31.60,Sub,,0,0,0,,Kaabah kembali menjadi pusat i{\alpha&HFF&}badah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.60,0:00:31.65,Sub,,0,0,0,,Kaabah kembali menjadi pusat ib{\alpha&HFF&}adah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.65,0:00:31.70,Sub,,0,0,0,,Kaabah kembali menjadi pusat iba{\alpha&HFF&}dah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.70,0:00:31.75,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibad{\alpha&HFF&}ah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.75,0:00:31.80,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibada{\alpha&HFF&}h kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.80,0:00:31.85,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah{\alpha&HFF&} kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.85,0:00:31.95,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah k{\alpha&HFF&}epada Allah Yang Maha Esa.
+Dialogue: 0,0:00:31.95,0:00:32.00,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah ke{\alpha&HFF&}pada Allah Yang Maha Esa.
+Dialogue: 0,0:00:32.00,0:00:32.05,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kep{\alpha&HFF&}ada Allah Yang Maha Esa.
+Dialogue: 0,0:00:32.05,0:00:32.10,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepa{\alpha&HFF&}da Allah Yang Maha Esa.
+Dialogue: 0,0:00:32.10,0:00:32.15,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepad{\alpha&HFF&}a Allah Yang Maha Esa.
+Dialogue: 0,0:00:32.15,0:00:32.20,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada{\alpha&HFF&} Allah Yang Maha Esa.
+Dialogue: 0,0:00:32.20,0:00:32.30,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada A{\alpha&HFF&}llah Yang Maha Esa.
+Dialogue: 0,0:00:32.30,0:00:32.35,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Al{\alpha&HFF&}lah Yang Maha Esa.
+Dialogue: 0,0:00:32.35,0:00:32.40,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada All{\alpha&HFF&}ah Yang Maha Esa.
+Dialogue: 0,0:00:32.40,0:00:32.45,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Alla{\alpha&HFF&}h Yang Maha Esa.
+Dialogue: 0,0:00:32.45,0:00:32.50,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Allah{\alpha&HFF&} Yang Maha Esa.
+Dialogue: 0,0:00:32.50,0:00:32.60,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Allah Y{\alpha&HFF&}ang Maha Esa.
+Dialogue: 0,0:00:32.60,0:00:32.65,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Allah Ya{\alpha&HFF&}ng Maha Esa.
+Dialogue: 0,0:00:32.65,0:00:32.70,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Allah Yan{\alpha&HFF&}g Maha Esa.
+Dialogue: 0,0:00:32.70,0:00:32.75,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Allah Yang{\alpha&HFF&} Maha Esa.
+Dialogue: 0,0:00:32.75,0:00:32.85,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Allah Yang M{\alpha&HFF&}aha Esa.
+Dialogue: 0,0:00:32.85,0:00:32.90,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Allah Yang Ma{\alpha&HFF&}ha Esa.
+Dialogue: 0,0:00:32.90,0:00:32.95,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Allah Yang Mah{\alpha&HFF&}a Esa.
+Dialogue: 0,0:00:32.95,0:00:33.00,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Allah Yang Maha{\alpha&HFF&} Esa.
+Dialogue: 0,0:00:33.00,0:00:33.10,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Allah Yang Maha E{\alpha&HFF&}sa.
+Dialogue: 0,0:00:33.10,0:00:33.15,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Allah Yang Maha Es{\alpha&HFF&}a.
+Dialogue: 0,0:00:33.15,0:00:33.20,Sub,,0,0,0,,Kaabah kembali menjadi pusat ibadah kepada Allah Yang Maha Esa{\alpha&HFF&}.
+Dialogue: 0,0:00:33.20,0:00:35.50,Sub,,0,0,0,,{\fad(0,180)}Kaabah kembali menjadi pusat ibadah kepada Allah Yang Maha Esa.
+Dialogue: 0,0:00:37.30,0:00:37.35,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:37.35,0:00:37.40,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:37.40,0:00:37.45,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:37.45,0:00:37.50,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:37.50,0:00:37.55,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:37.55,0:00:37.60,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:37.60,0:00:37.65,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:37.65,0:00:37.70,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:37.70,0:00:37.75,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:37.75,0:00:37.80,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:37.80,0:00:37.90,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:37.90,0:00:37.95,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:37.95,0:00:38.00,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.00,0:00:38.05,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.05,0:00:38.10,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.10,0:00:38.15,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.15,0:00:38.20,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.20,0:00:38.25,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.25,0:00:38.30,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.30,0:00:38.35,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.35,0:00:38.45,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.45,0:00:38.50,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.50,0:00:38.55,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.55,0:00:38.60,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.60,0:00:38.65,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.65,0:00:38.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.70,0:00:38.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.80,0:00:38.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.85,0:00:38.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.90,0:00:38.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:38.95,0:00:39.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.00,0:00:39.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.05,0:00:39.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.10,0:00:39.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.15,0:00:39.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam m{\alpha&HFF&}emaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.25,0:00:39.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam me{\alpha&HFF&}maafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.30,0:00:39.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mem{\alpha&HFF&}aafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.35,0:00:39.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mema{\alpha&HFF&}afkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.40,0:00:39.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaa{\alpha&HFF&}fkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.45,0:00:39.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaaf{\alpha&HFF&}kan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.50,0:00:39.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafk{\alpha&HFF&}an penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.55,0:00:39.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafka{\alpha&HFF&}n penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.60,0:00:39.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan{\alpha&HFF&} penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.65,0:00:39.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan p{\alpha&HFF&}enduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.75,0:00:39.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan pe{\alpha&HFF&}nduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.80,0:00:39.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan pen{\alpha&HFF&}duduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.85,0:00:39.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan pend{\alpha&HFF&}uduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.90,0:00:39.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan pendu{\alpha&HFF&}duk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:39.95,0:00:40.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan pendud{\alpha&HFF&}uk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.00,0:00:40.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan pendudu{\alpha&HFF&}k Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.05,0:00:40.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk{\alpha&HFF&} Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.10,0:00:40.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk M{\alpha&HFF&}akkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.20,0:00:40.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Ma{\alpha&HFF&}kkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.25,0:00:40.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Mak{\alpha&HFF&}kah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.30,0:00:40.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makk{\alpha&HFF&}ah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.35,0:00:40.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makka{\alpha&HFF&}h yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.40,0:00:40.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah{\alpha&HFF&} yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.45,0:00:40.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah y{\alpha&HFF&}ang dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.55,0:00:40.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah ya{\alpha&HFF&}ng dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.60,0:00:40.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yan{\alpha&HFF&}g dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.65,0:00:40.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang{\alpha&HFF&} dahulu memusuhi baginda.
+Dialogue: 0,0:00:40.70,0:00:40.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang d{\alpha&HFF&}ahulu memusuhi baginda.
+Dialogue: 0,0:00:40.80,0:00:40.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang da{\alpha&HFF&}hulu memusuhi baginda.
+Dialogue: 0,0:00:40.85,0:00:40.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dah{\alpha&HFF&}ulu memusuhi baginda.
+Dialogue: 0,0:00:40.90,0:00:40.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahu{\alpha&HFF&}lu memusuhi baginda.
+Dialogue: 0,0:00:40.95,0:00:41.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahul{\alpha&HFF&}u memusuhi baginda.
+Dialogue: 0,0:00:41.00,0:00:41.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu{\alpha&HFF&} memusuhi baginda.
+Dialogue: 0,0:00:41.05,0:00:41.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu m{\alpha&HFF&}emusuhi baginda.
+Dialogue: 0,0:00:41.15,0:00:41.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu me{\alpha&HFF&}musuhi baginda.
+Dialogue: 0,0:00:41.20,0:00:41.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu mem{\alpha&HFF&}usuhi baginda.
+Dialogue: 0,0:00:41.25,0:00:41.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memu{\alpha&HFF&}suhi baginda.
+Dialogue: 0,0:00:41.30,0:00:41.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memus{\alpha&HFF&}uhi baginda.
+Dialogue: 0,0:00:41.35,0:00:41.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusu{\alpha&HFF&}hi baginda.
+Dialogue: 0,0:00:41.40,0:00:41.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuh{\alpha&HFF&}i baginda.
+Dialogue: 0,0:00:41.45,0:00:41.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi{\alpha&HFF&} baginda.
+Dialogue: 0,0:00:41.50,0:00:41.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi b{\alpha&HFF&}aginda.
+Dialogue: 0,0:00:41.60,0:00:41.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi ba{\alpha&HFF&}ginda.
+Dialogue: 0,0:00:41.65,0:00:41.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi bag{\alpha&HFF&}inda.
+Dialogue: 0,0:00:41.70,0:00:41.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi bagi{\alpha&HFF&}nda.
+Dialogue: 0,0:00:41.75,0:00:41.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi bagin{\alpha&HFF&}da.
+Dialogue: 0,0:00:41.80,0:00:41.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi bagind{\alpha&HFF&}a.
+Dialogue: 0,0:00:41.85,0:00:41.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda{\alpha&HFF&}.
+Dialogue: 0,0:00:41.90,0:00:44.56,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam memaafkan penduduk Makkah yang dahulu memusuhi baginda.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,K{\alpha&HFF&}ebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Ke{\alpha&HFF&}benaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Keb{\alpha&HFF&}enaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:44.70,0:00:44.75,Sub,,0,0,0,,Kebe{\alpha&HFF&}naran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:44.75,0:00:44.80,Sub,,0,0,0,,Keben{\alpha&HFF&}aran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:44.80,0:00:44.85,Sub,,0,0,0,,Kebena{\alpha&HFF&}ran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:44.85,0:00:44.90,Sub,,0,0,0,,Kebenar{\alpha&HFF&}an telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:44.90,0:00:44.95,Sub,,0,0,0,,Kebenara{\alpha&HFF&}n telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:44.95,0:00:45.00,Sub,,0,0,0,,Kebenaran{\alpha&HFF&} telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.00,0:00:45.10,Sub,,0,0,0,,Kebenaran t{\alpha&HFF&}elah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.10,0:00:45.15,Sub,,0,0,0,,Kebenaran te{\alpha&HFF&}lah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.15,0:00:45.20,Sub,,0,0,0,,Kebenaran tel{\alpha&HFF&}ah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.20,0:00:45.25,Sub,,0,0,0,,Kebenaran tela{\alpha&HFF&}h datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.25,0:00:45.30,Sub,,0,0,0,,Kebenaran telah{\alpha&HFF&} datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.30,0:00:45.40,Sub,,0,0,0,,Kebenaran telah d{\alpha&HFF&}atang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.40,0:00:45.45,Sub,,0,0,0,,Kebenaran telah da{\alpha&HFF&}tang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.45,0:00:45.50,Sub,,0,0,0,,Kebenaran telah dat{\alpha&HFF&}ang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.50,0:00:45.55,Sub,,0,0,0,,Kebenaran telah data{\alpha&HFF&}ng dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.55,0:00:45.60,Sub,,0,0,0,,Kebenaran telah datan{\alpha&HFF&}g dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.60,0:00:45.65,Sub,,0,0,0,,Kebenaran telah datang{\alpha&HFF&} dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.65,0:00:45.75,Sub,,0,0,0,,Kebenaran telah datang d{\alpha&HFF&}an kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.75,0:00:45.80,Sub,,0,0,0,,Kebenaran telah datang da{\alpha&HFF&}n kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,Kebenaran telah datang dan{\alpha&HFF&} kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.85,0:00:45.95,Sub,,0,0,0,,Kebenaran telah datang dan k{\alpha&HFF&}ebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:45.95,0:00:46.00,Sub,,0,0,0,,Kebenaran telah datang dan ke{\alpha&HFF&}batilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.00,0:00:46.05,Sub,,0,0,0,,Kebenaran telah datang dan keb{\alpha&HFF&}atilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.05,0:00:46.10,Sub,,0,0,0,,Kebenaran telah datang dan keba{\alpha&HFF&}tilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.10,0:00:46.15,Sub,,0,0,0,,Kebenaran telah datang dan kebat{\alpha&HFF&}ilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Kebenaran telah datang dan kebati{\alpha&HFF&}lan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.20,0:00:46.25,Sub,,0,0,0,,Kebenaran telah datang dan kebatil{\alpha&HFF&}an telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.25,0:00:46.30,Sub,,0,0,0,,Kebenaran telah datang dan kebatila{\alpha&HFF&}n telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.30,0:00:46.35,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan{\alpha&HFF&} telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.35,0:00:46.45,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan t{\alpha&HFF&}elah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan te{\alpha&HFF&}lah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.50,0:00:46.55,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan tel{\alpha&HFF&}ah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.55,0:00:46.60,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan tela{\alpha&HFF&}h lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.60,0:00:46.65,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah{\alpha&HFF&} lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.65,0:00:46.75,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah l{\alpha&HFF&}enyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.75,0:00:46.80,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah le{\alpha&HFF&}nyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.80,0:00:46.85,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah len{\alpha&HFF&}yap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.85,0:00:46.90,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah leny{\alpha&HFF&}ap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.90,0:00:46.95,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenya{\alpha&HFF&}p. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:46.95,0:00:47.00,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap{\alpha&HFF&}. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.00,0:00:47.05,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap.{\alpha&HFF&} Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.05,0:00:47.15,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. S{\alpha&HFF&}urah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.15,0:00:47.20,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Su{\alpha&HFF&}rah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.20,0:00:47.25,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Sur{\alpha&HFF&}ah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.25,0:00:47.30,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Sura{\alpha&HFF&}h al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah{\alpha&HFF&} al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.35,0:00:47.45,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah a{\alpha&HFF&}l-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al{\alpha&HFF&}-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.50,0:00:47.55,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-{\alpha&HFF&}Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.55,0:00:47.60,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-I{\alpha&HFF&}sra', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.60,0:00:47.65,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Is{\alpha&HFF&}ra', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.65,0:00:47.70,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isr{\alpha&HFF&}a', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.70,0:00:47.75,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra{\alpha&HFF&}', ayat lapan puluh satu.
+Dialogue: 0,0:00:47.75,0:00:47.80,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra'{\alpha&HFF&}, ayat lapan puluh satu.
+Dialogue: 0,0:00:47.80,0:00:47.85,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra',{\alpha&HFF&} ayat lapan puluh satu.
+Dialogue: 0,0:00:47.85,0:00:47.95,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', a{\alpha&HFF&}yat lapan puluh satu.
+Dialogue: 0,0:00:47.95,0:00:48.00,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ay{\alpha&HFF&}at lapan puluh satu.
+Dialogue: 0,0:00:48.00,0:00:48.05,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', aya{\alpha&HFF&}t lapan puluh satu.
+Dialogue: 0,0:00:48.05,0:00:48.10,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat{\alpha&HFF&} lapan puluh satu.
+Dialogue: 0,0:00:48.10,0:00:48.20,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat l{\alpha&HFF&}apan puluh satu.
+Dialogue: 0,0:00:48.20,0:00:48.25,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat la{\alpha&HFF&}pan puluh satu.
+Dialogue: 0,0:00:48.25,0:00:48.30,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lap{\alpha&HFF&}an puluh satu.
+Dialogue: 0,0:00:48.30,0:00:48.35,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapa{\alpha&HFF&}n puluh satu.
+Dialogue: 0,0:00:48.35,0:00:48.40,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan{\alpha&HFF&} puluh satu.
+Dialogue: 0,0:00:48.40,0:00:48.50,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan p{\alpha&HFF&}uluh satu.
+Dialogue: 0,0:00:48.50,0:00:48.55,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan pu{\alpha&HFF&}luh satu.
+Dialogue: 0,0:00:48.55,0:00:48.60,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan pul{\alpha&HFF&}uh satu.
+Dialogue: 0,0:00:48.60,0:00:48.65,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan pulu{\alpha&HFF&}h satu.
+Dialogue: 0,0:00:48.65,0:00:48.70,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh{\alpha&HFF&} satu.
+Dialogue: 0,0:00:48.70,0:00:48.80,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh s{\alpha&HFF&}atu.
+Dialogue: 0,0:00:48.80,0:00:48.85,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh sa{\alpha&HFF&}tu.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh sat{\alpha&HFF&}u.
+Dialogue: 0,0:00:48.90,0:00:48.95,Sub,,0,0,0,,Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu{\alpha&HFF&}.
+Dialogue: 0,0:00:48.95,0:00:51.78,Sub,,0,0,0,,{\fad(0,180)}Kebenaran telah datang dan kebatilan telah lenyap. Surah al-Isra', ayat lapan puluh satu.
+Dialogue: 0,0:00:54.35,0:00:54.40,Sub,,0,0,0,,K{\alpha&HFF&}emenangan terbesar ialah memaafkan.
+Dialogue: 0,0:00:54.40,0:00:54.45,Sub,,0,0,0,,Ke{\alpha&HFF&}menangan terbesar ialah memaafkan.
+Dialogue: 0,0:00:54.45,0:00:54.50,Sub,,0,0,0,,Kem{\alpha&HFF&}enangan terbesar ialah memaafkan.
+Dialogue: 0,0:00:54.50,0:00:54.55,Sub,,0,0,0,,Keme{\alpha&HFF&}nangan terbesar ialah memaafkan.
+Dialogue: 0,0:00:54.55,0:00:54.60,Sub,,0,0,0,,Kemen{\alpha&HFF&}angan terbesar ialah memaafkan.
+Dialogue: 0,0:00:54.60,0:00:54.65,Sub,,0,0,0,,Kemena{\alpha&HFF&}ngan terbesar ialah memaafkan.
+Dialogue: 0,0:00:54.65,0:00:54.70,Sub,,0,0,0,,Kemenan{\alpha&HFF&}gan terbesar ialah memaafkan.
+Dialogue: 0,0:00:54.70,0:00:54.75,Sub,,0,0,0,,Kemenang{\alpha&HFF&}an terbesar ialah memaafkan.
+Dialogue: 0,0:00:54.75,0:00:54.80,Sub,,0,0,0,,Kemenanga{\alpha&HFF&}n terbesar ialah memaafkan.
+Dialogue: 0,0:00:54.80,0:00:54.85,Sub,,0,0,0,,Kemenangan{\alpha&HFF&} terbesar ialah memaafkan.
+Dialogue: 0,0:00:54.85,0:00:54.95,Sub,,0,0,0,,Kemenangan t{\alpha&HFF&}erbesar ialah memaafkan.
+Dialogue: 0,0:00:54.95,0:00:55.00,Sub,,0,0,0,,Kemenangan te{\alpha&HFF&}rbesar ialah memaafkan.
+Dialogue: 0,0:00:55.00,0:00:55.05,Sub,,0,0,0,,Kemenangan ter{\alpha&HFF&}besar ialah memaafkan.
+Dialogue: 0,0:00:55.05,0:00:55.10,Sub,,0,0,0,,Kemenangan terb{\alpha&HFF&}esar ialah memaafkan.
+Dialogue: 0,0:00:55.10,0:00:55.15,Sub,,0,0,0,,Kemenangan terbe{\alpha&HFF&}sar ialah memaafkan.
+Dialogue: 0,0:00:55.15,0:00:55.20,Sub,,0,0,0,,Kemenangan terbes{\alpha&HFF&}ar ialah memaafkan.
+Dialogue: 0,0:00:55.20,0:00:55.25,Sub,,0,0,0,,Kemenangan terbesa{\alpha&HFF&}r ialah memaafkan.
+Dialogue: 0,0:00:55.25,0:00:55.30,Sub,,0,0,0,,Kemenangan terbesar{\alpha&HFF&} ialah memaafkan.
+Dialogue: 0,0:00:55.30,0:00:55.40,Sub,,0,0,0,,Kemenangan terbesar i{\alpha&HFF&}alah memaafkan.
+Dialogue: 0,0:00:55.40,0:00:55.45,Sub,,0,0,0,,Kemenangan terbesar ia{\alpha&HFF&}lah memaafkan.
+Dialogue: 0,0:00:55.45,0:00:55.50,Sub,,0,0,0,,Kemenangan terbesar ial{\alpha&HFF&}ah memaafkan.
+Dialogue: 0,0:00:55.50,0:00:55.55,Sub,,0,0,0,,Kemenangan terbesar iala{\alpha&HFF&}h memaafkan.
+Dialogue: 0,0:00:55.55,0:00:55.60,Sub,,0,0,0,,Kemenangan terbesar ialah{\alpha&HFF&} memaafkan.
+Dialogue: 0,0:00:55.60,0:00:55.69,Sub,,0,0,0,,Kemenangan terbesar ialah m{\alpha&HFF&}emaafkan.
+Dialogue: 0,0:00:55.69,0:00:55.74,Sub,,0,0,0,,Kemenangan terbesar ialah me{\alpha&HFF&}maafkan.
+Dialogue: 0,0:00:55.74,0:00:55.79,Sub,,0,0,0,,Kemenangan terbesar ialah mem{\alpha&HFF&}aafkan.
+Dialogue: 0,0:00:55.79,0:00:55.84,Sub,,0,0,0,,Kemenangan terbesar ialah mema{\alpha&HFF&}afkan.
+Dialogue: 0,0:00:55.84,0:00:55.89,Sub,,0,0,0,,Kemenangan terbesar ialah memaa{\alpha&HFF&}fkan.
+Dialogue: 0,0:00:55.89,0:00:55.94,Sub,,0,0,0,,Kemenangan terbesar ialah memaaf{\alpha&HFF&}kan.
+Dialogue: 0,0:00:55.94,0:00:55.99,Sub,,0,0,0,,Kemenangan terbesar ialah memaafk{\alpha&HFF&}an.
+Dialogue: 0,0:00:55.99,0:00:56.04,Sub,,0,0,0,,Kemenangan terbesar ialah memaafka{\alpha&HFF&}n.
+Dialogue: 0,0:00:56.04,0:00:56.09,Sub,,0,0,0,,Kemenangan terbesar ialah memaafkan{\alpha&HFF&}.
+Dialogue: 0,0:00:56.09,0:00:57.86,Sub,,0,0,0,,{\fad(0,180)}Kemenangan terbesar ialah memaafkan.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

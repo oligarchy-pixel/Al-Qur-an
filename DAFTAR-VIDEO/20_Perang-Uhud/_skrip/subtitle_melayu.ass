@@ -1,0 +1,604 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.14,Sub,,0,0,0,,J{\alpha&HFF&}angan tinggalkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.14,0:00:00.18,Sub,,0,0,0,,Ja{\alpha&HFF&}ngan tinggalkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.18,0:00:00.22,Sub,,0,0,0,,Jan{\alpha&HFF&}gan tinggalkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.22,0:00:00.26,Sub,,0,0,0,,Jang{\alpha&HFF&}an tinggalkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.26,0:00:00.30,Sub,,0,0,0,,Janga{\alpha&HFF&}n tinggalkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.30,0:00:00.34,Sub,,0,0,0,,Jangan{\alpha&HFF&} tinggalkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.34,0:00:00.42,Sub,,0,0,0,,Jangan t{\alpha&HFF&}inggalkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.42,0:00:00.46,Sub,,0,0,0,,Jangan ti{\alpha&HFF&}nggalkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.46,0:00:00.50,Sub,,0,0,0,,Jangan tin{\alpha&HFF&}ggalkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.50,0:00:00.54,Sub,,0,0,0,,Jangan ting{\alpha&HFF&}galkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.54,0:00:00.58,Sub,,0,0,0,,Jangan tingg{\alpha&HFF&}alkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.58,0:00:00.62,Sub,,0,0,0,,Jangan tingga{\alpha&HFF&}lkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.62,0:00:00.66,Sub,,0,0,0,,Jangan tinggal{\alpha&HFF&}kan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.66,0:00:00.70,Sub,,0,0,0,,Jangan tinggalk{\alpha&HFF&}an bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Jangan tinggalka{\alpha&HFF&}n bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.75,0:00:00.79,Sub,,0,0,0,,Jangan tinggalkan{\alpha&HFF&} bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.79,0:00:00.87,Sub,,0,0,0,,Jangan tinggalkan b{\alpha&HFF&}ukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.87,0:00:00.91,Sub,,0,0,0,,Jangan tinggalkan bu{\alpha&HFF&}kit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.91,0:00:00.95,Sub,,0,0,0,,Jangan tinggalkan buk{\alpha&HFF&}it, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.95,0:00:00.99,Sub,,0,0,0,,Jangan tinggalkan buki{\alpha&HFF&}t, walau apa pun yang berlaku.
+Dialogue: 0,0:00:00.99,0:00:01.03,Sub,,0,0,0,,Jangan tinggalkan bukit{\alpha&HFF&}, walau apa pun yang berlaku.
+Dialogue: 0,0:00:01.03,0:00:01.07,Sub,,0,0,0,,Jangan tinggalkan bukit,{\alpha&HFF&} walau apa pun yang berlaku.
+Dialogue: 0,0:00:01.07,0:00:01.15,Sub,,0,0,0,,Jangan tinggalkan bukit, w{\alpha&HFF&}alau apa pun yang berlaku.
+Dialogue: 0,0:00:01.15,0:00:01.19,Sub,,0,0,0,,Jangan tinggalkan bukit, wa{\alpha&HFF&}lau apa pun yang berlaku.
+Dialogue: 0,0:00:01.19,0:00:01.23,Sub,,0,0,0,,Jangan tinggalkan bukit, wal{\alpha&HFF&}au apa pun yang berlaku.
+Dialogue: 0,0:00:01.23,0:00:01.27,Sub,,0,0,0,,Jangan tinggalkan bukit, wala{\alpha&HFF&}u apa pun yang berlaku.
+Dialogue: 0,0:00:01.27,0:00:01.31,Sub,,0,0,0,,Jangan tinggalkan bukit, walau{\alpha&HFF&} apa pun yang berlaku.
+Dialogue: 0,0:00:01.31,0:00:01.39,Sub,,0,0,0,,Jangan tinggalkan bukit, walau a{\alpha&HFF&}pa pun yang berlaku.
+Dialogue: 0,0:00:01.39,0:00:01.43,Sub,,0,0,0,,Jangan tinggalkan bukit, walau ap{\alpha&HFF&}a pun yang berlaku.
+Dialogue: 0,0:00:01.43,0:00:01.47,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa{\alpha&HFF&} pun yang berlaku.
+Dialogue: 0,0:00:01.47,0:00:01.55,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa p{\alpha&HFF&}un yang berlaku.
+Dialogue: 0,0:00:01.55,0:00:01.59,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pu{\alpha&HFF&}n yang berlaku.
+Dialogue: 0,0:00:01.59,0:00:01.63,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pun{\alpha&HFF&} yang berlaku.
+Dialogue: 0,0:00:01.63,0:00:01.71,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pun y{\alpha&HFF&}ang berlaku.
+Dialogue: 0,0:00:01.71,0:00:01.75,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pun ya{\alpha&HFF&}ng berlaku.
+Dialogue: 0,0:00:01.75,0:00:01.79,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pun yan{\alpha&HFF&}g berlaku.
+Dialogue: 0,0:00:01.79,0:00:01.83,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pun yang{\alpha&HFF&} berlaku.
+Dialogue: 0,0:00:01.83,0:00:01.91,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pun yang b{\alpha&HFF&}erlaku.
+Dialogue: 0,0:00:01.91,0:00:01.95,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pun yang be{\alpha&HFF&}rlaku.
+Dialogue: 0,0:00:01.95,0:00:01.99,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pun yang ber{\alpha&HFF&}laku.
+Dialogue: 0,0:00:01.99,0:00:02.04,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pun yang berl{\alpha&HFF&}aku.
+Dialogue: 0,0:00:02.04,0:00:02.08,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pun yang berla{\alpha&HFF&}ku.
+Dialogue: 0,0:00:02.08,0:00:02.12,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pun yang berlak{\alpha&HFF&}u.
+Dialogue: 0,0:00:02.12,0:00:02.16,Sub,,0,0,0,,Jangan tinggalkan bukit, walau apa pun yang berlaku{\alpha&HFF&}.
+Dialogue: 0,0:00:02.16,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Jangan tinggalkan bukit, walau apa pun yang berlaku.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,P{\alpha&HFF&}erang Uhud. Pengajaran dari bukit para pemanah.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Pe{\alpha&HFF&}rang Uhud. Pengajaran dari bukit para pemanah.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Per{\alpha&HFF&}ang Uhud. Pengajaran dari bukit para pemanah.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Pera{\alpha&HFF&}ng Uhud. Pengajaran dari bukit para pemanah.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Peran{\alpha&HFF&}g Uhud. Pengajaran dari bukit para pemanah.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Perang{\alpha&HFF&} Uhud. Pengajaran dari bukit para pemanah.
+Dialogue: 0,0:00:03.70,0:00:03.80,Sub,,0,0,0,,Perang U{\alpha&HFF&}hud. Pengajaran dari bukit para pemanah.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Perang Uh{\alpha&HFF&}ud. Pengajaran dari bukit para pemanah.
+Dialogue: 0,0:00:03.85,0:00:03.90,Sub,,0,0,0,,Perang Uhu{\alpha&HFF&}d. Pengajaran dari bukit para pemanah.
+Dialogue: 0,0:00:03.90,0:00:03.95,Sub,,0,0,0,,Perang Uhud{\alpha&HFF&}. Pengajaran dari bukit para pemanah.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Perang Uhud.{\alpha&HFF&} Pengajaran dari bukit para pemanah.
+Dialogue: 0,0:00:04.00,0:00:04.10,Sub,,0,0,0,,Perang Uhud. P{\alpha&HFF&}engajaran dari bukit para pemanah.
+Dialogue: 0,0:00:04.10,0:00:04.15,Sub,,0,0,0,,Perang Uhud. Pe{\alpha&HFF&}ngajaran dari bukit para pemanah.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Perang Uhud. Pen{\alpha&HFF&}gajaran dari bukit para pemanah.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Perang Uhud. Peng{\alpha&HFF&}ajaran dari bukit para pemanah.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Perang Uhud. Penga{\alpha&HFF&}jaran dari bukit para pemanah.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Perang Uhud. Pengaj{\alpha&HFF&}aran dari bukit para pemanah.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Perang Uhud. Pengaja{\alpha&HFF&}ran dari bukit para pemanah.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Perang Uhud. Pengajar{\alpha&HFF&}an dari bukit para pemanah.
+Dialogue: 0,0:00:04.45,0:00:04.50,Sub,,0,0,0,,Perang Uhud. Pengajara{\alpha&HFF&}n dari bukit para pemanah.
+Dialogue: 0,0:00:04.50,0:00:04.55,Sub,,0,0,0,,Perang Uhud. Pengajaran{\alpha&HFF&} dari bukit para pemanah.
+Dialogue: 0,0:00:04.55,0:00:04.65,Sub,,0,0,0,,Perang Uhud. Pengajaran d{\alpha&HFF&}ari bukit para pemanah.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Perang Uhud. Pengajaran da{\alpha&HFF&}ri bukit para pemanah.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Perang Uhud. Pengajaran dar{\alpha&HFF&}i bukit para pemanah.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Perang Uhud. Pengajaran dari{\alpha&HFF&} bukit para pemanah.
+Dialogue: 0,0:00:04.80,0:00:04.90,Sub,,0,0,0,,Perang Uhud. Pengajaran dari b{\alpha&HFF&}ukit para pemanah.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bu{\alpha&HFF&}kit para pemanah.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Perang Uhud. Pengajaran dari buk{\alpha&HFF&}it para pemanah.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Perang Uhud. Pengajaran dari buki{\alpha&HFF&}t para pemanah.
+Dialogue: 0,0:00:05.05,0:00:05.10,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bukit{\alpha&HFF&} para pemanah.
+Dialogue: 0,0:00:05.10,0:00:05.20,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bukit p{\alpha&HFF&}ara pemanah.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bukit pa{\alpha&HFF&}ra pemanah.
+Dialogue: 0,0:00:05.25,0:00:05.30,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bukit par{\alpha&HFF&}a pemanah.
+Dialogue: 0,0:00:05.30,0:00:05.35,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bukit para{\alpha&HFF&} pemanah.
+Dialogue: 0,0:00:05.35,0:00:05.45,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bukit para p{\alpha&HFF&}emanah.
+Dialogue: 0,0:00:05.45,0:00:05.50,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bukit para pe{\alpha&HFF&}manah.
+Dialogue: 0,0:00:05.50,0:00:05.55,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bukit para pem{\alpha&HFF&}anah.
+Dialogue: 0,0:00:05.55,0:00:05.60,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bukit para pema{\alpha&HFF&}nah.
+Dialogue: 0,0:00:05.60,0:00:05.65,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bukit para peman{\alpha&HFF&}ah.
+Dialogue: 0,0:00:05.65,0:00:05.70,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bukit para pemana{\alpha&HFF&}h.
+Dialogue: 0,0:00:05.70,0:00:05.75,Sub,,0,0,0,,Perang Uhud. Pengajaran dari bukit para pemanah{\alpha&HFF&}.
+Dialogue: 0,0:00:05.75,0:00:08.51,Sub,,0,0,0,,{\fad(0,180)}Perang Uhud. Pengajaran dari bukit para pemanah.
+Dialogue: 0,0:00:08.50,0:00:08.54,Sub,,0,0,0,,D{\alpha&HFF&}i Uhud, lima puluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:08.54,0:00:08.59,Sub,,0,0,0,,Di{\alpha&HFF&} Uhud, lima puluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:08.59,0:00:08.68,Sub,,0,0,0,,Di U{\alpha&HFF&}hud, lima puluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:08.68,0:00:08.72,Sub,,0,0,0,,Di Uh{\alpha&HFF&}ud, lima puluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:08.72,0:00:08.77,Sub,,0,0,0,,Di Uhu{\alpha&HFF&}d, lima puluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:08.77,0:00:08.81,Sub,,0,0,0,,Di Uhud{\alpha&HFF&}, lima puluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:08.81,0:00:08.86,Sub,,0,0,0,,Di Uhud,{\alpha&HFF&} lima puluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:08.86,0:00:08.95,Sub,,0,0,0,,Di Uhud, l{\alpha&HFF&}ima puluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:08.95,0:00:08.99,Sub,,0,0,0,,Di Uhud, li{\alpha&HFF&}ma puluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:08.99,0:00:09.04,Sub,,0,0,0,,Di Uhud, lim{\alpha&HFF&}a puluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.04,0:00:09.08,Sub,,0,0,0,,Di Uhud, lima{\alpha&HFF&} puluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.08,0:00:09.17,Sub,,0,0,0,,Di Uhud, lima p{\alpha&HFF&}uluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.17,0:00:09.22,Sub,,0,0,0,,Di Uhud, lima pu{\alpha&HFF&}luh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.22,0:00:09.26,Sub,,0,0,0,,Di Uhud, lima pul{\alpha&HFF&}uh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.26,0:00:09.31,Sub,,0,0,0,,Di Uhud, lima pulu{\alpha&HFF&}h orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.31,0:00:09.35,Sub,,0,0,0,,Di Uhud, lima puluh{\alpha&HFF&} orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.35,0:00:09.44,Sub,,0,0,0,,Di Uhud, lima puluh o{\alpha&HFF&}rang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.44,0:00:09.49,Sub,,0,0,0,,Di Uhud, lima puluh or{\alpha&HFF&}ang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.49,0:00:09.53,Sub,,0,0,0,,Di Uhud, lima puluh ora{\alpha&HFF&}ng pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.53,0:00:09.58,Sub,,0,0,0,,Di Uhud, lima puluh oran{\alpha&HFF&}g pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.58,0:00:09.62,Sub,,0,0,0,,Di Uhud, lima puluh orang{\alpha&HFF&} pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.62,0:00:09.71,Sub,,0,0,0,,Di Uhud, lima puluh orang p{\alpha&HFF&}emanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.71,0:00:09.75,Sub,,0,0,0,,Di Uhud, lima puluh orang pe{\alpha&HFF&}manah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.75,0:00:09.80,Sub,,0,0,0,,Di Uhud, lima puluh orang pem{\alpha&HFF&}anah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.80,0:00:09.84,Sub,,0,0,0,,Di Uhud, lima puluh orang pema{\alpha&HFF&}nah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.84,0:00:09.89,Sub,,0,0,0,,Di Uhud, lima puluh orang peman{\alpha&HFF&}ah ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.89,0:00:09.93,Sub,,0,0,0,,Di Uhud, lima puluh orang pemana{\alpha&HFF&}h ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.93,0:00:09.98,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah{\alpha&HFF&} ditempatkan di atas bukit.
+Dialogue: 0,0:00:09.98,0:00:10.07,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah d{\alpha&HFF&}itempatkan di atas bukit.
+Dialogue: 0,0:00:10.07,0:00:10.11,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah di{\alpha&HFF&}tempatkan di atas bukit.
+Dialogue: 0,0:00:10.11,0:00:10.16,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah dit{\alpha&HFF&}empatkan di atas bukit.
+Dialogue: 0,0:00:10.16,0:00:10.20,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah dite{\alpha&HFF&}mpatkan di atas bukit.
+Dialogue: 0,0:00:10.20,0:00:10.25,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditem{\alpha&HFF&}patkan di atas bukit.
+Dialogue: 0,0:00:10.25,0:00:10.29,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditemp{\alpha&HFF&}atkan di atas bukit.
+Dialogue: 0,0:00:10.29,0:00:10.34,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempa{\alpha&HFF&}tkan di atas bukit.
+Dialogue: 0,0:00:10.34,0:00:10.38,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempat{\alpha&HFF&}kan di atas bukit.
+Dialogue: 0,0:00:10.38,0:00:10.43,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatk{\alpha&HFF&}an di atas bukit.
+Dialogue: 0,0:00:10.43,0:00:10.47,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatka{\alpha&HFF&}n di atas bukit.
+Dialogue: 0,0:00:10.47,0:00:10.52,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatkan{\alpha&HFF&} di atas bukit.
+Dialogue: 0,0:00:10.52,0:00:10.61,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatkan d{\alpha&HFF&}i atas bukit.
+Dialogue: 0,0:00:10.61,0:00:10.65,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatkan di{\alpha&HFF&} atas bukit.
+Dialogue: 0,0:00:10.65,0:00:10.74,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatkan di a{\alpha&HFF&}tas bukit.
+Dialogue: 0,0:00:10.74,0:00:10.79,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatkan di at{\alpha&HFF&}as bukit.
+Dialogue: 0,0:00:10.79,0:00:10.83,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatkan di ata{\alpha&HFF&}s bukit.
+Dialogue: 0,0:00:10.83,0:00:10.88,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatkan di atas{\alpha&HFF&} bukit.
+Dialogue: 0,0:00:10.88,0:00:10.96,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatkan di atas b{\alpha&HFF&}ukit.
+Dialogue: 0,0:00:10.96,0:00:11.01,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatkan di atas bu{\alpha&HFF&}kit.
+Dialogue: 0,0:00:11.01,0:00:11.05,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatkan di atas buk{\alpha&HFF&}it.
+Dialogue: 0,0:00:11.05,0:00:11.10,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatkan di atas buki{\alpha&HFF&}t.
+Dialogue: 0,0:00:11.10,0:00:11.14,Sub,,0,0,0,,Di Uhud, lima puluh orang pemanah ditempatkan di atas bukit{\alpha&HFF&}.
+Dialogue: 0,0:00:11.14,0:00:13.06,Sub,,0,0,0,,{\fad(0,180)}Di Uhud, lima puluh orang pemanah ditempatkan di atas bukit.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:15.75,0:00:15.80,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:15.80,0:00:15.85,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:15.85,0:00:15.90,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:15.90,0:00:15.95,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:15.95,0:00:16.00,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.00,0:00:16.05,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.05,0:00:16.10,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.10,0:00:16.15,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.15,0:00:16.20,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.20,0:00:16.30,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.30,0:00:16.35,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.35,0:00:16.40,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.40,0:00:16.45,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.45,0:00:16.50,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.50,0:00:16.55,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.55,0:00:16.60,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.60,0:00:16.65,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.65,0:00:16.70,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.70,0:00:16.75,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.75,0:00:16.85,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.85,0:00:16.90,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.90,0:00:16.95,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:16.95,0:00:17.00,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.00,0:00:17.05,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.05,0:00:17.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.10,0:00:17.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.20,0:00:17.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.25,0:00:17.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.30,0:00:17.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.35,0:00:17.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.40,0:00:17.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.45,0:00:17.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.50,0:00:17.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.55,0:00:17.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam b{\alpha&HFF&}erpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.65,0:00:17.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam be{\alpha&HFF&}rpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.70,0:00:17.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam ber{\alpha&HFF&}pesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.75,0:00:17.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berp{\alpha&HFF&}esan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.80,0:00:17.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpe{\alpha&HFF&}san: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.85,0:00:17.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpes{\alpha&HFF&}an: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.90,0:00:17.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesa{\alpha&HFF&}n: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:17.95,0:00:18.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan{\alpha&HFF&}: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.00,0:00:18.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan:{\alpha&HFF&} jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.05,0:00:18.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: j{\alpha&HFF&}angan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.15,0:00:18.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: ja{\alpha&HFF&}ngan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.20,0:00:18.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jan{\alpha&HFF&}gan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.25,0:00:18.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jang{\alpha&HFF&}an tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.30,0:00:18.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: janga{\alpha&HFF&}n tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.35,0:00:18.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan{\alpha&HFF&} tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.40,0:00:18.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan t{\alpha&HFF&}inggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.50,0:00:18.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan ti{\alpha&HFF&}nggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.55,0:00:18.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tin{\alpha&HFF&}ggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.60,0:00:18.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan ting{\alpha&HFF&}galkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.65,0:00:18.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tingg{\alpha&HFF&}alkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.70,0:00:18.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tingga{\alpha&HFF&}lkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.75,0:00:18.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggal{\alpha&HFF&}kan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.80,0:00:18.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalk{\alpha&HFF&}an tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.85,0:00:18.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalka{\alpha&HFF&}n tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.90,0:00:18.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan{\alpha&HFF&} tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:18.95,0:00:19.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan t{\alpha&HFF&}empat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.05,0:00:19.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan te{\alpha&HFF&}mpat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.10,0:00:19.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tem{\alpha&HFF&}pat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.15,0:00:19.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan temp{\alpha&HFF&}at kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.20,0:00:19.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempa{\alpha&HFF&}t kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.25,0:00:19.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat{\alpha&HFF&} kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.30,0:00:19.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat k{\alpha&HFF&}amu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.40,0:00:19.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat ka{\alpha&HFF&}mu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.45,0:00:19.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kam{\alpha&HFF&}u, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.50,0:00:19.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu{\alpha&HFF&}, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.55,0:00:19.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu,{\alpha&HFF&} walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.60,0:00:19.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, w{\alpha&HFF&}alau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.70,0:00:19.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, wa{\alpha&HFF&}lau apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.75,0:00:19.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, wal{\alpha&HFF&}au apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.80,0:00:19.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, wala{\alpha&HFF&}u apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.85,0:00:19.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau{\alpha&HFF&} apa pun yang kamu lihat.
+Dialogue: 0,0:00:19.90,0:00:20.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau a{\alpha&HFF&}pa pun yang kamu lihat.
+Dialogue: 0,0:00:20.00,0:00:20.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau ap{\alpha&HFF&}a pun yang kamu lihat.
+Dialogue: 0,0:00:20.05,0:00:20.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa{\alpha&HFF&} pun yang kamu lihat.
+Dialogue: 0,0:00:20.10,0:00:20.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa p{\alpha&HFF&}un yang kamu lihat.
+Dialogue: 0,0:00:20.20,0:00:20.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pu{\alpha&HFF&}n yang kamu lihat.
+Dialogue: 0,0:00:20.25,0:00:20.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun{\alpha&HFF&} yang kamu lihat.
+Dialogue: 0,0:00:20.30,0:00:20.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun y{\alpha&HFF&}ang kamu lihat.
+Dialogue: 0,0:00:20.40,0:00:20.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun ya{\alpha&HFF&}ng kamu lihat.
+Dialogue: 0,0:00:20.45,0:00:20.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yan{\alpha&HFF&}g kamu lihat.
+Dialogue: 0,0:00:20.50,0:00:20.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang{\alpha&HFF&} kamu lihat.
+Dialogue: 0,0:00:20.55,0:00:20.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang k{\alpha&HFF&}amu lihat.
+Dialogue: 0,0:00:20.65,0:00:20.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang ka{\alpha&HFF&}mu lihat.
+Dialogue: 0,0:00:20.70,0:00:20.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kam{\alpha&HFF&}u lihat.
+Dialogue: 0,0:00:20.75,0:00:20.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu{\alpha&HFF&} lihat.
+Dialogue: 0,0:00:20.80,0:00:20.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu l{\alpha&HFF&}ihat.
+Dialogue: 0,0:00:20.90,0:00:20.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu li{\alpha&HFF&}hat.
+Dialogue: 0,0:00:20.95,0:00:21.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lih{\alpha&HFF&}at.
+Dialogue: 0,0:00:21.00,0:00:21.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu liha{\alpha&HFF&}t.
+Dialogue: 0,0:00:21.05,0:00:21.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat{\alpha&HFF&}.
+Dialogue: 0,0:00:21.10,0:00:22.91,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam berpesan: jangan tinggalkan tempat kamu, walau apa pun yang kamu lihat.
+Dialogue: 0,0:00:22.90,0:00:22.94,Sub,,0,0,0,,P{\alpha&HFF&}ada mulanya kaum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:22.94,0:00:22.99,Sub,,0,0,0,,Pa{\alpha&HFF&}da mulanya kaum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:22.99,0:00:23.03,Sub,,0,0,0,,Pad{\alpha&HFF&}a mulanya kaum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.03,0:00:23.08,Sub,,0,0,0,,Pada{\alpha&HFF&} mulanya kaum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.08,0:00:23.16,Sub,,0,0,0,,Pada m{\alpha&HFF&}ulanya kaum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.16,0:00:23.21,Sub,,0,0,0,,Pada mu{\alpha&HFF&}lanya kaum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.21,0:00:23.25,Sub,,0,0,0,,Pada mul{\alpha&HFF&}anya kaum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.25,0:00:23.29,Sub,,0,0,0,,Pada mula{\alpha&HFF&}nya kaum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.29,0:00:23.34,Sub,,0,0,0,,Pada mulan{\alpha&HFF&}ya kaum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.34,0:00:23.38,Sub,,0,0,0,,Pada mulany{\alpha&HFF&}a kaum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.38,0:00:23.43,Sub,,0,0,0,,Pada mulanya{\alpha&HFF&} kaum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.43,0:00:23.51,Sub,,0,0,0,,Pada mulanya k{\alpha&HFF&}aum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.51,0:00:23.56,Sub,,0,0,0,,Pada mulanya ka{\alpha&HFF&}um muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.56,0:00:23.60,Sub,,0,0,0,,Pada mulanya kau{\alpha&HFF&}m muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.60,0:00:23.65,Sub,,0,0,0,,Pada mulanya kaum{\alpha&HFF&} muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.65,0:00:23.73,Sub,,0,0,0,,Pada mulanya kaum m{\alpha&HFF&}uslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.73,0:00:23.78,Sub,,0,0,0,,Pada mulanya kaum mu{\alpha&HFF&}slimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.78,0:00:23.82,Sub,,0,0,0,,Pada mulanya kaum mus{\alpha&HFF&}limin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.82,0:00:23.86,Sub,,0,0,0,,Pada mulanya kaum musl{\alpha&HFF&}imin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.86,0:00:23.91,Sub,,0,0,0,,Pada mulanya kaum musli{\alpha&HFF&}min unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.91,0:00:23.95,Sub,,0,0,0,,Pada mulanya kaum muslim{\alpha&HFF&}in unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:23.95,0:00:24.00,Sub,,0,0,0,,Pada mulanya kaum muslimi{\alpha&HFF&}n unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:24.00,0:00:24.04,Sub,,0,0,0,,Pada mulanya kaum muslimin{\alpha&HFF&} unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:24.04,0:00:24.13,Sub,,0,0,0,,Pada mulanya kaum muslimin u{\alpha&HFF&}nggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:24.13,0:00:24.17,Sub,,0,0,0,,Pada mulanya kaum muslimin un{\alpha&HFF&}ggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:24.17,0:00:24.22,Sub,,0,0,0,,Pada mulanya kaum muslimin ung{\alpha&HFF&}gul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:24.22,0:00:24.26,Sub,,0,0,0,,Pada mulanya kaum muslimin ungg{\alpha&HFF&}ul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:24.26,0:00:24.30,Sub,,0,0,0,,Pada mulanya kaum muslimin unggu{\alpha&HFF&}l dan tentera Quraisy berundur.
+Dialogue: 0,0:00:24.30,0:00:24.35,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul{\alpha&HFF&} dan tentera Quraisy berundur.
+Dialogue: 0,0:00:24.35,0:00:24.44,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul d{\alpha&HFF&}an tentera Quraisy berundur.
+Dialogue: 0,0:00:24.44,0:00:24.48,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul da{\alpha&HFF&}n tentera Quraisy berundur.
+Dialogue: 0,0:00:24.48,0:00:24.52,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan{\alpha&HFF&} tentera Quraisy berundur.
+Dialogue: 0,0:00:24.52,0:00:24.61,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan t{\alpha&HFF&}entera Quraisy berundur.
+Dialogue: 0,0:00:24.61,0:00:24.65,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan te{\alpha&HFF&}ntera Quraisy berundur.
+Dialogue: 0,0:00:24.65,0:00:24.70,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan ten{\alpha&HFF&}tera Quraisy berundur.
+Dialogue: 0,0:00:24.70,0:00:24.74,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tent{\alpha&HFF&}era Quraisy berundur.
+Dialogue: 0,0:00:24.74,0:00:24.79,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tente{\alpha&HFF&}ra Quraisy berundur.
+Dialogue: 0,0:00:24.79,0:00:24.83,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tenter{\alpha&HFF&}a Quraisy berundur.
+Dialogue: 0,0:00:24.83,0:00:24.87,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera{\alpha&HFF&} Quraisy berundur.
+Dialogue: 0,0:00:24.87,0:00:24.96,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Q{\alpha&HFF&}uraisy berundur.
+Dialogue: 0,0:00:24.96,0:00:25.01,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Qu{\alpha&HFF&}raisy berundur.
+Dialogue: 0,0:00:25.01,0:00:25.05,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Qur{\alpha&HFF&}aisy berundur.
+Dialogue: 0,0:00:25.05,0:00:25.09,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Qura{\alpha&HFF&}isy berundur.
+Dialogue: 0,0:00:25.09,0:00:25.14,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Qurai{\alpha&HFF&}sy berundur.
+Dialogue: 0,0:00:25.14,0:00:25.18,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Qurais{\alpha&HFF&}y berundur.
+Dialogue: 0,0:00:25.18,0:00:25.22,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Quraisy{\alpha&HFF&} berundur.
+Dialogue: 0,0:00:25.22,0:00:25.31,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Quraisy b{\alpha&HFF&}erundur.
+Dialogue: 0,0:00:25.31,0:00:25.36,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Quraisy be{\alpha&HFF&}rundur.
+Dialogue: 0,0:00:25.36,0:00:25.40,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Quraisy ber{\alpha&HFF&}undur.
+Dialogue: 0,0:00:25.40,0:00:25.44,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Quraisy beru{\alpha&HFF&}ndur.
+Dialogue: 0,0:00:25.44,0:00:25.49,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Quraisy berun{\alpha&HFF&}dur.
+Dialogue: 0,0:00:25.49,0:00:25.53,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Quraisy berund{\alpha&HFF&}ur.
+Dialogue: 0,0:00:25.53,0:00:25.58,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Quraisy berundu{\alpha&HFF&}r.
+Dialogue: 0,0:00:25.58,0:00:25.62,Sub,,0,0,0,,Pada mulanya kaum muslimin unggul dan tentera Quraisy berundur{\alpha&HFF&}.
+Dialogue: 0,0:00:25.62,0:00:27.55,Sub,,0,0,0,,{\fad(0,180)}Pada mulanya kaum muslimin unggul dan tentera Quraisy berundur.
+Dialogue: 0,0:00:30.10,0:00:30.14,Sub,,0,0,0,,K{\alpha&HFF&}ebanyakan pemanah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.14,0:00:30.19,Sub,,0,0,0,,Ke{\alpha&HFF&}banyakan pemanah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.19,0:00:30.23,Sub,,0,0,0,,Keb{\alpha&HFF&}anyakan pemanah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.23,0:00:30.28,Sub,,0,0,0,,Keba{\alpha&HFF&}nyakan pemanah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.28,0:00:30.32,Sub,,0,0,0,,Keban{\alpha&HFF&}yakan pemanah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.32,0:00:30.37,Sub,,0,0,0,,Kebany{\alpha&HFF&}akan pemanah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.37,0:00:30.41,Sub,,0,0,0,,Kebanya{\alpha&HFF&}kan pemanah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.41,0:00:30.46,Sub,,0,0,0,,Kebanyak{\alpha&HFF&}an pemanah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.46,0:00:30.50,Sub,,0,0,0,,Kebanyaka{\alpha&HFF&}n pemanah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.50,0:00:30.55,Sub,,0,0,0,,Kebanyakan{\alpha&HFF&} pemanah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.55,0:00:30.64,Sub,,0,0,0,,Kebanyakan p{\alpha&HFF&}emanah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.64,0:00:30.68,Sub,,0,0,0,,Kebanyakan pe{\alpha&HFF&}manah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.68,0:00:30.73,Sub,,0,0,0,,Kebanyakan pem{\alpha&HFF&}anah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.73,0:00:30.77,Sub,,0,0,0,,Kebanyakan pema{\alpha&HFF&}nah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.77,0:00:30.81,Sub,,0,0,0,,Kebanyakan peman{\alpha&HFF&}ah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.81,0:00:30.86,Sub,,0,0,0,,Kebanyakan pemana{\alpha&HFF&}h turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.86,0:00:30.90,Sub,,0,0,0,,Kebanyakan pemanah{\alpha&HFF&} turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.90,0:00:30.99,Sub,,0,0,0,,Kebanyakan pemanah t{\alpha&HFF&}urun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:30.99,0:00:31.04,Sub,,0,0,0,,Kebanyakan pemanah tu{\alpha&HFF&}run untuk mengambil harta rampasan.
+Dialogue: 0,0:00:31.04,0:00:31.08,Sub,,0,0,0,,Kebanyakan pemanah tur{\alpha&HFF&}un untuk mengambil harta rampasan.
+Dialogue: 0,0:00:31.08,0:00:31.13,Sub,,0,0,0,,Kebanyakan pemanah turu{\alpha&HFF&}n untuk mengambil harta rampasan.
+Dialogue: 0,0:00:31.13,0:00:31.17,Sub,,0,0,0,,Kebanyakan pemanah turun{\alpha&HFF&} untuk mengambil harta rampasan.
+Dialogue: 0,0:00:31.17,0:00:31.26,Sub,,0,0,0,,Kebanyakan pemanah turun u{\alpha&HFF&}ntuk mengambil harta rampasan.
+Dialogue: 0,0:00:31.26,0:00:31.31,Sub,,0,0,0,,Kebanyakan pemanah turun un{\alpha&HFF&}tuk mengambil harta rampasan.
+Dialogue: 0,0:00:31.31,0:00:31.35,Sub,,0,0,0,,Kebanyakan pemanah turun unt{\alpha&HFF&}uk mengambil harta rampasan.
+Dialogue: 0,0:00:31.35,0:00:31.40,Sub,,0,0,0,,Kebanyakan pemanah turun untu{\alpha&HFF&}k mengambil harta rampasan.
+Dialogue: 0,0:00:31.40,0:00:31.44,Sub,,0,0,0,,Kebanyakan pemanah turun untuk{\alpha&HFF&} mengambil harta rampasan.
+Dialogue: 0,0:00:31.44,0:00:31.53,Sub,,0,0,0,,Kebanyakan pemanah turun untuk m{\alpha&HFF&}engambil harta rampasan.
+Dialogue: 0,0:00:31.53,0:00:31.57,Sub,,0,0,0,,Kebanyakan pemanah turun untuk me{\alpha&HFF&}ngambil harta rampasan.
+Dialogue: 0,0:00:31.57,0:00:31.62,Sub,,0,0,0,,Kebanyakan pemanah turun untuk men{\alpha&HFF&}gambil harta rampasan.
+Dialogue: 0,0:00:31.62,0:00:31.66,Sub,,0,0,0,,Kebanyakan pemanah turun untuk meng{\alpha&HFF&}ambil harta rampasan.
+Dialogue: 0,0:00:31.66,0:00:31.71,Sub,,0,0,0,,Kebanyakan pemanah turun untuk menga{\alpha&HFF&}mbil harta rampasan.
+Dialogue: 0,0:00:31.71,0:00:31.75,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengam{\alpha&HFF&}bil harta rampasan.
+Dialogue: 0,0:00:31.75,0:00:31.80,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengamb{\alpha&HFF&}il harta rampasan.
+Dialogue: 0,0:00:31.80,0:00:31.84,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambi{\alpha&HFF&}l harta rampasan.
+Dialogue: 0,0:00:31.84,0:00:31.89,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil{\alpha&HFF&} harta rampasan.
+Dialogue: 0,0:00:31.89,0:00:31.98,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil h{\alpha&HFF&}arta rampasan.
+Dialogue: 0,0:00:31.98,0:00:32.02,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil ha{\alpha&HFF&}rta rampasan.
+Dialogue: 0,0:00:32.02,0:00:32.06,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil har{\alpha&HFF&}ta rampasan.
+Dialogue: 0,0:00:32.06,0:00:32.11,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil hart{\alpha&HFF&}a rampasan.
+Dialogue: 0,0:00:32.11,0:00:32.15,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil harta{\alpha&HFF&} rampasan.
+Dialogue: 0,0:00:32.15,0:00:32.24,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil harta r{\alpha&HFF&}ampasan.
+Dialogue: 0,0:00:32.24,0:00:32.29,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil harta ra{\alpha&HFF&}mpasan.
+Dialogue: 0,0:00:32.29,0:00:32.33,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil harta ram{\alpha&HFF&}pasan.
+Dialogue: 0,0:00:32.33,0:00:32.38,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil harta ramp{\alpha&HFF&}asan.
+Dialogue: 0,0:00:32.38,0:00:32.42,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil harta rampa{\alpha&HFF&}san.
+Dialogue: 0,0:00:32.42,0:00:32.47,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil harta rampas{\alpha&HFF&}an.
+Dialogue: 0,0:00:32.47,0:00:32.51,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil harta rampasa{\alpha&HFF&}n.
+Dialogue: 0,0:00:32.51,0:00:32.56,Sub,,0,0,0,,Kebanyakan pemanah turun untuk mengambil harta rampasan{\alpha&HFF&}.
+Dialogue: 0,0:00:32.56,0:00:34.44,Sub,,0,0,0,,{\fad(0,180)}Kebanyakan pemanah turun untuk mengambil harta rampasan.
+Dialogue: 0,0:00:37.30,0:00:37.35,Sub,,0,0,0,,T{\alpha&HFF&}entera berkuda musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.35,0:00:37.39,Sub,,0,0,0,,Te{\alpha&HFF&}ntera berkuda musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.39,0:00:37.44,Sub,,0,0,0,,Ten{\alpha&HFF&}tera berkuda musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.44,0:00:37.49,Sub,,0,0,0,,Tent{\alpha&HFF&}era berkuda musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.49,0:00:37.53,Sub,,0,0,0,,Tente{\alpha&HFF&}ra berkuda musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.53,0:00:37.58,Sub,,0,0,0,,Tenter{\alpha&HFF&}a berkuda musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.58,0:00:37.63,Sub,,0,0,0,,Tentera{\alpha&HFF&} berkuda musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.63,0:00:37.72,Sub,,0,0,0,,Tentera b{\alpha&HFF&}erkuda musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.72,0:00:37.77,Sub,,0,0,0,,Tentera be{\alpha&HFF&}rkuda musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.77,0:00:37.82,Sub,,0,0,0,,Tentera ber{\alpha&HFF&}kuda musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.82,0:00:37.86,Sub,,0,0,0,,Tentera berk{\alpha&HFF&}uda musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.86,0:00:37.91,Sub,,0,0,0,,Tentera berku{\alpha&HFF&}da musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.91,0:00:37.96,Sub,,0,0,0,,Tentera berkud{\alpha&HFF&}a musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:37.96,0:00:38.00,Sub,,0,0,0,,Tentera berkuda{\alpha&HFF&} musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:38.00,0:00:38.10,Sub,,0,0,0,,Tentera berkuda m{\alpha&HFF&}usuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:38.10,0:00:38.14,Sub,,0,0,0,,Tentera berkuda mu{\alpha&HFF&}suh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:38.14,0:00:38.19,Sub,,0,0,0,,Tentera berkuda mus{\alpha&HFF&}uh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:38.19,0:00:38.24,Sub,,0,0,0,,Tentera berkuda musu{\alpha&HFF&}h berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:38.24,0:00:38.29,Sub,,0,0,0,,Tentera berkuda musuh{\alpha&HFF&} berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:38.29,0:00:38.38,Sub,,0,0,0,,Tentera berkuda musuh b{\alpha&HFF&}erpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:38.38,0:00:38.43,Sub,,0,0,0,,Tentera berkuda musuh be{\alpha&HFF&}rpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:38.43,0:00:38.47,Sub,,0,0,0,,Tentera berkuda musuh ber{\alpha&HFF&}pusing dan menyerang dari belakang.
+Dialogue: 0,0:00:38.47,0:00:38.52,Sub,,0,0,0,,Tentera berkuda musuh berp{\alpha&HFF&}using dan menyerang dari belakang.
+Dialogue: 0,0:00:38.52,0:00:38.57,Sub,,0,0,0,,Tentera berkuda musuh berpu{\alpha&HFF&}sing dan menyerang dari belakang.
+Dialogue: 0,0:00:38.57,0:00:38.61,Sub,,0,0,0,,Tentera berkuda musuh berpus{\alpha&HFF&}ing dan menyerang dari belakang.
+Dialogue: 0,0:00:38.61,0:00:38.66,Sub,,0,0,0,,Tentera berkuda musuh berpusi{\alpha&HFF&}ng dan menyerang dari belakang.
+Dialogue: 0,0:00:38.66,0:00:38.71,Sub,,0,0,0,,Tentera berkuda musuh berpusin{\alpha&HFF&}g dan menyerang dari belakang.
+Dialogue: 0,0:00:38.71,0:00:38.75,Sub,,0,0,0,,Tentera berkuda musuh berpusing{\alpha&HFF&} dan menyerang dari belakang.
+Dialogue: 0,0:00:38.75,0:00:38.85,Sub,,0,0,0,,Tentera berkuda musuh berpusing d{\alpha&HFF&}an menyerang dari belakang.
+Dialogue: 0,0:00:38.85,0:00:38.89,Sub,,0,0,0,,Tentera berkuda musuh berpusing da{\alpha&HFF&}n menyerang dari belakang.
+Dialogue: 0,0:00:38.89,0:00:38.94,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan{\alpha&HFF&} menyerang dari belakang.
+Dialogue: 0,0:00:38.94,0:00:39.04,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan m{\alpha&HFF&}enyerang dari belakang.
+Dialogue: 0,0:00:39.04,0:00:39.08,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan me{\alpha&HFF&}nyerang dari belakang.
+Dialogue: 0,0:00:39.08,0:00:39.13,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan men{\alpha&HFF&}yerang dari belakang.
+Dialogue: 0,0:00:39.13,0:00:39.18,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan meny{\alpha&HFF&}erang dari belakang.
+Dialogue: 0,0:00:39.18,0:00:39.22,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menye{\alpha&HFF&}rang dari belakang.
+Dialogue: 0,0:00:39.22,0:00:39.27,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyer{\alpha&HFF&}ang dari belakang.
+Dialogue: 0,0:00:39.27,0:00:39.32,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyera{\alpha&HFF&}ng dari belakang.
+Dialogue: 0,0:00:39.32,0:00:39.36,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyeran{\alpha&HFF&}g dari belakang.
+Dialogue: 0,0:00:39.36,0:00:39.41,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang{\alpha&HFF&} dari belakang.
+Dialogue: 0,0:00:39.41,0:00:39.50,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang d{\alpha&HFF&}ari belakang.
+Dialogue: 0,0:00:39.50,0:00:39.55,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang da{\alpha&HFF&}ri belakang.
+Dialogue: 0,0:00:39.55,0:00:39.60,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang dar{\alpha&HFF&}i belakang.
+Dialogue: 0,0:00:39.60,0:00:39.65,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang dari{\alpha&HFF&} belakang.
+Dialogue: 0,0:00:39.65,0:00:39.74,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang dari b{\alpha&HFF&}elakang.
+Dialogue: 0,0:00:39.74,0:00:39.79,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang dari be{\alpha&HFF&}lakang.
+Dialogue: 0,0:00:39.79,0:00:39.83,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang dari bel{\alpha&HFF&}akang.
+Dialogue: 0,0:00:39.83,0:00:39.88,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang dari bela{\alpha&HFF&}kang.
+Dialogue: 0,0:00:39.88,0:00:39.93,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang dari belak{\alpha&HFF&}ang.
+Dialogue: 0,0:00:39.93,0:00:39.97,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang dari belaka{\alpha&HFF&}ng.
+Dialogue: 0,0:00:39.97,0:00:40.02,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang dari belakan{\alpha&HFF&}g.
+Dialogue: 0,0:00:40.02,0:00:40.07,Sub,,0,0,0,,Tentera berkuda musuh berpusing dan menyerang dari belakang{\alpha&HFF&}.
+Dialogue: 0,0:00:40.07,0:00:42.01,Sub,,0,0,0,,{\fad(0,180)}Tentera berkuda musuh berpusing dan menyerang dari belakang.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,D{\alpha&HFF&}i antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Di{\alpha&HFF&} antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:44.65,0:00:44.75,Sub,,0,0,0,,Di a{\alpha&HFF&}ntara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:44.75,0:00:44.80,Sub,,0,0,0,,Di an{\alpha&HFF&}tara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:44.80,0:00:44.85,Sub,,0,0,0,,Di ant{\alpha&HFF&}ara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:44.85,0:00:44.90,Sub,,0,0,0,,Di anta{\alpha&HFF&}ra kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:44.90,0:00:44.95,Sub,,0,0,0,,Di antar{\alpha&HFF&}a kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:44.95,0:00:45.00,Sub,,0,0,0,,Di antara{\alpha&HFF&} kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.00,0:00:45.10,Sub,,0,0,0,,Di antara k{\alpha&HFF&}amu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.10,0:00:45.15,Sub,,0,0,0,,Di antara ka{\alpha&HFF&}mu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.15,0:00:45.20,Sub,,0,0,0,,Di antara kam{\alpha&HFF&}u ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.20,0:00:45.25,Sub,,0,0,0,,Di antara kamu{\alpha&HFF&} ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.25,0:00:45.35,Sub,,0,0,0,,Di antara kamu a{\alpha&HFF&}da yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.35,0:00:45.40,Sub,,0,0,0,,Di antara kamu ad{\alpha&HFF&}a yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.40,0:00:45.45,Sub,,0,0,0,,Di antara kamu ada{\alpha&HFF&} yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.45,0:00:45.55,Sub,,0,0,0,,Di antara kamu ada y{\alpha&HFF&}ang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.55,0:00:45.60,Sub,,0,0,0,,Di antara kamu ada ya{\alpha&HFF&}ng menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.60,0:00:45.65,Sub,,0,0,0,,Di antara kamu ada yan{\alpha&HFF&}g menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.65,0:00:45.70,Sub,,0,0,0,,Di antara kamu ada yang{\alpha&HFF&} menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.70,0:00:45.80,Sub,,0,0,0,,Di antara kamu ada yang m{\alpha&HFF&}enghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,Di antara kamu ada yang me{\alpha&HFF&}nghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.85,0:00:45.90,Sub,,0,0,0,,Di antara kamu ada yang men{\alpha&HFF&}ghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.90,0:00:45.95,Sub,,0,0,0,,Di antara kamu ada yang meng{\alpha&HFF&}hendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:45.95,0:00:46.00,Sub,,0,0,0,,Di antara kamu ada yang mengh{\alpha&HFF&}endaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.00,0:00:46.05,Sub,,0,0,0,,Di antara kamu ada yang menghe{\alpha&HFF&}ndaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.05,0:00:46.10,Sub,,0,0,0,,Di antara kamu ada yang menghen{\alpha&HFF&}daki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.10,0:00:46.15,Sub,,0,0,0,,Di antara kamu ada yang menghend{\alpha&HFF&}aki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Di antara kamu ada yang menghenda{\alpha&HFF&}ki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.20,0:00:46.25,Sub,,0,0,0,,Di antara kamu ada yang menghendak{\alpha&HFF&}i dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.25,0:00:46.30,Sub,,0,0,0,,Di antara kamu ada yang menghendaki{\alpha&HFF&} dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.30,0:00:46.40,Sub,,0,0,0,,Di antara kamu ada yang menghendaki d{\alpha&HFF&}unia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.40,0:00:46.45,Sub,,0,0,0,,Di antara kamu ada yang menghendaki du{\alpha&HFF&}nia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dun{\alpha&HFF&}ia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.50,0:00:46.55,Sub,,0,0,0,,Di antara kamu ada yang menghendaki duni{\alpha&HFF&}a, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.55,0:00:46.60,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia{\alpha&HFF&}, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.60,0:00:46.65,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia,{\alpha&HFF&} dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.65,0:00:46.75,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, d{\alpha&HFF&}an di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.75,0:00:46.80,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, da{\alpha&HFF&}n di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.80,0:00:46.85,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan{\alpha&HFF&} di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.85,0:00:46.95,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan d{\alpha&HFF&}i antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:46.95,0:00:47.00,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di{\alpha&HFF&} antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.00,0:00:47.10,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di a{\alpha&HFF&}ntara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.10,0:00:47.15,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di an{\alpha&HFF&}tara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.15,0:00:47.20,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di ant{\alpha&HFF&}ara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.20,0:00:47.25,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di anta{\alpha&HFF&}ra kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.25,0:00:47.30,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antar{\alpha&HFF&}a kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara{\alpha&HFF&} kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.35,0:00:47.45,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara k{\alpha&HFF&}amu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara ka{\alpha&HFF&}mu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.50,0:00:47.55,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kam{\alpha&HFF&}u ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.55,0:00:47.60,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu{\alpha&HFF&} ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.60,0:00:47.70,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu a{\alpha&HFF&}da yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.70,0:00:47.75,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ad{\alpha&HFF&}a yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.75,0:00:47.80,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada{\alpha&HFF&} yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.80,0:00:47.90,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada y{\alpha&HFF&}ang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.90,0:00:47.95,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada ya{\alpha&HFF&}ng menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:47.95,0:00:48.00,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yan{\alpha&HFF&}g menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.00,0:00:48.05,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang{\alpha&HFF&} menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.05,0:00:48.15,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang m{\alpha&HFF&}enghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.15,0:00:48.20,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang me{\alpha&HFF&}nghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.20,0:00:48.25,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang men{\alpha&HFF&}ghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.25,0:00:48.30,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang meng{\alpha&HFF&}hendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.30,0:00:48.35,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang mengh{\alpha&HFF&}endaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.35,0:00:48.40,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghe{\alpha&HFF&}ndaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.40,0:00:48.45,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghen{\alpha&HFF&}daki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.45,0:00:48.50,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghend{\alpha&HFF&}aki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.50,0:00:48.55,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghenda{\alpha&HFF&}ki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.55,0:00:48.60,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendak{\alpha&HFF&}i akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.60,0:00:48.65,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki{\alpha&HFF&} akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.65,0:00:48.75,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki a{\alpha&HFF&}khirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.75,0:00:48.80,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki ak{\alpha&HFF&}hirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.80,0:00:48.85,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akh{\alpha&HFF&}irat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhi{\alpha&HFF&}rat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.90,0:00:48.95,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhir{\alpha&HFF&}at. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:48.95,0:00:49.00,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhira{\alpha&HFF&}t. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.00,0:00:49.05,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat{\alpha&HFF&}. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.05,0:00:49.10,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat.{\alpha&HFF&} Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.10,0:00:49.20,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. S{\alpha&HFF&}urah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.20,0:00:49.25,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Su{\alpha&HFF&}rah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.25,0:00:49.30,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Sur{\alpha&HFF&}ah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.30,0:00:49.35,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Sura{\alpha&HFF&}h Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.35,0:00:49.40,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah{\alpha&HFF&} Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.40,0:00:49.50,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah A{\alpha&HFF&}li Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.50,0:00:49.55,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Al{\alpha&HFF&}i Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.55,0:00:49.60,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali{\alpha&HFF&} Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.60,0:00:49.70,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali I{\alpha&HFF&}mran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.70,0:00:49.75,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Im{\alpha&HFF&}ran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.75,0:00:49.80,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imr{\alpha&HFF&}an, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.80,0:00:49.85,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imra{\alpha&HFF&}n, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.85,0:00:49.90,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran{\alpha&HFF&}, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.90,0:00:49.95,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran,{\alpha&HFF&} ayat seratus lima puluh dua.
+Dialogue: 0,0:00:49.95,0:00:50.05,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, a{\alpha&HFF&}yat seratus lima puluh dua.
+Dialogue: 0,0:00:50.05,0:00:50.10,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ay{\alpha&HFF&}at seratus lima puluh dua.
+Dialogue: 0,0:00:50.10,0:00:50.15,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, aya{\alpha&HFF&}t seratus lima puluh dua.
+Dialogue: 0,0:00:50.15,0:00:50.20,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat{\alpha&HFF&} seratus lima puluh dua.
+Dialogue: 0,0:00:50.20,0:00:50.30,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat s{\alpha&HFF&}eratus lima puluh dua.
+Dialogue: 0,0:00:50.30,0:00:50.35,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat se{\alpha&HFF&}ratus lima puluh dua.
+Dialogue: 0,0:00:50.35,0:00:50.40,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat ser{\alpha&HFF&}atus lima puluh dua.
+Dialogue: 0,0:00:50.40,0:00:50.45,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat sera{\alpha&HFF&}tus lima puluh dua.
+Dialogue: 0,0:00:50.45,0:00:50.50,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat serat{\alpha&HFF&}us lima puluh dua.
+Dialogue: 0,0:00:50.50,0:00:50.55,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratu{\alpha&HFF&}s lima puluh dua.
+Dialogue: 0,0:00:50.55,0:00:50.60,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus{\alpha&HFF&} lima puluh dua.
+Dialogue: 0,0:00:50.60,0:00:50.70,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus l{\alpha&HFF&}ima puluh dua.
+Dialogue: 0,0:00:50.70,0:00:50.75,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus li{\alpha&HFF&}ma puluh dua.
+Dialogue: 0,0:00:50.75,0:00:50.80,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lim{\alpha&HFF&}a puluh dua.
+Dialogue: 0,0:00:50.80,0:00:50.85,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima{\alpha&HFF&} puluh dua.
+Dialogue: 0,0:00:50.85,0:00:50.95,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima p{\alpha&HFF&}uluh dua.
+Dialogue: 0,0:00:50.95,0:00:51.00,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima pu{\alpha&HFF&}luh dua.
+Dialogue: 0,0:00:51.00,0:00:51.05,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima pul{\alpha&HFF&}uh dua.
+Dialogue: 0,0:00:51.05,0:00:51.10,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima pulu{\alpha&HFF&}h dua.
+Dialogue: 0,0:00:51.10,0:00:51.15,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh{\alpha&HFF&} dua.
+Dialogue: 0,0:00:51.15,0:00:51.25,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh d{\alpha&HFF&}ua.
+Dialogue: 0,0:00:51.25,0:00:51.30,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh du{\alpha&HFF&}a.
+Dialogue: 0,0:00:51.30,0:00:51.35,Sub,,0,0,0,,Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua{\alpha&HFF&}.
+Dialogue: 0,0:00:51.35,0:00:54.36,Sub,,0,0,0,,{\fad(0,180)}Di antara kamu ada yang menghendaki dunia, dan di antara kamu ada yang menghendaki akhirat. Surah Ali Imran, ayat seratus lima puluh dua.
+Dialogue: 0,0:00:54.35,0:00:54.40,Sub,,0,0,0,,T{\alpha&HFF&}aat kepada perintah ialah kunci kemenangan.
+Dialogue: 0,0:00:54.40,0:00:54.44,Sub,,0,0,0,,Ta{\alpha&HFF&}at kepada perintah ialah kunci kemenangan.
+Dialogue: 0,0:00:54.44,0:00:54.49,Sub,,0,0,0,,Taa{\alpha&HFF&}t kepada perintah ialah kunci kemenangan.
+Dialogue: 0,0:00:54.49,0:00:54.54,Sub,,0,0,0,,Taat{\alpha&HFF&} kepada perintah ialah kunci kemenangan.
+Dialogue: 0,0:00:54.54,0:00:54.63,Sub,,0,0,0,,Taat k{\alpha&HFF&}epada perintah ialah kunci kemenangan.
+Dialogue: 0,0:00:54.63,0:00:54.68,Sub,,0,0,0,,Taat ke{\alpha&HFF&}pada perintah ialah kunci kemenangan.
+Dialogue: 0,0:00:54.68,0:00:54.72,Sub,,0,0,0,,Taat kep{\alpha&HFF&}ada perintah ialah kunci kemenangan.
+Dialogue: 0,0:00:54.72,0:00:54.77,Sub,,0,0,0,,Taat kepa{\alpha&HFF&}da perintah ialah kunci kemenangan.
+Dialogue: 0,0:00:54.77,0:00:54.81,Sub,,0,0,0,,Taat kepad{\alpha&HFF&}a perintah ialah kunci kemenangan.
+Dialogue: 0,0:00:54.81,0:00:54.86,Sub,,0,0,0,,Taat kepada{\alpha&HFF&} perintah ialah kunci kemenangan.
+Dialogue: 0,0:00:54.86,0:00:54.95,Sub,,0,0,0,,Taat kepada p{\alpha&HFF&}erintah ialah kunci kemenangan.
+Dialogue: 0,0:00:54.95,0:00:55.00,Sub,,0,0,0,,Taat kepada pe{\alpha&HFF&}rintah ialah kunci kemenangan.
+Dialogue: 0,0:00:55.00,0:00:55.05,Sub,,0,0,0,,Taat kepada per{\alpha&HFF&}intah ialah kunci kemenangan.
+Dialogue: 0,0:00:55.05,0:00:55.09,Sub,,0,0,0,,Taat kepada peri{\alpha&HFF&}ntah ialah kunci kemenangan.
+Dialogue: 0,0:00:55.09,0:00:55.14,Sub,,0,0,0,,Taat kepada perin{\alpha&HFF&}tah ialah kunci kemenangan.
+Dialogue: 0,0:00:55.14,0:00:55.19,Sub,,0,0,0,,Taat kepada perint{\alpha&HFF&}ah ialah kunci kemenangan.
+Dialogue: 0,0:00:55.19,0:00:55.23,Sub,,0,0,0,,Taat kepada perinta{\alpha&HFF&}h ialah kunci kemenangan.
+Dialogue: 0,0:00:55.23,0:00:55.28,Sub,,0,0,0,,Taat kepada perintah{\alpha&HFF&} ialah kunci kemenangan.
+Dialogue: 0,0:00:55.28,0:00:55.37,Sub,,0,0,0,,Taat kepada perintah i{\alpha&HFF&}alah kunci kemenangan.
+Dialogue: 0,0:00:55.37,0:00:55.42,Sub,,0,0,0,,Taat kepada perintah ia{\alpha&HFF&}lah kunci kemenangan.
+Dialogue: 0,0:00:55.42,0:00:55.47,Sub,,0,0,0,,Taat kepada perintah ial{\alpha&HFF&}ah kunci kemenangan.
+Dialogue: 0,0:00:55.47,0:00:55.51,Sub,,0,0,0,,Taat kepada perintah iala{\alpha&HFF&}h kunci kemenangan.
+Dialogue: 0,0:00:55.51,0:00:55.56,Sub,,0,0,0,,Taat kepada perintah ialah{\alpha&HFF&} kunci kemenangan.
+Dialogue: 0,0:00:55.56,0:00:55.65,Sub,,0,0,0,,Taat kepada perintah ialah k{\alpha&HFF&}unci kemenangan.
+Dialogue: 0,0:00:55.65,0:00:55.70,Sub,,0,0,0,,Taat kepada perintah ialah ku{\alpha&HFF&}nci kemenangan.
+Dialogue: 0,0:00:55.70,0:00:55.74,Sub,,0,0,0,,Taat kepada perintah ialah kun{\alpha&HFF&}ci kemenangan.
+Dialogue: 0,0:00:55.74,0:00:55.79,Sub,,0,0,0,,Taat kepada perintah ialah kunc{\alpha&HFF&}i kemenangan.
+Dialogue: 0,0:00:55.79,0:00:55.84,Sub,,0,0,0,,Taat kepada perintah ialah kunci{\alpha&HFF&} kemenangan.
+Dialogue: 0,0:00:55.84,0:00:55.93,Sub,,0,0,0,,Taat kepada perintah ialah kunci k{\alpha&HFF&}emenangan.
+Dialogue: 0,0:00:55.93,0:00:55.98,Sub,,0,0,0,,Taat kepada perintah ialah kunci ke{\alpha&HFF&}menangan.
+Dialogue: 0,0:00:55.98,0:00:56.02,Sub,,0,0,0,,Taat kepada perintah ialah kunci kem{\alpha&HFF&}enangan.
+Dialogue: 0,0:00:56.02,0:00:56.07,Sub,,0,0,0,,Taat kepada perintah ialah kunci keme{\alpha&HFF&}nangan.
+Dialogue: 0,0:00:56.07,0:00:56.12,Sub,,0,0,0,,Taat kepada perintah ialah kunci kemen{\alpha&HFF&}angan.
+Dialogue: 0,0:00:56.12,0:00:56.16,Sub,,0,0,0,,Taat kepada perintah ialah kunci kemena{\alpha&HFF&}ngan.
+Dialogue: 0,0:00:56.16,0:00:56.21,Sub,,0,0,0,,Taat kepada perintah ialah kunci kemenan{\alpha&HFF&}gan.
+Dialogue: 0,0:00:56.21,0:00:56.26,Sub,,0,0,0,,Taat kepada perintah ialah kunci kemenang{\alpha&HFF&}an.
+Dialogue: 0,0:00:56.26,0:00:56.30,Sub,,0,0,0,,Taat kepada perintah ialah kunci kemenanga{\alpha&HFF&}n.
+Dialogue: 0,0:00:56.30,0:00:56.35,Sub,,0,0,0,,Taat kepada perintah ialah kunci kemenangan{\alpha&HFF&}.
+Dialogue: 0,0:00:56.35,0:00:58.16,Sub,,0,0,0,,{\fad(0,180)}Taat kepada perintah ialah kunci kemenangan.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

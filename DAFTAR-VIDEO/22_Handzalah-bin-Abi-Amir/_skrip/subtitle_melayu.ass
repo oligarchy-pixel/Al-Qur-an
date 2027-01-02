@@ -1,0 +1,505 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,M{\alpha&HFF&}alam pengantin, lalu seruan jihad.
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Ma{\alpha&HFF&}lam pengantin, lalu seruan jihad.
+Dialogue: 0,0:00:00.20,0:00:00.25,Sub,,0,0,0,,Mal{\alpha&HFF&}am pengantin, lalu seruan jihad.
+Dialogue: 0,0:00:00.25,0:00:00.30,Sub,,0,0,0,,Mala{\alpha&HFF&}m pengantin, lalu seruan jihad.
+Dialogue: 0,0:00:00.30,0:00:00.35,Sub,,0,0,0,,Malam{\alpha&HFF&} pengantin, lalu seruan jihad.
+Dialogue: 0,0:00:00.35,0:00:00.45,Sub,,0,0,0,,Malam p{\alpha&HFF&}engantin, lalu seruan jihad.
+Dialogue: 0,0:00:00.45,0:00:00.50,Sub,,0,0,0,,Malam pe{\alpha&HFF&}ngantin, lalu seruan jihad.
+Dialogue: 0,0:00:00.50,0:00:00.55,Sub,,0,0,0,,Malam pen{\alpha&HFF&}gantin, lalu seruan jihad.
+Dialogue: 0,0:00:00.55,0:00:00.60,Sub,,0,0,0,,Malam peng{\alpha&HFF&}antin, lalu seruan jihad.
+Dialogue: 0,0:00:00.60,0:00:00.65,Sub,,0,0,0,,Malam penga{\alpha&HFF&}ntin, lalu seruan jihad.
+Dialogue: 0,0:00:00.65,0:00:00.70,Sub,,0,0,0,,Malam pengan{\alpha&HFF&}tin, lalu seruan jihad.
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Malam pengant{\alpha&HFF&}in, lalu seruan jihad.
+Dialogue: 0,0:00:00.75,0:00:00.80,Sub,,0,0,0,,Malam penganti{\alpha&HFF&}n, lalu seruan jihad.
+Dialogue: 0,0:00:00.80,0:00:00.85,Sub,,0,0,0,,Malam pengantin{\alpha&HFF&}, lalu seruan jihad.
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Malam pengantin,{\alpha&HFF&} lalu seruan jihad.
+Dialogue: 0,0:00:00.90,0:00:01.00,Sub,,0,0,0,,Malam pengantin, l{\alpha&HFF&}alu seruan jihad.
+Dialogue: 0,0:00:01.00,0:00:01.05,Sub,,0,0,0,,Malam pengantin, la{\alpha&HFF&}lu seruan jihad.
+Dialogue: 0,0:00:01.05,0:00:01.10,Sub,,0,0,0,,Malam pengantin, lal{\alpha&HFF&}u seruan jihad.
+Dialogue: 0,0:00:01.10,0:00:01.15,Sub,,0,0,0,,Malam pengantin, lalu{\alpha&HFF&} seruan jihad.
+Dialogue: 0,0:00:01.15,0:00:01.25,Sub,,0,0,0,,Malam pengantin, lalu s{\alpha&HFF&}eruan jihad.
+Dialogue: 0,0:00:01.25,0:00:01.30,Sub,,0,0,0,,Malam pengantin, lalu se{\alpha&HFF&}ruan jihad.
+Dialogue: 0,0:00:01.30,0:00:01.35,Sub,,0,0,0,,Malam pengantin, lalu ser{\alpha&HFF&}uan jihad.
+Dialogue: 0,0:00:01.35,0:00:01.40,Sub,,0,0,0,,Malam pengantin, lalu seru{\alpha&HFF&}an jihad.
+Dialogue: 0,0:00:01.40,0:00:01.45,Sub,,0,0,0,,Malam pengantin, lalu serua{\alpha&HFF&}n jihad.
+Dialogue: 0,0:00:01.45,0:00:01.50,Sub,,0,0,0,,Malam pengantin, lalu seruan{\alpha&HFF&} jihad.
+Dialogue: 0,0:00:01.50,0:00:01.60,Sub,,0,0,0,,Malam pengantin, lalu seruan j{\alpha&HFF&}ihad.
+Dialogue: 0,0:00:01.60,0:00:01.65,Sub,,0,0,0,,Malam pengantin, lalu seruan ji{\alpha&HFF&}had.
+Dialogue: 0,0:00:01.65,0:00:01.70,Sub,,0,0,0,,Malam pengantin, lalu seruan jih{\alpha&HFF&}ad.
+Dialogue: 0,0:00:01.70,0:00:01.75,Sub,,0,0,0,,Malam pengantin, lalu seruan jiha{\alpha&HFF&}d.
+Dialogue: 0,0:00:01.75,0:00:01.80,Sub,,0,0,0,,Malam pengantin, lalu seruan jihad{\alpha&HFF&}.
+Dialogue: 0,0:00:01.80,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Malam pengantin, lalu seruan jihad.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,H{\alpha&HFF&}anzalah bin Abi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Ha{\alpha&HFF&}nzalah bin Abi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Han{\alpha&HFF&}zalah bin Abi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Hanz{\alpha&HFF&}alah bin Abi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Hanza{\alpha&HFF&}lah bin Abi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Hanzal{\alpha&HFF&}ah bin Abi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:03.70,0:00:03.75,Sub,,0,0,0,,Hanzala{\alpha&HFF&}h bin Abi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:03.75,0:00:03.80,Sub,,0,0,0,,Hanzalah{\alpha&HFF&} bin Abi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:03.80,0:00:03.90,Sub,,0,0,0,,Hanzalah b{\alpha&HFF&}in Abi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:03.90,0:00:03.95,Sub,,0,0,0,,Hanzalah bi{\alpha&HFF&}n Abi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Hanzalah bin{\alpha&HFF&} Abi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:04.00,0:00:04.10,Sub,,0,0,0,,Hanzalah bin A{\alpha&HFF&}bi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:04.10,0:00:04.15,Sub,,0,0,0,,Hanzalah bin Ab{\alpha&HFF&}i Amir, radhiallahu anhu.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Hanzalah bin Abi{\alpha&HFF&} Amir, radhiallahu anhu.
+Dialogue: 0,0:00:04.20,0:00:04.30,Sub,,0,0,0,,Hanzalah bin Abi A{\alpha&HFF&}mir, radhiallahu anhu.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Hanzalah bin Abi Am{\alpha&HFF&}ir, radhiallahu anhu.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Hanzalah bin Abi Ami{\alpha&HFF&}r, radhiallahu anhu.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Hanzalah bin Abi Amir{\alpha&HFF&}, radhiallahu anhu.
+Dialogue: 0,0:00:04.45,0:00:04.50,Sub,,0,0,0,,Hanzalah bin Abi Amir,{\alpha&HFF&} radhiallahu anhu.
+Dialogue: 0,0:00:04.50,0:00:04.60,Sub,,0,0,0,,Hanzalah bin Abi Amir, r{\alpha&HFF&}adhiallahu anhu.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Hanzalah bin Abi Amir, ra{\alpha&HFF&}dhiallahu anhu.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Hanzalah bin Abi Amir, rad{\alpha&HFF&}hiallahu anhu.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Hanzalah bin Abi Amir, radh{\alpha&HFF&}iallahu anhu.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Hanzalah bin Abi Amir, radhi{\alpha&HFF&}allahu anhu.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Hanzalah bin Abi Amir, radhia{\alpha&HFF&}llahu anhu.
+Dialogue: 0,0:00:04.85,0:00:04.90,Sub,,0,0,0,,Hanzalah bin Abi Amir, radhial{\alpha&HFF&}lahu anhu.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Hanzalah bin Abi Amir, radhiall{\alpha&HFF&}ahu anhu.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Hanzalah bin Abi Amir, radhialla{\alpha&HFF&}hu anhu.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Hanzalah bin Abi Amir, radhiallah{\alpha&HFF&}u anhu.
+Dialogue: 0,0:00:05.05,0:00:05.10,Sub,,0,0,0,,Hanzalah bin Abi Amir, radhiallahu{\alpha&HFF&} anhu.
+Dialogue: 0,0:00:05.10,0:00:05.20,Sub,,0,0,0,,Hanzalah bin Abi Amir, radhiallahu a{\alpha&HFF&}nhu.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Hanzalah bin Abi Amir, radhiallahu an{\alpha&HFF&}hu.
+Dialogue: 0,0:00:05.25,0:00:05.30,Sub,,0,0,0,,Hanzalah bin Abi Amir, radhiallahu anh{\alpha&HFF&}u.
+Dialogue: 0,0:00:05.30,0:00:05.35,Sub,,0,0,0,,Hanzalah bin Abi Amir, radhiallahu anhu{\alpha&HFF&}.
+Dialogue: 0,0:00:05.35,0:00:08.51,Sub,,0,0,0,,{\fad(0,180)}Hanzalah bin Abi Amir, radhiallahu anhu.
+Dialogue: 0,0:00:08.50,0:00:08.54,Sub,,0,0,0,,H{\alpha&HFF&}anzalah baru sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:08.54,0:00:08.58,Sub,,0,0,0,,Ha{\alpha&HFF&}nzalah baru sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:08.58,0:00:08.62,Sub,,0,0,0,,Han{\alpha&HFF&}zalah baru sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:08.62,0:00:08.66,Sub,,0,0,0,,Hanz{\alpha&HFF&}alah baru sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:08.66,0:00:08.70,Sub,,0,0,0,,Hanza{\alpha&HFF&}lah baru sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:08.70,0:00:08.75,Sub,,0,0,0,,Hanzal{\alpha&HFF&}ah baru sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:08.75,0:00:08.79,Sub,,0,0,0,,Hanzala{\alpha&HFF&}h baru sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:08.79,0:00:08.83,Sub,,0,0,0,,Hanzalah{\alpha&HFF&} baru sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:08.83,0:00:08.91,Sub,,0,0,0,,Hanzalah b{\alpha&HFF&}aru sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:08.91,0:00:08.95,Sub,,0,0,0,,Hanzalah ba{\alpha&HFF&}ru sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:08.95,0:00:08.99,Sub,,0,0,0,,Hanzalah bar{\alpha&HFF&}u sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:08.99,0:00:09.03,Sub,,0,0,0,,Hanzalah baru{\alpha&HFF&} sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.03,0:00:09.11,Sub,,0,0,0,,Hanzalah baru s{\alpha&HFF&}ahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.11,0:00:09.15,Sub,,0,0,0,,Hanzalah baru sa{\alpha&HFF&}haja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.15,0:00:09.19,Sub,,0,0,0,,Hanzalah baru sah{\alpha&HFF&}aja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.19,0:00:09.24,Sub,,0,0,0,,Hanzalah baru saha{\alpha&HFF&}ja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.24,0:00:09.28,Sub,,0,0,0,,Hanzalah baru sahaj{\alpha&HFF&}a berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.28,0:00:09.32,Sub,,0,0,0,,Hanzalah baru sahaja{\alpha&HFF&} berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.32,0:00:09.40,Sub,,0,0,0,,Hanzalah baru sahaja b{\alpha&HFF&}erkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.40,0:00:09.44,Sub,,0,0,0,,Hanzalah baru sahaja be{\alpha&HFF&}rkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.44,0:00:09.48,Sub,,0,0,0,,Hanzalah baru sahaja ber{\alpha&HFF&}kahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.48,0:00:09.52,Sub,,0,0,0,,Hanzalah baru sahaja berk{\alpha&HFF&}ahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.52,0:00:09.56,Sub,,0,0,0,,Hanzalah baru sahaja berka{\alpha&HFF&}hwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.56,0:00:09.60,Sub,,0,0,0,,Hanzalah baru sahaja berkah{\alpha&HFF&}win ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.60,0:00:09.64,Sub,,0,0,0,,Hanzalah baru sahaja berkahw{\alpha&HFF&}in ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.64,0:00:09.68,Sub,,0,0,0,,Hanzalah baru sahaja berkahwi{\alpha&HFF&}n ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.68,0:00:09.73,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin{\alpha&HFF&} ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.73,0:00:09.81,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin k{\alpha&HFF&}etika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.81,0:00:09.85,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ke{\alpha&HFF&}tika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.85,0:00:09.89,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ket{\alpha&HFF&}ika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.89,0:00:09.93,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin keti{\alpha&HFF&}ka seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.93,0:00:09.97,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketik{\alpha&HFF&}a seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:09.97,0:00:10.01,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika{\alpha&HFF&} seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:10.01,0:00:10.09,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika s{\alpha&HFF&}eruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:10.09,0:00:10.13,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika se{\alpha&HFF&}ruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:10.13,0:00:10.18,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika ser{\alpha&HFF&}uan Perang Uhud kedengaran.
+Dialogue: 0,0:00:10.18,0:00:10.22,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seru{\alpha&HFF&}an Perang Uhud kedengaran.
+Dialogue: 0,0:00:10.22,0:00:10.26,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika serua{\alpha&HFF&}n Perang Uhud kedengaran.
+Dialogue: 0,0:00:10.26,0:00:10.30,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan{\alpha&HFF&} Perang Uhud kedengaran.
+Dialogue: 0,0:00:10.30,0:00:10.38,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan P{\alpha&HFF&}erang Uhud kedengaran.
+Dialogue: 0,0:00:10.38,0:00:10.42,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Pe{\alpha&HFF&}rang Uhud kedengaran.
+Dialogue: 0,0:00:10.42,0:00:10.46,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Per{\alpha&HFF&}ang Uhud kedengaran.
+Dialogue: 0,0:00:10.46,0:00:10.50,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Pera{\alpha&HFF&}ng Uhud kedengaran.
+Dialogue: 0,0:00:10.50,0:00:10.54,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Peran{\alpha&HFF&}g Uhud kedengaran.
+Dialogue: 0,0:00:10.54,0:00:10.58,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang{\alpha&HFF&} Uhud kedengaran.
+Dialogue: 0,0:00:10.58,0:00:10.67,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang U{\alpha&HFF&}hud kedengaran.
+Dialogue: 0,0:00:10.67,0:00:10.71,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uh{\alpha&HFF&}ud kedengaran.
+Dialogue: 0,0:00:10.71,0:00:10.75,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uhu{\alpha&HFF&}d kedengaran.
+Dialogue: 0,0:00:10.75,0:00:10.79,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uhud{\alpha&HFF&} kedengaran.
+Dialogue: 0,0:00:10.79,0:00:10.87,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uhud k{\alpha&HFF&}edengaran.
+Dialogue: 0,0:00:10.87,0:00:10.91,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uhud ke{\alpha&HFF&}dengaran.
+Dialogue: 0,0:00:10.91,0:00:10.95,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uhud ked{\alpha&HFF&}engaran.
+Dialogue: 0,0:00:10.95,0:00:10.99,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uhud kede{\alpha&HFF&}ngaran.
+Dialogue: 0,0:00:10.99,0:00:11.03,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uhud keden{\alpha&HFF&}garan.
+Dialogue: 0,0:00:11.03,0:00:11.07,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uhud kedeng{\alpha&HFF&}aran.
+Dialogue: 0,0:00:11.07,0:00:11.11,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uhud kedenga{\alpha&HFF&}ran.
+Dialogue: 0,0:00:11.11,0:00:11.16,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uhud kedengar{\alpha&HFF&}an.
+Dialogue: 0,0:00:11.16,0:00:11.20,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uhud kedengara{\alpha&HFF&}n.
+Dialogue: 0,0:00:11.20,0:00:11.24,Sub,,0,0,0,,Hanzalah baru sahaja berkahwin ketika seruan Perang Uhud kedengaran{\alpha&HFF&}.
+Dialogue: 0,0:00:11.24,0:00:13.17,Sub,,0,0,0,,{\fad(0,180)}Hanzalah baru sahaja berkahwin ketika seruan Perang Uhud kedengaran.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,D{\alpha&HFF&}ia segera bergegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:15.75,0:00:15.80,Sub,,0,0,0,,Di{\alpha&HFF&}a segera bergegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:15.80,0:00:15.85,Sub,,0,0,0,,Dia{\alpha&HFF&} segera bergegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:15.85,0:00:15.94,Sub,,0,0,0,,Dia s{\alpha&HFF&}egera bergegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:15.94,0:00:15.99,Sub,,0,0,0,,Dia se{\alpha&HFF&}gera bergegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:15.99,0:00:16.04,Sub,,0,0,0,,Dia seg{\alpha&HFF&}era bergegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:16.04,0:00:16.09,Sub,,0,0,0,,Dia sege{\alpha&HFF&}ra bergegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:16.09,0:00:16.14,Sub,,0,0,0,,Dia seger{\alpha&HFF&}a bergegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:16.14,0:00:16.19,Sub,,0,0,0,,Dia segera{\alpha&HFF&} bergegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:16.19,0:00:16.29,Sub,,0,0,0,,Dia segera b{\alpha&HFF&}ergegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:16.29,0:00:16.34,Sub,,0,0,0,,Dia segera be{\alpha&HFF&}rgegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:16.34,0:00:16.39,Sub,,0,0,0,,Dia segera ber{\alpha&HFF&}gegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:16.39,0:00:16.43,Sub,,0,0,0,,Dia segera berg{\alpha&HFF&}egas keluar tanpa bertangguh.
+Dialogue: 0,0:00:16.43,0:00:16.48,Sub,,0,0,0,,Dia segera berge{\alpha&HFF&}gas keluar tanpa bertangguh.
+Dialogue: 0,0:00:16.48,0:00:16.53,Sub,,0,0,0,,Dia segera bergeg{\alpha&HFF&}as keluar tanpa bertangguh.
+Dialogue: 0,0:00:16.53,0:00:16.58,Sub,,0,0,0,,Dia segera bergega{\alpha&HFF&}s keluar tanpa bertangguh.
+Dialogue: 0,0:00:16.58,0:00:16.63,Sub,,0,0,0,,Dia segera bergegas{\alpha&HFF&} keluar tanpa bertangguh.
+Dialogue: 0,0:00:16.63,0:00:16.73,Sub,,0,0,0,,Dia segera bergegas k{\alpha&HFF&}eluar tanpa bertangguh.
+Dialogue: 0,0:00:16.73,0:00:16.78,Sub,,0,0,0,,Dia segera bergegas ke{\alpha&HFF&}luar tanpa bertangguh.
+Dialogue: 0,0:00:16.78,0:00:16.83,Sub,,0,0,0,,Dia segera bergegas kel{\alpha&HFF&}uar tanpa bertangguh.
+Dialogue: 0,0:00:16.83,0:00:16.88,Sub,,0,0,0,,Dia segera bergegas kelu{\alpha&HFF&}ar tanpa bertangguh.
+Dialogue: 0,0:00:16.88,0:00:16.92,Sub,,0,0,0,,Dia segera bergegas kelua{\alpha&HFF&}r tanpa bertangguh.
+Dialogue: 0,0:00:16.92,0:00:16.97,Sub,,0,0,0,,Dia segera bergegas keluar{\alpha&HFF&} tanpa bertangguh.
+Dialogue: 0,0:00:16.97,0:00:17.07,Sub,,0,0,0,,Dia segera bergegas keluar t{\alpha&HFF&}anpa bertangguh.
+Dialogue: 0,0:00:17.07,0:00:17.12,Sub,,0,0,0,,Dia segera bergegas keluar ta{\alpha&HFF&}npa bertangguh.
+Dialogue: 0,0:00:17.12,0:00:17.17,Sub,,0,0,0,,Dia segera bergegas keluar tan{\alpha&HFF&}pa bertangguh.
+Dialogue: 0,0:00:17.17,0:00:17.22,Sub,,0,0,0,,Dia segera bergegas keluar tanp{\alpha&HFF&}a bertangguh.
+Dialogue: 0,0:00:17.22,0:00:17.27,Sub,,0,0,0,,Dia segera bergegas keluar tanpa{\alpha&HFF&} bertangguh.
+Dialogue: 0,0:00:17.27,0:00:17.37,Sub,,0,0,0,,Dia segera bergegas keluar tanpa b{\alpha&HFF&}ertangguh.
+Dialogue: 0,0:00:17.37,0:00:17.41,Sub,,0,0,0,,Dia segera bergegas keluar tanpa be{\alpha&HFF&}rtangguh.
+Dialogue: 0,0:00:17.41,0:00:17.46,Sub,,0,0,0,,Dia segera bergegas keluar tanpa ber{\alpha&HFF&}tangguh.
+Dialogue: 0,0:00:17.46,0:00:17.51,Sub,,0,0,0,,Dia segera bergegas keluar tanpa bert{\alpha&HFF&}angguh.
+Dialogue: 0,0:00:17.51,0:00:17.56,Sub,,0,0,0,,Dia segera bergegas keluar tanpa berta{\alpha&HFF&}ngguh.
+Dialogue: 0,0:00:17.56,0:00:17.61,Sub,,0,0,0,,Dia segera bergegas keluar tanpa bertan{\alpha&HFF&}gguh.
+Dialogue: 0,0:00:17.61,0:00:17.66,Sub,,0,0,0,,Dia segera bergegas keluar tanpa bertang{\alpha&HFF&}guh.
+Dialogue: 0,0:00:17.66,0:00:17.71,Sub,,0,0,0,,Dia segera bergegas keluar tanpa bertangg{\alpha&HFF&}uh.
+Dialogue: 0,0:00:17.71,0:00:17.76,Sub,,0,0,0,,Dia segera bergegas keluar tanpa bertanggu{\alpha&HFF&}h.
+Dialogue: 0,0:00:17.76,0:00:17.81,Sub,,0,0,0,,Dia segera bergegas keluar tanpa bertangguh{\alpha&HFF&}.
+Dialogue: 0,0:00:17.81,0:00:19.64,Sub,,0,0,0,,{\fad(0,180)}Dia segera bergegas keluar tanpa bertangguh.
+Dialogue: 0,0:00:22.90,0:00:22.93,Sub,,0,0,0,,D{\alpha&HFF&}ia bertempur dengan gagah berani di Uhud.
+Dialogue: 0,0:00:22.93,0:00:22.97,Sub,,0,0,0,,Di{\alpha&HFF&}a bertempur dengan gagah berani di Uhud.
+Dialogue: 0,0:00:22.97,0:00:23.00,Sub,,0,0,0,,Dia{\alpha&HFF&} bertempur dengan gagah berani di Uhud.
+Dialogue: 0,0:00:23.00,0:00:23.07,Sub,,0,0,0,,Dia b{\alpha&HFF&}ertempur dengan gagah berani di Uhud.
+Dialogue: 0,0:00:23.07,0:00:23.10,Sub,,0,0,0,,Dia be{\alpha&HFF&}rtempur dengan gagah berani di Uhud.
+Dialogue: 0,0:00:23.10,0:00:23.14,Sub,,0,0,0,,Dia ber{\alpha&HFF&}tempur dengan gagah berani di Uhud.
+Dialogue: 0,0:00:23.14,0:00:23.17,Sub,,0,0,0,,Dia bert{\alpha&HFF&}empur dengan gagah berani di Uhud.
+Dialogue: 0,0:00:23.17,0:00:23.20,Sub,,0,0,0,,Dia berte{\alpha&HFF&}mpur dengan gagah berani di Uhud.
+Dialogue: 0,0:00:23.20,0:00:23.24,Sub,,0,0,0,,Dia bertem{\alpha&HFF&}pur dengan gagah berani di Uhud.
+Dialogue: 0,0:00:23.24,0:00:23.27,Sub,,0,0,0,,Dia bertemp{\alpha&HFF&}ur dengan gagah berani di Uhud.
+Dialogue: 0,0:00:23.27,0:00:23.31,Sub,,0,0,0,,Dia bertempu{\alpha&HFF&}r dengan gagah berani di Uhud.
+Dialogue: 0,0:00:23.31,0:00:23.34,Sub,,0,0,0,,Dia bertempur{\alpha&HFF&} dengan gagah berani di Uhud.
+Dialogue: 0,0:00:23.34,0:00:23.41,Sub,,0,0,0,,Dia bertempur d{\alpha&HFF&}engan gagah berani di Uhud.
+Dialogue: 0,0:00:23.41,0:00:23.44,Sub,,0,0,0,,Dia bertempur de{\alpha&HFF&}ngan gagah berani di Uhud.
+Dialogue: 0,0:00:23.44,0:00:23.47,Sub,,0,0,0,,Dia bertempur den{\alpha&HFF&}gan gagah berani di Uhud.
+Dialogue: 0,0:00:23.47,0:00:23.51,Sub,,0,0,0,,Dia bertempur deng{\alpha&HFF&}an gagah berani di Uhud.
+Dialogue: 0,0:00:23.51,0:00:23.54,Sub,,0,0,0,,Dia bertempur denga{\alpha&HFF&}n gagah berani di Uhud.
+Dialogue: 0,0:00:23.54,0:00:23.58,Sub,,0,0,0,,Dia bertempur dengan{\alpha&HFF&} gagah berani di Uhud.
+Dialogue: 0,0:00:23.58,0:00:23.64,Sub,,0,0,0,,Dia bertempur dengan g{\alpha&HFF&}agah berani di Uhud.
+Dialogue: 0,0:00:23.64,0:00:23.68,Sub,,0,0,0,,Dia bertempur dengan ga{\alpha&HFF&}gah berani di Uhud.
+Dialogue: 0,0:00:23.68,0:00:23.71,Sub,,0,0,0,,Dia bertempur dengan gag{\alpha&HFF&}ah berani di Uhud.
+Dialogue: 0,0:00:23.71,0:00:23.75,Sub,,0,0,0,,Dia bertempur dengan gaga{\alpha&HFF&}h berani di Uhud.
+Dialogue: 0,0:00:23.75,0:00:23.78,Sub,,0,0,0,,Dia bertempur dengan gagah{\alpha&HFF&} berani di Uhud.
+Dialogue: 0,0:00:23.78,0:00:23.85,Sub,,0,0,0,,Dia bertempur dengan gagah b{\alpha&HFF&}erani di Uhud.
+Dialogue: 0,0:00:23.85,0:00:23.88,Sub,,0,0,0,,Dia bertempur dengan gagah be{\alpha&HFF&}rani di Uhud.
+Dialogue: 0,0:00:23.88,0:00:23.91,Sub,,0,0,0,,Dia bertempur dengan gagah ber{\alpha&HFF&}ani di Uhud.
+Dialogue: 0,0:00:23.91,0:00:23.95,Sub,,0,0,0,,Dia bertempur dengan gagah bera{\alpha&HFF&}ni di Uhud.
+Dialogue: 0,0:00:23.95,0:00:23.98,Sub,,0,0,0,,Dia bertempur dengan gagah beran{\alpha&HFF&}i di Uhud.
+Dialogue: 0,0:00:23.98,0:00:24.02,Sub,,0,0,0,,Dia bertempur dengan gagah berani{\alpha&HFF&} di Uhud.
+Dialogue: 0,0:00:24.02,0:00:24.08,Sub,,0,0,0,,Dia bertempur dengan gagah berani d{\alpha&HFF&}i Uhud.
+Dialogue: 0,0:00:24.08,0:00:24.12,Sub,,0,0,0,,Dia bertempur dengan gagah berani di{\alpha&HFF&} Uhud.
+Dialogue: 0,0:00:24.12,0:00:24.19,Sub,,0,0,0,,Dia bertempur dengan gagah berani di U{\alpha&HFF&}hud.
+Dialogue: 0,0:00:24.19,0:00:24.22,Sub,,0,0,0,,Dia bertempur dengan gagah berani di Uh{\alpha&HFF&}ud.
+Dialogue: 0,0:00:24.22,0:00:24.25,Sub,,0,0,0,,Dia bertempur dengan gagah berani di Uhu{\alpha&HFF&}d.
+Dialogue: 0,0:00:24.25,0:00:24.29,Sub,,0,0,0,,Dia bertempur dengan gagah berani di Uhud{\alpha&HFF&}.
+Dialogue: 0,0:00:24.29,0:00:25.97,Sub,,0,0,0,,{\fad(0,180)}Dia bertempur dengan gagah berani di Uhud.
+Dialogue: 0,0:00:30.10,0:00:30.15,Sub,,0,0,0,,H{\alpha&HFF&}anzalah gugur syahid.
+Dialogue: 0,0:00:30.15,0:00:30.20,Sub,,0,0,0,,Ha{\alpha&HFF&}nzalah gugur syahid.
+Dialogue: 0,0:00:30.20,0:00:30.25,Sub,,0,0,0,,Han{\alpha&HFF&}zalah gugur syahid.
+Dialogue: 0,0:00:30.25,0:00:30.30,Sub,,0,0,0,,Hanz{\alpha&HFF&}alah gugur syahid.
+Dialogue: 0,0:00:30.30,0:00:30.35,Sub,,0,0,0,,Hanza{\alpha&HFF&}lah gugur syahid.
+Dialogue: 0,0:00:30.35,0:00:30.40,Sub,,0,0,0,,Hanzal{\alpha&HFF&}ah gugur syahid.
+Dialogue: 0,0:00:30.40,0:00:30.45,Sub,,0,0,0,,Hanzala{\alpha&HFF&}h gugur syahid.
+Dialogue: 0,0:00:30.45,0:00:30.50,Sub,,0,0,0,,Hanzalah{\alpha&HFF&} gugur syahid.
+Dialogue: 0,0:00:30.50,0:00:30.60,Sub,,0,0,0,,Hanzalah g{\alpha&HFF&}ugur syahid.
+Dialogue: 0,0:00:30.60,0:00:30.65,Sub,,0,0,0,,Hanzalah gu{\alpha&HFF&}gur syahid.
+Dialogue: 0,0:00:30.65,0:00:30.70,Sub,,0,0,0,,Hanzalah gug{\alpha&HFF&}ur syahid.
+Dialogue: 0,0:00:30.70,0:00:30.75,Sub,,0,0,0,,Hanzalah gugu{\alpha&HFF&}r syahid.
+Dialogue: 0,0:00:30.75,0:00:30.80,Sub,,0,0,0,,Hanzalah gugur{\alpha&HFF&} syahid.
+Dialogue: 0,0:00:30.80,0:00:30.90,Sub,,0,0,0,,Hanzalah gugur s{\alpha&HFF&}yahid.
+Dialogue: 0,0:00:30.90,0:00:30.95,Sub,,0,0,0,,Hanzalah gugur sy{\alpha&HFF&}ahid.
+Dialogue: 0,0:00:30.95,0:00:31.00,Sub,,0,0,0,,Hanzalah gugur sya{\alpha&HFF&}hid.
+Dialogue: 0,0:00:31.00,0:00:31.05,Sub,,0,0,0,,Hanzalah gugur syah{\alpha&HFF&}id.
+Dialogue: 0,0:00:31.05,0:00:31.10,Sub,,0,0,0,,Hanzalah gugur syahi{\alpha&HFF&}d.
+Dialogue: 0,0:00:31.10,0:00:31.15,Sub,,0,0,0,,Hanzalah gugur syahid{\alpha&HFF&}.
+Dialogue: 0,0:00:31.15,0:00:32.93,Sub,,0,0,0,,{\fad(0,180)}Hanzalah gugur syahid.
+Dialogue: 0,0:00:37.30,0:00:37.35,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:37.35,0:00:37.40,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:37.40,0:00:37.45,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:37.45,0:00:37.50,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:37.50,0:00:37.55,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:37.55,0:00:37.60,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:37.60,0:00:37.65,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:37.65,0:00:37.70,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:37.70,0:00:37.75,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:37.75,0:00:37.80,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:37.80,0:00:37.90,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:37.90,0:00:37.95,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:37.95,0:00:38.00,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.00,0:00:38.05,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.05,0:00:38.10,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.10,0:00:38.15,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.15,0:00:38.20,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.20,0:00:38.25,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.25,0:00:38.30,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.30,0:00:38.35,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.35,0:00:38.45,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.45,0:00:38.50,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.50,0:00:38.55,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.55,0:00:38.60,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.60,0:00:38.65,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.65,0:00:38.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.70,0:00:38.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.80,0:00:38.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.85,0:00:38.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.90,0:00:38.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:38.95,0:00:39.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.00,0:00:39.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.05,0:00:39.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.10,0:00:39.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.15,0:00:39.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam m{\alpha&HFF&}engkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.25,0:00:39.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam me{\alpha&HFF&}ngkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.30,0:00:39.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam men{\alpha&HFF&}gkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.35,0:00:39.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam meng{\alpha&HFF&}khabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.40,0:00:39.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengk{\alpha&HFF&}habarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.45,0:00:39.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkh{\alpha&HFF&}abarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.50,0:00:39.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkha{\alpha&HFF&}barkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.55,0:00:39.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhab{\alpha&HFF&}arkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.60,0:00:39.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhaba{\alpha&HFF&}rkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.65,0:00:39.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabar{\alpha&HFF&}kan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.70,0:00:39.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabark{\alpha&HFF&}an bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.75,0:00:39.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarka{\alpha&HFF&}n bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.80,0:00:39.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan{\alpha&HFF&} bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.85,0:00:39.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan b{\alpha&HFF&}ahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:39.95,0:00:40.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan ba{\alpha&HFF&}hawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.00,0:00:40.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bah{\alpha&HFF&}awa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.05,0:00:40.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan baha{\alpha&HFF&}wa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.10,0:00:40.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahaw{\alpha&HFF&}a para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.15,0:00:40.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa{\alpha&HFF&} para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.20,0:00:40.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa p{\alpha&HFF&}ara malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.30,0:00:40.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa pa{\alpha&HFF&}ra malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.35,0:00:40.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa par{\alpha&HFF&}a malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.40,0:00:40.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para{\alpha&HFF&} malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.45,0:00:40.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para m{\alpha&HFF&}alaikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.55,0:00:40.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para ma{\alpha&HFF&}laikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.60,0:00:40.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para mal{\alpha&HFF&}aikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.65,0:00:40.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para mala{\alpha&HFF&}ikat memandikan jenazahnya.
+Dialogue: 0,0:00:40.70,0:00:40.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malai{\alpha&HFF&}kat memandikan jenazahnya.
+Dialogue: 0,0:00:40.75,0:00:40.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaik{\alpha&HFF&}at memandikan jenazahnya.
+Dialogue: 0,0:00:40.80,0:00:40.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaika{\alpha&HFF&}t memandikan jenazahnya.
+Dialogue: 0,0:00:40.85,0:00:40.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat{\alpha&HFF&} memandikan jenazahnya.
+Dialogue: 0,0:00:40.90,0:00:41.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat m{\alpha&HFF&}emandikan jenazahnya.
+Dialogue: 0,0:00:41.00,0:00:41.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat me{\alpha&HFF&}mandikan jenazahnya.
+Dialogue: 0,0:00:41.05,0:00:41.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat mem{\alpha&HFF&}andikan jenazahnya.
+Dialogue: 0,0:00:41.10,0:00:41.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat mema{\alpha&HFF&}ndikan jenazahnya.
+Dialogue: 0,0:00:41.15,0:00:41.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat meman{\alpha&HFF&}dikan jenazahnya.
+Dialogue: 0,0:00:41.20,0:00:41.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memand{\alpha&HFF&}ikan jenazahnya.
+Dialogue: 0,0:00:41.25,0:00:41.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandi{\alpha&HFF&}kan jenazahnya.
+Dialogue: 0,0:00:41.30,0:00:41.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandik{\alpha&HFF&}an jenazahnya.
+Dialogue: 0,0:00:41.35,0:00:41.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandika{\alpha&HFF&}n jenazahnya.
+Dialogue: 0,0:00:41.40,0:00:41.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan{\alpha&HFF&} jenazahnya.
+Dialogue: 0,0:00:41.45,0:00:41.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan j{\alpha&HFF&}enazahnya.
+Dialogue: 0,0:00:41.55,0:00:41.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan je{\alpha&HFF&}nazahnya.
+Dialogue: 0,0:00:41.60,0:00:41.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jen{\alpha&HFF&}azahnya.
+Dialogue: 0,0:00:41.65,0:00:41.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jena{\alpha&HFF&}zahnya.
+Dialogue: 0,0:00:41.70,0:00:41.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenaz{\alpha&HFF&}ahnya.
+Dialogue: 0,0:00:41.75,0:00:41.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenaza{\alpha&HFF&}hnya.
+Dialogue: 0,0:00:41.80,0:00:41.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazah{\alpha&HFF&}nya.
+Dialogue: 0,0:00:41.85,0:00:41.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahn{\alpha&HFF&}ya.
+Dialogue: 0,0:00:41.90,0:00:41.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahny{\alpha&HFF&}a.
+Dialogue: 0,0:00:41.95,0:00:42.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya{\alpha&HFF&}.
+Dialogue: 0,0:00:42.00,0:00:44.56,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam mengkhabarkan bahawa para malaikat memandikan jenazahnya.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,S{\alpha&HFF&}ejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Se{\alpha&HFF&}jak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Sej{\alpha&HFF&}ak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:44.70,0:00:44.75,Sub,,0,0,0,,Seja{\alpha&HFF&}k itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:44.75,0:00:44.80,Sub,,0,0,0,,Sejak{\alpha&HFF&} itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:44.80,0:00:44.90,Sub,,0,0,0,,Sejak i{\alpha&HFF&}tu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:44.90,0:00:44.95,Sub,,0,0,0,,Sejak it{\alpha&HFF&}u, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:44.95,0:00:45.00,Sub,,0,0,0,,Sejak itu{\alpha&HFF&}, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.00,0:00:45.05,Sub,,0,0,0,,Sejak itu,{\alpha&HFF&} Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.05,0:00:45.15,Sub,,0,0,0,,Sejak itu, H{\alpha&HFF&}anzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.15,0:00:45.20,Sub,,0,0,0,,Sejak itu, Ha{\alpha&HFF&}nzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.20,0:00:45.25,Sub,,0,0,0,,Sejak itu, Han{\alpha&HFF&}zalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.25,0:00:45.30,Sub,,0,0,0,,Sejak itu, Hanz{\alpha&HFF&}alah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.30,0:00:45.35,Sub,,0,0,0,,Sejak itu, Hanza{\alpha&HFF&}lah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.35,0:00:45.40,Sub,,0,0,0,,Sejak itu, Hanzal{\alpha&HFF&}ah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.40,0:00:45.45,Sub,,0,0,0,,Sejak itu, Hanzala{\alpha&HFF&}h digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.45,0:00:45.50,Sub,,0,0,0,,Sejak itu, Hanzalah{\alpha&HFF&} digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.50,0:00:45.60,Sub,,0,0,0,,Sejak itu, Hanzalah d{\alpha&HFF&}igelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.60,0:00:45.65,Sub,,0,0,0,,Sejak itu, Hanzalah di{\alpha&HFF&}gelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.65,0:00:45.70,Sub,,0,0,0,,Sejak itu, Hanzalah dig{\alpha&HFF&}elar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.70,0:00:45.75,Sub,,0,0,0,,Sejak itu, Hanzalah dige{\alpha&HFF&}lar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.75,0:00:45.80,Sub,,0,0,0,,Sejak itu, Hanzalah digel{\alpha&HFF&}ar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,Sejak itu, Hanzalah digela{\alpha&HFF&}r Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.85,0:00:45.90,Sub,,0,0,0,,Sejak itu, Hanzalah digelar{\alpha&HFF&} Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:45.90,0:00:46.00,Sub,,0,0,0,,Sejak itu, Hanzalah digelar G{\alpha&HFF&}hasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.00,0:00:46.05,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Gh{\alpha&HFF&}asilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.05,0:00:46.10,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Gha{\alpha&HFF&}silul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.10,0:00:46.15,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghas{\alpha&HFF&}ilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasi{\alpha&HFF&}lul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.20,0:00:46.25,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasil{\alpha&HFF&}ul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.25,0:00:46.30,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilu{\alpha&HFF&}l Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.30,0:00:46.35,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul{\alpha&HFF&} Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.35,0:00:46.45,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul M{\alpha&HFF&}alaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Ma{\alpha&HFF&}laikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.50,0:00:46.55,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Mal{\alpha&HFF&}aikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.55,0:00:46.60,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Mala{\alpha&HFF&}ikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.60,0:00:46.65,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malai{\alpha&HFF&}kah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.65,0:00:46.70,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaik{\alpha&HFF&}ah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.70,0:00:46.75,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaika{\alpha&HFF&}h, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.75,0:00:46.80,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah{\alpha&HFF&}, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.80,0:00:46.85,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah,{\alpha&HFF&} yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.85,0:00:46.95,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, y{\alpha&HFF&}ang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:46.95,0:00:47.00,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, ya{\alpha&HFF&}ng dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.00,0:00:47.05,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yan{\alpha&HFF&}g dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.05,0:00:47.10,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang{\alpha&HFF&} dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.10,0:00:47.20,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang d{\alpha&HFF&}imandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.20,0:00:47.25,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang di{\alpha&HFF&}mandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.25,0:00:47.30,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dim{\alpha&HFF&}andikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dima{\alpha&HFF&}ndikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.35,0:00:47.40,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang diman{\alpha&HFF&}dikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.40,0:00:47.45,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimand{\alpha&HFF&}ikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandi{\alpha&HFF&}kan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.50,0:00:47.55,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandik{\alpha&HFF&}an oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.55,0:00:47.60,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandika{\alpha&HFF&}n oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.60,0:00:47.65,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan{\alpha&HFF&} oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.65,0:00:47.75,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan o{\alpha&HFF&}leh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.75,0:00:47.80,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan ol{\alpha&HFF&}eh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.80,0:00:47.85,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan ole{\alpha&HFF&}h para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.85,0:00:47.90,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh{\alpha&HFF&} para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:47.90,0:00:48.00,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh p{\alpha&HFF&}ara malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.00,0:00:48.05,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh pa{\alpha&HFF&}ra malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.05,0:00:48.10,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh par{\alpha&HFF&}a malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.10,0:00:48.15,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para{\alpha&HFF&} malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.15,0:00:48.25,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para m{\alpha&HFF&}alaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.25,0:00:48.30,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para ma{\alpha&HFF&}laikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.30,0:00:48.35,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para mal{\alpha&HFF&}aikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.35,0:00:48.40,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para mala{\alpha&HFF&}ikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.40,0:00:48.45,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malai{\alpha&HFF&}kat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.45,0:00:48.50,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaik{\alpha&HFF&}at. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.50,0:00:48.55,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaika{\alpha&HFF&}t. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.55,0:00:48.60,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat{\alpha&HFF&}. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.60,0:00:48.65,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat.{\alpha&HFF&} Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.65,0:00:48.75,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. R{\alpha&HFF&}iwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.75,0:00:48.80,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Ri{\alpha&HFF&}wayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.80,0:00:48.85,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riw{\alpha&HFF&}ayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwa{\alpha&HFF&}yat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.90,0:00:48.95,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riway{\alpha&HFF&}at Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:48.95,0:00:49.00,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwaya{\alpha&HFF&}t Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:49.00,0:00:49.05,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat{\alpha&HFF&} Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:49.05,0:00:49.15,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat I{\alpha&HFF&}bnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:49.15,0:00:49.20,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ib{\alpha&HFF&}nu Hibban dan al-Hakim.
+Dialogue: 0,0:00:49.20,0:00:49.25,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibn{\alpha&HFF&}u Hibban dan al-Hakim.
+Dialogue: 0,0:00:49.25,0:00:49.30,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu{\alpha&HFF&} Hibban dan al-Hakim.
+Dialogue: 0,0:00:49.30,0:00:49.40,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu H{\alpha&HFF&}ibban dan al-Hakim.
+Dialogue: 0,0:00:49.40,0:00:49.45,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hi{\alpha&HFF&}bban dan al-Hakim.
+Dialogue: 0,0:00:49.45,0:00:49.50,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hib{\alpha&HFF&}ban dan al-Hakim.
+Dialogue: 0,0:00:49.50,0:00:49.55,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibb{\alpha&HFF&}an dan al-Hakim.
+Dialogue: 0,0:00:49.55,0:00:49.60,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibba{\alpha&HFF&}n dan al-Hakim.
+Dialogue: 0,0:00:49.60,0:00:49.65,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban{\alpha&HFF&} dan al-Hakim.
+Dialogue: 0,0:00:49.65,0:00:49.75,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban d{\alpha&HFF&}an al-Hakim.
+Dialogue: 0,0:00:49.75,0:00:49.80,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban da{\alpha&HFF&}n al-Hakim.
+Dialogue: 0,0:00:49.80,0:00:49.85,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan{\alpha&HFF&} al-Hakim.
+Dialogue: 0,0:00:49.85,0:00:49.95,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan a{\alpha&HFF&}l-Hakim.
+Dialogue: 0,0:00:49.95,0:00:50.00,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al{\alpha&HFF&}-Hakim.
+Dialogue: 0,0:00:50.00,0:00:50.05,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-{\alpha&HFF&}Hakim.
+Dialogue: 0,0:00:50.05,0:00:50.10,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-H{\alpha&HFF&}akim.
+Dialogue: 0,0:00:50.10,0:00:50.15,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Ha{\alpha&HFF&}kim.
+Dialogue: 0,0:00:50.15,0:00:50.20,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hak{\alpha&HFF&}im.
+Dialogue: 0,0:00:50.20,0:00:50.25,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Haki{\alpha&HFF&}m.
+Dialogue: 0,0:00:50.25,0:00:50.30,Sub,,0,0,0,,Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim{\alpha&HFF&}.
+Dialogue: 0,0:00:50.30,0:00:54.36,Sub,,0,0,0,,{\fad(0,180)}Sejak itu, Hanzalah digelar Ghasilul Malaikah, yang dimandikan oleh para malaikat. Riwayat Ibnu Hibban dan al-Hakim.
+Dialogue: 0,0:00:54.35,0:00:54.40,Sub,,0,0,0,,S{\alpha&HFF&}ahutlah panggilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.40,0:00:54.44,Sub,,0,0,0,,Sa{\alpha&HFF&}hutlah panggilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.44,0:00:54.49,Sub,,0,0,0,,Sah{\alpha&HFF&}utlah panggilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.49,0:00:54.53,Sub,,0,0,0,,Sahu{\alpha&HFF&}tlah panggilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.53,0:00:54.58,Sub,,0,0,0,,Sahut{\alpha&HFF&}lah panggilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.58,0:00:54.62,Sub,,0,0,0,,Sahutl{\alpha&HFF&}ah panggilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.62,0:00:54.67,Sub,,0,0,0,,Sahutla{\alpha&HFF&}h panggilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.67,0:00:54.71,Sub,,0,0,0,,Sahutlah{\alpha&HFF&} panggilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.71,0:00:54.80,Sub,,0,0,0,,Sahutlah p{\alpha&HFF&}anggilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.80,0:00:54.85,Sub,,0,0,0,,Sahutlah pa{\alpha&HFF&}nggilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.85,0:00:54.89,Sub,,0,0,0,,Sahutlah pan{\alpha&HFF&}ggilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.89,0:00:54.94,Sub,,0,0,0,,Sahutlah pang{\alpha&HFF&}gilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.94,0:00:54.98,Sub,,0,0,0,,Sahutlah pangg{\alpha&HFF&}ilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:54.98,0:00:55.03,Sub,,0,0,0,,Sahutlah panggi{\alpha&HFF&}lan Allah tanpa bertangguh.
+Dialogue: 0,0:00:55.03,0:00:55.07,Sub,,0,0,0,,Sahutlah panggil{\alpha&HFF&}an Allah tanpa bertangguh.
+Dialogue: 0,0:00:55.07,0:00:55.12,Sub,,0,0,0,,Sahutlah panggila{\alpha&HFF&}n Allah tanpa bertangguh.
+Dialogue: 0,0:00:55.12,0:00:55.16,Sub,,0,0,0,,Sahutlah panggilan{\alpha&HFF&} Allah tanpa bertangguh.
+Dialogue: 0,0:00:55.16,0:00:55.25,Sub,,0,0,0,,Sahutlah panggilan A{\alpha&HFF&}llah tanpa bertangguh.
+Dialogue: 0,0:00:55.25,0:00:55.30,Sub,,0,0,0,,Sahutlah panggilan Al{\alpha&HFF&}lah tanpa bertangguh.
+Dialogue: 0,0:00:55.30,0:00:55.34,Sub,,0,0,0,,Sahutlah panggilan All{\alpha&HFF&}ah tanpa bertangguh.
+Dialogue: 0,0:00:55.34,0:00:55.39,Sub,,0,0,0,,Sahutlah panggilan Alla{\alpha&HFF&}h tanpa bertangguh.
+Dialogue: 0,0:00:55.39,0:00:55.43,Sub,,0,0,0,,Sahutlah panggilan Allah{\alpha&HFF&} tanpa bertangguh.
+Dialogue: 0,0:00:55.43,0:00:55.52,Sub,,0,0,0,,Sahutlah panggilan Allah t{\alpha&HFF&}anpa bertangguh.
+Dialogue: 0,0:00:55.52,0:00:55.57,Sub,,0,0,0,,Sahutlah panggilan Allah ta{\alpha&HFF&}npa bertangguh.
+Dialogue: 0,0:00:55.57,0:00:55.61,Sub,,0,0,0,,Sahutlah panggilan Allah tan{\alpha&HFF&}pa bertangguh.
+Dialogue: 0,0:00:55.61,0:00:55.66,Sub,,0,0,0,,Sahutlah panggilan Allah tanp{\alpha&HFF&}a bertangguh.
+Dialogue: 0,0:00:55.66,0:00:55.70,Sub,,0,0,0,,Sahutlah panggilan Allah tanpa{\alpha&HFF&} bertangguh.
+Dialogue: 0,0:00:55.70,0:00:55.79,Sub,,0,0,0,,Sahutlah panggilan Allah tanpa b{\alpha&HFF&}ertangguh.
+Dialogue: 0,0:00:55.79,0:00:55.84,Sub,,0,0,0,,Sahutlah panggilan Allah tanpa be{\alpha&HFF&}rtangguh.
+Dialogue: 0,0:00:55.84,0:00:55.88,Sub,,0,0,0,,Sahutlah panggilan Allah tanpa ber{\alpha&HFF&}tangguh.
+Dialogue: 0,0:00:55.88,0:00:55.93,Sub,,0,0,0,,Sahutlah panggilan Allah tanpa bert{\alpha&HFF&}angguh.
+Dialogue: 0,0:00:55.93,0:00:55.97,Sub,,0,0,0,,Sahutlah panggilan Allah tanpa berta{\alpha&HFF&}ngguh.
+Dialogue: 0,0:00:55.97,0:00:56.02,Sub,,0,0,0,,Sahutlah panggilan Allah tanpa bertan{\alpha&HFF&}gguh.
+Dialogue: 0,0:00:56.02,0:00:56.06,Sub,,0,0,0,,Sahutlah panggilan Allah tanpa bertang{\alpha&HFF&}guh.
+Dialogue: 0,0:00:56.06,0:00:56.11,Sub,,0,0,0,,Sahutlah panggilan Allah tanpa bertangg{\alpha&HFF&}uh.
+Dialogue: 0,0:00:56.11,0:00:56.15,Sub,,0,0,0,,Sahutlah panggilan Allah tanpa bertanggu{\alpha&HFF&}h.
+Dialogue: 0,0:00:56.15,0:00:56.20,Sub,,0,0,0,,Sahutlah panggilan Allah tanpa bertangguh{\alpha&HFF&}.
+Dialogue: 0,0:00:56.20,0:00:57.98,Sub,,0,0,0,,{\fad(0,180)}Sahutlah panggilan Allah tanpa bertangguh.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

@@ -1,0 +1,588 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,E{\alpha&HFF&}sok, bendera ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Es{\alpha&HFF&}ok, bendera ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.20,0:00:00.25,Sub,,0,0,0,,Eso{\alpha&HFF&}k, bendera ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.25,0:00:00.30,Sub,,0,0,0,,Esok{\alpha&HFF&}, bendera ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.30,0:00:00.35,Sub,,0,0,0,,Esok,{\alpha&HFF&} bendera ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.35,0:00:00.45,Sub,,0,0,0,,Esok, b{\alpha&HFF&}endera ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.45,0:00:00.50,Sub,,0,0,0,,Esok, be{\alpha&HFF&}ndera ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.50,0:00:00.55,Sub,,0,0,0,,Esok, ben{\alpha&HFF&}dera ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.55,0:00:00.60,Sub,,0,0,0,,Esok, bend{\alpha&HFF&}era ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.60,0:00:00.65,Sub,,0,0,0,,Esok, bende{\alpha&HFF&}ra ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.65,0:00:00.70,Sub,,0,0,0,,Esok, bender{\alpha&HFF&}a ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Esok, bendera{\alpha&HFF&} ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.75,0:00:00.85,Sub,,0,0,0,,Esok, bendera i{\alpha&HFF&}ni untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Esok, bendera in{\alpha&HFF&}i untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.90,0:00:00.95,Sub,,0,0,0,,Esok, bendera ini{\alpha&HFF&} untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:00.95,0:00:01.05,Sub,,0,0,0,,Esok, bendera ini u{\alpha&HFF&}ntuk orang yang dicintai Allah.
+Dialogue: 0,0:00:01.05,0:00:01.10,Sub,,0,0,0,,Esok, bendera ini un{\alpha&HFF&}tuk orang yang dicintai Allah.
+Dialogue: 0,0:00:01.10,0:00:01.15,Sub,,0,0,0,,Esok, bendera ini unt{\alpha&HFF&}uk orang yang dicintai Allah.
+Dialogue: 0,0:00:01.15,0:00:01.20,Sub,,0,0,0,,Esok, bendera ini untu{\alpha&HFF&}k orang yang dicintai Allah.
+Dialogue: 0,0:00:01.20,0:00:01.25,Sub,,0,0,0,,Esok, bendera ini untuk{\alpha&HFF&} orang yang dicintai Allah.
+Dialogue: 0,0:00:01.25,0:00:01.35,Sub,,0,0,0,,Esok, bendera ini untuk o{\alpha&HFF&}rang yang dicintai Allah.
+Dialogue: 0,0:00:01.35,0:00:01.40,Sub,,0,0,0,,Esok, bendera ini untuk or{\alpha&HFF&}ang yang dicintai Allah.
+Dialogue: 0,0:00:01.40,0:00:01.45,Sub,,0,0,0,,Esok, bendera ini untuk ora{\alpha&HFF&}ng yang dicintai Allah.
+Dialogue: 0,0:00:01.45,0:00:01.50,Sub,,0,0,0,,Esok, bendera ini untuk oran{\alpha&HFF&}g yang dicintai Allah.
+Dialogue: 0,0:00:01.50,0:00:01.55,Sub,,0,0,0,,Esok, bendera ini untuk orang{\alpha&HFF&} yang dicintai Allah.
+Dialogue: 0,0:00:01.55,0:00:01.65,Sub,,0,0,0,,Esok, bendera ini untuk orang y{\alpha&HFF&}ang dicintai Allah.
+Dialogue: 0,0:00:01.65,0:00:01.70,Sub,,0,0,0,,Esok, bendera ini untuk orang ya{\alpha&HFF&}ng dicintai Allah.
+Dialogue: 0,0:00:01.70,0:00:01.75,Sub,,0,0,0,,Esok, bendera ini untuk orang yan{\alpha&HFF&}g dicintai Allah.
+Dialogue: 0,0:00:01.75,0:00:01.80,Sub,,0,0,0,,Esok, bendera ini untuk orang yang{\alpha&HFF&} dicintai Allah.
+Dialogue: 0,0:00:01.80,0:00:01.90,Sub,,0,0,0,,Esok, bendera ini untuk orang yang d{\alpha&HFF&}icintai Allah.
+Dialogue: 0,0:00:01.90,0:00:01.95,Sub,,0,0,0,,Esok, bendera ini untuk orang yang di{\alpha&HFF&}cintai Allah.
+Dialogue: 0,0:00:01.95,0:00:02.00,Sub,,0,0,0,,Esok, bendera ini untuk orang yang dic{\alpha&HFF&}intai Allah.
+Dialogue: 0,0:00:02.00,0:00:02.05,Sub,,0,0,0,,Esok, bendera ini untuk orang yang dici{\alpha&HFF&}ntai Allah.
+Dialogue: 0,0:00:02.05,0:00:02.10,Sub,,0,0,0,,Esok, bendera ini untuk orang yang dicin{\alpha&HFF&}tai Allah.
+Dialogue: 0,0:00:02.10,0:00:02.15,Sub,,0,0,0,,Esok, bendera ini untuk orang yang dicint{\alpha&HFF&}ai Allah.
+Dialogue: 0,0:00:02.15,0:00:02.20,Sub,,0,0,0,,Esok, bendera ini untuk orang yang dicinta{\alpha&HFF&}i Allah.
+Dialogue: 0,0:00:02.20,0:00:02.25,Sub,,0,0,0,,Esok, bendera ini untuk orang yang dicintai{\alpha&HFF&} Allah.
+Dialogue: 0,0:00:02.25,0:00:02.35,Sub,,0,0,0,,Esok, bendera ini untuk orang yang dicintai A{\alpha&HFF&}llah.
+Dialogue: 0,0:00:02.35,0:00:02.40,Sub,,0,0,0,,Esok, bendera ini untuk orang yang dicintai Al{\alpha&HFF&}lah.
+Dialogue: 0,0:00:02.40,0:00:02.45,Sub,,0,0,0,,Esok, bendera ini untuk orang yang dicintai All{\alpha&HFF&}ah.
+Dialogue: 0,0:00:02.45,0:00:02.50,Sub,,0,0,0,,Esok, bendera ini untuk orang yang dicintai Alla{\alpha&HFF&}h.
+Dialogue: 0,0:00:02.50,0:00:02.55,Sub,,0,0,0,,Esok, bendera ini untuk orang yang dicintai Allah{\alpha&HFF&}.
+Dialogue: 0,0:00:02.55,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Esok, bendera ini untuk orang yang dicintai Allah.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,A{\alpha&HFF&}li bin Abi Talib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Al{\alpha&HFF&}i bin Abi Talib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Ali{\alpha&HFF&} bin Abi Talib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:03.55,0:00:03.65,Sub,,0,0,0,,Ali b{\alpha&HFF&}in Abi Talib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Ali bi{\alpha&HFF&}n Abi Talib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:03.70,0:00:03.75,Sub,,0,0,0,,Ali bin{\alpha&HFF&} Abi Talib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:03.75,0:00:03.85,Sub,,0,0,0,,Ali bin A{\alpha&HFF&}bi Talib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:03.85,0:00:03.90,Sub,,0,0,0,,Ali bin Ab{\alpha&HFF&}i Talib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:03.90,0:00:03.95,Sub,,0,0,0,,Ali bin Abi{\alpha&HFF&} Talib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:03.95,0:00:04.05,Sub,,0,0,0,,Ali bin Abi T{\alpha&HFF&}alib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:04.05,0:00:04.10,Sub,,0,0,0,,Ali bin Abi Ta{\alpha&HFF&}lib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:04.10,0:00:04.15,Sub,,0,0,0,,Ali bin Abi Tal{\alpha&HFF&}ib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Ali bin Abi Tali{\alpha&HFF&}b radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Ali bin Abi Talib{\alpha&HFF&} radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:04.25,0:00:04.35,Sub,,0,0,0,,Ali bin Abi Talib r{\alpha&HFF&}adhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Ali bin Abi Talib ra{\alpha&HFF&}dhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Ali bin Abi Talib rad{\alpha&HFF&}hiallahu anhu di Khaibar.
+Dialogue: 0,0:00:04.45,0:00:04.50,Sub,,0,0,0,,Ali bin Abi Talib radh{\alpha&HFF&}iallahu anhu di Khaibar.
+Dialogue: 0,0:00:04.50,0:00:04.55,Sub,,0,0,0,,Ali bin Abi Talib radhi{\alpha&HFF&}allahu anhu di Khaibar.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Ali bin Abi Talib radhia{\alpha&HFF&}llahu anhu di Khaibar.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Ali bin Abi Talib radhial{\alpha&HFF&}lahu anhu di Khaibar.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Ali bin Abi Talib radhiall{\alpha&HFF&}ahu anhu di Khaibar.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Ali bin Abi Talib radhialla{\alpha&HFF&}hu anhu di Khaibar.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Ali bin Abi Talib radhiallah{\alpha&HFF&}u anhu di Khaibar.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu{\alpha&HFF&} anhu di Khaibar.
+Dialogue: 0,0:00:04.85,0:00:04.95,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu a{\alpha&HFF&}nhu di Khaibar.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu an{\alpha&HFF&}hu di Khaibar.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu anh{\alpha&HFF&}u di Khaibar.
+Dialogue: 0,0:00:05.05,0:00:05.10,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu anhu{\alpha&HFF&} di Khaibar.
+Dialogue: 0,0:00:05.10,0:00:05.20,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu anhu d{\alpha&HFF&}i Khaibar.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu anhu di{\alpha&HFF&} Khaibar.
+Dialogue: 0,0:00:05.25,0:00:05.35,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu anhu di K{\alpha&HFF&}haibar.
+Dialogue: 0,0:00:05.35,0:00:05.40,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu anhu di Kh{\alpha&HFF&}aibar.
+Dialogue: 0,0:00:05.40,0:00:05.45,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu anhu di Kha{\alpha&HFF&}ibar.
+Dialogue: 0,0:00:05.45,0:00:05.50,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu anhu di Khai{\alpha&HFF&}bar.
+Dialogue: 0,0:00:05.50,0:00:05.55,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu anhu di Khaib{\alpha&HFF&}ar.
+Dialogue: 0,0:00:05.55,0:00:05.60,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu anhu di Khaiba{\alpha&HFF&}r.
+Dialogue: 0,0:00:05.60,0:00:05.65,Sub,,0,0,0,,Ali bin Abi Talib radhiallahu anhu di Khaibar{\alpha&HFF&}.
+Dialogue: 0,0:00:05.65,0:00:08.51,Sub,,0,0,0,,{\fad(0,180)}Ali bin Abi Talib radhiallahu anhu di Khaibar.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,K{\alpha&HFF&}ubu-kubu Khaibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,Ku{\alpha&HFF&}bu-kubu Khaibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:08.60,0:00:08.65,Sub,,0,0,0,,Kub{\alpha&HFF&}u-kubu Khaibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:08.65,0:00:08.70,Sub,,0,0,0,,Kubu{\alpha&HFF&}-kubu Khaibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:08.70,0:00:08.75,Sub,,0,0,0,,Kubu-{\alpha&HFF&}kubu Khaibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:08.75,0:00:08.80,Sub,,0,0,0,,Kubu-k{\alpha&HFF&}ubu Khaibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:08.80,0:00:08.85,Sub,,0,0,0,,Kubu-ku{\alpha&HFF&}bu Khaibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:08.85,0:00:08.90,Sub,,0,0,0,,Kubu-kub{\alpha&HFF&}u Khaibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:08.90,0:00:08.95,Sub,,0,0,0,,Kubu-kubu{\alpha&HFF&} Khaibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:08.95,0:00:09.05,Sub,,0,0,0,,Kubu-kubu K{\alpha&HFF&}haibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.05,0:00:09.10,Sub,,0,0,0,,Kubu-kubu Kh{\alpha&HFF&}aibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.10,0:00:09.15,Sub,,0,0,0,,Kubu-kubu Kha{\alpha&HFF&}ibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.15,0:00:09.20,Sub,,0,0,0,,Kubu-kubu Khai{\alpha&HFF&}bar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.20,0:00:09.25,Sub,,0,0,0,,Kubu-kubu Khaib{\alpha&HFF&}ar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.25,0:00:09.30,Sub,,0,0,0,,Kubu-kubu Khaiba{\alpha&HFF&}r sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.30,0:00:09.35,Sub,,0,0,0,,Kubu-kubu Khaibar{\alpha&HFF&} sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.35,0:00:09.45,Sub,,0,0,0,,Kubu-kubu Khaibar s{\alpha&HFF&}angat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.45,0:00:09.50,Sub,,0,0,0,,Kubu-kubu Khaibar sa{\alpha&HFF&}ngat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.50,0:00:09.55,Sub,,0,0,0,,Kubu-kubu Khaibar san{\alpha&HFF&}gat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.55,0:00:09.60,Sub,,0,0,0,,Kubu-kubu Khaibar sang{\alpha&HFF&}at kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.60,0:00:09.65,Sub,,0,0,0,,Kubu-kubu Khaibar sanga{\alpha&HFF&}t kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.65,0:00:09.70,Sub,,0,0,0,,Kubu-kubu Khaibar sangat{\alpha&HFF&} kukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.70,0:00:09.80,Sub,,0,0,0,,Kubu-kubu Khaibar sangat k{\alpha&HFF&}ukuh dan sukar ditawan.
+Dialogue: 0,0:00:09.80,0:00:09.85,Sub,,0,0,0,,Kubu-kubu Khaibar sangat ku{\alpha&HFF&}kuh dan sukar ditawan.
+Dialogue: 0,0:00:09.85,0:00:09.90,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kuk{\alpha&HFF&}uh dan sukar ditawan.
+Dialogue: 0,0:00:09.90,0:00:09.95,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kuku{\alpha&HFF&}h dan sukar ditawan.
+Dialogue: 0,0:00:09.95,0:00:10.00,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh{\alpha&HFF&} dan sukar ditawan.
+Dialogue: 0,0:00:10.00,0:00:10.10,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh d{\alpha&HFF&}an sukar ditawan.
+Dialogue: 0,0:00:10.10,0:00:10.15,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh da{\alpha&HFF&}n sukar ditawan.
+Dialogue: 0,0:00:10.15,0:00:10.20,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan{\alpha&HFF&} sukar ditawan.
+Dialogue: 0,0:00:10.20,0:00:10.30,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan s{\alpha&HFF&}ukar ditawan.
+Dialogue: 0,0:00:10.30,0:00:10.35,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan su{\alpha&HFF&}kar ditawan.
+Dialogue: 0,0:00:10.35,0:00:10.40,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan suk{\alpha&HFF&}ar ditawan.
+Dialogue: 0,0:00:10.40,0:00:10.45,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan suka{\alpha&HFF&}r ditawan.
+Dialogue: 0,0:00:10.45,0:00:10.50,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan sukar{\alpha&HFF&} ditawan.
+Dialogue: 0,0:00:10.50,0:00:10.60,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan sukar d{\alpha&HFF&}itawan.
+Dialogue: 0,0:00:10.60,0:00:10.65,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan sukar di{\alpha&HFF&}tawan.
+Dialogue: 0,0:00:10.65,0:00:10.70,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan sukar dit{\alpha&HFF&}awan.
+Dialogue: 0,0:00:10.70,0:00:10.75,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan sukar dita{\alpha&HFF&}wan.
+Dialogue: 0,0:00:10.75,0:00:10.80,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan sukar ditaw{\alpha&HFF&}an.
+Dialogue: 0,0:00:10.80,0:00:10.85,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan sukar ditawa{\alpha&HFF&}n.
+Dialogue: 0,0:00:10.85,0:00:10.90,Sub,,0,0,0,,Kubu-kubu Khaibar sangat kukuh dan sukar ditawan{\alpha&HFF&}.
+Dialogue: 0,0:00:10.90,0:00:13.13,Sub,,0,0,0,,{\fad(0,180)}Kubu-kubu Khaibar sangat kukuh dan sukar ditawan.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:15.75,0:00:15.79,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:15.79,0:00:15.84,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:15.84,0:00:15.88,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:15.88,0:00:15.93,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:15.93,0:00:15.97,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:15.97,0:00:16.02,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.02,0:00:16.06,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.06,0:00:16.11,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.11,0:00:16.15,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.15,0:00:16.24,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.24,0:00:16.29,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.29,0:00:16.33,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.33,0:00:16.38,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.38,0:00:16.42,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.42,0:00:16.47,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.47,0:00:16.52,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.52,0:00:16.56,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.56,0:00:16.61,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.61,0:00:16.65,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.65,0:00:16.74,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.74,0:00:16.79,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.79,0:00:16.83,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.83,0:00:16.88,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.88,0:00:16.92,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.92,0:00:16.97,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:16.97,0:00:17.06,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.06,0:00:17.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.10,0:00:17.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.15,0:00:17.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.20,0:00:17.24,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.24,0:00:17.29,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.29,0:00:17.33,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.33,0:00:17.38,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.38,0:00:17.47,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam b{\alpha&HFF&}ersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.47,0:00:17.51,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam be{\alpha&HFF&}rsabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.51,0:00:17.56,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam ber{\alpha&HFF&}sabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.56,0:00:17.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bers{\alpha&HFF&}abda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.60,0:00:17.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersa{\alpha&HFF&}bda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.65,0:00:17.69,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersab{\alpha&HFF&}da: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.69,0:00:17.74,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabd{\alpha&HFF&}a: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.74,0:00:17.78,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda{\alpha&HFF&}: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.78,0:00:17.83,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda:{\alpha&HFF&} esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.83,0:00:17.92,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: e{\alpha&HFF&}sok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.92,0:00:17.97,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: es{\alpha&HFF&}ok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:17.97,0:00:18.01,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: eso{\alpha&HFF&}k bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.01,0:00:18.06,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok{\alpha&HFF&} bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.06,0:00:18.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok b{\alpha&HFF&}endera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.15,0:00:18.19,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok be{\alpha&HFF&}ndera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.19,0:00:18.24,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok ben{\alpha&HFF&}dera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.24,0:00:18.28,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bend{\alpha&HFF&}era akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.28,0:00:18.33,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bende{\alpha&HFF&}ra akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.33,0:00:18.37,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bender{\alpha&HFF&}a akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.37,0:00:18.42,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera{\alpha&HFF&} akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.42,0:00:18.51,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera a{\alpha&HFF&}kan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.51,0:00:18.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera ak{\alpha&HFF&}an diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.55,0:00:18.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera aka{\alpha&HFF&}n diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.60,0:00:18.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan{\alpha&HFF&} diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.65,0:00:18.74,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan d{\alpha&HFF&}iberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.74,0:00:18.78,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan di{\alpha&HFF&}berikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.78,0:00:18.83,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan dib{\alpha&HFF&}erikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.83,0:00:18.87,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan dibe{\alpha&HFF&}rikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.87,0:00:18.92,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diber{\alpha&HFF&}ikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.92,0:00:18.96,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberi{\alpha&HFF&}kan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:18.96,0:00:19.01,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberik{\alpha&HFF&}an kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.01,0:00:19.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberika{\alpha&HFF&}n kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.05,0:00:19.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan{\alpha&HFF&} kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.10,0:00:19.19,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan k{\alpha&HFF&}epada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.19,0:00:19.23,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan ke{\alpha&HFF&}pada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.23,0:00:19.28,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kep{\alpha&HFF&}ada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.28,0:00:19.32,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepa{\alpha&HFF&}da orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.32,0:00:19.37,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepad{\alpha&HFF&}a orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.37,0:00:19.42,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada{\alpha&HFF&} orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.42,0:00:19.51,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada o{\alpha&HFF&}rang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.51,0:00:19.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada or{\alpha&HFF&}ang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.55,0:00:19.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada ora{\alpha&HFF&}ng yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.60,0:00:19.64,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada oran{\alpha&HFF&}g yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.64,0:00:19.69,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang{\alpha&HFF&} yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.69,0:00:19.78,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang y{\alpha&HFF&}ang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.78,0:00:19.82,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang ya{\alpha&HFF&}ng mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.82,0:00:19.87,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yan{\alpha&HFF&}g mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.87,0:00:19.91,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang{\alpha&HFF&} mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:19.91,0:00:20.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang m{\alpha&HFF&}encintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:20.00,0:00:20.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang me{\alpha&HFF&}ncintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:20.05,0:00:20.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang men{\alpha&HFF&}cintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:20.10,0:00:20.14,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang menc{\alpha&HFF&}intai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:20.14,0:00:20.19,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang menci{\alpha&HFF&}ntai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:20.19,0:00:20.23,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencin{\alpha&HFF&}tai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:20.23,0:00:20.28,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencint{\alpha&HFF&}ai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:20.28,0:00:20.32,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencinta{\alpha&HFF&}i Allah dan Rasul-Nya.
+Dialogue: 0,0:00:20.32,0:00:20.37,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai{\alpha&HFF&} Allah dan Rasul-Nya.
+Dialogue: 0,0:00:20.37,0:00:20.46,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai A{\alpha&HFF&}llah dan Rasul-Nya.
+Dialogue: 0,0:00:20.46,0:00:20.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Al{\alpha&HFF&}lah dan Rasul-Nya.
+Dialogue: 0,0:00:20.50,0:00:20.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai All{\alpha&HFF&}ah dan Rasul-Nya.
+Dialogue: 0,0:00:20.55,0:00:20.59,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Alla{\alpha&HFF&}h dan Rasul-Nya.
+Dialogue: 0,0:00:20.59,0:00:20.64,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah{\alpha&HFF&} dan Rasul-Nya.
+Dialogue: 0,0:00:20.64,0:00:20.73,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah d{\alpha&HFF&}an Rasul-Nya.
+Dialogue: 0,0:00:20.73,0:00:20.77,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah da{\alpha&HFF&}n Rasul-Nya.
+Dialogue: 0,0:00:20.77,0:00:20.82,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan{\alpha&HFF&} Rasul-Nya.
+Dialogue: 0,0:00:20.82,0:00:20.91,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan R{\alpha&HFF&}asul-Nya.
+Dialogue: 0,0:00:20.91,0:00:20.96,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Ra{\alpha&HFF&}sul-Nya.
+Dialogue: 0,0:00:20.96,0:00:21.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Ras{\alpha&HFF&}ul-Nya.
+Dialogue: 0,0:00:21.00,0:00:21.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasu{\alpha&HFF&}l-Nya.
+Dialogue: 0,0:00:21.05,0:00:21.09,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul{\alpha&HFF&}-Nya.
+Dialogue: 0,0:00:21.09,0:00:21.14,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-{\alpha&HFF&}Nya.
+Dialogue: 0,0:00:21.14,0:00:21.18,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-N{\alpha&HFF&}ya.
+Dialogue: 0,0:00:21.18,0:00:21.23,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Ny{\alpha&HFF&}a.
+Dialogue: 0,0:00:21.23,0:00:21.27,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya{\alpha&HFF&}.
+Dialogue: 0,0:00:21.27,0:00:22.91,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam bersabda: esok bendera akan diberikan kepada orang yang mencintai Allah dan Rasul-Nya.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,K{\alpha&HFF&}eesokan harinya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:22.95,0:00:23.00,Sub,,0,0,0,,Ke{\alpha&HFF&}esokan harinya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.00,0:00:23.05,Sub,,0,0,0,,Kee{\alpha&HFF&}sokan harinya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.05,0:00:23.10,Sub,,0,0,0,,Kees{\alpha&HFF&}okan harinya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.10,0:00:23.15,Sub,,0,0,0,,Keeso{\alpha&HFF&}kan harinya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.15,0:00:23.20,Sub,,0,0,0,,Keesok{\alpha&HFF&}an harinya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.20,0:00:23.25,Sub,,0,0,0,,Keesoka{\alpha&HFF&}n harinya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.25,0:00:23.30,Sub,,0,0,0,,Keesokan{\alpha&HFF&} harinya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.30,0:00:23.40,Sub,,0,0,0,,Keesokan h{\alpha&HFF&}arinya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.40,0:00:23.45,Sub,,0,0,0,,Keesokan ha{\alpha&HFF&}rinya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.45,0:00:23.50,Sub,,0,0,0,,Keesokan har{\alpha&HFF&}inya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.50,0:00:23.55,Sub,,0,0,0,,Keesokan hari{\alpha&HFF&}nya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.55,0:00:23.60,Sub,,0,0,0,,Keesokan harin{\alpha&HFF&}ya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.60,0:00:23.65,Sub,,0,0,0,,Keesokan hariny{\alpha&HFF&}a, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.65,0:00:23.70,Sub,,0,0,0,,Keesokan harinya{\alpha&HFF&}, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.70,0:00:23.75,Sub,,0,0,0,,Keesokan harinya,{\alpha&HFF&} bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.75,0:00:23.85,Sub,,0,0,0,,Keesokan harinya, b{\alpha&HFF&}endera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.85,0:00:23.90,Sub,,0,0,0,,Keesokan harinya, be{\alpha&HFF&}ndera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.90,0:00:23.95,Sub,,0,0,0,,Keesokan harinya, ben{\alpha&HFF&}dera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:23.95,0:00:24.00,Sub,,0,0,0,,Keesokan harinya, bend{\alpha&HFF&}era itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.00,0:00:24.05,Sub,,0,0,0,,Keesokan harinya, bende{\alpha&HFF&}ra itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.05,0:00:24.10,Sub,,0,0,0,,Keesokan harinya, bender{\alpha&HFF&}a itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.10,0:00:24.15,Sub,,0,0,0,,Keesokan harinya, bendera{\alpha&HFF&} itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.15,0:00:24.25,Sub,,0,0,0,,Keesokan harinya, bendera i{\alpha&HFF&}tu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.25,0:00:24.30,Sub,,0,0,0,,Keesokan harinya, bendera it{\alpha&HFF&}u diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.30,0:00:24.35,Sub,,0,0,0,,Keesokan harinya, bendera itu{\alpha&HFF&} diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.35,0:00:24.45,Sub,,0,0,0,,Keesokan harinya, bendera itu d{\alpha&HFF&}iserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.45,0:00:24.50,Sub,,0,0,0,,Keesokan harinya, bendera itu di{\alpha&HFF&}serahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.50,0:00:24.55,Sub,,0,0,0,,Keesokan harinya, bendera itu dis{\alpha&HFF&}erahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.55,0:00:24.60,Sub,,0,0,0,,Keesokan harinya, bendera itu dise{\alpha&HFF&}rahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.60,0:00:24.65,Sub,,0,0,0,,Keesokan harinya, bendera itu diser{\alpha&HFF&}ahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.65,0:00:24.70,Sub,,0,0,0,,Keesokan harinya, bendera itu disera{\alpha&HFF&}hkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.70,0:00:24.75,Sub,,0,0,0,,Keesokan harinya, bendera itu diserah{\alpha&HFF&}kan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.75,0:00:24.80,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahk{\alpha&HFF&}an kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.80,0:00:24.85,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahka{\alpha&HFF&}n kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.85,0:00:24.90,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan{\alpha&HFF&} kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:24.90,0:00:25.00,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan k{\alpha&HFF&}epada Ali bin Abi Talib.
+Dialogue: 0,0:00:25.00,0:00:25.05,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan ke{\alpha&HFF&}pada Ali bin Abi Talib.
+Dialogue: 0,0:00:25.05,0:00:25.10,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kep{\alpha&HFF&}ada Ali bin Abi Talib.
+Dialogue: 0,0:00:25.10,0:00:25.15,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepa{\alpha&HFF&}da Ali bin Abi Talib.
+Dialogue: 0,0:00:25.15,0:00:25.20,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepad{\alpha&HFF&}a Ali bin Abi Talib.
+Dialogue: 0,0:00:25.20,0:00:25.25,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada{\alpha&HFF&} Ali bin Abi Talib.
+Dialogue: 0,0:00:25.25,0:00:25.35,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada A{\alpha&HFF&}li bin Abi Talib.
+Dialogue: 0,0:00:25.35,0:00:25.40,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Al{\alpha&HFF&}i bin Abi Talib.
+Dialogue: 0,0:00:25.40,0:00:25.45,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Ali{\alpha&HFF&} bin Abi Talib.
+Dialogue: 0,0:00:25.45,0:00:25.55,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Ali b{\alpha&HFF&}in Abi Talib.
+Dialogue: 0,0:00:25.55,0:00:25.60,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Ali bi{\alpha&HFF&}n Abi Talib.
+Dialogue: 0,0:00:25.60,0:00:25.65,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Ali bin{\alpha&HFF&} Abi Talib.
+Dialogue: 0,0:00:25.65,0:00:25.75,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Ali bin A{\alpha&HFF&}bi Talib.
+Dialogue: 0,0:00:25.75,0:00:25.80,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Ali bin Ab{\alpha&HFF&}i Talib.
+Dialogue: 0,0:00:25.80,0:00:25.85,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Ali bin Abi{\alpha&HFF&} Talib.
+Dialogue: 0,0:00:25.85,0:00:25.95,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Ali bin Abi T{\alpha&HFF&}alib.
+Dialogue: 0,0:00:25.95,0:00:26.00,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Ali bin Abi Ta{\alpha&HFF&}lib.
+Dialogue: 0,0:00:26.00,0:00:26.05,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Ali bin Abi Tal{\alpha&HFF&}ib.
+Dialogue: 0,0:00:26.05,0:00:26.10,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Ali bin Abi Tali{\alpha&HFF&}b.
+Dialogue: 0,0:00:26.10,0:00:26.15,Sub,,0,0,0,,Keesokan harinya, bendera itu diserahkan kepada Ali bin Abi Talib{\alpha&HFF&}.
+Dialogue: 0,0:00:26.15,0:00:28.43,Sub,,0,0,0,,{\fad(0,180)}Keesokan harinya, bendera itu diserahkan kepada Ali bin Abi Talib.
+Dialogue: 0,0:00:30.10,0:00:30.15,Sub,,0,0,0,,D{\alpha&HFF&}engan izin Allah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.15,0:00:30.20,Sub,,0,0,0,,De{\alpha&HFF&}ngan izin Allah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.20,0:00:30.25,Sub,,0,0,0,,Den{\alpha&HFF&}gan izin Allah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.25,0:00:30.30,Sub,,0,0,0,,Deng{\alpha&HFF&}an izin Allah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.30,0:00:30.35,Sub,,0,0,0,,Denga{\alpha&HFF&}n izin Allah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.35,0:00:30.40,Sub,,0,0,0,,Dengan{\alpha&HFF&} izin Allah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.40,0:00:30.50,Sub,,0,0,0,,Dengan i{\alpha&HFF&}zin Allah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.50,0:00:30.55,Sub,,0,0,0,,Dengan iz{\alpha&HFF&}in Allah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.55,0:00:30.60,Sub,,0,0,0,,Dengan izi{\alpha&HFF&}n Allah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.60,0:00:30.65,Sub,,0,0,0,,Dengan izin{\alpha&HFF&} Allah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.65,0:00:30.75,Sub,,0,0,0,,Dengan izin A{\alpha&HFF&}llah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.75,0:00:30.80,Sub,,0,0,0,,Dengan izin Al{\alpha&HFF&}lah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.80,0:00:30.85,Sub,,0,0,0,,Dengan izin All{\alpha&HFF&}ah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.85,0:00:30.90,Sub,,0,0,0,,Dengan izin Alla{\alpha&HFF&}h, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.90,0:00:30.95,Sub,,0,0,0,,Dengan izin Allah{\alpha&HFF&}, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:30.95,0:00:31.00,Sub,,0,0,0,,Dengan izin Allah,{\alpha&HFF&} kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:31.00,0:00:31.10,Sub,,0,0,0,,Dengan izin Allah, k{\alpha&HFF&}ubu Khaibar pun terbuka.
+Dialogue: 0,0:00:31.10,0:00:31.15,Sub,,0,0,0,,Dengan izin Allah, ku{\alpha&HFF&}bu Khaibar pun terbuka.
+Dialogue: 0,0:00:31.15,0:00:31.20,Sub,,0,0,0,,Dengan izin Allah, kub{\alpha&HFF&}u Khaibar pun terbuka.
+Dialogue: 0,0:00:31.20,0:00:31.25,Sub,,0,0,0,,Dengan izin Allah, kubu{\alpha&HFF&} Khaibar pun terbuka.
+Dialogue: 0,0:00:31.25,0:00:31.35,Sub,,0,0,0,,Dengan izin Allah, kubu K{\alpha&HFF&}haibar pun terbuka.
+Dialogue: 0,0:00:31.35,0:00:31.40,Sub,,0,0,0,,Dengan izin Allah, kubu Kh{\alpha&HFF&}aibar pun terbuka.
+Dialogue: 0,0:00:31.40,0:00:31.45,Sub,,0,0,0,,Dengan izin Allah, kubu Kha{\alpha&HFF&}ibar pun terbuka.
+Dialogue: 0,0:00:31.45,0:00:31.50,Sub,,0,0,0,,Dengan izin Allah, kubu Khai{\alpha&HFF&}bar pun terbuka.
+Dialogue: 0,0:00:31.50,0:00:31.55,Sub,,0,0,0,,Dengan izin Allah, kubu Khaib{\alpha&HFF&}ar pun terbuka.
+Dialogue: 0,0:00:31.55,0:00:31.60,Sub,,0,0,0,,Dengan izin Allah, kubu Khaiba{\alpha&HFF&}r pun terbuka.
+Dialogue: 0,0:00:31.60,0:00:31.65,Sub,,0,0,0,,Dengan izin Allah, kubu Khaibar{\alpha&HFF&} pun terbuka.
+Dialogue: 0,0:00:31.65,0:00:31.75,Sub,,0,0,0,,Dengan izin Allah, kubu Khaibar p{\alpha&HFF&}un terbuka.
+Dialogue: 0,0:00:31.75,0:00:31.80,Sub,,0,0,0,,Dengan izin Allah, kubu Khaibar pu{\alpha&HFF&}n terbuka.
+Dialogue: 0,0:00:31.80,0:00:31.85,Sub,,0,0,0,,Dengan izin Allah, kubu Khaibar pun{\alpha&HFF&} terbuka.
+Dialogue: 0,0:00:31.85,0:00:31.95,Sub,,0,0,0,,Dengan izin Allah, kubu Khaibar pun t{\alpha&HFF&}erbuka.
+Dialogue: 0,0:00:31.95,0:00:32.00,Sub,,0,0,0,,Dengan izin Allah, kubu Khaibar pun te{\alpha&HFF&}rbuka.
+Dialogue: 0,0:00:32.00,0:00:32.05,Sub,,0,0,0,,Dengan izin Allah, kubu Khaibar pun ter{\alpha&HFF&}buka.
+Dialogue: 0,0:00:32.05,0:00:32.10,Sub,,0,0,0,,Dengan izin Allah, kubu Khaibar pun terb{\alpha&HFF&}uka.
+Dialogue: 0,0:00:32.10,0:00:32.15,Sub,,0,0,0,,Dengan izin Allah, kubu Khaibar pun terbu{\alpha&HFF&}ka.
+Dialogue: 0,0:00:32.15,0:00:32.20,Sub,,0,0,0,,Dengan izin Allah, kubu Khaibar pun terbuk{\alpha&HFF&}a.
+Dialogue: 0,0:00:32.20,0:00:32.25,Sub,,0,0,0,,Dengan izin Allah, kubu Khaibar pun terbuka{\alpha&HFF&}.
+Dialogue: 0,0:00:32.25,0:00:35.13,Sub,,0,0,0,,{\fad(0,180)}Dengan izin Allah, kubu Khaibar pun terbuka.
+Dialogue: 0,0:00:37.30,0:00:37.34,Sub,,0,0,0,,A{\alpha&HFF&}li dikenali sebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.34,0:00:37.38,Sub,,0,0,0,,Al{\alpha&HFF&}i dikenali sebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.38,0:00:37.42,Sub,,0,0,0,,Ali{\alpha&HFF&} dikenali sebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.42,0:00:37.51,Sub,,0,0,0,,Ali d{\alpha&HFF&}ikenali sebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.51,0:00:37.55,Sub,,0,0,0,,Ali di{\alpha&HFF&}kenali sebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.55,0:00:37.59,Sub,,0,0,0,,Ali dik{\alpha&HFF&}enali sebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.59,0:00:37.63,Sub,,0,0,0,,Ali dike{\alpha&HFF&}nali sebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.63,0:00:37.67,Sub,,0,0,0,,Ali diken{\alpha&HFF&}ali sebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.67,0:00:37.71,Sub,,0,0,0,,Ali dikena{\alpha&HFF&}li sebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.71,0:00:37.76,Sub,,0,0,0,,Ali dikenal{\alpha&HFF&}i sebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.76,0:00:37.80,Sub,,0,0,0,,Ali dikenali{\alpha&HFF&} sebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.80,0:00:37.88,Sub,,0,0,0,,Ali dikenali s{\alpha&HFF&}ebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.88,0:00:37.92,Sub,,0,0,0,,Ali dikenali se{\alpha&HFF&}bagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.92,0:00:37.96,Sub,,0,0,0,,Ali dikenali seb{\alpha&HFF&}agai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:37.96,0:00:38.01,Sub,,0,0,0,,Ali dikenali seba{\alpha&HFF&}gai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:38.01,0:00:38.05,Sub,,0,0,0,,Ali dikenali sebag{\alpha&HFF&}ai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:38.05,0:00:38.09,Sub,,0,0,0,,Ali dikenali sebaga{\alpha&HFF&}i sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:38.09,0:00:38.13,Sub,,0,0,0,,Ali dikenali sebagai{\alpha&HFF&} sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:38.13,0:00:38.21,Sub,,0,0,0,,Ali dikenali sebagai s{\alpha&HFF&}ahabat yang berani dan berilmu.
+Dialogue: 0,0:00:38.21,0:00:38.25,Sub,,0,0,0,,Ali dikenali sebagai sa{\alpha&HFF&}habat yang berani dan berilmu.
+Dialogue: 0,0:00:38.25,0:00:38.30,Sub,,0,0,0,,Ali dikenali sebagai sah{\alpha&HFF&}abat yang berani dan berilmu.
+Dialogue: 0,0:00:38.30,0:00:38.34,Sub,,0,0,0,,Ali dikenali sebagai saha{\alpha&HFF&}bat yang berani dan berilmu.
+Dialogue: 0,0:00:38.34,0:00:38.38,Sub,,0,0,0,,Ali dikenali sebagai sahab{\alpha&HFF&}at yang berani dan berilmu.
+Dialogue: 0,0:00:38.38,0:00:38.42,Sub,,0,0,0,,Ali dikenali sebagai sahaba{\alpha&HFF&}t yang berani dan berilmu.
+Dialogue: 0,0:00:38.42,0:00:38.46,Sub,,0,0,0,,Ali dikenali sebagai sahabat{\alpha&HFF&} yang berani dan berilmu.
+Dialogue: 0,0:00:38.46,0:00:38.54,Sub,,0,0,0,,Ali dikenali sebagai sahabat y{\alpha&HFF&}ang berani dan berilmu.
+Dialogue: 0,0:00:38.54,0:00:38.59,Sub,,0,0,0,,Ali dikenali sebagai sahabat ya{\alpha&HFF&}ng berani dan berilmu.
+Dialogue: 0,0:00:38.59,0:00:38.63,Sub,,0,0,0,,Ali dikenali sebagai sahabat yan{\alpha&HFF&}g berani dan berilmu.
+Dialogue: 0,0:00:38.63,0:00:38.67,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang{\alpha&HFF&} berani dan berilmu.
+Dialogue: 0,0:00:38.67,0:00:38.75,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang b{\alpha&HFF&}erani dan berilmu.
+Dialogue: 0,0:00:38.75,0:00:38.79,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang be{\alpha&HFF&}rani dan berilmu.
+Dialogue: 0,0:00:38.79,0:00:38.83,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang ber{\alpha&HFF&}ani dan berilmu.
+Dialogue: 0,0:00:38.83,0:00:38.88,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang bera{\alpha&HFF&}ni dan berilmu.
+Dialogue: 0,0:00:38.88,0:00:38.92,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang beran{\alpha&HFF&}i dan berilmu.
+Dialogue: 0,0:00:38.92,0:00:38.96,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang berani{\alpha&HFF&} dan berilmu.
+Dialogue: 0,0:00:38.96,0:00:39.04,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang berani d{\alpha&HFF&}an berilmu.
+Dialogue: 0,0:00:39.04,0:00:39.08,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang berani da{\alpha&HFF&}n berilmu.
+Dialogue: 0,0:00:39.08,0:00:39.12,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang berani dan{\alpha&HFF&} berilmu.
+Dialogue: 0,0:00:39.12,0:00:39.21,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang berani dan b{\alpha&HFF&}erilmu.
+Dialogue: 0,0:00:39.21,0:00:39.25,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang berani dan be{\alpha&HFF&}rilmu.
+Dialogue: 0,0:00:39.25,0:00:39.29,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang berani dan ber{\alpha&HFF&}ilmu.
+Dialogue: 0,0:00:39.29,0:00:39.33,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang berani dan beri{\alpha&HFF&}lmu.
+Dialogue: 0,0:00:39.33,0:00:39.37,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang berani dan beril{\alpha&HFF&}mu.
+Dialogue: 0,0:00:39.37,0:00:39.42,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang berani dan berilm{\alpha&HFF&}u.
+Dialogue: 0,0:00:39.42,0:00:39.46,Sub,,0,0,0,,Ali dikenali sebagai sahabat yang berani dan berilmu{\alpha&HFF&}.
+Dialogue: 0,0:00:39.46,0:00:41.29,Sub,,0,0,0,,{\fad(0,180)}Ali dikenali sebagai sahabat yang berani dan berilmu.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,E{\alpha&HFF&}sok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Es{\alpha&HFF&}ok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Eso{\alpha&HFF&}k aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:44.70,0:00:44.75,Sub,,0,0,0,,Esok{\alpha&HFF&} aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:44.75,0:00:44.85,Sub,,0,0,0,,Esok a{\alpha&HFF&}ku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:44.85,0:00:44.90,Sub,,0,0,0,,Esok ak{\alpha&HFF&}u akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:44.90,0:00:44.95,Sub,,0,0,0,,Esok aku{\alpha&HFF&} akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:44.95,0:00:45.05,Sub,,0,0,0,,Esok aku a{\alpha&HFF&}kan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.05,0:00:45.10,Sub,,0,0,0,,Esok aku ak{\alpha&HFF&}an memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.10,0:00:45.15,Sub,,0,0,0,,Esok aku aka{\alpha&HFF&}n memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.15,0:00:45.20,Sub,,0,0,0,,Esok aku akan{\alpha&HFF&} memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.20,0:00:45.30,Sub,,0,0,0,,Esok aku akan m{\alpha&HFF&}emberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.30,0:00:45.35,Sub,,0,0,0,,Esok aku akan me{\alpha&HFF&}mberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.35,0:00:45.40,Sub,,0,0,0,,Esok aku akan mem{\alpha&HFF&}berikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.40,0:00:45.45,Sub,,0,0,0,,Esok aku akan memb{\alpha&HFF&}erikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.45,0:00:45.50,Sub,,0,0,0,,Esok aku akan membe{\alpha&HFF&}rikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.50,0:00:45.55,Sub,,0,0,0,,Esok aku akan member{\alpha&HFF&}ikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.55,0:00:45.60,Sub,,0,0,0,,Esok aku akan memberi{\alpha&HFF&}kan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.60,0:00:45.65,Sub,,0,0,0,,Esok aku akan memberik{\alpha&HFF&}an bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.65,0:00:45.70,Sub,,0,0,0,,Esok aku akan memberika{\alpha&HFF&}n bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.70,0:00:45.75,Sub,,0,0,0,,Esok aku akan memberikan{\alpha&HFF&} bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.75,0:00:45.85,Sub,,0,0,0,,Esok aku akan memberikan b{\alpha&HFF&}endera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.85,0:00:45.90,Sub,,0,0,0,,Esok aku akan memberikan be{\alpha&HFF&}ndera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.90,0:00:45.95,Sub,,0,0,0,,Esok aku akan memberikan ben{\alpha&HFF&}dera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:45.95,0:00:46.00,Sub,,0,0,0,,Esok aku akan memberikan bend{\alpha&HFF&}era ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.00,0:00:46.05,Sub,,0,0,0,,Esok aku akan memberikan bende{\alpha&HFF&}ra ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.05,0:00:46.10,Sub,,0,0,0,,Esok aku akan memberikan bender{\alpha&HFF&}a ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.10,0:00:46.15,Sub,,0,0,0,,Esok aku akan memberikan bendera{\alpha&HFF&} ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.15,0:00:46.25,Sub,,0,0,0,,Esok aku akan memberikan bendera i{\alpha&HFF&}ni kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.25,0:00:46.30,Sub,,0,0,0,,Esok aku akan memberikan bendera in{\alpha&HFF&}i kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.30,0:00:46.35,Sub,,0,0,0,,Esok aku akan memberikan bendera ini{\alpha&HFF&} kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.35,0:00:46.45,Sub,,0,0,0,,Esok aku akan memberikan bendera ini k{\alpha&HFF&}epada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Esok aku akan memberikan bendera ini ke{\alpha&HFF&}pada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.50,0:00:46.55,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kep{\alpha&HFF&}ada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.55,0:00:46.60,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepa{\alpha&HFF&}da seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.60,0:00:46.65,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepad{\alpha&HFF&}a seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.65,0:00:46.70,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada{\alpha&HFF&} seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.70,0:00:46.80,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada s{\alpha&HFF&}eseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.80,0:00:46.85,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada se{\alpha&HFF&}seorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.85,0:00:46.90,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada ses{\alpha&HFF&}eorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.90,0:00:46.95,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada sese{\alpha&HFF&}orang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:46.95,0:00:47.00,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseo{\alpha&HFF&}rang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.00,0:00:47.05,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseor{\alpha&HFF&}ang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.05,0:00:47.10,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseora{\alpha&HFF&}ng yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.10,0:00:47.15,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseoran{\alpha&HFF&}g yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.15,0:00:47.20,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang{\alpha&HFF&} yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.20,0:00:47.30,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang y{\alpha&HFF&}ang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang ya{\alpha&HFF&}ng mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.35,0:00:47.40,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yan{\alpha&HFF&}g mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.40,0:00:47.45,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang{\alpha&HFF&} mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.45,0:00:47.55,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang m{\alpha&HFF&}encintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.55,0:00:47.60,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang me{\alpha&HFF&}ncintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.60,0:00:47.65,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang men{\alpha&HFF&}cintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.65,0:00:47.70,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang menc{\alpha&HFF&}intai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.70,0:00:47.75,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang menci{\alpha&HFF&}ntai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.75,0:00:47.80,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencin{\alpha&HFF&}tai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.80,0:00:47.85,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencint{\alpha&HFF&}ai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.85,0:00:47.90,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencinta{\alpha&HFF&}i Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.90,0:00:47.95,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai{\alpha&HFF&} Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:47.95,0:00:48.05,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai A{\alpha&HFF&}llah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.05,0:00:48.10,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Al{\alpha&HFF&}lah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.10,0:00:48.15,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai All{\alpha&HFF&}ah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.15,0:00:48.20,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Alla{\alpha&HFF&}h dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.20,0:00:48.25,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah{\alpha&HFF&} dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.25,0:00:48.35,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah d{\alpha&HFF&}an Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.35,0:00:48.40,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah da{\alpha&HFF&}n Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.40,0:00:48.45,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan{\alpha&HFF&} Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.45,0:00:48.55,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan R{\alpha&HFF&}asul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.55,0:00:48.60,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Ra{\alpha&HFF&}sul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.60,0:00:48.65,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Ras{\alpha&HFF&}ul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.65,0:00:48.70,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasu{\alpha&HFF&}l-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.70,0:00:48.75,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul{\alpha&HFF&}-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.75,0:00:48.80,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-{\alpha&HFF&}Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.80,0:00:48.85,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-N{\alpha&HFF&}ya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Ny{\alpha&HFF&}a. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.90,0:00:48.95,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya{\alpha&HFF&}. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:48.95,0:00:49.00,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya.{\alpha&HFF&} Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:49.00,0:00:49.10,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. H{\alpha&HFF&}adis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:49.10,0:00:49.15,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Ha{\alpha&HFF&}dis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:49.15,0:00:49.20,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Had{\alpha&HFF&}is riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:49.20,0:00:49.25,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadi{\alpha&HFF&}s riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:49.25,0:00:49.30,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis{\alpha&HFF&} riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:49.30,0:00:49.40,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis r{\alpha&HFF&}iwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:49.40,0:00:49.45,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis ri{\alpha&HFF&}wayat Bukhari dan Muslim.
+Dialogue: 0,0:00:49.45,0:00:49.50,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riw{\alpha&HFF&}ayat Bukhari dan Muslim.
+Dialogue: 0,0:00:49.50,0:00:49.55,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwa{\alpha&HFF&}yat Bukhari dan Muslim.
+Dialogue: 0,0:00:49.55,0:00:49.60,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riway{\alpha&HFF&}at Bukhari dan Muslim.
+Dialogue: 0,0:00:49.60,0:00:49.65,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwaya{\alpha&HFF&}t Bukhari dan Muslim.
+Dialogue: 0,0:00:49.65,0:00:49.70,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat{\alpha&HFF&} Bukhari dan Muslim.
+Dialogue: 0,0:00:49.70,0:00:49.80,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat B{\alpha&HFF&}ukhari dan Muslim.
+Dialogue: 0,0:00:49.80,0:00:49.85,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bu{\alpha&HFF&}khari dan Muslim.
+Dialogue: 0,0:00:49.85,0:00:49.90,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Buk{\alpha&HFF&}hari dan Muslim.
+Dialogue: 0,0:00:49.90,0:00:49.95,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukh{\alpha&HFF&}ari dan Muslim.
+Dialogue: 0,0:00:49.95,0:00:50.00,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukha{\alpha&HFF&}ri dan Muslim.
+Dialogue: 0,0:00:50.00,0:00:50.05,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhar{\alpha&HFF&}i dan Muslim.
+Dialogue: 0,0:00:50.05,0:00:50.10,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari{\alpha&HFF&} dan Muslim.
+Dialogue: 0,0:00:50.10,0:00:50.20,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari d{\alpha&HFF&}an Muslim.
+Dialogue: 0,0:00:50.20,0:00:50.25,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari da{\alpha&HFF&}n Muslim.
+Dialogue: 0,0:00:50.25,0:00:50.30,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan{\alpha&HFF&} Muslim.
+Dialogue: 0,0:00:50.30,0:00:50.40,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan M{\alpha&HFF&}uslim.
+Dialogue: 0,0:00:50.40,0:00:50.45,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Mu{\alpha&HFF&}slim.
+Dialogue: 0,0:00:50.45,0:00:50.50,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Mus{\alpha&HFF&}lim.
+Dialogue: 0,0:00:50.50,0:00:50.55,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Musl{\alpha&HFF&}im.
+Dialogue: 0,0:00:50.55,0:00:50.60,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Musli{\alpha&HFF&}m.
+Dialogue: 0,0:00:50.60,0:00:50.65,Sub,,0,0,0,,Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim{\alpha&HFF&}.
+Dialogue: 0,0:00:50.65,0:00:53.26,Sub,,0,0,0,,{\fad(0,180)}Esok aku akan memberikan bendera ini kepada seseorang yang mencintai Allah dan Rasul-Nya. Hadis riwayat Bukhari dan Muslim.
+Dialogue: 0,0:00:54.35,0:00:54.39,Sub,,0,0,0,,C{\alpha&HFF&}inta kepada Allah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:54.39,0:00:54.44,Sub,,0,0,0,,Ci{\alpha&HFF&}nta kepada Allah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:54.44,0:00:54.48,Sub,,0,0,0,,Cin{\alpha&HFF&}ta kepada Allah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:54.48,0:00:54.53,Sub,,0,0,0,,Cint{\alpha&HFF&}a kepada Allah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:54.53,0:00:54.57,Sub,,0,0,0,,Cinta{\alpha&HFF&} kepada Allah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:54.57,0:00:54.66,Sub,,0,0,0,,Cinta k{\alpha&HFF&}epada Allah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:54.66,0:00:54.71,Sub,,0,0,0,,Cinta ke{\alpha&HFF&}pada Allah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:54.71,0:00:54.75,Sub,,0,0,0,,Cinta kep{\alpha&HFF&}ada Allah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:54.75,0:00:54.79,Sub,,0,0,0,,Cinta kepa{\alpha&HFF&}da Allah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:54.79,0:00:54.84,Sub,,0,0,0,,Cinta kepad{\alpha&HFF&}a Allah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:54.84,0:00:54.88,Sub,,0,0,0,,Cinta kepada{\alpha&HFF&} Allah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:54.88,0:00:54.97,Sub,,0,0,0,,Cinta kepada A{\alpha&HFF&}llah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:54.97,0:00:55.02,Sub,,0,0,0,,Cinta kepada Al{\alpha&HFF&}lah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.02,0:00:55.06,Sub,,0,0,0,,Cinta kepada All{\alpha&HFF&}ah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.06,0:00:55.11,Sub,,0,0,0,,Cinta kepada Alla{\alpha&HFF&}h dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.11,0:00:55.15,Sub,,0,0,0,,Cinta kepada Allah{\alpha&HFF&} dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.15,0:00:55.24,Sub,,0,0,0,,Cinta kepada Allah d{\alpha&HFF&}an Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.24,0:00:55.28,Sub,,0,0,0,,Cinta kepada Allah da{\alpha&HFF&}n Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.28,0:00:55.33,Sub,,0,0,0,,Cinta kepada Allah dan{\alpha&HFF&} Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.33,0:00:55.42,Sub,,0,0,0,,Cinta kepada Allah dan R{\alpha&HFF&}asul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.42,0:00:55.46,Sub,,0,0,0,,Cinta kepada Allah dan Ra{\alpha&HFF&}sul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.46,0:00:55.51,Sub,,0,0,0,,Cinta kepada Allah dan Ras{\alpha&HFF&}ul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.51,0:00:55.55,Sub,,0,0,0,,Cinta kepada Allah dan Rasu{\alpha&HFF&}l-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.55,0:00:55.59,Sub,,0,0,0,,Cinta kepada Allah dan Rasul{\alpha&HFF&}-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.59,0:00:55.64,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-{\alpha&HFF&}Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.64,0:00:55.68,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-N{\alpha&HFF&}ya ialah kekuatan sejati.
+Dialogue: 0,0:00:55.68,0:00:55.73,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Ny{\alpha&HFF&}a ialah kekuatan sejati.
+Dialogue: 0,0:00:55.73,0:00:55.77,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya{\alpha&HFF&} ialah kekuatan sejati.
+Dialogue: 0,0:00:55.77,0:00:55.86,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya i{\alpha&HFF&}alah kekuatan sejati.
+Dialogue: 0,0:00:55.86,0:00:55.90,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ia{\alpha&HFF&}lah kekuatan sejati.
+Dialogue: 0,0:00:55.90,0:00:55.95,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ial{\alpha&HFF&}ah kekuatan sejati.
+Dialogue: 0,0:00:55.95,0:00:55.99,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya iala{\alpha&HFF&}h kekuatan sejati.
+Dialogue: 0,0:00:55.99,0:00:56.04,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah{\alpha&HFF&} kekuatan sejati.
+Dialogue: 0,0:00:56.04,0:00:56.13,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah k{\alpha&HFF&}ekuatan sejati.
+Dialogue: 0,0:00:56.13,0:00:56.17,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah ke{\alpha&HFF&}kuatan sejati.
+Dialogue: 0,0:00:56.17,0:00:56.22,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah kek{\alpha&HFF&}uatan sejati.
+Dialogue: 0,0:00:56.22,0:00:56.26,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah keku{\alpha&HFF&}atan sejati.
+Dialogue: 0,0:00:56.26,0:00:56.30,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah kekua{\alpha&HFF&}tan sejati.
+Dialogue: 0,0:00:56.30,0:00:56.35,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah kekuat{\alpha&HFF&}an sejati.
+Dialogue: 0,0:00:56.35,0:00:56.39,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah kekuata{\alpha&HFF&}n sejati.
+Dialogue: 0,0:00:56.39,0:00:56.44,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah kekuatan{\alpha&HFF&} sejati.
+Dialogue: 0,0:00:56.44,0:00:56.53,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah kekuatan s{\alpha&HFF&}ejati.
+Dialogue: 0,0:00:56.53,0:00:56.57,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah kekuatan se{\alpha&HFF&}jati.
+Dialogue: 0,0:00:56.57,0:00:56.62,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah kekuatan sej{\alpha&HFF&}ati.
+Dialogue: 0,0:00:56.62,0:00:56.66,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah kekuatan seja{\alpha&HFF&}ti.
+Dialogue: 0,0:00:56.66,0:00:56.70,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah kekuatan sejat{\alpha&HFF&}i.
+Dialogue: 0,0:00:56.70,0:00:56.75,Sub,,0,0,0,,Cinta kepada Allah dan Rasul-Nya ialah kekuatan sejati{\alpha&HFF&}.
+Dialogue: 0,0:00:56.75,0:00:58.46,Sub,,0,0,0,,{\fad(0,180)}Cinta kepada Allah dan Rasul-Nya ialah kekuatan sejati.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

@@ -1,0 +1,566 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,A{\alpha&HFF&}pa yang kamu tinggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Ap{\alpha&HFF&}a yang kamu tinggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.20,0:00:00.25,Sub,,0,0,0,,Apa{\alpha&HFF&} yang kamu tinggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.25,0:00:00.35,Sub,,0,0,0,,Apa y{\alpha&HFF&}ang kamu tinggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.35,0:00:00.40,Sub,,0,0,0,,Apa ya{\alpha&HFF&}ng kamu tinggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.40,0:00:00.45,Sub,,0,0,0,,Apa yan{\alpha&HFF&}g kamu tinggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.45,0:00:00.50,Sub,,0,0,0,,Apa yang{\alpha&HFF&} kamu tinggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.50,0:00:00.60,Sub,,0,0,0,,Apa yang k{\alpha&HFF&}amu tinggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.60,0:00:00.65,Sub,,0,0,0,,Apa yang ka{\alpha&HFF&}mu tinggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.65,0:00:00.70,Sub,,0,0,0,,Apa yang kam{\alpha&HFF&}u tinggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Apa yang kamu{\alpha&HFF&} tinggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.75,0:00:00.85,Sub,,0,0,0,,Apa yang kamu t{\alpha&HFF&}inggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Apa yang kamu ti{\alpha&HFF&}nggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.90,0:00:00.95,Sub,,0,0,0,,Apa yang kamu tin{\alpha&HFF&}ggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:00.95,0:00:01.00,Sub,,0,0,0,,Apa yang kamu ting{\alpha&HFF&}galkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.00,0:00:01.05,Sub,,0,0,0,,Apa yang kamu tingg{\alpha&HFF&}alkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.05,0:00:01.10,Sub,,0,0,0,,Apa yang kamu tingga{\alpha&HFF&}lkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.10,0:00:01.15,Sub,,0,0,0,,Apa yang kamu tinggal{\alpha&HFF&}kan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.15,0:00:01.20,Sub,,0,0,0,,Apa yang kamu tinggalk{\alpha&HFF&}an? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.20,0:00:01.25,Sub,,0,0,0,,Apa yang kamu tinggalka{\alpha&HFF&}n? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.25,0:00:01.30,Sub,,0,0,0,,Apa yang kamu tinggalkan{\alpha&HFF&}? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.30,0:00:01.35,Sub,,0,0,0,,Apa yang kamu tinggalkan?{\alpha&HFF&} Allah dan Rasul-Nya.
+Dialogue: 0,0:00:01.35,0:00:01.45,Sub,,0,0,0,,Apa yang kamu tinggalkan? A{\alpha&HFF&}llah dan Rasul-Nya.
+Dialogue: 0,0:00:01.45,0:00:01.50,Sub,,0,0,0,,Apa yang kamu tinggalkan? Al{\alpha&HFF&}lah dan Rasul-Nya.
+Dialogue: 0,0:00:01.50,0:00:01.55,Sub,,0,0,0,,Apa yang kamu tinggalkan? All{\alpha&HFF&}ah dan Rasul-Nya.
+Dialogue: 0,0:00:01.55,0:00:01.60,Sub,,0,0,0,,Apa yang kamu tinggalkan? Alla{\alpha&HFF&}h dan Rasul-Nya.
+Dialogue: 0,0:00:01.60,0:00:01.65,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah{\alpha&HFF&} dan Rasul-Nya.
+Dialogue: 0,0:00:01.65,0:00:01.75,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah d{\alpha&HFF&}an Rasul-Nya.
+Dialogue: 0,0:00:01.75,0:00:01.80,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah da{\alpha&HFF&}n Rasul-Nya.
+Dialogue: 0,0:00:01.80,0:00:01.85,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah dan{\alpha&HFF&} Rasul-Nya.
+Dialogue: 0,0:00:01.85,0:00:01.95,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah dan R{\alpha&HFF&}asul-Nya.
+Dialogue: 0,0:00:01.95,0:00:02.00,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah dan Ra{\alpha&HFF&}sul-Nya.
+Dialogue: 0,0:00:02.00,0:00:02.05,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah dan Ras{\alpha&HFF&}ul-Nya.
+Dialogue: 0,0:00:02.05,0:00:02.10,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah dan Rasu{\alpha&HFF&}l-Nya.
+Dialogue: 0,0:00:02.10,0:00:02.15,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah dan Rasul{\alpha&HFF&}-Nya.
+Dialogue: 0,0:00:02.15,0:00:02.20,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah dan Rasul-{\alpha&HFF&}Nya.
+Dialogue: 0,0:00:02.20,0:00:02.25,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah dan Rasul-N{\alpha&HFF&}ya.
+Dialogue: 0,0:00:02.25,0:00:02.30,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah dan Rasul-Ny{\alpha&HFF&}a.
+Dialogue: 0,0:00:02.30,0:00:02.35,Sub,,0,0,0,,Apa yang kamu tinggalkan? Allah dan Rasul-Nya{\alpha&HFF&}.
+Dialogue: 0,0:00:02.35,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Apa yang kamu tinggalkan? Allah dan Rasul-Nya.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,A{\alpha&HFF&}bu Bakar as-Siddiq, radhiallahu anhu.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Ab{\alpha&HFF&}u Bakar as-Siddiq, radhiallahu anhu.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Abu{\alpha&HFF&} Bakar as-Siddiq, radhiallahu anhu.
+Dialogue: 0,0:00:03.55,0:00:03.65,Sub,,0,0,0,,Abu B{\alpha&HFF&}akar as-Siddiq, radhiallahu anhu.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Abu Ba{\alpha&HFF&}kar as-Siddiq, radhiallahu anhu.
+Dialogue: 0,0:00:03.70,0:00:03.75,Sub,,0,0,0,,Abu Bak{\alpha&HFF&}ar as-Siddiq, radhiallahu anhu.
+Dialogue: 0,0:00:03.75,0:00:03.80,Sub,,0,0,0,,Abu Baka{\alpha&HFF&}r as-Siddiq, radhiallahu anhu.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Abu Bakar{\alpha&HFF&} as-Siddiq, radhiallahu anhu.
+Dialogue: 0,0:00:03.85,0:00:03.95,Sub,,0,0,0,,Abu Bakar a{\alpha&HFF&}s-Siddiq, radhiallahu anhu.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Abu Bakar as{\alpha&HFF&}-Siddiq, radhiallahu anhu.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Abu Bakar as-{\alpha&HFF&}Siddiq, radhiallahu anhu.
+Dialogue: 0,0:00:04.05,0:00:04.10,Sub,,0,0,0,,Abu Bakar as-S{\alpha&HFF&}iddiq, radhiallahu anhu.
+Dialogue: 0,0:00:04.10,0:00:04.15,Sub,,0,0,0,,Abu Bakar as-Si{\alpha&HFF&}ddiq, radhiallahu anhu.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Abu Bakar as-Sid{\alpha&HFF&}diq, radhiallahu anhu.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Abu Bakar as-Sidd{\alpha&HFF&}iq, radhiallahu anhu.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Abu Bakar as-Siddi{\alpha&HFF&}q, radhiallahu anhu.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Abu Bakar as-Siddiq{\alpha&HFF&}, radhiallahu anhu.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Abu Bakar as-Siddiq,{\alpha&HFF&} radhiallahu anhu.
+Dialogue: 0,0:00:04.40,0:00:04.50,Sub,,0,0,0,,Abu Bakar as-Siddiq, r{\alpha&HFF&}adhiallahu anhu.
+Dialogue: 0,0:00:04.50,0:00:04.55,Sub,,0,0,0,,Abu Bakar as-Siddiq, ra{\alpha&HFF&}dhiallahu anhu.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Abu Bakar as-Siddiq, rad{\alpha&HFF&}hiallahu anhu.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Abu Bakar as-Siddiq, radh{\alpha&HFF&}iallahu anhu.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Abu Bakar as-Siddiq, radhi{\alpha&HFF&}allahu anhu.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Abu Bakar as-Siddiq, radhia{\alpha&HFF&}llahu anhu.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Abu Bakar as-Siddiq, radhial{\alpha&HFF&}lahu anhu.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Abu Bakar as-Siddiq, radhiall{\alpha&HFF&}ahu anhu.
+Dialogue: 0,0:00:04.85,0:00:04.90,Sub,,0,0,0,,Abu Bakar as-Siddiq, radhialla{\alpha&HFF&}hu anhu.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Abu Bakar as-Siddiq, radhiallah{\alpha&HFF&}u anhu.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Abu Bakar as-Siddiq, radhiallahu{\alpha&HFF&} anhu.
+Dialogue: 0,0:00:05.00,0:00:05.10,Sub,,0,0,0,,Abu Bakar as-Siddiq, radhiallahu a{\alpha&HFF&}nhu.
+Dialogue: 0,0:00:05.10,0:00:05.15,Sub,,0,0,0,,Abu Bakar as-Siddiq, radhiallahu an{\alpha&HFF&}hu.
+Dialogue: 0,0:00:05.15,0:00:05.20,Sub,,0,0,0,,Abu Bakar as-Siddiq, radhiallahu anh{\alpha&HFF&}u.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Abu Bakar as-Siddiq, radhiallahu anhu{\alpha&HFF&}.
+Dialogue: 0,0:00:05.25,0:00:07.94,Sub,,0,0,0,,{\fad(0,180)}Abu Bakar as-Siddiq, radhiallahu anhu.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:08.60,0:00:08.65,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:08.65,0:00:08.70,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:08.70,0:00:08.75,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:08.75,0:00:08.80,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:08.80,0:00:08.85,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:08.85,0:00:08.90,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:08.90,0:00:08.95,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:08.95,0:00:09.00,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.00,0:00:09.10,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.10,0:00:09.15,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.15,0:00:09.20,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.20,0:00:09.25,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.25,0:00:09.30,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.30,0:00:09.35,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.35,0:00:09.40,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.40,0:00:09.45,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.45,0:00:09.50,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.50,0:00:09.55,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.55,0:00:09.65,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.65,0:00:09.70,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.70,0:00:09.75,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.75,0:00:09.80,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.80,0:00:09.85,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.85,0:00:09.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:09.90,0:00:10.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.00,0:00:10.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.05,0:00:10.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.10,0:00:10.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.15,0:00:10.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.20,0:00:10.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.25,0:00:10.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.30,0:00:10.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.35,0:00:10.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam m{\alpha&HFF&}enyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.45,0:00:10.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam me{\alpha&HFF&}nyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam men{\alpha&HFF&}yeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.55,0:00:10.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam meny{\alpha&HFF&}eru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.60,0:00:10.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menye{\alpha&HFF&}ru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.65,0:00:10.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyer{\alpha&HFF&}u kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.70,0:00:10.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru{\alpha&HFF&} kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.75,0:00:10.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru k{\alpha&HFF&}aum muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.85,0:00:10.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru ka{\alpha&HFF&}um muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.90,0:00:10.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kau{\alpha&HFF&}m muslimin supaya bersedekah.
+Dialogue: 0,0:00:10.95,0:00:11.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum{\alpha&HFF&} muslimin supaya bersedekah.
+Dialogue: 0,0:00:11.00,0:00:11.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum m{\alpha&HFF&}uslimin supaya bersedekah.
+Dialogue: 0,0:00:11.10,0:00:11.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum mu{\alpha&HFF&}slimin supaya bersedekah.
+Dialogue: 0,0:00:11.15,0:00:11.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum mus{\alpha&HFF&}limin supaya bersedekah.
+Dialogue: 0,0:00:11.20,0:00:11.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum musl{\alpha&HFF&}imin supaya bersedekah.
+Dialogue: 0,0:00:11.25,0:00:11.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum musli{\alpha&HFF&}min supaya bersedekah.
+Dialogue: 0,0:00:11.30,0:00:11.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslim{\alpha&HFF&}in supaya bersedekah.
+Dialogue: 0,0:00:11.35,0:00:11.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimi{\alpha&HFF&}n supaya bersedekah.
+Dialogue: 0,0:00:11.40,0:00:11.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin{\alpha&HFF&} supaya bersedekah.
+Dialogue: 0,0:00:11.45,0:00:11.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin s{\alpha&HFF&}upaya bersedekah.
+Dialogue: 0,0:00:11.55,0:00:11.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin su{\alpha&HFF&}paya bersedekah.
+Dialogue: 0,0:00:11.60,0:00:11.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin sup{\alpha&HFF&}aya bersedekah.
+Dialogue: 0,0:00:11.65,0:00:11.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supa{\alpha&HFF&}ya bersedekah.
+Dialogue: 0,0:00:11.70,0:00:11.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supay{\alpha&HFF&}a bersedekah.
+Dialogue: 0,0:00:11.75,0:00:11.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya{\alpha&HFF&} bersedekah.
+Dialogue: 0,0:00:11.80,0:00:11.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya b{\alpha&HFF&}ersedekah.
+Dialogue: 0,0:00:11.90,0:00:11.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya be{\alpha&HFF&}rsedekah.
+Dialogue: 0,0:00:11.95,0:00:12.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya ber{\alpha&HFF&}sedekah.
+Dialogue: 0,0:00:12.00,0:00:12.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya bers{\alpha&HFF&}edekah.
+Dialogue: 0,0:00:12.05,0:00:12.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya berse{\alpha&HFF&}dekah.
+Dialogue: 0,0:00:12.10,0:00:12.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersed{\alpha&HFF&}ekah.
+Dialogue: 0,0:00:12.15,0:00:12.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersede{\alpha&HFF&}kah.
+Dialogue: 0,0:00:12.20,0:00:12.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedek{\alpha&HFF&}ah.
+Dialogue: 0,0:00:12.25,0:00:12.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedeka{\alpha&HFF&}h.
+Dialogue: 0,0:00:12.30,0:00:12.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah{\alpha&HFF&}.
+Dialogue: 0,0:00:12.35,0:00:15.37,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam menyeru kaum muslimin supaya bersedekah.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,U{\alpha&HFF&}mar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:15.75,0:00:15.80,Sub,,0,0,0,,Um{\alpha&HFF&}ar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:15.80,0:00:15.85,Sub,,0,0,0,,Uma{\alpha&HFF&}r bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:15.85,0:00:15.89,Sub,,0,0,0,,Umar{\alpha&HFF&} bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:15.89,0:00:15.99,Sub,,0,0,0,,Umar b{\alpha&HFF&}in al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:15.99,0:00:16.04,Sub,,0,0,0,,Umar bi{\alpha&HFF&}n al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.04,0:00:16.09,Sub,,0,0,0,,Umar bin{\alpha&HFF&} al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.09,0:00:16.18,Sub,,0,0,0,,Umar bin a{\alpha&HFF&}l-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.18,0:00:16.23,Sub,,0,0,0,,Umar bin al{\alpha&HFF&}-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.23,0:00:16.28,Sub,,0,0,0,,Umar bin al-{\alpha&HFF&}Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.28,0:00:16.33,Sub,,0,0,0,,Umar bin al-K{\alpha&HFF&}hattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.33,0:00:16.38,Sub,,0,0,0,,Umar bin al-Kh{\alpha&HFF&}attab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.38,0:00:16.43,Sub,,0,0,0,,Umar bin al-Kha{\alpha&HFF&}ttab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.43,0:00:16.47,Sub,,0,0,0,,Umar bin al-Khat{\alpha&HFF&}tab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.47,0:00:16.52,Sub,,0,0,0,,Umar bin al-Khatt{\alpha&HFF&}ab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.52,0:00:16.57,Sub,,0,0,0,,Umar bin al-Khatta{\alpha&HFF&}b datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.57,0:00:16.62,Sub,,0,0,0,,Umar bin al-Khattab{\alpha&HFF&} datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.62,0:00:16.72,Sub,,0,0,0,,Umar bin al-Khattab d{\alpha&HFF&}atang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.72,0:00:16.76,Sub,,0,0,0,,Umar bin al-Khattab da{\alpha&HFF&}tang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.76,0:00:16.81,Sub,,0,0,0,,Umar bin al-Khattab dat{\alpha&HFF&}ang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.81,0:00:16.86,Sub,,0,0,0,,Umar bin al-Khattab data{\alpha&HFF&}ng membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.86,0:00:16.91,Sub,,0,0,0,,Umar bin al-Khattab datan{\alpha&HFF&}g membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.91,0:00:16.96,Sub,,0,0,0,,Umar bin al-Khattab datang{\alpha&HFF&} membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:16.96,0:00:17.05,Sub,,0,0,0,,Umar bin al-Khattab datang m{\alpha&HFF&}embawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.05,0:00:17.10,Sub,,0,0,0,,Umar bin al-Khattab datang me{\alpha&HFF&}mbawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.10,0:00:17.15,Sub,,0,0,0,,Umar bin al-Khattab datang mem{\alpha&HFF&}bawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.15,0:00:17.20,Sub,,0,0,0,,Umar bin al-Khattab datang memb{\alpha&HFF&}awa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.20,0:00:17.25,Sub,,0,0,0,,Umar bin al-Khattab datang memba{\alpha&HFF&}wa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.25,0:00:17.30,Sub,,0,0,0,,Umar bin al-Khattab datang membaw{\alpha&HFF&}a separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.30,0:00:17.34,Sub,,0,0,0,,Umar bin al-Khattab datang membawa{\alpha&HFF&} separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.34,0:00:17.44,Sub,,0,0,0,,Umar bin al-Khattab datang membawa s{\alpha&HFF&}eparuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.44,0:00:17.49,Sub,,0,0,0,,Umar bin al-Khattab datang membawa se{\alpha&HFF&}paruh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.49,0:00:17.54,Sub,,0,0,0,,Umar bin al-Khattab datang membawa sep{\alpha&HFF&}aruh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.54,0:00:17.59,Sub,,0,0,0,,Umar bin al-Khattab datang membawa sepa{\alpha&HFF&}ruh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.59,0:00:17.63,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separ{\alpha&HFF&}uh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.63,0:00:17.68,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separu{\alpha&HFF&}h hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.68,0:00:17.73,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh{\alpha&HFF&} hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.73,0:00:17.83,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh h{\alpha&HFF&}artanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.83,0:00:17.88,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh ha{\alpha&HFF&}rtanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.88,0:00:17.93,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh har{\alpha&HFF&}tanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.93,0:00:17.97,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hart{\alpha&HFF&}anya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:17.97,0:00:18.02,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh harta{\alpha&HFF&}nya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.02,0:00:18.07,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartan{\alpha&HFF&}ya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.07,0:00:18.12,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartany{\alpha&HFF&}a, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.12,0:00:18.17,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya{\alpha&HFF&}, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.17,0:00:18.22,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya,{\alpha&HFF&} berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.22,0:00:18.31,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, b{\alpha&HFF&}erharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.31,0:00:18.36,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, be{\alpha&HFF&}rharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.36,0:00:18.41,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, ber{\alpha&HFF&}harap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.41,0:00:18.46,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berh{\alpha&HFF&}arap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.46,0:00:18.51,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berha{\alpha&HFF&}rap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.51,0:00:18.55,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berhar{\alpha&HFF&}ap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.55,0:00:18.60,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berhara{\alpha&HFF&}p dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.60,0:00:18.65,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap{\alpha&HFF&} dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.65,0:00:18.75,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap d{\alpha&HFF&}apat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.75,0:00:18.80,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap da{\alpha&HFF&}pat mendahului Abu Bakar.
+Dialogue: 0,0:00:18.80,0:00:18.84,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dap{\alpha&HFF&}at mendahului Abu Bakar.
+Dialogue: 0,0:00:18.84,0:00:18.89,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapa{\alpha&HFF&}t mendahului Abu Bakar.
+Dialogue: 0,0:00:18.89,0:00:18.94,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat{\alpha&HFF&} mendahului Abu Bakar.
+Dialogue: 0,0:00:18.94,0:00:19.04,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat m{\alpha&HFF&}endahului Abu Bakar.
+Dialogue: 0,0:00:19.04,0:00:19.09,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat me{\alpha&HFF&}ndahului Abu Bakar.
+Dialogue: 0,0:00:19.09,0:00:19.13,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat men{\alpha&HFF&}dahului Abu Bakar.
+Dialogue: 0,0:00:19.13,0:00:19.18,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mend{\alpha&HFF&}ahului Abu Bakar.
+Dialogue: 0,0:00:19.18,0:00:19.23,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat menda{\alpha&HFF&}hului Abu Bakar.
+Dialogue: 0,0:00:19.23,0:00:19.28,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendah{\alpha&HFF&}ului Abu Bakar.
+Dialogue: 0,0:00:19.28,0:00:19.33,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahu{\alpha&HFF&}lui Abu Bakar.
+Dialogue: 0,0:00:19.33,0:00:19.38,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahul{\alpha&HFF&}ui Abu Bakar.
+Dialogue: 0,0:00:19.38,0:00:19.42,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahulu{\alpha&HFF&}i Abu Bakar.
+Dialogue: 0,0:00:19.42,0:00:19.47,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului{\alpha&HFF&} Abu Bakar.
+Dialogue: 0,0:00:19.47,0:00:19.57,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului A{\alpha&HFF&}bu Bakar.
+Dialogue: 0,0:00:19.57,0:00:19.62,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Ab{\alpha&HFF&}u Bakar.
+Dialogue: 0,0:00:19.62,0:00:19.67,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu{\alpha&HFF&} Bakar.
+Dialogue: 0,0:00:19.67,0:00:19.76,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu B{\alpha&HFF&}akar.
+Dialogue: 0,0:00:19.76,0:00:19.81,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Ba{\alpha&HFF&}kar.
+Dialogue: 0,0:00:19.81,0:00:19.86,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bak{\alpha&HFF&}ar.
+Dialogue: 0,0:00:19.86,0:00:19.91,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Baka{\alpha&HFF&}r.
+Dialogue: 0,0:00:19.91,0:00:19.96,Sub,,0,0,0,,Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar{\alpha&HFF&}.
+Dialogue: 0,0:00:19.96,0:00:22.16,Sub,,0,0,0,,{\fad(0,180)}Umar bin al-Khattab datang membawa separuh hartanya, berharap dapat mendahului Abu Bakar.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,A{\alpha&HFF&}bu Bakar datang membawa seluruh hartanya.
+Dialogue: 0,0:00:22.95,0:00:22.99,Sub,,0,0,0,,Ab{\alpha&HFF&}u Bakar datang membawa seluruh hartanya.
+Dialogue: 0,0:00:22.99,0:00:23.04,Sub,,0,0,0,,Abu{\alpha&HFF&} Bakar datang membawa seluruh hartanya.
+Dialogue: 0,0:00:23.04,0:00:23.13,Sub,,0,0,0,,Abu B{\alpha&HFF&}akar datang membawa seluruh hartanya.
+Dialogue: 0,0:00:23.13,0:00:23.17,Sub,,0,0,0,,Abu Ba{\alpha&HFF&}kar datang membawa seluruh hartanya.
+Dialogue: 0,0:00:23.17,0:00:23.22,Sub,,0,0,0,,Abu Bak{\alpha&HFF&}ar datang membawa seluruh hartanya.
+Dialogue: 0,0:00:23.22,0:00:23.26,Sub,,0,0,0,,Abu Baka{\alpha&HFF&}r datang membawa seluruh hartanya.
+Dialogue: 0,0:00:23.26,0:00:23.31,Sub,,0,0,0,,Abu Bakar{\alpha&HFF&} datang membawa seluruh hartanya.
+Dialogue: 0,0:00:23.31,0:00:23.40,Sub,,0,0,0,,Abu Bakar d{\alpha&HFF&}atang membawa seluruh hartanya.
+Dialogue: 0,0:00:23.40,0:00:23.44,Sub,,0,0,0,,Abu Bakar da{\alpha&HFF&}tang membawa seluruh hartanya.
+Dialogue: 0,0:00:23.44,0:00:23.49,Sub,,0,0,0,,Abu Bakar dat{\alpha&HFF&}ang membawa seluruh hartanya.
+Dialogue: 0,0:00:23.49,0:00:23.54,Sub,,0,0,0,,Abu Bakar data{\alpha&HFF&}ng membawa seluruh hartanya.
+Dialogue: 0,0:00:23.54,0:00:23.58,Sub,,0,0,0,,Abu Bakar datan{\alpha&HFF&}g membawa seluruh hartanya.
+Dialogue: 0,0:00:23.58,0:00:23.63,Sub,,0,0,0,,Abu Bakar datang{\alpha&HFF&} membawa seluruh hartanya.
+Dialogue: 0,0:00:23.63,0:00:23.72,Sub,,0,0,0,,Abu Bakar datang m{\alpha&HFF&}embawa seluruh hartanya.
+Dialogue: 0,0:00:23.72,0:00:23.76,Sub,,0,0,0,,Abu Bakar datang me{\alpha&HFF&}mbawa seluruh hartanya.
+Dialogue: 0,0:00:23.76,0:00:23.81,Sub,,0,0,0,,Abu Bakar datang mem{\alpha&HFF&}bawa seluruh hartanya.
+Dialogue: 0,0:00:23.81,0:00:23.85,Sub,,0,0,0,,Abu Bakar datang memb{\alpha&HFF&}awa seluruh hartanya.
+Dialogue: 0,0:00:23.85,0:00:23.90,Sub,,0,0,0,,Abu Bakar datang memba{\alpha&HFF&}wa seluruh hartanya.
+Dialogue: 0,0:00:23.90,0:00:23.94,Sub,,0,0,0,,Abu Bakar datang membaw{\alpha&HFF&}a seluruh hartanya.
+Dialogue: 0,0:00:23.94,0:00:23.99,Sub,,0,0,0,,Abu Bakar datang membawa{\alpha&HFF&} seluruh hartanya.
+Dialogue: 0,0:00:23.99,0:00:24.08,Sub,,0,0,0,,Abu Bakar datang membawa s{\alpha&HFF&}eluruh hartanya.
+Dialogue: 0,0:00:24.08,0:00:24.13,Sub,,0,0,0,,Abu Bakar datang membawa se{\alpha&HFF&}luruh hartanya.
+Dialogue: 0,0:00:24.13,0:00:24.17,Sub,,0,0,0,,Abu Bakar datang membawa sel{\alpha&HFF&}uruh hartanya.
+Dialogue: 0,0:00:24.17,0:00:24.22,Sub,,0,0,0,,Abu Bakar datang membawa selu{\alpha&HFF&}ruh hartanya.
+Dialogue: 0,0:00:24.22,0:00:24.26,Sub,,0,0,0,,Abu Bakar datang membawa selur{\alpha&HFF&}uh hartanya.
+Dialogue: 0,0:00:24.26,0:00:24.31,Sub,,0,0,0,,Abu Bakar datang membawa seluru{\alpha&HFF&}h hartanya.
+Dialogue: 0,0:00:24.31,0:00:24.35,Sub,,0,0,0,,Abu Bakar datang membawa seluruh{\alpha&HFF&} hartanya.
+Dialogue: 0,0:00:24.35,0:00:24.44,Sub,,0,0,0,,Abu Bakar datang membawa seluruh h{\alpha&HFF&}artanya.
+Dialogue: 0,0:00:24.44,0:00:24.49,Sub,,0,0,0,,Abu Bakar datang membawa seluruh ha{\alpha&HFF&}rtanya.
+Dialogue: 0,0:00:24.49,0:00:24.53,Sub,,0,0,0,,Abu Bakar datang membawa seluruh har{\alpha&HFF&}tanya.
+Dialogue: 0,0:00:24.53,0:00:24.58,Sub,,0,0,0,,Abu Bakar datang membawa seluruh hart{\alpha&HFF&}anya.
+Dialogue: 0,0:00:24.58,0:00:24.63,Sub,,0,0,0,,Abu Bakar datang membawa seluruh harta{\alpha&HFF&}nya.
+Dialogue: 0,0:00:24.63,0:00:24.67,Sub,,0,0,0,,Abu Bakar datang membawa seluruh hartan{\alpha&HFF&}ya.
+Dialogue: 0,0:00:24.67,0:00:24.72,Sub,,0,0,0,,Abu Bakar datang membawa seluruh hartany{\alpha&HFF&}a.
+Dialogue: 0,0:00:24.72,0:00:24.76,Sub,,0,0,0,,Abu Bakar datang membawa seluruh hartanya{\alpha&HFF&}.
+Dialogue: 0,0:00:24.76,0:00:26.54,Sub,,0,0,0,,{\fad(0,180)}Abu Bakar datang membawa seluruh hartanya.
+Dialogue: 0,0:00:30.10,0:00:30.14,Sub,,0,0,0,,A{\alpha&HFF&}pabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.14,0:00:30.18,Sub,,0,0,0,,Ap{\alpha&HFF&}abila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.18,0:00:30.21,Sub,,0,0,0,,Apa{\alpha&HFF&}bila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.21,0:00:30.25,Sub,,0,0,0,,Apab{\alpha&HFF&}ila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.25,0:00:30.29,Sub,,0,0,0,,Apabi{\alpha&HFF&}la ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.29,0:00:30.33,Sub,,0,0,0,,Apabil{\alpha&HFF&}a ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.33,0:00:30.37,Sub,,0,0,0,,Apabila{\alpha&HFF&} ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.37,0:00:30.44,Sub,,0,0,0,,Apabila d{\alpha&HFF&}itanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.44,0:00:30.48,Sub,,0,0,0,,Apabila di{\alpha&HFF&}tanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.48,0:00:30.52,Sub,,0,0,0,,Apabila dit{\alpha&HFF&}anya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.52,0:00:30.56,Sub,,0,0,0,,Apabila dita{\alpha&HFF&}nya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.56,0:00:30.60,Sub,,0,0,0,,Apabila ditan{\alpha&HFF&}ya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.60,0:00:30.63,Sub,,0,0,0,,Apabila ditany{\alpha&HFF&}a apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.63,0:00:30.67,Sub,,0,0,0,,Apabila ditanya{\alpha&HFF&} apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.67,0:00:30.75,Sub,,0,0,0,,Apabila ditanya a{\alpha&HFF&}pa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.75,0:00:30.79,Sub,,0,0,0,,Apabila ditanya ap{\alpha&HFF&}a yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.79,0:00:30.82,Sub,,0,0,0,,Apabila ditanya apa{\alpha&HFF&} yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.82,0:00:30.90,Sub,,0,0,0,,Apabila ditanya apa y{\alpha&HFF&}ang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.90,0:00:30.94,Sub,,0,0,0,,Apabila ditanya apa ya{\alpha&HFF&}ng ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.94,0:00:30.98,Sub,,0,0,0,,Apabila ditanya apa yan{\alpha&HFF&}g ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:30.98,0:00:31.02,Sub,,0,0,0,,Apabila ditanya apa yang{\alpha&HFF&} ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.02,0:00:31.09,Sub,,0,0,0,,Apabila ditanya apa yang d{\alpha&HFF&}itinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.09,0:00:31.13,Sub,,0,0,0,,Apabila ditanya apa yang di{\alpha&HFF&}tinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.13,0:00:31.17,Sub,,0,0,0,,Apabila ditanya apa yang dit{\alpha&HFF&}inggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.17,0:00:31.21,Sub,,0,0,0,,Apabila ditanya apa yang diti{\alpha&HFF&}nggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.21,0:00:31.24,Sub,,0,0,0,,Apabila ditanya apa yang ditin{\alpha&HFF&}ggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.24,0:00:31.28,Sub,,0,0,0,,Apabila ditanya apa yang diting{\alpha&HFF&}galkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.28,0:00:31.32,Sub,,0,0,0,,Apabila ditanya apa yang ditingg{\alpha&HFF&}alkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.32,0:00:31.36,Sub,,0,0,0,,Apabila ditanya apa yang ditingga{\alpha&HFF&}lkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.36,0:00:31.40,Sub,,0,0,0,,Apabila ditanya apa yang ditinggal{\alpha&HFF&}kan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.40,0:00:31.44,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalk{\alpha&HFF&}an untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.44,0:00:31.47,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalka{\alpha&HFF&}n untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.47,0:00:31.51,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan{\alpha&HFF&} untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.51,0:00:31.59,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan u{\alpha&HFF&}ntuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.59,0:00:31.63,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan un{\alpha&HFF&}tuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.63,0:00:31.66,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan unt{\alpha&HFF&}uk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.66,0:00:31.70,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untu{\alpha&HFF&}k keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.70,0:00:31.74,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk{\alpha&HFF&} keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.74,0:00:31.82,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk k{\alpha&HFF&}eluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.82,0:00:31.85,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk ke{\alpha&HFF&}luarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.85,0:00:31.89,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk kel{\alpha&HFF&}uarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.89,0:00:31.93,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk kelu{\alpha&HFF&}arganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.93,0:00:31.97,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk kelua{\alpha&HFF&}rganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:31.97,0:00:32.01,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluar{\alpha&HFF&}ganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.01,0:00:32.05,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarg{\alpha&HFF&}anya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.05,0:00:32.08,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarga{\alpha&HFF&}nya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.08,0:00:32.12,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluargan{\alpha&HFF&}ya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.12,0:00:32.16,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluargany{\alpha&HFF&}a, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.16,0:00:32.20,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya{\alpha&HFF&}, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.20,0:00:32.24,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya,{\alpha&HFF&} dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.24,0:00:32.31,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, d{\alpha&HFF&}ia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.31,0:00:32.35,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, di{\alpha&HFF&}a menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.35,0:00:32.39,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia{\alpha&HFF&} menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.39,0:00:32.47,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia m{\alpha&HFF&}enjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.47,0:00:32.50,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia me{\alpha&HFF&}njawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.50,0:00:32.54,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia men{\alpha&HFF&}jawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.54,0:00:32.58,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menj{\alpha&HFF&}awab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.58,0:00:32.62,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menja{\alpha&HFF&}wab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.62,0:00:32.66,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjaw{\alpha&HFF&}ab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.66,0:00:32.69,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawa{\alpha&HFF&}b: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.69,0:00:32.73,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab{\alpha&HFF&}: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.73,0:00:32.77,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab:{\alpha&HFF&} Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.77,0:00:32.85,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: A{\alpha&HFF&}ku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.85,0:00:32.88,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Ak{\alpha&HFF&}u tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.88,0:00:32.92,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku{\alpha&HFF&} tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:32.92,0:00:33.00,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku t{\alpha&HFF&}inggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.00,0:00:33.04,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku ti{\alpha&HFF&}nggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.04,0:00:33.08,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tin{\alpha&HFF&}ggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.08,0:00:33.11,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku ting{\alpha&HFF&}galkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.11,0:00:33.15,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tingg{\alpha&HFF&}alkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.15,0:00:33.19,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tingga{\alpha&HFF&}lkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.19,0:00:33.23,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggal{\alpha&HFF&}kan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.23,0:00:33.27,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalk{\alpha&HFF&}an untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.27,0:00:33.30,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalka{\alpha&HFF&}n untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.30,0:00:33.34,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan{\alpha&HFF&} untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.34,0:00:33.42,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan u{\alpha&HFF&}ntuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.42,0:00:33.46,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan un{\alpha&HFF&}tuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.46,0:00:33.50,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan unt{\alpha&HFF&}uk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.50,0:00:33.53,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untu{\alpha&HFF&}k mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.53,0:00:33.57,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk{\alpha&HFF&} mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.57,0:00:33.65,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk m{\alpha&HFF&}ereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.65,0:00:33.69,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk me{\alpha&HFF&}reka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.69,0:00:33.72,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mer{\alpha&HFF&}eka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.72,0:00:33.76,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mere{\alpha&HFF&}ka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.76,0:00:33.80,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk merek{\alpha&HFF&}a Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.80,0:00:33.84,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka{\alpha&HFF&} Allah dan Rasul-Nya.
+Dialogue: 0,0:00:33.84,0:00:33.91,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka A{\alpha&HFF&}llah dan Rasul-Nya.
+Dialogue: 0,0:00:33.91,0:00:33.95,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Al{\alpha&HFF&}lah dan Rasul-Nya.
+Dialogue: 0,0:00:33.95,0:00:33.99,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka All{\alpha&HFF&}ah dan Rasul-Nya.
+Dialogue: 0,0:00:33.99,0:00:34.03,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Alla{\alpha&HFF&}h dan Rasul-Nya.
+Dialogue: 0,0:00:34.03,0:00:34.07,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah{\alpha&HFF&} dan Rasul-Nya.
+Dialogue: 0,0:00:34.07,0:00:34.14,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah d{\alpha&HFF&}an Rasul-Nya.
+Dialogue: 0,0:00:34.14,0:00:34.18,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah da{\alpha&HFF&}n Rasul-Nya.
+Dialogue: 0,0:00:34.18,0:00:34.22,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan{\alpha&HFF&} Rasul-Nya.
+Dialogue: 0,0:00:34.22,0:00:34.30,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan R{\alpha&HFF&}asul-Nya.
+Dialogue: 0,0:00:34.30,0:00:34.33,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Ra{\alpha&HFF&}sul-Nya.
+Dialogue: 0,0:00:34.33,0:00:34.37,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Ras{\alpha&HFF&}ul-Nya.
+Dialogue: 0,0:00:34.37,0:00:34.41,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasu{\alpha&HFF&}l-Nya.
+Dialogue: 0,0:00:34.41,0:00:34.45,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul{\alpha&HFF&}-Nya.
+Dialogue: 0,0:00:34.45,0:00:34.49,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-{\alpha&HFF&}Nya.
+Dialogue: 0,0:00:34.49,0:00:34.53,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-N{\alpha&HFF&}ya.
+Dialogue: 0,0:00:34.53,0:00:34.56,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Ny{\alpha&HFF&}a.
+Dialogue: 0,0:00:34.56,0:00:34.60,Sub,,0,0,0,,Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya{\alpha&HFF&}.
+Dialogue: 0,0:00:34.60,0:00:36.84,Sub,,0,0,0,,{\fad(0,180)}Apabila ditanya apa yang ditinggalkan untuk keluarganya, dia menjawab: Aku tinggalkan untuk mereka Allah dan Rasul-Nya.
+Dialogue: 0,0:00:37.30,0:00:37.34,Sub,,0,0,0,,U{\alpha&HFF&}mar berkata: Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.34,0:00:37.39,Sub,,0,0,0,,Um{\alpha&HFF&}ar berkata: Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.39,0:00:37.43,Sub,,0,0,0,,Uma{\alpha&HFF&}r berkata: Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.43,0:00:37.47,Sub,,0,0,0,,Umar{\alpha&HFF&} berkata: Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.47,0:00:37.56,Sub,,0,0,0,,Umar b{\alpha&HFF&}erkata: Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.56,0:00:37.60,Sub,,0,0,0,,Umar be{\alpha&HFF&}rkata: Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.60,0:00:37.64,Sub,,0,0,0,,Umar ber{\alpha&HFF&}kata: Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.64,0:00:37.69,Sub,,0,0,0,,Umar berk{\alpha&HFF&}ata: Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.69,0:00:37.73,Sub,,0,0,0,,Umar berka{\alpha&HFF&}ta: Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.73,0:00:37.77,Sub,,0,0,0,,Umar berkat{\alpha&HFF&}a: Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.77,0:00:37.82,Sub,,0,0,0,,Umar berkata{\alpha&HFF&}: Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.82,0:00:37.86,Sub,,0,0,0,,Umar berkata:{\alpha&HFF&} Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.86,0:00:37.95,Sub,,0,0,0,,Umar berkata: A{\alpha&HFF&}ku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.95,0:00:37.99,Sub,,0,0,0,,Umar berkata: Ak{\alpha&HFF&}u tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:37.99,0:00:38.03,Sub,,0,0,0,,Umar berkata: Aku{\alpha&HFF&} tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.03,0:00:38.12,Sub,,0,0,0,,Umar berkata: Aku t{\alpha&HFF&}idak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.12,0:00:38.16,Sub,,0,0,0,,Umar berkata: Aku ti{\alpha&HFF&}dak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.16,0:00:38.20,Sub,,0,0,0,,Umar berkata: Aku tid{\alpha&HFF&}ak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.20,0:00:38.25,Sub,,0,0,0,,Umar berkata: Aku tida{\alpha&HFF&}k akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.25,0:00:38.29,Sub,,0,0,0,,Umar berkata: Aku tidak{\alpha&HFF&} akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.29,0:00:38.38,Sub,,0,0,0,,Umar berkata: Aku tidak a{\alpha&HFF&}kan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.38,0:00:38.42,Sub,,0,0,0,,Umar berkata: Aku tidak ak{\alpha&HFF&}an dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.42,0:00:38.46,Sub,,0,0,0,,Umar berkata: Aku tidak aka{\alpha&HFF&}n dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.46,0:00:38.51,Sub,,0,0,0,,Umar berkata: Aku tidak akan{\alpha&HFF&} dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.51,0:00:38.59,Sub,,0,0,0,,Umar berkata: Aku tidak akan d{\alpha&HFF&}apat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.59,0:00:38.64,Sub,,0,0,0,,Umar berkata: Aku tidak akan da{\alpha&HFF&}pat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.64,0:00:38.68,Sub,,0,0,0,,Umar berkata: Aku tidak akan dap{\alpha&HFF&}at mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.68,0:00:38.72,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapa{\alpha&HFF&}t mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.72,0:00:38.76,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat{\alpha&HFF&} mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.76,0:00:38.85,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat m{\alpha&HFF&}endahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.85,0:00:38.89,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat me{\alpha&HFF&}ndahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.89,0:00:38.94,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat men{\alpha&HFF&}dahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.94,0:00:38.98,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mend{\alpha&HFF&}ahuluinya dalam kebaikan.
+Dialogue: 0,0:00:38.98,0:00:39.02,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat menda{\alpha&HFF&}huluinya dalam kebaikan.
+Dialogue: 0,0:00:39.02,0:00:39.07,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendah{\alpha&HFF&}uluinya dalam kebaikan.
+Dialogue: 0,0:00:39.07,0:00:39.11,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahu{\alpha&HFF&}luinya dalam kebaikan.
+Dialogue: 0,0:00:39.11,0:00:39.15,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahul{\alpha&HFF&}uinya dalam kebaikan.
+Dialogue: 0,0:00:39.15,0:00:39.20,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahulu{\alpha&HFF&}inya dalam kebaikan.
+Dialogue: 0,0:00:39.20,0:00:39.24,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahului{\alpha&HFF&}nya dalam kebaikan.
+Dialogue: 0,0:00:39.24,0:00:39.28,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluin{\alpha&HFF&}ya dalam kebaikan.
+Dialogue: 0,0:00:39.28,0:00:39.33,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluiny{\alpha&HFF&}a dalam kebaikan.
+Dialogue: 0,0:00:39.33,0:00:39.37,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya{\alpha&HFF&} dalam kebaikan.
+Dialogue: 0,0:00:39.37,0:00:39.45,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya d{\alpha&HFF&}alam kebaikan.
+Dialogue: 0,0:00:39.45,0:00:39.50,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya da{\alpha&HFF&}lam kebaikan.
+Dialogue: 0,0:00:39.50,0:00:39.54,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya dal{\alpha&HFF&}am kebaikan.
+Dialogue: 0,0:00:39.54,0:00:39.58,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya dala{\alpha&HFF&}m kebaikan.
+Dialogue: 0,0:00:39.58,0:00:39.63,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya dalam{\alpha&HFF&} kebaikan.
+Dialogue: 0,0:00:39.63,0:00:39.71,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya dalam k{\alpha&HFF&}ebaikan.
+Dialogue: 0,0:00:39.71,0:00:39.76,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya dalam ke{\alpha&HFF&}baikan.
+Dialogue: 0,0:00:39.76,0:00:39.80,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya dalam keb{\alpha&HFF&}aikan.
+Dialogue: 0,0:00:39.80,0:00:39.84,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya dalam keba{\alpha&HFF&}ikan.
+Dialogue: 0,0:00:39.84,0:00:39.89,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya dalam kebai{\alpha&HFF&}kan.
+Dialogue: 0,0:00:39.89,0:00:39.93,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya dalam kebaik{\alpha&HFF&}an.
+Dialogue: 0,0:00:39.93,0:00:39.97,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya dalam kebaika{\alpha&HFF&}n.
+Dialogue: 0,0:00:39.97,0:00:40.01,Sub,,0,0,0,,Umar berkata: Aku tidak akan dapat mendahuluinya dalam kebaikan{\alpha&HFF&}.
+Dialogue: 0,0:00:40.01,0:00:41.94,Sub,,0,0,0,,{\fad(0,180)}Umar berkata: Aku tidak akan dapat mendahuluinya dalam kebaikan.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,A{\alpha&HFF&}ku tinggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Ak{\alpha&HFF&}u tinggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Aku{\alpha&HFF&} tinggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:44.70,0:00:44.80,Sub,,0,0,0,,Aku t{\alpha&HFF&}inggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:44.80,0:00:44.85,Sub,,0,0,0,,Aku ti{\alpha&HFF&}nggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:44.85,0:00:44.90,Sub,,0,0,0,,Aku tin{\alpha&HFF&}ggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:44.90,0:00:44.95,Sub,,0,0,0,,Aku ting{\alpha&HFF&}galkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:44.95,0:00:45.00,Sub,,0,0,0,,Aku tingg{\alpha&HFF&}alkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.00,0:00:45.05,Sub,,0,0,0,,Aku tingga{\alpha&HFF&}lkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.05,0:00:45.10,Sub,,0,0,0,,Aku tinggal{\alpha&HFF&}kan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.10,0:00:45.15,Sub,,0,0,0,,Aku tinggalk{\alpha&HFF&}an untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.15,0:00:45.20,Sub,,0,0,0,,Aku tinggalka{\alpha&HFF&}n untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.20,0:00:45.25,Sub,,0,0,0,,Aku tinggalkan{\alpha&HFF&} untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.25,0:00:45.35,Sub,,0,0,0,,Aku tinggalkan u{\alpha&HFF&}ntuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.35,0:00:45.40,Sub,,0,0,0,,Aku tinggalkan un{\alpha&HFF&}tuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.40,0:00:45.45,Sub,,0,0,0,,Aku tinggalkan unt{\alpha&HFF&}uk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.45,0:00:45.50,Sub,,0,0,0,,Aku tinggalkan untu{\alpha&HFF&}k mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.50,0:00:45.55,Sub,,0,0,0,,Aku tinggalkan untuk{\alpha&HFF&} mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.55,0:00:45.65,Sub,,0,0,0,,Aku tinggalkan untuk m{\alpha&HFF&}ereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.65,0:00:45.70,Sub,,0,0,0,,Aku tinggalkan untuk me{\alpha&HFF&}reka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.70,0:00:45.75,Sub,,0,0,0,,Aku tinggalkan untuk mer{\alpha&HFF&}eka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.75,0:00:45.80,Sub,,0,0,0,,Aku tinggalkan untuk mere{\alpha&HFF&}ka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,Aku tinggalkan untuk merek{\alpha&HFF&}a Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.85,0:00:45.90,Sub,,0,0,0,,Aku tinggalkan untuk mereka{\alpha&HFF&} Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:45.90,0:00:46.00,Sub,,0,0,0,,Aku tinggalkan untuk mereka A{\alpha&HFF&}llah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.00,0:00:46.05,Sub,,0,0,0,,Aku tinggalkan untuk mereka Al{\alpha&HFF&}lah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.05,0:00:46.10,Sub,,0,0,0,,Aku tinggalkan untuk mereka All{\alpha&HFF&}ah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.10,0:00:46.15,Sub,,0,0,0,,Aku tinggalkan untuk mereka Alla{\alpha&HFF&}h dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah{\alpha&HFF&} dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.20,0:00:46.30,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah d{\alpha&HFF&}an Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.30,0:00:46.35,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah da{\alpha&HFF&}n Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.35,0:00:46.40,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan{\alpha&HFF&} Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.40,0:00:46.50,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan R{\alpha&HFF&}asul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.50,0:00:46.55,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Ra{\alpha&HFF&}sul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.55,0:00:46.60,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Ras{\alpha&HFF&}ul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.60,0:00:46.65,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasu{\alpha&HFF&}l-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.65,0:00:46.70,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul{\alpha&HFF&}-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.70,0:00:46.75,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-{\alpha&HFF&}Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.75,0:00:46.80,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-N{\alpha&HFF&}ya. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.80,0:00:46.85,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Ny{\alpha&HFF&}a. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.85,0:00:46.90,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya{\alpha&HFF&}. Riwayat Tirmizi.
+Dialogue: 0,0:00:46.90,0:00:46.95,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya.{\alpha&HFF&} Riwayat Tirmizi.
+Dialogue: 0,0:00:46.95,0:00:47.05,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. R{\alpha&HFF&}iwayat Tirmizi.
+Dialogue: 0,0:00:47.05,0:00:47.10,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Ri{\alpha&HFF&}wayat Tirmizi.
+Dialogue: 0,0:00:47.10,0:00:47.15,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riw{\alpha&HFF&}ayat Tirmizi.
+Dialogue: 0,0:00:47.15,0:00:47.20,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riwa{\alpha&HFF&}yat Tirmizi.
+Dialogue: 0,0:00:47.20,0:00:47.25,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riway{\alpha&HFF&}at Tirmizi.
+Dialogue: 0,0:00:47.25,0:00:47.30,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riwaya{\alpha&HFF&}t Tirmizi.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riwayat{\alpha&HFF&} Tirmizi.
+Dialogue: 0,0:00:47.35,0:00:47.45,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riwayat T{\alpha&HFF&}irmizi.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Ti{\alpha&HFF&}rmizi.
+Dialogue: 0,0:00:47.50,0:00:47.55,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Tir{\alpha&HFF&}mizi.
+Dialogue: 0,0:00:47.55,0:00:47.60,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirm{\alpha&HFF&}izi.
+Dialogue: 0,0:00:47.60,0:00:47.65,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmi{\alpha&HFF&}zi.
+Dialogue: 0,0:00:47.65,0:00:47.70,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmiz{\alpha&HFF&}i.
+Dialogue: 0,0:00:47.70,0:00:47.75,Sub,,0,0,0,,Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi{\alpha&HFF&}.
+Dialogue: 0,0:00:47.75,0:00:50.55,Sub,,0,0,0,,{\fad(0,180)}Aku tinggalkan untuk mereka Allah dan Rasul-Nya. Riwayat Tirmizi.
+Dialogue: 0,0:00:54.35,0:00:54.40,Sub,,0,0,0,,B{\alpha&HFF&}erlumba-lumbalah dalam kebaikan.
+Dialogue: 0,0:00:54.40,0:00:54.45,Sub,,0,0,0,,Be{\alpha&HFF&}rlumba-lumbalah dalam kebaikan.
+Dialogue: 0,0:00:54.45,0:00:54.50,Sub,,0,0,0,,Ber{\alpha&HFF&}lumba-lumbalah dalam kebaikan.
+Dialogue: 0,0:00:54.50,0:00:54.55,Sub,,0,0,0,,Berl{\alpha&HFF&}umba-lumbalah dalam kebaikan.
+Dialogue: 0,0:00:54.55,0:00:54.60,Sub,,0,0,0,,Berlu{\alpha&HFF&}mba-lumbalah dalam kebaikan.
+Dialogue: 0,0:00:54.60,0:00:54.65,Sub,,0,0,0,,Berlum{\alpha&HFF&}ba-lumbalah dalam kebaikan.
+Dialogue: 0,0:00:54.65,0:00:54.70,Sub,,0,0,0,,Berlumb{\alpha&HFF&}a-lumbalah dalam kebaikan.
+Dialogue: 0,0:00:54.70,0:00:54.75,Sub,,0,0,0,,Berlumba{\alpha&HFF&}-lumbalah dalam kebaikan.
+Dialogue: 0,0:00:54.75,0:00:54.80,Sub,,0,0,0,,Berlumba-{\alpha&HFF&}lumbalah dalam kebaikan.
+Dialogue: 0,0:00:54.80,0:00:54.85,Sub,,0,0,0,,Berlumba-l{\alpha&HFF&}umbalah dalam kebaikan.
+Dialogue: 0,0:00:54.85,0:00:54.90,Sub,,0,0,0,,Berlumba-lu{\alpha&HFF&}mbalah dalam kebaikan.
+Dialogue: 0,0:00:54.90,0:00:54.95,Sub,,0,0,0,,Berlumba-lum{\alpha&HFF&}balah dalam kebaikan.
+Dialogue: 0,0:00:54.95,0:00:55.00,Sub,,0,0,0,,Berlumba-lumb{\alpha&HFF&}alah dalam kebaikan.
+Dialogue: 0,0:00:55.00,0:00:55.05,Sub,,0,0,0,,Berlumba-lumba{\alpha&HFF&}lah dalam kebaikan.
+Dialogue: 0,0:00:55.05,0:00:55.10,Sub,,0,0,0,,Berlumba-lumbal{\alpha&HFF&}ah dalam kebaikan.
+Dialogue: 0,0:00:55.10,0:00:55.15,Sub,,0,0,0,,Berlumba-lumbala{\alpha&HFF&}h dalam kebaikan.
+Dialogue: 0,0:00:55.15,0:00:55.20,Sub,,0,0,0,,Berlumba-lumbalah{\alpha&HFF&} dalam kebaikan.
+Dialogue: 0,0:00:55.20,0:00:55.30,Sub,,0,0,0,,Berlumba-lumbalah d{\alpha&HFF&}alam kebaikan.
+Dialogue: 0,0:00:55.30,0:00:55.35,Sub,,0,0,0,,Berlumba-lumbalah da{\alpha&HFF&}lam kebaikan.
+Dialogue: 0,0:00:55.35,0:00:55.40,Sub,,0,0,0,,Berlumba-lumbalah dal{\alpha&HFF&}am kebaikan.
+Dialogue: 0,0:00:55.40,0:00:55.45,Sub,,0,0,0,,Berlumba-lumbalah dala{\alpha&HFF&}m kebaikan.
+Dialogue: 0,0:00:55.45,0:00:55.50,Sub,,0,0,0,,Berlumba-lumbalah dalam{\alpha&HFF&} kebaikan.
+Dialogue: 0,0:00:55.50,0:00:55.60,Sub,,0,0,0,,Berlumba-lumbalah dalam k{\alpha&HFF&}ebaikan.
+Dialogue: 0,0:00:55.60,0:00:55.65,Sub,,0,0,0,,Berlumba-lumbalah dalam ke{\alpha&HFF&}baikan.
+Dialogue: 0,0:00:55.65,0:00:55.70,Sub,,0,0,0,,Berlumba-lumbalah dalam keb{\alpha&HFF&}aikan.
+Dialogue: 0,0:00:55.70,0:00:55.75,Sub,,0,0,0,,Berlumba-lumbalah dalam keba{\alpha&HFF&}ikan.
+Dialogue: 0,0:00:55.75,0:00:55.80,Sub,,0,0,0,,Berlumba-lumbalah dalam kebai{\alpha&HFF&}kan.
+Dialogue: 0,0:00:55.80,0:00:55.85,Sub,,0,0,0,,Berlumba-lumbalah dalam kebaik{\alpha&HFF&}an.
+Dialogue: 0,0:00:55.85,0:00:55.90,Sub,,0,0,0,,Berlumba-lumbalah dalam kebaika{\alpha&HFF&}n.
+Dialogue: 0,0:00:55.90,0:00:55.95,Sub,,0,0,0,,Berlumba-lumbalah dalam kebaikan{\alpha&HFF&}.
+Dialogue: 0,0:00:55.95,0:00:57.82,Sub,,0,0,0,,{\fad(0,180)}Berlumba-lumbalah dalam kebaikan.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

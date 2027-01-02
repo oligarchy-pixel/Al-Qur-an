@@ -1,0 +1,662 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.14,Sub,,0,0,0,,T{\alpha&HFF&}iga ratus tiga belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.14,0:00:00.18,Sub,,0,0,0,,Ti{\alpha&HFF&}ga ratus tiga belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.18,0:00:00.22,Sub,,0,0,0,,Tig{\alpha&HFF&}a ratus tiga belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.22,0:00:00.26,Sub,,0,0,0,,Tiga{\alpha&HFF&} ratus tiga belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.26,0:00:00.34,Sub,,0,0,0,,Tiga r{\alpha&HFF&}atus tiga belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.34,0:00:00.38,Sub,,0,0,0,,Tiga ra{\alpha&HFF&}tus tiga belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.38,0:00:00.42,Sub,,0,0,0,,Tiga rat{\alpha&HFF&}us tiga belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.42,0:00:00.46,Sub,,0,0,0,,Tiga ratu{\alpha&HFF&}s tiga belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.46,0:00:00.50,Sub,,0,0,0,,Tiga ratus{\alpha&HFF&} tiga belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.50,0:00:00.58,Sub,,0,0,0,,Tiga ratus t{\alpha&HFF&}iga belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.58,0:00:00.62,Sub,,0,0,0,,Tiga ratus ti{\alpha&HFF&}ga belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.62,0:00:00.66,Sub,,0,0,0,,Tiga ratus tig{\alpha&HFF&}a belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.66,0:00:00.70,Sub,,0,0,0,,Tiga ratus tiga{\alpha&HFF&} belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.70,0:00:00.78,Sub,,0,0,0,,Tiga ratus tiga b{\alpha&HFF&}elas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.78,0:00:00.82,Sub,,0,0,0,,Tiga ratus tiga be{\alpha&HFF&}las menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.82,0:00:00.86,Sub,,0,0,0,,Tiga ratus tiga bel{\alpha&HFF&}as menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.86,0:00:00.90,Sub,,0,0,0,,Tiga ratus tiga bela{\alpha&HFF&}s menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.90,0:00:00.94,Sub,,0,0,0,,Tiga ratus tiga belas{\alpha&HFF&} menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:00.94,0:00:01.02,Sub,,0,0,0,,Tiga ratus tiga belas m{\alpha&HFF&}enentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.02,0:00:01.06,Sub,,0,0,0,,Tiga ratus tiga belas me{\alpha&HFF&}nentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.06,0:00:01.10,Sub,,0,0,0,,Tiga ratus tiga belas men{\alpha&HFF&}entang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.10,0:00:01.14,Sub,,0,0,0,,Tiga ratus tiga belas mene{\alpha&HFF&}ntang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.14,0:00:01.19,Sub,,0,0,0,,Tiga ratus tiga belas menen{\alpha&HFF&}tang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.19,0:00:01.23,Sub,,0,0,0,,Tiga ratus tiga belas menent{\alpha&HFF&}ang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.23,0:00:01.27,Sub,,0,0,0,,Tiga ratus tiga belas menenta{\alpha&HFF&}ng seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.27,0:00:01.31,Sub,,0,0,0,,Tiga ratus tiga belas menentan{\alpha&HFF&}g seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.31,0:00:01.35,Sub,,0,0,0,,Tiga ratus tiga belas menentang{\alpha&HFF&} seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.35,0:00:01.43,Sub,,0,0,0,,Tiga ratus tiga belas menentang s{\alpha&HFF&}eribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.43,0:00:01.47,Sub,,0,0,0,,Tiga ratus tiga belas menentang se{\alpha&HFF&}ribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.47,0:00:01.51,Sub,,0,0,0,,Tiga ratus tiga belas menentang ser{\alpha&HFF&}ibu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.51,0:00:01.55,Sub,,0,0,0,,Tiga ratus tiga belas menentang seri{\alpha&HFF&}bu, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.55,0:00:01.59,Sub,,0,0,0,,Tiga ratus tiga belas menentang serib{\alpha&HFF&}u, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.59,0:00:01.63,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu{\alpha&HFF&}, dan Allah menolong mereka.
+Dialogue: 0,0:00:01.63,0:00:01.67,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu,{\alpha&HFF&} dan Allah menolong mereka.
+Dialogue: 0,0:00:01.67,0:00:01.75,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, d{\alpha&HFF&}an Allah menolong mereka.
+Dialogue: 0,0:00:01.75,0:00:01.79,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, da{\alpha&HFF&}n Allah menolong mereka.
+Dialogue: 0,0:00:01.79,0:00:01.83,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan{\alpha&HFF&} Allah menolong mereka.
+Dialogue: 0,0:00:01.83,0:00:01.91,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan A{\alpha&HFF&}llah menolong mereka.
+Dialogue: 0,0:00:01.91,0:00:01.95,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Al{\alpha&HFF&}lah menolong mereka.
+Dialogue: 0,0:00:01.95,0:00:01.99,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan All{\alpha&HFF&}ah menolong mereka.
+Dialogue: 0,0:00:01.99,0:00:02.03,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Alla{\alpha&HFF&}h menolong mereka.
+Dialogue: 0,0:00:02.03,0:00:02.07,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah{\alpha&HFF&} menolong mereka.
+Dialogue: 0,0:00:02.07,0:00:02.15,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah m{\alpha&HFF&}enolong mereka.
+Dialogue: 0,0:00:02.15,0:00:02.19,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah me{\alpha&HFF&}nolong mereka.
+Dialogue: 0,0:00:02.19,0:00:02.23,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah men{\alpha&HFF&}olong mereka.
+Dialogue: 0,0:00:02.23,0:00:02.27,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah meno{\alpha&HFF&}long mereka.
+Dialogue: 0,0:00:02.27,0:00:02.31,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah menol{\alpha&HFF&}ong mereka.
+Dialogue: 0,0:00:02.31,0:00:02.35,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah menolo{\alpha&HFF&}ng mereka.
+Dialogue: 0,0:00:02.35,0:00:02.39,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah menolon{\alpha&HFF&}g mereka.
+Dialogue: 0,0:00:02.39,0:00:02.43,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah menolong{\alpha&HFF&} mereka.
+Dialogue: 0,0:00:02.43,0:00:02.51,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah menolong m{\alpha&HFF&}ereka.
+Dialogue: 0,0:00:02.51,0:00:02.55,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah menolong me{\alpha&HFF&}reka.
+Dialogue: 0,0:00:02.55,0:00:02.59,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah menolong mer{\alpha&HFF&}eka.
+Dialogue: 0,0:00:02.59,0:00:02.63,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah menolong mere{\alpha&HFF&}ka.
+Dialogue: 0,0:00:02.63,0:00:02.67,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah menolong merek{\alpha&HFF&}a.
+Dialogue: 0,0:00:02.67,0:00:02.71,Sub,,0,0,0,,Tiga ratus tiga belas menentang seribu, dan Allah menolong mereka{\alpha&HFF&}.
+Dialogue: 0,0:00:02.71,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Tiga ratus tiga belas menentang seribu, dan Allah menolong mereka.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,P{\alpha&HFF&}erang Badar. Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Pe{\alpha&HFF&}rang Badar. Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Per{\alpha&HFF&}ang Badar. Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Pera{\alpha&HFF&}ng Badar. Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Peran{\alpha&HFF&}g Badar. Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Perang{\alpha&HFF&} Badar. Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:03.70,0:00:03.80,Sub,,0,0,0,,Perang B{\alpha&HFF&}adar. Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Perang Ba{\alpha&HFF&}dar. Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:03.85,0:00:03.90,Sub,,0,0,0,,Perang Bad{\alpha&HFF&}ar. Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:03.90,0:00:03.95,Sub,,0,0,0,,Perang Bada{\alpha&HFF&}r. Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Perang Badar{\alpha&HFF&}. Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Perang Badar.{\alpha&HFF&} Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.05,0:00:04.15,Sub,,0,0,0,,Perang Badar. T{\alpha&HFF&}ujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Perang Badar. Tu{\alpha&HFF&}juh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Perang Badar. Tuj{\alpha&HFF&}uh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Perang Badar. Tuju{\alpha&HFF&}h belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Perang Badar. Tujuh{\alpha&HFF&} belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.35,0:00:04.45,Sub,,0,0,0,,Perang Badar. Tujuh b{\alpha&HFF&}elas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.45,0:00:04.50,Sub,,0,0,0,,Perang Badar. Tujuh be{\alpha&HFF&}las Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.50,0:00:04.55,Sub,,0,0,0,,Perang Badar. Tujuh bel{\alpha&HFF&}as Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Perang Badar. Tujuh bela{\alpha&HFF&}s Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Perang Badar. Tujuh belas{\alpha&HFF&} Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.65,0:00:04.75,Sub,,0,0,0,,Perang Badar. Tujuh belas R{\alpha&HFF&}amadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Perang Badar. Tujuh belas Ra{\alpha&HFF&}madan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Perang Badar. Tujuh belas Ram{\alpha&HFF&}adan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.85,0:00:04.90,Sub,,0,0,0,,Perang Badar. Tujuh belas Rama{\alpha&HFF&}dan, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramad{\alpha&HFF&}an, tahun kedua Hijrah.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramada{\alpha&HFF&}n, tahun kedua Hijrah.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan{\alpha&HFF&}, tahun kedua Hijrah.
+Dialogue: 0,0:00:05.05,0:00:05.10,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan,{\alpha&HFF&} tahun kedua Hijrah.
+Dialogue: 0,0:00:05.10,0:00:05.20,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, t{\alpha&HFF&}ahun kedua Hijrah.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, ta{\alpha&HFF&}hun kedua Hijrah.
+Dialogue: 0,0:00:05.25,0:00:05.30,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tah{\alpha&HFF&}un kedua Hijrah.
+Dialogue: 0,0:00:05.30,0:00:05.35,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahu{\alpha&HFF&}n kedua Hijrah.
+Dialogue: 0,0:00:05.35,0:00:05.40,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahun{\alpha&HFF&} kedua Hijrah.
+Dialogue: 0,0:00:05.40,0:00:05.50,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahun k{\alpha&HFF&}edua Hijrah.
+Dialogue: 0,0:00:05.50,0:00:05.55,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahun ke{\alpha&HFF&}dua Hijrah.
+Dialogue: 0,0:00:05.55,0:00:05.60,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahun ked{\alpha&HFF&}ua Hijrah.
+Dialogue: 0,0:00:05.60,0:00:05.65,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahun kedu{\alpha&HFF&}a Hijrah.
+Dialogue: 0,0:00:05.65,0:00:05.70,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahun kedua{\alpha&HFF&} Hijrah.
+Dialogue: 0,0:00:05.70,0:00:05.80,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahun kedua H{\alpha&HFF&}ijrah.
+Dialogue: 0,0:00:05.80,0:00:05.85,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahun kedua Hi{\alpha&HFF&}jrah.
+Dialogue: 0,0:00:05.85,0:00:05.90,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahun kedua Hij{\alpha&HFF&}rah.
+Dialogue: 0,0:00:05.90,0:00:05.95,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahun kedua Hijr{\alpha&HFF&}ah.
+Dialogue: 0,0:00:05.95,0:00:06.00,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahun kedua Hijra{\alpha&HFF&}h.
+Dialogue: 0,0:00:06.00,0:00:06.05,Sub,,0,0,0,,Perang Badar. Tujuh belas Ramadan, tahun kedua Hijrah{\alpha&HFF&}.
+Dialogue: 0,0:00:06.05,0:00:08.51,Sub,,0,0,0,,{\fad(0,180)}Perang Badar. Tujuh belas Ramadan, tahun kedua Hijrah.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,M{\alpha&HFF&}alam sebelum pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,Ma{\alpha&HFF&}lam sebelum pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:08.60,0:00:08.64,Sub,,0,0,0,,Mal{\alpha&HFF&}am sebelum pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:08.64,0:00:08.69,Sub,,0,0,0,,Mala{\alpha&HFF&}m sebelum pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:08.69,0:00:08.74,Sub,,0,0,0,,Malam{\alpha&HFF&} sebelum pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:08.74,0:00:08.83,Sub,,0,0,0,,Malam s{\alpha&HFF&}ebelum pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:08.83,0:00:08.88,Sub,,0,0,0,,Malam se{\alpha&HFF&}belum pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:08.88,0:00:08.93,Sub,,0,0,0,,Malam seb{\alpha&HFF&}elum pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:08.93,0:00:08.98,Sub,,0,0,0,,Malam sebe{\alpha&HFF&}lum pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:08.98,0:00:09.02,Sub,,0,0,0,,Malam sebel{\alpha&HFF&}um pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.02,0:00:09.07,Sub,,0,0,0,,Malam sebelu{\alpha&HFF&}m pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.07,0:00:09.12,Sub,,0,0,0,,Malam sebelum{\alpha&HFF&} pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.12,0:00:09.21,Sub,,0,0,0,,Malam sebelum p{\alpha&HFF&}ertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.21,0:00:09.26,Sub,,0,0,0,,Malam sebelum pe{\alpha&HFF&}rtempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.26,0:00:09.31,Sub,,0,0,0,,Malam sebelum per{\alpha&HFF&}tempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.31,0:00:09.36,Sub,,0,0,0,,Malam sebelum pert{\alpha&HFF&}empuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.36,0:00:09.40,Sub,,0,0,0,,Malam sebelum perte{\alpha&HFF&}mpuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.40,0:00:09.45,Sub,,0,0,0,,Malam sebelum pertem{\alpha&HFF&}puran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.45,0:00:09.50,Sub,,0,0,0,,Malam sebelum pertemp{\alpha&HFF&}uran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.50,0:00:09.55,Sub,,0,0,0,,Malam sebelum pertempu{\alpha&HFF&}ran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.55,0:00:09.60,Sub,,0,0,0,,Malam sebelum pertempur{\alpha&HFF&}an, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.60,0:00:09.64,Sub,,0,0,0,,Malam sebelum pertempura{\alpha&HFF&}n, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.64,0:00:09.69,Sub,,0,0,0,,Malam sebelum pertempuran{\alpha&HFF&}, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.69,0:00:09.74,Sub,,0,0,0,,Malam sebelum pertempuran,{\alpha&HFF&} kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.74,0:00:09.83,Sub,,0,0,0,,Malam sebelum pertempuran, k{\alpha&HFF&}aum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.83,0:00:09.88,Sub,,0,0,0,,Malam sebelum pertempuran, ka{\alpha&HFF&}um muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.88,0:00:09.93,Sub,,0,0,0,,Malam sebelum pertempuran, kau{\alpha&HFF&}m muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.93,0:00:09.98,Sub,,0,0,0,,Malam sebelum pertempuran, kaum{\alpha&HFF&} muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:09.98,0:00:10.07,Sub,,0,0,0,,Malam sebelum pertempuran, kaum m{\alpha&HFF&}uslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:10.07,0:00:10.12,Sub,,0,0,0,,Malam sebelum pertempuran, kaum mu{\alpha&HFF&}slimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:10.12,0:00:10.17,Sub,,0,0,0,,Malam sebelum pertempuran, kaum mus{\alpha&HFF&}limin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:10.17,0:00:10.21,Sub,,0,0,0,,Malam sebelum pertempuran, kaum musl{\alpha&HFF&}imin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:10.21,0:00:10.26,Sub,,0,0,0,,Malam sebelum pertempuran, kaum musli{\alpha&HFF&}min berehat dengan tenang di Badar.
+Dialogue: 0,0:00:10.26,0:00:10.31,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslim{\alpha&HFF&}in berehat dengan tenang di Badar.
+Dialogue: 0,0:00:10.31,0:00:10.36,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimi{\alpha&HFF&}n berehat dengan tenang di Badar.
+Dialogue: 0,0:00:10.36,0:00:10.40,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin{\alpha&HFF&} berehat dengan tenang di Badar.
+Dialogue: 0,0:00:10.40,0:00:10.50,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin b{\alpha&HFF&}erehat dengan tenang di Badar.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin be{\alpha&HFF&}rehat dengan tenang di Badar.
+Dialogue: 0,0:00:10.55,0:00:10.59,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin ber{\alpha&HFF&}ehat dengan tenang di Badar.
+Dialogue: 0,0:00:10.59,0:00:10.64,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin bere{\alpha&HFF&}hat dengan tenang di Badar.
+Dialogue: 0,0:00:10.64,0:00:10.69,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin bereh{\alpha&HFF&}at dengan tenang di Badar.
+Dialogue: 0,0:00:10.69,0:00:10.74,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin bereha{\alpha&HFF&}t dengan tenang di Badar.
+Dialogue: 0,0:00:10.74,0:00:10.79,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat{\alpha&HFF&} dengan tenang di Badar.
+Dialogue: 0,0:00:10.79,0:00:10.88,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat d{\alpha&HFF&}engan tenang di Badar.
+Dialogue: 0,0:00:10.88,0:00:10.93,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat de{\alpha&HFF&}ngan tenang di Badar.
+Dialogue: 0,0:00:10.93,0:00:10.98,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat den{\alpha&HFF&}gan tenang di Badar.
+Dialogue: 0,0:00:10.98,0:00:11.02,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat deng{\alpha&HFF&}an tenang di Badar.
+Dialogue: 0,0:00:11.02,0:00:11.07,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat denga{\alpha&HFF&}n tenang di Badar.
+Dialogue: 0,0:00:11.07,0:00:11.12,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan{\alpha&HFF&} tenang di Badar.
+Dialogue: 0,0:00:11.12,0:00:11.21,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan t{\alpha&HFF&}enang di Badar.
+Dialogue: 0,0:00:11.21,0:00:11.26,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan te{\alpha&HFF&}nang di Badar.
+Dialogue: 0,0:00:11.26,0:00:11.31,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan ten{\alpha&HFF&}ang di Badar.
+Dialogue: 0,0:00:11.31,0:00:11.36,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan tena{\alpha&HFF&}ng di Badar.
+Dialogue: 0,0:00:11.36,0:00:11.40,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan tenan{\alpha&HFF&}g di Badar.
+Dialogue: 0,0:00:11.40,0:00:11.45,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan tenang{\alpha&HFF&} di Badar.
+Dialogue: 0,0:00:11.45,0:00:11.55,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan tenang d{\alpha&HFF&}i Badar.
+Dialogue: 0,0:00:11.55,0:00:11.59,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan tenang di{\alpha&HFF&} Badar.
+Dialogue: 0,0:00:11.59,0:00:11.69,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan tenang di B{\alpha&HFF&}adar.
+Dialogue: 0,0:00:11.69,0:00:11.74,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan tenang di Ba{\alpha&HFF&}dar.
+Dialogue: 0,0:00:11.74,0:00:11.79,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan tenang di Bad{\alpha&HFF&}ar.
+Dialogue: 0,0:00:11.79,0:00:11.83,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan tenang di Bada{\alpha&HFF&}r.
+Dialogue: 0,0:00:11.83,0:00:11.88,Sub,,0,0,0,,Malam sebelum pertempuran, kaum muslimin berehat dengan tenang di Badar{\alpha&HFF&}.
+Dialogue: 0,0:00:11.88,0:00:13.93,Sub,,0,0,0,,{\fad(0,180)}Malam sebelum pertempuran, kaum muslimin berehat dengan tenang di Badar.
+Dialogue: 0,0:00:15.70,0:00:15.74,Sub,,0,0,0,,K{\alpha&HFF&}ira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:15.74,0:00:15.78,Sub,,0,0,0,,Ki{\alpha&HFF&}ra-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:15.78,0:00:15.83,Sub,,0,0,0,,Kir{\alpha&HFF&}a-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:15.83,0:00:15.87,Sub,,0,0,0,,Kira{\alpha&HFF&}-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:15.87,0:00:15.91,Sub,,0,0,0,,Kira-{\alpha&HFF&}kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:15.91,0:00:15.95,Sub,,0,0,0,,Kira-k{\alpha&HFF&}ira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:15.95,0:00:16.00,Sub,,0,0,0,,Kira-ki{\alpha&HFF&}ra tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.00,0:00:16.04,Sub,,0,0,0,,Kira-kir{\alpha&HFF&}a tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.04,0:00:16.08,Sub,,0,0,0,,Kira-kira{\alpha&HFF&} tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.08,0:00:16.17,Sub,,0,0,0,,Kira-kira t{\alpha&HFF&}iga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.17,0:00:16.21,Sub,,0,0,0,,Kira-kira ti{\alpha&HFF&}ga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.21,0:00:16.25,Sub,,0,0,0,,Kira-kira tig{\alpha&HFF&}a ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.25,0:00:16.29,Sub,,0,0,0,,Kira-kira tiga{\alpha&HFF&} ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.29,0:00:16.38,Sub,,0,0,0,,Kira-kira tiga r{\alpha&HFF&}atus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.38,0:00:16.42,Sub,,0,0,0,,Kira-kira tiga ra{\alpha&HFF&}tus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.42,0:00:16.46,Sub,,0,0,0,,Kira-kira tiga rat{\alpha&HFF&}us tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.46,0:00:16.51,Sub,,0,0,0,,Kira-kira tiga ratu{\alpha&HFF&}s tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.51,0:00:16.55,Sub,,0,0,0,,Kira-kira tiga ratus{\alpha&HFF&} tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.55,0:00:16.63,Sub,,0,0,0,,Kira-kira tiga ratus t{\alpha&HFF&}iga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.63,0:00:16.68,Sub,,0,0,0,,Kira-kira tiga ratus ti{\alpha&HFF&}ga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.68,0:00:16.72,Sub,,0,0,0,,Kira-kira tiga ratus tig{\alpha&HFF&}a belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.72,0:00:16.76,Sub,,0,0,0,,Kira-kira tiga ratus tiga{\alpha&HFF&} belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.76,0:00:16.85,Sub,,0,0,0,,Kira-kira tiga ratus tiga b{\alpha&HFF&}elas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.85,0:00:16.89,Sub,,0,0,0,,Kira-kira tiga ratus tiga be{\alpha&HFF&}las sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.89,0:00:16.93,Sub,,0,0,0,,Kira-kira tiga ratus tiga bel{\alpha&HFF&}as sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.93,0:00:16.97,Sub,,0,0,0,,Kira-kira tiga ratus tiga bela{\alpha&HFF&}s sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:16.97,0:00:17.02,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas{\alpha&HFF&} sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.02,0:00:17.10,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas s{\alpha&HFF&}ahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.10,0:00:17.14,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sa{\alpha&HFF&}habat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.14,0:00:17.19,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sah{\alpha&HFF&}abat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.19,0:00:17.23,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas saha{\alpha&HFF&}bat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.23,0:00:17.27,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahab{\alpha&HFF&}at berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.27,0:00:17.31,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahaba{\alpha&HFF&}t berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.31,0:00:17.36,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat{\alpha&HFF&} berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.36,0:00:17.44,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat b{\alpha&HFF&}erhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.44,0:00:17.48,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat be{\alpha&HFF&}rhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.48,0:00:17.53,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat ber{\alpha&HFF&}hadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.53,0:00:17.57,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berh{\alpha&HFF&}adapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.57,0:00:17.61,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berha{\alpha&HFF&}dapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.61,0:00:17.65,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhad{\alpha&HFF&}apan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.65,0:00:17.70,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhada{\alpha&HFF&}pan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.70,0:00:17.74,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadap{\alpha&HFF&}an dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.74,0:00:17.78,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapa{\alpha&HFF&}n dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.78,0:00:17.82,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan{\alpha&HFF&} dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.82,0:00:17.91,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan d{\alpha&HFF&}engan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.91,0:00:17.95,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan de{\alpha&HFF&}ngan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.95,0:00:17.99,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan den{\alpha&HFF&}gan seribu tentera Quraisy.
+Dialogue: 0,0:00:17.99,0:00:18.04,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan deng{\alpha&HFF&}an seribu tentera Quraisy.
+Dialogue: 0,0:00:18.04,0:00:18.08,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan denga{\alpha&HFF&}n seribu tentera Quraisy.
+Dialogue: 0,0:00:18.08,0:00:18.12,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan{\alpha&HFF&} seribu tentera Quraisy.
+Dialogue: 0,0:00:18.12,0:00:18.21,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan s{\alpha&HFF&}eribu tentera Quraisy.
+Dialogue: 0,0:00:18.21,0:00:18.25,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan se{\alpha&HFF&}ribu tentera Quraisy.
+Dialogue: 0,0:00:18.25,0:00:18.29,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan ser{\alpha&HFF&}ibu tentera Quraisy.
+Dialogue: 0,0:00:18.29,0:00:18.33,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seri{\alpha&HFF&}bu tentera Quraisy.
+Dialogue: 0,0:00:18.33,0:00:18.38,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan serib{\alpha&HFF&}u tentera Quraisy.
+Dialogue: 0,0:00:18.38,0:00:18.42,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu{\alpha&HFF&} tentera Quraisy.
+Dialogue: 0,0:00:18.42,0:00:18.50,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu t{\alpha&HFF&}entera Quraisy.
+Dialogue: 0,0:00:18.50,0:00:18.55,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu te{\alpha&HFF&}ntera Quraisy.
+Dialogue: 0,0:00:18.55,0:00:18.59,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu ten{\alpha&HFF&}tera Quraisy.
+Dialogue: 0,0:00:18.59,0:00:18.63,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tent{\alpha&HFF&}era Quraisy.
+Dialogue: 0,0:00:18.63,0:00:18.67,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tente{\alpha&HFF&}ra Quraisy.
+Dialogue: 0,0:00:18.67,0:00:18.72,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tenter{\alpha&HFF&}a Quraisy.
+Dialogue: 0,0:00:18.72,0:00:18.76,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera{\alpha&HFF&} Quraisy.
+Dialogue: 0,0:00:18.76,0:00:18.84,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Q{\alpha&HFF&}uraisy.
+Dialogue: 0,0:00:18.84,0:00:18.89,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Qu{\alpha&HFF&}raisy.
+Dialogue: 0,0:00:18.89,0:00:18.93,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Qur{\alpha&HFF&}aisy.
+Dialogue: 0,0:00:18.93,0:00:18.97,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Qura{\alpha&HFF&}isy.
+Dialogue: 0,0:00:18.97,0:00:19.01,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Qurai{\alpha&HFF&}sy.
+Dialogue: 0,0:00:19.01,0:00:19.06,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Qurais{\alpha&HFF&}y.
+Dialogue: 0,0:00:19.06,0:00:19.10,Sub,,0,0,0,,Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy{\alpha&HFF&}.
+Dialogue: 0,0:00:19.10,0:00:21.15,Sub,,0,0,0,,{\fad(0,180)}Kira-kira tiga ratus tiga belas sahabat berhadapan dengan seribu tentera Quraisy.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:22.95,0:00:23.00,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.00,0:00:23.05,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.05,0:00:23.10,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.10,0:00:23.15,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.15,0:00:23.20,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.20,0:00:23.25,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.25,0:00:23.30,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.30,0:00:23.35,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.35,0:00:23.40,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.40,0:00:23.50,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.50,0:00:23.55,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.55,0:00:23.60,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.60,0:00:23.65,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.65,0:00:23.70,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.70,0:00:23.75,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.75,0:00:23.80,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.80,0:00:23.85,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.85,0:00:23.90,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.90,0:00:23.95,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:23.95,0:00:24.05,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.05,0:00:24.10,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.10,0:00:24.15,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.15,0:00:24.20,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.20,0:00:24.25,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.25,0:00:24.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.30,0:00:24.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.40,0:00:24.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.45,0:00:24.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.50,0:00:24.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.55,0:00:24.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.60,0:00:24.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.65,0:00:24.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.70,0:00:24.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.75,0:00:24.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam b{\alpha&HFF&}ermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.85,0:00:24.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam be{\alpha&HFF&}rmunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.90,0:00:24.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam ber{\alpha&HFF&}munajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:24.95,0:00:25.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berm{\alpha&HFF&}unajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:25.00,0:00:25.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermu{\alpha&HFF&}najat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:25.05,0:00:25.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermun{\alpha&HFF&}ajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:25.10,0:00:25.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermuna{\alpha&HFF&}jat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:25.15,0:00:25.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunaj{\alpha&HFF&}at panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:25.20,0:00:25.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunaja{\alpha&HFF&}t panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:25.25,0:00:25.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat{\alpha&HFF&} panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:25.30,0:00:25.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat p{\alpha&HFF&}anjang memohon pertolongan Allah.
+Dialogue: 0,0:00:25.40,0:00:25.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat pa{\alpha&HFF&}njang memohon pertolongan Allah.
+Dialogue: 0,0:00:25.45,0:00:25.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat pan{\alpha&HFF&}jang memohon pertolongan Allah.
+Dialogue: 0,0:00:25.50,0:00:25.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panj{\alpha&HFF&}ang memohon pertolongan Allah.
+Dialogue: 0,0:00:25.55,0:00:25.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panja{\alpha&HFF&}ng memohon pertolongan Allah.
+Dialogue: 0,0:00:25.60,0:00:25.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjan{\alpha&HFF&}g memohon pertolongan Allah.
+Dialogue: 0,0:00:25.65,0:00:25.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang{\alpha&HFF&} memohon pertolongan Allah.
+Dialogue: 0,0:00:25.70,0:00:25.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang m{\alpha&HFF&}emohon pertolongan Allah.
+Dialogue: 0,0:00:25.80,0:00:25.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang me{\alpha&HFF&}mohon pertolongan Allah.
+Dialogue: 0,0:00:25.85,0:00:25.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang mem{\alpha&HFF&}ohon pertolongan Allah.
+Dialogue: 0,0:00:25.90,0:00:25.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memo{\alpha&HFF&}hon pertolongan Allah.
+Dialogue: 0,0:00:25.95,0:00:26.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memoh{\alpha&HFF&}on pertolongan Allah.
+Dialogue: 0,0:00:26.00,0:00:26.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memoho{\alpha&HFF&}n pertolongan Allah.
+Dialogue: 0,0:00:26.05,0:00:26.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon{\alpha&HFF&} pertolongan Allah.
+Dialogue: 0,0:00:26.10,0:00:26.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon p{\alpha&HFF&}ertolongan Allah.
+Dialogue: 0,0:00:26.20,0:00:26.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pe{\alpha&HFF&}rtolongan Allah.
+Dialogue: 0,0:00:26.25,0:00:26.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon per{\alpha&HFF&}tolongan Allah.
+Dialogue: 0,0:00:26.30,0:00:26.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pert{\alpha&HFF&}olongan Allah.
+Dialogue: 0,0:00:26.35,0:00:26.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon perto{\alpha&HFF&}longan Allah.
+Dialogue: 0,0:00:26.40,0:00:26.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pertol{\alpha&HFF&}ongan Allah.
+Dialogue: 0,0:00:26.45,0:00:26.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolo{\alpha&HFF&}ngan Allah.
+Dialogue: 0,0:00:26.50,0:00:26.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolon{\alpha&HFF&}gan Allah.
+Dialogue: 0,0:00:26.55,0:00:26.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolong{\alpha&HFF&}an Allah.
+Dialogue: 0,0:00:26.60,0:00:26.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolonga{\alpha&HFF&}n Allah.
+Dialogue: 0,0:00:26.65,0:00:26.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan{\alpha&HFF&} Allah.
+Dialogue: 0,0:00:26.70,0:00:26.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan A{\alpha&HFF&}llah.
+Dialogue: 0,0:00:26.80,0:00:26.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Al{\alpha&HFF&}lah.
+Dialogue: 0,0:00:26.85,0:00:26.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan All{\alpha&HFF&}ah.
+Dialogue: 0,0:00:26.90,0:00:26.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Alla{\alpha&HFF&}h.
+Dialogue: 0,0:00:26.95,0:00:27.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah{\alpha&HFF&}.
+Dialogue: 0,0:00:27.00,0:00:30.11,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam bermunajat panjang memohon pertolongan Allah.
+Dialogue: 0,0:00:30.10,0:00:30.14,Sub,,0,0,0,,A{\alpha&HFF&}llah menurunkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.14,0:00:30.18,Sub,,0,0,0,,Al{\alpha&HFF&}lah menurunkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.18,0:00:30.22,Sub,,0,0,0,,All{\alpha&HFF&}ah menurunkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.22,0:00:30.26,Sub,,0,0,0,,Alla{\alpha&HFF&}h menurunkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.26,0:00:30.30,Sub,,0,0,0,,Allah{\alpha&HFF&} menurunkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.30,0:00:30.38,Sub,,0,0,0,,Allah m{\alpha&HFF&}enurunkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.38,0:00:30.42,Sub,,0,0,0,,Allah me{\alpha&HFF&}nurunkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.42,0:00:30.46,Sub,,0,0,0,,Allah men{\alpha&HFF&}urunkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.46,0:00:30.50,Sub,,0,0,0,,Allah menu{\alpha&HFF&}runkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.50,0:00:30.54,Sub,,0,0,0,,Allah menur{\alpha&HFF&}unkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.54,0:00:30.59,Sub,,0,0,0,,Allah menuru{\alpha&HFF&}nkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.59,0:00:30.63,Sub,,0,0,0,,Allah menurun{\alpha&HFF&}kan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.63,0:00:30.67,Sub,,0,0,0,,Allah menurunk{\alpha&HFF&}an pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.67,0:00:30.71,Sub,,0,0,0,,Allah menurunka{\alpha&HFF&}n pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.71,0:00:30.75,Sub,,0,0,0,,Allah menurunkan{\alpha&HFF&} pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.75,0:00:30.83,Sub,,0,0,0,,Allah menurunkan p{\alpha&HFF&}ertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.83,0:00:30.87,Sub,,0,0,0,,Allah menurunkan pe{\alpha&HFF&}rtolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.87,0:00:30.91,Sub,,0,0,0,,Allah menurunkan per{\alpha&HFF&}tolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.91,0:00:30.95,Sub,,0,0,0,,Allah menurunkan pert{\alpha&HFF&}olongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.95,0:00:30.99,Sub,,0,0,0,,Allah menurunkan perto{\alpha&HFF&}longan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:30.99,0:00:31.03,Sub,,0,0,0,,Allah menurunkan pertol{\alpha&HFF&}ongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.03,0:00:31.07,Sub,,0,0,0,,Allah menurunkan pertolo{\alpha&HFF&}ngan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.07,0:00:31.11,Sub,,0,0,0,,Allah menurunkan pertolon{\alpha&HFF&}gan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.11,0:00:31.15,Sub,,0,0,0,,Allah menurunkan pertolong{\alpha&HFF&}an-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.15,0:00:31.19,Sub,,0,0,0,,Allah menurunkan pertolonga{\alpha&HFF&}n-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.19,0:00:31.23,Sub,,0,0,0,,Allah menurunkan pertolongan{\alpha&HFF&}-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.23,0:00:31.27,Sub,,0,0,0,,Allah menurunkan pertolongan-{\alpha&HFF&}Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.27,0:00:31.31,Sub,,0,0,0,,Allah menurunkan pertolongan-N{\alpha&HFF&}ya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.31,0:00:31.35,Sub,,0,0,0,,Allah menurunkan pertolongan-Ny{\alpha&HFF&}a, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.35,0:00:31.39,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya{\alpha&HFF&}, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.39,0:00:31.43,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya,{\alpha&HFF&} dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.43,0:00:31.52,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, d{\alpha&HFF&}an kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.52,0:00:31.56,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, da{\alpha&HFF&}n kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.56,0:00:31.60,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan{\alpha&HFF&} kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.60,0:00:31.68,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan k{\alpha&HFF&}aum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.68,0:00:31.72,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan ka{\alpha&HFF&}um muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.72,0:00:31.76,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kau{\alpha&HFF&}m muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.76,0:00:31.80,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum{\alpha&HFF&} muslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.80,0:00:31.88,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum m{\alpha&HFF&}uslimin mencapai kemenangan.
+Dialogue: 0,0:00:31.88,0:00:31.92,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum mu{\alpha&HFF&}slimin mencapai kemenangan.
+Dialogue: 0,0:00:31.92,0:00:31.96,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum mus{\alpha&HFF&}limin mencapai kemenangan.
+Dialogue: 0,0:00:31.96,0:00:32.00,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum musl{\alpha&HFF&}imin mencapai kemenangan.
+Dialogue: 0,0:00:32.00,0:00:32.04,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum musli{\alpha&HFF&}min mencapai kemenangan.
+Dialogue: 0,0:00:32.04,0:00:32.08,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslim{\alpha&HFF&}in mencapai kemenangan.
+Dialogue: 0,0:00:32.08,0:00:32.12,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimi{\alpha&HFF&}n mencapai kemenangan.
+Dialogue: 0,0:00:32.12,0:00:32.16,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin{\alpha&HFF&} mencapai kemenangan.
+Dialogue: 0,0:00:32.16,0:00:32.24,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin m{\alpha&HFF&}encapai kemenangan.
+Dialogue: 0,0:00:32.24,0:00:32.28,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin me{\alpha&HFF&}ncapai kemenangan.
+Dialogue: 0,0:00:32.28,0:00:32.32,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin men{\alpha&HFF&}capai kemenangan.
+Dialogue: 0,0:00:32.32,0:00:32.37,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin menc{\alpha&HFF&}apai kemenangan.
+Dialogue: 0,0:00:32.37,0:00:32.41,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin menca{\alpha&HFF&}pai kemenangan.
+Dialogue: 0,0:00:32.41,0:00:32.45,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencap{\alpha&HFF&}ai kemenangan.
+Dialogue: 0,0:00:32.45,0:00:32.49,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapa{\alpha&HFF&}i kemenangan.
+Dialogue: 0,0:00:32.49,0:00:32.53,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapai{\alpha&HFF&} kemenangan.
+Dialogue: 0,0:00:32.53,0:00:32.61,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapai k{\alpha&HFF&}emenangan.
+Dialogue: 0,0:00:32.61,0:00:32.65,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapai ke{\alpha&HFF&}menangan.
+Dialogue: 0,0:00:32.65,0:00:32.69,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapai kem{\alpha&HFF&}enangan.
+Dialogue: 0,0:00:32.69,0:00:32.73,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapai keme{\alpha&HFF&}nangan.
+Dialogue: 0,0:00:32.73,0:00:32.77,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapai kemen{\alpha&HFF&}angan.
+Dialogue: 0,0:00:32.77,0:00:32.81,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapai kemena{\alpha&HFF&}ngan.
+Dialogue: 0,0:00:32.81,0:00:32.85,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapai kemenan{\alpha&HFF&}gan.
+Dialogue: 0,0:00:32.85,0:00:32.89,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapai kemenang{\alpha&HFF&}an.
+Dialogue: 0,0:00:32.89,0:00:32.93,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapai kemenanga{\alpha&HFF&}n.
+Dialogue: 0,0:00:32.93,0:00:32.97,Sub,,0,0,0,,Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan{\alpha&HFF&}.
+Dialogue: 0,0:00:32.97,0:00:34.93,Sub,,0,0,0,,{\fad(0,180)}Allah menurunkan pertolongan-Nya, dan kaum muslimin mencapai kemenangan.
+Dialogue: 0,0:00:37.30,0:00:37.35,Sub,,0,0,0,,B{\alpha&HFF&}adar menjadi hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:37.35,0:00:37.39,Sub,,0,0,0,,Ba{\alpha&HFF&}dar menjadi hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:37.39,0:00:37.44,Sub,,0,0,0,,Bad{\alpha&HFF&}ar menjadi hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:37.44,0:00:37.49,Sub,,0,0,0,,Bada{\alpha&HFF&}r menjadi hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:37.49,0:00:37.54,Sub,,0,0,0,,Badar{\alpha&HFF&} menjadi hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:37.54,0:00:37.63,Sub,,0,0,0,,Badar m{\alpha&HFF&}enjadi hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:37.63,0:00:37.68,Sub,,0,0,0,,Badar me{\alpha&HFF&}njadi hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:37.68,0:00:37.73,Sub,,0,0,0,,Badar men{\alpha&HFF&}jadi hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:37.73,0:00:37.77,Sub,,0,0,0,,Badar menj{\alpha&HFF&}adi hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:37.77,0:00:37.82,Sub,,0,0,0,,Badar menja{\alpha&HFF&}di hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:37.82,0:00:37.87,Sub,,0,0,0,,Badar menjad{\alpha&HFF&}i hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:37.87,0:00:37.92,Sub,,0,0,0,,Badar menjadi{\alpha&HFF&} hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:37.92,0:00:38.01,Sub,,0,0,0,,Badar menjadi h{\alpha&HFF&}ari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.01,0:00:38.06,Sub,,0,0,0,,Badar menjadi ha{\alpha&HFF&}ri pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.06,0:00:38.11,Sub,,0,0,0,,Badar menjadi har{\alpha&HFF&}i pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.11,0:00:38.15,Sub,,0,0,0,,Badar menjadi hari{\alpha&HFF&} pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.15,0:00:38.25,Sub,,0,0,0,,Badar menjadi hari p{\alpha&HFF&}embeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.25,0:00:38.30,Sub,,0,0,0,,Badar menjadi hari pe{\alpha&HFF&}mbeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.30,0:00:38.34,Sub,,0,0,0,,Badar menjadi hari pem{\alpha&HFF&}beza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.34,0:00:38.39,Sub,,0,0,0,,Badar menjadi hari pemb{\alpha&HFF&}eza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.39,0:00:38.44,Sub,,0,0,0,,Badar menjadi hari pembe{\alpha&HFF&}za antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.44,0:00:38.48,Sub,,0,0,0,,Badar menjadi hari pembez{\alpha&HFF&}a antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.48,0:00:38.53,Sub,,0,0,0,,Badar menjadi hari pembeza{\alpha&HFF&} antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.53,0:00:38.63,Sub,,0,0,0,,Badar menjadi hari pembeza a{\alpha&HFF&}ntara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.63,0:00:38.67,Sub,,0,0,0,,Badar menjadi hari pembeza an{\alpha&HFF&}tara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.67,0:00:38.72,Sub,,0,0,0,,Badar menjadi hari pembeza ant{\alpha&HFF&}ara kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.72,0:00:38.77,Sub,,0,0,0,,Badar menjadi hari pembeza anta{\alpha&HFF&}ra kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.77,0:00:38.82,Sub,,0,0,0,,Badar menjadi hari pembeza antar{\alpha&HFF&}a kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.82,0:00:38.86,Sub,,0,0,0,,Badar menjadi hari pembeza antara{\alpha&HFF&} kebenaran dan kebatilan.
+Dialogue: 0,0:00:38.86,0:00:38.96,Sub,,0,0,0,,Badar menjadi hari pembeza antara k{\alpha&HFF&}ebenaran dan kebatilan.
+Dialogue: 0,0:00:38.96,0:00:39.01,Sub,,0,0,0,,Badar menjadi hari pembeza antara ke{\alpha&HFF&}benaran dan kebatilan.
+Dialogue: 0,0:00:39.01,0:00:39.05,Sub,,0,0,0,,Badar menjadi hari pembeza antara keb{\alpha&HFF&}enaran dan kebatilan.
+Dialogue: 0,0:00:39.05,0:00:39.10,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebe{\alpha&HFF&}naran dan kebatilan.
+Dialogue: 0,0:00:39.10,0:00:39.15,Sub,,0,0,0,,Badar menjadi hari pembeza antara keben{\alpha&HFF&}aran dan kebatilan.
+Dialogue: 0,0:00:39.15,0:00:39.20,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebena{\alpha&HFF&}ran dan kebatilan.
+Dialogue: 0,0:00:39.20,0:00:39.24,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenar{\alpha&HFF&}an dan kebatilan.
+Dialogue: 0,0:00:39.24,0:00:39.29,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenara{\alpha&HFF&}n dan kebatilan.
+Dialogue: 0,0:00:39.29,0:00:39.34,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran{\alpha&HFF&} dan kebatilan.
+Dialogue: 0,0:00:39.34,0:00:39.43,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran d{\alpha&HFF&}an kebatilan.
+Dialogue: 0,0:00:39.43,0:00:39.48,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran da{\alpha&HFF&}n kebatilan.
+Dialogue: 0,0:00:39.48,0:00:39.53,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran dan{\alpha&HFF&} kebatilan.
+Dialogue: 0,0:00:39.53,0:00:39.62,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran dan k{\alpha&HFF&}ebatilan.
+Dialogue: 0,0:00:39.62,0:00:39.67,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran dan ke{\alpha&HFF&}batilan.
+Dialogue: 0,0:00:39.67,0:00:39.72,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran dan keb{\alpha&HFF&}atilan.
+Dialogue: 0,0:00:39.72,0:00:39.76,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran dan keba{\alpha&HFF&}tilan.
+Dialogue: 0,0:00:39.76,0:00:39.81,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran dan kebat{\alpha&HFF&}ilan.
+Dialogue: 0,0:00:39.81,0:00:39.86,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran dan kebati{\alpha&HFF&}lan.
+Dialogue: 0,0:00:39.86,0:00:39.91,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran dan kebatil{\alpha&HFF&}an.
+Dialogue: 0,0:00:39.91,0:00:39.95,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran dan kebatila{\alpha&HFF&}n.
+Dialogue: 0,0:00:39.95,0:00:40.00,Sub,,0,0,0,,Badar menjadi hari pembeza antara kebenaran dan kebatilan{\alpha&HFF&}.
+Dialogue: 0,0:00:40.00,0:00:41.93,Sub,,0,0,0,,{\fad(0,180)}Badar menjadi hari pembeza antara kebenaran dan kebatilan.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,S{\alpha&HFF&}ungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:44.60,0:00:44.64,Sub,,0,0,0,,Su{\alpha&HFF&}ngguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:44.64,0:00:44.69,Sub,,0,0,0,,Sun{\alpha&HFF&}gguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:44.69,0:00:44.74,Sub,,0,0,0,,Sung{\alpha&HFF&}guh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:44.74,0:00:44.78,Sub,,0,0,0,,Sungg{\alpha&HFF&}uh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:44.78,0:00:44.83,Sub,,0,0,0,,Sunggu{\alpha&HFF&}h Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:44.83,0:00:44.88,Sub,,0,0,0,,Sungguh{\alpha&HFF&} Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:44.88,0:00:44.97,Sub,,0,0,0,,Sungguh A{\alpha&HFF&}llah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:44.97,0:00:45.02,Sub,,0,0,0,,Sungguh Al{\alpha&HFF&}lah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.02,0:00:45.06,Sub,,0,0,0,,Sungguh All{\alpha&HFF&}ah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.06,0:00:45.11,Sub,,0,0,0,,Sungguh Alla{\alpha&HFF&}h telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.11,0:00:45.16,Sub,,0,0,0,,Sungguh Allah{\alpha&HFF&} telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.16,0:00:45.25,Sub,,0,0,0,,Sungguh Allah t{\alpha&HFF&}elah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.25,0:00:45.30,Sub,,0,0,0,,Sungguh Allah te{\alpha&HFF&}lah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.30,0:00:45.34,Sub,,0,0,0,,Sungguh Allah tel{\alpha&HFF&}ah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.34,0:00:45.39,Sub,,0,0,0,,Sungguh Allah tela{\alpha&HFF&}h menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.39,0:00:45.44,Sub,,0,0,0,,Sungguh Allah telah{\alpha&HFF&} menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.44,0:00:45.53,Sub,,0,0,0,,Sungguh Allah telah m{\alpha&HFF&}enolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.53,0:00:45.58,Sub,,0,0,0,,Sungguh Allah telah me{\alpha&HFF&}nolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.58,0:00:45.62,Sub,,0,0,0,,Sungguh Allah telah men{\alpha&HFF&}olong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.62,0:00:45.67,Sub,,0,0,0,,Sungguh Allah telah meno{\alpha&HFF&}long kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.67,0:00:45.72,Sub,,0,0,0,,Sungguh Allah telah menol{\alpha&HFF&}ong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.72,0:00:45.76,Sub,,0,0,0,,Sungguh Allah telah menolo{\alpha&HFF&}ng kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.76,0:00:45.81,Sub,,0,0,0,,Sungguh Allah telah menolon{\alpha&HFF&}g kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.81,0:00:45.86,Sub,,0,0,0,,Sungguh Allah telah menolong{\alpha&HFF&} kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.86,0:00:45.95,Sub,,0,0,0,,Sungguh Allah telah menolong k{\alpha&HFF&}amu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:45.95,0:00:46.00,Sub,,0,0,0,,Sungguh Allah telah menolong ka{\alpha&HFF&}mu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.00,0:00:46.04,Sub,,0,0,0,,Sungguh Allah telah menolong kam{\alpha&HFF&}u dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.04,0:00:46.09,Sub,,0,0,0,,Sungguh Allah telah menolong kamu{\alpha&HFF&} dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.09,0:00:46.18,Sub,,0,0,0,,Sungguh Allah telah menolong kamu d{\alpha&HFF&}alam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.18,0:00:46.23,Sub,,0,0,0,,Sungguh Allah telah menolong kamu da{\alpha&HFF&}lam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.23,0:00:46.28,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dal{\alpha&HFF&}am Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.28,0:00:46.32,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dala{\alpha&HFF&}m Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.32,0:00:46.37,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam{\alpha&HFF&} Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.37,0:00:46.46,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam P{\alpha&HFF&}erang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.46,0:00:46.51,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Pe{\alpha&HFF&}rang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.51,0:00:46.56,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Per{\alpha&HFF&}ang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.56,0:00:46.60,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Pera{\alpha&HFF&}ng Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.60,0:00:46.65,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Peran{\alpha&HFF&}g Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.65,0:00:46.70,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang{\alpha&HFF&} Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.70,0:00:46.79,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang B{\alpha&HFF&}adar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.79,0:00:46.84,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Ba{\alpha&HFF&}dar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.84,0:00:46.88,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Bad{\alpha&HFF&}ar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.88,0:00:46.93,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Bada{\alpha&HFF&}r, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.93,0:00:46.98,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar{\alpha&HFF&}, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:46.98,0:00:47.02,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar,{\alpha&HFF&} sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.02,0:00:47.12,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, s{\alpha&HFF&}edangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.12,0:00:47.16,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, se{\alpha&HFF&}dangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.16,0:00:47.21,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sed{\alpha&HFF&}angkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.21,0:00:47.26,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, seda{\alpha&HFF&}ngkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.26,0:00:47.30,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedan{\alpha&HFF&}gkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedang{\alpha&HFF&}kan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.35,0:00:47.40,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangk{\alpha&HFF&}an kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.40,0:00:47.44,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangka{\alpha&HFF&}n kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.44,0:00:47.49,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan{\alpha&HFF&} kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.49,0:00:47.58,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan k{\alpha&HFF&}amu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.58,0:00:47.63,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan ka{\alpha&HFF&}mu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.63,0:00:47.68,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kam{\alpha&HFF&}u dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.68,0:00:47.72,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu{\alpha&HFF&} dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.72,0:00:47.82,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu d{\alpha&HFF&}alam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.82,0:00:47.86,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu da{\alpha&HFF&}lam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.86,0:00:47.91,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dal{\alpha&HFF&}am keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.91,0:00:47.96,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dala{\alpha&HFF&}m keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:47.96,0:00:48.00,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam{\alpha&HFF&} keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.00,0:00:48.10,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam k{\alpha&HFF&}eadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.10,0:00:48.14,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam ke{\alpha&HFF&}adaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.14,0:00:48.19,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam kea{\alpha&HFF&}daan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.19,0:00:48.24,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam kead{\alpha&HFF&}aan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.24,0:00:48.28,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keada{\alpha&HFF&}an lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.28,0:00:48.33,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaa{\alpha&HFF&}n lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.33,0:00:48.38,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan{\alpha&HFF&} lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.38,0:00:48.47,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan l{\alpha&HFF&}emah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.47,0:00:48.52,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan le{\alpha&HFF&}mah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.52,0:00:48.56,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lem{\alpha&HFF&}ah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.56,0:00:48.61,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lema{\alpha&HFF&}h. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.61,0:00:48.66,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah{\alpha&HFF&}. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.66,0:00:48.70,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah.{\alpha&HFF&} Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.70,0:00:48.79,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. S{\alpha&HFF&}urah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.79,0:00:48.84,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Su{\alpha&HFF&}rah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.84,0:00:48.89,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Sur{\alpha&HFF&}ah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.89,0:00:48.93,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Sura{\alpha&HFF&}h Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.93,0:00:48.98,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah{\alpha&HFF&} Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:48.98,0:00:49.07,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah A{\alpha&HFF&}li Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:49.07,0:00:49.12,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Al{\alpha&HFF&}i Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:49.12,0:00:49.17,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali{\alpha&HFF&} Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:49.17,0:00:49.26,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali I{\alpha&HFF&}mran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:49.26,0:00:49.31,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Im{\alpha&HFF&}ran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:49.31,0:00:49.35,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imr{\alpha&HFF&}an, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:49.35,0:00:49.40,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imra{\alpha&HFF&}n, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:49.40,0:00:49.45,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran{\alpha&HFF&}, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:49.45,0:00:49.49,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran,{\alpha&HFF&} ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:49.49,0:00:49.59,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, a{\alpha&HFF&}yat seratus dua puluh tiga.
+Dialogue: 0,0:00:49.59,0:00:49.63,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ay{\alpha&HFF&}at seratus dua puluh tiga.
+Dialogue: 0,0:00:49.63,0:00:49.68,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, aya{\alpha&HFF&}t seratus dua puluh tiga.
+Dialogue: 0,0:00:49.68,0:00:49.73,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat{\alpha&HFF&} seratus dua puluh tiga.
+Dialogue: 0,0:00:49.73,0:00:49.82,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat s{\alpha&HFF&}eratus dua puluh tiga.
+Dialogue: 0,0:00:49.82,0:00:49.87,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat se{\alpha&HFF&}ratus dua puluh tiga.
+Dialogue: 0,0:00:49.87,0:00:49.91,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat ser{\alpha&HFF&}atus dua puluh tiga.
+Dialogue: 0,0:00:49.91,0:00:49.96,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat sera{\alpha&HFF&}tus dua puluh tiga.
+Dialogue: 0,0:00:49.96,0:00:50.01,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat serat{\alpha&HFF&}us dua puluh tiga.
+Dialogue: 0,0:00:50.01,0:00:50.05,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratu{\alpha&HFF&}s dua puluh tiga.
+Dialogue: 0,0:00:50.05,0:00:50.10,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus{\alpha&HFF&} dua puluh tiga.
+Dialogue: 0,0:00:50.10,0:00:50.19,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus d{\alpha&HFF&}ua puluh tiga.
+Dialogue: 0,0:00:50.19,0:00:50.24,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus du{\alpha&HFF&}a puluh tiga.
+Dialogue: 0,0:00:50.24,0:00:50.29,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua{\alpha&HFF&} puluh tiga.
+Dialogue: 0,0:00:50.29,0:00:50.38,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua p{\alpha&HFF&}uluh tiga.
+Dialogue: 0,0:00:50.38,0:00:50.43,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua pu{\alpha&HFF&}luh tiga.
+Dialogue: 0,0:00:50.43,0:00:50.47,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua pul{\alpha&HFF&}uh tiga.
+Dialogue: 0,0:00:50.47,0:00:50.52,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua pulu{\alpha&HFF&}h tiga.
+Dialogue: 0,0:00:50.52,0:00:50.57,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh{\alpha&HFF&} tiga.
+Dialogue: 0,0:00:50.57,0:00:50.66,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh t{\alpha&HFF&}iga.
+Dialogue: 0,0:00:50.66,0:00:50.71,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh ti{\alpha&HFF&}ga.
+Dialogue: 0,0:00:50.71,0:00:50.75,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tig{\alpha&HFF&}a.
+Dialogue: 0,0:00:50.75,0:00:50.80,Sub,,0,0,0,,Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga{\alpha&HFF&}.
+Dialogue: 0,0:00:50.80,0:00:53.36,Sub,,0,0,0,,{\fad(0,180)}Sungguh Allah telah menolong kamu dalam Perang Badar, sedangkan kamu dalam keadaan lemah. Surah Ali Imran, ayat seratus dua puluh tiga.
+Dialogue: 0,0:00:54.35,0:00:54.39,Sub,,0,0,0,,K{\alpha&HFF&}emenangan datang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.39,0:00:54.42,Sub,,0,0,0,,Ke{\alpha&HFF&}menangan datang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.42,0:00:54.46,Sub,,0,0,0,,Kem{\alpha&HFF&}enangan datang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.46,0:00:54.49,Sub,,0,0,0,,Keme{\alpha&HFF&}nangan datang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.49,0:00:54.53,Sub,,0,0,0,,Kemen{\alpha&HFF&}angan datang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.53,0:00:54.56,Sub,,0,0,0,,Kemena{\alpha&HFF&}ngan datang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.56,0:00:54.60,Sub,,0,0,0,,Kemenan{\alpha&HFF&}gan datang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.60,0:00:54.63,Sub,,0,0,0,,Kemenang{\alpha&HFF&}an datang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.63,0:00:54.67,Sub,,0,0,0,,Kemenanga{\alpha&HFF&}n datang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.67,0:00:54.70,Sub,,0,0,0,,Kemenangan{\alpha&HFF&} datang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.70,0:00:54.78,Sub,,0,0,0,,Kemenangan d{\alpha&HFF&}atang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.78,0:00:54.81,Sub,,0,0,0,,Kemenangan da{\alpha&HFF&}tang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.81,0:00:54.85,Sub,,0,0,0,,Kemenangan dat{\alpha&HFF&}ang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.85,0:00:54.88,Sub,,0,0,0,,Kemenangan data{\alpha&HFF&}ng daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.88,0:00:54.92,Sub,,0,0,0,,Kemenangan datan{\alpha&HFF&}g daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.92,0:00:54.95,Sub,,0,0,0,,Kemenangan datang{\alpha&HFF&} daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:54.95,0:00:55.02,Sub,,0,0,0,,Kemenangan datang d{\alpha&HFF&}aripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.02,0:00:55.06,Sub,,0,0,0,,Kemenangan datang da{\alpha&HFF&}ripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.06,0:00:55.09,Sub,,0,0,0,,Kemenangan datang dar{\alpha&HFF&}ipada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.09,0:00:55.13,Sub,,0,0,0,,Kemenangan datang dari{\alpha&HFF&}pada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.13,0:00:55.16,Sub,,0,0,0,,Kemenangan datang darip{\alpha&HFF&}ada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.16,0:00:55.20,Sub,,0,0,0,,Kemenangan datang daripa{\alpha&HFF&}da Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.20,0:00:55.24,Sub,,0,0,0,,Kemenangan datang daripad{\alpha&HFF&}a Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.24,0:00:55.27,Sub,,0,0,0,,Kemenangan datang daripada{\alpha&HFF&} Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.27,0:00:55.34,Sub,,0,0,0,,Kemenangan datang daripada A{\alpha&HFF&}llah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.34,0:00:55.38,Sub,,0,0,0,,Kemenangan datang daripada Al{\alpha&HFF&}lah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.38,0:00:55.41,Sub,,0,0,0,,Kemenangan datang daripada All{\alpha&HFF&}ah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.41,0:00:55.45,Sub,,0,0,0,,Kemenangan datang daripada Alla{\alpha&HFF&}h, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.45,0:00:55.48,Sub,,0,0,0,,Kemenangan datang daripada Allah{\alpha&HFF&}, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.48,0:00:55.52,Sub,,0,0,0,,Kemenangan datang daripada Allah,{\alpha&HFF&} bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.52,0:00:55.59,Sub,,0,0,0,,Kemenangan datang daripada Allah, b{\alpha&HFF&}ukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.59,0:00:55.63,Sub,,0,0,0,,Kemenangan datang daripada Allah, bu{\alpha&HFF&}kan kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.63,0:00:55.66,Sub,,0,0,0,,Kemenangan datang daripada Allah, buk{\alpha&HFF&}an kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.66,0:00:55.70,Sub,,0,0,0,,Kemenangan datang daripada Allah, buka{\alpha&HFF&}n kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.70,0:00:55.73,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan{\alpha&HFF&} kerana banyaknya bilangan.
+Dialogue: 0,0:00:55.73,0:00:55.80,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan k{\alpha&HFF&}erana banyaknya bilangan.
+Dialogue: 0,0:00:55.80,0:00:55.84,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan ke{\alpha&HFF&}rana banyaknya bilangan.
+Dialogue: 0,0:00:55.84,0:00:55.87,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan ker{\alpha&HFF&}ana banyaknya bilangan.
+Dialogue: 0,0:00:55.87,0:00:55.91,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kera{\alpha&HFF&}na banyaknya bilangan.
+Dialogue: 0,0:00:55.91,0:00:55.94,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan keran{\alpha&HFF&}a banyaknya bilangan.
+Dialogue: 0,0:00:55.94,0:00:55.98,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana{\alpha&HFF&} banyaknya bilangan.
+Dialogue: 0,0:00:55.98,0:00:56.05,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana b{\alpha&HFF&}anyaknya bilangan.
+Dialogue: 0,0:00:56.05,0:00:56.09,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana ba{\alpha&HFF&}nyaknya bilangan.
+Dialogue: 0,0:00:56.09,0:00:56.12,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana ban{\alpha&HFF&}yaknya bilangan.
+Dialogue: 0,0:00:56.12,0:00:56.16,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana bany{\alpha&HFF&}aknya bilangan.
+Dialogue: 0,0:00:56.16,0:00:56.19,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banya{\alpha&HFF&}knya bilangan.
+Dialogue: 0,0:00:56.19,0:00:56.23,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banyak{\alpha&HFF&}nya bilangan.
+Dialogue: 0,0:00:56.23,0:00:56.26,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banyakn{\alpha&HFF&}ya bilangan.
+Dialogue: 0,0:00:56.26,0:00:56.30,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banyakny{\alpha&HFF&}a bilangan.
+Dialogue: 0,0:00:56.30,0:00:56.33,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banyaknya{\alpha&HFF&} bilangan.
+Dialogue: 0,0:00:56.33,0:00:56.41,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banyaknya b{\alpha&HFF&}ilangan.
+Dialogue: 0,0:00:56.41,0:00:56.44,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banyaknya bi{\alpha&HFF&}langan.
+Dialogue: 0,0:00:56.44,0:00:56.48,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banyaknya bil{\alpha&HFF&}angan.
+Dialogue: 0,0:00:56.48,0:00:56.51,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banyaknya bila{\alpha&HFF&}ngan.
+Dialogue: 0,0:00:56.51,0:00:56.55,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banyaknya bilan{\alpha&HFF&}gan.
+Dialogue: 0,0:00:56.55,0:00:56.58,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banyaknya bilang{\alpha&HFF&}an.
+Dialogue: 0,0:00:56.58,0:00:56.62,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banyaknya bilanga{\alpha&HFF&}n.
+Dialogue: 0,0:00:56.62,0:00:56.65,Sub,,0,0,0,,Kemenangan datang daripada Allah, bukan kerana banyaknya bilangan{\alpha&HFF&}.
+Dialogue: 0,0:00:56.65,0:00:58.46,Sub,,0,0,0,,{\fad(0,180)}Kemenangan datang daripada Allah, bukan kerana banyaknya bilangan.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

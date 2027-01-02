@@ -1,0 +1,612 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,50,&H00FFFFFF,&H00FFFFFF,&H50000000,&H78000000,0,0,0,0,100,100,0,0,1,3.2,2,2,100,100,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.05,Sub,,0,0,0,,S{\alpha&HFF&}elepas penantian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.05,0:00:00.10,Sub,,0,0,0,,Se{\alpha&HFF&}lepas penantian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,Sel{\alpha&HFF&}epas penantian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Sele{\alpha&HFF&}pas penantian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.20,0:00:00.25,Sub,,0,0,0,,Selep{\alpha&HFF&}as penantian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.25,0:00:00.30,Sub,,0,0,0,,Selepa{\alpha&HFF&}s penantian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.30,0:00:00.35,Sub,,0,0,0,,Selepas{\alpha&HFF&} penantian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.35,0:00:00.45,Sub,,0,0,0,,Selepas p{\alpha&HFF&}enantian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.45,0:00:00.50,Sub,,0,0,0,,Selepas pe{\alpha&HFF&}nantian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.50,0:00:00.55,Sub,,0,0,0,,Selepas pen{\alpha&HFF&}antian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.55,0:00:00.60,Sub,,0,0,0,,Selepas pena{\alpha&HFF&}ntian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.60,0:00:00.65,Sub,,0,0,0,,Selepas penan{\alpha&HFF&}tian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.65,0:00:00.70,Sub,,0,0,0,,Selepas penant{\alpha&HFF&}ian, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Selepas penanti{\alpha&HFF&}an, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.75,0:00:00.80,Sub,,0,0,0,,Selepas penantia{\alpha&HFF&}n, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.80,0:00:00.85,Sub,,0,0,0,,Selepas penantian{\alpha&HFF&}, catatan amal pun dibuka.
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Selepas penantian,{\alpha&HFF&} catatan amal pun dibuka.
+Dialogue: 0,0:00:00.90,0:00:01.00,Sub,,0,0,0,,Selepas penantian, c{\alpha&HFF&}atatan amal pun dibuka.
+Dialogue: 0,0:00:01.00,0:00:01.05,Sub,,0,0,0,,Selepas penantian, ca{\alpha&HFF&}tatan amal pun dibuka.
+Dialogue: 0,0:00:01.05,0:00:01.10,Sub,,0,0,0,,Selepas penantian, cat{\alpha&HFF&}atan amal pun dibuka.
+Dialogue: 0,0:00:01.10,0:00:01.15,Sub,,0,0,0,,Selepas penantian, cata{\alpha&HFF&}tan amal pun dibuka.
+Dialogue: 0,0:00:01.15,0:00:01.20,Sub,,0,0,0,,Selepas penantian, catat{\alpha&HFF&}an amal pun dibuka.
+Dialogue: 0,0:00:01.20,0:00:01.25,Sub,,0,0,0,,Selepas penantian, catata{\alpha&HFF&}n amal pun dibuka.
+Dialogue: 0,0:00:01.25,0:00:01.30,Sub,,0,0,0,,Selepas penantian, catatan{\alpha&HFF&} amal pun dibuka.
+Dialogue: 0,0:00:01.30,0:00:01.40,Sub,,0,0,0,,Selepas penantian, catatan a{\alpha&HFF&}mal pun dibuka.
+Dialogue: 0,0:00:01.40,0:00:01.45,Sub,,0,0,0,,Selepas penantian, catatan am{\alpha&HFF&}al pun dibuka.
+Dialogue: 0,0:00:01.45,0:00:01.50,Sub,,0,0,0,,Selepas penantian, catatan ama{\alpha&HFF&}l pun dibuka.
+Dialogue: 0,0:00:01.50,0:00:01.55,Sub,,0,0,0,,Selepas penantian, catatan amal{\alpha&HFF&} pun dibuka.
+Dialogue: 0,0:00:01.55,0:00:01.65,Sub,,0,0,0,,Selepas penantian, catatan amal p{\alpha&HFF&}un dibuka.
+Dialogue: 0,0:00:01.65,0:00:01.70,Sub,,0,0,0,,Selepas penantian, catatan amal pu{\alpha&HFF&}n dibuka.
+Dialogue: 0,0:00:01.70,0:00:01.75,Sub,,0,0,0,,Selepas penantian, catatan amal pun{\alpha&HFF&} dibuka.
+Dialogue: 0,0:00:01.75,0:00:01.85,Sub,,0,0,0,,Selepas penantian, catatan amal pun d{\alpha&HFF&}ibuka.
+Dialogue: 0,0:00:01.85,0:00:01.90,Sub,,0,0,0,,Selepas penantian, catatan amal pun di{\alpha&HFF&}buka.
+Dialogue: 0,0:00:01.90,0:00:01.95,Sub,,0,0,0,,Selepas penantian, catatan amal pun dib{\alpha&HFF&}uka.
+Dialogue: 0,0:00:01.95,0:00:02.00,Sub,,0,0,0,,Selepas penantian, catatan amal pun dibu{\alpha&HFF&}ka.
+Dialogue: 0,0:00:02.00,0:00:02.05,Sub,,0,0,0,,Selepas penantian, catatan amal pun dibuk{\alpha&HFF&}a.
+Dialogue: 0,0:00:02.05,0:00:02.10,Sub,,0,0,0,,Selepas penantian, catatan amal pun dibuka{\alpha&HFF&}.
+Dialogue: 0,0:00:02.10,0:00:04.90,Sub,,0,0,0,,{\fad(0,180)}Selepas penantian, catatan amal pun dibuka.
+Dialogue: 0,0:00:04.89,0:00:04.94,Sub,,0,0,0,,S{\alpha&HFF&}etiap perbuatan dihitung,
+Dialogue: 0,0:00:04.94,0:00:04.99,Sub,,0,0,0,,Se{\alpha&HFF&}tiap perbuatan dihitung,
+Dialogue: 0,0:00:04.99,0:00:05.04,Sub,,0,0,0,,Set{\alpha&HFF&}iap perbuatan dihitung,
+Dialogue: 0,0:00:05.04,0:00:05.09,Sub,,0,0,0,,Seti{\alpha&HFF&}ap perbuatan dihitung,
+Dialogue: 0,0:00:05.09,0:00:05.14,Sub,,0,0,0,,Setia{\alpha&HFF&}p perbuatan dihitung,
+Dialogue: 0,0:00:05.14,0:00:05.19,Sub,,0,0,0,,Setiap{\alpha&HFF&} perbuatan dihitung,
+Dialogue: 0,0:00:05.19,0:00:05.29,Sub,,0,0,0,,Setiap p{\alpha&HFF&}erbuatan dihitung,
+Dialogue: 0,0:00:05.29,0:00:05.34,Sub,,0,0,0,,Setiap pe{\alpha&HFF&}rbuatan dihitung,
+Dialogue: 0,0:00:05.34,0:00:05.39,Sub,,0,0,0,,Setiap per{\alpha&HFF&}buatan dihitung,
+Dialogue: 0,0:00:05.39,0:00:05.44,Sub,,0,0,0,,Setiap perb{\alpha&HFF&}uatan dihitung,
+Dialogue: 0,0:00:05.44,0:00:05.49,Sub,,0,0,0,,Setiap perbu{\alpha&HFF&}atan dihitung,
+Dialogue: 0,0:00:05.49,0:00:05.54,Sub,,0,0,0,,Setiap perbua{\alpha&HFF&}tan dihitung,
+Dialogue: 0,0:00:05.54,0:00:05.59,Sub,,0,0,0,,Setiap perbuat{\alpha&HFF&}an dihitung,
+Dialogue: 0,0:00:05.59,0:00:05.64,Sub,,0,0,0,,Setiap perbuata{\alpha&HFF&}n dihitung,
+Dialogue: 0,0:00:05.64,0:00:05.69,Sub,,0,0,0,,Setiap perbuatan{\alpha&HFF&} dihitung,
+Dialogue: 0,0:00:05.69,0:00:05.79,Sub,,0,0,0,,Setiap perbuatan d{\alpha&HFF&}ihitung,
+Dialogue: 0,0:00:05.79,0:00:05.84,Sub,,0,0,0,,Setiap perbuatan di{\alpha&HFF&}hitung,
+Dialogue: 0,0:00:05.84,0:00:05.89,Sub,,0,0,0,,Setiap perbuatan dih{\alpha&HFF&}itung,
+Dialogue: 0,0:00:05.89,0:00:05.94,Sub,,0,0,0,,Setiap perbuatan dihi{\alpha&HFF&}tung,
+Dialogue: 0,0:00:05.94,0:00:05.99,Sub,,0,0,0,,Setiap perbuatan dihit{\alpha&HFF&}ung,
+Dialogue: 0,0:00:05.99,0:00:06.04,Sub,,0,0,0,,Setiap perbuatan dihitu{\alpha&HFF&}ng,
+Dialogue: 0,0:00:06.04,0:00:06.09,Sub,,0,0,0,,Setiap perbuatan dihitun{\alpha&HFF&}g,
+Dialogue: 0,0:00:06.09,0:00:06.14,Sub,,0,0,0,,Setiap perbuatan dihitung{\alpha&HFF&},
+Dialogue: 0,0:00:06.14,0:00:07.58,Sub,,0,0,0,,{\fad(0,180)}Setiap perbuatan dihitung,
+Dialogue: 0,0:00:07.57,0:00:07.62,Sub,,0,0,0,,y{\alpha&HFF&}ang terkecil tidak dilupakan,
+Dialogue: 0,0:00:07.62,0:00:07.67,Sub,,0,0,0,,ya{\alpha&HFF&}ng terkecil tidak dilupakan,
+Dialogue: 0,0:00:07.67,0:00:07.72,Sub,,0,0,0,,yan{\alpha&HFF&}g terkecil tidak dilupakan,
+Dialogue: 0,0:00:07.72,0:00:07.77,Sub,,0,0,0,,yang{\alpha&HFF&} terkecil tidak dilupakan,
+Dialogue: 0,0:00:07.77,0:00:07.87,Sub,,0,0,0,,yang t{\alpha&HFF&}erkecil tidak dilupakan,
+Dialogue: 0,0:00:07.87,0:00:07.92,Sub,,0,0,0,,yang te{\alpha&HFF&}rkecil tidak dilupakan,
+Dialogue: 0,0:00:07.92,0:00:07.97,Sub,,0,0,0,,yang ter{\alpha&HFF&}kecil tidak dilupakan,
+Dialogue: 0,0:00:07.97,0:00:08.02,Sub,,0,0,0,,yang terk{\alpha&HFF&}ecil tidak dilupakan,
+Dialogue: 0,0:00:08.02,0:00:08.07,Sub,,0,0,0,,yang terke{\alpha&HFF&}cil tidak dilupakan,
+Dialogue: 0,0:00:08.07,0:00:08.12,Sub,,0,0,0,,yang terkec{\alpha&HFF&}il tidak dilupakan,
+Dialogue: 0,0:00:08.12,0:00:08.17,Sub,,0,0,0,,yang terkeci{\alpha&HFF&}l tidak dilupakan,
+Dialogue: 0,0:00:08.17,0:00:08.22,Sub,,0,0,0,,yang terkecil{\alpha&HFF&} tidak dilupakan,
+Dialogue: 0,0:00:08.22,0:00:08.32,Sub,,0,0,0,,yang terkecil t{\alpha&HFF&}idak dilupakan,
+Dialogue: 0,0:00:08.32,0:00:08.37,Sub,,0,0,0,,yang terkecil ti{\alpha&HFF&}dak dilupakan,
+Dialogue: 0,0:00:08.37,0:00:08.42,Sub,,0,0,0,,yang terkecil tid{\alpha&HFF&}ak dilupakan,
+Dialogue: 0,0:00:08.42,0:00:08.47,Sub,,0,0,0,,yang terkecil tida{\alpha&HFF&}k dilupakan,
+Dialogue: 0,0:00:08.47,0:00:08.52,Sub,,0,0,0,,yang terkecil tidak{\alpha&HFF&} dilupakan,
+Dialogue: 0,0:00:08.52,0:00:08.62,Sub,,0,0,0,,yang terkecil tidak d{\alpha&HFF&}ilupakan,
+Dialogue: 0,0:00:08.62,0:00:08.67,Sub,,0,0,0,,yang terkecil tidak di{\alpha&HFF&}lupakan,
+Dialogue: 0,0:00:08.67,0:00:08.72,Sub,,0,0,0,,yang terkecil tidak dil{\alpha&HFF&}upakan,
+Dialogue: 0,0:00:08.72,0:00:08.77,Sub,,0,0,0,,yang terkecil tidak dilu{\alpha&HFF&}pakan,
+Dialogue: 0,0:00:08.77,0:00:08.82,Sub,,0,0,0,,yang terkecil tidak dilup{\alpha&HFF&}akan,
+Dialogue: 0,0:00:08.82,0:00:08.87,Sub,,0,0,0,,yang terkecil tidak dilupa{\alpha&HFF&}kan,
+Dialogue: 0,0:00:08.87,0:00:08.92,Sub,,0,0,0,,yang terkecil tidak dilupak{\alpha&HFF&}an,
+Dialogue: 0,0:00:08.92,0:00:08.97,Sub,,0,0,0,,yang terkecil tidak dilupaka{\alpha&HFF&}n,
+Dialogue: 0,0:00:08.97,0:00:09.02,Sub,,0,0,0,,yang terkecil tidak dilupakan{\alpha&HFF&},
+Dialogue: 0,0:00:09.02,0:00:10.08,Sub,,0,0,0,,{\fad(0,180)}yang terkecil tidak dilupakan,
+Dialogue: 0,0:00:10.07,0:00:10.12,Sub,,0,0,0,,y{\alpha&HFF&}ang terbesar tidak ditinggalkan.
+Dialogue: 0,0:00:10.12,0:00:10.17,Sub,,0,0,0,,ya{\alpha&HFF&}ng terbesar tidak ditinggalkan.
+Dialogue: 0,0:00:10.17,0:00:10.21,Sub,,0,0,0,,yan{\alpha&HFF&}g terbesar tidak ditinggalkan.
+Dialogue: 0,0:00:10.21,0:00:10.26,Sub,,0,0,0,,yang{\alpha&HFF&} terbesar tidak ditinggalkan.
+Dialogue: 0,0:00:10.26,0:00:10.36,Sub,,0,0,0,,yang t{\alpha&HFF&}erbesar tidak ditinggalkan.
+Dialogue: 0,0:00:10.36,0:00:10.41,Sub,,0,0,0,,yang te{\alpha&HFF&}rbesar tidak ditinggalkan.
+Dialogue: 0,0:00:10.41,0:00:10.46,Sub,,0,0,0,,yang ter{\alpha&HFF&}besar tidak ditinggalkan.
+Dialogue: 0,0:00:10.46,0:00:10.50,Sub,,0,0,0,,yang terb{\alpha&HFF&}esar tidak ditinggalkan.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,yang terbe{\alpha&HFF&}sar tidak ditinggalkan.
+Dialogue: 0,0:00:10.55,0:00:10.60,Sub,,0,0,0,,yang terbes{\alpha&HFF&}ar tidak ditinggalkan.
+Dialogue: 0,0:00:10.60,0:00:10.65,Sub,,0,0,0,,yang terbesa{\alpha&HFF&}r tidak ditinggalkan.
+Dialogue: 0,0:00:10.65,0:00:10.70,Sub,,0,0,0,,yang terbesar{\alpha&HFF&} tidak ditinggalkan.
+Dialogue: 0,0:00:10.70,0:00:10.79,Sub,,0,0,0,,yang terbesar t{\alpha&HFF&}idak ditinggalkan.
+Dialogue: 0,0:00:10.79,0:00:10.84,Sub,,0,0,0,,yang terbesar ti{\alpha&HFF&}dak ditinggalkan.
+Dialogue: 0,0:00:10.84,0:00:10.89,Sub,,0,0,0,,yang terbesar tid{\alpha&HFF&}ak ditinggalkan.
+Dialogue: 0,0:00:10.89,0:00:10.94,Sub,,0,0,0,,yang terbesar tida{\alpha&HFF&}k ditinggalkan.
+Dialogue: 0,0:00:10.94,0:00:10.99,Sub,,0,0,0,,yang terbesar tidak{\alpha&HFF&} ditinggalkan.
+Dialogue: 0,0:00:10.99,0:00:11.08,Sub,,0,0,0,,yang terbesar tidak d{\alpha&HFF&}itinggalkan.
+Dialogue: 0,0:00:11.08,0:00:11.13,Sub,,0,0,0,,yang terbesar tidak di{\alpha&HFF&}tinggalkan.
+Dialogue: 0,0:00:11.13,0:00:11.18,Sub,,0,0,0,,yang terbesar tidak dit{\alpha&HFF&}inggalkan.
+Dialogue: 0,0:00:11.18,0:00:11.23,Sub,,0,0,0,,yang terbesar tidak diti{\alpha&HFF&}nggalkan.
+Dialogue: 0,0:00:11.23,0:00:11.27,Sub,,0,0,0,,yang terbesar tidak ditin{\alpha&HFF&}ggalkan.
+Dialogue: 0,0:00:11.27,0:00:11.32,Sub,,0,0,0,,yang terbesar tidak diting{\alpha&HFF&}galkan.
+Dialogue: 0,0:00:11.32,0:00:11.37,Sub,,0,0,0,,yang terbesar tidak ditingg{\alpha&HFF&}alkan.
+Dialogue: 0,0:00:11.37,0:00:11.42,Sub,,0,0,0,,yang terbesar tidak ditingga{\alpha&HFF&}lkan.
+Dialogue: 0,0:00:11.42,0:00:11.47,Sub,,0,0,0,,yang terbesar tidak ditinggal{\alpha&HFF&}kan.
+Dialogue: 0,0:00:11.47,0:00:11.51,Sub,,0,0,0,,yang terbesar tidak ditinggalk{\alpha&HFF&}an.
+Dialogue: 0,0:00:11.51,0:00:11.56,Sub,,0,0,0,,yang terbesar tidak ditinggalka{\alpha&HFF&}n.
+Dialogue: 0,0:00:11.56,0:00:11.61,Sub,,0,0,0,,yang terbesar tidak ditinggalkan{\alpha&HFF&}.
+Dialogue: 0,0:00:11.61,0:00:12.36,Sub,,0,0,0,,{\fad(0,180)}yang terbesar tidak ditinggalkan.
+Dialogue: 0,0:00:12.35,0:00:12.40,Sub,,0,0,0,,A{\alpha&HFF&}pa yang dilakukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:12.40,0:00:12.45,Sub,,0,0,0,,Ap{\alpha&HFF&}a yang dilakukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:12.45,0:00:12.50,Sub,,0,0,0,,Apa{\alpha&HFF&} yang dilakukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:12.50,0:00:12.60,Sub,,0,0,0,,Apa y{\alpha&HFF&}ang dilakukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:12.60,0:00:12.65,Sub,,0,0,0,,Apa ya{\alpha&HFF&}ng dilakukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:12.65,0:00:12.70,Sub,,0,0,0,,Apa yan{\alpha&HFF&}g dilakukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:12.70,0:00:12.75,Sub,,0,0,0,,Apa yang{\alpha&HFF&} dilakukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:12.75,0:00:12.85,Sub,,0,0,0,,Apa yang d{\alpha&HFF&}ilakukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:12.85,0:00:12.90,Sub,,0,0,0,,Apa yang di{\alpha&HFF&}lakukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:12.90,0:00:12.95,Sub,,0,0,0,,Apa yang dil{\alpha&HFF&}akukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:12.95,0:00:13.00,Sub,,0,0,0,,Apa yang dila{\alpha&HFF&}kukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:13.00,0:00:13.05,Sub,,0,0,0,,Apa yang dilak{\alpha&HFF&}ukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:13.05,0:00:13.10,Sub,,0,0,0,,Apa yang dilaku{\alpha&HFF&}kan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:13.10,0:00:13.15,Sub,,0,0,0,,Apa yang dilakuk{\alpha&HFF&}an berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:13.15,0:00:13.20,Sub,,0,0,0,,Apa yang dilakuka{\alpha&HFF&}n berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:13.20,0:00:13.25,Sub,,0,0,0,,Apa yang dilakukan{\alpha&HFF&} berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:13.25,0:00:13.35,Sub,,0,0,0,,Apa yang dilakukan b{\alpha&HFF&}erdiri di hadapan pelakunya.
+Dialogue: 0,0:00:13.35,0:00:13.39,Sub,,0,0,0,,Apa yang dilakukan be{\alpha&HFF&}rdiri di hadapan pelakunya.
+Dialogue: 0,0:00:13.39,0:00:13.44,Sub,,0,0,0,,Apa yang dilakukan ber{\alpha&HFF&}diri di hadapan pelakunya.
+Dialogue: 0,0:00:13.44,0:00:13.49,Sub,,0,0,0,,Apa yang dilakukan berd{\alpha&HFF&}iri di hadapan pelakunya.
+Dialogue: 0,0:00:13.49,0:00:13.54,Sub,,0,0,0,,Apa yang dilakukan berdi{\alpha&HFF&}ri di hadapan pelakunya.
+Dialogue: 0,0:00:13.54,0:00:13.59,Sub,,0,0,0,,Apa yang dilakukan berdir{\alpha&HFF&}i di hadapan pelakunya.
+Dialogue: 0,0:00:13.59,0:00:13.64,Sub,,0,0,0,,Apa yang dilakukan berdiri{\alpha&HFF&} di hadapan pelakunya.
+Dialogue: 0,0:00:13.64,0:00:13.74,Sub,,0,0,0,,Apa yang dilakukan berdiri d{\alpha&HFF&}i hadapan pelakunya.
+Dialogue: 0,0:00:13.74,0:00:13.79,Sub,,0,0,0,,Apa yang dilakukan berdiri di{\alpha&HFF&} hadapan pelakunya.
+Dialogue: 0,0:00:13.79,0:00:13.89,Sub,,0,0,0,,Apa yang dilakukan berdiri di h{\alpha&HFF&}adapan pelakunya.
+Dialogue: 0,0:00:13.89,0:00:13.94,Sub,,0,0,0,,Apa yang dilakukan berdiri di ha{\alpha&HFF&}dapan pelakunya.
+Dialogue: 0,0:00:13.94,0:00:13.99,Sub,,0,0,0,,Apa yang dilakukan berdiri di had{\alpha&HFF&}apan pelakunya.
+Dialogue: 0,0:00:13.99,0:00:14.04,Sub,,0,0,0,,Apa yang dilakukan berdiri di hada{\alpha&HFF&}pan pelakunya.
+Dialogue: 0,0:00:14.04,0:00:14.09,Sub,,0,0,0,,Apa yang dilakukan berdiri di hadap{\alpha&HFF&}an pelakunya.
+Dialogue: 0,0:00:14.09,0:00:14.14,Sub,,0,0,0,,Apa yang dilakukan berdiri di hadapa{\alpha&HFF&}n pelakunya.
+Dialogue: 0,0:00:14.14,0:00:14.19,Sub,,0,0,0,,Apa yang dilakukan berdiri di hadapan{\alpha&HFF&} pelakunya.
+Dialogue: 0,0:00:14.19,0:00:14.29,Sub,,0,0,0,,Apa yang dilakukan berdiri di hadapan p{\alpha&HFF&}elakunya.
+Dialogue: 0,0:00:14.29,0:00:14.34,Sub,,0,0,0,,Apa yang dilakukan berdiri di hadapan pe{\alpha&HFF&}lakunya.
+Dialogue: 0,0:00:14.34,0:00:14.39,Sub,,0,0,0,,Apa yang dilakukan berdiri di hadapan pel{\alpha&HFF&}akunya.
+Dialogue: 0,0:00:14.39,0:00:14.44,Sub,,0,0,0,,Apa yang dilakukan berdiri di hadapan pela{\alpha&HFF&}kunya.
+Dialogue: 0,0:00:14.44,0:00:14.49,Sub,,0,0,0,,Apa yang dilakukan berdiri di hadapan pelak{\alpha&HFF&}unya.
+Dialogue: 0,0:00:14.49,0:00:14.54,Sub,,0,0,0,,Apa yang dilakukan berdiri di hadapan pelaku{\alpha&HFF&}nya.
+Dialogue: 0,0:00:14.54,0:00:14.59,Sub,,0,0,0,,Apa yang dilakukan berdiri di hadapan pelakun{\alpha&HFF&}ya.
+Dialogue: 0,0:00:14.59,0:00:14.64,Sub,,0,0,0,,Apa yang dilakukan berdiri di hadapan pelakuny{\alpha&HFF&}a.
+Dialogue: 0,0:00:14.64,0:00:14.69,Sub,,0,0,0,,Apa yang dilakukan berdiri di hadapan pelakunya{\alpha&HFF&}.
+Dialogue: 0,0:00:14.69,0:00:15.90,Sub,,0,0,0,,{\fad(0,180)}Apa yang dilakukan berdiri di hadapan pelakunya.
+Dialogue: 0,0:00:15.89,0:00:15.94,Sub,,0,0,0,,L{\alpha&HFF&}alu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:15.94,0:00:15.99,Sub,,0,0,0,,La{\alpha&HFF&}lu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:15.99,0:00:16.04,Sub,,0,0,0,,Lal{\alpha&HFF&}u seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.04,0:00:16.09,Sub,,0,0,0,,Lalu{\alpha&HFF&} seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.09,0:00:16.19,Sub,,0,0,0,,Lalu s{\alpha&HFF&}eseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.19,0:00:16.24,Sub,,0,0,0,,Lalu se{\alpha&HFF&}seorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.24,0:00:16.29,Sub,,0,0,0,,Lalu ses{\alpha&HFF&}eorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.29,0:00:16.34,Sub,,0,0,0,,Lalu sese{\alpha&HFF&}orang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.34,0:00:16.39,Sub,,0,0,0,,Lalu seseo{\alpha&HFF&}rang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.39,0:00:16.44,Sub,,0,0,0,,Lalu seseor{\alpha&HFF&}ang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.44,0:00:16.49,Sub,,0,0,0,,Lalu seseora{\alpha&HFF&}ng menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.49,0:00:16.54,Sub,,0,0,0,,Lalu seseoran{\alpha&HFF&}g menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.54,0:00:16.59,Sub,,0,0,0,,Lalu seseorang{\alpha&HFF&} menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.59,0:00:16.69,Sub,,0,0,0,,Lalu seseorang m{\alpha&HFF&}enerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.69,0:00:16.74,Sub,,0,0,0,,Lalu seseorang me{\alpha&HFF&}nerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.74,0:00:16.79,Sub,,0,0,0,,Lalu seseorang men{\alpha&HFF&}erima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.79,0:00:16.84,Sub,,0,0,0,,Lalu seseorang mene{\alpha&HFF&}rima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.84,0:00:16.89,Sub,,0,0,0,,Lalu seseorang mener{\alpha&HFF&}ima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.89,0:00:16.94,Sub,,0,0,0,,Lalu seseorang meneri{\alpha&HFF&}ma catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.94,0:00:16.99,Sub,,0,0,0,,Lalu seseorang menerim{\alpha&HFF&}a catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:16.99,0:00:17.04,Sub,,0,0,0,,Lalu seseorang menerima{\alpha&HFF&} catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.04,0:00:17.14,Sub,,0,0,0,,Lalu seseorang menerima c{\alpha&HFF&}atatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.14,0:00:17.19,Sub,,0,0,0,,Lalu seseorang menerima ca{\alpha&HFF&}tatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.19,0:00:17.24,Sub,,0,0,0,,Lalu seseorang menerima cat{\alpha&HFF&}atannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.24,0:00:17.29,Sub,,0,0,0,,Lalu seseorang menerima cata{\alpha&HFF&}tannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.29,0:00:17.34,Sub,,0,0,0,,Lalu seseorang menerima catat{\alpha&HFF&}annya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.34,0:00:17.39,Sub,,0,0,0,,Lalu seseorang menerima catata{\alpha&HFF&}nnya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.39,0:00:17.44,Sub,,0,0,0,,Lalu seseorang menerima catatan{\alpha&HFF&}nya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.44,0:00:17.49,Sub,,0,0,0,,Lalu seseorang menerima catatann{\alpha&HFF&}ya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.49,0:00:17.54,Sub,,0,0,0,,Lalu seseorang menerima catatanny{\alpha&HFF&}a dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.54,0:00:17.59,Sub,,0,0,0,,Lalu seseorang menerima catatannya{\alpha&HFF&} dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.59,0:00:17.69,Sub,,0,0,0,,Lalu seseorang menerima catatannya d{\alpha&HFF&}engan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.69,0:00:17.74,Sub,,0,0,0,,Lalu seseorang menerima catatannya de{\alpha&HFF&}ngan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.74,0:00:17.79,Sub,,0,0,0,,Lalu seseorang menerima catatannya den{\alpha&HFF&}gan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.79,0:00:17.84,Sub,,0,0,0,,Lalu seseorang menerima catatannya deng{\alpha&HFF&}an tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.84,0:00:17.89,Sub,,0,0,0,,Lalu seseorang menerima catatannya denga{\alpha&HFF&}n tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.89,0:00:17.94,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan{\alpha&HFF&} tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:17.94,0:00:18.04,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan t{\alpha&HFF&}angan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.04,0:00:18.09,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan ta{\alpha&HFF&}ngan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.09,0:00:18.14,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tan{\alpha&HFF&}gan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.14,0:00:18.19,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tang{\alpha&HFF&}an kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.19,0:00:18.24,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tanga{\alpha&HFF&}n kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.24,0:00:18.29,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan{\alpha&HFF&} kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.29,0:00:18.39,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan k{\alpha&HFF&}anan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.39,0:00:18.44,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan ka{\alpha&HFF&}nan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.44,0:00:18.49,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kan{\alpha&HFF&}an dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.49,0:00:18.54,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kana{\alpha&HFF&}n dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.54,0:00:18.59,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan{\alpha&HFF&} dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.59,0:00:18.69,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan d{\alpha&HFF&}an berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.69,0:00:18.74,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan da{\alpha&HFF&}n berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.74,0:00:18.79,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan{\alpha&HFF&} berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.79,0:00:18.89,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan b{\alpha&HFF&}erseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.89,0:00:18.94,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan be{\alpha&HFF&}rseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.94,0:00:18.99,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan ber{\alpha&HFF&}seru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:18.99,0:00:19.04,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan bers{\alpha&HFF&}eru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:19.04,0:00:19.09,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berse{\alpha&HFF&}ru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:19.09,0:00:19.14,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berser{\alpha&HFF&}u: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:19.14,0:00:19.19,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru{\alpha&HFF&}: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:19.19,0:00:19.24,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru:{\alpha&HFF&} Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:19.24,0:00:19.34,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: A{\alpha&HFF&}mbillah, bacalah kitabku!
+Dialogue: 0,0:00:19.34,0:00:19.39,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Am{\alpha&HFF&}billah, bacalah kitabku!
+Dialogue: 0,0:00:19.39,0:00:19.44,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Amb{\alpha&HFF&}illah, bacalah kitabku!
+Dialogue: 0,0:00:19.44,0:00:19.49,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambi{\alpha&HFF&}llah, bacalah kitabku!
+Dialogue: 0,0:00:19.49,0:00:19.54,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambil{\alpha&HFF&}lah, bacalah kitabku!
+Dialogue: 0,0:00:19.54,0:00:19.59,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambill{\alpha&HFF&}ah, bacalah kitabku!
+Dialogue: 0,0:00:19.59,0:00:19.64,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambilla{\alpha&HFF&}h, bacalah kitabku!
+Dialogue: 0,0:00:19.64,0:00:19.69,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah{\alpha&HFF&}, bacalah kitabku!
+Dialogue: 0,0:00:19.69,0:00:19.74,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah,{\alpha&HFF&} bacalah kitabku!
+Dialogue: 0,0:00:19.74,0:00:19.84,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, b{\alpha&HFF&}acalah kitabku!
+Dialogue: 0,0:00:19.84,0:00:19.89,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, ba{\alpha&HFF&}calah kitabku!
+Dialogue: 0,0:00:19.89,0:00:19.94,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bac{\alpha&HFF&}alah kitabku!
+Dialogue: 0,0:00:19.94,0:00:19.99,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, baca{\alpha&HFF&}lah kitabku!
+Dialogue: 0,0:00:19.99,0:00:20.04,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacal{\alpha&HFF&}ah kitabku!
+Dialogue: 0,0:00:20.04,0:00:20.09,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacala{\alpha&HFF&}h kitabku!
+Dialogue: 0,0:00:20.09,0:00:20.14,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah{\alpha&HFF&} kitabku!
+Dialogue: 0,0:00:20.14,0:00:20.24,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah k{\alpha&HFF&}itabku!
+Dialogue: 0,0:00:20.24,0:00:20.29,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah ki{\alpha&HFF&}tabku!
+Dialogue: 0,0:00:20.29,0:00:20.34,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kit{\alpha&HFF&}abku!
+Dialogue: 0,0:00:20.34,0:00:20.39,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kita{\alpha&HFF&}bku!
+Dialogue: 0,0:00:20.39,0:00:20.44,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitab{\alpha&HFF&}ku!
+Dialogue: 0,0:00:20.44,0:00:20.49,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabk{\alpha&HFF&}u!
+Dialogue: 0,0:00:20.49,0:00:20.54,Sub,,0,0,0,,Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku{\alpha&HFF&}!
+Dialogue: 0,0:00:20.54,0:00:22.70,Sub,,0,0,0,,{\fad(0,180)}Lalu seseorang menerima catatannya dengan tangan kanan dan berseru: Ambillah, bacalah kitabku!
+Dialogue: 0,0:00:22.69,0:00:22.74,Sub,,0,0,0,,S{\alpha&HFF&}eorang lagi menerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:22.74,0:00:22.79,Sub,,0,0,0,,Se{\alpha&HFF&}orang lagi menerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:22.79,0:00:22.84,Sub,,0,0,0,,Seo{\alpha&HFF&}rang lagi menerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:22.84,0:00:22.89,Sub,,0,0,0,,Seor{\alpha&HFF&}ang lagi menerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:22.89,0:00:22.94,Sub,,0,0,0,,Seora{\alpha&HFF&}ng lagi menerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:22.94,0:00:22.99,Sub,,0,0,0,,Seoran{\alpha&HFF&}g lagi menerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:22.99,0:00:23.04,Sub,,0,0,0,,Seorang{\alpha&HFF&} lagi menerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.04,0:00:23.14,Sub,,0,0,0,,Seorang l{\alpha&HFF&}agi menerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.14,0:00:23.19,Sub,,0,0,0,,Seorang la{\alpha&HFF&}gi menerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.19,0:00:23.24,Sub,,0,0,0,,Seorang lag{\alpha&HFF&}i menerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.24,0:00:23.29,Sub,,0,0,0,,Seorang lagi{\alpha&HFF&} menerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.29,0:00:23.39,Sub,,0,0,0,,Seorang lagi m{\alpha&HFF&}enerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.39,0:00:23.44,Sub,,0,0,0,,Seorang lagi me{\alpha&HFF&}nerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.44,0:00:23.49,Sub,,0,0,0,,Seorang lagi men{\alpha&HFF&}erima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.49,0:00:23.54,Sub,,0,0,0,,Seorang lagi mene{\alpha&HFF&}rima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.54,0:00:23.59,Sub,,0,0,0,,Seorang lagi mener{\alpha&HFF&}ima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.59,0:00:23.64,Sub,,0,0,0,,Seorang lagi meneri{\alpha&HFF&}ma catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.64,0:00:23.69,Sub,,0,0,0,,Seorang lagi menerim{\alpha&HFF&}a catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.69,0:00:23.74,Sub,,0,0,0,,Seorang lagi menerima{\alpha&HFF&} catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.74,0:00:23.84,Sub,,0,0,0,,Seorang lagi menerima c{\alpha&HFF&}atatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.84,0:00:23.89,Sub,,0,0,0,,Seorang lagi menerima ca{\alpha&HFF&}tatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.89,0:00:23.94,Sub,,0,0,0,,Seorang lagi menerima cat{\alpha&HFF&}atannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.94,0:00:23.99,Sub,,0,0,0,,Seorang lagi menerima cata{\alpha&HFF&}tannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:23.99,0:00:24.04,Sub,,0,0,0,,Seorang lagi menerima catat{\alpha&HFF&}annya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:24.04,0:00:24.09,Sub,,0,0,0,,Seorang lagi menerima catata{\alpha&HFF&}nnya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:24.09,0:00:24.14,Sub,,0,0,0,,Seorang lagi menerima catatan{\alpha&HFF&}nya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:24.14,0:00:24.19,Sub,,0,0,0,,Seorang lagi menerima catatann{\alpha&HFF&}ya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:24.19,0:00:24.24,Sub,,0,0,0,,Seorang lagi menerima catatanny{\alpha&HFF&}a dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:24.24,0:00:24.29,Sub,,0,0,0,,Seorang lagi menerima catatannya{\alpha&HFF&} dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:24.29,0:00:24.39,Sub,,0,0,0,,Seorang lagi menerima catatannya d{\alpha&HFF&}engan tangan kiri dan meratap:
+Dialogue: 0,0:00:24.39,0:00:24.44,Sub,,0,0,0,,Seorang lagi menerima catatannya de{\alpha&HFF&}ngan tangan kiri dan meratap:
+Dialogue: 0,0:00:24.44,0:00:24.49,Sub,,0,0,0,,Seorang lagi menerima catatannya den{\alpha&HFF&}gan tangan kiri dan meratap:
+Dialogue: 0,0:00:24.49,0:00:24.54,Sub,,0,0,0,,Seorang lagi menerima catatannya deng{\alpha&HFF&}an tangan kiri dan meratap:
+Dialogue: 0,0:00:24.54,0:00:24.59,Sub,,0,0,0,,Seorang lagi menerima catatannya denga{\alpha&HFF&}n tangan kiri dan meratap:
+Dialogue: 0,0:00:24.59,0:00:24.64,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan{\alpha&HFF&} tangan kiri dan meratap:
+Dialogue: 0,0:00:24.64,0:00:24.74,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan t{\alpha&HFF&}angan kiri dan meratap:
+Dialogue: 0,0:00:24.74,0:00:24.79,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan ta{\alpha&HFF&}ngan kiri dan meratap:
+Dialogue: 0,0:00:24.79,0:00:24.84,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tan{\alpha&HFF&}gan kiri dan meratap:
+Dialogue: 0,0:00:24.84,0:00:24.89,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tang{\alpha&HFF&}an kiri dan meratap:
+Dialogue: 0,0:00:24.89,0:00:24.94,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tanga{\alpha&HFF&}n kiri dan meratap:
+Dialogue: 0,0:00:24.94,0:00:24.99,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan{\alpha&HFF&} kiri dan meratap:
+Dialogue: 0,0:00:24.99,0:00:25.09,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan k{\alpha&HFF&}iri dan meratap:
+Dialogue: 0,0:00:25.09,0:00:25.14,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan ki{\alpha&HFF&}ri dan meratap:
+Dialogue: 0,0:00:25.14,0:00:25.19,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan kir{\alpha&HFF&}i dan meratap:
+Dialogue: 0,0:00:25.19,0:00:25.24,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan kiri{\alpha&HFF&} dan meratap:
+Dialogue: 0,0:00:25.24,0:00:25.34,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan kiri d{\alpha&HFF&}an meratap:
+Dialogue: 0,0:00:25.34,0:00:25.39,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan kiri da{\alpha&HFF&}n meratap:
+Dialogue: 0,0:00:25.39,0:00:25.44,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan kiri dan{\alpha&HFF&} meratap:
+Dialogue: 0,0:00:25.44,0:00:25.54,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan kiri dan m{\alpha&HFF&}eratap:
+Dialogue: 0,0:00:25.54,0:00:25.59,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan kiri dan me{\alpha&HFF&}ratap:
+Dialogue: 0,0:00:25.59,0:00:25.64,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan kiri dan mer{\alpha&HFF&}atap:
+Dialogue: 0,0:00:25.64,0:00:25.69,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan kiri dan mera{\alpha&HFF&}tap:
+Dialogue: 0,0:00:25.69,0:00:25.74,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan kiri dan merat{\alpha&HFF&}ap:
+Dialogue: 0,0:00:25.74,0:00:25.79,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan kiri dan merata{\alpha&HFF&}p:
+Dialogue: 0,0:00:25.79,0:00:25.84,Sub,,0,0,0,,Seorang lagi menerima catatannya dengan tangan kiri dan meratap{\alpha&HFF&}:
+Dialogue: 0,0:00:25.84,0:00:27.66,Sub,,0,0,0,,{\fad(0,180)}Seorang lagi menerima catatannya dengan tangan kiri dan meratap:
+Dialogue: 0,0:00:27.65,0:00:27.69,Sub,,0,0,0,,A{\alpha&HFF&}langkah baiknya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:27.69,0:00:27.73,Sub,,0,0,0,,Al{\alpha&HFF&}angkah baiknya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:27.73,0:00:27.78,Sub,,0,0,0,,Ala{\alpha&HFF&}ngkah baiknya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:27.78,0:00:27.82,Sub,,0,0,0,,Alan{\alpha&HFF&}gkah baiknya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:27.82,0:00:27.86,Sub,,0,0,0,,Alang{\alpha&HFF&}kah baiknya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:27.86,0:00:27.90,Sub,,0,0,0,,Alangk{\alpha&HFF&}ah baiknya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:27.90,0:00:27.95,Sub,,0,0,0,,Alangka{\alpha&HFF&}h baiknya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:27.95,0:00:27.99,Sub,,0,0,0,,Alangkah{\alpha&HFF&} baiknya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:27.99,0:00:28.07,Sub,,0,0,0,,Alangkah b{\alpha&HFF&}aiknya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.07,0:00:28.11,Sub,,0,0,0,,Alangkah ba{\alpha&HFF&}iknya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.11,0:00:28.16,Sub,,0,0,0,,Alangkah bai{\alpha&HFF&}knya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.16,0:00:28.20,Sub,,0,0,0,,Alangkah baik{\alpha&HFF&}nya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.20,0:00:28.24,Sub,,0,0,0,,Alangkah baikn{\alpha&HFF&}ya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.24,0:00:28.28,Sub,,0,0,0,,Alangkah baikny{\alpha&HFF&}a jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.28,0:00:28.33,Sub,,0,0,0,,Alangkah baiknya{\alpha&HFF&} jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.33,0:00:28.41,Sub,,0,0,0,,Alangkah baiknya j{\alpha&HFF&}ika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.41,0:00:28.45,Sub,,0,0,0,,Alangkah baiknya ji{\alpha&HFF&}ka kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.45,0:00:28.49,Sub,,0,0,0,,Alangkah baiknya jik{\alpha&HFF&}a kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.49,0:00:28.54,Sub,,0,0,0,,Alangkah baiknya jika{\alpha&HFF&} kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.54,0:00:28.62,Sub,,0,0,0,,Alangkah baiknya jika k{\alpha&HFF&}itabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.62,0:00:28.66,Sub,,0,0,0,,Alangkah baiknya jika ki{\alpha&HFF&}tabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.66,0:00:28.70,Sub,,0,0,0,,Alangkah baiknya jika kit{\alpha&HFF&}abku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.70,0:00:28.75,Sub,,0,0,0,,Alangkah baiknya jika kita{\alpha&HFF&}bku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.75,0:00:28.79,Sub,,0,0,0,,Alangkah baiknya jika kitab{\alpha&HFF&}ku tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.79,0:00:28.83,Sub,,0,0,0,,Alangkah baiknya jika kitabk{\alpha&HFF&}u tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.83,0:00:28.87,Sub,,0,0,0,,Alangkah baiknya jika kitabku{\alpha&HFF&} tidak diberikan kepadaku.
+Dialogue: 0,0:00:28.87,0:00:28.96,Sub,,0,0,0,,Alangkah baiknya jika kitabku t{\alpha&HFF&}idak diberikan kepadaku.
+Dialogue: 0,0:00:28.96,0:00:29.00,Sub,,0,0,0,,Alangkah baiknya jika kitabku ti{\alpha&HFF&}dak diberikan kepadaku.
+Dialogue: 0,0:00:29.00,0:00:29.04,Sub,,0,0,0,,Alangkah baiknya jika kitabku tid{\alpha&HFF&}ak diberikan kepadaku.
+Dialogue: 0,0:00:29.04,0:00:29.08,Sub,,0,0,0,,Alangkah baiknya jika kitabku tida{\alpha&HFF&}k diberikan kepadaku.
+Dialogue: 0,0:00:29.08,0:00:29.13,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak{\alpha&HFF&} diberikan kepadaku.
+Dialogue: 0,0:00:29.13,0:00:29.21,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak d{\alpha&HFF&}iberikan kepadaku.
+Dialogue: 0,0:00:29.21,0:00:29.25,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak di{\alpha&HFF&}berikan kepadaku.
+Dialogue: 0,0:00:29.25,0:00:29.30,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak dib{\alpha&HFF&}erikan kepadaku.
+Dialogue: 0,0:00:29.30,0:00:29.34,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak dibe{\alpha&HFF&}rikan kepadaku.
+Dialogue: 0,0:00:29.34,0:00:29.38,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diber{\alpha&HFF&}ikan kepadaku.
+Dialogue: 0,0:00:29.38,0:00:29.42,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diberi{\alpha&HFF&}kan kepadaku.
+Dialogue: 0,0:00:29.42,0:00:29.46,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diberik{\alpha&HFF&}an kepadaku.
+Dialogue: 0,0:00:29.46,0:00:29.51,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diberika{\alpha&HFF&}n kepadaku.
+Dialogue: 0,0:00:29.51,0:00:29.55,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diberikan{\alpha&HFF&} kepadaku.
+Dialogue: 0,0:00:29.55,0:00:29.63,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diberikan k{\alpha&HFF&}epadaku.
+Dialogue: 0,0:00:29.63,0:00:29.68,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diberikan ke{\alpha&HFF&}padaku.
+Dialogue: 0,0:00:29.68,0:00:29.72,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diberikan kep{\alpha&HFF&}adaku.
+Dialogue: 0,0:00:29.72,0:00:29.76,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diberikan kepa{\alpha&HFF&}daku.
+Dialogue: 0,0:00:29.76,0:00:29.80,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diberikan kepad{\alpha&HFF&}aku.
+Dialogue: 0,0:00:29.80,0:00:29.84,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diberikan kepada{\alpha&HFF&}ku.
+Dialogue: 0,0:00:29.84,0:00:29.89,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diberikan kepadak{\alpha&HFF&}u.
+Dialogue: 0,0:00:29.89,0:00:29.93,Sub,,0,0,0,,Alangkah baiknya jika kitabku tidak diberikan kepadaku{\alpha&HFF&}.
+Dialogue: 0,0:00:29.93,0:00:31.52,Sub,,0,0,0,,{\fad(0,180)}Alangkah baiknya jika kitabku tidak diberikan kepadaku.
+Dialogue: 0,0:00:31.51,0:00:31.56,Sub,,0,0,0,,G{\alpha&HFF&}embira pada satu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:31.56,0:00:31.61,Sub,,0,0,0,,Ge{\alpha&HFF&}mbira pada satu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:31.61,0:00:31.66,Sub,,0,0,0,,Gem{\alpha&HFF&}bira pada satu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:31.66,0:00:31.71,Sub,,0,0,0,,Gemb{\alpha&HFF&}ira pada satu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:31.71,0:00:31.76,Sub,,0,0,0,,Gembi{\alpha&HFF&}ra pada satu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:31.76,0:00:31.81,Sub,,0,0,0,,Gembir{\alpha&HFF&}a pada satu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:31.81,0:00:31.86,Sub,,0,0,0,,Gembira{\alpha&HFF&} pada satu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:31.86,0:00:31.96,Sub,,0,0,0,,Gembira p{\alpha&HFF&}ada satu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:31.96,0:00:32.01,Sub,,0,0,0,,Gembira pa{\alpha&HFF&}da satu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.01,0:00:32.06,Sub,,0,0,0,,Gembira pad{\alpha&HFF&}a satu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.06,0:00:32.11,Sub,,0,0,0,,Gembira pada{\alpha&HFF&} satu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.11,0:00:32.21,Sub,,0,0,0,,Gembira pada s{\alpha&HFF&}atu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.21,0:00:32.26,Sub,,0,0,0,,Gembira pada sa{\alpha&HFF&}tu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.26,0:00:32.31,Sub,,0,0,0,,Gembira pada sat{\alpha&HFF&}u suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.31,0:00:32.36,Sub,,0,0,0,,Gembira pada satu{\alpha&HFF&} suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.36,0:00:32.46,Sub,,0,0,0,,Gembira pada satu s{\alpha&HFF&}uara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.46,0:00:32.51,Sub,,0,0,0,,Gembira pada satu su{\alpha&HFF&}ara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.51,0:00:32.56,Sub,,0,0,0,,Gembira pada satu sua{\alpha&HFF&}ra, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.56,0:00:32.61,Sub,,0,0,0,,Gembira pada satu suar{\alpha&HFF&}a, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.61,0:00:32.66,Sub,,0,0,0,,Gembira pada satu suara{\alpha&HFF&}, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.66,0:00:32.71,Sub,,0,0,0,,Gembira pada satu suara,{\alpha&HFF&} penyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.71,0:00:32.81,Sub,,0,0,0,,Gembira pada satu suara, p{\alpha&HFF&}enyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.81,0:00:32.86,Sub,,0,0,0,,Gembira pada satu suara, pe{\alpha&HFF&}nyesalan pada suara yang lain.
+Dialogue: 0,0:00:32.86,0:00:32.91,Sub,,0,0,0,,Gembira pada satu suara, pen{\alpha&HFF&}yesalan pada suara yang lain.
+Dialogue: 0,0:00:32.91,0:00:32.96,Sub,,0,0,0,,Gembira pada satu suara, peny{\alpha&HFF&}esalan pada suara yang lain.
+Dialogue: 0,0:00:32.96,0:00:33.01,Sub,,0,0,0,,Gembira pada satu suara, penye{\alpha&HFF&}salan pada suara yang lain.
+Dialogue: 0,0:00:33.01,0:00:33.06,Sub,,0,0,0,,Gembira pada satu suara, penyes{\alpha&HFF&}alan pada suara yang lain.
+Dialogue: 0,0:00:33.06,0:00:33.11,Sub,,0,0,0,,Gembira pada satu suara, penyesa{\alpha&HFF&}lan pada suara yang lain.
+Dialogue: 0,0:00:33.11,0:00:33.16,Sub,,0,0,0,,Gembira pada satu suara, penyesal{\alpha&HFF&}an pada suara yang lain.
+Dialogue: 0,0:00:33.16,0:00:33.21,Sub,,0,0,0,,Gembira pada satu suara, penyesala{\alpha&HFF&}n pada suara yang lain.
+Dialogue: 0,0:00:33.21,0:00:33.26,Sub,,0,0,0,,Gembira pada satu suara, penyesalan{\alpha&HFF&} pada suara yang lain.
+Dialogue: 0,0:00:33.26,0:00:33.36,Sub,,0,0,0,,Gembira pada satu suara, penyesalan p{\alpha&HFF&}ada suara yang lain.
+Dialogue: 0,0:00:33.36,0:00:33.41,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pa{\alpha&HFF&}da suara yang lain.
+Dialogue: 0,0:00:33.41,0:00:33.46,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pad{\alpha&HFF&}a suara yang lain.
+Dialogue: 0,0:00:33.46,0:00:33.51,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada{\alpha&HFF&} suara yang lain.
+Dialogue: 0,0:00:33.51,0:00:33.61,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada s{\alpha&HFF&}uara yang lain.
+Dialogue: 0,0:00:33.61,0:00:33.66,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada su{\alpha&HFF&}ara yang lain.
+Dialogue: 0,0:00:33.66,0:00:33.71,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada sua{\alpha&HFF&}ra yang lain.
+Dialogue: 0,0:00:33.71,0:00:33.76,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada suar{\alpha&HFF&}a yang lain.
+Dialogue: 0,0:00:33.76,0:00:33.81,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada suara{\alpha&HFF&} yang lain.
+Dialogue: 0,0:00:33.81,0:00:33.91,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada suara y{\alpha&HFF&}ang lain.
+Dialogue: 0,0:00:33.91,0:00:33.96,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada suara ya{\alpha&HFF&}ng lain.
+Dialogue: 0,0:00:33.96,0:00:34.01,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada suara yan{\alpha&HFF&}g lain.
+Dialogue: 0,0:00:34.01,0:00:34.06,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada suara yang{\alpha&HFF&} lain.
+Dialogue: 0,0:00:34.06,0:00:34.16,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada suara yang l{\alpha&HFF&}ain.
+Dialogue: 0,0:00:34.16,0:00:34.21,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada suara yang la{\alpha&HFF&}in.
+Dialogue: 0,0:00:34.21,0:00:34.26,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada suara yang lai{\alpha&HFF&}n.
+Dialogue: 0,0:00:34.26,0:00:34.31,Sub,,0,0,0,,Gembira pada satu suara, penyesalan pada suara yang lain{\alpha&HFF&}.
+Dialogue: 0,0:00:34.31,0:00:35.88,Sub,,0,0,0,,{\fad(0,180)}Gembira pada satu suara, penyesalan pada suara yang lain.
+Dialogue: 0,0:00:35.87,0:00:35.92,Sub,,0,0,0,,N{\alpha&HFF&}amun catatan itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:35.92,0:00:35.97,Sub,,0,0,0,,Na{\alpha&HFF&}mun catatan itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:35.97,0:00:36.02,Sub,,0,0,0,,Nam{\alpha&HFF&}un catatan itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.02,0:00:36.07,Sub,,0,0,0,,Namu{\alpha&HFF&}n catatan itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.07,0:00:36.12,Sub,,0,0,0,,Namun{\alpha&HFF&} catatan itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.12,0:00:36.22,Sub,,0,0,0,,Namun c{\alpha&HFF&}atatan itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.22,0:00:36.27,Sub,,0,0,0,,Namun ca{\alpha&HFF&}tatan itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.27,0:00:36.32,Sub,,0,0,0,,Namun cat{\alpha&HFF&}atan itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.32,0:00:36.37,Sub,,0,0,0,,Namun cata{\alpha&HFF&}tan itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.37,0:00:36.42,Sub,,0,0,0,,Namun catat{\alpha&HFF&}an itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.42,0:00:36.47,Sub,,0,0,0,,Namun catata{\alpha&HFF&}n itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.47,0:00:36.52,Sub,,0,0,0,,Namun catatan{\alpha&HFF&} itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.52,0:00:36.62,Sub,,0,0,0,,Namun catatan i{\alpha&HFF&}tu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.62,0:00:36.67,Sub,,0,0,0,,Namun catatan it{\alpha&HFF&}u tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.67,0:00:36.72,Sub,,0,0,0,,Namun catatan itu{\alpha&HFF&} tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.72,0:00:36.82,Sub,,0,0,0,,Namun catatan itu t{\alpha&HFF&}epat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.82,0:00:36.87,Sub,,0,0,0,,Namun catatan itu te{\alpha&HFF&}pat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.87,0:00:36.92,Sub,,0,0,0,,Namun catatan itu tep{\alpha&HFF&}at, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.92,0:00:36.97,Sub,,0,0,0,,Namun catatan itu tepa{\alpha&HFF&}t, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:36.97,0:00:37.02,Sub,,0,0,0,,Namun catatan itu tepat{\alpha&HFF&}, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:37.02,0:00:37.07,Sub,,0,0,0,,Namun catatan itu tepat,{\alpha&HFF&} tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:37.07,0:00:37.17,Sub,,0,0,0,,Namun catatan itu tepat, t{\alpha&HFF&}iada jiwa yang dizalimi.
+Dialogue: 0,0:00:37.17,0:00:37.22,Sub,,0,0,0,,Namun catatan itu tepat, ti{\alpha&HFF&}ada jiwa yang dizalimi.
+Dialogue: 0,0:00:37.22,0:00:37.27,Sub,,0,0,0,,Namun catatan itu tepat, tia{\alpha&HFF&}da jiwa yang dizalimi.
+Dialogue: 0,0:00:37.27,0:00:37.32,Sub,,0,0,0,,Namun catatan itu tepat, tiad{\alpha&HFF&}a jiwa yang dizalimi.
+Dialogue: 0,0:00:37.32,0:00:37.37,Sub,,0,0,0,,Namun catatan itu tepat, tiada{\alpha&HFF&} jiwa yang dizalimi.
+Dialogue: 0,0:00:37.37,0:00:37.47,Sub,,0,0,0,,Namun catatan itu tepat, tiada j{\alpha&HFF&}iwa yang dizalimi.
+Dialogue: 0,0:00:37.47,0:00:37.52,Sub,,0,0,0,,Namun catatan itu tepat, tiada ji{\alpha&HFF&}wa yang dizalimi.
+Dialogue: 0,0:00:37.52,0:00:37.57,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiw{\alpha&HFF&}a yang dizalimi.
+Dialogue: 0,0:00:37.57,0:00:37.62,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa{\alpha&HFF&} yang dizalimi.
+Dialogue: 0,0:00:37.62,0:00:37.72,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa y{\alpha&HFF&}ang dizalimi.
+Dialogue: 0,0:00:37.72,0:00:37.77,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa ya{\alpha&HFF&}ng dizalimi.
+Dialogue: 0,0:00:37.77,0:00:37.82,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa yan{\alpha&HFF&}g dizalimi.
+Dialogue: 0,0:00:37.82,0:00:37.87,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa yang{\alpha&HFF&} dizalimi.
+Dialogue: 0,0:00:37.87,0:00:37.97,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa yang d{\alpha&HFF&}izalimi.
+Dialogue: 0,0:00:37.97,0:00:38.02,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa yang di{\alpha&HFF&}zalimi.
+Dialogue: 0,0:00:38.02,0:00:38.07,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa yang diz{\alpha&HFF&}alimi.
+Dialogue: 0,0:00:38.07,0:00:38.12,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa yang diza{\alpha&HFF&}limi.
+Dialogue: 0,0:00:38.12,0:00:38.17,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa yang dizal{\alpha&HFF&}imi.
+Dialogue: 0,0:00:38.17,0:00:38.22,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa yang dizali{\alpha&HFF&}mi.
+Dialogue: 0,0:00:38.22,0:00:38.27,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa yang dizalim{\alpha&HFF&}i.
+Dialogue: 0,0:00:38.27,0:00:38.32,Sub,,0,0,0,,Namun catatan itu tepat, tiada jiwa yang dizalimi{\alpha&HFF&}.
+Dialogue: 0,0:00:38.32,0:00:40.62,Sub,,0,0,0,,{\fad(0,180)}Namun catatan itu tepat, tiada jiwa yang dizalimi.
+Dialogue: 0,0:00:40.61,0:00:40.64,Sub,,0,0,0,,S{\alpha&HFF&}etiap orang mendapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:40.64,0:00:40.67,Sub,,0,0,0,,Se{\alpha&HFF&}tiap orang mendapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:40.67,0:00:40.70,Sub,,0,0,0,,Set{\alpha&HFF&}iap orang mendapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:40.70,0:00:40.73,Sub,,0,0,0,,Seti{\alpha&HFF&}ap orang mendapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:40.73,0:00:40.76,Sub,,0,0,0,,Setia{\alpha&HFF&}p orang mendapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:40.76,0:00:40.79,Sub,,0,0,0,,Setiap{\alpha&HFF&} orang mendapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:40.79,0:00:40.85,Sub,,0,0,0,,Setiap o{\alpha&HFF&}rang mendapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:40.85,0:00:40.88,Sub,,0,0,0,,Setiap or{\alpha&HFF&}ang mendapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:40.88,0:00:40.91,Sub,,0,0,0,,Setiap ora{\alpha&HFF&}ng mendapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:40.91,0:00:40.94,Sub,,0,0,0,,Setiap oran{\alpha&HFF&}g mendapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:40.94,0:00:40.97,Sub,,0,0,0,,Setiap orang{\alpha&HFF&} mendapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:40.97,0:00:41.03,Sub,,0,0,0,,Setiap orang m{\alpha&HFF&}endapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.03,0:00:41.06,Sub,,0,0,0,,Setiap orang me{\alpha&HFF&}ndapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.06,0:00:41.09,Sub,,0,0,0,,Setiap orang men{\alpha&HFF&}dapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.09,0:00:41.12,Sub,,0,0,0,,Setiap orang mend{\alpha&HFF&}apati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.12,0:00:41.15,Sub,,0,0,0,,Setiap orang menda{\alpha&HFF&}pati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.15,0:00:41.18,Sub,,0,0,0,,Setiap orang mendap{\alpha&HFF&}ati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.18,0:00:41.21,Sub,,0,0,0,,Setiap orang mendapa{\alpha&HFF&}ti apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.21,0:00:41.24,Sub,,0,0,0,,Setiap orang mendapat{\alpha&HFF&}i apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.24,0:00:41.27,Sub,,0,0,0,,Setiap orang mendapati{\alpha&HFF&} apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.27,0:00:41.33,Sub,,0,0,0,,Setiap orang mendapati a{\alpha&HFF&}pa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.33,0:00:41.37,Sub,,0,0,0,,Setiap orang mendapati ap{\alpha&HFF&}a yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.37,0:00:41.40,Sub,,0,0,0,,Setiap orang mendapati apa{\alpha&HFF&} yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.40,0:00:41.46,Sub,,0,0,0,,Setiap orang mendapati apa y{\alpha&HFF&}ang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.46,0:00:41.49,Sub,,0,0,0,,Setiap orang mendapati apa ya{\alpha&HFF&}ng telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.49,0:00:41.52,Sub,,0,0,0,,Setiap orang mendapati apa yan{\alpha&HFF&}g telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.52,0:00:41.55,Sub,,0,0,0,,Setiap orang mendapati apa yang{\alpha&HFF&} telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.55,0:00:41.61,Sub,,0,0,0,,Setiap orang mendapati apa yang t{\alpha&HFF&}elah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.61,0:00:41.64,Sub,,0,0,0,,Setiap orang mendapati apa yang te{\alpha&HFF&}lah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.64,0:00:41.67,Sub,,0,0,0,,Setiap orang mendapati apa yang tel{\alpha&HFF&}ah dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.67,0:00:41.70,Sub,,0,0,0,,Setiap orang mendapati apa yang tela{\alpha&HFF&}h dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.70,0:00:41.73,Sub,,0,0,0,,Setiap orang mendapati apa yang telah{\alpha&HFF&} dilakukannya di hadapannya.
+Dialogue: 0,0:00:41.73,0:00:41.79,Sub,,0,0,0,,Setiap orang mendapati apa yang telah d{\alpha&HFF&}ilakukannya di hadapannya.
+Dialogue: 0,0:00:41.79,0:00:41.82,Sub,,0,0,0,,Setiap orang mendapati apa yang telah di{\alpha&HFF&}lakukannya di hadapannya.
+Dialogue: 0,0:00:41.82,0:00:41.85,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dil{\alpha&HFF&}akukannya di hadapannya.
+Dialogue: 0,0:00:41.85,0:00:41.88,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dila{\alpha&HFF&}kukannya di hadapannya.
+Dialogue: 0,0:00:41.88,0:00:41.91,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilak{\alpha&HFF&}ukannya di hadapannya.
+Dialogue: 0,0:00:41.91,0:00:41.94,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilaku{\alpha&HFF&}kannya di hadapannya.
+Dialogue: 0,0:00:41.94,0:00:41.97,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakuk{\alpha&HFF&}annya di hadapannya.
+Dialogue: 0,0:00:41.97,0:00:42.00,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakuka{\alpha&HFF&}nnya di hadapannya.
+Dialogue: 0,0:00:42.00,0:00:42.03,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukan{\alpha&HFF&}nya di hadapannya.
+Dialogue: 0,0:00:42.03,0:00:42.06,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukann{\alpha&HFF&}ya di hadapannya.
+Dialogue: 0,0:00:42.06,0:00:42.09,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukanny{\alpha&HFF&}a di hadapannya.
+Dialogue: 0,0:00:42.09,0:00:42.12,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya{\alpha&HFF&} di hadapannya.
+Dialogue: 0,0:00:42.12,0:00:42.18,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya d{\alpha&HFF&}i hadapannya.
+Dialogue: 0,0:00:42.18,0:00:42.21,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya di{\alpha&HFF&} hadapannya.
+Dialogue: 0,0:00:42.21,0:00:42.27,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya di h{\alpha&HFF&}adapannya.
+Dialogue: 0,0:00:42.27,0:00:42.30,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya di ha{\alpha&HFF&}dapannya.
+Dialogue: 0,0:00:42.30,0:00:42.33,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya di had{\alpha&HFF&}apannya.
+Dialogue: 0,0:00:42.33,0:00:42.36,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya di hada{\alpha&HFF&}pannya.
+Dialogue: 0,0:00:42.36,0:00:42.39,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya di hadap{\alpha&HFF&}annya.
+Dialogue: 0,0:00:42.39,0:00:42.42,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya di hadapa{\alpha&HFF&}nnya.
+Dialogue: 0,0:00:42.42,0:00:42.45,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya di hadapan{\alpha&HFF&}nya.
+Dialogue: 0,0:00:42.45,0:00:42.48,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya di hadapann{\alpha&HFF&}ya.
+Dialogue: 0,0:00:42.48,0:00:42.51,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya di hadapanny{\alpha&HFF&}a.
+Dialogue: 0,0:00:42.51,0:00:42.54,Sub,,0,0,0,,Setiap orang mendapati apa yang telah dilakukannya di hadapannya{\alpha&HFF&}.
+Dialogue: 0,0:00:42.54,0:00:43.44,Sub,,0,0,0,,{\fad(0,180)}Setiap orang mendapati apa yang telah dilakukannya di hadapannya.
+Dialogue: 0,0:00:43.43,0:00:43.48,Sub,,0,0,0,,C{\alpha&HFF&}atatan telah terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:43.48,0:00:43.53,Sub,,0,0,0,,Ca{\alpha&HFF&}tatan telah terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:43.53,0:00:43.58,Sub,,0,0,0,,Cat{\alpha&HFF&}atan telah terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:43.58,0:00:43.63,Sub,,0,0,0,,Cata{\alpha&HFF&}tan telah terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:43.63,0:00:43.68,Sub,,0,0,0,,Catat{\alpha&HFF&}an telah terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:43.68,0:00:43.73,Sub,,0,0,0,,Catata{\alpha&HFF&}n telah terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:43.73,0:00:43.78,Sub,,0,0,0,,Catatan{\alpha&HFF&} telah terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:43.78,0:00:43.88,Sub,,0,0,0,,Catatan t{\alpha&HFF&}elah terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:43.88,0:00:43.93,Sub,,0,0,0,,Catatan te{\alpha&HFF&}lah terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:43.93,0:00:43.98,Sub,,0,0,0,,Catatan tel{\alpha&HFF&}ah terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:43.98,0:00:44.03,Sub,,0,0,0,,Catatan tela{\alpha&HFF&}h terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.03,0:00:44.08,Sub,,0,0,0,,Catatan telah{\alpha&HFF&} terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.08,0:00:44.18,Sub,,0,0,0,,Catatan telah t{\alpha&HFF&}erbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.18,0:00:44.23,Sub,,0,0,0,,Catatan telah te{\alpha&HFF&}rbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.23,0:00:44.28,Sub,,0,0,0,,Catatan telah ter{\alpha&HFF&}buka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.28,0:00:44.33,Sub,,0,0,0,,Catatan telah terb{\alpha&HFF&}uka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.33,0:00:44.38,Sub,,0,0,0,,Catatan telah terbu{\alpha&HFF&}ka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.38,0:00:44.43,Sub,,0,0,0,,Catatan telah terbuk{\alpha&HFF&}a, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.43,0:00:44.48,Sub,,0,0,0,,Catatan telah terbuka{\alpha&HFF&}, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.48,0:00:44.53,Sub,,0,0,0,,Catatan telah terbuka,{\alpha&HFF&} dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.53,0:00:44.63,Sub,,0,0,0,,Catatan telah terbuka, d{\alpha&HFF&}an persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.63,0:00:44.68,Sub,,0,0,0,,Catatan telah terbuka, da{\alpha&HFF&}n persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.68,0:00:44.73,Sub,,0,0,0,,Catatan telah terbuka, dan{\alpha&HFF&} persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.73,0:00:44.83,Sub,,0,0,0,,Catatan telah terbuka, dan p{\alpha&HFF&}ersoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.83,0:00:44.88,Sub,,0,0,0,,Catatan telah terbuka, dan pe{\alpha&HFF&}rsoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.88,0:00:44.93,Sub,,0,0,0,,Catatan telah terbuka, dan per{\alpha&HFF&}soalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.93,0:00:44.98,Sub,,0,0,0,,Catatan telah terbuka, dan pers{\alpha&HFF&}oalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:44.98,0:00:45.03,Sub,,0,0,0,,Catatan telah terbuka, dan perso{\alpha&HFF&}alannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.03,0:00:45.08,Sub,,0,0,0,,Catatan telah terbuka, dan persoa{\alpha&HFF&}lannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.08,0:00:45.13,Sub,,0,0,0,,Catatan telah terbuka, dan persoal{\alpha&HFF&}annya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.13,0:00:45.18,Sub,,0,0,0,,Catatan telah terbuka, dan persoala{\alpha&HFF&}nnya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.18,0:00:45.23,Sub,,0,0,0,,Catatan telah terbuka, dan persoalan{\alpha&HFF&}nya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.23,0:00:45.28,Sub,,0,0,0,,Catatan telah terbuka, dan persoalann{\alpha&HFF&}ya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.28,0:00:45.33,Sub,,0,0,0,,Catatan telah terbuka, dan persoalanny{\alpha&HFF&}a bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.33,0:00:45.38,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya{\alpha&HFF&} bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.38,0:00:45.48,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya b{\alpha&HFF&}ukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.48,0:00:45.53,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bu{\alpha&HFF&}kan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.53,0:00:45.58,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya buk{\alpha&HFF&}an lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.58,0:00:45.63,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya buka{\alpha&HFF&}n lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.63,0:00:45.68,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan{\alpha&HFF&} lagi apa yang kita niatkan,
+Dialogue: 0,0:00:45.68,0:00:45.78,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan l{\alpha&HFF&}agi apa yang kita niatkan,
+Dialogue: 0,0:00:45.78,0:00:45.83,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan la{\alpha&HFF&}gi apa yang kita niatkan,
+Dialogue: 0,0:00:45.83,0:00:45.88,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lag{\alpha&HFF&}i apa yang kita niatkan,
+Dialogue: 0,0:00:45.88,0:00:45.93,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi{\alpha&HFF&} apa yang kita niatkan,
+Dialogue: 0,0:00:45.93,0:00:46.03,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi a{\alpha&HFF&}pa yang kita niatkan,
+Dialogue: 0,0:00:46.03,0:00:46.08,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi ap{\alpha&HFF&}a yang kita niatkan,
+Dialogue: 0,0:00:46.08,0:00:46.13,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa{\alpha&HFF&} yang kita niatkan,
+Dialogue: 0,0:00:46.13,0:00:46.23,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa y{\alpha&HFF&}ang kita niatkan,
+Dialogue: 0,0:00:46.23,0:00:46.28,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa ya{\alpha&HFF&}ng kita niatkan,
+Dialogue: 0,0:00:46.28,0:00:46.33,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yan{\alpha&HFF&}g kita niatkan,
+Dialogue: 0,0:00:46.33,0:00:46.38,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yang{\alpha&HFF&} kita niatkan,
+Dialogue: 0,0:00:46.38,0:00:46.48,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yang k{\alpha&HFF&}ita niatkan,
+Dialogue: 0,0:00:46.48,0:00:46.53,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yang ki{\alpha&HFF&}ta niatkan,
+Dialogue: 0,0:00:46.53,0:00:46.58,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yang kit{\alpha&HFF&}a niatkan,
+Dialogue: 0,0:00:46.58,0:00:46.63,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yang kita{\alpha&HFF&} niatkan,
+Dialogue: 0,0:00:46.63,0:00:46.73,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yang kita n{\alpha&HFF&}iatkan,
+Dialogue: 0,0:00:46.73,0:00:46.78,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yang kita ni{\alpha&HFF&}atkan,
+Dialogue: 0,0:00:46.78,0:00:46.83,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yang kita nia{\alpha&HFF&}tkan,
+Dialogue: 0,0:00:46.83,0:00:46.88,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yang kita niat{\alpha&HFF&}kan,
+Dialogue: 0,0:00:46.88,0:00:46.93,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yang kita niatk{\alpha&HFF&}an,
+Dialogue: 0,0:00:46.93,0:00:46.98,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yang kita niatka{\alpha&HFF&}n,
+Dialogue: 0,0:00:46.98,0:00:47.03,Sub,,0,0,0,,Catatan telah terbuka, dan persoalannya bukan lagi apa yang kita niatkan{\alpha&HFF&},
+Dialogue: 0,0:00:47.03,0:00:48.66,Sub,,0,0,0,,{\fad(0,180)}Catatan telah terbuka, dan persoalannya bukan lagi apa yang kita niatkan,
+Dialogue: 0,0:00:48.65,0:00:48.68,Sub,,0,0,0,,t{\alpha&HFF&}etapi apa yang didedahkan oleh amalan kita.
+Dialogue: 0,0:00:48.68,0:00:48.72,Sub,,0,0,0,,te{\alpha&HFF&}tapi apa yang didedahkan oleh amalan kita.
+Dialogue: 0,0:00:48.72,0:00:48.75,Sub,,0,0,0,,tet{\alpha&HFF&}api apa yang didedahkan oleh amalan kita.
+Dialogue: 0,0:00:48.75,0:00:48.78,Sub,,0,0,0,,teta{\alpha&HFF&}pi apa yang didedahkan oleh amalan kita.
+Dialogue: 0,0:00:48.78,0:00:48.82,Sub,,0,0,0,,tetap{\alpha&HFF&}i apa yang didedahkan oleh amalan kita.
+Dialogue: 0,0:00:48.82,0:00:48.85,Sub,,0,0,0,,tetapi{\alpha&HFF&} apa yang didedahkan oleh amalan kita.
+Dialogue: 0,0:00:48.85,0:00:48.91,Sub,,0,0,0,,tetapi a{\alpha&HFF&}pa yang didedahkan oleh amalan kita.
+Dialogue: 0,0:00:48.91,0:00:48.95,Sub,,0,0,0,,tetapi ap{\alpha&HFF&}a yang didedahkan oleh amalan kita.
+Dialogue: 0,0:00:48.95,0:00:48.98,Sub,,0,0,0,,tetapi apa{\alpha&HFF&} yang didedahkan oleh amalan kita.
+Dialogue: 0,0:00:48.98,0:00:49.05,Sub,,0,0,0,,tetapi apa y{\alpha&HFF&}ang didedahkan oleh amalan kita.
+Dialogue: 0,0:00:49.05,0:00:49.08,Sub,,0,0,0,,tetapi apa ya{\alpha&HFF&}ng didedahkan oleh amalan kita.
+Dialogue: 0,0:00:49.08,0:00:49.11,Sub,,0,0,0,,tetapi apa yan{\alpha&HFF&}g didedahkan oleh amalan kita.
+Dialogue: 0,0:00:49.11,0:00:49.15,Sub,,0,0,0,,tetapi apa yang{\alpha&HFF&} didedahkan oleh amalan kita.
+Dialogue: 0,0:00:49.15,0:00:49.21,Sub,,0,0,0,,tetapi apa yang d{\alpha&HFF&}idedahkan oleh amalan kita.
+Dialogue: 0,0:00:49.21,0:00:49.24,Sub,,0,0,0,,tetapi apa yang di{\alpha&HFF&}dedahkan oleh amalan kita.
+Dialogue: 0,0:00:49.24,0:00:49.28,Sub,,0,0,0,,tetapi apa yang did{\alpha&HFF&}edahkan oleh amalan kita.
+Dialogue: 0,0:00:49.28,0:00:49.31,Sub,,0,0,0,,tetapi apa yang dide{\alpha&HFF&}dahkan oleh amalan kita.
+Dialogue: 0,0:00:49.31,0:00:49.34,Sub,,0,0,0,,tetapi apa yang dided{\alpha&HFF&}ahkan oleh amalan kita.
+Dialogue: 0,0:00:49.34,0:00:49.38,Sub,,0,0,0,,tetapi apa yang dideda{\alpha&HFF&}hkan oleh amalan kita.
+Dialogue: 0,0:00:49.38,0:00:49.41,Sub,,0,0,0,,tetapi apa yang didedah{\alpha&HFF&}kan oleh amalan kita.
+Dialogue: 0,0:00:49.41,0:00:49.44,Sub,,0,0,0,,tetapi apa yang didedahk{\alpha&HFF&}an oleh amalan kita.
+Dialogue: 0,0:00:49.44,0:00:49.48,Sub,,0,0,0,,tetapi apa yang didedahka{\alpha&HFF&}n oleh amalan kita.
+Dialogue: 0,0:00:49.48,0:00:49.51,Sub,,0,0,0,,tetapi apa yang didedahkan{\alpha&HFF&} oleh amalan kita.
+Dialogue: 0,0:00:49.51,0:00:49.57,Sub,,0,0,0,,tetapi apa yang didedahkan o{\alpha&HFF&}leh amalan kita.
+Dialogue: 0,0:00:49.57,0:00:49.61,Sub,,0,0,0,,tetapi apa yang didedahkan ol{\alpha&HFF&}eh amalan kita.
+Dialogue: 0,0:00:49.61,0:00:49.64,Sub,,0,0,0,,tetapi apa yang didedahkan ole{\alpha&HFF&}h amalan kita.
+Dialogue: 0,0:00:49.64,0:00:49.67,Sub,,0,0,0,,tetapi apa yang didedahkan oleh{\alpha&HFF&} amalan kita.
+Dialogue: 0,0:00:49.67,0:00:49.74,Sub,,0,0,0,,tetapi apa yang didedahkan oleh a{\alpha&HFF&}malan kita.
+Dialogue: 0,0:00:49.74,0:00:49.77,Sub,,0,0,0,,tetapi apa yang didedahkan oleh am{\alpha&HFF&}alan kita.
+Dialogue: 0,0:00:49.77,0:00:49.81,Sub,,0,0,0,,tetapi apa yang didedahkan oleh ama{\alpha&HFF&}lan kita.
+Dialogue: 0,0:00:49.81,0:00:49.84,Sub,,0,0,0,,tetapi apa yang didedahkan oleh amal{\alpha&HFF&}an kita.
+Dialogue: 0,0:00:49.84,0:00:49.87,Sub,,0,0,0,,tetapi apa yang didedahkan oleh amala{\alpha&HFF&}n kita.
+Dialogue: 0,0:00:49.87,0:00:49.91,Sub,,0,0,0,,tetapi apa yang didedahkan oleh amalan{\alpha&HFF&} kita.
+Dialogue: 0,0:00:49.91,0:00:49.97,Sub,,0,0,0,,tetapi apa yang didedahkan oleh amalan k{\alpha&HFF&}ita.
+Dialogue: 0,0:00:49.97,0:00:50.00,Sub,,0,0,0,,tetapi apa yang didedahkan oleh amalan ki{\alpha&HFF&}ta.
+Dialogue: 0,0:00:50.00,0:00:50.04,Sub,,0,0,0,,tetapi apa yang didedahkan oleh amalan kit{\alpha&HFF&}a.
+Dialogue: 0,0:00:50.04,0:00:50.07,Sub,,0,0,0,,tetapi apa yang didedahkan oleh amalan kita{\alpha&HFF&}.
+Dialogue: 0,0:00:50.07,0:00:51.76,Sub,,0,0,0,,{\fad(0,180)}tetapi apa yang didedahkan oleh amalan kita.

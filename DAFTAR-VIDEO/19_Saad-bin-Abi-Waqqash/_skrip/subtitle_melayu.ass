@@ -1,0 +1,589 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,P{\alpha&HFF&}anah pertama di jalan Allah.
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Pa{\alpha&HFF&}nah pertama di jalan Allah.
+Dialogue: 0,0:00:00.20,0:00:00.25,Sub,,0,0,0,,Pan{\alpha&HFF&}ah pertama di jalan Allah.
+Dialogue: 0,0:00:00.25,0:00:00.30,Sub,,0,0,0,,Pana{\alpha&HFF&}h pertama di jalan Allah.
+Dialogue: 0,0:00:00.30,0:00:00.35,Sub,,0,0,0,,Panah{\alpha&HFF&} pertama di jalan Allah.
+Dialogue: 0,0:00:00.35,0:00:00.45,Sub,,0,0,0,,Panah p{\alpha&HFF&}ertama di jalan Allah.
+Dialogue: 0,0:00:00.45,0:00:00.50,Sub,,0,0,0,,Panah pe{\alpha&HFF&}rtama di jalan Allah.
+Dialogue: 0,0:00:00.50,0:00:00.55,Sub,,0,0,0,,Panah per{\alpha&HFF&}tama di jalan Allah.
+Dialogue: 0,0:00:00.55,0:00:00.60,Sub,,0,0,0,,Panah pert{\alpha&HFF&}ama di jalan Allah.
+Dialogue: 0,0:00:00.60,0:00:00.65,Sub,,0,0,0,,Panah perta{\alpha&HFF&}ma di jalan Allah.
+Dialogue: 0,0:00:00.65,0:00:00.70,Sub,,0,0,0,,Panah pertam{\alpha&HFF&}a di jalan Allah.
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Panah pertama{\alpha&HFF&} di jalan Allah.
+Dialogue: 0,0:00:00.75,0:00:00.85,Sub,,0,0,0,,Panah pertama d{\alpha&HFF&}i jalan Allah.
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Panah pertama di{\alpha&HFF&} jalan Allah.
+Dialogue: 0,0:00:00.90,0:00:01.00,Sub,,0,0,0,,Panah pertama di j{\alpha&HFF&}alan Allah.
+Dialogue: 0,0:00:01.00,0:00:01.05,Sub,,0,0,0,,Panah pertama di ja{\alpha&HFF&}lan Allah.
+Dialogue: 0,0:00:01.05,0:00:01.10,Sub,,0,0,0,,Panah pertama di jal{\alpha&HFF&}an Allah.
+Dialogue: 0,0:00:01.10,0:00:01.15,Sub,,0,0,0,,Panah pertama di jala{\alpha&HFF&}n Allah.
+Dialogue: 0,0:00:01.15,0:00:01.20,Sub,,0,0,0,,Panah pertama di jalan{\alpha&HFF&} Allah.
+Dialogue: 0,0:00:01.20,0:00:01.30,Sub,,0,0,0,,Panah pertama di jalan A{\alpha&HFF&}llah.
+Dialogue: 0,0:00:01.30,0:00:01.35,Sub,,0,0,0,,Panah pertama di jalan Al{\alpha&HFF&}lah.
+Dialogue: 0,0:00:01.35,0:00:01.40,Sub,,0,0,0,,Panah pertama di jalan All{\alpha&HFF&}ah.
+Dialogue: 0,0:00:01.40,0:00:01.45,Sub,,0,0,0,,Panah pertama di jalan Alla{\alpha&HFF&}h.
+Dialogue: 0,0:00:01.45,0:00:01.50,Sub,,0,0,0,,Panah pertama di jalan Allah{\alpha&HFF&}.
+Dialogue: 0,0:00:01.50,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Panah pertama di jalan Allah.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,S{\alpha&HFF&}a'ad bin Abi Waqqas, radhiallahu anhu.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Sa{\alpha&HFF&}'ad bin Abi Waqqas, radhiallahu anhu.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Sa'{\alpha&HFF&}ad bin Abi Waqqas, radhiallahu anhu.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Sa'a{\alpha&HFF&}d bin Abi Waqqas, radhiallahu anhu.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Sa'ad{\alpha&HFF&} bin Abi Waqqas, radhiallahu anhu.
+Dialogue: 0,0:00:03.65,0:00:03.75,Sub,,0,0,0,,Sa'ad b{\alpha&HFF&}in Abi Waqqas, radhiallahu anhu.
+Dialogue: 0,0:00:03.75,0:00:03.80,Sub,,0,0,0,,Sa'ad bi{\alpha&HFF&}n Abi Waqqas, radhiallahu anhu.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Sa'ad bin{\alpha&HFF&} Abi Waqqas, radhiallahu anhu.
+Dialogue: 0,0:00:03.85,0:00:03.95,Sub,,0,0,0,,Sa'ad bin A{\alpha&HFF&}bi Waqqas, radhiallahu anhu.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Sa'ad bin Ab{\alpha&HFF&}i Waqqas, radhiallahu anhu.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Sa'ad bin Abi{\alpha&HFF&} Waqqas, radhiallahu anhu.
+Dialogue: 0,0:00:04.05,0:00:04.15,Sub,,0,0,0,,Sa'ad bin Abi W{\alpha&HFF&}aqqas, radhiallahu anhu.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Sa'ad bin Abi Wa{\alpha&HFF&}qqas, radhiallahu anhu.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Sa'ad bin Abi Waq{\alpha&HFF&}qas, radhiallahu anhu.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Sa'ad bin Abi Waqq{\alpha&HFF&}as, radhiallahu anhu.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Sa'ad bin Abi Waqqa{\alpha&HFF&}s, radhiallahu anhu.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Sa'ad bin Abi Waqqas{\alpha&HFF&}, radhiallahu anhu.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Sa'ad bin Abi Waqqas,{\alpha&HFF&} radhiallahu anhu.
+Dialogue: 0,0:00:04.45,0:00:04.55,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, r{\alpha&HFF&}adhiallahu anhu.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, ra{\alpha&HFF&}dhiallahu anhu.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, rad{\alpha&HFF&}hiallahu anhu.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, radh{\alpha&HFF&}iallahu anhu.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, radhi{\alpha&HFF&}allahu anhu.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, radhia{\alpha&HFF&}llahu anhu.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, radhial{\alpha&HFF&}lahu anhu.
+Dialogue: 0,0:00:04.85,0:00:04.90,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, radhiall{\alpha&HFF&}ahu anhu.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, radhialla{\alpha&HFF&}hu anhu.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, radhiallah{\alpha&HFF&}u anhu.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, radhiallahu{\alpha&HFF&} anhu.
+Dialogue: 0,0:00:05.05,0:00:05.15,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, radhiallahu a{\alpha&HFF&}nhu.
+Dialogue: 0,0:00:05.15,0:00:05.20,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, radhiallahu an{\alpha&HFF&}hu.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, radhiallahu anh{\alpha&HFF&}u.
+Dialogue: 0,0:00:05.25,0:00:05.30,Sub,,0,0,0,,Sa'ad bin Abi Waqqas, radhiallahu anhu{\alpha&HFF&}.
+Dialogue: 0,0:00:05.30,0:00:08.35,Sub,,0,0,0,,{\fad(0,180)}Sa'ad bin Abi Waqqas, radhiallahu anhu.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,S{\alpha&HFF&}a'ad bin Abi Waqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,Sa{\alpha&HFF&}'ad bin Abi Waqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:08.60,0:00:08.65,Sub,,0,0,0,,Sa'{\alpha&HFF&}ad bin Abi Waqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:08.65,0:00:08.70,Sub,,0,0,0,,Sa'a{\alpha&HFF&}d bin Abi Waqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:08.70,0:00:08.75,Sub,,0,0,0,,Sa'ad{\alpha&HFF&} bin Abi Waqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:08.75,0:00:08.85,Sub,,0,0,0,,Sa'ad b{\alpha&HFF&}in Abi Waqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:08.85,0:00:08.90,Sub,,0,0,0,,Sa'ad bi{\alpha&HFF&}n Abi Waqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:08.90,0:00:08.95,Sub,,0,0,0,,Sa'ad bin{\alpha&HFF&} Abi Waqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:08.95,0:00:09.05,Sub,,0,0,0,,Sa'ad bin A{\alpha&HFF&}bi Waqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.05,0:00:09.10,Sub,,0,0,0,,Sa'ad bin Ab{\alpha&HFF&}i Waqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.10,0:00:09.15,Sub,,0,0,0,,Sa'ad bin Abi{\alpha&HFF&} Waqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.15,0:00:09.25,Sub,,0,0,0,,Sa'ad bin Abi W{\alpha&HFF&}aqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.25,0:00:09.30,Sub,,0,0,0,,Sa'ad bin Abi Wa{\alpha&HFF&}qqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.30,0:00:09.35,Sub,,0,0,0,,Sa'ad bin Abi Waq{\alpha&HFF&}qas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.35,0:00:09.40,Sub,,0,0,0,,Sa'ad bin Abi Waqq{\alpha&HFF&}as memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.40,0:00:09.45,Sub,,0,0,0,,Sa'ad bin Abi Waqqa{\alpha&HFF&}s memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.45,0:00:09.50,Sub,,0,0,0,,Sa'ad bin Abi Waqqas{\alpha&HFF&} memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.50,0:00:09.60,Sub,,0,0,0,,Sa'ad bin Abi Waqqas m{\alpha&HFF&}emeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.60,0:00:09.65,Sub,,0,0,0,,Sa'ad bin Abi Waqqas me{\alpha&HFF&}meluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.65,0:00:09.70,Sub,,0,0,0,,Sa'ad bin Abi Waqqas mem{\alpha&HFF&}eluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.70,0:00:09.75,Sub,,0,0,0,,Sa'ad bin Abi Waqqas meme{\alpha&HFF&}luk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.75,0:00:09.80,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memel{\alpha&HFF&}uk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.80,0:00:09.85,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memelu{\alpha&HFF&}k Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.85,0:00:09.90,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk{\alpha&HFF&} Islam ketika masih sangat muda.
+Dialogue: 0,0:00:09.90,0:00:10.00,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk I{\alpha&HFF&}slam ketika masih sangat muda.
+Dialogue: 0,0:00:10.00,0:00:10.05,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Is{\alpha&HFF&}lam ketika masih sangat muda.
+Dialogue: 0,0:00:10.05,0:00:10.10,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Isl{\alpha&HFF&}am ketika masih sangat muda.
+Dialogue: 0,0:00:10.10,0:00:10.15,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Isla{\alpha&HFF&}m ketika masih sangat muda.
+Dialogue: 0,0:00:10.15,0:00:10.20,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam{\alpha&HFF&} ketika masih sangat muda.
+Dialogue: 0,0:00:10.20,0:00:10.30,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam k{\alpha&HFF&}etika masih sangat muda.
+Dialogue: 0,0:00:10.30,0:00:10.35,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ke{\alpha&HFF&}tika masih sangat muda.
+Dialogue: 0,0:00:10.35,0:00:10.40,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ket{\alpha&HFF&}ika masih sangat muda.
+Dialogue: 0,0:00:10.40,0:00:10.45,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam keti{\alpha&HFF&}ka masih sangat muda.
+Dialogue: 0,0:00:10.45,0:00:10.50,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketik{\alpha&HFF&}a masih sangat muda.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika{\alpha&HFF&} masih sangat muda.
+Dialogue: 0,0:00:10.55,0:00:10.65,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika m{\alpha&HFF&}asih sangat muda.
+Dialogue: 0,0:00:10.65,0:00:10.70,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika ma{\alpha&HFF&}sih sangat muda.
+Dialogue: 0,0:00:10.70,0:00:10.75,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika mas{\alpha&HFF&}ih sangat muda.
+Dialogue: 0,0:00:10.75,0:00:10.80,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika masi{\alpha&HFF&}h sangat muda.
+Dialogue: 0,0:00:10.80,0:00:10.85,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika masih{\alpha&HFF&} sangat muda.
+Dialogue: 0,0:00:10.85,0:00:10.95,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika masih s{\alpha&HFF&}angat muda.
+Dialogue: 0,0:00:10.95,0:00:11.00,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika masih sa{\alpha&HFF&}ngat muda.
+Dialogue: 0,0:00:11.00,0:00:11.05,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika masih san{\alpha&HFF&}gat muda.
+Dialogue: 0,0:00:11.05,0:00:11.10,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika masih sang{\alpha&HFF&}at muda.
+Dialogue: 0,0:00:11.10,0:00:11.15,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika masih sanga{\alpha&HFF&}t muda.
+Dialogue: 0,0:00:11.15,0:00:11.20,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika masih sangat{\alpha&HFF&} muda.
+Dialogue: 0,0:00:11.20,0:00:11.30,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika masih sangat m{\alpha&HFF&}uda.
+Dialogue: 0,0:00:11.30,0:00:11.35,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika masih sangat mu{\alpha&HFF&}da.
+Dialogue: 0,0:00:11.35,0:00:11.40,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika masih sangat mud{\alpha&HFF&}a.
+Dialogue: 0,0:00:11.40,0:00:11.45,Sub,,0,0,0,,Sa'ad bin Abi Waqqas memeluk Islam ketika masih sangat muda{\alpha&HFF&}.
+Dialogue: 0,0:00:11.45,0:00:14.07,Sub,,0,0,0,,{\fad(0,180)}Sa'ad bin Abi Waqqas memeluk Islam ketika masih sangat muda.
+Dialogue: 0,0:00:15.70,0:00:15.74,Sub,,0,0,0,,D{\alpha&HFF&}ialah orang pertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:15.74,0:00:15.78,Sub,,0,0,0,,Di{\alpha&HFF&}alah orang pertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:15.78,0:00:15.81,Sub,,0,0,0,,Dia{\alpha&HFF&}lah orang pertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:15.81,0:00:15.85,Sub,,0,0,0,,Dial{\alpha&HFF&}ah orang pertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:15.85,0:00:15.89,Sub,,0,0,0,,Diala{\alpha&HFF&}h orang pertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:15.89,0:00:15.93,Sub,,0,0,0,,Dialah{\alpha&HFF&} orang pertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:15.93,0:00:16.00,Sub,,0,0,0,,Dialah o{\alpha&HFF&}rang pertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.00,0:00:16.04,Sub,,0,0,0,,Dialah or{\alpha&HFF&}ang pertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.04,0:00:16.08,Sub,,0,0,0,,Dialah ora{\alpha&HFF&}ng pertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.08,0:00:16.12,Sub,,0,0,0,,Dialah oran{\alpha&HFF&}g pertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.12,0:00:16.16,Sub,,0,0,0,,Dialah orang{\alpha&HFF&} pertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.16,0:00:16.23,Sub,,0,0,0,,Dialah orang p{\alpha&HFF&}ertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.23,0:00:16.27,Sub,,0,0,0,,Dialah orang pe{\alpha&HFF&}rtama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.27,0:00:16.31,Sub,,0,0,0,,Dialah orang per{\alpha&HFF&}tama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.31,0:00:16.34,Sub,,0,0,0,,Dialah orang pert{\alpha&HFF&}ama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.34,0:00:16.38,Sub,,0,0,0,,Dialah orang perta{\alpha&HFF&}ma yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.38,0:00:16.42,Sub,,0,0,0,,Dialah orang pertam{\alpha&HFF&}a yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.42,0:00:16.46,Sub,,0,0,0,,Dialah orang pertama{\alpha&HFF&} yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.46,0:00:16.53,Sub,,0,0,0,,Dialah orang pertama y{\alpha&HFF&}ang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.53,0:00:16.57,Sub,,0,0,0,,Dialah orang pertama ya{\alpha&HFF&}ng melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.57,0:00:16.61,Sub,,0,0,0,,Dialah orang pertama yan{\alpha&HFF&}g melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.61,0:00:16.65,Sub,,0,0,0,,Dialah orang pertama yang{\alpha&HFF&} melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.65,0:00:16.72,Sub,,0,0,0,,Dialah orang pertama yang m{\alpha&HFF&}elepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.72,0:00:16.76,Sub,,0,0,0,,Dialah orang pertama yang me{\alpha&HFF&}lepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.76,0:00:16.80,Sub,,0,0,0,,Dialah orang pertama yang mel{\alpha&HFF&}epaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.80,0:00:16.84,Sub,,0,0,0,,Dialah orang pertama yang mele{\alpha&HFF&}paskan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.84,0:00:16.88,Sub,,0,0,0,,Dialah orang pertama yang melep{\alpha&HFF&}askan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.88,0:00:16.91,Sub,,0,0,0,,Dialah orang pertama yang melepa{\alpha&HFF&}skan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.91,0:00:16.95,Sub,,0,0,0,,Dialah orang pertama yang melepas{\alpha&HFF&}kan anak panah di jalan Allah.
+Dialogue: 0,0:00:16.95,0:00:16.99,Sub,,0,0,0,,Dialah orang pertama yang melepask{\alpha&HFF&}an anak panah di jalan Allah.
+Dialogue: 0,0:00:16.99,0:00:17.03,Sub,,0,0,0,,Dialah orang pertama yang melepaska{\alpha&HFF&}n anak panah di jalan Allah.
+Dialogue: 0,0:00:17.03,0:00:17.07,Sub,,0,0,0,,Dialah orang pertama yang melepaskan{\alpha&HFF&} anak panah di jalan Allah.
+Dialogue: 0,0:00:17.07,0:00:17.14,Sub,,0,0,0,,Dialah orang pertama yang melepaskan a{\alpha&HFF&}nak panah di jalan Allah.
+Dialogue: 0,0:00:17.14,0:00:17.18,Sub,,0,0,0,,Dialah orang pertama yang melepaskan an{\alpha&HFF&}ak panah di jalan Allah.
+Dialogue: 0,0:00:17.18,0:00:17.22,Sub,,0,0,0,,Dialah orang pertama yang melepaskan ana{\alpha&HFF&}k panah di jalan Allah.
+Dialogue: 0,0:00:17.22,0:00:17.25,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak{\alpha&HFF&} panah di jalan Allah.
+Dialogue: 0,0:00:17.25,0:00:17.33,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak p{\alpha&HFF&}anah di jalan Allah.
+Dialogue: 0,0:00:17.33,0:00:17.37,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak pa{\alpha&HFF&}nah di jalan Allah.
+Dialogue: 0,0:00:17.37,0:00:17.41,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak pan{\alpha&HFF&}ah di jalan Allah.
+Dialogue: 0,0:00:17.41,0:00:17.44,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak pana{\alpha&HFF&}h di jalan Allah.
+Dialogue: 0,0:00:17.44,0:00:17.48,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah{\alpha&HFF&} di jalan Allah.
+Dialogue: 0,0:00:17.48,0:00:17.56,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah d{\alpha&HFF&}i jalan Allah.
+Dialogue: 0,0:00:17.56,0:00:17.60,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah di{\alpha&HFF&} jalan Allah.
+Dialogue: 0,0:00:17.60,0:00:17.67,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah di j{\alpha&HFF&}alan Allah.
+Dialogue: 0,0:00:17.67,0:00:17.71,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah di ja{\alpha&HFF&}lan Allah.
+Dialogue: 0,0:00:17.71,0:00:17.75,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah di jal{\alpha&HFF&}an Allah.
+Dialogue: 0,0:00:17.75,0:00:17.79,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah di jala{\alpha&HFF&}n Allah.
+Dialogue: 0,0:00:17.79,0:00:17.82,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah di jalan{\alpha&HFF&} Allah.
+Dialogue: 0,0:00:17.82,0:00:17.90,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah di jalan A{\alpha&HFF&}llah.
+Dialogue: 0,0:00:17.90,0:00:17.94,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah di jalan Al{\alpha&HFF&}lah.
+Dialogue: 0,0:00:17.94,0:00:17.98,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah di jalan All{\alpha&HFF&}ah.
+Dialogue: 0,0:00:17.98,0:00:18.01,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah di jalan Alla{\alpha&HFF&}h.
+Dialogue: 0,0:00:18.01,0:00:18.05,Sub,,0,0,0,,Dialah orang pertama yang melepaskan anak panah di jalan Allah{\alpha&HFF&}.
+Dialogue: 0,0:00:18.05,0:00:19.91,Sub,,0,0,0,,{\fad(0,180)}Dialah orang pertama yang melepaskan anak panah di jalan Allah.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,D{\alpha&HFF&}i Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:22.95,0:00:23.00,Sub,,0,0,0,,Di{\alpha&HFF&} Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.00,0:00:23.10,Sub,,0,0,0,,Di P{\alpha&HFF&}erang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.10,0:00:23.15,Sub,,0,0,0,,Di Pe{\alpha&HFF&}rang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.15,0:00:23.20,Sub,,0,0,0,,Di Per{\alpha&HFF&}ang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.20,0:00:23.25,Sub,,0,0,0,,Di Pera{\alpha&HFF&}ng Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.25,0:00:23.30,Sub,,0,0,0,,Di Peran{\alpha&HFF&}g Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.30,0:00:23.35,Sub,,0,0,0,,Di Perang{\alpha&HFF&} Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.35,0:00:23.45,Sub,,0,0,0,,Di Perang U{\alpha&HFF&}hud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.45,0:00:23.50,Sub,,0,0,0,,Di Perang Uh{\alpha&HFF&}ud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.50,0:00:23.55,Sub,,0,0,0,,Di Perang Uhu{\alpha&HFF&}d, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.55,0:00:23.60,Sub,,0,0,0,,Di Perang Uhud{\alpha&HFF&}, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.60,0:00:23.65,Sub,,0,0,0,,Di Perang Uhud,{\alpha&HFF&} dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.65,0:00:23.75,Sub,,0,0,0,,Di Perang Uhud, d{\alpha&HFF&}ia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.75,0:00:23.80,Sub,,0,0,0,,Di Perang Uhud, di{\alpha&HFF&}a memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.80,0:00:23.85,Sub,,0,0,0,,Di Perang Uhud, dia{\alpha&HFF&} memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.85,0:00:23.95,Sub,,0,0,0,,Di Perang Uhud, dia m{\alpha&HFF&}emanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.95,0:00:24.00,Sub,,0,0,0,,Di Perang Uhud, dia me{\alpha&HFF&}manah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.00,0:00:24.05,Sub,,0,0,0,,Di Perang Uhud, dia mem{\alpha&HFF&}anah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.05,0:00:24.10,Sub,,0,0,0,,Di Perang Uhud, dia mema{\alpha&HFF&}nah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.10,0:00:24.15,Sub,,0,0,0,,Di Perang Uhud, dia meman{\alpha&HFF&}ah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.15,0:00:24.20,Sub,,0,0,0,,Di Perang Uhud, dia memana{\alpha&HFF&}h dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.20,0:00:24.25,Sub,,0,0,0,,Di Perang Uhud, dia memanah{\alpha&HFF&} dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.25,0:00:24.35,Sub,,0,0,0,,Di Perang Uhud, dia memanah d{\alpha&HFF&}engan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.35,0:00:24.40,Sub,,0,0,0,,Di Perang Uhud, dia memanah de{\alpha&HFF&}ngan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.40,0:00:24.45,Sub,,0,0,0,,Di Perang Uhud, dia memanah den{\alpha&HFF&}gan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.45,0:00:24.50,Sub,,0,0,0,,Di Perang Uhud, dia memanah deng{\alpha&HFF&}an gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.50,0:00:24.55,Sub,,0,0,0,,Di Perang Uhud, dia memanah denga{\alpha&HFF&}n gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.55,0:00:24.60,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan{\alpha&HFF&} gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.60,0:00:24.70,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan g{\alpha&HFF&}igih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.70,0:00:24.75,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gi{\alpha&HFF&}gih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.75,0:00:24.80,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gig{\alpha&HFF&}ih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.80,0:00:24.85,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigi{\alpha&HFF&}h di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.85,0:00:24.90,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih{\alpha&HFF&} di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.90,0:00:25.00,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih d{\alpha&HFF&}i sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.00,0:00:25.05,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di{\alpha&HFF&} sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.05,0:00:25.15,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di s{\alpha&HFF&}isi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.15,0:00:25.20,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di si{\alpha&HFF&}si Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.20,0:00:25.25,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sis{\alpha&HFF&}i Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.25,0:00:25.30,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi{\alpha&HFF&} Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.30,0:00:25.40,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi R{\alpha&HFF&}asulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.40,0:00:25.45,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.45,0:00:25.50,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.50,0:00:25.55,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.55,0:00:25.60,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.60,0:00:25.65,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.65,0:00:25.70,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.70,0:00:25.75,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.75,0:00:25.80,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.80,0:00:25.85,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.85,0:00:25.95,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam.
+Dialogue: 0,0:00:25.95,0:00:26.00,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam.
+Dialogue: 0,0:00:26.00,0:00:26.05,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam.
+Dialogue: 0,0:00:26.05,0:00:26.10,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam.
+Dialogue: 0,0:00:26.10,0:00:26.15,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam.
+Dialogue: 0,0:00:26.15,0:00:26.20,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam.
+Dialogue: 0,0:00:26.20,0:00:26.25,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam.
+Dialogue: 0,0:00:26.25,0:00:26.30,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam.
+Dialogue: 0,0:00:26.30,0:00:26.35,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam.
+Dialogue: 0,0:00:26.35,0:00:26.40,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam.
+Dialogue: 0,0:00:26.40,0:00:26.50,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam.
+Dialogue: 0,0:00:26.50,0:00:26.55,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam.
+Dialogue: 0,0:00:26.55,0:00:26.60,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam.
+Dialogue: 0,0:00:26.60,0:00:26.65,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam.
+Dialogue: 0,0:00:26.65,0:00:26.70,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam.
+Dialogue: 0,0:00:26.70,0:00:26.75,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam.
+Dialogue: 0,0:00:26.75,0:00:26.85,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam.
+Dialogue: 0,0:00:26.85,0:00:26.90,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam.
+Dialogue: 0,0:00:26.90,0:00:26.95,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi was{\alpha&HFF&}allam.
+Dialogue: 0,0:00:26.95,0:00:27.00,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam.
+Dialogue: 0,0:00:27.00,0:00:27.05,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam.
+Dialogue: 0,0:00:27.05,0:00:27.10,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am.
+Dialogue: 0,0:00:27.10,0:00:27.15,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m.
+Dialogue: 0,0:00:27.15,0:00:27.20,Sub,,0,0,0,,Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam{\alpha&HFF&}.
+Dialogue: 0,0:00:27.20,0:00:29.99,Sub,,0,0,0,,{\fad(0,180)}Di Perang Uhud, dia memanah dengan gigih di sisi Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:30.10,0:00:30.15,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.15,0:00:30.20,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.20,0:00:30.25,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.25,0:00:30.30,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.30,0:00:30.35,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.35,0:00:30.40,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.40,0:00:30.45,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.45,0:00:30.50,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.50,0:00:30.55,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.55,0:00:30.60,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.60,0:00:30.70,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.70,0:00:30.75,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.75,0:00:30.80,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.80,0:00:30.85,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.85,0:00:30.90,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.90,0:00:30.95,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:30.95,0:00:31.00,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.00,0:00:31.05,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.05,0:00:31.10,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.10,0:00:31.15,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.15,0:00:31.25,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.25,0:00:31.30,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.30,0:00:31.35,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.35,0:00:31.40,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.40,0:00:31.45,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.45,0:00:31.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.50,0:00:31.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.60,0:00:31.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.65,0:00:31.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.70,0:00:31.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.75,0:00:31.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.80,0:00:31.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.85,0:00:31.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.90,0:00:31.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:31.95,0:00:32.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam j{\alpha&HFF&}uga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.05,0:00:32.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam ju{\alpha&HFF&}ga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.10,0:00:32.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam jug{\alpha&HFF&}a mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.15,0:00:32.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga{\alpha&HFF&} mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.20,0:00:32.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga m{\alpha&HFF&}endoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.30,0:00:32.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga me{\alpha&HFF&}ndoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.35,0:00:32.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga men{\alpha&HFF&}doakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.40,0:00:32.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mend{\alpha&HFF&}oakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.45,0:00:32.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendo{\alpha&HFF&}akan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.50,0:00:32.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoa{\alpha&HFF&}kan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.55,0:00:32.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoak{\alpha&HFF&}an agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.60,0:00:32.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoaka{\alpha&HFF&}n agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.65,0:00:32.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan{\alpha&HFF&} agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.70,0:00:32.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan a{\alpha&HFF&}gar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.80,0:00:32.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan ag{\alpha&HFF&}ar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.85,0:00:32.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan aga{\alpha&HFF&}r doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.90,0:00:32.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar{\alpha&HFF&} doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:32.95,0:00:33.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar d{\alpha&HFF&}oa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:33.05,0:00:33.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar do{\alpha&HFF&}a Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:33.10,0:00:33.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa{\alpha&HFF&} Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:33.15,0:00:33.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa S{\alpha&HFF&}a'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:33.25,0:00:33.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa{\alpha&HFF&}'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:33.30,0:00:33.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'{\alpha&HFF&}ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:33.35,0:00:33.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'a{\alpha&HFF&}d sentiasa dimakbulkan.
+Dialogue: 0,0:00:33.40,0:00:33.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad{\alpha&HFF&} sentiasa dimakbulkan.
+Dialogue: 0,0:00:33.45,0:00:33.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad s{\alpha&HFF&}entiasa dimakbulkan.
+Dialogue: 0,0:00:33.55,0:00:33.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad se{\alpha&HFF&}ntiasa dimakbulkan.
+Dialogue: 0,0:00:33.60,0:00:33.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sen{\alpha&HFF&}tiasa dimakbulkan.
+Dialogue: 0,0:00:33.65,0:00:33.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sent{\alpha&HFF&}iasa dimakbulkan.
+Dialogue: 0,0:00:33.70,0:00:33.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad senti{\alpha&HFF&}asa dimakbulkan.
+Dialogue: 0,0:00:33.75,0:00:33.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentia{\alpha&HFF&}sa dimakbulkan.
+Dialogue: 0,0:00:33.80,0:00:33.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentias{\alpha&HFF&}a dimakbulkan.
+Dialogue: 0,0:00:33.85,0:00:33.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa{\alpha&HFF&} dimakbulkan.
+Dialogue: 0,0:00:33.90,0:00:34.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa d{\alpha&HFF&}imakbulkan.
+Dialogue: 0,0:00:34.00,0:00:34.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa di{\alpha&HFF&}makbulkan.
+Dialogue: 0,0:00:34.05,0:00:34.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dim{\alpha&HFF&}akbulkan.
+Dialogue: 0,0:00:34.10,0:00:34.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dima{\alpha&HFF&}kbulkan.
+Dialogue: 0,0:00:34.15,0:00:34.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimak{\alpha&HFF&}bulkan.
+Dialogue: 0,0:00:34.20,0:00:34.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakb{\alpha&HFF&}ulkan.
+Dialogue: 0,0:00:34.25,0:00:34.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbu{\alpha&HFF&}lkan.
+Dialogue: 0,0:00:34.30,0:00:34.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbul{\alpha&HFF&}kan.
+Dialogue: 0,0:00:34.35,0:00:34.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulk{\alpha&HFF&}an.
+Dialogue: 0,0:00:34.40,0:00:34.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulka{\alpha&HFF&}n.
+Dialogue: 0,0:00:34.45,0:00:34.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan{\alpha&HFF&}.
+Dialogue: 0,0:00:34.50,0:00:37.31,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam juga mendoakan agar doa Sa'ad sentiasa dimakbulkan.
+Dialogue: 0,0:00:37.30,0:00:37.35,Sub,,0,0,0,,K{\alpha&HFF&}emudian, dia memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.35,0:00:37.39,Sub,,0,0,0,,Ke{\alpha&HFF&}mudian, dia memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.39,0:00:37.44,Sub,,0,0,0,,Kem{\alpha&HFF&}udian, dia memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.44,0:00:37.48,Sub,,0,0,0,,Kemu{\alpha&HFF&}dian, dia memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.48,0:00:37.53,Sub,,0,0,0,,Kemud{\alpha&HFF&}ian, dia memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.53,0:00:37.57,Sub,,0,0,0,,Kemudi{\alpha&HFF&}an, dia memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.57,0:00:37.62,Sub,,0,0,0,,Kemudia{\alpha&HFF&}n, dia memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.62,0:00:37.67,Sub,,0,0,0,,Kemudian{\alpha&HFF&}, dia memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.67,0:00:37.71,Sub,,0,0,0,,Kemudian,{\alpha&HFF&} dia memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.71,0:00:37.80,Sub,,0,0,0,,Kemudian, d{\alpha&HFF&}ia memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.80,0:00:37.85,Sub,,0,0,0,,Kemudian, di{\alpha&HFF&}a memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.85,0:00:37.89,Sub,,0,0,0,,Kemudian, dia{\alpha&HFF&} memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.89,0:00:37.99,Sub,,0,0,0,,Kemudian, dia m{\alpha&HFF&}emimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:37.99,0:00:38.03,Sub,,0,0,0,,Kemudian, dia me{\alpha&HFF&}mimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.03,0:00:38.08,Sub,,0,0,0,,Kemudian, dia mem{\alpha&HFF&}impin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.08,0:00:38.12,Sub,,0,0,0,,Kemudian, dia memi{\alpha&HFF&}mpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.12,0:00:38.17,Sub,,0,0,0,,Kemudian, dia memim{\alpha&HFF&}pin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.17,0:00:38.21,Sub,,0,0,0,,Kemudian, dia memimp{\alpha&HFF&}in tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.21,0:00:38.26,Sub,,0,0,0,,Kemudian, dia memimpi{\alpha&HFF&}n tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.26,0:00:38.31,Sub,,0,0,0,,Kemudian, dia memimpin{\alpha&HFF&} tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.31,0:00:38.40,Sub,,0,0,0,,Kemudian, dia memimpin t{\alpha&HFF&}entera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.40,0:00:38.44,Sub,,0,0,0,,Kemudian, dia memimpin te{\alpha&HFF&}ntera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.44,0:00:38.49,Sub,,0,0,0,,Kemudian, dia memimpin ten{\alpha&HFF&}tera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.49,0:00:38.53,Sub,,0,0,0,,Kemudian, dia memimpin tent{\alpha&HFF&}era Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.53,0:00:38.58,Sub,,0,0,0,,Kemudian, dia memimpin tente{\alpha&HFF&}ra Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.58,0:00:38.63,Sub,,0,0,0,,Kemudian, dia memimpin tenter{\alpha&HFF&}a Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.63,0:00:38.67,Sub,,0,0,0,,Kemudian, dia memimpin tentera{\alpha&HFF&} Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.67,0:00:38.76,Sub,,0,0,0,,Kemudian, dia memimpin tentera I{\alpha&HFF&}slam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.76,0:00:38.81,Sub,,0,0,0,,Kemudian, dia memimpin tentera Is{\alpha&HFF&}lam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.81,0:00:38.85,Sub,,0,0,0,,Kemudian, dia memimpin tentera Isl{\alpha&HFF&}am dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.85,0:00:38.90,Sub,,0,0,0,,Kemudian, dia memimpin tentera Isla{\alpha&HFF&}m dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.90,0:00:38.95,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam{\alpha&HFF&} dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:38.95,0:00:39.04,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam d{\alpha&HFF&}alam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:39.04,0:00:39.08,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam da{\alpha&HFF&}lam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:39.08,0:00:39.13,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dal{\alpha&HFF&}am pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:39.13,0:00:39.17,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dala{\alpha&HFF&}m pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:39.17,0:00:39.22,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam{\alpha&HFF&} pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:39.22,0:00:39.31,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam p{\alpha&HFF&}ertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:39.31,0:00:39.36,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pe{\alpha&HFF&}rtempuran al-Qadisiyyah.
+Dialogue: 0,0:00:39.36,0:00:39.40,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam per{\alpha&HFF&}tempuran al-Qadisiyyah.
+Dialogue: 0,0:00:39.40,0:00:39.45,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pert{\alpha&HFF&}empuran al-Qadisiyyah.
+Dialogue: 0,0:00:39.45,0:00:39.49,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam perte{\alpha&HFF&}mpuran al-Qadisiyyah.
+Dialogue: 0,0:00:39.49,0:00:39.54,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertem{\alpha&HFF&}puran al-Qadisiyyah.
+Dialogue: 0,0:00:39.54,0:00:39.59,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertemp{\alpha&HFF&}uran al-Qadisiyyah.
+Dialogue: 0,0:00:39.59,0:00:39.63,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempu{\alpha&HFF&}ran al-Qadisiyyah.
+Dialogue: 0,0:00:39.63,0:00:39.68,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempur{\alpha&HFF&}an al-Qadisiyyah.
+Dialogue: 0,0:00:39.68,0:00:39.72,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempura{\alpha&HFF&}n al-Qadisiyyah.
+Dialogue: 0,0:00:39.72,0:00:39.77,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran{\alpha&HFF&} al-Qadisiyyah.
+Dialogue: 0,0:00:39.77,0:00:39.86,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran a{\alpha&HFF&}l-Qadisiyyah.
+Dialogue: 0,0:00:39.86,0:00:39.90,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran al{\alpha&HFF&}-Qadisiyyah.
+Dialogue: 0,0:00:39.90,0:00:39.95,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran al-{\alpha&HFF&}Qadisiyyah.
+Dialogue: 0,0:00:39.95,0:00:40.00,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran al-Q{\alpha&HFF&}adisiyyah.
+Dialogue: 0,0:00:40.00,0:00:40.04,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran al-Qa{\alpha&HFF&}disiyyah.
+Dialogue: 0,0:00:40.04,0:00:40.09,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran al-Qad{\alpha&HFF&}isiyyah.
+Dialogue: 0,0:00:40.09,0:00:40.13,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran al-Qadi{\alpha&HFF&}siyyah.
+Dialogue: 0,0:00:40.13,0:00:40.18,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran al-Qadis{\alpha&HFF&}iyyah.
+Dialogue: 0,0:00:40.18,0:00:40.22,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran al-Qadisi{\alpha&HFF&}yyah.
+Dialogue: 0,0:00:40.22,0:00:40.27,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran al-Qadisiy{\alpha&HFF&}yah.
+Dialogue: 0,0:00:40.27,0:00:40.32,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran al-Qadisiyy{\alpha&HFF&}ah.
+Dialogue: 0,0:00:40.32,0:00:40.36,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran al-Qadisiyya{\alpha&HFF&}h.
+Dialogue: 0,0:00:40.36,0:00:40.41,Sub,,0,0,0,,Kemudian, dia memimpin tentera Islam dalam pertempuran al-Qadisiyyah{\alpha&HFF&}.
+Dialogue: 0,0:00:40.41,0:00:42.41,Sub,,0,0,0,,{\fad(0,180)}Kemudian, dia memimpin tentera Islam dalam pertempuran al-Qadisiyyah.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.70,0:00:44.75,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.75,0:00:44.80,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.80,0:00:44.85,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.85,0:00:44.90,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.90,0:00:44.95,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.95,0:00:45.00,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.00,0:00:45.05,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.05,0:00:45.15,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.15,0:00:45.20,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.20,0:00:45.25,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.25,0:00:45.30,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.30,0:00:45.35,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.35,0:00:45.40,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.40,0:00:45.45,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.45,0:00:45.50,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.50,0:00:45.55,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.55,0:00:45.60,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.60,0:00:45.70,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.70,0:00:45.75,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.75,0:00:45.80,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.85,0:00:45.90,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.90,0:00:45.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.95,0:00:46.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.05,0:00:46.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.10,0:00:46.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.20,0:00:46.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.25,0:00:46.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.30,0:00:46.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.35,0:00:46.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.40,0:00:46.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam b{\alpha&HFF&}erkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.50,0:00:46.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam be{\alpha&HFF&}rkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.55,0:00:46.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam ber{\alpha&HFF&}kata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.60,0:00:46.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berk{\alpha&HFF&}ata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.65,0:00:46.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berka{\alpha&HFF&}ta kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.70,0:00:46.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkat{\alpha&HFF&}a kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.75,0:00:46.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata{\alpha&HFF&} kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.80,0:00:46.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata k{\alpha&HFF&}epada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.90,0:00:46.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata ke{\alpha&HFF&}pada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.95,0:00:47.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kep{\alpha&HFF&}ada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.00,0:00:47.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepa{\alpha&HFF&}da Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.05,0:00:47.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepad{\alpha&HFF&}a Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.10,0:00:47.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada{\alpha&HFF&} Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.15,0:00:47.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada S{\alpha&HFF&}a'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.25,0:00:47.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa{\alpha&HFF&}'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'{\alpha&HFF&}ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.35,0:00:47.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'a{\alpha&HFF&}d: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.40,0:00:47.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad{\alpha&HFF&}: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad:{\alpha&HFF&} Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.50,0:00:47.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: P{\alpha&HFF&}anahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.60,0:00:47.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Pa{\alpha&HFF&}nahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.65,0:00:47.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Pan{\alpha&HFF&}ahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.70,0:00:47.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Pana{\alpha&HFF&}hlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.75,0:00:47.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panah{\alpha&HFF&}lah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.80,0:00:47.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahl{\alpha&HFF&}ah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.85,0:00:47.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahla{\alpha&HFF&}h, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.90,0:00:47.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah{\alpha&HFF&}, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.95,0:00:48.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah,{\alpha&HFF&} ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.00,0:00:48.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, a{\alpha&HFF&}yah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.10,0:00:48.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ay{\alpha&HFF&}ah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.15,0:00:48.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, aya{\alpha&HFF&}h dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.20,0:00:48.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah{\alpha&HFF&} dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.25,0:00:48.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah d{\alpha&HFF&}an ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.35,0:00:48.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah da{\alpha&HFF&}n ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.40,0:00:48.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan{\alpha&HFF&} ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.45,0:00:48.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan i{\alpha&HFF&}buku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.55,0:00:48.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ib{\alpha&HFF&}uku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.60,0:00:48.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibu{\alpha&HFF&}ku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.65,0:00:48.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuk{\alpha&HFF&}u menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.70,0:00:48.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku{\alpha&HFF&} menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.75,0:00:48.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku m{\alpha&HFF&}enjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku me{\alpha&HFF&}njadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.90,0:00:48.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku men{\alpha&HFF&}jadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.95,0:00:49.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menj{\alpha&HFF&}adi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.00,0:00:49.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menja{\alpha&HFF&}di tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.05,0:00:49.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjad{\alpha&HFF&}i tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.10,0:00:49.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi{\alpha&HFF&} tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.15,0:00:49.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi t{\alpha&HFF&}ebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.25,0:00:49.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi te{\alpha&HFF&}busanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.30,0:00:49.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi teb{\alpha&HFF&}usanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.35,0:00:49.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebu{\alpha&HFF&}sanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.40,0:00:49.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebus{\alpha&HFF&}anmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.45,0:00:49.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusa{\alpha&HFF&}nmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.50,0:00:49.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusan{\alpha&HFF&}mu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.55,0:00:49.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanm{\alpha&HFF&}u. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.60,0:00:49.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu{\alpha&HFF&}. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.65,0:00:49.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu.{\alpha&HFF&} Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.70,0:00:49.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. H{\alpha&HFF&}adis riwayat Bukhari.
+Dialogue: 0,0:00:49.80,0:00:49.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Ha{\alpha&HFF&}dis riwayat Bukhari.
+Dialogue: 0,0:00:49.85,0:00:49.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Had{\alpha&HFF&}is riwayat Bukhari.
+Dialogue: 0,0:00:49.90,0:00:49.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadi{\alpha&HFF&}s riwayat Bukhari.
+Dialogue: 0,0:00:49.95,0:00:50.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis{\alpha&HFF&} riwayat Bukhari.
+Dialogue: 0,0:00:50.00,0:00:50.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis r{\alpha&HFF&}iwayat Bukhari.
+Dialogue: 0,0:00:50.10,0:00:50.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis ri{\alpha&HFF&}wayat Bukhari.
+Dialogue: 0,0:00:50.15,0:00:50.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riw{\alpha&HFF&}ayat Bukhari.
+Dialogue: 0,0:00:50.20,0:00:50.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwa{\alpha&HFF&}yat Bukhari.
+Dialogue: 0,0:00:50.25,0:00:50.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riway{\alpha&HFF&}at Bukhari.
+Dialogue: 0,0:00:50.30,0:00:50.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwaya{\alpha&HFF&}t Bukhari.
+Dialogue: 0,0:00:50.35,0:00:50.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat{\alpha&HFF&} Bukhari.
+Dialogue: 0,0:00:50.40,0:00:50.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat B{\alpha&HFF&}ukhari.
+Dialogue: 0,0:00:50.50,0:00:50.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bu{\alpha&HFF&}khari.
+Dialogue: 0,0:00:50.55,0:00:50.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Buk{\alpha&HFF&}hari.
+Dialogue: 0,0:00:50.60,0:00:50.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukh{\alpha&HFF&}ari.
+Dialogue: 0,0:00:50.65,0:00:50.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukha{\alpha&HFF&}ri.
+Dialogue: 0,0:00:50.70,0:00:50.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhar{\alpha&HFF&}i.
+Dialogue: 0,0:00:50.75,0:00:50.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari{\alpha&HFF&}.
+Dialogue: 0,0:00:50.80,0:00:54.36,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam berkata kepada Sa'ad: Panahlah, ayah dan ibuku menjadi tebusanmu. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:54.35,0:00:54.40,Sub,,0,0,0,,K{\alpha&HFF&}eberanian sejati disertai doa dan ketaatan.
+Dialogue: 0,0:00:54.40,0:00:54.45,Sub,,0,0,0,,Ke{\alpha&HFF&}beranian sejati disertai doa dan ketaatan.
+Dialogue: 0,0:00:54.45,0:00:54.50,Sub,,0,0,0,,Keb{\alpha&HFF&}eranian sejati disertai doa dan ketaatan.
+Dialogue: 0,0:00:54.50,0:00:54.55,Sub,,0,0,0,,Kebe{\alpha&HFF&}ranian sejati disertai doa dan ketaatan.
+Dialogue: 0,0:00:54.55,0:00:54.60,Sub,,0,0,0,,Keber{\alpha&HFF&}anian sejati disertai doa dan ketaatan.
+Dialogue: 0,0:00:54.60,0:00:54.65,Sub,,0,0,0,,Kebera{\alpha&HFF&}nian sejati disertai doa dan ketaatan.
+Dialogue: 0,0:00:54.65,0:00:54.70,Sub,,0,0,0,,Keberan{\alpha&HFF&}ian sejati disertai doa dan ketaatan.
+Dialogue: 0,0:00:54.70,0:00:54.75,Sub,,0,0,0,,Keberani{\alpha&HFF&}an sejati disertai doa dan ketaatan.
+Dialogue: 0,0:00:54.75,0:00:54.80,Sub,,0,0,0,,Keberania{\alpha&HFF&}n sejati disertai doa dan ketaatan.
+Dialogue: 0,0:00:54.80,0:00:54.85,Sub,,0,0,0,,Keberanian{\alpha&HFF&} sejati disertai doa dan ketaatan.
+Dialogue: 0,0:00:54.85,0:00:54.95,Sub,,0,0,0,,Keberanian s{\alpha&HFF&}ejati disertai doa dan ketaatan.
+Dialogue: 0,0:00:54.95,0:00:55.00,Sub,,0,0,0,,Keberanian se{\alpha&HFF&}jati disertai doa dan ketaatan.
+Dialogue: 0,0:00:55.00,0:00:55.05,Sub,,0,0,0,,Keberanian sej{\alpha&HFF&}ati disertai doa dan ketaatan.
+Dialogue: 0,0:00:55.05,0:00:55.10,Sub,,0,0,0,,Keberanian seja{\alpha&HFF&}ti disertai doa dan ketaatan.
+Dialogue: 0,0:00:55.10,0:00:55.15,Sub,,0,0,0,,Keberanian sejat{\alpha&HFF&}i disertai doa dan ketaatan.
+Dialogue: 0,0:00:55.15,0:00:55.20,Sub,,0,0,0,,Keberanian sejati{\alpha&HFF&} disertai doa dan ketaatan.
+Dialogue: 0,0:00:55.20,0:00:55.30,Sub,,0,0,0,,Keberanian sejati d{\alpha&HFF&}isertai doa dan ketaatan.
+Dialogue: 0,0:00:55.30,0:00:55.35,Sub,,0,0,0,,Keberanian sejati di{\alpha&HFF&}sertai doa dan ketaatan.
+Dialogue: 0,0:00:55.35,0:00:55.40,Sub,,0,0,0,,Keberanian sejati dis{\alpha&HFF&}ertai doa dan ketaatan.
+Dialogue: 0,0:00:55.40,0:00:55.45,Sub,,0,0,0,,Keberanian sejati dise{\alpha&HFF&}rtai doa dan ketaatan.
+Dialogue: 0,0:00:55.45,0:00:55.50,Sub,,0,0,0,,Keberanian sejati diser{\alpha&HFF&}tai doa dan ketaatan.
+Dialogue: 0,0:00:55.50,0:00:55.55,Sub,,0,0,0,,Keberanian sejati disert{\alpha&HFF&}ai doa dan ketaatan.
+Dialogue: 0,0:00:55.55,0:00:55.60,Sub,,0,0,0,,Keberanian sejati diserta{\alpha&HFF&}i doa dan ketaatan.
+Dialogue: 0,0:00:55.60,0:00:55.65,Sub,,0,0,0,,Keberanian sejati disertai{\alpha&HFF&} doa dan ketaatan.
+Dialogue: 0,0:00:55.65,0:00:55.75,Sub,,0,0,0,,Keberanian sejati disertai d{\alpha&HFF&}oa dan ketaatan.
+Dialogue: 0,0:00:55.75,0:00:55.80,Sub,,0,0,0,,Keberanian sejati disertai do{\alpha&HFF&}a dan ketaatan.
+Dialogue: 0,0:00:55.80,0:00:55.85,Sub,,0,0,0,,Keberanian sejati disertai doa{\alpha&HFF&} dan ketaatan.
+Dialogue: 0,0:00:55.85,0:00:55.95,Sub,,0,0,0,,Keberanian sejati disertai doa d{\alpha&HFF&}an ketaatan.
+Dialogue: 0,0:00:55.95,0:00:56.00,Sub,,0,0,0,,Keberanian sejati disertai doa da{\alpha&HFF&}n ketaatan.
+Dialogue: 0,0:00:56.00,0:00:56.05,Sub,,0,0,0,,Keberanian sejati disertai doa dan{\alpha&HFF&} ketaatan.
+Dialogue: 0,0:00:56.05,0:00:56.15,Sub,,0,0,0,,Keberanian sejati disertai doa dan k{\alpha&HFF&}etaatan.
+Dialogue: 0,0:00:56.15,0:00:56.20,Sub,,0,0,0,,Keberanian sejati disertai doa dan ke{\alpha&HFF&}taatan.
+Dialogue: 0,0:00:56.20,0:00:56.25,Sub,,0,0,0,,Keberanian sejati disertai doa dan ket{\alpha&HFF&}aatan.
+Dialogue: 0,0:00:56.25,0:00:56.30,Sub,,0,0,0,,Keberanian sejati disertai doa dan keta{\alpha&HFF&}atan.
+Dialogue: 0,0:00:56.30,0:00:56.35,Sub,,0,0,0,,Keberanian sejati disertai doa dan ketaa{\alpha&HFF&}tan.
+Dialogue: 0,0:00:56.35,0:00:56.40,Sub,,0,0,0,,Keberanian sejati disertai doa dan ketaat{\alpha&HFF&}an.
+Dialogue: 0,0:00:56.40,0:00:56.45,Sub,,0,0,0,,Keberanian sejati disertai doa dan ketaata{\alpha&HFF&}n.
+Dialogue: 0,0:00:56.45,0:00:56.50,Sub,,0,0,0,,Keberanian sejati disertai doa dan ketaatan{\alpha&HFF&}.
+Dialogue: 0,0:00:56.50,0:00:58.46,Sub,,0,0,0,,{\fad(0,180)}Keberanian sejati disertai doa dan ketaatan.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

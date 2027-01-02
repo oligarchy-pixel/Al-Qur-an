@@ -1,0 +1,645 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.14,Sub,,0,0,0,,S{\alpha&HFF&}eribu empat ratus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.14,0:00:00.18,Sub,,0,0,0,,Se{\alpha&HFF&}ribu empat ratus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.18,0:00:00.22,Sub,,0,0,0,,Ser{\alpha&HFF&}ibu empat ratus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.22,0:00:00.26,Sub,,0,0,0,,Seri{\alpha&HFF&}bu empat ratus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.26,0:00:00.30,Sub,,0,0,0,,Serib{\alpha&HFF&}u empat ratus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.30,0:00:00.34,Sub,,0,0,0,,Seribu{\alpha&HFF&} empat ratus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.34,0:00:00.41,Sub,,0,0,0,,Seribu e{\alpha&HFF&}mpat ratus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.41,0:00:00.45,Sub,,0,0,0,,Seribu em{\alpha&HFF&}pat ratus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.45,0:00:00.49,Sub,,0,0,0,,Seribu emp{\alpha&HFF&}at ratus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.49,0:00:00.53,Sub,,0,0,0,,Seribu empa{\alpha&HFF&}t ratus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.53,0:00:00.57,Sub,,0,0,0,,Seribu empat{\alpha&HFF&} ratus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.57,0:00:00.65,Sub,,0,0,0,,Seribu empat r{\alpha&HFF&}atus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.65,0:00:00.69,Sub,,0,0,0,,Seribu empat ra{\alpha&HFF&}tus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.69,0:00:00.73,Sub,,0,0,0,,Seribu empat rat{\alpha&HFF&}us janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.73,0:00:00.77,Sub,,0,0,0,,Seribu empat ratu{\alpha&HFF&}s janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.77,0:00:00.81,Sub,,0,0,0,,Seribu empat ratus{\alpha&HFF&} janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.81,0:00:00.89,Sub,,0,0,0,,Seribu empat ratus j{\alpha&HFF&}anji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.89,0:00:00.92,Sub,,0,0,0,,Seribu empat ratus ja{\alpha&HFF&}nji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.92,0:00:00.96,Sub,,0,0,0,,Seribu empat ratus jan{\alpha&HFF&}ji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:00.96,0:00:01.00,Sub,,0,0,0,,Seribu empat ratus janj{\alpha&HFF&}i setia di bawah sebatang pohon.
+Dialogue: 0,0:00:01.00,0:00:01.04,Sub,,0,0,0,,Seribu empat ratus janji{\alpha&HFF&} setia di bawah sebatang pohon.
+Dialogue: 0,0:00:01.04,0:00:01.12,Sub,,0,0,0,,Seribu empat ratus janji s{\alpha&HFF&}etia di bawah sebatang pohon.
+Dialogue: 0,0:00:01.12,0:00:01.16,Sub,,0,0,0,,Seribu empat ratus janji se{\alpha&HFF&}tia di bawah sebatang pohon.
+Dialogue: 0,0:00:01.16,0:00:01.20,Sub,,0,0,0,,Seribu empat ratus janji set{\alpha&HFF&}ia di bawah sebatang pohon.
+Dialogue: 0,0:00:01.20,0:00:01.24,Sub,,0,0,0,,Seribu empat ratus janji seti{\alpha&HFF&}a di bawah sebatang pohon.
+Dialogue: 0,0:00:01.24,0:00:01.28,Sub,,0,0,0,,Seribu empat ratus janji setia{\alpha&HFF&} di bawah sebatang pohon.
+Dialogue: 0,0:00:01.28,0:00:01.36,Sub,,0,0,0,,Seribu empat ratus janji setia d{\alpha&HFF&}i bawah sebatang pohon.
+Dialogue: 0,0:00:01.36,0:00:01.40,Sub,,0,0,0,,Seribu empat ratus janji setia di{\alpha&HFF&} bawah sebatang pohon.
+Dialogue: 0,0:00:01.40,0:00:01.47,Sub,,0,0,0,,Seribu empat ratus janji setia di b{\alpha&HFF&}awah sebatang pohon.
+Dialogue: 0,0:00:01.47,0:00:01.51,Sub,,0,0,0,,Seribu empat ratus janji setia di ba{\alpha&HFF&}wah sebatang pohon.
+Dialogue: 0,0:00:01.51,0:00:01.55,Sub,,0,0,0,,Seribu empat ratus janji setia di baw{\alpha&HFF&}ah sebatang pohon.
+Dialogue: 0,0:00:01.55,0:00:01.59,Sub,,0,0,0,,Seribu empat ratus janji setia di bawa{\alpha&HFF&}h sebatang pohon.
+Dialogue: 0,0:00:01.59,0:00:01.63,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah{\alpha&HFF&} sebatang pohon.
+Dialogue: 0,0:00:01.63,0:00:01.71,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah s{\alpha&HFF&}ebatang pohon.
+Dialogue: 0,0:00:01.71,0:00:01.75,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah se{\alpha&HFF&}batang pohon.
+Dialogue: 0,0:00:01.75,0:00:01.79,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah seb{\alpha&HFF&}atang pohon.
+Dialogue: 0,0:00:01.79,0:00:01.83,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah seba{\alpha&HFF&}tang pohon.
+Dialogue: 0,0:00:01.83,0:00:01.87,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah sebat{\alpha&HFF&}ang pohon.
+Dialogue: 0,0:00:01.87,0:00:01.91,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah sebata{\alpha&HFF&}ng pohon.
+Dialogue: 0,0:00:01.91,0:00:01.95,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah sebatan{\alpha&HFF&}g pohon.
+Dialogue: 0,0:00:01.95,0:00:01.99,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah sebatang{\alpha&HFF&} pohon.
+Dialogue: 0,0:00:01.99,0:00:02.06,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah sebatang p{\alpha&HFF&}ohon.
+Dialogue: 0,0:00:02.06,0:00:02.10,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah sebatang po{\alpha&HFF&}hon.
+Dialogue: 0,0:00:02.10,0:00:02.14,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah sebatang poh{\alpha&HFF&}on.
+Dialogue: 0,0:00:02.14,0:00:02.18,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah sebatang poho{\alpha&HFF&}n.
+Dialogue: 0,0:00:02.18,0:00:02.22,Sub,,0,0,0,,Seribu empat ratus janji setia di bawah sebatang pohon{\alpha&HFF&}.
+Dialogue: 0,0:00:02.22,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Seribu empat ratus janji setia di bawah sebatang pohon.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,B{\alpha&HFF&}ai'atur Ridwan. Janji setia di bawah pohon.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Ba{\alpha&HFF&}i'atur Ridwan. Janji setia di bawah pohon.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Bai{\alpha&HFF&}'atur Ridwan. Janji setia di bawah pohon.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Bai'{\alpha&HFF&}atur Ridwan. Janji setia di bawah pohon.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Bai'a{\alpha&HFF&}tur Ridwan. Janji setia di bawah pohon.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Bai'at{\alpha&HFF&}ur Ridwan. Janji setia di bawah pohon.
+Dialogue: 0,0:00:03.70,0:00:03.75,Sub,,0,0,0,,Bai'atu{\alpha&HFF&}r Ridwan. Janji setia di bawah pohon.
+Dialogue: 0,0:00:03.75,0:00:03.80,Sub,,0,0,0,,Bai'atur{\alpha&HFF&} Ridwan. Janji setia di bawah pohon.
+Dialogue: 0,0:00:03.80,0:00:03.90,Sub,,0,0,0,,Bai'atur R{\alpha&HFF&}idwan. Janji setia di bawah pohon.
+Dialogue: 0,0:00:03.90,0:00:03.95,Sub,,0,0,0,,Bai'atur Ri{\alpha&HFF&}dwan. Janji setia di bawah pohon.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Bai'atur Rid{\alpha&HFF&}wan. Janji setia di bawah pohon.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Bai'atur Ridw{\alpha&HFF&}an. Janji setia di bawah pohon.
+Dialogue: 0,0:00:04.05,0:00:04.10,Sub,,0,0,0,,Bai'atur Ridwa{\alpha&HFF&}n. Janji setia di bawah pohon.
+Dialogue: 0,0:00:04.10,0:00:04.15,Sub,,0,0,0,,Bai'atur Ridwan{\alpha&HFF&}. Janji setia di bawah pohon.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Bai'atur Ridwan.{\alpha&HFF&} Janji setia di bawah pohon.
+Dialogue: 0,0:00:04.20,0:00:04.30,Sub,,0,0,0,,Bai'atur Ridwan. J{\alpha&HFF&}anji setia di bawah pohon.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Bai'atur Ridwan. Ja{\alpha&HFF&}nji setia di bawah pohon.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Bai'atur Ridwan. Jan{\alpha&HFF&}ji setia di bawah pohon.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Bai'atur Ridwan. Janj{\alpha&HFF&}i setia di bawah pohon.
+Dialogue: 0,0:00:04.45,0:00:04.50,Sub,,0,0,0,,Bai'atur Ridwan. Janji{\alpha&HFF&} setia di bawah pohon.
+Dialogue: 0,0:00:04.50,0:00:04.60,Sub,,0,0,0,,Bai'atur Ridwan. Janji s{\alpha&HFF&}etia di bawah pohon.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Bai'atur Ridwan. Janji se{\alpha&HFF&}tia di bawah pohon.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Bai'atur Ridwan. Janji set{\alpha&HFF&}ia di bawah pohon.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Bai'atur Ridwan. Janji seti{\alpha&HFF&}a di bawah pohon.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia{\alpha&HFF&} di bawah pohon.
+Dialogue: 0,0:00:04.80,0:00:04.90,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia d{\alpha&HFF&}i bawah pohon.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia di{\alpha&HFF&} bawah pohon.
+Dialogue: 0,0:00:04.95,0:00:05.05,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia di b{\alpha&HFF&}awah pohon.
+Dialogue: 0,0:00:05.05,0:00:05.10,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia di ba{\alpha&HFF&}wah pohon.
+Dialogue: 0,0:00:05.10,0:00:05.15,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia di baw{\alpha&HFF&}ah pohon.
+Dialogue: 0,0:00:05.15,0:00:05.20,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia di bawa{\alpha&HFF&}h pohon.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia di bawah{\alpha&HFF&} pohon.
+Dialogue: 0,0:00:05.25,0:00:05.35,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia di bawah p{\alpha&HFF&}ohon.
+Dialogue: 0,0:00:05.35,0:00:05.40,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia di bawah po{\alpha&HFF&}hon.
+Dialogue: 0,0:00:05.40,0:00:05.45,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia di bawah poh{\alpha&HFF&}on.
+Dialogue: 0,0:00:05.45,0:00:05.50,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia di bawah poho{\alpha&HFF&}n.
+Dialogue: 0,0:00:05.50,0:00:05.55,Sub,,0,0,0,,Bai'atur Ridwan. Janji setia di bawah pohon{\alpha&HFF&}.
+Dialogue: 0,0:00:05.55,0:00:08.26,Sub,,0,0,0,,{\fad(0,180)}Bai'atur Ridwan. Janji setia di bawah pohon.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,T{\alpha&HFF&}ahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,Ta{\alpha&HFF&}hun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:08.60,0:00:08.65,Sub,,0,0,0,,Tah{\alpha&HFF&}un keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:08.65,0:00:08.70,Sub,,0,0,0,,Tahu{\alpha&HFF&}n keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:08.70,0:00:08.75,Sub,,0,0,0,,Tahun{\alpha&HFF&} keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:08.75,0:00:08.85,Sub,,0,0,0,,Tahun k{\alpha&HFF&}eenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:08.85,0:00:08.90,Sub,,0,0,0,,Tahun ke{\alpha&HFF&}enam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:08.90,0:00:08.95,Sub,,0,0,0,,Tahun kee{\alpha&HFF&}nam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:08.95,0:00:09.00,Sub,,0,0,0,,Tahun keen{\alpha&HFF&}am Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.00,0:00:09.05,Sub,,0,0,0,,Tahun keena{\alpha&HFF&}m Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.05,0:00:09.10,Sub,,0,0,0,,Tahun keenam{\alpha&HFF&} Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.10,0:00:09.20,Sub,,0,0,0,,Tahun keenam H{\alpha&HFF&}ijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.20,0:00:09.25,Sub,,0,0,0,,Tahun keenam Hi{\alpha&HFF&}jrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.25,0:00:09.30,Sub,,0,0,0,,Tahun keenam Hij{\alpha&HFF&}rah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.30,0:00:09.35,Sub,,0,0,0,,Tahun keenam Hijr{\alpha&HFF&}ah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.35,0:00:09.40,Sub,,0,0,0,,Tahun keenam Hijra{\alpha&HFF&}h, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.40,0:00:09.45,Sub,,0,0,0,,Tahun keenam Hijrah{\alpha&HFF&}, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.45,0:00:09.50,Sub,,0,0,0,,Tahun keenam Hijrah,{\alpha&HFF&} kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.50,0:00:09.60,Sub,,0,0,0,,Tahun keenam Hijrah, k{\alpha&HFF&}aum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.60,0:00:09.65,Sub,,0,0,0,,Tahun keenam Hijrah, ka{\alpha&HFF&}um muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.65,0:00:09.70,Sub,,0,0,0,,Tahun keenam Hijrah, kau{\alpha&HFF&}m muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.70,0:00:09.75,Sub,,0,0,0,,Tahun keenam Hijrah, kaum{\alpha&HFF&} muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.75,0:00:09.85,Sub,,0,0,0,,Tahun keenam Hijrah, kaum m{\alpha&HFF&}uslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.85,0:00:09.90,Sub,,0,0,0,,Tahun keenam Hijrah, kaum mu{\alpha&HFF&}slimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.90,0:00:09.95,Sub,,0,0,0,,Tahun keenam Hijrah, kaum mus{\alpha&HFF&}limin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:09.95,0:00:10.00,Sub,,0,0,0,,Tahun keenam Hijrah, kaum musl{\alpha&HFF&}imin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.00,0:00:10.05,Sub,,0,0,0,,Tahun keenam Hijrah, kaum musli{\alpha&HFF&}min berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.05,0:00:10.10,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslim{\alpha&HFF&}in berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.10,0:00:10.15,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimi{\alpha&HFF&}n berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.15,0:00:10.20,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin{\alpha&HFF&} berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.20,0:00:10.30,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin b{\alpha&HFF&}erangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.30,0:00:10.35,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin be{\alpha&HFF&}rangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.35,0:00:10.40,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin ber{\alpha&HFF&}angkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.40,0:00:10.45,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin bera{\alpha&HFF&}ngkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.45,0:00:10.50,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin beran{\alpha&HFF&}gkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berang{\alpha&HFF&}kat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.55,0:00:10.60,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangk{\alpha&HFF&}at ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.60,0:00:10.65,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangka{\alpha&HFF&}t ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.65,0:00:10.70,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat{\alpha&HFF&} ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.70,0:00:10.80,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat k{\alpha&HFF&}e Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.80,0:00:10.85,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke{\alpha&HFF&} Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.85,0:00:10.95,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke M{\alpha&HFF&}akkah untuk menunaikan umrah.
+Dialogue: 0,0:00:10.95,0:00:11.00,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Ma{\alpha&HFF&}kkah untuk menunaikan umrah.
+Dialogue: 0,0:00:11.00,0:00:11.05,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Mak{\alpha&HFF&}kah untuk menunaikan umrah.
+Dialogue: 0,0:00:11.05,0:00:11.10,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makk{\alpha&HFF&}ah untuk menunaikan umrah.
+Dialogue: 0,0:00:11.10,0:00:11.15,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makka{\alpha&HFF&}h untuk menunaikan umrah.
+Dialogue: 0,0:00:11.15,0:00:11.20,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah{\alpha&HFF&} untuk menunaikan umrah.
+Dialogue: 0,0:00:11.20,0:00:11.30,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah u{\alpha&HFF&}ntuk menunaikan umrah.
+Dialogue: 0,0:00:11.30,0:00:11.35,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah un{\alpha&HFF&}tuk menunaikan umrah.
+Dialogue: 0,0:00:11.35,0:00:11.40,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah unt{\alpha&HFF&}uk menunaikan umrah.
+Dialogue: 0,0:00:11.40,0:00:11.45,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untu{\alpha&HFF&}k menunaikan umrah.
+Dialogue: 0,0:00:11.45,0:00:11.50,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk{\alpha&HFF&} menunaikan umrah.
+Dialogue: 0,0:00:11.50,0:00:11.60,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk m{\alpha&HFF&}enunaikan umrah.
+Dialogue: 0,0:00:11.60,0:00:11.65,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk me{\alpha&HFF&}nunaikan umrah.
+Dialogue: 0,0:00:11.65,0:00:11.70,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk men{\alpha&HFF&}unaikan umrah.
+Dialogue: 0,0:00:11.70,0:00:11.75,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menu{\alpha&HFF&}naikan umrah.
+Dialogue: 0,0:00:11.75,0:00:11.80,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menun{\alpha&HFF&}aikan umrah.
+Dialogue: 0,0:00:11.80,0:00:11.85,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menuna{\alpha&HFF&}ikan umrah.
+Dialogue: 0,0:00:11.85,0:00:11.90,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunai{\alpha&HFF&}kan umrah.
+Dialogue: 0,0:00:11.90,0:00:11.95,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaik{\alpha&HFF&}an umrah.
+Dialogue: 0,0:00:11.95,0:00:12.00,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaika{\alpha&HFF&}n umrah.
+Dialogue: 0,0:00:12.00,0:00:12.05,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan{\alpha&HFF&} umrah.
+Dialogue: 0,0:00:12.05,0:00:12.15,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan u{\alpha&HFF&}mrah.
+Dialogue: 0,0:00:12.15,0:00:12.20,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan um{\alpha&HFF&}rah.
+Dialogue: 0,0:00:12.20,0:00:12.25,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umr{\alpha&HFF&}ah.
+Dialogue: 0,0:00:12.25,0:00:12.30,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umra{\alpha&HFF&}h.
+Dialogue: 0,0:00:12.30,0:00:12.35,Sub,,0,0,0,,Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah{\alpha&HFF&}.
+Dialogue: 0,0:00:12.35,0:00:14.65,Sub,,0,0,0,,{\fad(0,180)}Tahun keenam Hijrah, kaum muslimin berangkat ke Makkah untuk menunaikan umrah.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,M{\alpha&HFF&}ereka tertahan di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:15.75,0:00:15.80,Sub,,0,0,0,,Me{\alpha&HFF&}reka tertahan di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:15.80,0:00:15.85,Sub,,0,0,0,,Mer{\alpha&HFF&}eka tertahan di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:15.85,0:00:15.90,Sub,,0,0,0,,Mere{\alpha&HFF&}ka tertahan di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:15.90,0:00:15.95,Sub,,0,0,0,,Merek{\alpha&HFF&}a tertahan di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:15.95,0:00:16.00,Sub,,0,0,0,,Mereka{\alpha&HFF&} tertahan di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.00,0:00:16.10,Sub,,0,0,0,,Mereka t{\alpha&HFF&}ertahan di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.10,0:00:16.15,Sub,,0,0,0,,Mereka te{\alpha&HFF&}rtahan di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.15,0:00:16.20,Sub,,0,0,0,,Mereka ter{\alpha&HFF&}tahan di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.20,0:00:16.25,Sub,,0,0,0,,Mereka tert{\alpha&HFF&}ahan di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.25,0:00:16.30,Sub,,0,0,0,,Mereka terta{\alpha&HFF&}han di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.30,0:00:16.35,Sub,,0,0,0,,Mereka tertah{\alpha&HFF&}an di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.35,0:00:16.40,Sub,,0,0,0,,Mereka tertaha{\alpha&HFF&}n di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.40,0:00:16.45,Sub,,0,0,0,,Mereka tertahan{\alpha&HFF&} di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.45,0:00:16.55,Sub,,0,0,0,,Mereka tertahan d{\alpha&HFF&}i Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.55,0:00:16.60,Sub,,0,0,0,,Mereka tertahan di{\alpha&HFF&} Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.60,0:00:16.70,Sub,,0,0,0,,Mereka tertahan di H{\alpha&HFF&}udaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.70,0:00:16.75,Sub,,0,0,0,,Mereka tertahan di Hu{\alpha&HFF&}daibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.75,0:00:16.80,Sub,,0,0,0,,Mereka tertahan di Hud{\alpha&HFF&}aibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.80,0:00:16.85,Sub,,0,0,0,,Mereka tertahan di Huda{\alpha&HFF&}ibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.85,0:00:16.90,Sub,,0,0,0,,Mereka tertahan di Hudai{\alpha&HFF&}biyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.90,0:00:16.95,Sub,,0,0,0,,Mereka tertahan di Hudaib{\alpha&HFF&}iyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:16.95,0:00:17.00,Sub,,0,0,0,,Mereka tertahan di Hudaibi{\alpha&HFF&}yah, di pinggir kota Makkah.
+Dialogue: 0,0:00:17.00,0:00:17.05,Sub,,0,0,0,,Mereka tertahan di Hudaibiy{\alpha&HFF&}ah, di pinggir kota Makkah.
+Dialogue: 0,0:00:17.05,0:00:17.10,Sub,,0,0,0,,Mereka tertahan di Hudaibiya{\alpha&HFF&}h, di pinggir kota Makkah.
+Dialogue: 0,0:00:17.10,0:00:17.15,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah{\alpha&HFF&}, di pinggir kota Makkah.
+Dialogue: 0,0:00:17.15,0:00:17.20,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah,{\alpha&HFF&} di pinggir kota Makkah.
+Dialogue: 0,0:00:17.20,0:00:17.30,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, d{\alpha&HFF&}i pinggir kota Makkah.
+Dialogue: 0,0:00:17.30,0:00:17.35,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di{\alpha&HFF&} pinggir kota Makkah.
+Dialogue: 0,0:00:17.35,0:00:17.45,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di p{\alpha&HFF&}inggir kota Makkah.
+Dialogue: 0,0:00:17.45,0:00:17.50,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pi{\alpha&HFF&}nggir kota Makkah.
+Dialogue: 0,0:00:17.50,0:00:17.55,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pin{\alpha&HFF&}ggir kota Makkah.
+Dialogue: 0,0:00:17.55,0:00:17.60,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di ping{\alpha&HFF&}gir kota Makkah.
+Dialogue: 0,0:00:17.60,0:00:17.65,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pingg{\alpha&HFF&}ir kota Makkah.
+Dialogue: 0,0:00:17.65,0:00:17.70,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pinggi{\alpha&HFF&}r kota Makkah.
+Dialogue: 0,0:00:17.70,0:00:17.75,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pinggir{\alpha&HFF&} kota Makkah.
+Dialogue: 0,0:00:17.75,0:00:17.85,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pinggir k{\alpha&HFF&}ota Makkah.
+Dialogue: 0,0:00:17.85,0:00:17.90,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pinggir ko{\alpha&HFF&}ta Makkah.
+Dialogue: 0,0:00:17.90,0:00:17.95,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pinggir kot{\alpha&HFF&}a Makkah.
+Dialogue: 0,0:00:17.95,0:00:18.00,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pinggir kota{\alpha&HFF&} Makkah.
+Dialogue: 0,0:00:18.00,0:00:18.10,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pinggir kota M{\alpha&HFF&}akkah.
+Dialogue: 0,0:00:18.10,0:00:18.15,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pinggir kota Ma{\alpha&HFF&}kkah.
+Dialogue: 0,0:00:18.15,0:00:18.20,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pinggir kota Mak{\alpha&HFF&}kah.
+Dialogue: 0,0:00:18.20,0:00:18.25,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pinggir kota Makk{\alpha&HFF&}ah.
+Dialogue: 0,0:00:18.25,0:00:18.30,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pinggir kota Makka{\alpha&HFF&}h.
+Dialogue: 0,0:00:18.30,0:00:18.35,Sub,,0,0,0,,Mereka tertahan di Hudaibiyah, di pinggir kota Makkah{\alpha&HFF&}.
+Dialogue: 0,0:00:18.35,0:00:20.39,Sub,,0,0,0,,{\fad(0,180)}Mereka tertahan di Hudaibiyah, di pinggir kota Makkah.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,D{\alpha&HFF&}i bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:22.95,0:00:23.00,Sub,,0,0,0,,Di{\alpha&HFF&} bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.00,0:00:23.09,Sub,,0,0,0,,Di b{\alpha&HFF&}awah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.09,0:00:23.14,Sub,,0,0,0,,Di ba{\alpha&HFF&}wah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.14,0:00:23.19,Sub,,0,0,0,,Di baw{\alpha&HFF&}ah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.19,0:00:23.24,Sub,,0,0,0,,Di bawa{\alpha&HFF&}h sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.24,0:00:23.29,Sub,,0,0,0,,Di bawah{\alpha&HFF&} sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.29,0:00:23.39,Sub,,0,0,0,,Di bawah s{\alpha&HFF&}ebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.39,0:00:23.43,Sub,,0,0,0,,Di bawah se{\alpha&HFF&}batang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.43,0:00:23.48,Sub,,0,0,0,,Di bawah seb{\alpha&HFF&}atang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.48,0:00:23.53,Sub,,0,0,0,,Di bawah seba{\alpha&HFF&}tang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.53,0:00:23.58,Sub,,0,0,0,,Di bawah sebat{\alpha&HFF&}ang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.58,0:00:23.63,Sub,,0,0,0,,Di bawah sebata{\alpha&HFF&}ng pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.63,0:00:23.68,Sub,,0,0,0,,Di bawah sebatan{\alpha&HFF&}g pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.68,0:00:23.73,Sub,,0,0,0,,Di bawah sebatang{\alpha&HFF&} pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.73,0:00:23.82,Sub,,0,0,0,,Di bawah sebatang p{\alpha&HFF&}ohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.82,0:00:23.87,Sub,,0,0,0,,Di bawah sebatang po{\alpha&HFF&}hon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.87,0:00:23.92,Sub,,0,0,0,,Di bawah sebatang poh{\alpha&HFF&}on, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.92,0:00:23.97,Sub,,0,0,0,,Di bawah sebatang poho{\alpha&HFF&}n, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:23.97,0:00:24.02,Sub,,0,0,0,,Di bawah sebatang pohon{\alpha&HFF&}, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.02,0:00:24.07,Sub,,0,0,0,,Di bawah sebatang pohon,{\alpha&HFF&} kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.07,0:00:24.16,Sub,,0,0,0,,Di bawah sebatang pohon, k{\alpha&HFF&}ira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.16,0:00:24.21,Sub,,0,0,0,,Di bawah sebatang pohon, ki{\alpha&HFF&}ra-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.21,0:00:24.26,Sub,,0,0,0,,Di bawah sebatang pohon, kir{\alpha&HFF&}a-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.26,0:00:24.31,Sub,,0,0,0,,Di bawah sebatang pohon, kira{\alpha&HFF&}-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.31,0:00:24.36,Sub,,0,0,0,,Di bawah sebatang pohon, kira-{\alpha&HFF&}kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.36,0:00:24.41,Sub,,0,0,0,,Di bawah sebatang pohon, kira-k{\alpha&HFF&}ira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.41,0:00:24.46,Sub,,0,0,0,,Di bawah sebatang pohon, kira-ki{\alpha&HFF&}ra seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.46,0:00:24.50,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kir{\alpha&HFF&}a seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.50,0:00:24.55,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira{\alpha&HFF&} seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.55,0:00:24.65,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira s{\alpha&HFF&}eribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.65,0:00:24.70,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira se{\alpha&HFF&}ribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.70,0:00:24.75,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira ser{\alpha&HFF&}ibu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.75,0:00:24.80,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seri{\alpha&HFF&}bu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.80,0:00:24.85,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira serib{\alpha&HFF&}u empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.85,0:00:24.89,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu{\alpha&HFF&} empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.89,0:00:24.99,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu e{\alpha&HFF&}mpat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:24.99,0:00:25.04,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu em{\alpha&HFF&}pat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.04,0:00:25.09,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu emp{\alpha&HFF&}at ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.09,0:00:25.14,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empa{\alpha&HFF&}t ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.14,0:00:25.19,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat{\alpha&HFF&} ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.19,0:00:25.28,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat r{\alpha&HFF&}atus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.28,0:00:25.33,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ra{\alpha&HFF&}tus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.33,0:00:25.38,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat rat{\alpha&HFF&}us sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.38,0:00:25.43,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratu{\alpha&HFF&}s sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.43,0:00:25.48,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus{\alpha&HFF&} sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.48,0:00:25.57,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus s{\alpha&HFF&}ahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.57,0:00:25.62,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sa{\alpha&HFF&}habat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.62,0:00:25.67,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sah{\alpha&HFF&}abat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.67,0:00:25.72,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus saha{\alpha&HFF&}bat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.72,0:00:25.77,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahab{\alpha&HFF&}at berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.77,0:00:25.82,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahaba{\alpha&HFF&}t berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.82,0:00:25.87,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat{\alpha&HFF&} berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.87,0:00:25.96,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat b{\alpha&HFF&}erbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:25.96,0:00:26.01,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat be{\alpha&HFF&}rbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.01,0:00:26.06,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat ber{\alpha&HFF&}baiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.06,0:00:26.11,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berb{\alpha&HFF&}aiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.11,0:00:26.16,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berba{\alpha&HFF&}iah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.16,0:00:26.21,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbai{\alpha&HFF&}ah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.21,0:00:26.26,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaia{\alpha&HFF&}h kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.26,0:00:26.30,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah{\alpha&HFF&} kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.30,0:00:26.40,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah k{\alpha&HFF&}epada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.40,0:00:26.45,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah ke{\alpha&HFF&}pada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.45,0:00:26.50,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kep{\alpha&HFF&}ada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.50,0:00:26.55,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepa{\alpha&HFF&}da Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.55,0:00:26.60,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepad{\alpha&HFF&}a Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.60,0:00:26.64,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada{\alpha&HFF&} Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.64,0:00:26.74,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada R{\alpha&HFF&}asulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.74,0:00:26.79,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.79,0:00:26.84,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.84,0:00:26.89,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.89,0:00:26.94,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.94,0:00:26.98,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:26.98,0:00:27.03,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:27.03,0:00:27.08,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:27.08,0:00:27.13,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam.
+Dialogue: 0,0:00:27.13,0:00:27.18,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam.
+Dialogue: 0,0:00:27.18,0:00:27.28,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam.
+Dialogue: 0,0:00:27.28,0:00:27.33,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam.
+Dialogue: 0,0:00:27.33,0:00:27.37,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam.
+Dialogue: 0,0:00:27.37,0:00:27.42,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam.
+Dialogue: 0,0:00:27.42,0:00:27.47,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam.
+Dialogue: 0,0:00:27.47,0:00:27.52,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam.
+Dialogue: 0,0:00:27.52,0:00:27.57,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam.
+Dialogue: 0,0:00:27.57,0:00:27.62,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam.
+Dialogue: 0,0:00:27.62,0:00:27.67,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam.
+Dialogue: 0,0:00:27.67,0:00:27.71,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam.
+Dialogue: 0,0:00:27.71,0:00:27.81,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam.
+Dialogue: 0,0:00:27.81,0:00:27.86,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam.
+Dialogue: 0,0:00:27.86,0:00:27.91,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam.
+Dialogue: 0,0:00:27.91,0:00:27.96,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam.
+Dialogue: 0,0:00:27.96,0:00:28.01,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam.
+Dialogue: 0,0:00:28.01,0:00:28.05,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam.
+Dialogue: 0,0:00:28.05,0:00:28.15,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam.
+Dialogue: 0,0:00:28.15,0:00:28.20,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam.
+Dialogue: 0,0:00:28.20,0:00:28.25,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi was{\alpha&HFF&}allam.
+Dialogue: 0,0:00:28.25,0:00:28.30,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam.
+Dialogue: 0,0:00:28.30,0:00:28.35,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam.
+Dialogue: 0,0:00:28.35,0:00:28.39,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am.
+Dialogue: 0,0:00:28.39,0:00:28.44,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m.
+Dialogue: 0,0:00:28.44,0:00:28.49,Sub,,0,0,0,,Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam{\alpha&HFF&}.
+Dialogue: 0,0:00:28.49,0:00:30.11,Sub,,0,0,0,,{\fad(0,180)}Di bawah sebatang pohon, kira-kira seribu empat ratus sahabat berbaiah kepada Rasulullah sallallahu alaihi wasallam.
+Dialogue: 0,0:00:30.10,0:00:30.14,Sub,,0,0,0,,A{\alpha&HFF&}llah meredhai mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.14,0:00:30.19,Sub,,0,0,0,,Al{\alpha&HFF&}lah meredhai mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.19,0:00:30.23,Sub,,0,0,0,,All{\alpha&HFF&}ah meredhai mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.23,0:00:30.27,Sub,,0,0,0,,Alla{\alpha&HFF&}h meredhai mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.27,0:00:30.31,Sub,,0,0,0,,Allah{\alpha&HFF&} meredhai mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.31,0:00:30.40,Sub,,0,0,0,,Allah m{\alpha&HFF&}eredhai mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.40,0:00:30.44,Sub,,0,0,0,,Allah me{\alpha&HFF&}redhai mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.44,0:00:30.49,Sub,,0,0,0,,Allah mer{\alpha&HFF&}edhai mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.49,0:00:30.53,Sub,,0,0,0,,Allah mere{\alpha&HFF&}dhai mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.53,0:00:30.57,Sub,,0,0,0,,Allah mered{\alpha&HFF&}hai mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.57,0:00:30.62,Sub,,0,0,0,,Allah meredh{\alpha&HFF&}ai mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.62,0:00:30.66,Sub,,0,0,0,,Allah meredha{\alpha&HFF&}i mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.66,0:00:30.70,Sub,,0,0,0,,Allah meredhai{\alpha&HFF&} mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.70,0:00:30.79,Sub,,0,0,0,,Allah meredhai m{\alpha&HFF&}ereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.79,0:00:30.83,Sub,,0,0,0,,Allah meredhai me{\alpha&HFF&}reka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.83,0:00:30.87,Sub,,0,0,0,,Allah meredhai mer{\alpha&HFF&}eka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.87,0:00:30.92,Sub,,0,0,0,,Allah meredhai mere{\alpha&HFF&}ka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.92,0:00:30.96,Sub,,0,0,0,,Allah meredhai merek{\alpha&HFF&}a dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:30.96,0:00:31.00,Sub,,0,0,0,,Allah meredhai mereka{\alpha&HFF&} dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.00,0:00:31.09,Sub,,0,0,0,,Allah meredhai mereka d{\alpha&HFF&}an menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.09,0:00:31.13,Sub,,0,0,0,,Allah meredhai mereka da{\alpha&HFF&}n menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.13,0:00:31.17,Sub,,0,0,0,,Allah meredhai mereka dan{\alpha&HFF&} menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.17,0:00:31.26,Sub,,0,0,0,,Allah meredhai mereka dan m{\alpha&HFF&}enurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.26,0:00:31.30,Sub,,0,0,0,,Allah meredhai mereka dan me{\alpha&HFF&}nurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.30,0:00:31.35,Sub,,0,0,0,,Allah meredhai mereka dan men{\alpha&HFF&}urunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.35,0:00:31.39,Sub,,0,0,0,,Allah meredhai mereka dan menu{\alpha&HFF&}runkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.39,0:00:31.43,Sub,,0,0,0,,Allah meredhai mereka dan menur{\alpha&HFF&}unkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.43,0:00:31.48,Sub,,0,0,0,,Allah meredhai mereka dan menuru{\alpha&HFF&}nkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.48,0:00:31.52,Sub,,0,0,0,,Allah meredhai mereka dan menurun{\alpha&HFF&}kan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.52,0:00:31.56,Sub,,0,0,0,,Allah meredhai mereka dan menurunk{\alpha&HFF&}an ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.56,0:00:31.60,Sub,,0,0,0,,Allah meredhai mereka dan menurunka{\alpha&HFF&}n ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.60,0:00:31.65,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan{\alpha&HFF&} ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.65,0:00:31.73,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan k{\alpha&HFF&}etenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.73,0:00:31.78,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ke{\alpha&HFF&}tenangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.78,0:00:31.82,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ket{\alpha&HFF&}enangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.82,0:00:31.86,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan kete{\alpha&HFF&}nangan ke dalam hati mereka.
+Dialogue: 0,0:00:31.86,0:00:31.90,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan keten{\alpha&HFF&}angan ke dalam hati mereka.
+Dialogue: 0,0:00:31.90,0:00:31.95,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketena{\alpha&HFF&}ngan ke dalam hati mereka.
+Dialogue: 0,0:00:31.95,0:00:31.99,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenan{\alpha&HFF&}gan ke dalam hati mereka.
+Dialogue: 0,0:00:31.99,0:00:32.03,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenang{\alpha&HFF&}an ke dalam hati mereka.
+Dialogue: 0,0:00:32.03,0:00:32.08,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenanga{\alpha&HFF&}n ke dalam hati mereka.
+Dialogue: 0,0:00:32.08,0:00:32.12,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan{\alpha&HFF&} ke dalam hati mereka.
+Dialogue: 0,0:00:32.12,0:00:32.21,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan k{\alpha&HFF&}e dalam hati mereka.
+Dialogue: 0,0:00:32.21,0:00:32.25,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke{\alpha&HFF&} dalam hati mereka.
+Dialogue: 0,0:00:32.25,0:00:32.33,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke d{\alpha&HFF&}alam hati mereka.
+Dialogue: 0,0:00:32.33,0:00:32.38,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke da{\alpha&HFF&}lam hati mereka.
+Dialogue: 0,0:00:32.38,0:00:32.42,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dal{\alpha&HFF&}am hati mereka.
+Dialogue: 0,0:00:32.42,0:00:32.46,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dala{\alpha&HFF&}m hati mereka.
+Dialogue: 0,0:00:32.46,0:00:32.51,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dalam{\alpha&HFF&} hati mereka.
+Dialogue: 0,0:00:32.51,0:00:32.59,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dalam h{\alpha&HFF&}ati mereka.
+Dialogue: 0,0:00:32.59,0:00:32.64,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dalam ha{\alpha&HFF&}ti mereka.
+Dialogue: 0,0:00:32.64,0:00:32.68,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dalam hat{\alpha&HFF&}i mereka.
+Dialogue: 0,0:00:32.68,0:00:32.72,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dalam hati{\alpha&HFF&} mereka.
+Dialogue: 0,0:00:32.72,0:00:32.81,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dalam hati m{\alpha&HFF&}ereka.
+Dialogue: 0,0:00:32.81,0:00:32.85,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dalam hati me{\alpha&HFF&}reka.
+Dialogue: 0,0:00:32.85,0:00:32.89,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dalam hati mer{\alpha&HFF&}eka.
+Dialogue: 0,0:00:32.89,0:00:32.94,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dalam hati mere{\alpha&HFF&}ka.
+Dialogue: 0,0:00:32.94,0:00:32.98,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dalam hati merek{\alpha&HFF&}a.
+Dialogue: 0,0:00:32.98,0:00:33.02,Sub,,0,0,0,,Allah meredhai mereka dan menurunkan ketenangan ke dalam hati mereka{\alpha&HFF&}.
+Dialogue: 0,0:00:33.02,0:00:34.99,Sub,,0,0,0,,{\fad(0,180)}Allah meredhai mereka dan menurunkan ketenangan ke dalam hati mereka.
+Dialogue: 0,0:00:37.30,0:00:37.34,Sub,,0,0,0,,P{\alpha&HFF&}erjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.34,0:00:37.38,Sub,,0,0,0,,Pe{\alpha&HFF&}rjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.38,0:00:37.42,Sub,,0,0,0,,Per{\alpha&HFF&}janjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.42,0:00:37.46,Sub,,0,0,0,,Perj{\alpha&HFF&}anjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.46,0:00:37.50,Sub,,0,0,0,,Perja{\alpha&HFF&}njian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.50,0:00:37.54,Sub,,0,0,0,,Perjan{\alpha&HFF&}jian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.54,0:00:37.58,Sub,,0,0,0,,Perjanj{\alpha&HFF&}ian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.58,0:00:37.62,Sub,,0,0,0,,Perjanji{\alpha&HFF&}an Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.62,0:00:37.66,Sub,,0,0,0,,Perjanjia{\alpha&HFF&}n Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.66,0:00:37.70,Sub,,0,0,0,,Perjanjian{\alpha&HFF&} Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.70,0:00:37.78,Sub,,0,0,0,,Perjanjian H{\alpha&HFF&}udaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.78,0:00:37.82,Sub,,0,0,0,,Perjanjian Hu{\alpha&HFF&}daibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.82,0:00:37.86,Sub,,0,0,0,,Perjanjian Hud{\alpha&HFF&}aibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.86,0:00:37.90,Sub,,0,0,0,,Perjanjian Huda{\alpha&HFF&}ibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.90,0:00:37.94,Sub,,0,0,0,,Perjanjian Hudai{\alpha&HFF&}biyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.94,0:00:37.98,Sub,,0,0,0,,Perjanjian Hudaib{\alpha&HFF&}iyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:37.98,0:00:38.02,Sub,,0,0,0,,Perjanjian Hudaibi{\alpha&HFF&}yah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.02,0:00:38.06,Sub,,0,0,0,,Perjanjian Hudaibiy{\alpha&HFF&}ah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.06,0:00:38.10,Sub,,0,0,0,,Perjanjian Hudaibiya{\alpha&HFF&}h kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.10,0:00:38.14,Sub,,0,0,0,,Perjanjian Hudaibiyah{\alpha&HFF&} kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.14,0:00:38.22,Sub,,0,0,0,,Perjanjian Hudaibiyah k{\alpha&HFF&}emudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.22,0:00:38.26,Sub,,0,0,0,,Perjanjian Hudaibiyah ke{\alpha&HFF&}mudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.26,0:00:38.30,Sub,,0,0,0,,Perjanjian Hudaibiyah kem{\alpha&HFF&}udiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.30,0:00:38.34,Sub,,0,0,0,,Perjanjian Hudaibiyah kemu{\alpha&HFF&}diannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.34,0:00:38.38,Sub,,0,0,0,,Perjanjian Hudaibiyah kemud{\alpha&HFF&}iannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.38,0:00:38.42,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudi{\alpha&HFF&}annya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.42,0:00:38.46,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudia{\alpha&HFF&}nnya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.46,0:00:38.49,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudian{\alpha&HFF&}nya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.49,0:00:38.53,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiann{\alpha&HFF&}ya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.53,0:00:38.57,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudianny{\alpha&HFF&}a menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.57,0:00:38.61,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya{\alpha&HFF&} menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.61,0:00:38.69,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya m{\alpha&HFF&}enjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.69,0:00:38.73,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya me{\alpha&HFF&}njadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.73,0:00:38.77,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya men{\alpha&HFF&}jadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.77,0:00:38.81,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menj{\alpha&HFF&}adi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.81,0:00:38.85,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menja{\alpha&HFF&}di jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.85,0:00:38.89,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjad{\alpha&HFF&}i jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.89,0:00:38.93,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi{\alpha&HFF&} jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:38.93,0:00:39.01,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi j{\alpha&HFF&}alan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:39.01,0:00:39.05,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi ja{\alpha&HFF&}lan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:39.05,0:00:39.09,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jal{\alpha&HFF&}an kepada kemenangan yang nyata.
+Dialogue: 0,0:00:39.09,0:00:39.13,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jala{\alpha&HFF&}n kepada kemenangan yang nyata.
+Dialogue: 0,0:00:39.13,0:00:39.17,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan{\alpha&HFF&} kepada kemenangan yang nyata.
+Dialogue: 0,0:00:39.17,0:00:39.25,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan k{\alpha&HFF&}epada kemenangan yang nyata.
+Dialogue: 0,0:00:39.25,0:00:39.29,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan ke{\alpha&HFF&}pada kemenangan yang nyata.
+Dialogue: 0,0:00:39.29,0:00:39.33,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kep{\alpha&HFF&}ada kemenangan yang nyata.
+Dialogue: 0,0:00:39.33,0:00:39.37,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepa{\alpha&HFF&}da kemenangan yang nyata.
+Dialogue: 0,0:00:39.37,0:00:39.41,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepad{\alpha&HFF&}a kemenangan yang nyata.
+Dialogue: 0,0:00:39.41,0:00:39.45,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada{\alpha&HFF&} kemenangan yang nyata.
+Dialogue: 0,0:00:39.45,0:00:39.53,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada k{\alpha&HFF&}emenangan yang nyata.
+Dialogue: 0,0:00:39.53,0:00:39.57,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada ke{\alpha&HFF&}menangan yang nyata.
+Dialogue: 0,0:00:39.57,0:00:39.61,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kem{\alpha&HFF&}enangan yang nyata.
+Dialogue: 0,0:00:39.61,0:00:39.65,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada keme{\alpha&HFF&}nangan yang nyata.
+Dialogue: 0,0:00:39.65,0:00:39.69,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemen{\alpha&HFF&}angan yang nyata.
+Dialogue: 0,0:00:39.69,0:00:39.73,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemena{\alpha&HFF&}ngan yang nyata.
+Dialogue: 0,0:00:39.73,0:00:39.77,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenan{\alpha&HFF&}gan yang nyata.
+Dialogue: 0,0:00:39.77,0:00:39.81,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenang{\alpha&HFF&}an yang nyata.
+Dialogue: 0,0:00:39.81,0:00:39.85,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenanga{\alpha&HFF&}n yang nyata.
+Dialogue: 0,0:00:39.85,0:00:39.89,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan{\alpha&HFF&} yang nyata.
+Dialogue: 0,0:00:39.89,0:00:39.97,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan y{\alpha&HFF&}ang nyata.
+Dialogue: 0,0:00:39.97,0:00:40.01,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan ya{\alpha&HFF&}ng nyata.
+Dialogue: 0,0:00:40.01,0:00:40.05,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yan{\alpha&HFF&}g nyata.
+Dialogue: 0,0:00:40.05,0:00:40.09,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang{\alpha&HFF&} nyata.
+Dialogue: 0,0:00:40.09,0:00:40.17,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang n{\alpha&HFF&}yata.
+Dialogue: 0,0:00:40.17,0:00:40.21,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang ny{\alpha&HFF&}ata.
+Dialogue: 0,0:00:40.21,0:00:40.25,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nya{\alpha&HFF&}ta.
+Dialogue: 0,0:00:40.25,0:00:40.29,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyat{\alpha&HFF&}a.
+Dialogue: 0,0:00:40.29,0:00:40.33,Sub,,0,0,0,,Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata{\alpha&HFF&}.
+Dialogue: 0,0:00:40.33,0:00:42.31,Sub,,0,0,0,,{\fad(0,180)}Perjanjian Hudaibiyah kemudiannya menjadi jalan kepada kemenangan yang nyata.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,S{\alpha&HFF&}ungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Su{\alpha&HFF&}ngguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Sun{\alpha&HFF&}gguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:44.70,0:00:44.75,Sub,,0,0,0,,Sung{\alpha&HFF&}guh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:44.75,0:00:44.80,Sub,,0,0,0,,Sungg{\alpha&HFF&}uh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:44.80,0:00:44.84,Sub,,0,0,0,,Sunggu{\alpha&HFF&}h Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:44.84,0:00:44.89,Sub,,0,0,0,,Sungguh{\alpha&HFF&} Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:44.89,0:00:44.99,Sub,,0,0,0,,Sungguh A{\alpha&HFF&}llah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:44.99,0:00:45.04,Sub,,0,0,0,,Sungguh Al{\alpha&HFF&}lah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.04,0:00:45.09,Sub,,0,0,0,,Sungguh All{\alpha&HFF&}ah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.09,0:00:45.14,Sub,,0,0,0,,Sungguh Alla{\alpha&HFF&}h telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.14,0:00:45.19,Sub,,0,0,0,,Sungguh Allah{\alpha&HFF&} telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.19,0:00:45.29,Sub,,0,0,0,,Sungguh Allah t{\alpha&HFF&}elah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.29,0:00:45.34,Sub,,0,0,0,,Sungguh Allah te{\alpha&HFF&}lah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.34,0:00:45.38,Sub,,0,0,0,,Sungguh Allah tel{\alpha&HFF&}ah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.38,0:00:45.43,Sub,,0,0,0,,Sungguh Allah tela{\alpha&HFF&}h meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.43,0:00:45.48,Sub,,0,0,0,,Sungguh Allah telah{\alpha&HFF&} meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.48,0:00:45.58,Sub,,0,0,0,,Sungguh Allah telah m{\alpha&HFF&}eredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.58,0:00:45.63,Sub,,0,0,0,,Sungguh Allah telah me{\alpha&HFF&}redhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.63,0:00:45.68,Sub,,0,0,0,,Sungguh Allah telah mer{\alpha&HFF&}edhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.68,0:00:45.73,Sub,,0,0,0,,Sungguh Allah telah mere{\alpha&HFF&}dhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.73,0:00:45.78,Sub,,0,0,0,,Sungguh Allah telah mered{\alpha&HFF&}hai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.78,0:00:45.83,Sub,,0,0,0,,Sungguh Allah telah meredh{\alpha&HFF&}ai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.83,0:00:45.88,Sub,,0,0,0,,Sungguh Allah telah meredha{\alpha&HFF&}i orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.88,0:00:45.92,Sub,,0,0,0,,Sungguh Allah telah meredhai{\alpha&HFF&} orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:45.92,0:00:46.02,Sub,,0,0,0,,Sungguh Allah telah meredhai o{\alpha&HFF&}rang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.02,0:00:46.07,Sub,,0,0,0,,Sungguh Allah telah meredhai or{\alpha&HFF&}ang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.07,0:00:46.12,Sub,,0,0,0,,Sungguh Allah telah meredhai ora{\alpha&HFF&}ng mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.12,0:00:46.17,Sub,,0,0,0,,Sungguh Allah telah meredhai oran{\alpha&HFF&}g mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.17,0:00:46.22,Sub,,0,0,0,,Sungguh Allah telah meredhai orang{\alpha&HFF&} mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.22,0:00:46.32,Sub,,0,0,0,,Sungguh Allah telah meredhai orang m{\alpha&HFF&}ukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.32,0:00:46.37,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mu{\alpha&HFF&}kmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.37,0:00:46.42,Sub,,0,0,0,,Sungguh Allah telah meredhai orang muk{\alpha&HFF&}min ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.42,0:00:46.46,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukm{\alpha&HFF&}in ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.46,0:00:46.51,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmi{\alpha&HFF&}n ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.51,0:00:46.56,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin{\alpha&HFF&} ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.56,0:00:46.66,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin k{\alpha&HFF&}etika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.66,0:00:46.71,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ke{\alpha&HFF&}tika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.71,0:00:46.76,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ket{\alpha&HFF&}ika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.76,0:00:46.81,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin keti{\alpha&HFF&}ka mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.81,0:00:46.86,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketik{\alpha&HFF&}a mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.86,0:00:46.91,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika{\alpha&HFF&} mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:46.91,0:00:47.00,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika m{\alpha&HFF&}ereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.00,0:00:47.05,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika me{\alpha&HFF&}reka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.05,0:00:47.10,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mer{\alpha&HFF&}eka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.10,0:00:47.15,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mere{\alpha&HFF&}ka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.15,0:00:47.20,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika merek{\alpha&HFF&}a berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.20,0:00:47.25,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka{\alpha&HFF&} berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.25,0:00:47.35,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka b{\alpha&HFF&}erjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.35,0:00:47.40,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka be{\alpha&HFF&}rjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.40,0:00:47.45,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka ber{\alpha&HFF&}janji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.45,0:00:47.49,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berj{\alpha&HFF&}anji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.49,0:00:47.54,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berja{\alpha&HFF&}nji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.54,0:00:47.59,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjan{\alpha&HFF&}ji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.59,0:00:47.64,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanj{\alpha&HFF&}i setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.64,0:00:47.69,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji{\alpha&HFF&} setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.69,0:00:47.79,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji s{\alpha&HFF&}etia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.79,0:00:47.84,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji se{\alpha&HFF&}tia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.84,0:00:47.89,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji set{\alpha&HFF&}ia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.89,0:00:47.94,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji seti{\alpha&HFF&}a kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.94,0:00:47.99,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia{\alpha&HFF&} kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:47.99,0:00:48.08,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia k{\alpha&HFF&}epadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.08,0:00:48.13,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia ke{\alpha&HFF&}padamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.13,0:00:48.18,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kep{\alpha&HFF&}adamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.18,0:00:48.23,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepa{\alpha&HFF&}damu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.23,0:00:48.28,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepad{\alpha&HFF&}amu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.28,0:00:48.33,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepada{\alpha&HFF&}mu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.33,0:00:48.38,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadam{\alpha&HFF&}u di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.38,0:00:48.43,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu{\alpha&HFF&} di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.43,0:00:48.53,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu d{\alpha&HFF&}i bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.53,0:00:48.57,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di{\alpha&HFF&} bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.57,0:00:48.67,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di b{\alpha&HFF&}awah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.67,0:00:48.72,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di ba{\alpha&HFF&}wah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.72,0:00:48.77,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di baw{\alpha&HFF&}ah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.77,0:00:48.82,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawa{\alpha&HFF&}h pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.82,0:00:48.87,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah{\alpha&HFF&} pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.87,0:00:48.97,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah p{\alpha&HFF&}ohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:48.97,0:00:49.02,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah po{\alpha&HFF&}hon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.02,0:00:49.07,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah poh{\alpha&HFF&}on. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.07,0:00:49.11,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah poho{\alpha&HFF&}n. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.11,0:00:49.16,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon{\alpha&HFF&}. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.16,0:00:49.21,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon.{\alpha&HFF&} Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.21,0:00:49.31,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. S{\alpha&HFF&}urah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.31,0:00:49.36,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Su{\alpha&HFF&}rah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.36,0:00:49.41,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Sur{\alpha&HFF&}ah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.41,0:00:49.46,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Sura{\alpha&HFF&}h al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.46,0:00:49.51,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah{\alpha&HFF&} al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.51,0:00:49.61,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah a{\alpha&HFF&}l-Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.61,0:00:49.65,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al{\alpha&HFF&}-Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.65,0:00:49.70,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-{\alpha&HFF&}Fath, ayat lapan belas.
+Dialogue: 0,0:00:49.70,0:00:49.75,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-F{\alpha&HFF&}ath, ayat lapan belas.
+Dialogue: 0,0:00:49.75,0:00:49.80,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fa{\alpha&HFF&}th, ayat lapan belas.
+Dialogue: 0,0:00:49.80,0:00:49.85,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fat{\alpha&HFF&}h, ayat lapan belas.
+Dialogue: 0,0:00:49.85,0:00:49.90,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath{\alpha&HFF&}, ayat lapan belas.
+Dialogue: 0,0:00:49.90,0:00:49.95,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath,{\alpha&HFF&} ayat lapan belas.
+Dialogue: 0,0:00:49.95,0:00:50.05,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, a{\alpha&HFF&}yat lapan belas.
+Dialogue: 0,0:00:50.05,0:00:50.10,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ay{\alpha&HFF&}at lapan belas.
+Dialogue: 0,0:00:50.10,0:00:50.15,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, aya{\alpha&HFF&}t lapan belas.
+Dialogue: 0,0:00:50.15,0:00:50.19,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat{\alpha&HFF&} lapan belas.
+Dialogue: 0,0:00:50.19,0:00:50.29,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat l{\alpha&HFF&}apan belas.
+Dialogue: 0,0:00:50.29,0:00:50.34,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat la{\alpha&HFF&}pan belas.
+Dialogue: 0,0:00:50.34,0:00:50.39,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lap{\alpha&HFF&}an belas.
+Dialogue: 0,0:00:50.39,0:00:50.44,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapa{\alpha&HFF&}n belas.
+Dialogue: 0,0:00:50.44,0:00:50.49,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan{\alpha&HFF&} belas.
+Dialogue: 0,0:00:50.49,0:00:50.59,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan b{\alpha&HFF&}elas.
+Dialogue: 0,0:00:50.59,0:00:50.64,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan be{\alpha&HFF&}las.
+Dialogue: 0,0:00:50.64,0:00:50.69,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan bel{\alpha&HFF&}as.
+Dialogue: 0,0:00:50.69,0:00:50.73,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan bela{\alpha&HFF&}s.
+Dialogue: 0,0:00:50.73,0:00:50.78,Sub,,0,0,0,,Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas{\alpha&HFF&}.
+Dialogue: 0,0:00:50.78,0:00:53.34,Sub,,0,0,0,,{\fad(0,180)}Sungguh Allah telah meredhai orang mukmin ketika mereka berjanji setia kepadamu di bawah pohon. Surah al-Fath, ayat lapan belas.
+Dialogue: 0,0:00:54.35,0:00:54.39,Sub,,0,0,0,,K{\alpha&HFF&}esetiaan yang tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.39,0:00:54.44,Sub,,0,0,0,,Ke{\alpha&HFF&}setiaan yang tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.44,0:00:54.48,Sub,,0,0,0,,Kes{\alpha&HFF&}etiaan yang tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.48,0:00:54.53,Sub,,0,0,0,,Kese{\alpha&HFF&}tiaan yang tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.53,0:00:54.57,Sub,,0,0,0,,Keset{\alpha&HFF&}iaan yang tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.57,0:00:54.62,Sub,,0,0,0,,Keseti{\alpha&HFF&}aan yang tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.62,0:00:54.66,Sub,,0,0,0,,Kesetia{\alpha&HFF&}an yang tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.66,0:00:54.70,Sub,,0,0,0,,Kesetiaa{\alpha&HFF&}n yang tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.70,0:00:54.75,Sub,,0,0,0,,Kesetiaan{\alpha&HFF&} yang tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.75,0:00:54.84,Sub,,0,0,0,,Kesetiaan y{\alpha&HFF&}ang tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.84,0:00:54.88,Sub,,0,0,0,,Kesetiaan ya{\alpha&HFF&}ng tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.88,0:00:54.93,Sub,,0,0,0,,Kesetiaan yan{\alpha&HFF&}g tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.93,0:00:54.97,Sub,,0,0,0,,Kesetiaan yang{\alpha&HFF&} tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:54.97,0:00:55.06,Sub,,0,0,0,,Kesetiaan yang t{\alpha&HFF&}ulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:55.06,0:00:55.10,Sub,,0,0,0,,Kesetiaan yang tu{\alpha&HFF&}lus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:55.10,0:00:55.15,Sub,,0,0,0,,Kesetiaan yang tul{\alpha&HFF&}us mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:55.15,0:00:55.19,Sub,,0,0,0,,Kesetiaan yang tulu{\alpha&HFF&}s mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:55.19,0:00:55.24,Sub,,0,0,0,,Kesetiaan yang tulus{\alpha&HFF&} mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:55.24,0:00:55.32,Sub,,0,0,0,,Kesetiaan yang tulus m{\alpha&HFF&}endatangkan keredhaan Allah.
+Dialogue: 0,0:00:55.32,0:00:55.37,Sub,,0,0,0,,Kesetiaan yang tulus me{\alpha&HFF&}ndatangkan keredhaan Allah.
+Dialogue: 0,0:00:55.37,0:00:55.41,Sub,,0,0,0,,Kesetiaan yang tulus men{\alpha&HFF&}datangkan keredhaan Allah.
+Dialogue: 0,0:00:55.41,0:00:55.46,Sub,,0,0,0,,Kesetiaan yang tulus mend{\alpha&HFF&}atangkan keredhaan Allah.
+Dialogue: 0,0:00:55.46,0:00:55.50,Sub,,0,0,0,,Kesetiaan yang tulus menda{\alpha&HFF&}tangkan keredhaan Allah.
+Dialogue: 0,0:00:55.50,0:00:55.55,Sub,,0,0,0,,Kesetiaan yang tulus mendat{\alpha&HFF&}angkan keredhaan Allah.
+Dialogue: 0,0:00:55.55,0:00:55.59,Sub,,0,0,0,,Kesetiaan yang tulus mendata{\alpha&HFF&}ngkan keredhaan Allah.
+Dialogue: 0,0:00:55.59,0:00:55.64,Sub,,0,0,0,,Kesetiaan yang tulus mendatan{\alpha&HFF&}gkan keredhaan Allah.
+Dialogue: 0,0:00:55.64,0:00:55.68,Sub,,0,0,0,,Kesetiaan yang tulus mendatang{\alpha&HFF&}kan keredhaan Allah.
+Dialogue: 0,0:00:55.68,0:00:55.72,Sub,,0,0,0,,Kesetiaan yang tulus mendatangk{\alpha&HFF&}an keredhaan Allah.
+Dialogue: 0,0:00:55.72,0:00:55.77,Sub,,0,0,0,,Kesetiaan yang tulus mendatangka{\alpha&HFF&}n keredhaan Allah.
+Dialogue: 0,0:00:55.77,0:00:55.81,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan{\alpha&HFF&} keredhaan Allah.
+Dialogue: 0,0:00:55.81,0:00:55.90,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan k{\alpha&HFF&}eredhaan Allah.
+Dialogue: 0,0:00:55.90,0:00:55.95,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan ke{\alpha&HFF&}redhaan Allah.
+Dialogue: 0,0:00:55.95,0:00:55.99,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan ker{\alpha&HFF&}edhaan Allah.
+Dialogue: 0,0:00:55.99,0:00:56.03,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan kere{\alpha&HFF&}dhaan Allah.
+Dialogue: 0,0:00:56.03,0:00:56.08,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan kered{\alpha&HFF&}haan Allah.
+Dialogue: 0,0:00:56.08,0:00:56.12,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan keredh{\alpha&HFF&}aan Allah.
+Dialogue: 0,0:00:56.12,0:00:56.17,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan keredha{\alpha&HFF&}an Allah.
+Dialogue: 0,0:00:56.17,0:00:56.21,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan keredhaa{\alpha&HFF&}n Allah.
+Dialogue: 0,0:00:56.21,0:00:56.26,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan keredhaan{\alpha&HFF&} Allah.
+Dialogue: 0,0:00:56.26,0:00:56.34,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan keredhaan A{\alpha&HFF&}llah.
+Dialogue: 0,0:00:56.34,0:00:56.39,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan keredhaan Al{\alpha&HFF&}lah.
+Dialogue: 0,0:00:56.39,0:00:56.43,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan keredhaan All{\alpha&HFF&}ah.
+Dialogue: 0,0:00:56.43,0:00:56.48,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan keredhaan Alla{\alpha&HFF&}h.
+Dialogue: 0,0:00:56.48,0:00:56.52,Sub,,0,0,0,,Kesetiaan yang tulus mendatangkan keredhaan Allah{\alpha&HFF&}.
+Dialogue: 0,0:00:56.52,0:00:58.36,Sub,,0,0,0,,{\fad(0,180)}Kesetiaan yang tulus mendatangkan keredhaan Allah.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

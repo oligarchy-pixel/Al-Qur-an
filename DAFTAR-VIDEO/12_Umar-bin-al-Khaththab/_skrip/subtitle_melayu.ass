@@ -1,0 +1,593 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,D{\alpha&HFF&}oa yang dimakbulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Do{\alpha&HFF&}a yang dimakbulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.20,0:00:00.25,Sub,,0,0,0,,Doa{\alpha&HFF&} yang dimakbulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.25,0:00:00.35,Sub,,0,0,0,,Doa y{\alpha&HFF&}ang dimakbulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.35,0:00:00.40,Sub,,0,0,0,,Doa ya{\alpha&HFF&}ng dimakbulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.40,0:00:00.45,Sub,,0,0,0,,Doa yan{\alpha&HFF&}g dimakbulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.45,0:00:00.50,Sub,,0,0,0,,Doa yang{\alpha&HFF&} dimakbulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.50,0:00:00.60,Sub,,0,0,0,,Doa yang d{\alpha&HFF&}imakbulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.60,0:00:00.65,Sub,,0,0,0,,Doa yang di{\alpha&HFF&}makbulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.65,0:00:00.70,Sub,,0,0,0,,Doa yang dim{\alpha&HFF&}akbulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Doa yang dima{\alpha&HFF&}kbulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.75,0:00:00.80,Sub,,0,0,0,,Doa yang dimak{\alpha&HFF&}bulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.80,0:00:00.85,Sub,,0,0,0,,Doa yang dimakb{\alpha&HFF&}ulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Doa yang dimakbu{\alpha&HFF&}lkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.90,0:00:00.95,Sub,,0,0,0,,Doa yang dimakbul{\alpha&HFF&}kan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:00.95,0:00:01.00,Sub,,0,0,0,,Doa yang dimakbulk{\alpha&HFF&}an. Lahirnya al-Faruq.
+Dialogue: 0,0:00:01.00,0:00:01.05,Sub,,0,0,0,,Doa yang dimakbulka{\alpha&HFF&}n. Lahirnya al-Faruq.
+Dialogue: 0,0:00:01.05,0:00:01.10,Sub,,0,0,0,,Doa yang dimakbulkan{\alpha&HFF&}. Lahirnya al-Faruq.
+Dialogue: 0,0:00:01.10,0:00:01.15,Sub,,0,0,0,,Doa yang dimakbulkan.{\alpha&HFF&} Lahirnya al-Faruq.
+Dialogue: 0,0:00:01.15,0:00:01.25,Sub,,0,0,0,,Doa yang dimakbulkan. L{\alpha&HFF&}ahirnya al-Faruq.
+Dialogue: 0,0:00:01.25,0:00:01.30,Sub,,0,0,0,,Doa yang dimakbulkan. La{\alpha&HFF&}hirnya al-Faruq.
+Dialogue: 0,0:00:01.30,0:00:01.35,Sub,,0,0,0,,Doa yang dimakbulkan. Lah{\alpha&HFF&}irnya al-Faruq.
+Dialogue: 0,0:00:01.35,0:00:01.40,Sub,,0,0,0,,Doa yang dimakbulkan. Lahi{\alpha&HFF&}rnya al-Faruq.
+Dialogue: 0,0:00:01.40,0:00:01.45,Sub,,0,0,0,,Doa yang dimakbulkan. Lahir{\alpha&HFF&}nya al-Faruq.
+Dialogue: 0,0:00:01.45,0:00:01.50,Sub,,0,0,0,,Doa yang dimakbulkan. Lahirn{\alpha&HFF&}ya al-Faruq.
+Dialogue: 0,0:00:01.50,0:00:01.55,Sub,,0,0,0,,Doa yang dimakbulkan. Lahirny{\alpha&HFF&}a al-Faruq.
+Dialogue: 0,0:00:01.55,0:00:01.60,Sub,,0,0,0,,Doa yang dimakbulkan. Lahirnya{\alpha&HFF&} al-Faruq.
+Dialogue: 0,0:00:01.60,0:00:01.70,Sub,,0,0,0,,Doa yang dimakbulkan. Lahirnya a{\alpha&HFF&}l-Faruq.
+Dialogue: 0,0:00:01.70,0:00:01.75,Sub,,0,0,0,,Doa yang dimakbulkan. Lahirnya al{\alpha&HFF&}-Faruq.
+Dialogue: 0,0:00:01.75,0:00:01.80,Sub,,0,0,0,,Doa yang dimakbulkan. Lahirnya al-{\alpha&HFF&}Faruq.
+Dialogue: 0,0:00:01.80,0:00:01.85,Sub,,0,0,0,,Doa yang dimakbulkan. Lahirnya al-F{\alpha&HFF&}aruq.
+Dialogue: 0,0:00:01.85,0:00:01.90,Sub,,0,0,0,,Doa yang dimakbulkan. Lahirnya al-Fa{\alpha&HFF&}ruq.
+Dialogue: 0,0:00:01.90,0:00:01.95,Sub,,0,0,0,,Doa yang dimakbulkan. Lahirnya al-Far{\alpha&HFF&}uq.
+Dialogue: 0,0:00:01.95,0:00:02.00,Sub,,0,0,0,,Doa yang dimakbulkan. Lahirnya al-Faru{\alpha&HFF&}q.
+Dialogue: 0,0:00:02.00,0:00:02.05,Sub,,0,0,0,,Doa yang dimakbulkan. Lahirnya al-Faruq{\alpha&HFF&}.
+Dialogue: 0,0:00:02.05,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Doa yang dimakbulkan. Lahirnya al-Faruq.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,U{\alpha&HFF&}mar bin al-Khattab, radhiallahu anhu.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Um{\alpha&HFF&}ar bin al-Khattab, radhiallahu anhu.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Uma{\alpha&HFF&}r bin al-Khattab, radhiallahu anhu.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Umar{\alpha&HFF&} bin al-Khattab, radhiallahu anhu.
+Dialogue: 0,0:00:03.60,0:00:03.70,Sub,,0,0,0,,Umar b{\alpha&HFF&}in al-Khattab, radhiallahu anhu.
+Dialogue: 0,0:00:03.70,0:00:03.75,Sub,,0,0,0,,Umar bi{\alpha&HFF&}n al-Khattab, radhiallahu anhu.
+Dialogue: 0,0:00:03.75,0:00:03.80,Sub,,0,0,0,,Umar bin{\alpha&HFF&} al-Khattab, radhiallahu anhu.
+Dialogue: 0,0:00:03.80,0:00:03.90,Sub,,0,0,0,,Umar bin a{\alpha&HFF&}l-Khattab, radhiallahu anhu.
+Dialogue: 0,0:00:03.90,0:00:03.95,Sub,,0,0,0,,Umar bin al{\alpha&HFF&}-Khattab, radhiallahu anhu.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Umar bin al-{\alpha&HFF&}Khattab, radhiallahu anhu.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Umar bin al-K{\alpha&HFF&}hattab, radhiallahu anhu.
+Dialogue: 0,0:00:04.05,0:00:04.10,Sub,,0,0,0,,Umar bin al-Kh{\alpha&HFF&}attab, radhiallahu anhu.
+Dialogue: 0,0:00:04.10,0:00:04.15,Sub,,0,0,0,,Umar bin al-Kha{\alpha&HFF&}ttab, radhiallahu anhu.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Umar bin al-Khat{\alpha&HFF&}tab, radhiallahu anhu.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Umar bin al-Khatt{\alpha&HFF&}ab, radhiallahu anhu.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Umar bin al-Khatta{\alpha&HFF&}b, radhiallahu anhu.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Umar bin al-Khattab{\alpha&HFF&}, radhiallahu anhu.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Umar bin al-Khattab,{\alpha&HFF&} radhiallahu anhu.
+Dialogue: 0,0:00:04.40,0:00:04.50,Sub,,0,0,0,,Umar bin al-Khattab, r{\alpha&HFF&}adhiallahu anhu.
+Dialogue: 0,0:00:04.50,0:00:04.55,Sub,,0,0,0,,Umar bin al-Khattab, ra{\alpha&HFF&}dhiallahu anhu.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Umar bin al-Khattab, rad{\alpha&HFF&}hiallahu anhu.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Umar bin al-Khattab, radh{\alpha&HFF&}iallahu anhu.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Umar bin al-Khattab, radhi{\alpha&HFF&}allahu anhu.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Umar bin al-Khattab, radhia{\alpha&HFF&}llahu anhu.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Umar bin al-Khattab, radhial{\alpha&HFF&}lahu anhu.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Umar bin al-Khattab, radhiall{\alpha&HFF&}ahu anhu.
+Dialogue: 0,0:00:04.85,0:00:04.90,Sub,,0,0,0,,Umar bin al-Khattab, radhialla{\alpha&HFF&}hu anhu.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Umar bin al-Khattab, radhiallah{\alpha&HFF&}u anhu.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Umar bin al-Khattab, radhiallahu{\alpha&HFF&} anhu.
+Dialogue: 0,0:00:05.00,0:00:05.10,Sub,,0,0,0,,Umar bin al-Khattab, radhiallahu a{\alpha&HFF&}nhu.
+Dialogue: 0,0:00:05.10,0:00:05.15,Sub,,0,0,0,,Umar bin al-Khattab, radhiallahu an{\alpha&HFF&}hu.
+Dialogue: 0,0:00:05.15,0:00:05.20,Sub,,0,0,0,,Umar bin al-Khattab, radhiallahu anh{\alpha&HFF&}u.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Umar bin al-Khattab, radhiallahu anhu{\alpha&HFF&}.
+Dialogue: 0,0:00:05.25,0:00:08.23,Sub,,0,0,0,,{\fad(0,180)}Umar bin al-Khattab, radhiallahu anhu.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:08.60,0:00:08.65,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:08.65,0:00:08.70,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:08.70,0:00:08.75,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:08.75,0:00:08.80,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:08.80,0:00:08.85,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:08.85,0:00:08.90,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:08.90,0:00:08.95,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:08.95,0:00:09.00,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.00,0:00:09.10,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.10,0:00:09.15,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.15,0:00:09.20,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.20,0:00:09.25,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.25,0:00:09.30,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.30,0:00:09.35,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.35,0:00:09.40,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.40,0:00:09.45,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.45,0:00:09.50,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.50,0:00:09.55,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.55,0:00:09.65,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.65,0:00:09.70,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.70,0:00:09.75,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.75,0:00:09.80,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.80,0:00:09.85,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.85,0:00:09.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:09.90,0:00:10.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.00,0:00:10.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.05,0:00:10.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.10,0:00:10.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.15,0:00:10.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.20,0:00:10.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.25,0:00:10.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.30,0:00:10.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.35,0:00:10.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam b{\alpha&HFF&}erdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.45,0:00:10.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam be{\alpha&HFF&}rdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam ber{\alpha&HFF&}doa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.55,0:00:10.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berd{\alpha&HFF&}oa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.60,0:00:10.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdo{\alpha&HFF&}a agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.65,0:00:10.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa{\alpha&HFF&} agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.70,0:00:10.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa a{\alpha&HFF&}gar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.80,0:00:10.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa ag{\alpha&HFF&}ar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.85,0:00:10.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa aga{\alpha&HFF&}r Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.90,0:00:10.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar{\alpha&HFF&} Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:10.95,0:00:11.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar A{\alpha&HFF&}llah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.05,0:00:11.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Al{\alpha&HFF&}lah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.10,0:00:11.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar All{\alpha&HFF&}ah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.15,0:00:11.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Alla{\alpha&HFF&}h memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.20,0:00:11.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah{\alpha&HFF&} memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.25,0:00:11.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah m{\alpha&HFF&}emuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.35,0:00:11.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah me{\alpha&HFF&}muliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.40,0:00:11.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah mem{\alpha&HFF&}uliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.45,0:00:11.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memu{\alpha&HFF&}liakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.50,0:00:11.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memul{\alpha&HFF&}iakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.55,0:00:11.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuli{\alpha&HFF&}akan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.60,0:00:11.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memulia{\alpha&HFF&}kan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.65,0:00:11.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliak{\alpha&HFF&}an Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.70,0:00:11.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliaka{\alpha&HFF&}n Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.75,0:00:11.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan{\alpha&HFF&} Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.80,0:00:11.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan I{\alpha&HFF&}slam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.90,0:00:11.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Is{\alpha&HFF&}lam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:11.95,0:00:12.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Isl{\alpha&HFF&}am dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:12.00,0:00:12.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Isla{\alpha&HFF&}m dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:12.05,0:00:12.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam{\alpha&HFF&} dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:12.10,0:00:12.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam d{\alpha&HFF&}engan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:12.20,0:00:12.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam de{\alpha&HFF&}ngan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:12.25,0:00:12.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam den{\alpha&HFF&}gan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:12.30,0:00:12.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam deng{\alpha&HFF&}an salah seorang daripada dua Umar.
+Dialogue: 0,0:00:12.35,0:00:12.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam denga{\alpha&HFF&}n salah seorang daripada dua Umar.
+Dialogue: 0,0:00:12.40,0:00:12.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan{\alpha&HFF&} salah seorang daripada dua Umar.
+Dialogue: 0,0:00:12.45,0:00:12.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan s{\alpha&HFF&}alah seorang daripada dua Umar.
+Dialogue: 0,0:00:12.55,0:00:12.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan sa{\alpha&HFF&}lah seorang daripada dua Umar.
+Dialogue: 0,0:00:12.60,0:00:12.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan sal{\alpha&HFF&}ah seorang daripada dua Umar.
+Dialogue: 0,0:00:12.65,0:00:12.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan sala{\alpha&HFF&}h seorang daripada dua Umar.
+Dialogue: 0,0:00:12.70,0:00:12.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah{\alpha&HFF&} seorang daripada dua Umar.
+Dialogue: 0,0:00:12.75,0:00:12.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah s{\alpha&HFF&}eorang daripada dua Umar.
+Dialogue: 0,0:00:12.85,0:00:12.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah se{\alpha&HFF&}orang daripada dua Umar.
+Dialogue: 0,0:00:12.90,0:00:12.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seo{\alpha&HFF&}rang daripada dua Umar.
+Dialogue: 0,0:00:12.95,0:00:13.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seor{\alpha&HFF&}ang daripada dua Umar.
+Dialogue: 0,0:00:13.00,0:00:13.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seora{\alpha&HFF&}ng daripada dua Umar.
+Dialogue: 0,0:00:13.05,0:00:13.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seoran{\alpha&HFF&}g daripada dua Umar.
+Dialogue: 0,0:00:13.10,0:00:13.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang{\alpha&HFF&} daripada dua Umar.
+Dialogue: 0,0:00:13.15,0:00:13.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang d{\alpha&HFF&}aripada dua Umar.
+Dialogue: 0,0:00:13.25,0:00:13.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang da{\alpha&HFF&}ripada dua Umar.
+Dialogue: 0,0:00:13.30,0:00:13.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang dar{\alpha&HFF&}ipada dua Umar.
+Dialogue: 0,0:00:13.35,0:00:13.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang dari{\alpha&HFF&}pada dua Umar.
+Dialogue: 0,0:00:13.40,0:00:13.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang darip{\alpha&HFF&}ada dua Umar.
+Dialogue: 0,0:00:13.45,0:00:13.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripa{\alpha&HFF&}da dua Umar.
+Dialogue: 0,0:00:13.50,0:00:13.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripad{\alpha&HFF&}a dua Umar.
+Dialogue: 0,0:00:13.55,0:00:13.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada{\alpha&HFF&} dua Umar.
+Dialogue: 0,0:00:13.60,0:00:13.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada d{\alpha&HFF&}ua Umar.
+Dialogue: 0,0:00:13.70,0:00:13.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada du{\alpha&HFF&}a Umar.
+Dialogue: 0,0:00:13.75,0:00:13.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua{\alpha&HFF&} Umar.
+Dialogue: 0,0:00:13.80,0:00:13.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua U{\alpha&HFF&}mar.
+Dialogue: 0,0:00:13.90,0:00:13.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Um{\alpha&HFF&}ar.
+Dialogue: 0,0:00:13.95,0:00:14.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Uma{\alpha&HFF&}r.
+Dialogue: 0,0:00:14.00,0:00:14.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar{\alpha&HFF&}.
+Dialogue: 0,0:00:14.05,0:00:15.71,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam berdoa agar Allah memuliakan Islam dengan salah seorang daripada dua Umar.
+Dialogue: 0,0:00:15.70,0:00:15.74,Sub,,0,0,0,,P{\alpha&HFF&}ada suatu hari, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:15.74,0:00:15.79,Sub,,0,0,0,,Pa{\alpha&HFF&}da suatu hari, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:15.79,0:00:15.83,Sub,,0,0,0,,Pad{\alpha&HFF&}a suatu hari, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:15.83,0:00:15.88,Sub,,0,0,0,,Pada{\alpha&HFF&} suatu hari, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:15.88,0:00:15.97,Sub,,0,0,0,,Pada s{\alpha&HFF&}uatu hari, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:15.97,0:00:16.01,Sub,,0,0,0,,Pada su{\alpha&HFF&}atu hari, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.01,0:00:16.05,Sub,,0,0,0,,Pada sua{\alpha&HFF&}tu hari, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.05,0:00:16.10,Sub,,0,0,0,,Pada suat{\alpha&HFF&}u hari, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.10,0:00:16.14,Sub,,0,0,0,,Pada suatu{\alpha&HFF&} hari, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.14,0:00:16.23,Sub,,0,0,0,,Pada suatu h{\alpha&HFF&}ari, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.23,0:00:16.28,Sub,,0,0,0,,Pada suatu ha{\alpha&HFF&}ri, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.28,0:00:16.32,Sub,,0,0,0,,Pada suatu har{\alpha&HFF&}i, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.32,0:00:16.36,Sub,,0,0,0,,Pada suatu hari{\alpha&HFF&}, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.36,0:00:16.41,Sub,,0,0,0,,Pada suatu hari,{\alpha&HFF&} Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.41,0:00:16.50,Sub,,0,0,0,,Pada suatu hari, U{\alpha&HFF&}mar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.50,0:00:16.54,Sub,,0,0,0,,Pada suatu hari, Um{\alpha&HFF&}ar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.54,0:00:16.58,Sub,,0,0,0,,Pada suatu hari, Uma{\alpha&HFF&}r keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.58,0:00:16.63,Sub,,0,0,0,,Pada suatu hari, Umar{\alpha&HFF&} keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.63,0:00:16.72,Sub,,0,0,0,,Pada suatu hari, Umar k{\alpha&HFF&}eluar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.72,0:00:16.76,Sub,,0,0,0,,Pada suatu hari, Umar ke{\alpha&HFF&}luar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.76,0:00:16.81,Sub,,0,0,0,,Pada suatu hari, Umar kel{\alpha&HFF&}uar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.81,0:00:16.85,Sub,,0,0,0,,Pada suatu hari, Umar kelu{\alpha&HFF&}ar dengan penuh kemarahan.
+Dialogue: 0,0:00:16.85,0:00:16.89,Sub,,0,0,0,,Pada suatu hari, Umar kelua{\alpha&HFF&}r dengan penuh kemarahan.
+Dialogue: 0,0:00:16.89,0:00:16.94,Sub,,0,0,0,,Pada suatu hari, Umar keluar{\alpha&HFF&} dengan penuh kemarahan.
+Dialogue: 0,0:00:16.94,0:00:17.03,Sub,,0,0,0,,Pada suatu hari, Umar keluar d{\alpha&HFF&}engan penuh kemarahan.
+Dialogue: 0,0:00:17.03,0:00:17.07,Sub,,0,0,0,,Pada suatu hari, Umar keluar de{\alpha&HFF&}ngan penuh kemarahan.
+Dialogue: 0,0:00:17.07,0:00:17.12,Sub,,0,0,0,,Pada suatu hari, Umar keluar den{\alpha&HFF&}gan penuh kemarahan.
+Dialogue: 0,0:00:17.12,0:00:17.16,Sub,,0,0,0,,Pada suatu hari, Umar keluar deng{\alpha&HFF&}an penuh kemarahan.
+Dialogue: 0,0:00:17.16,0:00:17.20,Sub,,0,0,0,,Pada suatu hari, Umar keluar denga{\alpha&HFF&}n penuh kemarahan.
+Dialogue: 0,0:00:17.20,0:00:17.25,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan{\alpha&HFF&} penuh kemarahan.
+Dialogue: 0,0:00:17.25,0:00:17.34,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan p{\alpha&HFF&}enuh kemarahan.
+Dialogue: 0,0:00:17.34,0:00:17.38,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan pe{\alpha&HFF&}nuh kemarahan.
+Dialogue: 0,0:00:17.38,0:00:17.43,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan pen{\alpha&HFF&}uh kemarahan.
+Dialogue: 0,0:00:17.43,0:00:17.47,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan penu{\alpha&HFF&}h kemarahan.
+Dialogue: 0,0:00:17.47,0:00:17.51,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan penuh{\alpha&HFF&} kemarahan.
+Dialogue: 0,0:00:17.51,0:00:17.60,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan penuh k{\alpha&HFF&}emarahan.
+Dialogue: 0,0:00:17.60,0:00:17.65,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan penuh ke{\alpha&HFF&}marahan.
+Dialogue: 0,0:00:17.65,0:00:17.69,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan penuh kem{\alpha&HFF&}arahan.
+Dialogue: 0,0:00:17.69,0:00:17.74,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan penuh kema{\alpha&HFF&}rahan.
+Dialogue: 0,0:00:17.74,0:00:17.78,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan penuh kemar{\alpha&HFF&}ahan.
+Dialogue: 0,0:00:17.78,0:00:17.82,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan penuh kemara{\alpha&HFF&}han.
+Dialogue: 0,0:00:17.82,0:00:17.87,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan penuh kemarah{\alpha&HFF&}an.
+Dialogue: 0,0:00:17.87,0:00:17.91,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan penuh kemaraha{\alpha&HFF&}n.
+Dialogue: 0,0:00:17.91,0:00:17.96,Sub,,0,0,0,,Pada suatu hari, Umar keluar dengan penuh kemarahan{\alpha&HFF&}.
+Dialogue: 0,0:00:17.96,0:00:19.81,Sub,,0,0,0,,{\fad(0,180)}Pada suatu hari, Umar keluar dengan penuh kemarahan.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,M{\alpha&HFF&}enurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:22.95,0:00:22.99,Sub,,0,0,0,,Me{\alpha&HFF&}nurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:22.99,0:00:23.04,Sub,,0,0,0,,Men{\alpha&HFF&}urut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.04,0:00:23.09,Sub,,0,0,0,,Menu{\alpha&HFF&}rut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.09,0:00:23.14,Sub,,0,0,0,,Menur{\alpha&HFF&}ut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.14,0:00:23.18,Sub,,0,0,0,,Menuru{\alpha&HFF&}t riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.18,0:00:23.23,Sub,,0,0,0,,Menurut{\alpha&HFF&} riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.23,0:00:23.32,Sub,,0,0,0,,Menurut r{\alpha&HFF&}iwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.32,0:00:23.37,Sub,,0,0,0,,Menurut ri{\alpha&HFF&}wayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.37,0:00:23.42,Sub,,0,0,0,,Menurut riw{\alpha&HFF&}ayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.42,0:00:23.47,Sub,,0,0,0,,Menurut riwa{\alpha&HFF&}yat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.47,0:00:23.51,Sub,,0,0,0,,Menurut riway{\alpha&HFF&}at sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.51,0:00:23.56,Sub,,0,0,0,,Menurut riwaya{\alpha&HFF&}t sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.56,0:00:23.61,Sub,,0,0,0,,Menurut riwayat{\alpha&HFF&} sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.61,0:00:23.70,Sub,,0,0,0,,Menurut riwayat s{\alpha&HFF&}irah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.70,0:00:23.75,Sub,,0,0,0,,Menurut riwayat si{\alpha&HFF&}rah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.75,0:00:23.80,Sub,,0,0,0,,Menurut riwayat sir{\alpha&HFF&}ah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.80,0:00:23.84,Sub,,0,0,0,,Menurut riwayat sira{\alpha&HFF&}h, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.84,0:00:23.89,Sub,,0,0,0,,Menurut riwayat sirah{\alpha&HFF&}, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.89,0:00:23.94,Sub,,0,0,0,,Menurut riwayat sirah,{\alpha&HFF&} di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:23.94,0:00:24.03,Sub,,0,0,0,,Menurut riwayat sirah, d{\alpha&HFF&}i rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.03,0:00:24.08,Sub,,0,0,0,,Menurut riwayat sirah, di{\alpha&HFF&} rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.08,0:00:24.17,Sub,,0,0,0,,Menurut riwayat sirah, di r{\alpha&HFF&}umah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.17,0:00:24.22,Sub,,0,0,0,,Menurut riwayat sirah, di ru{\alpha&HFF&}mah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.22,0:00:24.27,Sub,,0,0,0,,Menurut riwayat sirah, di rum{\alpha&HFF&}ah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.27,0:00:24.31,Sub,,0,0,0,,Menurut riwayat sirah, di ruma{\alpha&HFF&}h adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.31,0:00:24.36,Sub,,0,0,0,,Menurut riwayat sirah, di rumah{\alpha&HFF&} adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.36,0:00:24.46,Sub,,0,0,0,,Menurut riwayat sirah, di rumah a{\alpha&HFF&}diknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.46,0:00:24.50,Sub,,0,0,0,,Menurut riwayat sirah, di rumah ad{\alpha&HFF&}iknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.50,0:00:24.55,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adi{\alpha&HFF&}knya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.55,0:00:24.60,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adik{\alpha&HFF&}nya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.60,0:00:24.64,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adikn{\alpha&HFF&}ya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.64,0:00:24.69,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adikny{\alpha&HFF&}a dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.69,0:00:24.74,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya{\alpha&HFF&} dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.74,0:00:24.83,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya d{\alpha&HFF&}ia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.83,0:00:24.88,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya di{\alpha&HFF&}a mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.88,0:00:24.93,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia{\alpha&HFF&} mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:24.93,0:00:25.02,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia m{\alpha&HFF&}endengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.02,0:00:25.07,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia me{\alpha&HFF&}ndengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.07,0:00:25.12,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia men{\alpha&HFF&}dengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.12,0:00:25.16,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mend{\alpha&HFF&}engar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.16,0:00:25.21,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mende{\alpha&HFF&}ngar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.21,0:00:25.26,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia menden{\alpha&HFF&}gar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.26,0:00:25.30,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendeng{\alpha&HFF&}ar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.30,0:00:25.35,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendenga{\alpha&HFF&}r bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.35,0:00:25.40,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar{\alpha&HFF&} bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.40,0:00:25.49,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar b{\alpha&HFF&}acaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.49,0:00:25.54,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar ba{\alpha&HFF&}caan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.54,0:00:25.59,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bac{\alpha&HFF&}aan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.59,0:00:25.63,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar baca{\alpha&HFF&}an Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.63,0:00:25.68,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaa{\alpha&HFF&}n Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.68,0:00:25.73,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan{\alpha&HFF&} Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.73,0:00:25.82,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan S{\alpha&HFF&}urah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.82,0:00:25.87,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Su{\alpha&HFF&}rah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.87,0:00:25.92,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Sur{\alpha&HFF&}ah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.92,0:00:25.96,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Sura{\alpha&HFF&}h Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:25.96,0:00:26.01,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah{\alpha&HFF&} Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:26.01,0:00:26.11,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah T{\alpha&HFF&}aha, lalu hatinya lembut.
+Dialogue: 0,0:00:26.11,0:00:26.15,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Ta{\alpha&HFF&}ha, lalu hatinya lembut.
+Dialogue: 0,0:00:26.15,0:00:26.20,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Tah{\alpha&HFF&}a, lalu hatinya lembut.
+Dialogue: 0,0:00:26.20,0:00:26.25,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha{\alpha&HFF&}, lalu hatinya lembut.
+Dialogue: 0,0:00:26.25,0:00:26.29,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha,{\alpha&HFF&} lalu hatinya lembut.
+Dialogue: 0,0:00:26.29,0:00:26.39,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, l{\alpha&HFF&}alu hatinya lembut.
+Dialogue: 0,0:00:26.39,0:00:26.44,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, la{\alpha&HFF&}lu hatinya lembut.
+Dialogue: 0,0:00:26.44,0:00:26.48,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lal{\alpha&HFF&}u hatinya lembut.
+Dialogue: 0,0:00:26.48,0:00:26.53,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu{\alpha&HFF&} hatinya lembut.
+Dialogue: 0,0:00:26.53,0:00:26.62,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu h{\alpha&HFF&}atinya lembut.
+Dialogue: 0,0:00:26.62,0:00:26.67,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu ha{\alpha&HFF&}tinya lembut.
+Dialogue: 0,0:00:26.67,0:00:26.72,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hat{\alpha&HFF&}inya lembut.
+Dialogue: 0,0:00:26.72,0:00:26.77,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hati{\alpha&HFF&}nya lembut.
+Dialogue: 0,0:00:26.77,0:00:26.81,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatin{\alpha&HFF&}ya lembut.
+Dialogue: 0,0:00:26.81,0:00:26.86,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatiny{\alpha&HFF&}a lembut.
+Dialogue: 0,0:00:26.86,0:00:26.91,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya{\alpha&HFF&} lembut.
+Dialogue: 0,0:00:26.91,0:00:27.00,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya l{\alpha&HFF&}embut.
+Dialogue: 0,0:00:27.00,0:00:27.05,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya le{\alpha&HFF&}mbut.
+Dialogue: 0,0:00:27.05,0:00:27.10,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lem{\alpha&HFF&}but.
+Dialogue: 0,0:00:27.10,0:00:27.14,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lemb{\alpha&HFF&}ut.
+Dialogue: 0,0:00:27.14,0:00:27.19,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembu{\alpha&HFF&}t.
+Dialogue: 0,0:00:27.19,0:00:27.24,Sub,,0,0,0,,Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut{\alpha&HFF&}.
+Dialogue: 0,0:00:27.24,0:00:29.46,Sub,,0,0,0,,{\fad(0,180)}Menurut riwayat sirah, di rumah adiknya dia mendengar bacaan Surah Taha, lalu hatinya lembut.
+Dialogue: 0,0:00:30.10,0:00:30.15,Sub,,0,0,0,,U{\alpha&HFF&}mar pun mengisytiharkan keislamannya.
+Dialogue: 0,0:00:30.15,0:00:30.19,Sub,,0,0,0,,Um{\alpha&HFF&}ar pun mengisytiharkan keislamannya.
+Dialogue: 0,0:00:30.19,0:00:30.24,Sub,,0,0,0,,Uma{\alpha&HFF&}r pun mengisytiharkan keislamannya.
+Dialogue: 0,0:00:30.24,0:00:30.28,Sub,,0,0,0,,Umar{\alpha&HFF&} pun mengisytiharkan keislamannya.
+Dialogue: 0,0:00:30.28,0:00:30.38,Sub,,0,0,0,,Umar p{\alpha&HFF&}un mengisytiharkan keislamannya.
+Dialogue: 0,0:00:30.38,0:00:30.42,Sub,,0,0,0,,Umar pu{\alpha&HFF&}n mengisytiharkan keislamannya.
+Dialogue: 0,0:00:30.42,0:00:30.47,Sub,,0,0,0,,Umar pun{\alpha&HFF&} mengisytiharkan keislamannya.
+Dialogue: 0,0:00:30.47,0:00:30.56,Sub,,0,0,0,,Umar pun m{\alpha&HFF&}engisytiharkan keislamannya.
+Dialogue: 0,0:00:30.56,0:00:30.61,Sub,,0,0,0,,Umar pun me{\alpha&HFF&}ngisytiharkan keislamannya.
+Dialogue: 0,0:00:30.61,0:00:30.65,Sub,,0,0,0,,Umar pun men{\alpha&HFF&}gisytiharkan keislamannya.
+Dialogue: 0,0:00:30.65,0:00:30.70,Sub,,0,0,0,,Umar pun meng{\alpha&HFF&}isytiharkan keislamannya.
+Dialogue: 0,0:00:30.70,0:00:30.74,Sub,,0,0,0,,Umar pun mengi{\alpha&HFF&}sytiharkan keislamannya.
+Dialogue: 0,0:00:30.74,0:00:30.79,Sub,,0,0,0,,Umar pun mengis{\alpha&HFF&}ytiharkan keislamannya.
+Dialogue: 0,0:00:30.79,0:00:30.84,Sub,,0,0,0,,Umar pun mengisy{\alpha&HFF&}tiharkan keislamannya.
+Dialogue: 0,0:00:30.84,0:00:30.88,Sub,,0,0,0,,Umar pun mengisyt{\alpha&HFF&}iharkan keislamannya.
+Dialogue: 0,0:00:30.88,0:00:30.93,Sub,,0,0,0,,Umar pun mengisyti{\alpha&HFF&}harkan keislamannya.
+Dialogue: 0,0:00:30.93,0:00:30.97,Sub,,0,0,0,,Umar pun mengisytih{\alpha&HFF&}arkan keislamannya.
+Dialogue: 0,0:00:30.97,0:00:31.02,Sub,,0,0,0,,Umar pun mengisytiha{\alpha&HFF&}rkan keislamannya.
+Dialogue: 0,0:00:31.02,0:00:31.07,Sub,,0,0,0,,Umar pun mengisytihar{\alpha&HFF&}kan keislamannya.
+Dialogue: 0,0:00:31.07,0:00:31.11,Sub,,0,0,0,,Umar pun mengisytihark{\alpha&HFF&}an keislamannya.
+Dialogue: 0,0:00:31.11,0:00:31.16,Sub,,0,0,0,,Umar pun mengisytiharka{\alpha&HFF&}n keislamannya.
+Dialogue: 0,0:00:31.16,0:00:31.20,Sub,,0,0,0,,Umar pun mengisytiharkan{\alpha&HFF&} keislamannya.
+Dialogue: 0,0:00:31.20,0:00:31.30,Sub,,0,0,0,,Umar pun mengisytiharkan k{\alpha&HFF&}eislamannya.
+Dialogue: 0,0:00:31.30,0:00:31.34,Sub,,0,0,0,,Umar pun mengisytiharkan ke{\alpha&HFF&}islamannya.
+Dialogue: 0,0:00:31.34,0:00:31.39,Sub,,0,0,0,,Umar pun mengisytiharkan kei{\alpha&HFF&}slamannya.
+Dialogue: 0,0:00:31.39,0:00:31.43,Sub,,0,0,0,,Umar pun mengisytiharkan keis{\alpha&HFF&}lamannya.
+Dialogue: 0,0:00:31.43,0:00:31.48,Sub,,0,0,0,,Umar pun mengisytiharkan keisl{\alpha&HFF&}amannya.
+Dialogue: 0,0:00:31.48,0:00:31.53,Sub,,0,0,0,,Umar pun mengisytiharkan keisla{\alpha&HFF&}mannya.
+Dialogue: 0,0:00:31.53,0:00:31.57,Sub,,0,0,0,,Umar pun mengisytiharkan keislam{\alpha&HFF&}annya.
+Dialogue: 0,0:00:31.57,0:00:31.62,Sub,,0,0,0,,Umar pun mengisytiharkan keislama{\alpha&HFF&}nnya.
+Dialogue: 0,0:00:31.62,0:00:31.66,Sub,,0,0,0,,Umar pun mengisytiharkan keislaman{\alpha&HFF&}nya.
+Dialogue: 0,0:00:31.66,0:00:31.71,Sub,,0,0,0,,Umar pun mengisytiharkan keislamann{\alpha&HFF&}ya.
+Dialogue: 0,0:00:31.71,0:00:31.76,Sub,,0,0,0,,Umar pun mengisytiharkan keislamanny{\alpha&HFF&}a.
+Dialogue: 0,0:00:31.76,0:00:31.80,Sub,,0,0,0,,Umar pun mengisytiharkan keislamannya{\alpha&HFF&}.
+Dialogue: 0,0:00:31.80,0:00:33.56,Sub,,0,0,0,,{\fad(0,180)}Umar pun mengisytiharkan keislamannya.
+Dialogue: 0,0:00:37.30,0:00:37.34,Sub,,0,0,0,,S{\alpha&HFF&}elepas itu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.34,0:00:37.38,Sub,,0,0,0,,Se{\alpha&HFF&}lepas itu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.38,0:00:37.42,Sub,,0,0,0,,Sel{\alpha&HFF&}epas itu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.42,0:00:37.46,Sub,,0,0,0,,Sele{\alpha&HFF&}pas itu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.46,0:00:37.50,Sub,,0,0,0,,Selep{\alpha&HFF&}as itu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.50,0:00:37.54,Sub,,0,0,0,,Selepa{\alpha&HFF&}s itu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.54,0:00:37.58,Sub,,0,0,0,,Selepas{\alpha&HFF&} itu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.58,0:00:37.66,Sub,,0,0,0,,Selepas i{\alpha&HFF&}tu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.66,0:00:37.70,Sub,,0,0,0,,Selepas it{\alpha&HFF&}u, kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.70,0:00:37.74,Sub,,0,0,0,,Selepas itu{\alpha&HFF&}, kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.74,0:00:37.78,Sub,,0,0,0,,Selepas itu,{\alpha&HFF&} kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.78,0:00:37.86,Sub,,0,0,0,,Selepas itu, k{\alpha&HFF&}aum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.86,0:00:37.90,Sub,,0,0,0,,Selepas itu, ka{\alpha&HFF&}um muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.90,0:00:37.94,Sub,,0,0,0,,Selepas itu, kau{\alpha&HFF&}m muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.94,0:00:37.98,Sub,,0,0,0,,Selepas itu, kaum{\alpha&HFF&} muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:37.98,0:00:38.06,Sub,,0,0,0,,Selepas itu, kaum m{\alpha&HFF&}uslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.06,0:00:38.10,Sub,,0,0,0,,Selepas itu, kaum mu{\alpha&HFF&}slimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.10,0:00:38.14,Sub,,0,0,0,,Selepas itu, kaum mus{\alpha&HFF&}limin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.14,0:00:38.18,Sub,,0,0,0,,Selepas itu, kaum musl{\alpha&HFF&}imin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.18,0:00:38.22,Sub,,0,0,0,,Selepas itu, kaum musli{\alpha&HFF&}min berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.22,0:00:38.26,Sub,,0,0,0,,Selepas itu, kaum muslim{\alpha&HFF&}in berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.26,0:00:38.30,Sub,,0,0,0,,Selepas itu, kaum muslimi{\alpha&HFF&}n berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.30,0:00:38.34,Sub,,0,0,0,,Selepas itu, kaum muslimin{\alpha&HFF&} berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.34,0:00:38.42,Sub,,0,0,0,,Selepas itu, kaum muslimin b{\alpha&HFF&}erani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.42,0:00:38.46,Sub,,0,0,0,,Selepas itu, kaum muslimin be{\alpha&HFF&}rani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.46,0:00:38.50,Sub,,0,0,0,,Selepas itu, kaum muslimin ber{\alpha&HFF&}ani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.50,0:00:38.54,Sub,,0,0,0,,Selepas itu, kaum muslimin bera{\alpha&HFF&}ni bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.54,0:00:38.58,Sub,,0,0,0,,Selepas itu, kaum muslimin beran{\alpha&HFF&}i bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.58,0:00:38.62,Sub,,0,0,0,,Selepas itu, kaum muslimin berani{\alpha&HFF&} bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.62,0:00:38.70,Sub,,0,0,0,,Selepas itu, kaum muslimin berani b{\alpha&HFF&}ersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.70,0:00:38.74,Sub,,0,0,0,,Selepas itu, kaum muslimin berani be{\alpha&HFF&}rsolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.74,0:00:38.78,Sub,,0,0,0,,Selepas itu, kaum muslimin berani ber{\alpha&HFF&}solat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.78,0:00:38.82,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bers{\alpha&HFF&}olat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.82,0:00:38.86,Sub,,0,0,0,,Selepas itu, kaum muslimin berani berso{\alpha&HFF&}lat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.86,0:00:38.90,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersol{\alpha&HFF&}at secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.90,0:00:38.94,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersola{\alpha&HFF&}t secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.94,0:00:38.98,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat{\alpha&HFF&} secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:38.98,0:00:39.06,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat s{\alpha&HFF&}ecara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.06,0:00:39.10,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat se{\alpha&HFF&}cara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.10,0:00:39.14,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat sec{\alpha&HFF&}ara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.14,0:00:39.18,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat seca{\alpha&HFF&}ra terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.18,0:00:39.22,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secar{\alpha&HFF&}a terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.22,0:00:39.26,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara{\alpha&HFF&} terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.26,0:00:39.34,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara t{\alpha&HFF&}erang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.34,0:00:39.38,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara te{\alpha&HFF&}rang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.38,0:00:39.42,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara ter{\alpha&HFF&}ang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.42,0:00:39.46,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara tera{\alpha&HFF&}ng-terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.46,0:00:39.50,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara teran{\alpha&HFF&}g-terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.50,0:00:39.54,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang{\alpha&HFF&}-terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.54,0:00:39.58,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-{\alpha&HFF&}terangan di sisi Kaabah.
+Dialogue: 0,0:00:39.58,0:00:39.62,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-t{\alpha&HFF&}erangan di sisi Kaabah.
+Dialogue: 0,0:00:39.62,0:00:39.66,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-te{\alpha&HFF&}rangan di sisi Kaabah.
+Dialogue: 0,0:00:39.66,0:00:39.70,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-ter{\alpha&HFF&}angan di sisi Kaabah.
+Dialogue: 0,0:00:39.70,0:00:39.74,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-tera{\alpha&HFF&}ngan di sisi Kaabah.
+Dialogue: 0,0:00:39.74,0:00:39.78,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-teran{\alpha&HFF&}gan di sisi Kaabah.
+Dialogue: 0,0:00:39.78,0:00:39.82,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terang{\alpha&HFF&}an di sisi Kaabah.
+Dialogue: 0,0:00:39.82,0:00:39.86,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-teranga{\alpha&HFF&}n di sisi Kaabah.
+Dialogue: 0,0:00:39.86,0:00:39.90,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan{\alpha&HFF&} di sisi Kaabah.
+Dialogue: 0,0:00:39.90,0:00:39.98,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan d{\alpha&HFF&}i sisi Kaabah.
+Dialogue: 0,0:00:39.98,0:00:40.02,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan di{\alpha&HFF&} sisi Kaabah.
+Dialogue: 0,0:00:40.02,0:00:40.10,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan di s{\alpha&HFF&}isi Kaabah.
+Dialogue: 0,0:00:40.10,0:00:40.14,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan di si{\alpha&HFF&}si Kaabah.
+Dialogue: 0,0:00:40.14,0:00:40.18,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan di sis{\alpha&HFF&}i Kaabah.
+Dialogue: 0,0:00:40.18,0:00:40.22,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan di sisi{\alpha&HFF&} Kaabah.
+Dialogue: 0,0:00:40.22,0:00:40.30,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan di sisi K{\alpha&HFF&}aabah.
+Dialogue: 0,0:00:40.30,0:00:40.34,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan di sisi Ka{\alpha&HFF&}abah.
+Dialogue: 0,0:00:40.34,0:00:40.38,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaa{\alpha&HFF&}bah.
+Dialogue: 0,0:00:40.38,0:00:40.42,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaab{\alpha&HFF&}ah.
+Dialogue: 0,0:00:40.42,0:00:40.46,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaaba{\alpha&HFF&}h.
+Dialogue: 0,0:00:40.46,0:00:40.50,Sub,,0,0,0,,Selepas itu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah{\alpha&HFF&}.
+Dialogue: 0,0:00:40.50,0:00:42.51,Sub,,0,0,0,,{\fad(0,180)}Selepas itu, kaum muslimin berani bersolat secara terang-terangan di sisi Kaabah.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,A{\alpha&HFF&}bdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Ab{\alpha&HFF&}dullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Abd{\alpha&HFF&}ullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.70,0:00:44.75,Sub,,0,0,0,,Abdu{\alpha&HFF&}llah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.75,0:00:44.80,Sub,,0,0,0,,Abdul{\alpha&HFF&}lah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.80,0:00:44.85,Sub,,0,0,0,,Abdull{\alpha&HFF&}ah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.85,0:00:44.90,Sub,,0,0,0,,Abdulla{\alpha&HFF&}h bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.90,0:00:44.95,Sub,,0,0,0,,Abdullah{\alpha&HFF&} bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.95,0:00:45.05,Sub,,0,0,0,,Abdullah b{\alpha&HFF&}in Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.05,0:00:45.10,Sub,,0,0,0,,Abdullah bi{\alpha&HFF&}n Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.10,0:00:45.15,Sub,,0,0,0,,Abdullah bin{\alpha&HFF&} Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.15,0:00:45.25,Sub,,0,0,0,,Abdullah bin M{\alpha&HFF&}as'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.25,0:00:45.30,Sub,,0,0,0,,Abdullah bin Ma{\alpha&HFF&}s'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.30,0:00:45.35,Sub,,0,0,0,,Abdullah bin Mas{\alpha&HFF&}'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.35,0:00:45.40,Sub,,0,0,0,,Abdullah bin Mas'{\alpha&HFF&}ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.40,0:00:45.45,Sub,,0,0,0,,Abdullah bin Mas'u{\alpha&HFF&}d berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.45,0:00:45.50,Sub,,0,0,0,,Abdullah bin Mas'ud{\alpha&HFF&} berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.50,0:00:45.60,Sub,,0,0,0,,Abdullah bin Mas'ud b{\alpha&HFF&}erkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.60,0:00:45.65,Sub,,0,0,0,,Abdullah bin Mas'ud be{\alpha&HFF&}rkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.65,0:00:45.70,Sub,,0,0,0,,Abdullah bin Mas'ud ber{\alpha&HFF&}kata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.70,0:00:45.75,Sub,,0,0,0,,Abdullah bin Mas'ud berk{\alpha&HFF&}ata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.75,0:00:45.80,Sub,,0,0,0,,Abdullah bin Mas'ud berka{\alpha&HFF&}ta: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,Abdullah bin Mas'ud berkat{\alpha&HFF&}a: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.85,0:00:45.90,Sub,,0,0,0,,Abdullah bin Mas'ud berkata{\alpha&HFF&}: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.90,0:00:45.95,Sub,,0,0,0,,Abdullah bin Mas'ud berkata:{\alpha&HFF&} Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.95,0:00:46.05,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: K{\alpha&HFF&}ami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.05,0:00:46.10,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Ka{\alpha&HFF&}mi sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.10,0:00:46.15,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kam{\alpha&HFF&}i sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami{\alpha&HFF&} sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.20,0:00:46.30,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami s{\alpha&HFF&}entiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.30,0:00:46.35,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami se{\alpha&HFF&}ntiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.35,0:00:46.40,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sen{\alpha&HFF&}tiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.40,0:00:46.45,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sent{\alpha&HFF&}iasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami senti{\alpha&HFF&}asa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.50,0:00:46.55,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentia{\alpha&HFF&}sa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.55,0:00:46.60,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentias{\alpha&HFF&}a mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.60,0:00:46.65,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa{\alpha&HFF&} mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.65,0:00:46.75,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa m{\alpha&HFF&}ulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.75,0:00:46.80,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mu{\alpha&HFF&}lia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.80,0:00:46.85,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mul{\alpha&HFF&}ia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.85,0:00:46.90,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa muli{\alpha&HFF&}a sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.90,0:00:46.95,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia{\alpha&HFF&} sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.95,0:00:47.05,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia s{\alpha&HFF&}ejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.05,0:00:47.10,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia se{\alpha&HFF&}jak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.10,0:00:47.15,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sej{\alpha&HFF&}ak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.15,0:00:47.20,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia seja{\alpha&HFF&}k Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.20,0:00:47.25,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak{\alpha&HFF&} Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.25,0:00:47.35,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak U{\alpha&HFF&}mar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.35,0:00:47.40,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Um{\alpha&HFF&}ar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.40,0:00:47.45,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Uma{\alpha&HFF&}r memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar{\alpha&HFF&} memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.50,0:00:47.60,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar m{\alpha&HFF&}emeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.60,0:00:47.65,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar me{\alpha&HFF&}meluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.65,0:00:47.70,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar mem{\alpha&HFF&}eluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.70,0:00:47.75,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar meme{\alpha&HFF&}luk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.75,0:00:47.80,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memel{\alpha&HFF&}uk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.80,0:00:47.85,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memelu{\alpha&HFF&}k Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.85,0:00:47.90,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk{\alpha&HFF&} Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.90,0:00:48.00,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk I{\alpha&HFF&}slam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.00,0:00:48.05,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Is{\alpha&HFF&}lam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.05,0:00:48.10,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Isl{\alpha&HFF&}am. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.10,0:00:48.15,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Isla{\alpha&HFF&}m. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.15,0:00:48.20,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam{\alpha&HFF&}. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.20,0:00:48.25,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam.{\alpha&HFF&} Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.25,0:00:48.35,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. H{\alpha&HFF&}adis riwayat Bukhari.
+Dialogue: 0,0:00:48.35,0:00:48.40,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Ha{\alpha&HFF&}dis riwayat Bukhari.
+Dialogue: 0,0:00:48.40,0:00:48.45,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Had{\alpha&HFF&}is riwayat Bukhari.
+Dialogue: 0,0:00:48.45,0:00:48.50,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadi{\alpha&HFF&}s riwayat Bukhari.
+Dialogue: 0,0:00:48.50,0:00:48.55,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis{\alpha&HFF&} riwayat Bukhari.
+Dialogue: 0,0:00:48.55,0:00:48.65,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis r{\alpha&HFF&}iwayat Bukhari.
+Dialogue: 0,0:00:48.65,0:00:48.70,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis ri{\alpha&HFF&}wayat Bukhari.
+Dialogue: 0,0:00:48.70,0:00:48.75,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riw{\alpha&HFF&}ayat Bukhari.
+Dialogue: 0,0:00:48.75,0:00:48.80,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwa{\alpha&HFF&}yat Bukhari.
+Dialogue: 0,0:00:48.80,0:00:48.85,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riway{\alpha&HFF&}at Bukhari.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwaya{\alpha&HFF&}t Bukhari.
+Dialogue: 0,0:00:48.90,0:00:48.95,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat{\alpha&HFF&} Bukhari.
+Dialogue: 0,0:00:48.95,0:00:49.05,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat B{\alpha&HFF&}ukhari.
+Dialogue: 0,0:00:49.05,0:00:49.10,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bu{\alpha&HFF&}khari.
+Dialogue: 0,0:00:49.10,0:00:49.15,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Buk{\alpha&HFF&}hari.
+Dialogue: 0,0:00:49.15,0:00:49.20,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukh{\alpha&HFF&}ari.
+Dialogue: 0,0:00:49.20,0:00:49.25,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukha{\alpha&HFF&}ri.
+Dialogue: 0,0:00:49.25,0:00:49.30,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhar{\alpha&HFF&}i.
+Dialogue: 0,0:00:49.30,0:00:49.35,Sub,,0,0,0,,Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari{\alpha&HFF&}.
+Dialogue: 0,0:00:49.35,0:00:53.44,Sub,,0,0,0,,{\fad(0,180)}Abdullah bin Mas'ud berkata: Kami sentiasa mulia sejak Umar memeluk Islam. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:54.35,0:00:54.39,Sub,,0,0,0,,H{\alpha&HFF&}ati yang paling keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.39,0:00:54.43,Sub,,0,0,0,,Ha{\alpha&HFF&}ti yang paling keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.43,0:00:54.48,Sub,,0,0,0,,Hat{\alpha&HFF&}i yang paling keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.48,0:00:54.52,Sub,,0,0,0,,Hati{\alpha&HFF&} yang paling keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.52,0:00:54.60,Sub,,0,0,0,,Hati y{\alpha&HFF&}ang paling keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.60,0:00:54.65,Sub,,0,0,0,,Hati ya{\alpha&HFF&}ng paling keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.65,0:00:54.69,Sub,,0,0,0,,Hati yan{\alpha&HFF&}g paling keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.69,0:00:54.73,Sub,,0,0,0,,Hati yang{\alpha&HFF&} paling keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.73,0:00:54.81,Sub,,0,0,0,,Hati yang p{\alpha&HFF&}aling keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.81,0:00:54.86,Sub,,0,0,0,,Hati yang pa{\alpha&HFF&}ling keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.86,0:00:54.90,Sub,,0,0,0,,Hati yang pal{\alpha&HFF&}ing keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.90,0:00:54.94,Sub,,0,0,0,,Hati yang pali{\alpha&HFF&}ng keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.94,0:00:54.98,Sub,,0,0,0,,Hati yang palin{\alpha&HFF&}g keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:54.98,0:00:55.03,Sub,,0,0,0,,Hati yang paling{\alpha&HFF&} keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.03,0:00:55.11,Sub,,0,0,0,,Hati yang paling k{\alpha&HFF&}eras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.11,0:00:55.15,Sub,,0,0,0,,Hati yang paling ke{\alpha&HFF&}ras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.15,0:00:55.19,Sub,,0,0,0,,Hati yang paling ker{\alpha&HFF&}as pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.19,0:00:55.24,Sub,,0,0,0,,Hati yang paling kera{\alpha&HFF&}s pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.24,0:00:55.28,Sub,,0,0,0,,Hati yang paling keras{\alpha&HFF&} pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.28,0:00:55.36,Sub,,0,0,0,,Hati yang paling keras p{\alpha&HFF&}un boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.36,0:00:55.41,Sub,,0,0,0,,Hati yang paling keras pu{\alpha&HFF&}n boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.41,0:00:55.45,Sub,,0,0,0,,Hati yang paling keras pun{\alpha&HFF&} boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.45,0:00:55.53,Sub,,0,0,0,,Hati yang paling keras pun b{\alpha&HFF&}oleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.53,0:00:55.57,Sub,,0,0,0,,Hati yang paling keras pun bo{\alpha&HFF&}leh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.57,0:00:55.62,Sub,,0,0,0,,Hati yang paling keras pun bol{\alpha&HFF&}eh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.62,0:00:55.66,Sub,,0,0,0,,Hati yang paling keras pun bole{\alpha&HFF&}h dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.66,0:00:55.70,Sub,,0,0,0,,Hati yang paling keras pun boleh{\alpha&HFF&} dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.70,0:00:55.79,Sub,,0,0,0,,Hati yang paling keras pun boleh d{\alpha&HFF&}ilembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.79,0:00:55.83,Sub,,0,0,0,,Hati yang paling keras pun boleh di{\alpha&HFF&}lembutkan oleh al-Quran.
+Dialogue: 0,0:00:55.83,0:00:55.87,Sub,,0,0,0,,Hati yang paling keras pun boleh dil{\alpha&HFF&}embutkan oleh al-Quran.
+Dialogue: 0,0:00:55.87,0:00:55.91,Sub,,0,0,0,,Hati yang paling keras pun boleh dile{\alpha&HFF&}mbutkan oleh al-Quran.
+Dialogue: 0,0:00:55.91,0:00:55.95,Sub,,0,0,0,,Hati yang paling keras pun boleh dilem{\alpha&HFF&}butkan oleh al-Quran.
+Dialogue: 0,0:00:55.95,0:00:56.00,Sub,,0,0,0,,Hati yang paling keras pun boleh dilemb{\alpha&HFF&}utkan oleh al-Quran.
+Dialogue: 0,0:00:56.00,0:00:56.04,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembu{\alpha&HFF&}tkan oleh al-Quran.
+Dialogue: 0,0:00:56.04,0:00:56.08,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembut{\alpha&HFF&}kan oleh al-Quran.
+Dialogue: 0,0:00:56.08,0:00:56.12,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutk{\alpha&HFF&}an oleh al-Quran.
+Dialogue: 0,0:00:56.12,0:00:56.16,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutka{\alpha&HFF&}n oleh al-Quran.
+Dialogue: 0,0:00:56.16,0:00:56.21,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan{\alpha&HFF&} oleh al-Quran.
+Dialogue: 0,0:00:56.21,0:00:56.29,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan o{\alpha&HFF&}leh al-Quran.
+Dialogue: 0,0:00:56.29,0:00:56.33,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan ol{\alpha&HFF&}eh al-Quran.
+Dialogue: 0,0:00:56.33,0:00:56.38,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan ole{\alpha&HFF&}h al-Quran.
+Dialogue: 0,0:00:56.38,0:00:56.42,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan oleh{\alpha&HFF&} al-Quran.
+Dialogue: 0,0:00:56.42,0:00:56.50,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan oleh a{\alpha&HFF&}l-Quran.
+Dialogue: 0,0:00:56.50,0:00:56.54,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan oleh al{\alpha&HFF&}-Quran.
+Dialogue: 0,0:00:56.54,0:00:56.59,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan oleh al-{\alpha&HFF&}Quran.
+Dialogue: 0,0:00:56.59,0:00:56.63,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan oleh al-Q{\alpha&HFF&}uran.
+Dialogue: 0,0:00:56.63,0:00:56.67,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan oleh al-Qu{\alpha&HFF&}ran.
+Dialogue: 0,0:00:56.67,0:00:56.71,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan oleh al-Qur{\alpha&HFF&}an.
+Dialogue: 0,0:00:56.71,0:00:56.76,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan oleh al-Qura{\alpha&HFF&}n.
+Dialogue: 0,0:00:56.76,0:00:56.80,Sub,,0,0,0,,Hati yang paling keras pun boleh dilembutkan oleh al-Quran{\alpha&HFF&}.
+Dialogue: 0,0:00:56.80,0:00:58.46,Sub,,0,0,0,,{\fad(0,180)}Hati yang paling keras pun boleh dilembutkan oleh al-Quran.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

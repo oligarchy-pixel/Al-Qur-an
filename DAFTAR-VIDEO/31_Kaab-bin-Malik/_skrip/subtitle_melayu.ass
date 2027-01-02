@@ -1,0 +1,579 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,D{\alpha&HFF&}ia memilih jujur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Di{\alpha&HFF&}a memilih jujur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.20,0:00:00.25,Sub,,0,0,0,,Dia{\alpha&HFF&} memilih jujur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.25,0:00:00.35,Sub,,0,0,0,,Dia m{\alpha&HFF&}emilih jujur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.35,0:00:00.40,Sub,,0,0,0,,Dia me{\alpha&HFF&}milih jujur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.40,0:00:00.45,Sub,,0,0,0,,Dia mem{\alpha&HFF&}ilih jujur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.45,0:00:00.50,Sub,,0,0,0,,Dia memi{\alpha&HFF&}lih jujur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.50,0:00:00.55,Sub,,0,0,0,,Dia memil{\alpha&HFF&}ih jujur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.55,0:00:00.60,Sub,,0,0,0,,Dia memili{\alpha&HFF&}h jujur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.60,0:00:00.65,Sub,,0,0,0,,Dia memilih{\alpha&HFF&} jujur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.65,0:00:00.75,Sub,,0,0,0,,Dia memilih j{\alpha&HFF&}ujur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.75,0:00:00.80,Sub,,0,0,0,,Dia memilih ju{\alpha&HFF&}jur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.80,0:00:00.85,Sub,,0,0,0,,Dia memilih juj{\alpha&HFF&}ur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Dia memilih juju{\alpha&HFF&}r, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.90,0:00:00.95,Sub,,0,0,0,,Dia memilih jujur{\alpha&HFF&}, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:00.95,0:00:01.00,Sub,,0,0,0,,Dia memilih jujur,{\alpha&HFF&} walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:01.00,0:00:01.10,Sub,,0,0,0,,Dia memilih jujur, w{\alpha&HFF&}alaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:01.10,0:00:01.15,Sub,,0,0,0,,Dia memilih jujur, wa{\alpha&HFF&}laupun terpaksa dipulaukan.
+Dialogue: 0,0:00:01.15,0:00:01.20,Sub,,0,0,0,,Dia memilih jujur, wal{\alpha&HFF&}aupun terpaksa dipulaukan.
+Dialogue: 0,0:00:01.20,0:00:01.25,Sub,,0,0,0,,Dia memilih jujur, wala{\alpha&HFF&}upun terpaksa dipulaukan.
+Dialogue: 0,0:00:01.25,0:00:01.30,Sub,,0,0,0,,Dia memilih jujur, walau{\alpha&HFF&}pun terpaksa dipulaukan.
+Dialogue: 0,0:00:01.30,0:00:01.35,Sub,,0,0,0,,Dia memilih jujur, walaup{\alpha&HFF&}un terpaksa dipulaukan.
+Dialogue: 0,0:00:01.35,0:00:01.40,Sub,,0,0,0,,Dia memilih jujur, walaupu{\alpha&HFF&}n terpaksa dipulaukan.
+Dialogue: 0,0:00:01.40,0:00:01.45,Sub,,0,0,0,,Dia memilih jujur, walaupun{\alpha&HFF&} terpaksa dipulaukan.
+Dialogue: 0,0:00:01.45,0:00:01.55,Sub,,0,0,0,,Dia memilih jujur, walaupun t{\alpha&HFF&}erpaksa dipulaukan.
+Dialogue: 0,0:00:01.55,0:00:01.60,Sub,,0,0,0,,Dia memilih jujur, walaupun te{\alpha&HFF&}rpaksa dipulaukan.
+Dialogue: 0,0:00:01.60,0:00:01.65,Sub,,0,0,0,,Dia memilih jujur, walaupun ter{\alpha&HFF&}paksa dipulaukan.
+Dialogue: 0,0:00:01.65,0:00:01.70,Sub,,0,0,0,,Dia memilih jujur, walaupun terp{\alpha&HFF&}aksa dipulaukan.
+Dialogue: 0,0:00:01.70,0:00:01.75,Sub,,0,0,0,,Dia memilih jujur, walaupun terpa{\alpha&HFF&}ksa dipulaukan.
+Dialogue: 0,0:00:01.75,0:00:01.80,Sub,,0,0,0,,Dia memilih jujur, walaupun terpak{\alpha&HFF&}sa dipulaukan.
+Dialogue: 0,0:00:01.80,0:00:01.85,Sub,,0,0,0,,Dia memilih jujur, walaupun terpaks{\alpha&HFF&}a dipulaukan.
+Dialogue: 0,0:00:01.85,0:00:01.90,Sub,,0,0,0,,Dia memilih jujur, walaupun terpaksa{\alpha&HFF&} dipulaukan.
+Dialogue: 0,0:00:01.90,0:00:02.00,Sub,,0,0,0,,Dia memilih jujur, walaupun terpaksa d{\alpha&HFF&}ipulaukan.
+Dialogue: 0,0:00:02.00,0:00:02.05,Sub,,0,0,0,,Dia memilih jujur, walaupun terpaksa di{\alpha&HFF&}pulaukan.
+Dialogue: 0,0:00:02.05,0:00:02.10,Sub,,0,0,0,,Dia memilih jujur, walaupun terpaksa dip{\alpha&HFF&}ulaukan.
+Dialogue: 0,0:00:02.10,0:00:02.15,Sub,,0,0,0,,Dia memilih jujur, walaupun terpaksa dipu{\alpha&HFF&}laukan.
+Dialogue: 0,0:00:02.15,0:00:02.20,Sub,,0,0,0,,Dia memilih jujur, walaupun terpaksa dipul{\alpha&HFF&}aukan.
+Dialogue: 0,0:00:02.20,0:00:02.25,Sub,,0,0,0,,Dia memilih jujur, walaupun terpaksa dipula{\alpha&HFF&}ukan.
+Dialogue: 0,0:00:02.25,0:00:02.30,Sub,,0,0,0,,Dia memilih jujur, walaupun terpaksa dipulau{\alpha&HFF&}kan.
+Dialogue: 0,0:00:02.30,0:00:02.35,Sub,,0,0,0,,Dia memilih jujur, walaupun terpaksa dipulauk{\alpha&HFF&}an.
+Dialogue: 0,0:00:02.35,0:00:02.40,Sub,,0,0,0,,Dia memilih jujur, walaupun terpaksa dipulauka{\alpha&HFF&}n.
+Dialogue: 0,0:00:02.40,0:00:02.45,Sub,,0,0,0,,Dia memilih jujur, walaupun terpaksa dipulaukan{\alpha&HFF&}.
+Dialogue: 0,0:00:02.45,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Dia memilih jujur, walaupun terpaksa dipulaukan.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,K{\alpha&HFF&}a'ab bin Malik, radhiallahu anhu.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Ka{\alpha&HFF&}'ab bin Malik, radhiallahu anhu.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Ka'{\alpha&HFF&}ab bin Malik, radhiallahu anhu.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Ka'a{\alpha&HFF&}b bin Malik, radhiallahu anhu.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Ka'ab{\alpha&HFF&} bin Malik, radhiallahu anhu.
+Dialogue: 0,0:00:03.65,0:00:03.75,Sub,,0,0,0,,Ka'ab b{\alpha&HFF&}in Malik, radhiallahu anhu.
+Dialogue: 0,0:00:03.75,0:00:03.80,Sub,,0,0,0,,Ka'ab bi{\alpha&HFF&}n Malik, radhiallahu anhu.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Ka'ab bin{\alpha&HFF&} Malik, radhiallahu anhu.
+Dialogue: 0,0:00:03.85,0:00:03.95,Sub,,0,0,0,,Ka'ab bin M{\alpha&HFF&}alik, radhiallahu anhu.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Ka'ab bin Ma{\alpha&HFF&}lik, radhiallahu anhu.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Ka'ab bin Mal{\alpha&HFF&}ik, radhiallahu anhu.
+Dialogue: 0,0:00:04.05,0:00:04.10,Sub,,0,0,0,,Ka'ab bin Mali{\alpha&HFF&}k, radhiallahu anhu.
+Dialogue: 0,0:00:04.10,0:00:04.15,Sub,,0,0,0,,Ka'ab bin Malik{\alpha&HFF&}, radhiallahu anhu.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Ka'ab bin Malik,{\alpha&HFF&} radhiallahu anhu.
+Dialogue: 0,0:00:04.20,0:00:04.30,Sub,,0,0,0,,Ka'ab bin Malik, r{\alpha&HFF&}adhiallahu anhu.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Ka'ab bin Malik, ra{\alpha&HFF&}dhiallahu anhu.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Ka'ab bin Malik, rad{\alpha&HFF&}hiallahu anhu.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Ka'ab bin Malik, radh{\alpha&HFF&}iallahu anhu.
+Dialogue: 0,0:00:04.45,0:00:04.50,Sub,,0,0,0,,Ka'ab bin Malik, radhi{\alpha&HFF&}allahu anhu.
+Dialogue: 0,0:00:04.50,0:00:04.55,Sub,,0,0,0,,Ka'ab bin Malik, radhia{\alpha&HFF&}llahu anhu.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Ka'ab bin Malik, radhial{\alpha&HFF&}lahu anhu.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Ka'ab bin Malik, radhiall{\alpha&HFF&}ahu anhu.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Ka'ab bin Malik, radhialla{\alpha&HFF&}hu anhu.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Ka'ab bin Malik, radhiallah{\alpha&HFF&}u anhu.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Ka'ab bin Malik, radhiallahu{\alpha&HFF&} anhu.
+Dialogue: 0,0:00:04.80,0:00:04.90,Sub,,0,0,0,,Ka'ab bin Malik, radhiallahu a{\alpha&HFF&}nhu.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Ka'ab bin Malik, radhiallahu an{\alpha&HFF&}hu.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Ka'ab bin Malik, radhiallahu anh{\alpha&HFF&}u.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Ka'ab bin Malik, radhiallahu anhu{\alpha&HFF&}.
+Dialogue: 0,0:00:05.05,0:00:07.70,Sub,,0,0,0,,{\fad(0,180)}Ka'ab bin Malik, radhiallahu anhu.
+Dialogue: 0,0:00:08.50,0:00:08.54,Sub,,0,0,0,,K{\alpha&HFF&}aum muslimin berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:08.54,0:00:08.58,Sub,,0,0,0,,Ka{\alpha&HFF&}um muslimin berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:08.58,0:00:08.62,Sub,,0,0,0,,Kau{\alpha&HFF&}m muslimin berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:08.62,0:00:08.66,Sub,,0,0,0,,Kaum{\alpha&HFF&} muslimin berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:08.66,0:00:08.74,Sub,,0,0,0,,Kaum m{\alpha&HFF&}uslimin berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:08.74,0:00:08.78,Sub,,0,0,0,,Kaum mu{\alpha&HFF&}slimin berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:08.78,0:00:08.82,Sub,,0,0,0,,Kaum mus{\alpha&HFF&}limin berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:08.82,0:00:08.86,Sub,,0,0,0,,Kaum musl{\alpha&HFF&}imin berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:08.86,0:00:08.90,Sub,,0,0,0,,Kaum musli{\alpha&HFF&}min berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:08.90,0:00:08.94,Sub,,0,0,0,,Kaum muslim{\alpha&HFF&}in berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:08.94,0:00:08.98,Sub,,0,0,0,,Kaum muslimi{\alpha&HFF&}n berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:08.98,0:00:09.02,Sub,,0,0,0,,Kaum muslimin{\alpha&HFF&} berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.02,0:00:09.10,Sub,,0,0,0,,Kaum muslimin b{\alpha&HFF&}erangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.10,0:00:09.14,Sub,,0,0,0,,Kaum muslimin be{\alpha&HFF&}rangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.14,0:00:09.18,Sub,,0,0,0,,Kaum muslimin ber{\alpha&HFF&}angkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.18,0:00:09.22,Sub,,0,0,0,,Kaum muslimin bera{\alpha&HFF&}ngkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.22,0:00:09.26,Sub,,0,0,0,,Kaum muslimin beran{\alpha&HFF&}gkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.26,0:00:09.30,Sub,,0,0,0,,Kaum muslimin berang{\alpha&HFF&}kat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.30,0:00:09.34,Sub,,0,0,0,,Kaum muslimin berangk{\alpha&HFF&}at ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.34,0:00:09.38,Sub,,0,0,0,,Kaum muslimin berangka{\alpha&HFF&}t ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.38,0:00:09.42,Sub,,0,0,0,,Kaum muslimin berangkat{\alpha&HFF&} ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.42,0:00:09.49,Sub,,0,0,0,,Kaum muslimin berangkat k{\alpha&HFF&}e Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.49,0:00:09.53,Sub,,0,0,0,,Kaum muslimin berangkat ke{\alpha&HFF&} Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.53,0:00:09.61,Sub,,0,0,0,,Kaum muslimin berangkat ke T{\alpha&HFF&}abuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.61,0:00:09.65,Sub,,0,0,0,,Kaum muslimin berangkat ke Ta{\alpha&HFF&}buk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.65,0:00:09.69,Sub,,0,0,0,,Kaum muslimin berangkat ke Tab{\alpha&HFF&}uk di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.69,0:00:09.73,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabu{\alpha&HFF&}k di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.73,0:00:09.77,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk{\alpha&HFF&} di tengah musim panas yang terik.
+Dialogue: 0,0:00:09.77,0:00:09.85,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk d{\alpha&HFF&}i tengah musim panas yang terik.
+Dialogue: 0,0:00:09.85,0:00:09.89,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di{\alpha&HFF&} tengah musim panas yang terik.
+Dialogue: 0,0:00:09.89,0:00:09.97,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di t{\alpha&HFF&}engah musim panas yang terik.
+Dialogue: 0,0:00:09.97,0:00:10.01,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di te{\alpha&HFF&}ngah musim panas yang terik.
+Dialogue: 0,0:00:10.01,0:00:10.05,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di ten{\alpha&HFF&}gah musim panas yang terik.
+Dialogue: 0,0:00:10.05,0:00:10.09,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di teng{\alpha&HFF&}ah musim panas yang terik.
+Dialogue: 0,0:00:10.09,0:00:10.13,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tenga{\alpha&HFF&}h musim panas yang terik.
+Dialogue: 0,0:00:10.13,0:00:10.17,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah{\alpha&HFF&} musim panas yang terik.
+Dialogue: 0,0:00:10.17,0:00:10.25,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah m{\alpha&HFF&}usim panas yang terik.
+Dialogue: 0,0:00:10.25,0:00:10.29,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah mu{\alpha&HFF&}sim panas yang terik.
+Dialogue: 0,0:00:10.29,0:00:10.33,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah mus{\alpha&HFF&}im panas yang terik.
+Dialogue: 0,0:00:10.33,0:00:10.37,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musi{\alpha&HFF&}m panas yang terik.
+Dialogue: 0,0:00:10.37,0:00:10.41,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim{\alpha&HFF&} panas yang terik.
+Dialogue: 0,0:00:10.41,0:00:10.49,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim p{\alpha&HFF&}anas yang terik.
+Dialogue: 0,0:00:10.49,0:00:10.53,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim pa{\alpha&HFF&}nas yang terik.
+Dialogue: 0,0:00:10.53,0:00:10.57,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim pan{\alpha&HFF&}as yang terik.
+Dialogue: 0,0:00:10.57,0:00:10.61,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim pana{\alpha&HFF&}s yang terik.
+Dialogue: 0,0:00:10.61,0:00:10.65,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim panas{\alpha&HFF&} yang terik.
+Dialogue: 0,0:00:10.65,0:00:10.73,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim panas y{\alpha&HFF&}ang terik.
+Dialogue: 0,0:00:10.73,0:00:10.77,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim panas ya{\alpha&HFF&}ng terik.
+Dialogue: 0,0:00:10.77,0:00:10.81,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim panas yan{\alpha&HFF&}g terik.
+Dialogue: 0,0:00:10.81,0:00:10.85,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim panas yang{\alpha&HFF&} terik.
+Dialogue: 0,0:00:10.85,0:00:10.93,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim panas yang t{\alpha&HFF&}erik.
+Dialogue: 0,0:00:10.93,0:00:10.97,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim panas yang te{\alpha&HFF&}rik.
+Dialogue: 0,0:00:10.97,0:00:11.01,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim panas yang ter{\alpha&HFF&}ik.
+Dialogue: 0,0:00:11.01,0:00:11.05,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim panas yang teri{\alpha&HFF&}k.
+Dialogue: 0,0:00:11.05,0:00:11.09,Sub,,0,0,0,,Kaum muslimin berangkat ke Tabuk di tengah musim panas yang terik{\alpha&HFF&}.
+Dialogue: 0,0:00:11.09,0:00:12.99,Sub,,0,0,0,,{\fad(0,180)}Kaum muslimin berangkat ke Tabuk di tengah musim panas yang terik.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,K{\alpha&HFF&}a'ab bin Malik terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:15.75,0:00:15.80,Sub,,0,0,0,,Ka{\alpha&HFF&}'ab bin Malik terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:15.80,0:00:15.85,Sub,,0,0,0,,Ka'{\alpha&HFF&}ab bin Malik terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:15.85,0:00:15.90,Sub,,0,0,0,,Ka'a{\alpha&HFF&}b bin Malik terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:15.90,0:00:15.95,Sub,,0,0,0,,Ka'ab{\alpha&HFF&} bin Malik terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:15.95,0:00:16.05,Sub,,0,0,0,,Ka'ab b{\alpha&HFF&}in Malik terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.05,0:00:16.10,Sub,,0,0,0,,Ka'ab bi{\alpha&HFF&}n Malik terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.10,0:00:16.15,Sub,,0,0,0,,Ka'ab bin{\alpha&HFF&} Malik terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.15,0:00:16.25,Sub,,0,0,0,,Ka'ab bin M{\alpha&HFF&}alik terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.25,0:00:16.30,Sub,,0,0,0,,Ka'ab bin Ma{\alpha&HFF&}lik terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.30,0:00:16.35,Sub,,0,0,0,,Ka'ab bin Mal{\alpha&HFF&}ik terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.35,0:00:16.40,Sub,,0,0,0,,Ka'ab bin Mali{\alpha&HFF&}k terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.40,0:00:16.45,Sub,,0,0,0,,Ka'ab bin Malik{\alpha&HFF&} terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.45,0:00:16.55,Sub,,0,0,0,,Ka'ab bin Malik t{\alpha&HFF&}erus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.55,0:00:16.60,Sub,,0,0,0,,Ka'ab bin Malik te{\alpha&HFF&}rus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.60,0:00:16.65,Sub,,0,0,0,,Ka'ab bin Malik ter{\alpha&HFF&}us bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.65,0:00:16.70,Sub,,0,0,0,,Ka'ab bin Malik teru{\alpha&HFF&}s bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.70,0:00:16.75,Sub,,0,0,0,,Ka'ab bin Malik terus{\alpha&HFF&} bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.75,0:00:16.85,Sub,,0,0,0,,Ka'ab bin Malik terus b{\alpha&HFF&}ertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.85,0:00:16.90,Sub,,0,0,0,,Ka'ab bin Malik terus be{\alpha&HFF&}rtangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.90,0:00:16.95,Sub,,0,0,0,,Ka'ab bin Malik terus ber{\alpha&HFF&}tangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:16.95,0:00:17.00,Sub,,0,0,0,,Ka'ab bin Malik terus bert{\alpha&HFF&}angguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.00,0:00:17.05,Sub,,0,0,0,,Ka'ab bin Malik terus berta{\alpha&HFF&}ngguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.05,0:00:17.10,Sub,,0,0,0,,Ka'ab bin Malik terus bertan{\alpha&HFF&}gguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.10,0:00:17.15,Sub,,0,0,0,,Ka'ab bin Malik terus bertang{\alpha&HFF&}guh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.15,0:00:17.20,Sub,,0,0,0,,Ka'ab bin Malik terus bertangg{\alpha&HFF&}uh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.20,0:00:17.25,Sub,,0,0,0,,Ka'ab bin Malik terus bertanggu{\alpha&HFF&}h, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.25,0:00:17.30,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh{\alpha&HFF&}, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.30,0:00:17.35,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh,{\alpha&HFF&} hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.35,0:00:17.45,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, h{\alpha&HFF&}ingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.45,0:00:17.50,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hi{\alpha&HFF&}ngga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.50,0:00:17.55,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hin{\alpha&HFF&}gga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.55,0:00:17.60,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hing{\alpha&HFF&}ga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.60,0:00:17.65,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingg{\alpha&HFF&}a akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.65,0:00:17.70,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga{\alpha&HFF&} akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.70,0:00:17.80,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga a{\alpha&HFF&}khirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.80,0:00:17.85,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga ak{\alpha&HFF&}hirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.85,0:00:17.90,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akh{\alpha&HFF&}irnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.90,0:00:17.95,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhi{\alpha&HFF&}rnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:17.95,0:00:18.00,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhir{\alpha&HFF&}nya tertinggal tanpa uzur.
+Dialogue: 0,0:00:18.00,0:00:18.05,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirn{\alpha&HFF&}ya tertinggal tanpa uzur.
+Dialogue: 0,0:00:18.05,0:00:18.10,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirny{\alpha&HFF&}a tertinggal tanpa uzur.
+Dialogue: 0,0:00:18.10,0:00:18.15,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya{\alpha&HFF&} tertinggal tanpa uzur.
+Dialogue: 0,0:00:18.15,0:00:18.25,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya t{\alpha&HFF&}ertinggal tanpa uzur.
+Dialogue: 0,0:00:18.25,0:00:18.30,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya te{\alpha&HFF&}rtinggal tanpa uzur.
+Dialogue: 0,0:00:18.30,0:00:18.35,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya ter{\alpha&HFF&}tinggal tanpa uzur.
+Dialogue: 0,0:00:18.35,0:00:18.40,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tert{\alpha&HFF&}inggal tanpa uzur.
+Dialogue: 0,0:00:18.40,0:00:18.45,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya terti{\alpha&HFF&}nggal tanpa uzur.
+Dialogue: 0,0:00:18.45,0:00:18.50,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertin{\alpha&HFF&}ggal tanpa uzur.
+Dialogue: 0,0:00:18.50,0:00:18.55,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya terting{\alpha&HFF&}gal tanpa uzur.
+Dialogue: 0,0:00:18.55,0:00:18.60,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertingg{\alpha&HFF&}al tanpa uzur.
+Dialogue: 0,0:00:18.60,0:00:18.65,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertingga{\alpha&HFF&}l tanpa uzur.
+Dialogue: 0,0:00:18.65,0:00:18.70,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertinggal{\alpha&HFF&} tanpa uzur.
+Dialogue: 0,0:00:18.70,0:00:18.80,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertinggal t{\alpha&HFF&}anpa uzur.
+Dialogue: 0,0:00:18.80,0:00:18.85,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertinggal ta{\alpha&HFF&}npa uzur.
+Dialogue: 0,0:00:18.85,0:00:18.90,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertinggal tan{\alpha&HFF&}pa uzur.
+Dialogue: 0,0:00:18.90,0:00:18.95,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertinggal tanp{\alpha&HFF&}a uzur.
+Dialogue: 0,0:00:18.95,0:00:19.00,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertinggal tanpa{\alpha&HFF&} uzur.
+Dialogue: 0,0:00:19.00,0:00:19.10,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertinggal tanpa u{\alpha&HFF&}zur.
+Dialogue: 0,0:00:19.10,0:00:19.15,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertinggal tanpa uz{\alpha&HFF&}ur.
+Dialogue: 0,0:00:19.15,0:00:19.20,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertinggal tanpa uzu{\alpha&HFF&}r.
+Dialogue: 0,0:00:19.20,0:00:19.25,Sub,,0,0,0,,Ka'ab bin Malik terus bertangguh, hingga akhirnya tertinggal tanpa uzur{\alpha&HFF&}.
+Dialogue: 0,0:00:19.25,0:00:21.76,Sub,,0,0,0,,{\fad(0,180)}Ka'ab bin Malik terus bertangguh, hingga akhirnya tertinggal tanpa uzur.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,A{\alpha&HFF&}pabila tentera pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:22.95,0:00:22.99,Sub,,0,0,0,,Ap{\alpha&HFF&}abila tentera pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:22.99,0:00:23.04,Sub,,0,0,0,,Apa{\alpha&HFF&}bila tentera pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.04,0:00:23.09,Sub,,0,0,0,,Apab{\alpha&HFF&}ila tentera pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.09,0:00:23.13,Sub,,0,0,0,,Apabi{\alpha&HFF&}la tentera pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.13,0:00:23.18,Sub,,0,0,0,,Apabil{\alpha&HFF&}a tentera pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.18,0:00:23.22,Sub,,0,0,0,,Apabila{\alpha&HFF&} tentera pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.22,0:00:23.32,Sub,,0,0,0,,Apabila t{\alpha&HFF&}entera pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.32,0:00:23.36,Sub,,0,0,0,,Apabila te{\alpha&HFF&}ntera pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.36,0:00:23.41,Sub,,0,0,0,,Apabila ten{\alpha&HFF&}tera pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.41,0:00:23.46,Sub,,0,0,0,,Apabila tent{\alpha&HFF&}era pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.46,0:00:23.50,Sub,,0,0,0,,Apabila tente{\alpha&HFF&}ra pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.50,0:00:23.55,Sub,,0,0,0,,Apabila tenter{\alpha&HFF&}a pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.55,0:00:23.60,Sub,,0,0,0,,Apabila tentera{\alpha&HFF&} pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.60,0:00:23.69,Sub,,0,0,0,,Apabila tentera p{\alpha&HFF&}ulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.69,0:00:23.73,Sub,,0,0,0,,Apabila tentera pu{\alpha&HFF&}lang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.73,0:00:23.78,Sub,,0,0,0,,Apabila tentera pul{\alpha&HFF&}ang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.78,0:00:23.83,Sub,,0,0,0,,Apabila tentera pula{\alpha&HFF&}ng, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.83,0:00:23.87,Sub,,0,0,0,,Apabila tentera pulan{\alpha&HFF&}g, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.87,0:00:23.92,Sub,,0,0,0,,Apabila tentera pulang{\alpha&HFF&}, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.92,0:00:23.97,Sub,,0,0,0,,Apabila tentera pulang,{\alpha&HFF&} dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:23.97,0:00:24.06,Sub,,0,0,0,,Apabila tentera pulang, d{\alpha&HFF&}ia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.06,0:00:24.11,Sub,,0,0,0,,Apabila tentera pulang, di{\alpha&HFF&}a memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.11,0:00:24.15,Sub,,0,0,0,,Apabila tentera pulang, dia{\alpha&HFF&} memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.15,0:00:24.25,Sub,,0,0,0,,Apabila tentera pulang, dia m{\alpha&HFF&}emilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.25,0:00:24.29,Sub,,0,0,0,,Apabila tentera pulang, dia me{\alpha&HFF&}milih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.29,0:00:24.34,Sub,,0,0,0,,Apabila tentera pulang, dia mem{\alpha&HFF&}ilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.34,0:00:24.38,Sub,,0,0,0,,Apabila tentera pulang, dia memi{\alpha&HFF&}lih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.38,0:00:24.43,Sub,,0,0,0,,Apabila tentera pulang, dia memil{\alpha&HFF&}ih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.43,0:00:24.48,Sub,,0,0,0,,Apabila tentera pulang, dia memili{\alpha&HFF&}h untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.48,0:00:24.52,Sub,,0,0,0,,Apabila tentera pulang, dia memilih{\alpha&HFF&} untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.52,0:00:24.62,Sub,,0,0,0,,Apabila tentera pulang, dia memilih u{\alpha&HFF&}ntuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.62,0:00:24.66,Sub,,0,0,0,,Apabila tentera pulang, dia memilih un{\alpha&HFF&}tuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.66,0:00:24.71,Sub,,0,0,0,,Apabila tentera pulang, dia memilih unt{\alpha&HFF&}uk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.71,0:00:24.76,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untu{\alpha&HFF&}k berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.76,0:00:24.80,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk{\alpha&HFF&} berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.80,0:00:24.89,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk b{\alpha&HFF&}erkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.89,0:00:24.94,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk be{\alpha&HFF&}rkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.94,0:00:24.99,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk ber{\alpha&HFF&}kata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:24.99,0:00:25.03,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berk{\alpha&HFF&}ata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:25.03,0:00:25.08,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berka{\alpha&HFF&}ta benar dan tidak mencari alasan.
+Dialogue: 0,0:00:25.08,0:00:25.13,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkat{\alpha&HFF&}a benar dan tidak mencari alasan.
+Dialogue: 0,0:00:25.13,0:00:25.17,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata{\alpha&HFF&} benar dan tidak mencari alasan.
+Dialogue: 0,0:00:25.17,0:00:25.27,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata b{\alpha&HFF&}enar dan tidak mencari alasan.
+Dialogue: 0,0:00:25.27,0:00:25.31,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata be{\alpha&HFF&}nar dan tidak mencari alasan.
+Dialogue: 0,0:00:25.31,0:00:25.36,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata ben{\alpha&HFF&}ar dan tidak mencari alasan.
+Dialogue: 0,0:00:25.36,0:00:25.40,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata bena{\alpha&HFF&}r dan tidak mencari alasan.
+Dialogue: 0,0:00:25.40,0:00:25.45,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar{\alpha&HFF&} dan tidak mencari alasan.
+Dialogue: 0,0:00:25.45,0:00:25.54,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar d{\alpha&HFF&}an tidak mencari alasan.
+Dialogue: 0,0:00:25.54,0:00:25.59,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar da{\alpha&HFF&}n tidak mencari alasan.
+Dialogue: 0,0:00:25.59,0:00:25.64,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan{\alpha&HFF&} tidak mencari alasan.
+Dialogue: 0,0:00:25.64,0:00:25.73,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan t{\alpha&HFF&}idak mencari alasan.
+Dialogue: 0,0:00:25.73,0:00:25.78,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan ti{\alpha&HFF&}dak mencari alasan.
+Dialogue: 0,0:00:25.78,0:00:25.82,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tid{\alpha&HFF&}ak mencari alasan.
+Dialogue: 0,0:00:25.82,0:00:25.87,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tida{\alpha&HFF&}k mencari alasan.
+Dialogue: 0,0:00:25.87,0:00:25.92,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak{\alpha&HFF&} mencari alasan.
+Dialogue: 0,0:00:25.92,0:00:26.01,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak m{\alpha&HFF&}encari alasan.
+Dialogue: 0,0:00:26.01,0:00:26.05,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak me{\alpha&HFF&}ncari alasan.
+Dialogue: 0,0:00:26.05,0:00:26.10,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak men{\alpha&HFF&}cari alasan.
+Dialogue: 0,0:00:26.10,0:00:26.15,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak menc{\alpha&HFF&}ari alasan.
+Dialogue: 0,0:00:26.15,0:00:26.19,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak menca{\alpha&HFF&}ri alasan.
+Dialogue: 0,0:00:26.19,0:00:26.24,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak mencar{\alpha&HFF&}i alasan.
+Dialogue: 0,0:00:26.24,0:00:26.29,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak mencari{\alpha&HFF&} alasan.
+Dialogue: 0,0:00:26.29,0:00:26.38,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak mencari a{\alpha&HFF&}lasan.
+Dialogue: 0,0:00:26.38,0:00:26.43,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak mencari al{\alpha&HFF&}asan.
+Dialogue: 0,0:00:26.43,0:00:26.47,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak mencari ala{\alpha&HFF&}san.
+Dialogue: 0,0:00:26.47,0:00:26.52,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak mencari alas{\alpha&HFF&}an.
+Dialogue: 0,0:00:26.52,0:00:26.56,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak mencari alasa{\alpha&HFF&}n.
+Dialogue: 0,0:00:26.56,0:00:26.61,Sub,,0,0,0,,Apabila tentera pulang, dia memilih untuk berkata benar dan tidak mencari alasan{\alpha&HFF&}.
+Dialogue: 0,0:00:26.61,0:00:28.72,Sub,,0,0,0,,{\fad(0,180)}Apabila tentera pulang, dia memilih untuk berkata benar dan tidak mencari alasan.
+Dialogue: 0,0:00:30.10,0:00:30.15,Sub,,0,0,0,,S{\alpha&HFF&}elama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.15,0:00:30.20,Sub,,0,0,0,,Se{\alpha&HFF&}lama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.20,0:00:30.25,Sub,,0,0,0,,Sel{\alpha&HFF&}ama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.25,0:00:30.30,Sub,,0,0,0,,Sela{\alpha&HFF&}ma lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.30,0:00:30.35,Sub,,0,0,0,,Selam{\alpha&HFF&}a lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.35,0:00:30.40,Sub,,0,0,0,,Selama{\alpha&HFF&} lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.40,0:00:30.50,Sub,,0,0,0,,Selama l{\alpha&HFF&}ima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.50,0:00:30.55,Sub,,0,0,0,,Selama li{\alpha&HFF&}ma puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.55,0:00:30.60,Sub,,0,0,0,,Selama lim{\alpha&HFF&}a puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.60,0:00:30.65,Sub,,0,0,0,,Selama lima{\alpha&HFF&} puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.65,0:00:30.75,Sub,,0,0,0,,Selama lima p{\alpha&HFF&}uluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.75,0:00:30.80,Sub,,0,0,0,,Selama lima pu{\alpha&HFF&}luh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.80,0:00:30.85,Sub,,0,0,0,,Selama lima pul{\alpha&HFF&}uh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.85,0:00:30.90,Sub,,0,0,0,,Selama lima pulu{\alpha&HFF&}h hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.90,0:00:30.95,Sub,,0,0,0,,Selama lima puluh{\alpha&HFF&} hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:30.95,0:00:31.05,Sub,,0,0,0,,Selama lima puluh h{\alpha&HFF&}ari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.05,0:00:31.10,Sub,,0,0,0,,Selama lima puluh ha{\alpha&HFF&}ri, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.10,0:00:31.15,Sub,,0,0,0,,Selama lima puluh har{\alpha&HFF&}i, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.15,0:00:31.20,Sub,,0,0,0,,Selama lima puluh hari{\alpha&HFF&}, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.20,0:00:31.25,Sub,,0,0,0,,Selama lima puluh hari,{\alpha&HFF&} dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.25,0:00:31.35,Sub,,0,0,0,,Selama lima puluh hari, d{\alpha&HFF&}ia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.35,0:00:31.40,Sub,,0,0,0,,Selama lima puluh hari, di{\alpha&HFF&}a dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.40,0:00:31.45,Sub,,0,0,0,,Selama lima puluh hari, dia{\alpha&HFF&} dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.45,0:00:31.55,Sub,,0,0,0,,Selama lima puluh hari, dia d{\alpha&HFF&}an dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.55,0:00:31.60,Sub,,0,0,0,,Selama lima puluh hari, dia da{\alpha&HFF&}n dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.60,0:00:31.65,Sub,,0,0,0,,Selama lima puluh hari, dia dan{\alpha&HFF&} dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.65,0:00:31.75,Sub,,0,0,0,,Selama lima puluh hari, dia dan d{\alpha&HFF&}ua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.75,0:00:31.80,Sub,,0,0,0,,Selama lima puluh hari, dia dan du{\alpha&HFF&}a sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.80,0:00:31.85,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua{\alpha&HFF&} sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.85,0:00:31.95,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua s{\alpha&HFF&}ahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:31.95,0:00:32.00,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sa{\alpha&HFF&}habat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.00,0:00:32.05,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sah{\alpha&HFF&}abat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.05,0:00:32.10,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua saha{\alpha&HFF&}bat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.10,0:00:32.15,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahab{\alpha&HFF&}at lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.15,0:00:32.20,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahaba{\alpha&HFF&}t lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.20,0:00:32.25,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat{\alpha&HFF&} lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.25,0:00:32.35,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat l{\alpha&HFF&}ain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.35,0:00:32.40,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat la{\alpha&HFF&}in dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.40,0:00:32.45,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lai{\alpha&HFF&}n dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.45,0:00:32.50,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain{\alpha&HFF&} dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.50,0:00:32.60,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain d{\alpha&HFF&}ipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.60,0:00:32.65,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain di{\alpha&HFF&}pulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.65,0:00:32.70,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dip{\alpha&HFF&}ulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.70,0:00:32.75,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipu{\alpha&HFF&}laukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.75,0:00:32.80,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipul{\alpha&HFF&}aukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.80,0:00:32.85,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipula{\alpha&HFF&}ukan oleh kaum muslimin.
+Dialogue: 0,0:00:32.85,0:00:32.90,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulau{\alpha&HFF&}kan oleh kaum muslimin.
+Dialogue: 0,0:00:32.90,0:00:32.95,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulauk{\alpha&HFF&}an oleh kaum muslimin.
+Dialogue: 0,0:00:32.95,0:00:33.00,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulauka{\alpha&HFF&}n oleh kaum muslimin.
+Dialogue: 0,0:00:33.00,0:00:33.05,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan{\alpha&HFF&} oleh kaum muslimin.
+Dialogue: 0,0:00:33.05,0:00:33.15,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan o{\alpha&HFF&}leh kaum muslimin.
+Dialogue: 0,0:00:33.15,0:00:33.20,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan ol{\alpha&HFF&}eh kaum muslimin.
+Dialogue: 0,0:00:33.20,0:00:33.25,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan ole{\alpha&HFF&}h kaum muslimin.
+Dialogue: 0,0:00:33.25,0:00:33.30,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh{\alpha&HFF&} kaum muslimin.
+Dialogue: 0,0:00:33.30,0:00:33.40,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh k{\alpha&HFF&}aum muslimin.
+Dialogue: 0,0:00:33.40,0:00:33.45,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh ka{\alpha&HFF&}um muslimin.
+Dialogue: 0,0:00:33.45,0:00:33.49,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kau{\alpha&HFF&}m muslimin.
+Dialogue: 0,0:00:33.49,0:00:33.54,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum{\alpha&HFF&} muslimin.
+Dialogue: 0,0:00:33.54,0:00:33.64,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum m{\alpha&HFF&}uslimin.
+Dialogue: 0,0:00:33.64,0:00:33.69,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum mu{\alpha&HFF&}slimin.
+Dialogue: 0,0:00:33.69,0:00:33.74,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum mus{\alpha&HFF&}limin.
+Dialogue: 0,0:00:33.74,0:00:33.79,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum musl{\alpha&HFF&}imin.
+Dialogue: 0,0:00:33.79,0:00:33.84,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum musli{\alpha&HFF&}min.
+Dialogue: 0,0:00:33.84,0:00:33.89,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslim{\alpha&HFF&}in.
+Dialogue: 0,0:00:33.89,0:00:33.94,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimi{\alpha&HFF&}n.
+Dialogue: 0,0:00:33.94,0:00:33.99,Sub,,0,0,0,,Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin{\alpha&HFF&}.
+Dialogue: 0,0:00:33.99,0:00:36.14,Sub,,0,0,0,,{\fad(0,180)}Selama lima puluh hari, dia dan dua sahabat lain dipulaukan oleh kaum muslimin.
+Dialogue: 0,0:00:37.30,0:00:37.35,Sub,,0,0,0,,L{\alpha&HFF&}alu Allah menurunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:37.35,0:00:37.39,Sub,,0,0,0,,La{\alpha&HFF&}lu Allah menurunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:37.39,0:00:37.44,Sub,,0,0,0,,Lal{\alpha&HFF&}u Allah menurunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:37.44,0:00:37.49,Sub,,0,0,0,,Lalu{\alpha&HFF&} Allah menurunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:37.49,0:00:37.58,Sub,,0,0,0,,Lalu A{\alpha&HFF&}llah menurunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:37.58,0:00:37.63,Sub,,0,0,0,,Lalu Al{\alpha&HFF&}lah menurunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:37.63,0:00:37.68,Sub,,0,0,0,,Lalu All{\alpha&HFF&}ah menurunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:37.68,0:00:37.73,Sub,,0,0,0,,Lalu Alla{\alpha&HFF&}h menurunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:37.73,0:00:37.77,Sub,,0,0,0,,Lalu Allah{\alpha&HFF&} menurunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:37.77,0:00:37.87,Sub,,0,0,0,,Lalu Allah m{\alpha&HFF&}enurunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:37.87,0:00:37.92,Sub,,0,0,0,,Lalu Allah me{\alpha&HFF&}nurunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:37.92,0:00:37.96,Sub,,0,0,0,,Lalu Allah men{\alpha&HFF&}urunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:37.96,0:00:38.01,Sub,,0,0,0,,Lalu Allah menu{\alpha&HFF&}runkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:38.01,0:00:38.06,Sub,,0,0,0,,Lalu Allah menur{\alpha&HFF&}unkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:38.06,0:00:38.11,Sub,,0,0,0,,Lalu Allah menuru{\alpha&HFF&}nkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:38.11,0:00:38.15,Sub,,0,0,0,,Lalu Allah menurun{\alpha&HFF&}kan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:38.15,0:00:38.20,Sub,,0,0,0,,Lalu Allah menurunk{\alpha&HFF&}an ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:38.20,0:00:38.25,Sub,,0,0,0,,Lalu Allah menurunka{\alpha&HFF&}n ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:38.25,0:00:38.30,Sub,,0,0,0,,Lalu Allah menurunkan{\alpha&HFF&} ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:38.30,0:00:38.39,Sub,,0,0,0,,Lalu Allah menurunkan a{\alpha&HFF&}yat yang menerima taubat mereka.
+Dialogue: 0,0:00:38.39,0:00:38.44,Sub,,0,0,0,,Lalu Allah menurunkan ay{\alpha&HFF&}at yang menerima taubat mereka.
+Dialogue: 0,0:00:38.44,0:00:38.48,Sub,,0,0,0,,Lalu Allah menurunkan aya{\alpha&HFF&}t yang menerima taubat mereka.
+Dialogue: 0,0:00:38.48,0:00:38.53,Sub,,0,0,0,,Lalu Allah menurunkan ayat{\alpha&HFF&} yang menerima taubat mereka.
+Dialogue: 0,0:00:38.53,0:00:38.63,Sub,,0,0,0,,Lalu Allah menurunkan ayat y{\alpha&HFF&}ang menerima taubat mereka.
+Dialogue: 0,0:00:38.63,0:00:38.67,Sub,,0,0,0,,Lalu Allah menurunkan ayat ya{\alpha&HFF&}ng menerima taubat mereka.
+Dialogue: 0,0:00:38.67,0:00:38.72,Sub,,0,0,0,,Lalu Allah menurunkan ayat yan{\alpha&HFF&}g menerima taubat mereka.
+Dialogue: 0,0:00:38.72,0:00:38.77,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang{\alpha&HFF&} menerima taubat mereka.
+Dialogue: 0,0:00:38.77,0:00:38.86,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang m{\alpha&HFF&}enerima taubat mereka.
+Dialogue: 0,0:00:38.86,0:00:38.91,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang me{\alpha&HFF&}nerima taubat mereka.
+Dialogue: 0,0:00:38.91,0:00:38.96,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang men{\alpha&HFF&}erima taubat mereka.
+Dialogue: 0,0:00:38.96,0:00:39.01,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang mene{\alpha&HFF&}rima taubat mereka.
+Dialogue: 0,0:00:39.01,0:00:39.05,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang mener{\alpha&HFF&}ima taubat mereka.
+Dialogue: 0,0:00:39.05,0:00:39.10,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang meneri{\alpha&HFF&}ma taubat mereka.
+Dialogue: 0,0:00:39.10,0:00:39.15,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerim{\alpha&HFF&}a taubat mereka.
+Dialogue: 0,0:00:39.15,0:00:39.20,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima{\alpha&HFF&} taubat mereka.
+Dialogue: 0,0:00:39.20,0:00:39.29,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima t{\alpha&HFF&}aubat mereka.
+Dialogue: 0,0:00:39.29,0:00:39.34,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima ta{\alpha&HFF&}ubat mereka.
+Dialogue: 0,0:00:39.34,0:00:39.38,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima tau{\alpha&HFF&}bat mereka.
+Dialogue: 0,0:00:39.38,0:00:39.43,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima taub{\alpha&HFF&}at mereka.
+Dialogue: 0,0:00:39.43,0:00:39.48,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima tauba{\alpha&HFF&}t mereka.
+Dialogue: 0,0:00:39.48,0:00:39.53,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima taubat{\alpha&HFF&} mereka.
+Dialogue: 0,0:00:39.53,0:00:39.62,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima taubat m{\alpha&HFF&}ereka.
+Dialogue: 0,0:00:39.62,0:00:39.67,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima taubat me{\alpha&HFF&}reka.
+Dialogue: 0,0:00:39.67,0:00:39.72,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima taubat mer{\alpha&HFF&}eka.
+Dialogue: 0,0:00:39.72,0:00:39.76,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima taubat mere{\alpha&HFF&}ka.
+Dialogue: 0,0:00:39.76,0:00:39.81,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima taubat merek{\alpha&HFF&}a.
+Dialogue: 0,0:00:39.81,0:00:39.86,Sub,,0,0,0,,Lalu Allah menurunkan ayat yang menerima taubat mereka{\alpha&HFF&}.
+Dialogue: 0,0:00:39.86,0:00:41.77,Sub,,0,0,0,,{\fad(0,180)}Lalu Allah menurunkan ayat yang menerima taubat mereka.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,D{\alpha&HFF&}an terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Da{\alpha&HFF&}n terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Dan{\alpha&HFF&} terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:44.70,0:00:44.80,Sub,,0,0,0,,Dan t{\alpha&HFF&}erhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:44.80,0:00:44.85,Sub,,0,0,0,,Dan te{\alpha&HFF&}rhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:44.85,0:00:44.90,Sub,,0,0,0,,Dan ter{\alpha&HFF&}hadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:44.90,0:00:44.95,Sub,,0,0,0,,Dan terh{\alpha&HFF&}adap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:44.95,0:00:45.00,Sub,,0,0,0,,Dan terha{\alpha&HFF&}dap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.00,0:00:45.05,Sub,,0,0,0,,Dan terhad{\alpha&HFF&}ap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.05,0:00:45.10,Sub,,0,0,0,,Dan terhada{\alpha&HFF&}p tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.10,0:00:45.15,Sub,,0,0,0,,Dan terhadap{\alpha&HFF&} tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.15,0:00:45.25,Sub,,0,0,0,,Dan terhadap t{\alpha&HFF&}iga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.25,0:00:45.30,Sub,,0,0,0,,Dan terhadap ti{\alpha&HFF&}ga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.30,0:00:45.35,Sub,,0,0,0,,Dan terhadap tig{\alpha&HFF&}a orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.35,0:00:45.40,Sub,,0,0,0,,Dan terhadap tiga{\alpha&HFF&} orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.40,0:00:45.50,Sub,,0,0,0,,Dan terhadap tiga o{\alpha&HFF&}rang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.50,0:00:45.55,Sub,,0,0,0,,Dan terhadap tiga or{\alpha&HFF&}ang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.55,0:00:45.60,Sub,,0,0,0,,Dan terhadap tiga ora{\alpha&HFF&}ng yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.60,0:00:45.65,Sub,,0,0,0,,Dan terhadap tiga oran{\alpha&HFF&}g yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.65,0:00:45.70,Sub,,0,0,0,,Dan terhadap tiga orang{\alpha&HFF&} yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.70,0:00:45.80,Sub,,0,0,0,,Dan terhadap tiga orang y{\alpha&HFF&}ang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,Dan terhadap tiga orang ya{\alpha&HFF&}ng ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.85,0:00:45.90,Sub,,0,0,0,,Dan terhadap tiga orang yan{\alpha&HFF&}g ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.90,0:00:45.95,Sub,,0,0,0,,Dan terhadap tiga orang yang{\alpha&HFF&} ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:45.95,0:00:46.05,Sub,,0,0,0,,Dan terhadap tiga orang yang d{\alpha&HFF&}itinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.05,0:00:46.10,Sub,,0,0,0,,Dan terhadap tiga orang yang di{\alpha&HFF&}tinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.10,0:00:46.15,Sub,,0,0,0,,Dan terhadap tiga orang yang dit{\alpha&HFF&}inggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Dan terhadap tiga orang yang diti{\alpha&HFF&}nggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.20,0:00:46.25,Sub,,0,0,0,,Dan terhadap tiga orang yang ditin{\alpha&HFF&}ggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.25,0:00:46.30,Sub,,0,0,0,,Dan terhadap tiga orang yang diting{\alpha&HFF&}galkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.30,0:00:46.35,Sub,,0,0,0,,Dan terhadap tiga orang yang ditingg{\alpha&HFF&}alkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.35,0:00:46.40,Sub,,0,0,0,,Dan terhadap tiga orang yang ditingga{\alpha&HFF&}lkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.40,0:00:46.45,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggal{\alpha&HFF&}kan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalk{\alpha&HFF&}an, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.50,0:00:46.55,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalka{\alpha&HFF&}n, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.55,0:00:46.60,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan{\alpha&HFF&}, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.60,0:00:46.65,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan,{\alpha&HFF&} Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.65,0:00:46.75,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, A{\alpha&HFF&}llah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.75,0:00:46.80,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Al{\alpha&HFF&}lah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.80,0:00:46.85,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, All{\alpha&HFF&}ah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.85,0:00:46.90,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Alla{\alpha&HFF&}h menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.90,0:00:46.95,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah{\alpha&HFF&} menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:46.95,0:00:47.05,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah m{\alpha&HFF&}enerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.05,0:00:47.10,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah me{\alpha&HFF&}nerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.10,0:00:47.15,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah men{\alpha&HFF&}erima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.15,0:00:47.20,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah mene{\alpha&HFF&}rima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.20,0:00:47.25,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah mener{\alpha&HFF&}ima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.25,0:00:47.30,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah meneri{\alpha&HFF&}ma taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerim{\alpha&HFF&}a taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.35,0:00:47.40,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima{\alpha&HFF&} taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.40,0:00:47.50,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima t{\alpha&HFF&}aubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.50,0:00:47.55,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima ta{\alpha&HFF&}ubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.55,0:00:47.60,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima tau{\alpha&HFF&}bat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.60,0:00:47.65,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taub{\alpha&HFF&}at mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.65,0:00:47.70,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima tauba{\alpha&HFF&}t mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.70,0:00:47.75,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat{\alpha&HFF&} mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.75,0:00:47.85,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat m{\alpha&HFF&}ereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.85,0:00:47.90,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat me{\alpha&HFF&}reka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.90,0:00:47.95,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mer{\alpha&HFF&}eka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:47.95,0:00:48.00,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mere{\alpha&HFF&}ka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.00,0:00:48.05,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat merek{\alpha&HFF&}a. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.05,0:00:48.10,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka{\alpha&HFF&}. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.10,0:00:48.15,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka.{\alpha&HFF&} Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.15,0:00:48.25,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. S{\alpha&HFF&}urah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.25,0:00:48.30,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Su{\alpha&HFF&}rah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.30,0:00:48.35,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Sur{\alpha&HFF&}ah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.35,0:00:48.40,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Sura{\alpha&HFF&}h at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.40,0:00:48.45,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah{\alpha&HFF&} at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.45,0:00:48.55,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah a{\alpha&HFF&}t-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.55,0:00:48.60,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at{\alpha&HFF&}-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.60,0:00:48.65,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-{\alpha&HFF&}Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.65,0:00:48.70,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-T{\alpha&HFF&}aubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.70,0:00:48.75,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Ta{\alpha&HFF&}ubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.75,0:00:48.80,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Tau{\alpha&HFF&}bah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.80,0:00:48.85,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taub{\alpha&HFF&}ah, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Tauba{\alpha&HFF&}h, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.90,0:00:48.95,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah{\alpha&HFF&}, ayat seratus lapan belas.
+Dialogue: 0,0:00:48.95,0:00:49.00,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah,{\alpha&HFF&} ayat seratus lapan belas.
+Dialogue: 0,0:00:49.00,0:00:49.10,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, a{\alpha&HFF&}yat seratus lapan belas.
+Dialogue: 0,0:00:49.10,0:00:49.15,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ay{\alpha&HFF&}at seratus lapan belas.
+Dialogue: 0,0:00:49.15,0:00:49.20,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, aya{\alpha&HFF&}t seratus lapan belas.
+Dialogue: 0,0:00:49.20,0:00:49.25,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat{\alpha&HFF&} seratus lapan belas.
+Dialogue: 0,0:00:49.25,0:00:49.35,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat s{\alpha&HFF&}eratus lapan belas.
+Dialogue: 0,0:00:49.35,0:00:49.40,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat se{\alpha&HFF&}ratus lapan belas.
+Dialogue: 0,0:00:49.40,0:00:49.45,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat ser{\alpha&HFF&}atus lapan belas.
+Dialogue: 0,0:00:49.45,0:00:49.50,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat sera{\alpha&HFF&}tus lapan belas.
+Dialogue: 0,0:00:49.50,0:00:49.55,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat serat{\alpha&HFF&}us lapan belas.
+Dialogue: 0,0:00:49.55,0:00:49.60,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratu{\alpha&HFF&}s lapan belas.
+Dialogue: 0,0:00:49.60,0:00:49.65,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus{\alpha&HFF&} lapan belas.
+Dialogue: 0,0:00:49.65,0:00:49.75,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus l{\alpha&HFF&}apan belas.
+Dialogue: 0,0:00:49.75,0:00:49.80,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus la{\alpha&HFF&}pan belas.
+Dialogue: 0,0:00:49.80,0:00:49.85,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lap{\alpha&HFF&}an belas.
+Dialogue: 0,0:00:49.85,0:00:49.90,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapa{\alpha&HFF&}n belas.
+Dialogue: 0,0:00:49.90,0:00:49.95,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan{\alpha&HFF&} belas.
+Dialogue: 0,0:00:49.95,0:00:50.05,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan b{\alpha&HFF&}elas.
+Dialogue: 0,0:00:50.05,0:00:50.10,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan be{\alpha&HFF&}las.
+Dialogue: 0,0:00:50.10,0:00:50.15,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan bel{\alpha&HFF&}as.
+Dialogue: 0,0:00:50.15,0:00:50.20,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan bela{\alpha&HFF&}s.
+Dialogue: 0,0:00:50.20,0:00:50.25,Sub,,0,0,0,,Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas{\alpha&HFF&}.
+Dialogue: 0,0:00:50.25,0:00:53.47,Sub,,0,0,0,,{\fad(0,180)}Dan terhadap tiga orang yang ditinggalkan, Allah menerima taubat mereka. Surah at-Taubah, ayat seratus lapan belas.
+Dialogue: 0,0:00:54.35,0:00:54.40,Sub,,0,0,0,,K{\alpha&HFF&}ejujuran menyelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:54.40,0:00:54.45,Sub,,0,0,0,,Ke{\alpha&HFF&}jujuran menyelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:54.45,0:00:54.50,Sub,,0,0,0,,Kej{\alpha&HFF&}ujuran menyelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:54.50,0:00:54.55,Sub,,0,0,0,,Keju{\alpha&HFF&}juran menyelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:54.55,0:00:54.60,Sub,,0,0,0,,Kejuj{\alpha&HFF&}uran menyelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:54.60,0:00:54.65,Sub,,0,0,0,,Kejuju{\alpha&HFF&}ran menyelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:54.65,0:00:54.69,Sub,,0,0,0,,Kejujur{\alpha&HFF&}an menyelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:54.69,0:00:54.74,Sub,,0,0,0,,Kejujura{\alpha&HFF&}n menyelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:54.74,0:00:54.79,Sub,,0,0,0,,Kejujuran{\alpha&HFF&} menyelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:54.79,0:00:54.89,Sub,,0,0,0,,Kejujuran m{\alpha&HFF&}enyelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:54.89,0:00:54.94,Sub,,0,0,0,,Kejujuran me{\alpha&HFF&}nyelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:54.94,0:00:54.99,Sub,,0,0,0,,Kejujuran men{\alpha&HFF&}yelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:54.99,0:00:55.04,Sub,,0,0,0,,Kejujuran meny{\alpha&HFF&}elamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:55.04,0:00:55.09,Sub,,0,0,0,,Kejujuran menye{\alpha&HFF&}lamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:55.09,0:00:55.14,Sub,,0,0,0,,Kejujuran menyel{\alpha&HFF&}amatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:55.14,0:00:55.19,Sub,,0,0,0,,Kejujuran menyela{\alpha&HFF&}matkan, walaupun terasa pahit.
+Dialogue: 0,0:00:55.19,0:00:55.24,Sub,,0,0,0,,Kejujuran menyelam{\alpha&HFF&}atkan, walaupun terasa pahit.
+Dialogue: 0,0:00:55.24,0:00:55.29,Sub,,0,0,0,,Kejujuran menyelama{\alpha&HFF&}tkan, walaupun terasa pahit.
+Dialogue: 0,0:00:55.29,0:00:55.33,Sub,,0,0,0,,Kejujuran menyelamat{\alpha&HFF&}kan, walaupun terasa pahit.
+Dialogue: 0,0:00:55.33,0:00:55.38,Sub,,0,0,0,,Kejujuran menyelamatk{\alpha&HFF&}an, walaupun terasa pahit.
+Dialogue: 0,0:00:55.38,0:00:55.43,Sub,,0,0,0,,Kejujuran menyelamatka{\alpha&HFF&}n, walaupun terasa pahit.
+Dialogue: 0,0:00:55.43,0:00:55.48,Sub,,0,0,0,,Kejujuran menyelamatkan{\alpha&HFF&}, walaupun terasa pahit.
+Dialogue: 0,0:00:55.48,0:00:55.53,Sub,,0,0,0,,Kejujuran menyelamatkan,{\alpha&HFF&} walaupun terasa pahit.
+Dialogue: 0,0:00:55.53,0:00:55.63,Sub,,0,0,0,,Kejujuran menyelamatkan, w{\alpha&HFF&}alaupun terasa pahit.
+Dialogue: 0,0:00:55.63,0:00:55.68,Sub,,0,0,0,,Kejujuran menyelamatkan, wa{\alpha&HFF&}laupun terasa pahit.
+Dialogue: 0,0:00:55.68,0:00:55.73,Sub,,0,0,0,,Kejujuran menyelamatkan, wal{\alpha&HFF&}aupun terasa pahit.
+Dialogue: 0,0:00:55.73,0:00:55.78,Sub,,0,0,0,,Kejujuran menyelamatkan, wala{\alpha&HFF&}upun terasa pahit.
+Dialogue: 0,0:00:55.78,0:00:55.83,Sub,,0,0,0,,Kejujuran menyelamatkan, walau{\alpha&HFF&}pun terasa pahit.
+Dialogue: 0,0:00:55.83,0:00:55.88,Sub,,0,0,0,,Kejujuran menyelamatkan, walaup{\alpha&HFF&}un terasa pahit.
+Dialogue: 0,0:00:55.88,0:00:55.93,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupu{\alpha&HFF&}n terasa pahit.
+Dialogue: 0,0:00:55.93,0:00:55.97,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupun{\alpha&HFF&} terasa pahit.
+Dialogue: 0,0:00:55.97,0:00:56.07,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupun t{\alpha&HFF&}erasa pahit.
+Dialogue: 0,0:00:56.07,0:00:56.12,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupun te{\alpha&HFF&}rasa pahit.
+Dialogue: 0,0:00:56.12,0:00:56.17,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupun ter{\alpha&HFF&}asa pahit.
+Dialogue: 0,0:00:56.17,0:00:56.22,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupun tera{\alpha&HFF&}sa pahit.
+Dialogue: 0,0:00:56.22,0:00:56.27,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupun teras{\alpha&HFF&}a pahit.
+Dialogue: 0,0:00:56.27,0:00:56.32,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupun terasa{\alpha&HFF&} pahit.
+Dialogue: 0,0:00:56.32,0:00:56.42,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupun terasa p{\alpha&HFF&}ahit.
+Dialogue: 0,0:00:56.42,0:00:56.47,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupun terasa pa{\alpha&HFF&}hit.
+Dialogue: 0,0:00:56.47,0:00:56.52,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupun terasa pah{\alpha&HFF&}it.
+Dialogue: 0,0:00:56.52,0:00:56.57,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupun terasa pahi{\alpha&HFF&}t.
+Dialogue: 0,0:00:56.57,0:00:56.61,Sub,,0,0,0,,Kejujuran menyelamatkan, walaupun terasa pahit{\alpha&HFF&}.
+Dialogue: 0,0:00:56.61,0:00:58.46,Sub,,0,0,0,,{\fad(0,180)}Kejujuran menyelamatkan, walaupun terasa pahit.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

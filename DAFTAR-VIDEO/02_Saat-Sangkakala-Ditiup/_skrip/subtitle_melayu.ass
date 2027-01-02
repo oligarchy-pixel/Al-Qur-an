@@ -1,0 +1,1199 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,50,&H00FFFFFF,&H00FFFFFF,&H50000000,&H78000000,0,0,0,0,100,100,0,0,1,3.2,2,2,100,100,130,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.05,Sub,,0,0,0,,D{\alpha&HFF&}unia yang kita kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.05,0:00:00.10,Sub,,0,0,0,,Du{\alpha&HFF&}nia yang kita kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,Dun{\alpha&HFF&}ia yang kita kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Duni{\alpha&HFF&}a yang kita kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.20,0:00:00.25,Sub,,0,0,0,,Dunia{\alpha&HFF&} yang kita kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.25,0:00:00.35,Sub,,0,0,0,,Dunia y{\alpha&HFF&}ang kita kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.35,0:00:00.40,Sub,,0,0,0,,Dunia ya{\alpha&HFF&}ng kita kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.40,0:00:00.45,Sub,,0,0,0,,Dunia yan{\alpha&HFF&}g kita kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.45,0:00:00.50,Sub,,0,0,0,,Dunia yang{\alpha&HFF&} kita kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.50,0:00:00.60,Sub,,0,0,0,,Dunia yang k{\alpha&HFF&}ita kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.60,0:00:00.65,Sub,,0,0,0,,Dunia yang ki{\alpha&HFF&}ta kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.65,0:00:00.70,Sub,,0,0,0,,Dunia yang kit{\alpha&HFF&}a kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Dunia yang kita{\alpha&HFF&} kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.75,0:00:00.85,Sub,,0,0,0,,Dunia yang kita k{\alpha&HFF&}enal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Dunia yang kita ke{\alpha&HFF&}nal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.90,0:00:00.95,Sub,,0,0,0,,Dunia yang kita ken{\alpha&HFF&}al ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:00.95,0:00:01.00,Sub,,0,0,0,,Dunia yang kita kena{\alpha&HFF&}l ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:01.00,0:00:01.05,Sub,,0,0,0,,Dunia yang kita kenal{\alpha&HFF&} ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:01.05,0:00:01.15,Sub,,0,0,0,,Dunia yang kita kenal i{\alpha&HFF&}ni, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:01.15,0:00:01.20,Sub,,0,0,0,,Dunia yang kita kenal in{\alpha&HFF&}i, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:01.20,0:00:01.25,Sub,,0,0,0,,Dunia yang kita kenal ini{\alpha&HFF&}, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:01.25,0:00:01.30,Sub,,0,0,0,,Dunia yang kita kenal ini,{\alpha&HFF&} suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:01.30,0:00:01.40,Sub,,0,0,0,,Dunia yang kita kenal ini, s{\alpha&HFF&}uatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:01.40,0:00:01.45,Sub,,0,0,0,,Dunia yang kita kenal ini, su{\alpha&HFF&}atu hari akan menjadi sunyi,
+Dialogue: 0,0:00:01.45,0:00:01.50,Sub,,0,0,0,,Dunia yang kita kenal ini, sua{\alpha&HFF&}tu hari akan menjadi sunyi,
+Dialogue: 0,0:00:01.50,0:00:01.55,Sub,,0,0,0,,Dunia yang kita kenal ini, suat{\alpha&HFF&}u hari akan menjadi sunyi,
+Dialogue: 0,0:00:01.55,0:00:01.60,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu{\alpha&HFF&} hari akan menjadi sunyi,
+Dialogue: 0,0:00:01.60,0:00:01.70,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu h{\alpha&HFF&}ari akan menjadi sunyi,
+Dialogue: 0,0:00:01.70,0:00:01.75,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu ha{\alpha&HFF&}ri akan menjadi sunyi,
+Dialogue: 0,0:00:01.75,0:00:01.80,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu har{\alpha&HFF&}i akan menjadi sunyi,
+Dialogue: 0,0:00:01.80,0:00:01.85,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari{\alpha&HFF&} akan menjadi sunyi,
+Dialogue: 0,0:00:01.85,0:00:01.95,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari a{\alpha&HFF&}kan menjadi sunyi,
+Dialogue: 0,0:00:01.95,0:00:02.00,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari ak{\alpha&HFF&}an menjadi sunyi,
+Dialogue: 0,0:00:02.00,0:00:02.05,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari aka{\alpha&HFF&}n menjadi sunyi,
+Dialogue: 0,0:00:02.05,0:00:02.10,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan{\alpha&HFF&} menjadi sunyi,
+Dialogue: 0,0:00:02.10,0:00:02.20,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan m{\alpha&HFF&}enjadi sunyi,
+Dialogue: 0,0:00:02.20,0:00:02.25,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan me{\alpha&HFF&}njadi sunyi,
+Dialogue: 0,0:00:02.25,0:00:02.30,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan men{\alpha&HFF&}jadi sunyi,
+Dialogue: 0,0:00:02.30,0:00:02.35,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan menj{\alpha&HFF&}adi sunyi,
+Dialogue: 0,0:00:02.35,0:00:02.40,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan menja{\alpha&HFF&}di sunyi,
+Dialogue: 0,0:00:02.40,0:00:02.45,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan menjad{\alpha&HFF&}i sunyi,
+Dialogue: 0,0:00:02.45,0:00:02.50,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan menjadi{\alpha&HFF&} sunyi,
+Dialogue: 0,0:00:02.50,0:00:02.60,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan menjadi s{\alpha&HFF&}unyi,
+Dialogue: 0,0:00:02.60,0:00:02.65,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan menjadi su{\alpha&HFF&}nyi,
+Dialogue: 0,0:00:02.65,0:00:02.70,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan menjadi sun{\alpha&HFF&}yi,
+Dialogue: 0,0:00:02.70,0:00:02.75,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan menjadi suny{\alpha&HFF&}i,
+Dialogue: 0,0:00:02.75,0:00:02.80,Sub,,0,0,0,,Dunia yang kita kenal ini, suatu hari akan menjadi sunyi{\alpha&HFF&},
+Dialogue: 0,0:00:02.80,0:00:05.18,Sub,,0,0,0,,{\fad(0,180)}Dunia yang kita kenal ini, suatu hari akan menjadi sunyi,
+Dialogue: 0,0:00:05.17,0:00:05.22,Sub,,0,0,0,,c{\alpha&HFF&}ahaya akan padam,
+Dialogue: 0,0:00:05.22,0:00:05.27,Sub,,0,0,0,,ca{\alpha&HFF&}haya akan padam,
+Dialogue: 0,0:00:05.27,0:00:05.32,Sub,,0,0,0,,cah{\alpha&HFF&}aya akan padam,
+Dialogue: 0,0:00:05.32,0:00:05.37,Sub,,0,0,0,,caha{\alpha&HFF&}ya akan padam,
+Dialogue: 0,0:00:05.37,0:00:05.42,Sub,,0,0,0,,cahay{\alpha&HFF&}a akan padam,
+Dialogue: 0,0:00:05.42,0:00:05.47,Sub,,0,0,0,,cahaya{\alpha&HFF&} akan padam,
+Dialogue: 0,0:00:05.47,0:00:05.57,Sub,,0,0,0,,cahaya a{\alpha&HFF&}kan padam,
+Dialogue: 0,0:00:05.57,0:00:05.62,Sub,,0,0,0,,cahaya ak{\alpha&HFF&}an padam,
+Dialogue: 0,0:00:05.62,0:00:05.67,Sub,,0,0,0,,cahaya aka{\alpha&HFF&}n padam,
+Dialogue: 0,0:00:05.67,0:00:05.72,Sub,,0,0,0,,cahaya akan{\alpha&HFF&} padam,
+Dialogue: 0,0:00:05.72,0:00:05.82,Sub,,0,0,0,,cahaya akan p{\alpha&HFF&}adam,
+Dialogue: 0,0:00:05.82,0:00:05.87,Sub,,0,0,0,,cahaya akan pa{\alpha&HFF&}dam,
+Dialogue: 0,0:00:05.87,0:00:05.92,Sub,,0,0,0,,cahaya akan pad{\alpha&HFF&}am,
+Dialogue: 0,0:00:05.92,0:00:05.97,Sub,,0,0,0,,cahaya akan pada{\alpha&HFF&}m,
+Dialogue: 0,0:00:05.97,0:00:06.02,Sub,,0,0,0,,cahaya akan padam{\alpha&HFF&},
+Dialogue: 0,0:00:06.02,0:00:07.58,Sub,,0,0,0,,{\fad(0,180)}cahaya akan padam,
+Dialogue: 0,0:00:07.57,0:00:07.62,Sub,,0,0,0,,y{\alpha&HFF&}ang biasa akan hilang,
+Dialogue: 0,0:00:07.62,0:00:07.67,Sub,,0,0,0,,ya{\alpha&HFF&}ng biasa akan hilang,
+Dialogue: 0,0:00:07.67,0:00:07.72,Sub,,0,0,0,,yan{\alpha&HFF&}g biasa akan hilang,
+Dialogue: 0,0:00:07.72,0:00:07.77,Sub,,0,0,0,,yang{\alpha&HFF&} biasa akan hilang,
+Dialogue: 0,0:00:07.77,0:00:07.87,Sub,,0,0,0,,yang b{\alpha&HFF&}iasa akan hilang,
+Dialogue: 0,0:00:07.87,0:00:07.92,Sub,,0,0,0,,yang bi{\alpha&HFF&}asa akan hilang,
+Dialogue: 0,0:00:07.92,0:00:07.97,Sub,,0,0,0,,yang bia{\alpha&HFF&}sa akan hilang,
+Dialogue: 0,0:00:07.97,0:00:08.02,Sub,,0,0,0,,yang bias{\alpha&HFF&}a akan hilang,
+Dialogue: 0,0:00:08.02,0:00:08.07,Sub,,0,0,0,,yang biasa{\alpha&HFF&} akan hilang,
+Dialogue: 0,0:00:08.07,0:00:08.17,Sub,,0,0,0,,yang biasa a{\alpha&HFF&}kan hilang,
+Dialogue: 0,0:00:08.17,0:00:08.22,Sub,,0,0,0,,yang biasa ak{\alpha&HFF&}an hilang,
+Dialogue: 0,0:00:08.22,0:00:08.27,Sub,,0,0,0,,yang biasa aka{\alpha&HFF&}n hilang,
+Dialogue: 0,0:00:08.27,0:00:08.32,Sub,,0,0,0,,yang biasa akan{\alpha&HFF&} hilang,
+Dialogue: 0,0:00:08.32,0:00:08.42,Sub,,0,0,0,,yang biasa akan h{\alpha&HFF&}ilang,
+Dialogue: 0,0:00:08.42,0:00:08.47,Sub,,0,0,0,,yang biasa akan hi{\alpha&HFF&}lang,
+Dialogue: 0,0:00:08.47,0:00:08.52,Sub,,0,0,0,,yang biasa akan hil{\alpha&HFF&}ang,
+Dialogue: 0,0:00:08.52,0:00:08.57,Sub,,0,0,0,,yang biasa akan hila{\alpha&HFF&}ng,
+Dialogue: 0,0:00:08.57,0:00:08.62,Sub,,0,0,0,,yang biasa akan hilan{\alpha&HFF&}g,
+Dialogue: 0,0:00:08.62,0:00:08.67,Sub,,0,0,0,,yang biasa akan hilang{\alpha&HFF&},
+Dialogue: 0,0:00:08.67,0:00:10.18,Sub,,0,0,0,,{\fad(0,180)}yang biasa akan hilang,
+Dialogue: 0,0:00:10.17,0:00:10.22,Sub,,0,0,0,,d{\alpha&HFF&}an setiap jiwa akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.22,0:00:10.27,Sub,,0,0,0,,da{\alpha&HFF&}n setiap jiwa akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.27,0:00:10.32,Sub,,0,0,0,,dan{\alpha&HFF&} setiap jiwa akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.32,0:00:10.42,Sub,,0,0,0,,dan s{\alpha&HFF&}etiap jiwa akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.42,0:00:10.47,Sub,,0,0,0,,dan se{\alpha&HFF&}tiap jiwa akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.47,0:00:10.52,Sub,,0,0,0,,dan set{\alpha&HFF&}iap jiwa akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.52,0:00:10.57,Sub,,0,0,0,,dan seti{\alpha&HFF&}ap jiwa akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.57,0:00:10.62,Sub,,0,0,0,,dan setia{\alpha&HFF&}p jiwa akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.62,0:00:10.67,Sub,,0,0,0,,dan setiap{\alpha&HFF&} jiwa akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.67,0:00:10.77,Sub,,0,0,0,,dan setiap j{\alpha&HFF&}iwa akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.77,0:00:10.82,Sub,,0,0,0,,dan setiap ji{\alpha&HFF&}wa akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.82,0:00:10.87,Sub,,0,0,0,,dan setiap jiw{\alpha&HFF&}a akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.87,0:00:10.92,Sub,,0,0,0,,dan setiap jiwa{\alpha&HFF&} akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:10.92,0:00:11.02,Sub,,0,0,0,,dan setiap jiwa a{\alpha&HFF&}kan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:11.02,0:00:11.07,Sub,,0,0,0,,dan setiap jiwa ak{\alpha&HFF&}an menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:11.07,0:00:11.12,Sub,,0,0,0,,dan setiap jiwa aka{\alpha&HFF&}n menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:11.12,0:00:11.17,Sub,,0,0,0,,dan setiap jiwa akan{\alpha&HFF&} menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:11.17,0:00:11.27,Sub,,0,0,0,,dan setiap jiwa akan m{\alpha&HFF&}enghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:11.27,0:00:11.32,Sub,,0,0,0,,dan setiap jiwa akan me{\alpha&HFF&}nghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:11.32,0:00:11.37,Sub,,0,0,0,,dan setiap jiwa akan men{\alpha&HFF&}ghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:11.37,0:00:11.42,Sub,,0,0,0,,dan setiap jiwa akan meng{\alpha&HFF&}hadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:11.42,0:00:11.47,Sub,,0,0,0,,dan setiap jiwa akan mengh{\alpha&HFF&}adapi janji yang sentiasa benar.
+Dialogue: 0,0:00:11.47,0:00:11.52,Sub,,0,0,0,,dan setiap jiwa akan mengha{\alpha&HFF&}dapi janji yang sentiasa benar.
+Dialogue: 0,0:00:11.52,0:00:11.57,Sub,,0,0,0,,dan setiap jiwa akan menghad{\alpha&HFF&}api janji yang sentiasa benar.
+Dialogue: 0,0:00:11.57,0:00:11.62,Sub,,0,0,0,,dan setiap jiwa akan menghada{\alpha&HFF&}pi janji yang sentiasa benar.
+Dialogue: 0,0:00:11.62,0:00:11.67,Sub,,0,0,0,,dan setiap jiwa akan menghadap{\alpha&HFF&}i janji yang sentiasa benar.
+Dialogue: 0,0:00:11.67,0:00:11.72,Sub,,0,0,0,,dan setiap jiwa akan menghadapi{\alpha&HFF&} janji yang sentiasa benar.
+Dialogue: 0,0:00:11.72,0:00:11.82,Sub,,0,0,0,,dan setiap jiwa akan menghadapi j{\alpha&HFF&}anji yang sentiasa benar.
+Dialogue: 0,0:00:11.82,0:00:11.87,Sub,,0,0,0,,dan setiap jiwa akan menghadapi ja{\alpha&HFF&}nji yang sentiasa benar.
+Dialogue: 0,0:00:11.87,0:00:11.92,Sub,,0,0,0,,dan setiap jiwa akan menghadapi jan{\alpha&HFF&}ji yang sentiasa benar.
+Dialogue: 0,0:00:11.92,0:00:11.97,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janj{\alpha&HFF&}i yang sentiasa benar.
+Dialogue: 0,0:00:11.97,0:00:12.02,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji{\alpha&HFF&} yang sentiasa benar.
+Dialogue: 0,0:00:12.02,0:00:12.12,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji y{\alpha&HFF&}ang sentiasa benar.
+Dialogue: 0,0:00:12.12,0:00:12.17,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji ya{\alpha&HFF&}ng sentiasa benar.
+Dialogue: 0,0:00:12.17,0:00:12.22,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yan{\alpha&HFF&}g sentiasa benar.
+Dialogue: 0,0:00:12.22,0:00:12.27,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang{\alpha&HFF&} sentiasa benar.
+Dialogue: 0,0:00:12.27,0:00:12.37,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang s{\alpha&HFF&}entiasa benar.
+Dialogue: 0,0:00:12.37,0:00:12.42,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang se{\alpha&HFF&}ntiasa benar.
+Dialogue: 0,0:00:12.42,0:00:12.47,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang sen{\alpha&HFF&}tiasa benar.
+Dialogue: 0,0:00:12.47,0:00:12.52,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang sent{\alpha&HFF&}iasa benar.
+Dialogue: 0,0:00:12.52,0:00:12.57,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang senti{\alpha&HFF&}asa benar.
+Dialogue: 0,0:00:12.57,0:00:12.62,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang sentia{\alpha&HFF&}sa benar.
+Dialogue: 0,0:00:12.62,0:00:12.67,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang sentias{\alpha&HFF&}a benar.
+Dialogue: 0,0:00:12.67,0:00:12.72,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang sentiasa{\alpha&HFF&} benar.
+Dialogue: 0,0:00:12.72,0:00:12.82,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang sentiasa b{\alpha&HFF&}enar.
+Dialogue: 0,0:00:12.82,0:00:12.87,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang sentiasa be{\alpha&HFF&}nar.
+Dialogue: 0,0:00:12.87,0:00:12.92,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang sentiasa ben{\alpha&HFF&}ar.
+Dialogue: 0,0:00:12.92,0:00:12.97,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang sentiasa bena{\alpha&HFF&}r.
+Dialogue: 0,0:00:12.97,0:00:13.02,Sub,,0,0,0,,dan setiap jiwa akan menghadapi janji yang sentiasa benar{\alpha&HFF&}.
+Dialogue: 0,0:00:13.02,0:00:16.20,Sub,,0,0,0,,{\fad(0,180)}dan setiap jiwa akan menghadapi janji yang sentiasa benar.
+Dialogue: 0,0:00:16.19,0:00:16.24,Sub,,0,0,0,,L{\alpha&HFF&}alu sangkakala ditiup,
+Dialogue: 0,0:00:16.24,0:00:16.29,Sub,,0,0,0,,La{\alpha&HFF&}lu sangkakala ditiup,
+Dialogue: 0,0:00:16.29,0:00:16.34,Sub,,0,0,0,,Lal{\alpha&HFF&}u sangkakala ditiup,
+Dialogue: 0,0:00:16.34,0:00:16.39,Sub,,0,0,0,,Lalu{\alpha&HFF&} sangkakala ditiup,
+Dialogue: 0,0:00:16.39,0:00:16.49,Sub,,0,0,0,,Lalu s{\alpha&HFF&}angkakala ditiup,
+Dialogue: 0,0:00:16.49,0:00:16.54,Sub,,0,0,0,,Lalu sa{\alpha&HFF&}ngkakala ditiup,
+Dialogue: 0,0:00:16.54,0:00:16.59,Sub,,0,0,0,,Lalu san{\alpha&HFF&}gkakala ditiup,
+Dialogue: 0,0:00:16.59,0:00:16.64,Sub,,0,0,0,,Lalu sang{\alpha&HFF&}kakala ditiup,
+Dialogue: 0,0:00:16.64,0:00:16.69,Sub,,0,0,0,,Lalu sangk{\alpha&HFF&}akala ditiup,
+Dialogue: 0,0:00:16.69,0:00:16.74,Sub,,0,0,0,,Lalu sangka{\alpha&HFF&}kala ditiup,
+Dialogue: 0,0:00:16.74,0:00:16.79,Sub,,0,0,0,,Lalu sangkak{\alpha&HFF&}ala ditiup,
+Dialogue: 0,0:00:16.79,0:00:16.84,Sub,,0,0,0,,Lalu sangkaka{\alpha&HFF&}la ditiup,
+Dialogue: 0,0:00:16.84,0:00:16.89,Sub,,0,0,0,,Lalu sangkakal{\alpha&HFF&}a ditiup,
+Dialogue: 0,0:00:16.89,0:00:16.94,Sub,,0,0,0,,Lalu sangkakala{\alpha&HFF&} ditiup,
+Dialogue: 0,0:00:16.94,0:00:17.04,Sub,,0,0,0,,Lalu sangkakala d{\alpha&HFF&}itiup,
+Dialogue: 0,0:00:17.04,0:00:17.09,Sub,,0,0,0,,Lalu sangkakala di{\alpha&HFF&}tiup,
+Dialogue: 0,0:00:17.09,0:00:17.14,Sub,,0,0,0,,Lalu sangkakala dit{\alpha&HFF&}iup,
+Dialogue: 0,0:00:17.14,0:00:17.19,Sub,,0,0,0,,Lalu sangkakala diti{\alpha&HFF&}up,
+Dialogue: 0,0:00:17.19,0:00:17.24,Sub,,0,0,0,,Lalu sangkakala ditiu{\alpha&HFF&}p,
+Dialogue: 0,0:00:17.24,0:00:17.29,Sub,,0,0,0,,Lalu sangkakala ditiup{\alpha&HFF&},
+Dialogue: 0,0:00:17.29,0:00:18.96,Sub,,0,0,0,,{\fad(0,180)}Lalu sangkakala ditiup,
+Dialogue: 0,0:00:18.95,0:00:19.00,Sub,,0,0,0,,l{\alpha&HFF&}angit dan bumi bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.00,0:00:19.05,Sub,,0,0,0,,la{\alpha&HFF&}ngit dan bumi bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.05,0:00:19.10,Sub,,0,0,0,,lan{\alpha&HFF&}git dan bumi bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.10,0:00:19.15,Sub,,0,0,0,,lang{\alpha&HFF&}it dan bumi bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.15,0:00:19.20,Sub,,0,0,0,,langi{\alpha&HFF&}t dan bumi bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.20,0:00:19.25,Sub,,0,0,0,,langit{\alpha&HFF&} dan bumi bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.25,0:00:19.35,Sub,,0,0,0,,langit d{\alpha&HFF&}an bumi bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.35,0:00:19.40,Sub,,0,0,0,,langit da{\alpha&HFF&}n bumi bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.40,0:00:19.45,Sub,,0,0,0,,langit dan{\alpha&HFF&} bumi bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.45,0:00:19.55,Sub,,0,0,0,,langit dan b{\alpha&HFF&}umi bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.55,0:00:19.60,Sub,,0,0,0,,langit dan bu{\alpha&HFF&}mi bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.60,0:00:19.65,Sub,,0,0,0,,langit dan bum{\alpha&HFF&}i bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.65,0:00:19.70,Sub,,0,0,0,,langit dan bumi{\alpha&HFF&} bergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.70,0:00:19.80,Sub,,0,0,0,,langit dan bumi b{\alpha&HFF&}ergegar dengan perintah Allah.
+Dialogue: 0,0:00:19.80,0:00:19.85,Sub,,0,0,0,,langit dan bumi be{\alpha&HFF&}rgegar dengan perintah Allah.
+Dialogue: 0,0:00:19.85,0:00:19.90,Sub,,0,0,0,,langit dan bumi ber{\alpha&HFF&}gegar dengan perintah Allah.
+Dialogue: 0,0:00:19.90,0:00:19.95,Sub,,0,0,0,,langit dan bumi berg{\alpha&HFF&}egar dengan perintah Allah.
+Dialogue: 0,0:00:19.95,0:00:20.00,Sub,,0,0,0,,langit dan bumi berge{\alpha&HFF&}gar dengan perintah Allah.
+Dialogue: 0,0:00:20.00,0:00:20.05,Sub,,0,0,0,,langit dan bumi bergeg{\alpha&HFF&}ar dengan perintah Allah.
+Dialogue: 0,0:00:20.05,0:00:20.10,Sub,,0,0,0,,langit dan bumi bergega{\alpha&HFF&}r dengan perintah Allah.
+Dialogue: 0,0:00:20.10,0:00:20.15,Sub,,0,0,0,,langit dan bumi bergegar{\alpha&HFF&} dengan perintah Allah.
+Dialogue: 0,0:00:20.15,0:00:20.25,Sub,,0,0,0,,langit dan bumi bergegar d{\alpha&HFF&}engan perintah Allah.
+Dialogue: 0,0:00:20.25,0:00:20.30,Sub,,0,0,0,,langit dan bumi bergegar de{\alpha&HFF&}ngan perintah Allah.
+Dialogue: 0,0:00:20.30,0:00:20.35,Sub,,0,0,0,,langit dan bumi bergegar den{\alpha&HFF&}gan perintah Allah.
+Dialogue: 0,0:00:20.35,0:00:20.40,Sub,,0,0,0,,langit dan bumi bergegar deng{\alpha&HFF&}an perintah Allah.
+Dialogue: 0,0:00:20.40,0:00:20.45,Sub,,0,0,0,,langit dan bumi bergegar denga{\alpha&HFF&}n perintah Allah.
+Dialogue: 0,0:00:20.45,0:00:20.50,Sub,,0,0,0,,langit dan bumi bergegar dengan{\alpha&HFF&} perintah Allah.
+Dialogue: 0,0:00:20.50,0:00:20.60,Sub,,0,0,0,,langit dan bumi bergegar dengan p{\alpha&HFF&}erintah Allah.
+Dialogue: 0,0:00:20.60,0:00:20.65,Sub,,0,0,0,,langit dan bumi bergegar dengan pe{\alpha&HFF&}rintah Allah.
+Dialogue: 0,0:00:20.65,0:00:20.70,Sub,,0,0,0,,langit dan bumi bergegar dengan per{\alpha&HFF&}intah Allah.
+Dialogue: 0,0:00:20.70,0:00:20.75,Sub,,0,0,0,,langit dan bumi bergegar dengan peri{\alpha&HFF&}ntah Allah.
+Dialogue: 0,0:00:20.75,0:00:20.80,Sub,,0,0,0,,langit dan bumi bergegar dengan perin{\alpha&HFF&}tah Allah.
+Dialogue: 0,0:00:20.80,0:00:20.85,Sub,,0,0,0,,langit dan bumi bergegar dengan perint{\alpha&HFF&}ah Allah.
+Dialogue: 0,0:00:20.85,0:00:20.90,Sub,,0,0,0,,langit dan bumi bergegar dengan perinta{\alpha&HFF&}h Allah.
+Dialogue: 0,0:00:20.90,0:00:20.95,Sub,,0,0,0,,langit dan bumi bergegar dengan perintah{\alpha&HFF&} Allah.
+Dialogue: 0,0:00:20.95,0:00:21.05,Sub,,0,0,0,,langit dan bumi bergegar dengan perintah A{\alpha&HFF&}llah.
+Dialogue: 0,0:00:21.05,0:00:21.10,Sub,,0,0,0,,langit dan bumi bergegar dengan perintah Al{\alpha&HFF&}lah.
+Dialogue: 0,0:00:21.10,0:00:21.15,Sub,,0,0,0,,langit dan bumi bergegar dengan perintah All{\alpha&HFF&}ah.
+Dialogue: 0,0:00:21.15,0:00:21.20,Sub,,0,0,0,,langit dan bumi bergegar dengan perintah Alla{\alpha&HFF&}h.
+Dialogue: 0,0:00:21.20,0:00:21.25,Sub,,0,0,0,,langit dan bumi bergegar dengan perintah Allah{\alpha&HFF&}.
+Dialogue: 0,0:00:21.25,0:00:23.42,Sub,,0,0,0,,{\fad(0,180)}langit dan bumi bergegar dengan perintah Allah.
+Dialogue: 0,0:00:23.41,0:00:23.46,Sub,,0,0,0,,S{\alpha&HFF&}emuanya rebah tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:23.46,0:00:23.51,Sub,,0,0,0,,Se{\alpha&HFF&}muanya rebah tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:23.51,0:00:23.56,Sub,,0,0,0,,Sem{\alpha&HFF&}uanya rebah tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:23.56,0:00:23.61,Sub,,0,0,0,,Semu{\alpha&HFF&}anya rebah tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:23.61,0:00:23.66,Sub,,0,0,0,,Semua{\alpha&HFF&}nya rebah tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:23.66,0:00:23.70,Sub,,0,0,0,,Semuan{\alpha&HFF&}ya rebah tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:23.70,0:00:23.75,Sub,,0,0,0,,Semuany{\alpha&HFF&}a rebah tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:23.75,0:00:23.80,Sub,,0,0,0,,Semuanya{\alpha&HFF&} rebah tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:23.80,0:00:23.90,Sub,,0,0,0,,Semuanya r{\alpha&HFF&}ebah tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:23.90,0:00:23.95,Sub,,0,0,0,,Semuanya re{\alpha&HFF&}bah tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:23.95,0:00:24.00,Sub,,0,0,0,,Semuanya reb{\alpha&HFF&}ah tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.00,0:00:24.05,Sub,,0,0,0,,Semuanya reba{\alpha&HFF&}h tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.05,0:00:24.10,Sub,,0,0,0,,Semuanya rebah{\alpha&HFF&} tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.10,0:00:24.20,Sub,,0,0,0,,Semuanya rebah t{\alpha&HFF&}idak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.20,0:00:24.24,Sub,,0,0,0,,Semuanya rebah ti{\alpha&HFF&}dak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.24,0:00:24.29,Sub,,0,0,0,,Semuanya rebah tid{\alpha&HFF&}ak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.29,0:00:24.34,Sub,,0,0,0,,Semuanya rebah tida{\alpha&HFF&}k bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.34,0:00:24.39,Sub,,0,0,0,,Semuanya rebah tidak{\alpha&HFF&} bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.39,0:00:24.49,Sub,,0,0,0,,Semuanya rebah tidak b{\alpha&HFF&}ermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.49,0:00:24.54,Sub,,0,0,0,,Semuanya rebah tidak be{\alpha&HFF&}rmaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.54,0:00:24.59,Sub,,0,0,0,,Semuanya rebah tidak ber{\alpha&HFF&}maya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.59,0:00:24.64,Sub,,0,0,0,,Semuanya rebah tidak berm{\alpha&HFF&}aya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.64,0:00:24.69,Sub,,0,0,0,,Semuanya rebah tidak berma{\alpha&HFF&}ya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.69,0:00:24.74,Sub,,0,0,0,,Semuanya rebah tidak bermay{\alpha&HFF&}a, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.74,0:00:24.78,Sub,,0,0,0,,Semuanya rebah tidak bermaya{\alpha&HFF&}, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.78,0:00:24.83,Sub,,0,0,0,,Semuanya rebah tidak bermaya,{\alpha&HFF&} kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.83,0:00:24.93,Sub,,0,0,0,,Semuanya rebah tidak bermaya, k{\alpha&HFF&}ecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.93,0:00:24.98,Sub,,0,0,0,,Semuanya rebah tidak bermaya, ke{\alpha&HFF&}cuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:24.98,0:00:25.03,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kec{\alpha&HFF&}uali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:25.03,0:00:25.08,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecu{\alpha&HFF&}ali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:25.08,0:00:25.13,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecua{\alpha&HFF&}li sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:25.13,0:00:25.18,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecual{\alpha&HFF&}i sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:25.18,0:00:25.23,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali{\alpha&HFF&} sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:25.23,0:00:25.32,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali s{\alpha&HFF&}esiapa yang Allah kehendaki.
+Dialogue: 0,0:00:25.32,0:00:25.37,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali se{\alpha&HFF&}siapa yang Allah kehendaki.
+Dialogue: 0,0:00:25.37,0:00:25.42,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali ses{\alpha&HFF&}iapa yang Allah kehendaki.
+Dialogue: 0,0:00:25.42,0:00:25.47,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesi{\alpha&HFF&}apa yang Allah kehendaki.
+Dialogue: 0,0:00:25.47,0:00:25.52,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesia{\alpha&HFF&}pa yang Allah kehendaki.
+Dialogue: 0,0:00:25.52,0:00:25.57,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiap{\alpha&HFF&}a yang Allah kehendaki.
+Dialogue: 0,0:00:25.57,0:00:25.62,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa{\alpha&HFF&} yang Allah kehendaki.
+Dialogue: 0,0:00:25.62,0:00:25.72,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa y{\alpha&HFF&}ang Allah kehendaki.
+Dialogue: 0,0:00:25.72,0:00:25.77,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa ya{\alpha&HFF&}ng Allah kehendaki.
+Dialogue: 0,0:00:25.77,0:00:25.82,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yan{\alpha&HFF&}g Allah kehendaki.
+Dialogue: 0,0:00:25.82,0:00:25.86,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang{\alpha&HFF&} Allah kehendaki.
+Dialogue: 0,0:00:25.86,0:00:25.96,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang A{\alpha&HFF&}llah kehendaki.
+Dialogue: 0,0:00:25.96,0:00:26.01,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang Al{\alpha&HFF&}lah kehendaki.
+Dialogue: 0,0:00:26.01,0:00:26.06,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang All{\alpha&HFF&}ah kehendaki.
+Dialogue: 0,0:00:26.06,0:00:26.11,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang Alla{\alpha&HFF&}h kehendaki.
+Dialogue: 0,0:00:26.11,0:00:26.16,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang Allah{\alpha&HFF&} kehendaki.
+Dialogue: 0,0:00:26.16,0:00:26.26,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang Allah k{\alpha&HFF&}ehendaki.
+Dialogue: 0,0:00:26.26,0:00:26.31,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang Allah ke{\alpha&HFF&}hendaki.
+Dialogue: 0,0:00:26.31,0:00:26.36,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang Allah keh{\alpha&HFF&}endaki.
+Dialogue: 0,0:00:26.36,0:00:26.40,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang Allah kehe{\alpha&HFF&}ndaki.
+Dialogue: 0,0:00:26.40,0:00:26.45,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang Allah kehen{\alpha&HFF&}daki.
+Dialogue: 0,0:00:26.45,0:00:26.50,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang Allah kehend{\alpha&HFF&}aki.
+Dialogue: 0,0:00:26.50,0:00:26.55,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang Allah kehenda{\alpha&HFF&}ki.
+Dialogue: 0,0:00:26.55,0:00:26.60,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang Allah kehendak{\alpha&HFF&}i.
+Dialogue: 0,0:00:26.60,0:00:26.65,Sub,,0,0,0,,Semuanya rebah tidak bermaya, kecuali sesiapa yang Allah kehendaki{\alpha&HFF&}.
+Dialogue: 0,0:00:26.65,0:00:28.08,Sub,,0,0,0,,{\fad(0,180)}Semuanya rebah tidak bermaya, kecuali sesiapa yang Allah kehendaki.
+Dialogue: 0,0:00:28.07,0:00:28.12,Sub,,0,0,0,,D{\alpha&HFF&}unia yang kita kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.12,0:00:28.17,Sub,,0,0,0,,Du{\alpha&HFF&}nia yang kita kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.17,0:00:28.22,Sub,,0,0,0,,Dun{\alpha&HFF&}ia yang kita kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.22,0:00:28.27,Sub,,0,0,0,,Duni{\alpha&HFF&}a yang kita kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.27,0:00:28.32,Sub,,0,0,0,,Dunia{\alpha&HFF&} yang kita kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.32,0:00:28.42,Sub,,0,0,0,,Dunia y{\alpha&HFF&}ang kita kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.42,0:00:28.47,Sub,,0,0,0,,Dunia ya{\alpha&HFF&}ng kita kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.47,0:00:28.52,Sub,,0,0,0,,Dunia yan{\alpha&HFF&}g kita kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.52,0:00:28.57,Sub,,0,0,0,,Dunia yang{\alpha&HFF&} kita kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.57,0:00:28.67,Sub,,0,0,0,,Dunia yang k{\alpha&HFF&}ita kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.67,0:00:28.72,Sub,,0,0,0,,Dunia yang ki{\alpha&HFF&}ta kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.72,0:00:28.77,Sub,,0,0,0,,Dunia yang kit{\alpha&HFF&}a kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.77,0:00:28.82,Sub,,0,0,0,,Dunia yang kita{\alpha&HFF&} kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.82,0:00:28.92,Sub,,0,0,0,,Dunia yang kita k{\alpha&HFF&}enal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.92,0:00:28.97,Sub,,0,0,0,,Dunia yang kita ke{\alpha&HFF&}nal, tidak akan ada lagi.
+Dialogue: 0,0:00:28.97,0:00:29.02,Sub,,0,0,0,,Dunia yang kita ken{\alpha&HFF&}al, tidak akan ada lagi.
+Dialogue: 0,0:00:29.02,0:00:29.07,Sub,,0,0,0,,Dunia yang kita kena{\alpha&HFF&}l, tidak akan ada lagi.
+Dialogue: 0,0:00:29.07,0:00:29.12,Sub,,0,0,0,,Dunia yang kita kenal{\alpha&HFF&}, tidak akan ada lagi.
+Dialogue: 0,0:00:29.12,0:00:29.17,Sub,,0,0,0,,Dunia yang kita kenal,{\alpha&HFF&} tidak akan ada lagi.
+Dialogue: 0,0:00:29.17,0:00:29.27,Sub,,0,0,0,,Dunia yang kita kenal, t{\alpha&HFF&}idak akan ada lagi.
+Dialogue: 0,0:00:29.27,0:00:29.32,Sub,,0,0,0,,Dunia yang kita kenal, ti{\alpha&HFF&}dak akan ada lagi.
+Dialogue: 0,0:00:29.32,0:00:29.37,Sub,,0,0,0,,Dunia yang kita kenal, tid{\alpha&HFF&}ak akan ada lagi.
+Dialogue: 0,0:00:29.37,0:00:29.42,Sub,,0,0,0,,Dunia yang kita kenal, tida{\alpha&HFF&}k akan ada lagi.
+Dialogue: 0,0:00:29.42,0:00:29.47,Sub,,0,0,0,,Dunia yang kita kenal, tidak{\alpha&HFF&} akan ada lagi.
+Dialogue: 0,0:00:29.47,0:00:29.57,Sub,,0,0,0,,Dunia yang kita kenal, tidak a{\alpha&HFF&}kan ada lagi.
+Dialogue: 0,0:00:29.57,0:00:29.62,Sub,,0,0,0,,Dunia yang kita kenal, tidak ak{\alpha&HFF&}an ada lagi.
+Dialogue: 0,0:00:29.62,0:00:29.67,Sub,,0,0,0,,Dunia yang kita kenal, tidak aka{\alpha&HFF&}n ada lagi.
+Dialogue: 0,0:00:29.67,0:00:29.72,Sub,,0,0,0,,Dunia yang kita kenal, tidak akan{\alpha&HFF&} ada lagi.
+Dialogue: 0,0:00:29.72,0:00:29.82,Sub,,0,0,0,,Dunia yang kita kenal, tidak akan a{\alpha&HFF&}da lagi.
+Dialogue: 0,0:00:29.82,0:00:29.87,Sub,,0,0,0,,Dunia yang kita kenal, tidak akan ad{\alpha&HFF&}a lagi.
+Dialogue: 0,0:00:29.87,0:00:29.92,Sub,,0,0,0,,Dunia yang kita kenal, tidak akan ada{\alpha&HFF&} lagi.
+Dialogue: 0,0:00:29.92,0:00:30.02,Sub,,0,0,0,,Dunia yang kita kenal, tidak akan ada l{\alpha&HFF&}agi.
+Dialogue: 0,0:00:30.02,0:00:30.07,Sub,,0,0,0,,Dunia yang kita kenal, tidak akan ada la{\alpha&HFF&}gi.
+Dialogue: 0,0:00:30.07,0:00:30.12,Sub,,0,0,0,,Dunia yang kita kenal, tidak akan ada lag{\alpha&HFF&}i.
+Dialogue: 0,0:00:30.12,0:00:30.17,Sub,,0,0,0,,Dunia yang kita kenal, tidak akan ada lagi{\alpha&HFF&}.
+Dialogue: 0,0:00:30.17,0:00:32.02,Sub,,0,0,0,,{\fad(0,180)}Dunia yang kita kenal, tidak akan ada lagi.
+Dialogue: 0,0:00:32.01,0:00:32.05,Sub,,0,0,0,,K{\alpha&HFF&}emudian datang tiupan yang kedua,
+Dialogue: 0,0:00:32.05,0:00:32.10,Sub,,0,0,0,,Ke{\alpha&HFF&}mudian datang tiupan yang kedua,
+Dialogue: 0,0:00:32.10,0:00:32.14,Sub,,0,0,0,,Kem{\alpha&HFF&}udian datang tiupan yang kedua,
+Dialogue: 0,0:00:32.14,0:00:32.19,Sub,,0,0,0,,Kemu{\alpha&HFF&}dian datang tiupan yang kedua,
+Dialogue: 0,0:00:32.19,0:00:32.23,Sub,,0,0,0,,Kemud{\alpha&HFF&}ian datang tiupan yang kedua,
+Dialogue: 0,0:00:32.23,0:00:32.27,Sub,,0,0,0,,Kemudi{\alpha&HFF&}an datang tiupan yang kedua,
+Dialogue: 0,0:00:32.27,0:00:32.32,Sub,,0,0,0,,Kemudia{\alpha&HFF&}n datang tiupan yang kedua,
+Dialogue: 0,0:00:32.32,0:00:32.36,Sub,,0,0,0,,Kemudian{\alpha&HFF&} datang tiupan yang kedua,
+Dialogue: 0,0:00:32.36,0:00:32.45,Sub,,0,0,0,,Kemudian d{\alpha&HFF&}atang tiupan yang kedua,
+Dialogue: 0,0:00:32.45,0:00:32.49,Sub,,0,0,0,,Kemudian da{\alpha&HFF&}tang tiupan yang kedua,
+Dialogue: 0,0:00:32.49,0:00:32.54,Sub,,0,0,0,,Kemudian dat{\alpha&HFF&}ang tiupan yang kedua,
+Dialogue: 0,0:00:32.54,0:00:32.58,Sub,,0,0,0,,Kemudian data{\alpha&HFF&}ng tiupan yang kedua,
+Dialogue: 0,0:00:32.58,0:00:32.62,Sub,,0,0,0,,Kemudian datan{\alpha&HFF&}g tiupan yang kedua,
+Dialogue: 0,0:00:32.62,0:00:32.67,Sub,,0,0,0,,Kemudian datang{\alpha&HFF&} tiupan yang kedua,
+Dialogue: 0,0:00:32.67,0:00:32.75,Sub,,0,0,0,,Kemudian datang t{\alpha&HFF&}iupan yang kedua,
+Dialogue: 0,0:00:32.75,0:00:32.80,Sub,,0,0,0,,Kemudian datang ti{\alpha&HFF&}upan yang kedua,
+Dialogue: 0,0:00:32.80,0:00:32.84,Sub,,0,0,0,,Kemudian datang tiu{\alpha&HFF&}pan yang kedua,
+Dialogue: 0,0:00:32.84,0:00:32.88,Sub,,0,0,0,,Kemudian datang tiup{\alpha&HFF&}an yang kedua,
+Dialogue: 0,0:00:32.88,0:00:32.93,Sub,,0,0,0,,Kemudian datang tiupa{\alpha&HFF&}n yang kedua,
+Dialogue: 0,0:00:32.93,0:00:32.97,Sub,,0,0,0,,Kemudian datang tiupan{\alpha&HFF&} yang kedua,
+Dialogue: 0,0:00:32.97,0:00:33.06,Sub,,0,0,0,,Kemudian datang tiupan y{\alpha&HFF&}ang kedua,
+Dialogue: 0,0:00:33.06,0:00:33.10,Sub,,0,0,0,,Kemudian datang tiupan ya{\alpha&HFF&}ng kedua,
+Dialogue: 0,0:00:33.10,0:00:33.15,Sub,,0,0,0,,Kemudian datang tiupan yan{\alpha&HFF&}g kedua,
+Dialogue: 0,0:00:33.15,0:00:33.19,Sub,,0,0,0,,Kemudian datang tiupan yang{\alpha&HFF&} kedua,
+Dialogue: 0,0:00:33.19,0:00:33.28,Sub,,0,0,0,,Kemudian datang tiupan yang k{\alpha&HFF&}edua,
+Dialogue: 0,0:00:33.28,0:00:33.32,Sub,,0,0,0,,Kemudian datang tiupan yang ke{\alpha&HFF&}dua,
+Dialogue: 0,0:00:33.32,0:00:33.37,Sub,,0,0,0,,Kemudian datang tiupan yang ked{\alpha&HFF&}ua,
+Dialogue: 0,0:00:33.37,0:00:33.41,Sub,,0,0,0,,Kemudian datang tiupan yang kedu{\alpha&HFF&}a,
+Dialogue: 0,0:00:33.41,0:00:33.45,Sub,,0,0,0,,Kemudian datang tiupan yang kedua{\alpha&HFF&},
+Dialogue: 0,0:00:33.45,0:00:34.26,Sub,,0,0,0,,{\fad(0,180)}Kemudian datang tiupan yang kedua,
+Dialogue: 0,0:00:34.25,0:00:34.30,Sub,,0,0,0,,d{\alpha&HFF&}an tiba-tiba mereka berdiri,
+Dialogue: 0,0:00:34.30,0:00:34.35,Sub,,0,0,0,,da{\alpha&HFF&}n tiba-tiba mereka berdiri,
+Dialogue: 0,0:00:34.35,0:00:34.40,Sub,,0,0,0,,dan{\alpha&HFF&} tiba-tiba mereka berdiri,
+Dialogue: 0,0:00:34.40,0:00:34.50,Sub,,0,0,0,,dan t{\alpha&HFF&}iba-tiba mereka berdiri,
+Dialogue: 0,0:00:34.50,0:00:34.55,Sub,,0,0,0,,dan ti{\alpha&HFF&}ba-tiba mereka berdiri,
+Dialogue: 0,0:00:34.55,0:00:34.60,Sub,,0,0,0,,dan tib{\alpha&HFF&}a-tiba mereka berdiri,
+Dialogue: 0,0:00:34.60,0:00:34.65,Sub,,0,0,0,,dan tiba{\alpha&HFF&}-tiba mereka berdiri,
+Dialogue: 0,0:00:34.65,0:00:34.70,Sub,,0,0,0,,dan tiba-{\alpha&HFF&}tiba mereka berdiri,
+Dialogue: 0,0:00:34.70,0:00:34.75,Sub,,0,0,0,,dan tiba-t{\alpha&HFF&}iba mereka berdiri,
+Dialogue: 0,0:00:34.75,0:00:34.80,Sub,,0,0,0,,dan tiba-ti{\alpha&HFF&}ba mereka berdiri,
+Dialogue: 0,0:00:34.80,0:00:34.85,Sub,,0,0,0,,dan tiba-tib{\alpha&HFF&}a mereka berdiri,
+Dialogue: 0,0:00:34.85,0:00:34.90,Sub,,0,0,0,,dan tiba-tiba{\alpha&HFF&} mereka berdiri,
+Dialogue: 0,0:00:34.90,0:00:35.00,Sub,,0,0,0,,dan tiba-tiba m{\alpha&HFF&}ereka berdiri,
+Dialogue: 0,0:00:35.00,0:00:35.05,Sub,,0,0,0,,dan tiba-tiba me{\alpha&HFF&}reka berdiri,
+Dialogue: 0,0:00:35.05,0:00:35.10,Sub,,0,0,0,,dan tiba-tiba mer{\alpha&HFF&}eka berdiri,
+Dialogue: 0,0:00:35.10,0:00:35.15,Sub,,0,0,0,,dan tiba-tiba mere{\alpha&HFF&}ka berdiri,
+Dialogue: 0,0:00:35.15,0:00:35.20,Sub,,0,0,0,,dan tiba-tiba merek{\alpha&HFF&}a berdiri,
+Dialogue: 0,0:00:35.20,0:00:35.25,Sub,,0,0,0,,dan tiba-tiba mereka{\alpha&HFF&} berdiri,
+Dialogue: 0,0:00:35.25,0:00:35.35,Sub,,0,0,0,,dan tiba-tiba mereka b{\alpha&HFF&}erdiri,
+Dialogue: 0,0:00:35.35,0:00:35.40,Sub,,0,0,0,,dan tiba-tiba mereka be{\alpha&HFF&}rdiri,
+Dialogue: 0,0:00:35.40,0:00:35.45,Sub,,0,0,0,,dan tiba-tiba mereka ber{\alpha&HFF&}diri,
+Dialogue: 0,0:00:35.45,0:00:35.50,Sub,,0,0,0,,dan tiba-tiba mereka berd{\alpha&HFF&}iri,
+Dialogue: 0,0:00:35.50,0:00:35.55,Sub,,0,0,0,,dan tiba-tiba mereka berdi{\alpha&HFF&}ri,
+Dialogue: 0,0:00:35.55,0:00:35.60,Sub,,0,0,0,,dan tiba-tiba mereka berdir{\alpha&HFF&}i,
+Dialogue: 0,0:00:35.60,0:00:35.65,Sub,,0,0,0,,dan tiba-tiba mereka berdiri{\alpha&HFF&},
+Dialogue: 0,0:00:35.65,0:00:36.92,Sub,,0,0,0,,{\fad(0,180)}dan tiba-tiba mereka berdiri,
+Dialogue: 0,0:00:36.91,0:00:36.96,Sub,,0,0,0,,m{\alpha&HFF&}emandang, jasad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:36.96,0:00:37.01,Sub,,0,0,0,,me{\alpha&HFF&}mandang, jasad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.01,0:00:37.06,Sub,,0,0,0,,mem{\alpha&HFF&}andang, jasad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.06,0:00:37.11,Sub,,0,0,0,,mema{\alpha&HFF&}ndang, jasad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.11,0:00:37.16,Sub,,0,0,0,,meman{\alpha&HFF&}dang, jasad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.16,0:00:37.21,Sub,,0,0,0,,memand{\alpha&HFF&}ang, jasad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.21,0:00:37.26,Sub,,0,0,0,,memanda{\alpha&HFF&}ng, jasad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.26,0:00:37.31,Sub,,0,0,0,,memandan{\alpha&HFF&}g, jasad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.31,0:00:37.36,Sub,,0,0,0,,memandang{\alpha&HFF&}, jasad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.36,0:00:37.41,Sub,,0,0,0,,memandang,{\alpha&HFF&} jasad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.41,0:00:37.51,Sub,,0,0,0,,memandang, j{\alpha&HFF&}asad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.51,0:00:37.56,Sub,,0,0,0,,memandang, ja{\alpha&HFF&}sad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.56,0:00:37.61,Sub,,0,0,0,,memandang, jas{\alpha&HFF&}ad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.61,0:00:37.66,Sub,,0,0,0,,memandang, jasa{\alpha&HFF&}d dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.66,0:00:37.71,Sub,,0,0,0,,memandang, jasad{\alpha&HFF&} dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.71,0:00:37.81,Sub,,0,0,0,,memandang, jasad d{\alpha&HFF&}ibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.81,0:00:37.86,Sub,,0,0,0,,memandang, jasad di{\alpha&HFF&}bangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.86,0:00:37.91,Sub,,0,0,0,,memandang, jasad dib{\alpha&HFF&}angkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.91,0:00:37.96,Sub,,0,0,0,,memandang, jasad diba{\alpha&HFF&}ngkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:37.96,0:00:38.01,Sub,,0,0,0,,memandang, jasad diban{\alpha&HFF&}gkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.01,0:00:38.06,Sub,,0,0,0,,memandang, jasad dibang{\alpha&HFF&}kitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.06,0:00:38.11,Sub,,0,0,0,,memandang, jasad dibangk{\alpha&HFF&}itkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.11,0:00:38.16,Sub,,0,0,0,,memandang, jasad dibangki{\alpha&HFF&}tkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.16,0:00:38.21,Sub,,0,0,0,,memandang, jasad dibangkit{\alpha&HFF&}kan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.21,0:00:38.26,Sub,,0,0,0,,memandang, jasad dibangkitk{\alpha&HFF&}an semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.26,0:00:38.31,Sub,,0,0,0,,memandang, jasad dibangkitka{\alpha&HFF&}n semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.31,0:00:38.36,Sub,,0,0,0,,memandang, jasad dibangkitkan{\alpha&HFF&} semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.36,0:00:38.46,Sub,,0,0,0,,memandang, jasad dibangkitkan s{\alpha&HFF&}emula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.46,0:00:38.51,Sub,,0,0,0,,memandang, jasad dibangkitkan se{\alpha&HFF&}mula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.51,0:00:38.56,Sub,,0,0,0,,memandang, jasad dibangkitkan sem{\alpha&HFF&}ula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.56,0:00:38.61,Sub,,0,0,0,,memandang, jasad dibangkitkan semu{\alpha&HFF&}la dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.61,0:00:38.66,Sub,,0,0,0,,memandang, jasad dibangkitkan semul{\alpha&HFF&}a dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.66,0:00:38.71,Sub,,0,0,0,,memandang, jasad dibangkitkan semula{\alpha&HFF&} dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.71,0:00:38.81,Sub,,0,0,0,,memandang, jasad dibangkitkan semula d{\alpha&HFF&}engan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.81,0:00:38.86,Sub,,0,0,0,,memandang, jasad dibangkitkan semula de{\alpha&HFF&}ngan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.86,0:00:38.91,Sub,,0,0,0,,memandang, jasad dibangkitkan semula den{\alpha&HFF&}gan kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.91,0:00:38.96,Sub,,0,0,0,,memandang, jasad dibangkitkan semula deng{\alpha&HFF&}an kuasa Tuhan mereka.
+Dialogue: 0,0:00:38.96,0:00:39.01,Sub,,0,0,0,,memandang, jasad dibangkitkan semula denga{\alpha&HFF&}n kuasa Tuhan mereka.
+Dialogue: 0,0:00:39.01,0:00:39.06,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan{\alpha&HFF&} kuasa Tuhan mereka.
+Dialogue: 0,0:00:39.06,0:00:39.16,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan k{\alpha&HFF&}uasa Tuhan mereka.
+Dialogue: 0,0:00:39.16,0:00:39.21,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan ku{\alpha&HFF&}asa Tuhan mereka.
+Dialogue: 0,0:00:39.21,0:00:39.26,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kua{\alpha&HFF&}sa Tuhan mereka.
+Dialogue: 0,0:00:39.26,0:00:39.31,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuas{\alpha&HFF&}a Tuhan mereka.
+Dialogue: 0,0:00:39.31,0:00:39.36,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuasa{\alpha&HFF&} Tuhan mereka.
+Dialogue: 0,0:00:39.36,0:00:39.46,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuasa T{\alpha&HFF&}uhan mereka.
+Dialogue: 0,0:00:39.46,0:00:39.51,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuasa Tu{\alpha&HFF&}han mereka.
+Dialogue: 0,0:00:39.51,0:00:39.56,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuasa Tuh{\alpha&HFF&}an mereka.
+Dialogue: 0,0:00:39.56,0:00:39.61,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuasa Tuha{\alpha&HFF&}n mereka.
+Dialogue: 0,0:00:39.61,0:00:39.66,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuasa Tuhan{\alpha&HFF&} mereka.
+Dialogue: 0,0:00:39.66,0:00:39.76,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuasa Tuhan m{\alpha&HFF&}ereka.
+Dialogue: 0,0:00:39.76,0:00:39.81,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuasa Tuhan me{\alpha&HFF&}reka.
+Dialogue: 0,0:00:39.81,0:00:39.86,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuasa Tuhan mer{\alpha&HFF&}eka.
+Dialogue: 0,0:00:39.86,0:00:39.91,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuasa Tuhan mere{\alpha&HFF&}ka.
+Dialogue: 0,0:00:39.91,0:00:39.96,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuasa Tuhan merek{\alpha&HFF&}a.
+Dialogue: 0,0:00:39.96,0:00:40.01,Sub,,0,0,0,,memandang, jasad dibangkitkan semula dengan kuasa Tuhan mereka{\alpha&HFF&}.
+Dialogue: 0,0:00:40.01,0:00:42.08,Sub,,0,0,0,,{\fad(0,180)}memandang, jasad dibangkitkan semula dengan kuasa Tuhan mereka.
+Dialogue: 0,0:00:42.07,0:00:42.12,Sub,,0,0,0,,T{\alpha&HFF&}iada siapa dapat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.12,0:00:42.17,Sub,,0,0,0,,Ti{\alpha&HFF&}ada siapa dapat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.17,0:00:42.21,Sub,,0,0,0,,Tia{\alpha&HFF&}da siapa dapat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.21,0:00:42.26,Sub,,0,0,0,,Tiad{\alpha&HFF&}a siapa dapat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.26,0:00:42.31,Sub,,0,0,0,,Tiada{\alpha&HFF&} siapa dapat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.31,0:00:42.40,Sub,,0,0,0,,Tiada s{\alpha&HFF&}iapa dapat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.40,0:00:42.45,Sub,,0,0,0,,Tiada si{\alpha&HFF&}apa dapat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.45,0:00:42.50,Sub,,0,0,0,,Tiada sia{\alpha&HFF&}pa dapat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.50,0:00:42.55,Sub,,0,0,0,,Tiada siap{\alpha&HFF&}a dapat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.55,0:00:42.59,Sub,,0,0,0,,Tiada siapa{\alpha&HFF&} dapat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.59,0:00:42.69,Sub,,0,0,0,,Tiada siapa d{\alpha&HFF&}apat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.69,0:00:42.74,Sub,,0,0,0,,Tiada siapa da{\alpha&HFF&}pat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.74,0:00:42.79,Sub,,0,0,0,,Tiada siapa dap{\alpha&HFF&}at menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.79,0:00:42.83,Sub,,0,0,0,,Tiada siapa dapa{\alpha&HFF&}t menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.83,0:00:42.88,Sub,,0,0,0,,Tiada siapa dapat{\alpha&HFF&} menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.88,0:00:42.98,Sub,,0,0,0,,Tiada siapa dapat m{\alpha&HFF&}enangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:42.98,0:00:43.02,Sub,,0,0,0,,Tiada siapa dapat me{\alpha&HFF&}nangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.02,0:00:43.07,Sub,,0,0,0,,Tiada siapa dapat men{\alpha&HFF&}angguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.07,0:00:43.12,Sub,,0,0,0,,Tiada siapa dapat mena{\alpha&HFF&}ngguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.12,0:00:43.17,Sub,,0,0,0,,Tiada siapa dapat menan{\alpha&HFF&}gguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.17,0:00:43.21,Sub,,0,0,0,,Tiada siapa dapat menang{\alpha&HFF&}guhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.21,0:00:43.26,Sub,,0,0,0,,Tiada siapa dapat menangg{\alpha&HFF&}uhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.26,0:00:43.31,Sub,,0,0,0,,Tiada siapa dapat menanggu{\alpha&HFF&}hkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.31,0:00:43.36,Sub,,0,0,0,,Tiada siapa dapat menangguh{\alpha&HFF&}kan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.36,0:00:43.40,Sub,,0,0,0,,Tiada siapa dapat menangguhk{\alpha&HFF&}an saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.40,0:00:43.45,Sub,,0,0,0,,Tiada siapa dapat menangguhka{\alpha&HFF&}n saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.45,0:00:43.50,Sub,,0,0,0,,Tiada siapa dapat menangguhkan{\alpha&HFF&} saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.50,0:00:43.60,Sub,,0,0,0,,Tiada siapa dapat menangguhkan s{\alpha&HFF&}aat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.60,0:00:43.64,Sub,,0,0,0,,Tiada siapa dapat menangguhkan sa{\alpha&HFF&}at ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.64,0:00:43.69,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saa{\alpha&HFF&}t ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.69,0:00:43.74,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat{\alpha&HFF&} ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.74,0:00:43.83,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat i{\alpha&HFF&}ni, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.83,0:00:43.88,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat in{\alpha&HFF&}i, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.88,0:00:43.93,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini{\alpha&HFF&}, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.93,0:00:43.98,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini,{\alpha&HFF&} tiada siapa dapat berpaling.
+Dialogue: 0,0:00:43.98,0:00:44.07,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, t{\alpha&HFF&}iada siapa dapat berpaling.
+Dialogue: 0,0:00:44.07,0:00:44.12,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, ti{\alpha&HFF&}ada siapa dapat berpaling.
+Dialogue: 0,0:00:44.12,0:00:44.17,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tia{\alpha&HFF&}da siapa dapat berpaling.
+Dialogue: 0,0:00:44.17,0:00:44.22,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiad{\alpha&HFF&}a siapa dapat berpaling.
+Dialogue: 0,0:00:44.22,0:00:44.26,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada{\alpha&HFF&} siapa dapat berpaling.
+Dialogue: 0,0:00:44.26,0:00:44.36,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada s{\alpha&HFF&}iapa dapat berpaling.
+Dialogue: 0,0:00:44.36,0:00:44.41,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada si{\alpha&HFF&}apa dapat berpaling.
+Dialogue: 0,0:00:44.41,0:00:44.45,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada sia{\alpha&HFF&}pa dapat berpaling.
+Dialogue: 0,0:00:44.45,0:00:44.50,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siap{\alpha&HFF&}a dapat berpaling.
+Dialogue: 0,0:00:44.50,0:00:44.55,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa{\alpha&HFF&} dapat berpaling.
+Dialogue: 0,0:00:44.55,0:00:44.64,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa d{\alpha&HFF&}apat berpaling.
+Dialogue: 0,0:00:44.64,0:00:44.69,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa da{\alpha&HFF&}pat berpaling.
+Dialogue: 0,0:00:44.69,0:00:44.74,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa dap{\alpha&HFF&}at berpaling.
+Dialogue: 0,0:00:44.74,0:00:44.79,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa dapa{\alpha&HFF&}t berpaling.
+Dialogue: 0,0:00:44.79,0:00:44.84,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa dapat{\alpha&HFF&} berpaling.
+Dialogue: 0,0:00:44.84,0:00:44.93,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa dapat b{\alpha&HFF&}erpaling.
+Dialogue: 0,0:00:44.93,0:00:44.98,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa dapat be{\alpha&HFF&}rpaling.
+Dialogue: 0,0:00:44.98,0:00:45.03,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa dapat ber{\alpha&HFF&}paling.
+Dialogue: 0,0:00:45.03,0:00:45.07,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa dapat berp{\alpha&HFF&}aling.
+Dialogue: 0,0:00:45.07,0:00:45.12,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa dapat berpa{\alpha&HFF&}ling.
+Dialogue: 0,0:00:45.12,0:00:45.17,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa dapat berpal{\alpha&HFF&}ing.
+Dialogue: 0,0:00:45.17,0:00:45.22,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa dapat berpali{\alpha&HFF&}ng.
+Dialogue: 0,0:00:45.22,0:00:45.26,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa dapat berpalin{\alpha&HFF&}g.
+Dialogue: 0,0:00:45.26,0:00:45.31,Sub,,0,0,0,,Tiada siapa dapat menangguhkan saat ini, tiada siapa dapat berpaling{\alpha&HFF&}.
+Dialogue: 0,0:00:45.31,0:00:46.58,Sub,,0,0,0,,{\fad(0,180)}Tiada siapa dapat menangguhkan saat ini, tiada siapa dapat berpaling.
+Dialogue: 0,0:00:46.57,0:00:46.61,Sub,,0,0,0,,D{\alpha&HFF&}ari kubur, mereka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:46.61,0:00:46.66,Sub,,0,0,0,,Da{\alpha&HFF&}ri kubur, mereka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:46.66,0:00:46.70,Sub,,0,0,0,,Dar{\alpha&HFF&}i kubur, mereka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:46.70,0:00:46.75,Sub,,0,0,0,,Dari{\alpha&HFF&} kubur, mereka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:46.75,0:00:46.84,Sub,,0,0,0,,Dari k{\alpha&HFF&}ubur, mereka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:46.84,0:00:46.88,Sub,,0,0,0,,Dari ku{\alpha&HFF&}bur, mereka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:46.88,0:00:46.93,Sub,,0,0,0,,Dari kub{\alpha&HFF&}ur, mereka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:46.93,0:00:46.97,Sub,,0,0,0,,Dari kubu{\alpha&HFF&}r, mereka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:46.97,0:00:47.01,Sub,,0,0,0,,Dari kubur{\alpha&HFF&}, mereka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.01,0:00:47.06,Sub,,0,0,0,,Dari kubur,{\alpha&HFF&} mereka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.06,0:00:47.15,Sub,,0,0,0,,Dari kubur, m{\alpha&HFF&}ereka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.15,0:00:47.19,Sub,,0,0,0,,Dari kubur, me{\alpha&HFF&}reka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.19,0:00:47.24,Sub,,0,0,0,,Dari kubur, mer{\alpha&HFF&}eka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.24,0:00:47.28,Sub,,0,0,0,,Dari kubur, mere{\alpha&HFF&}ka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.28,0:00:47.33,Sub,,0,0,0,,Dari kubur, merek{\alpha&HFF&}a bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.33,0:00:47.37,Sub,,0,0,0,,Dari kubur, mereka{\alpha&HFF&} bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.37,0:00:47.46,Sub,,0,0,0,,Dari kubur, mereka b{\alpha&HFF&}ergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.46,0:00:47.50,Sub,,0,0,0,,Dari kubur, mereka be{\alpha&HFF&}rgegas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.50,0:00:47.55,Sub,,0,0,0,,Dari kubur, mereka ber{\alpha&HFF&}gegas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.55,0:00:47.59,Sub,,0,0,0,,Dari kubur, mereka berg{\alpha&HFF&}egas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.59,0:00:47.64,Sub,,0,0,0,,Dari kubur, mereka berge{\alpha&HFF&}gas menuju Tuhan mereka.
+Dialogue: 0,0:00:47.64,0:00:47.68,Sub,,0,0,0,,Dari kubur, mereka bergeg{\alpha&HFF&}as menuju Tuhan mereka.
+Dialogue: 0,0:00:47.68,0:00:47.73,Sub,,0,0,0,,Dari kubur, mereka bergega{\alpha&HFF&}s menuju Tuhan mereka.
+Dialogue: 0,0:00:47.73,0:00:47.77,Sub,,0,0,0,,Dari kubur, mereka bergegas{\alpha&HFF&} menuju Tuhan mereka.
+Dialogue: 0,0:00:47.77,0:00:47.86,Sub,,0,0,0,,Dari kubur, mereka bergegas m{\alpha&HFF&}enuju Tuhan mereka.
+Dialogue: 0,0:00:47.86,0:00:47.90,Sub,,0,0,0,,Dari kubur, mereka bergegas me{\alpha&HFF&}nuju Tuhan mereka.
+Dialogue: 0,0:00:47.90,0:00:47.95,Sub,,0,0,0,,Dari kubur, mereka bergegas men{\alpha&HFF&}uju Tuhan mereka.
+Dialogue: 0,0:00:47.95,0:00:47.99,Sub,,0,0,0,,Dari kubur, mereka bergegas menu{\alpha&HFF&}ju Tuhan mereka.
+Dialogue: 0,0:00:47.99,0:00:48.04,Sub,,0,0,0,,Dari kubur, mereka bergegas menuj{\alpha&HFF&}u Tuhan mereka.
+Dialogue: 0,0:00:48.04,0:00:48.08,Sub,,0,0,0,,Dari kubur, mereka bergegas menuju{\alpha&HFF&} Tuhan mereka.
+Dialogue: 0,0:00:48.08,0:00:48.17,Sub,,0,0,0,,Dari kubur, mereka bergegas menuju T{\alpha&HFF&}uhan mereka.
+Dialogue: 0,0:00:48.17,0:00:48.21,Sub,,0,0,0,,Dari kubur, mereka bergegas menuju Tu{\alpha&HFF&}han mereka.
+Dialogue: 0,0:00:48.21,0:00:48.26,Sub,,0,0,0,,Dari kubur, mereka bergegas menuju Tuh{\alpha&HFF&}an mereka.
+Dialogue: 0,0:00:48.26,0:00:48.30,Sub,,0,0,0,,Dari kubur, mereka bergegas menuju Tuha{\alpha&HFF&}n mereka.
+Dialogue: 0,0:00:48.30,0:00:48.35,Sub,,0,0,0,,Dari kubur, mereka bergegas menuju Tuhan{\alpha&HFF&} mereka.
+Dialogue: 0,0:00:48.35,0:00:48.44,Sub,,0,0,0,,Dari kubur, mereka bergegas menuju Tuhan m{\alpha&HFF&}ereka.
+Dialogue: 0,0:00:48.44,0:00:48.48,Sub,,0,0,0,,Dari kubur, mereka bergegas menuju Tuhan me{\alpha&HFF&}reka.
+Dialogue: 0,0:00:48.48,0:00:48.53,Sub,,0,0,0,,Dari kubur, mereka bergegas menuju Tuhan mer{\alpha&HFF&}eka.
+Dialogue: 0,0:00:48.53,0:00:48.57,Sub,,0,0,0,,Dari kubur, mereka bergegas menuju Tuhan mere{\alpha&HFF&}ka.
+Dialogue: 0,0:00:48.57,0:00:48.61,Sub,,0,0,0,,Dari kubur, mereka bergegas menuju Tuhan merek{\alpha&HFF&}a.
+Dialogue: 0,0:00:48.61,0:00:48.66,Sub,,0,0,0,,Dari kubur, mereka bergegas menuju Tuhan mereka{\alpha&HFF&}.
+Dialogue: 0,0:00:48.66,0:00:49.66,Sub,,0,0,0,,{\fad(0,180)}Dari kubur, mereka bergegas menuju Tuhan mereka.
+Dialogue: 0,0:00:49.65,0:00:49.69,Sub,,0,0,0,,M{\alpha&HFF&}erentasi bumi yang luas mereka datang,
+Dialogue: 0,0:00:49.69,0:00:49.73,Sub,,0,0,0,,Me{\alpha&HFF&}rentasi bumi yang luas mereka datang,
+Dialogue: 0,0:00:49.73,0:00:49.77,Sub,,0,0,0,,Mer{\alpha&HFF&}entasi bumi yang luas mereka datang,
+Dialogue: 0,0:00:49.77,0:00:49.82,Sub,,0,0,0,,Mere{\alpha&HFF&}ntasi bumi yang luas mereka datang,
+Dialogue: 0,0:00:49.82,0:00:49.86,Sub,,0,0,0,,Meren{\alpha&HFF&}tasi bumi yang luas mereka datang,
+Dialogue: 0,0:00:49.86,0:00:49.90,Sub,,0,0,0,,Merent{\alpha&HFF&}asi bumi yang luas mereka datang,
+Dialogue: 0,0:00:49.90,0:00:49.94,Sub,,0,0,0,,Merenta{\alpha&HFF&}si bumi yang luas mereka datang,
+Dialogue: 0,0:00:49.94,0:00:49.98,Sub,,0,0,0,,Merentas{\alpha&HFF&}i bumi yang luas mereka datang,
+Dialogue: 0,0:00:49.98,0:00:50.02,Sub,,0,0,0,,Merentasi{\alpha&HFF&} bumi yang luas mereka datang,
+Dialogue: 0,0:00:50.02,0:00:50.11,Sub,,0,0,0,,Merentasi b{\alpha&HFF&}umi yang luas mereka datang,
+Dialogue: 0,0:00:50.11,0:00:50.15,Sub,,0,0,0,,Merentasi bu{\alpha&HFF&}mi yang luas mereka datang,
+Dialogue: 0,0:00:50.15,0:00:50.19,Sub,,0,0,0,,Merentasi bum{\alpha&HFF&}i yang luas mereka datang,
+Dialogue: 0,0:00:50.19,0:00:50.23,Sub,,0,0,0,,Merentasi bumi{\alpha&HFF&} yang luas mereka datang,
+Dialogue: 0,0:00:50.23,0:00:50.32,Sub,,0,0,0,,Merentasi bumi y{\alpha&HFF&}ang luas mereka datang,
+Dialogue: 0,0:00:50.32,0:00:50.36,Sub,,0,0,0,,Merentasi bumi ya{\alpha&HFF&}ng luas mereka datang,
+Dialogue: 0,0:00:50.36,0:00:50.40,Sub,,0,0,0,,Merentasi bumi yan{\alpha&HFF&}g luas mereka datang,
+Dialogue: 0,0:00:50.40,0:00:50.44,Sub,,0,0,0,,Merentasi bumi yang{\alpha&HFF&} luas mereka datang,
+Dialogue: 0,0:00:50.44,0:00:50.52,Sub,,0,0,0,,Merentasi bumi yang l{\alpha&HFF&}uas mereka datang,
+Dialogue: 0,0:00:50.52,0:00:50.57,Sub,,0,0,0,,Merentasi bumi yang lu{\alpha&HFF&}as mereka datang,
+Dialogue: 0,0:00:50.57,0:00:50.61,Sub,,0,0,0,,Merentasi bumi yang lua{\alpha&HFF&}s mereka datang,
+Dialogue: 0,0:00:50.61,0:00:50.65,Sub,,0,0,0,,Merentasi bumi yang luas{\alpha&HFF&} mereka datang,
+Dialogue: 0,0:00:50.65,0:00:50.73,Sub,,0,0,0,,Merentasi bumi yang luas m{\alpha&HFF&}ereka datang,
+Dialogue: 0,0:00:50.73,0:00:50.77,Sub,,0,0,0,,Merentasi bumi yang luas me{\alpha&HFF&}reka datang,
+Dialogue: 0,0:00:50.77,0:00:50.82,Sub,,0,0,0,,Merentasi bumi yang luas mer{\alpha&HFF&}eka datang,
+Dialogue: 0,0:00:50.82,0:00:50.86,Sub,,0,0,0,,Merentasi bumi yang luas mere{\alpha&HFF&}ka datang,
+Dialogue: 0,0:00:50.86,0:00:50.90,Sub,,0,0,0,,Merentasi bumi yang luas merek{\alpha&HFF&}a datang,
+Dialogue: 0,0:00:50.90,0:00:50.94,Sub,,0,0,0,,Merentasi bumi yang luas mereka{\alpha&HFF&} datang,
+Dialogue: 0,0:00:50.94,0:00:51.02,Sub,,0,0,0,,Merentasi bumi yang luas mereka d{\alpha&HFF&}atang,
+Dialogue: 0,0:00:51.02,0:00:51.07,Sub,,0,0,0,,Merentasi bumi yang luas mereka da{\alpha&HFF&}tang,
+Dialogue: 0,0:00:51.07,0:00:51.11,Sub,,0,0,0,,Merentasi bumi yang luas mereka dat{\alpha&HFF&}ang,
+Dialogue: 0,0:00:51.11,0:00:51.15,Sub,,0,0,0,,Merentasi bumi yang luas mereka data{\alpha&HFF&}ng,
+Dialogue: 0,0:00:51.15,0:00:51.19,Sub,,0,0,0,,Merentasi bumi yang luas mereka datan{\alpha&HFF&}g,
+Dialogue: 0,0:00:51.19,0:00:51.23,Sub,,0,0,0,,Merentasi bumi yang luas mereka datang{\alpha&HFF&},
+Dialogue: 0,0:00:51.23,0:00:51.96,Sub,,0,0,0,,{\fad(0,180)}Merentasi bumi yang luas mereka datang,
+Dialogue: 0,0:00:51.95,0:00:52.00,Sub,,0,0,0,,g{\alpha&HFF&}enerasi demi generasi,
+Dialogue: 0,0:00:52.00,0:00:52.05,Sub,,0,0,0,,ge{\alpha&HFF&}nerasi demi generasi,
+Dialogue: 0,0:00:52.05,0:00:52.10,Sub,,0,0,0,,gen{\alpha&HFF&}erasi demi generasi,
+Dialogue: 0,0:00:52.10,0:00:52.15,Sub,,0,0,0,,gene{\alpha&HFF&}rasi demi generasi,
+Dialogue: 0,0:00:52.15,0:00:52.20,Sub,,0,0,0,,gener{\alpha&HFF&}asi demi generasi,
+Dialogue: 0,0:00:52.20,0:00:52.25,Sub,,0,0,0,,genera{\alpha&HFF&}si demi generasi,
+Dialogue: 0,0:00:52.25,0:00:52.30,Sub,,0,0,0,,generas{\alpha&HFF&}i demi generasi,
+Dialogue: 0,0:00:52.30,0:00:52.35,Sub,,0,0,0,,generasi{\alpha&HFF&} demi generasi,
+Dialogue: 0,0:00:52.35,0:00:52.45,Sub,,0,0,0,,generasi d{\alpha&HFF&}emi generasi,
+Dialogue: 0,0:00:52.45,0:00:52.50,Sub,,0,0,0,,generasi de{\alpha&HFF&}mi generasi,
+Dialogue: 0,0:00:52.50,0:00:52.55,Sub,,0,0,0,,generasi dem{\alpha&HFF&}i generasi,
+Dialogue: 0,0:00:52.55,0:00:52.60,Sub,,0,0,0,,generasi demi{\alpha&HFF&} generasi,
+Dialogue: 0,0:00:52.60,0:00:52.70,Sub,,0,0,0,,generasi demi g{\alpha&HFF&}enerasi,
+Dialogue: 0,0:00:52.70,0:00:52.75,Sub,,0,0,0,,generasi demi ge{\alpha&HFF&}nerasi,
+Dialogue: 0,0:00:52.75,0:00:52.80,Sub,,0,0,0,,generasi demi gen{\alpha&HFF&}erasi,
+Dialogue: 0,0:00:52.80,0:00:52.85,Sub,,0,0,0,,generasi demi gene{\alpha&HFF&}rasi,
+Dialogue: 0,0:00:52.85,0:00:52.90,Sub,,0,0,0,,generasi demi gener{\alpha&HFF&}asi,
+Dialogue: 0,0:00:52.90,0:00:52.95,Sub,,0,0,0,,generasi demi genera{\alpha&HFF&}si,
+Dialogue: 0,0:00:52.95,0:00:53.00,Sub,,0,0,0,,generasi demi generas{\alpha&HFF&}i,
+Dialogue: 0,0:00:53.00,0:00:53.05,Sub,,0,0,0,,generasi demi generasi{\alpha&HFF&},
+Dialogue: 0,0:00:53.05,0:00:54.14,Sub,,0,0,0,,{\fad(0,180)}generasi demi generasi,
+Dialogue: 0,0:00:54.13,0:00:54.18,Sub,,0,0,0,,s{\alpha&HFF&}emuanya menuju pertemuan yang sama.
+Dialogue: 0,0:00:54.18,0:00:54.23,Sub,,0,0,0,,se{\alpha&HFF&}muanya menuju pertemuan yang sama.
+Dialogue: 0,0:00:54.23,0:00:54.28,Sub,,0,0,0,,sem{\alpha&HFF&}uanya menuju pertemuan yang sama.
+Dialogue: 0,0:00:54.28,0:00:54.33,Sub,,0,0,0,,semu{\alpha&HFF&}anya menuju pertemuan yang sama.
+Dialogue: 0,0:00:54.33,0:00:54.38,Sub,,0,0,0,,semua{\alpha&HFF&}nya menuju pertemuan yang sama.
+Dialogue: 0,0:00:54.38,0:00:54.43,Sub,,0,0,0,,semuan{\alpha&HFF&}ya menuju pertemuan yang sama.
+Dialogue: 0,0:00:54.43,0:00:54.48,Sub,,0,0,0,,semuany{\alpha&HFF&}a menuju pertemuan yang sama.
+Dialogue: 0,0:00:54.48,0:00:54.53,Sub,,0,0,0,,semuanya{\alpha&HFF&} menuju pertemuan yang sama.
+Dialogue: 0,0:00:54.53,0:00:54.63,Sub,,0,0,0,,semuanya m{\alpha&HFF&}enuju pertemuan yang sama.
+Dialogue: 0,0:00:54.63,0:00:54.68,Sub,,0,0,0,,semuanya me{\alpha&HFF&}nuju pertemuan yang sama.
+Dialogue: 0,0:00:54.68,0:00:54.73,Sub,,0,0,0,,semuanya men{\alpha&HFF&}uju pertemuan yang sama.
+Dialogue: 0,0:00:54.73,0:00:54.78,Sub,,0,0,0,,semuanya menu{\alpha&HFF&}ju pertemuan yang sama.
+Dialogue: 0,0:00:54.78,0:00:54.83,Sub,,0,0,0,,semuanya menuj{\alpha&HFF&}u pertemuan yang sama.
+Dialogue: 0,0:00:54.83,0:00:54.88,Sub,,0,0,0,,semuanya menuju{\alpha&HFF&} pertemuan yang sama.
+Dialogue: 0,0:00:54.88,0:00:54.98,Sub,,0,0,0,,semuanya menuju p{\alpha&HFF&}ertemuan yang sama.
+Dialogue: 0,0:00:54.98,0:00:55.03,Sub,,0,0,0,,semuanya menuju pe{\alpha&HFF&}rtemuan yang sama.
+Dialogue: 0,0:00:55.03,0:00:55.08,Sub,,0,0,0,,semuanya menuju per{\alpha&HFF&}temuan yang sama.
+Dialogue: 0,0:00:55.08,0:00:55.13,Sub,,0,0,0,,semuanya menuju pert{\alpha&HFF&}emuan yang sama.
+Dialogue: 0,0:00:55.13,0:00:55.18,Sub,,0,0,0,,semuanya menuju perte{\alpha&HFF&}muan yang sama.
+Dialogue: 0,0:00:55.18,0:00:55.23,Sub,,0,0,0,,semuanya menuju pertem{\alpha&HFF&}uan yang sama.
+Dialogue: 0,0:00:55.23,0:00:55.28,Sub,,0,0,0,,semuanya menuju pertemu{\alpha&HFF&}an yang sama.
+Dialogue: 0,0:00:55.28,0:00:55.33,Sub,,0,0,0,,semuanya menuju pertemua{\alpha&HFF&}n yang sama.
+Dialogue: 0,0:00:55.33,0:00:55.38,Sub,,0,0,0,,semuanya menuju pertemuan{\alpha&HFF&} yang sama.
+Dialogue: 0,0:00:55.38,0:00:55.48,Sub,,0,0,0,,semuanya menuju pertemuan y{\alpha&HFF&}ang sama.
+Dialogue: 0,0:00:55.48,0:00:55.52,Sub,,0,0,0,,semuanya menuju pertemuan ya{\alpha&HFF&}ng sama.
+Dialogue: 0,0:00:55.52,0:00:55.57,Sub,,0,0,0,,semuanya menuju pertemuan yan{\alpha&HFF&}g sama.
+Dialogue: 0,0:00:55.57,0:00:55.62,Sub,,0,0,0,,semuanya menuju pertemuan yang{\alpha&HFF&} sama.
+Dialogue: 0,0:00:55.62,0:00:55.72,Sub,,0,0,0,,semuanya menuju pertemuan yang s{\alpha&HFF&}ama.
+Dialogue: 0,0:00:55.72,0:00:55.77,Sub,,0,0,0,,semuanya menuju pertemuan yang sa{\alpha&HFF&}ma.
+Dialogue: 0,0:00:55.77,0:00:55.82,Sub,,0,0,0,,semuanya menuju pertemuan yang sam{\alpha&HFF&}a.
+Dialogue: 0,0:00:55.82,0:00:55.87,Sub,,0,0,0,,semuanya menuju pertemuan yang sama{\alpha&HFF&}.
+Dialogue: 0,0:00:55.87,0:00:56.98,Sub,,0,0,0,,{\fad(0,180)}semuanya menuju pertemuan yang sama.
+Dialogue: 0,0:00:56.97,0:00:57.02,Sub,,0,0,0,,M{\alpha&HFF&}ereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.02,0:00:57.06,Sub,,0,0,0,,Me{\alpha&HFF&}reka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.06,0:00:57.11,Sub,,0,0,0,,Mer{\alpha&HFF&}eka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.11,0:00:57.16,Sub,,0,0,0,,Mere{\alpha&HFF&}ka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.16,0:00:57.21,Sub,,0,0,0,,Merek{\alpha&HFF&}a berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.21,0:00:57.25,Sub,,0,0,0,,Mereka{\alpha&HFF&} berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.25,0:00:57.35,Sub,,0,0,0,,Mereka b{\alpha&HFF&}erseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.35,0:00:57.40,Sub,,0,0,0,,Mereka be{\alpha&HFF&}rseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.40,0:00:57.44,Sub,,0,0,0,,Mereka ber{\alpha&HFF&}seru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.44,0:00:57.49,Sub,,0,0,0,,Mereka bers{\alpha&HFF&}eru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.49,0:00:57.54,Sub,,0,0,0,,Mereka berse{\alpha&HFF&}ru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.54,0:00:57.59,Sub,,0,0,0,,Mereka berser{\alpha&HFF&}u: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.59,0:00:57.63,Sub,,0,0,0,,Mereka berseru{\alpha&HFF&}: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.63,0:00:57.68,Sub,,0,0,0,,Mereka berseru:{\alpha&HFF&} Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.68,0:00:57.78,Sub,,0,0,0,,Mereka berseru: C{\alpha&HFF&}elakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.78,0:00:57.82,Sub,,0,0,0,,Mereka berseru: Ce{\alpha&HFF&}lakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.82,0:00:57.87,Sub,,0,0,0,,Mereka berseru: Cel{\alpha&HFF&}akalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.87,0:00:57.92,Sub,,0,0,0,,Mereka berseru: Cela{\alpha&HFF&}kalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.92,0:00:57.97,Sub,,0,0,0,,Mereka berseru: Celak{\alpha&HFF&}alah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:57.97,0:00:58.01,Sub,,0,0,0,,Mereka berseru: Celaka{\alpha&HFF&}lah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.01,0:00:58.06,Sub,,0,0,0,,Mereka berseru: Celakal{\alpha&HFF&}ah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.06,0:00:58.11,Sub,,0,0,0,,Mereka berseru: Celakala{\alpha&HFF&}h kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.11,0:00:58.16,Sub,,0,0,0,,Mereka berseru: Celakalah{\alpha&HFF&} kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.16,0:00:58.25,Sub,,0,0,0,,Mereka berseru: Celakalah k{\alpha&HFF&}ami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.25,0:00:58.30,Sub,,0,0,0,,Mereka berseru: Celakalah ka{\alpha&HFF&}mi! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.30,0:00:58.35,Sub,,0,0,0,,Mereka berseru: Celakalah kam{\alpha&HFF&}i! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.35,0:00:58.39,Sub,,0,0,0,,Mereka berseru: Celakalah kami{\alpha&HFF&}! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.39,0:00:58.44,Sub,,0,0,0,,Mereka berseru: Celakalah kami!{\alpha&HFF&} Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.44,0:00:58.54,Sub,,0,0,0,,Mereka berseru: Celakalah kami! S{\alpha&HFF&}iapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.54,0:00:58.58,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Si{\alpha&HFF&}apakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.58,0:00:58.63,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Sia{\alpha&HFF&}pakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.63,0:00:58.68,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siap{\alpha&HFF&}akah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.68,0:00:58.72,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapa{\alpha&HFF&}kah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.72,0:00:58.77,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapak{\alpha&HFF&}ah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.77,0:00:58.82,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapaka{\alpha&HFF&}h yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.82,0:00:58.87,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah{\alpha&HFF&} yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.87,0:00:58.96,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah y{\alpha&HFF&}ang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:58.96,0:00:59.01,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah ya{\alpha&HFF&}ng membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.01,0:00:59.06,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yan{\alpha&HFF&}g membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.06,0:00:59.10,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang{\alpha&HFF&} membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.10,0:00:59.20,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang m{\alpha&HFF&}embangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang me{\alpha&HFF&}mbangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.25,0:00:59.29,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang mem{\alpha&HFF&}bangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.29,0:00:59.34,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang memb{\alpha&HFF&}angkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.34,0:00:59.39,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang memba{\alpha&HFF&}ngkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.39,0:00:59.44,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang memban{\alpha&HFF&}gkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.44,0:00:59.48,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membang{\alpha&HFF&}kitkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.48,0:00:59.53,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangk{\alpha&HFF&}itkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.53,0:00:59.58,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangki{\alpha&HFF&}tkan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.58,0:00:59.63,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkit{\alpha&HFF&}kan kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.63,0:00:59.67,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitk{\alpha&HFF&}an kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.67,0:00:59.72,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitka{\alpha&HFF&}n kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.72,0:00:59.77,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan{\alpha&HFF&} kami dari tempat tidur kami?
+Dialogue: 0,0:00:59.77,0:00:59.86,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan k{\alpha&HFF&}ami dari tempat tidur kami?
+Dialogue: 0,0:00:59.86,0:00:59.91,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan ka{\alpha&HFF&}mi dari tempat tidur kami?
+Dialogue: 0,0:00:59.91,0:00:59.96,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kam{\alpha&HFF&}i dari tempat tidur kami?
+Dialogue: 0,0:00:59.96,0:01:00.01,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami{\alpha&HFF&} dari tempat tidur kami?
+Dialogue: 0,0:01:00.01,0:01:00.10,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami d{\alpha&HFF&}ari tempat tidur kami?
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami da{\alpha&HFF&}ri tempat tidur kami?
+Dialogue: 0,0:01:00.15,0:01:00.19,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dar{\alpha&HFF&}i tempat tidur kami?
+Dialogue: 0,0:01:00.19,0:01:00.24,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari{\alpha&HFF&} tempat tidur kami?
+Dialogue: 0,0:01:00.24,0:01:00.34,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari t{\alpha&HFF&}empat tidur kami?
+Dialogue: 0,0:01:00.34,0:01:00.38,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari te{\alpha&HFF&}mpat tidur kami?
+Dialogue: 0,0:01:00.38,0:01:00.43,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tem{\alpha&HFF&}pat tidur kami?
+Dialogue: 0,0:01:00.43,0:01:00.48,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari temp{\alpha&HFF&}at tidur kami?
+Dialogue: 0,0:01:00.48,0:01:00.53,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempa{\alpha&HFF&}t tidur kami?
+Dialogue: 0,0:01:00.53,0:01:00.57,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat{\alpha&HFF&} tidur kami?
+Dialogue: 0,0:01:00.57,0:01:00.67,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat t{\alpha&HFF&}idur kami?
+Dialogue: 0,0:01:00.67,0:01:00.72,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat ti{\alpha&HFF&}dur kami?
+Dialogue: 0,0:01:00.72,0:01:00.76,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tid{\alpha&HFF&}ur kami?
+Dialogue: 0,0:01:00.76,0:01:00.81,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidu{\alpha&HFF&}r kami?
+Dialogue: 0,0:01:00.81,0:01:00.86,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur{\alpha&HFF&} kami?
+Dialogue: 0,0:01:00.86,0:01:00.95,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur k{\alpha&HFF&}ami?
+Dialogue: 0,0:01:00.95,0:01:01.00,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur ka{\alpha&HFF&}mi?
+Dialogue: 0,0:01:01.00,0:01:01.05,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kam{\alpha&HFF&}i?
+Dialogue: 0,0:01:01.05,0:01:01.10,Sub,,0,0,0,,Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami{\alpha&HFF&}?
+Dialogue: 0,0:01:01.10,0:01:02.44,Sub,,0,0,0,,{\fad(0,180)}Mereka berseru: Celakalah kami! Siapakah yang membangkitkan kami dari tempat tidur kami?
+Dialogue: 0,0:01:02.43,0:01:02.48,Sub,,0,0,0,,P{\alpha&HFF&}ara rasul telah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:02.48,0:01:02.53,Sub,,0,0,0,,Pa{\alpha&HFF&}ra rasul telah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:02.53,0:01:02.58,Sub,,0,0,0,,Par{\alpha&HFF&}a rasul telah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:02.58,0:01:02.63,Sub,,0,0,0,,Para{\alpha&HFF&} rasul telah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:02.63,0:01:02.73,Sub,,0,0,0,,Para r{\alpha&HFF&}asul telah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:02.73,0:01:02.78,Sub,,0,0,0,,Para ra{\alpha&HFF&}sul telah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:02.78,0:01:02.83,Sub,,0,0,0,,Para ras{\alpha&HFF&}ul telah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:02.83,0:01:02.88,Sub,,0,0,0,,Para rasu{\alpha&HFF&}l telah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:02.88,0:01:02.93,Sub,,0,0,0,,Para rasul{\alpha&HFF&} telah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:02.93,0:01:03.03,Sub,,0,0,0,,Para rasul t{\alpha&HFF&}elah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:03.03,0:01:03.08,Sub,,0,0,0,,Para rasul te{\alpha&HFF&}lah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:03.08,0:01:03.13,Sub,,0,0,0,,Para rasul tel{\alpha&HFF&}ah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:03.13,0:01:03.18,Sub,,0,0,0,,Para rasul tela{\alpha&HFF&}h berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:03.18,0:01:03.23,Sub,,0,0,0,,Para rasul telah{\alpha&HFF&} berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:03.23,0:01:03.33,Sub,,0,0,0,,Para rasul telah b{\alpha&HFF&}erkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:03.33,0:01:03.38,Sub,,0,0,0,,Para rasul telah be{\alpha&HFF&}rkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:03.38,0:01:03.43,Sub,,0,0,0,,Para rasul telah ber{\alpha&HFF&}kata benar, janji itu telah tiba.
+Dialogue: 0,0:01:03.43,0:01:03.48,Sub,,0,0,0,,Para rasul telah berk{\alpha&HFF&}ata benar, janji itu telah tiba.
+Dialogue: 0,0:01:03.48,0:01:03.53,Sub,,0,0,0,,Para rasul telah berka{\alpha&HFF&}ta benar, janji itu telah tiba.
+Dialogue: 0,0:01:03.53,0:01:03.58,Sub,,0,0,0,,Para rasul telah berkat{\alpha&HFF&}a benar, janji itu telah tiba.
+Dialogue: 0,0:01:03.58,0:01:03.63,Sub,,0,0,0,,Para rasul telah berkata{\alpha&HFF&} benar, janji itu telah tiba.
+Dialogue: 0,0:01:03.63,0:01:03.73,Sub,,0,0,0,,Para rasul telah berkata b{\alpha&HFF&}enar, janji itu telah tiba.
+Dialogue: 0,0:01:03.73,0:01:03.78,Sub,,0,0,0,,Para rasul telah berkata be{\alpha&HFF&}nar, janji itu telah tiba.
+Dialogue: 0,0:01:03.78,0:01:03.83,Sub,,0,0,0,,Para rasul telah berkata ben{\alpha&HFF&}ar, janji itu telah tiba.
+Dialogue: 0,0:01:03.83,0:01:03.88,Sub,,0,0,0,,Para rasul telah berkata bena{\alpha&HFF&}r, janji itu telah tiba.
+Dialogue: 0,0:01:03.88,0:01:03.93,Sub,,0,0,0,,Para rasul telah berkata benar{\alpha&HFF&}, janji itu telah tiba.
+Dialogue: 0,0:01:03.93,0:01:03.98,Sub,,0,0,0,,Para rasul telah berkata benar,{\alpha&HFF&} janji itu telah tiba.
+Dialogue: 0,0:01:03.98,0:01:04.08,Sub,,0,0,0,,Para rasul telah berkata benar, j{\alpha&HFF&}anji itu telah tiba.
+Dialogue: 0,0:01:04.08,0:01:04.13,Sub,,0,0,0,,Para rasul telah berkata benar, ja{\alpha&HFF&}nji itu telah tiba.
+Dialogue: 0,0:01:04.13,0:01:04.18,Sub,,0,0,0,,Para rasul telah berkata benar, jan{\alpha&HFF&}ji itu telah tiba.
+Dialogue: 0,0:01:04.18,0:01:04.23,Sub,,0,0,0,,Para rasul telah berkata benar, janj{\alpha&HFF&}i itu telah tiba.
+Dialogue: 0,0:01:04.23,0:01:04.28,Sub,,0,0,0,,Para rasul telah berkata benar, janji{\alpha&HFF&} itu telah tiba.
+Dialogue: 0,0:01:04.28,0:01:04.38,Sub,,0,0,0,,Para rasul telah berkata benar, janji i{\alpha&HFF&}tu telah tiba.
+Dialogue: 0,0:01:04.38,0:01:04.43,Sub,,0,0,0,,Para rasul telah berkata benar, janji it{\alpha&HFF&}u telah tiba.
+Dialogue: 0,0:01:04.43,0:01:04.48,Sub,,0,0,0,,Para rasul telah berkata benar, janji itu{\alpha&HFF&} telah tiba.
+Dialogue: 0,0:01:04.48,0:01:04.58,Sub,,0,0,0,,Para rasul telah berkata benar, janji itu t{\alpha&HFF&}elah tiba.
+Dialogue: 0,0:01:04.58,0:01:04.63,Sub,,0,0,0,,Para rasul telah berkata benar, janji itu te{\alpha&HFF&}lah tiba.
+Dialogue: 0,0:01:04.63,0:01:04.68,Sub,,0,0,0,,Para rasul telah berkata benar, janji itu tel{\alpha&HFF&}ah tiba.
+Dialogue: 0,0:01:04.68,0:01:04.73,Sub,,0,0,0,,Para rasul telah berkata benar, janji itu tela{\alpha&HFF&}h tiba.
+Dialogue: 0,0:01:04.73,0:01:04.78,Sub,,0,0,0,,Para rasul telah berkata benar, janji itu telah{\alpha&HFF&} tiba.
+Dialogue: 0,0:01:04.78,0:01:04.88,Sub,,0,0,0,,Para rasul telah berkata benar, janji itu telah t{\alpha&HFF&}iba.
+Dialogue: 0,0:01:04.88,0:01:04.93,Sub,,0,0,0,,Para rasul telah berkata benar, janji itu telah ti{\alpha&HFF&}ba.
+Dialogue: 0,0:01:04.93,0:01:04.98,Sub,,0,0,0,,Para rasul telah berkata benar, janji itu telah tib{\alpha&HFF&}a.
+Dialogue: 0,0:01:04.98,0:01:05.03,Sub,,0,0,0,,Para rasul telah berkata benar, janji itu telah tiba{\alpha&HFF&}.
+Dialogue: 0,0:01:05.03,0:01:06.82,Sub,,0,0,0,,{\fad(0,180)}Para rasul telah berkata benar, janji itu telah tiba.
+Dialogue: 0,0:01:06.81,0:01:06.86,Sub,,0,0,0,,G{\alpha&HFF&}unung-ganang dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:06.86,0:01:06.91,Sub,,0,0,0,,Gu{\alpha&HFF&}nung-ganang dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:06.91,0:01:06.96,Sub,,0,0,0,,Gun{\alpha&HFF&}ung-ganang dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:06.96,0:01:07.01,Sub,,0,0,0,,Gunu{\alpha&HFF&}ng-ganang dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.01,0:01:07.06,Sub,,0,0,0,,Gunun{\alpha&HFF&}g-ganang dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.06,0:01:07.11,Sub,,0,0,0,,Gunung{\alpha&HFF&}-ganang dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.11,0:01:07.16,Sub,,0,0,0,,Gunung-{\alpha&HFF&}ganang dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.16,0:01:07.21,Sub,,0,0,0,,Gunung-g{\alpha&HFF&}anang dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.21,0:01:07.26,Sub,,0,0,0,,Gunung-ga{\alpha&HFF&}nang dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.26,0:01:07.31,Sub,,0,0,0,,Gunung-gan{\alpha&HFF&}ang dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.31,0:01:07.36,Sub,,0,0,0,,Gunung-gana{\alpha&HFF&}ng dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.36,0:01:07.41,Sub,,0,0,0,,Gunung-ganan{\alpha&HFF&}g dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.41,0:01:07.46,Sub,,0,0,0,,Gunung-ganang{\alpha&HFF&} dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.46,0:01:07.56,Sub,,0,0,0,,Gunung-ganang d{\alpha&HFF&}ipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.56,0:01:07.61,Sub,,0,0,0,,Gunung-ganang di{\alpha&HFF&}pindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.61,0:01:07.66,Sub,,0,0,0,,Gunung-ganang dip{\alpha&HFF&}indahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.66,0:01:07.71,Sub,,0,0,0,,Gunung-ganang dipi{\alpha&HFF&}ndahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.71,0:01:07.76,Sub,,0,0,0,,Gunung-ganang dipin{\alpha&HFF&}dahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.76,0:01:07.81,Sub,,0,0,0,,Gunung-ganang dipind{\alpha&HFF&}ahkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.81,0:01:07.86,Sub,,0,0,0,,Gunung-ganang dipinda{\alpha&HFF&}hkan, bumi menjadi rata,
+Dialogue: 0,0:01:07.86,0:01:07.91,Sub,,0,0,0,,Gunung-ganang dipindah{\alpha&HFF&}kan, bumi menjadi rata,
+Dialogue: 0,0:01:07.91,0:01:07.96,Sub,,0,0,0,,Gunung-ganang dipindahk{\alpha&HFF&}an, bumi menjadi rata,
+Dialogue: 0,0:01:07.96,0:01:08.01,Sub,,0,0,0,,Gunung-ganang dipindahka{\alpha&HFF&}n, bumi menjadi rata,
+Dialogue: 0,0:01:08.01,0:01:08.06,Sub,,0,0,0,,Gunung-ganang dipindahkan{\alpha&HFF&}, bumi menjadi rata,
+Dialogue: 0,0:01:08.06,0:01:08.11,Sub,,0,0,0,,Gunung-ganang dipindahkan,{\alpha&HFF&} bumi menjadi rata,
+Dialogue: 0,0:01:08.11,0:01:08.21,Sub,,0,0,0,,Gunung-ganang dipindahkan, b{\alpha&HFF&}umi menjadi rata,
+Dialogue: 0,0:01:08.21,0:01:08.26,Sub,,0,0,0,,Gunung-ganang dipindahkan, bu{\alpha&HFF&}mi menjadi rata,
+Dialogue: 0,0:01:08.26,0:01:08.31,Sub,,0,0,0,,Gunung-ganang dipindahkan, bum{\alpha&HFF&}i menjadi rata,
+Dialogue: 0,0:01:08.31,0:01:08.36,Sub,,0,0,0,,Gunung-ganang dipindahkan, bumi{\alpha&HFF&} menjadi rata,
+Dialogue: 0,0:01:08.36,0:01:08.46,Sub,,0,0,0,,Gunung-ganang dipindahkan, bumi m{\alpha&HFF&}enjadi rata,
+Dialogue: 0,0:01:08.46,0:01:08.51,Sub,,0,0,0,,Gunung-ganang dipindahkan, bumi me{\alpha&HFF&}njadi rata,
+Dialogue: 0,0:01:08.51,0:01:08.56,Sub,,0,0,0,,Gunung-ganang dipindahkan, bumi men{\alpha&HFF&}jadi rata,
+Dialogue: 0,0:01:08.56,0:01:08.61,Sub,,0,0,0,,Gunung-ganang dipindahkan, bumi menj{\alpha&HFF&}adi rata,
+Dialogue: 0,0:01:08.61,0:01:08.66,Sub,,0,0,0,,Gunung-ganang dipindahkan, bumi menja{\alpha&HFF&}di rata,
+Dialogue: 0,0:01:08.66,0:01:08.71,Sub,,0,0,0,,Gunung-ganang dipindahkan, bumi menjad{\alpha&HFF&}i rata,
+Dialogue: 0,0:01:08.71,0:01:08.76,Sub,,0,0,0,,Gunung-ganang dipindahkan, bumi menjadi{\alpha&HFF&} rata,
+Dialogue: 0,0:01:08.76,0:01:08.86,Sub,,0,0,0,,Gunung-ganang dipindahkan, bumi menjadi r{\alpha&HFF&}ata,
+Dialogue: 0,0:01:08.86,0:01:08.91,Sub,,0,0,0,,Gunung-ganang dipindahkan, bumi menjadi ra{\alpha&HFF&}ta,
+Dialogue: 0,0:01:08.91,0:01:08.96,Sub,,0,0,0,,Gunung-ganang dipindahkan, bumi menjadi rat{\alpha&HFF&}a,
+Dialogue: 0,0:01:08.96,0:01:09.01,Sub,,0,0,0,,Gunung-ganang dipindahkan, bumi menjadi rata{\alpha&HFF&},
+Dialogue: 0,0:01:09.01,0:01:10.20,Sub,,0,0,0,,{\fad(0,180)}Gunung-ganang dipindahkan, bumi menjadi rata,
+Dialogue: 0,0:01:10.19,0:01:10.24,Sub,,0,0,0,,d{\alpha&HFF&}an setiap manusia dihimpunkan,
+Dialogue: 0,0:01:10.24,0:01:10.29,Sub,,0,0,0,,da{\alpha&HFF&}n setiap manusia dihimpunkan,
+Dialogue: 0,0:01:10.29,0:01:10.34,Sub,,0,0,0,,dan{\alpha&HFF&} setiap manusia dihimpunkan,
+Dialogue: 0,0:01:10.34,0:01:10.44,Sub,,0,0,0,,dan s{\alpha&HFF&}etiap manusia dihimpunkan,
+Dialogue: 0,0:01:10.44,0:01:10.49,Sub,,0,0,0,,dan se{\alpha&HFF&}tiap manusia dihimpunkan,
+Dialogue: 0,0:01:10.49,0:01:10.54,Sub,,0,0,0,,dan set{\alpha&HFF&}iap manusia dihimpunkan,
+Dialogue: 0,0:01:10.54,0:01:10.59,Sub,,0,0,0,,dan seti{\alpha&HFF&}ap manusia dihimpunkan,
+Dialogue: 0,0:01:10.59,0:01:10.64,Sub,,0,0,0,,dan setia{\alpha&HFF&}p manusia dihimpunkan,
+Dialogue: 0,0:01:10.64,0:01:10.69,Sub,,0,0,0,,dan setiap{\alpha&HFF&} manusia dihimpunkan,
+Dialogue: 0,0:01:10.69,0:01:10.79,Sub,,0,0,0,,dan setiap m{\alpha&HFF&}anusia dihimpunkan,
+Dialogue: 0,0:01:10.79,0:01:10.84,Sub,,0,0,0,,dan setiap ma{\alpha&HFF&}nusia dihimpunkan,
+Dialogue: 0,0:01:10.84,0:01:10.89,Sub,,0,0,0,,dan setiap man{\alpha&HFF&}usia dihimpunkan,
+Dialogue: 0,0:01:10.89,0:01:10.94,Sub,,0,0,0,,dan setiap manu{\alpha&HFF&}sia dihimpunkan,
+Dialogue: 0,0:01:10.94,0:01:10.99,Sub,,0,0,0,,dan setiap manus{\alpha&HFF&}ia dihimpunkan,
+Dialogue: 0,0:01:10.99,0:01:11.04,Sub,,0,0,0,,dan setiap manusi{\alpha&HFF&}a dihimpunkan,
+Dialogue: 0,0:01:11.04,0:01:11.09,Sub,,0,0,0,,dan setiap manusia{\alpha&HFF&} dihimpunkan,
+Dialogue: 0,0:01:11.09,0:01:11.19,Sub,,0,0,0,,dan setiap manusia d{\alpha&HFF&}ihimpunkan,
+Dialogue: 0,0:01:11.19,0:01:11.24,Sub,,0,0,0,,dan setiap manusia di{\alpha&HFF&}himpunkan,
+Dialogue: 0,0:01:11.24,0:01:11.29,Sub,,0,0,0,,dan setiap manusia dih{\alpha&HFF&}impunkan,
+Dialogue: 0,0:01:11.29,0:01:11.34,Sub,,0,0,0,,dan setiap manusia dihi{\alpha&HFF&}mpunkan,
+Dialogue: 0,0:01:11.34,0:01:11.39,Sub,,0,0,0,,dan setiap manusia dihim{\alpha&HFF&}punkan,
+Dialogue: 0,0:01:11.39,0:01:11.44,Sub,,0,0,0,,dan setiap manusia dihimp{\alpha&HFF&}unkan,
+Dialogue: 0,0:01:11.44,0:01:11.49,Sub,,0,0,0,,dan setiap manusia dihimpu{\alpha&HFF&}nkan,
+Dialogue: 0,0:01:11.49,0:01:11.54,Sub,,0,0,0,,dan setiap manusia dihimpun{\alpha&HFF&}kan,
+Dialogue: 0,0:01:11.54,0:01:11.59,Sub,,0,0,0,,dan setiap manusia dihimpunk{\alpha&HFF&}an,
+Dialogue: 0,0:01:11.59,0:01:11.64,Sub,,0,0,0,,dan setiap manusia dihimpunka{\alpha&HFF&}n,
+Dialogue: 0,0:01:11.64,0:01:11.69,Sub,,0,0,0,,dan setiap manusia dihimpunkan{\alpha&HFF&},
+Dialogue: 0,0:01:11.69,0:01:13.00,Sub,,0,0,0,,{\fad(0,180)}dan setiap manusia dihimpunkan,
+Dialogue: 0,0:01:12.99,0:01:13.03,Sub,,0,0,0,,t{\alpha&HFF&}iada seorang pun yang tertinggal.
+Dialogue: 0,0:01:13.03,0:01:13.07,Sub,,0,0,0,,ti{\alpha&HFF&}ada seorang pun yang tertinggal.
+Dialogue: 0,0:01:13.07,0:01:13.11,Sub,,0,0,0,,tia{\alpha&HFF&}da seorang pun yang tertinggal.
+Dialogue: 0,0:01:13.11,0:01:13.15,Sub,,0,0,0,,tiad{\alpha&HFF&}a seorang pun yang tertinggal.
+Dialogue: 0,0:01:13.15,0:01:13.19,Sub,,0,0,0,,tiada{\alpha&HFF&} seorang pun yang tertinggal.
+Dialogue: 0,0:01:13.19,0:01:13.28,Sub,,0,0,0,,tiada s{\alpha&HFF&}eorang pun yang tertinggal.
+Dialogue: 0,0:01:13.28,0:01:13.32,Sub,,0,0,0,,tiada se{\alpha&HFF&}orang pun yang tertinggal.
+Dialogue: 0,0:01:13.32,0:01:13.36,Sub,,0,0,0,,tiada seo{\alpha&HFF&}rang pun yang tertinggal.
+Dialogue: 0,0:01:13.36,0:01:13.40,Sub,,0,0,0,,tiada seor{\alpha&HFF&}ang pun yang tertinggal.
+Dialogue: 0,0:01:13.40,0:01:13.44,Sub,,0,0,0,,tiada seora{\alpha&HFF&}ng pun yang tertinggal.
+Dialogue: 0,0:01:13.44,0:01:13.48,Sub,,0,0,0,,tiada seoran{\alpha&HFF&}g pun yang tertinggal.
+Dialogue: 0,0:01:13.48,0:01:13.52,Sub,,0,0,0,,tiada seorang{\alpha&HFF&} pun yang tertinggal.
+Dialogue: 0,0:01:13.52,0:01:13.60,Sub,,0,0,0,,tiada seorang p{\alpha&HFF&}un yang tertinggal.
+Dialogue: 0,0:01:13.60,0:01:13.64,Sub,,0,0,0,,tiada seorang pu{\alpha&HFF&}n yang tertinggal.
+Dialogue: 0,0:01:13.64,0:01:13.68,Sub,,0,0,0,,tiada seorang pun{\alpha&HFF&} yang tertinggal.
+Dialogue: 0,0:01:13.68,0:01:13.76,Sub,,0,0,0,,tiada seorang pun y{\alpha&HFF&}ang tertinggal.
+Dialogue: 0,0:01:13.76,0:01:13.81,Sub,,0,0,0,,tiada seorang pun ya{\alpha&HFF&}ng tertinggal.
+Dialogue: 0,0:01:13.81,0:01:13.85,Sub,,0,0,0,,tiada seorang pun yan{\alpha&HFF&}g tertinggal.
+Dialogue: 0,0:01:13.85,0:01:13.89,Sub,,0,0,0,,tiada seorang pun yang{\alpha&HFF&} tertinggal.
+Dialogue: 0,0:01:13.89,0:01:13.97,Sub,,0,0,0,,tiada seorang pun yang t{\alpha&HFF&}ertinggal.
+Dialogue: 0,0:01:13.97,0:01:14.01,Sub,,0,0,0,,tiada seorang pun yang te{\alpha&HFF&}rtinggal.
+Dialogue: 0,0:01:14.01,0:01:14.05,Sub,,0,0,0,,tiada seorang pun yang ter{\alpha&HFF&}tinggal.
+Dialogue: 0,0:01:14.05,0:01:14.09,Sub,,0,0,0,,tiada seorang pun yang tert{\alpha&HFF&}inggal.
+Dialogue: 0,0:01:14.09,0:01:14.13,Sub,,0,0,0,,tiada seorang pun yang terti{\alpha&HFF&}nggal.
+Dialogue: 0,0:01:14.13,0:01:14.17,Sub,,0,0,0,,tiada seorang pun yang tertin{\alpha&HFF&}ggal.
+Dialogue: 0,0:01:14.17,0:01:14.21,Sub,,0,0,0,,tiada seorang pun yang terting{\alpha&HFF&}gal.
+Dialogue: 0,0:01:14.21,0:01:14.25,Sub,,0,0,0,,tiada seorang pun yang tertingg{\alpha&HFF&}al.
+Dialogue: 0,0:01:14.25,0:01:14.29,Sub,,0,0,0,,tiada seorang pun yang tertingga{\alpha&HFF&}l.
+Dialogue: 0,0:01:14.29,0:01:14.33,Sub,,0,0,0,,tiada seorang pun yang tertinggal{\alpha&HFF&}.
+Dialogue: 0,0:01:14.33,0:01:15.32,Sub,,0,0,0,,{\fad(0,180)}tiada seorang pun yang tertinggal.
+Dialogue: 0,0:01:15.31,0:01:15.36,Sub,,0,0,0,,M{\alpha&HFF&}ereka berdiri bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.36,0:01:15.40,Sub,,0,0,0,,Me{\alpha&HFF&}reka berdiri bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.40,0:01:15.45,Sub,,0,0,0,,Mer{\alpha&HFF&}eka berdiri bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.45,0:01:15.49,Sub,,0,0,0,,Mere{\alpha&HFF&}ka berdiri bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.49,0:01:15.54,Sub,,0,0,0,,Merek{\alpha&HFF&}a berdiri bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.54,0:01:15.58,Sub,,0,0,0,,Mereka{\alpha&HFF&} berdiri bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.58,0:01:15.67,Sub,,0,0,0,,Mereka b{\alpha&HFF&}erdiri bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.67,0:01:15.72,Sub,,0,0,0,,Mereka be{\alpha&HFF&}rdiri bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.72,0:01:15.76,Sub,,0,0,0,,Mereka ber{\alpha&HFF&}diri bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.76,0:01:15.81,Sub,,0,0,0,,Mereka berd{\alpha&HFF&}iri bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.81,0:01:15.85,Sub,,0,0,0,,Mereka berdi{\alpha&HFF&}ri bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.85,0:01:15.90,Sub,,0,0,0,,Mereka berdir{\alpha&HFF&}i bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.90,0:01:15.94,Sub,,0,0,0,,Mereka berdiri{\alpha&HFF&} bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:15.94,0:01:16.03,Sub,,0,0,0,,Mereka berdiri b{\alpha&HFF&}ersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:16.03,0:01:16.08,Sub,,0,0,0,,Mereka berdiri be{\alpha&HFF&}rsaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:16.08,0:01:16.12,Sub,,0,0,0,,Mereka berdiri ber{\alpha&HFF&}saf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:16.12,0:01:16.17,Sub,,0,0,0,,Mereka berdiri bers{\alpha&HFF&}af-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:16.17,0:01:16.21,Sub,,0,0,0,,Mereka berdiri bersa{\alpha&HFF&}f-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:16.21,0:01:16.26,Sub,,0,0,0,,Mereka berdiri bersaf{\alpha&HFF&}-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:16.26,0:01:16.30,Sub,,0,0,0,,Mereka berdiri bersaf-{\alpha&HFF&}saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:16.30,0:01:16.35,Sub,,0,0,0,,Mereka berdiri bersaf-s{\alpha&HFF&}af di hadapan Tuhan mereka.
+Dialogue: 0,0:01:16.35,0:01:16.39,Sub,,0,0,0,,Mereka berdiri bersaf-sa{\alpha&HFF&}f di hadapan Tuhan mereka.
+Dialogue: 0,0:01:16.39,0:01:16.44,Sub,,0,0,0,,Mereka berdiri bersaf-saf{\alpha&HFF&} di hadapan Tuhan mereka.
+Dialogue: 0,0:01:16.44,0:01:16.53,Sub,,0,0,0,,Mereka berdiri bersaf-saf d{\alpha&HFF&}i hadapan Tuhan mereka.
+Dialogue: 0,0:01:16.53,0:01:16.57,Sub,,0,0,0,,Mereka berdiri bersaf-saf di{\alpha&HFF&} hadapan Tuhan mereka.
+Dialogue: 0,0:01:16.57,0:01:16.66,Sub,,0,0,0,,Mereka berdiri bersaf-saf di h{\alpha&HFF&}adapan Tuhan mereka.
+Dialogue: 0,0:01:16.66,0:01:16.71,Sub,,0,0,0,,Mereka berdiri bersaf-saf di ha{\alpha&HFF&}dapan Tuhan mereka.
+Dialogue: 0,0:01:16.71,0:01:16.75,Sub,,0,0,0,,Mereka berdiri bersaf-saf di had{\alpha&HFF&}apan Tuhan mereka.
+Dialogue: 0,0:01:16.75,0:01:16.80,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hada{\alpha&HFF&}pan Tuhan mereka.
+Dialogue: 0,0:01:16.80,0:01:16.84,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadap{\alpha&HFF&}an Tuhan mereka.
+Dialogue: 0,0:01:16.84,0:01:16.89,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapa{\alpha&HFF&}n Tuhan mereka.
+Dialogue: 0,0:01:16.89,0:01:16.93,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapan{\alpha&HFF&} Tuhan mereka.
+Dialogue: 0,0:01:16.93,0:01:17.02,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapan T{\alpha&HFF&}uhan mereka.
+Dialogue: 0,0:01:17.02,0:01:17.07,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapan Tu{\alpha&HFF&}han mereka.
+Dialogue: 0,0:01:17.07,0:01:17.11,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapan Tuh{\alpha&HFF&}an mereka.
+Dialogue: 0,0:01:17.11,0:01:17.16,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapan Tuha{\alpha&HFF&}n mereka.
+Dialogue: 0,0:01:17.16,0:01:17.20,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapan Tuhan{\alpha&HFF&} mereka.
+Dialogue: 0,0:01:17.20,0:01:17.29,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapan Tuhan m{\alpha&HFF&}ereka.
+Dialogue: 0,0:01:17.29,0:01:17.34,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapan Tuhan me{\alpha&HFF&}reka.
+Dialogue: 0,0:01:17.34,0:01:17.38,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapan Tuhan mer{\alpha&HFF&}eka.
+Dialogue: 0,0:01:17.38,0:01:17.43,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapan Tuhan mere{\alpha&HFF&}ka.
+Dialogue: 0,0:01:17.43,0:01:17.47,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapan Tuhan merek{\alpha&HFF&}a.
+Dialogue: 0,0:01:17.47,0:01:17.52,Sub,,0,0,0,,Mereka berdiri bersaf-saf di hadapan Tuhan mereka{\alpha&HFF&}.
+Dialogue: 0,0:01:17.52,0:01:18.60,Sub,,0,0,0,,{\fad(0,180)}Mereka berdiri bersaf-saf di hadapan Tuhan mereka.
+Dialogue: 0,0:01:18.59,0:01:18.64,Sub,,0,0,0,,L{\alpha&HFF&}alu catatan amal dibuka,
+Dialogue: 0,0:01:18.64,0:01:18.69,Sub,,0,0,0,,La{\alpha&HFF&}lu catatan amal dibuka,
+Dialogue: 0,0:01:18.69,0:01:18.74,Sub,,0,0,0,,Lal{\alpha&HFF&}u catatan amal dibuka,
+Dialogue: 0,0:01:18.74,0:01:18.79,Sub,,0,0,0,,Lalu{\alpha&HFF&} catatan amal dibuka,
+Dialogue: 0,0:01:18.79,0:01:18.89,Sub,,0,0,0,,Lalu c{\alpha&HFF&}atatan amal dibuka,
+Dialogue: 0,0:01:18.89,0:01:18.94,Sub,,0,0,0,,Lalu ca{\alpha&HFF&}tatan amal dibuka,
+Dialogue: 0,0:01:18.94,0:01:18.99,Sub,,0,0,0,,Lalu cat{\alpha&HFF&}atan amal dibuka,
+Dialogue: 0,0:01:18.99,0:01:19.04,Sub,,0,0,0,,Lalu cata{\alpha&HFF&}tan amal dibuka,
+Dialogue: 0,0:01:19.04,0:01:19.09,Sub,,0,0,0,,Lalu catat{\alpha&HFF&}an amal dibuka,
+Dialogue: 0,0:01:19.09,0:01:19.14,Sub,,0,0,0,,Lalu catata{\alpha&HFF&}n amal dibuka,
+Dialogue: 0,0:01:19.14,0:01:19.19,Sub,,0,0,0,,Lalu catatan{\alpha&HFF&} amal dibuka,
+Dialogue: 0,0:01:19.19,0:01:19.29,Sub,,0,0,0,,Lalu catatan a{\alpha&HFF&}mal dibuka,
+Dialogue: 0,0:01:19.29,0:01:19.34,Sub,,0,0,0,,Lalu catatan am{\alpha&HFF&}al dibuka,
+Dialogue: 0,0:01:19.34,0:01:19.39,Sub,,0,0,0,,Lalu catatan ama{\alpha&HFF&}l dibuka,
+Dialogue: 0,0:01:19.39,0:01:19.44,Sub,,0,0,0,,Lalu catatan amal{\alpha&HFF&} dibuka,
+Dialogue: 0,0:01:19.44,0:01:19.54,Sub,,0,0,0,,Lalu catatan amal d{\alpha&HFF&}ibuka,
+Dialogue: 0,0:01:19.54,0:01:19.59,Sub,,0,0,0,,Lalu catatan amal di{\alpha&HFF&}buka,
+Dialogue: 0,0:01:19.59,0:01:19.64,Sub,,0,0,0,,Lalu catatan amal dib{\alpha&HFF&}uka,
+Dialogue: 0,0:01:19.64,0:01:19.69,Sub,,0,0,0,,Lalu catatan amal dibu{\alpha&HFF&}ka,
+Dialogue: 0,0:01:19.69,0:01:19.74,Sub,,0,0,0,,Lalu catatan amal dibuk{\alpha&HFF&}a,
+Dialogue: 0,0:01:19.74,0:01:19.79,Sub,,0,0,0,,Lalu catatan amal dibuka{\alpha&HFF&},
+Dialogue: 0,0:01:19.79,0:01:21.70,Sub,,0,0,0,,{\fad(0,180)}Lalu catatan amal dibuka,
+Dialogue: 0,0:01:21.69,0:01:21.73,Sub,,0,0,0,,s{\alpha&HFF&}etiap perbuatan ada di dalamnya,
+Dialogue: 0,0:01:21.73,0:01:21.78,Sub,,0,0,0,,se{\alpha&HFF&}tiap perbuatan ada di dalamnya,
+Dialogue: 0,0:01:21.78,0:01:21.82,Sub,,0,0,0,,set{\alpha&HFF&}iap perbuatan ada di dalamnya,
+Dialogue: 0,0:01:21.82,0:01:21.86,Sub,,0,0,0,,seti{\alpha&HFF&}ap perbuatan ada di dalamnya,
+Dialogue: 0,0:01:21.86,0:01:21.91,Sub,,0,0,0,,setia{\alpha&HFF&}p perbuatan ada di dalamnya,
+Dialogue: 0,0:01:21.91,0:01:21.95,Sub,,0,0,0,,setiap{\alpha&HFF&} perbuatan ada di dalamnya,
+Dialogue: 0,0:01:21.95,0:01:22.03,Sub,,0,0,0,,setiap p{\alpha&HFF&}erbuatan ada di dalamnya,
+Dialogue: 0,0:01:22.03,0:01:22.08,Sub,,0,0,0,,setiap pe{\alpha&HFF&}rbuatan ada di dalamnya,
+Dialogue: 0,0:01:22.08,0:01:22.12,Sub,,0,0,0,,setiap per{\alpha&HFF&}buatan ada di dalamnya,
+Dialogue: 0,0:01:22.12,0:01:22.16,Sub,,0,0,0,,setiap perb{\alpha&HFF&}uatan ada di dalamnya,
+Dialogue: 0,0:01:22.16,0:01:22.21,Sub,,0,0,0,,setiap perbu{\alpha&HFF&}atan ada di dalamnya,
+Dialogue: 0,0:01:22.21,0:01:22.25,Sub,,0,0,0,,setiap perbua{\alpha&HFF&}tan ada di dalamnya,
+Dialogue: 0,0:01:22.25,0:01:22.29,Sub,,0,0,0,,setiap perbuat{\alpha&HFF&}an ada di dalamnya,
+Dialogue: 0,0:01:22.29,0:01:22.34,Sub,,0,0,0,,setiap perbuata{\alpha&HFF&}n ada di dalamnya,
+Dialogue: 0,0:01:22.34,0:01:22.38,Sub,,0,0,0,,setiap perbuatan{\alpha&HFF&} ada di dalamnya,
+Dialogue: 0,0:01:22.38,0:01:22.46,Sub,,0,0,0,,setiap perbuatan a{\alpha&HFF&}da di dalamnya,
+Dialogue: 0,0:01:22.46,0:01:22.51,Sub,,0,0,0,,setiap perbuatan ad{\alpha&HFF&}a di dalamnya,
+Dialogue: 0,0:01:22.51,0:01:22.55,Sub,,0,0,0,,setiap perbuatan ada{\alpha&HFF&} di dalamnya,
+Dialogue: 0,0:01:22.55,0:01:22.64,Sub,,0,0,0,,setiap perbuatan ada d{\alpha&HFF&}i dalamnya,
+Dialogue: 0,0:01:22.64,0:01:22.68,Sub,,0,0,0,,setiap perbuatan ada di{\alpha&HFF&} dalamnya,
+Dialogue: 0,0:01:22.68,0:01:22.77,Sub,,0,0,0,,setiap perbuatan ada di d{\alpha&HFF&}alamnya,
+Dialogue: 0,0:01:22.77,0:01:22.81,Sub,,0,0,0,,setiap perbuatan ada di da{\alpha&HFF&}lamnya,
+Dialogue: 0,0:01:22.81,0:01:22.85,Sub,,0,0,0,,setiap perbuatan ada di dal{\alpha&HFF&}amnya,
+Dialogue: 0,0:01:22.85,0:01:22.89,Sub,,0,0,0,,setiap perbuatan ada di dala{\alpha&HFF&}mnya,
+Dialogue: 0,0:01:22.89,0:01:22.94,Sub,,0,0,0,,setiap perbuatan ada di dalam{\alpha&HFF&}nya,
+Dialogue: 0,0:01:22.94,0:01:22.98,Sub,,0,0,0,,setiap perbuatan ada di dalamn{\alpha&HFF&}ya,
+Dialogue: 0,0:01:22.98,0:01:23.02,Sub,,0,0,0,,setiap perbuatan ada di dalamny{\alpha&HFF&}a,
+Dialogue: 0,0:01:23.02,0:01:23.07,Sub,,0,0,0,,setiap perbuatan ada di dalamnya{\alpha&HFF&},
+Dialogue: 0,0:01:23.07,0:01:23.90,Sub,,0,0,0,,{\fad(0,180)}setiap perbuatan ada di dalamnya,
+Dialogue: 0,0:01:23.89,0:01:23.94,Sub,,0,0,0,,y{\alpha&HFF&}ang kecil tidak dilupakan,
+Dialogue: 0,0:01:23.94,0:01:23.99,Sub,,0,0,0,,ya{\alpha&HFF&}ng kecil tidak dilupakan,
+Dialogue: 0,0:01:23.99,0:01:24.04,Sub,,0,0,0,,yan{\alpha&HFF&}g kecil tidak dilupakan,
+Dialogue: 0,0:01:24.04,0:01:24.09,Sub,,0,0,0,,yang{\alpha&HFF&} kecil tidak dilupakan,
+Dialogue: 0,0:01:24.09,0:01:24.19,Sub,,0,0,0,,yang k{\alpha&HFF&}ecil tidak dilupakan,
+Dialogue: 0,0:01:24.19,0:01:24.24,Sub,,0,0,0,,yang ke{\alpha&HFF&}cil tidak dilupakan,
+Dialogue: 0,0:01:24.24,0:01:24.29,Sub,,0,0,0,,yang kec{\alpha&HFF&}il tidak dilupakan,
+Dialogue: 0,0:01:24.29,0:01:24.34,Sub,,0,0,0,,yang keci{\alpha&HFF&}l tidak dilupakan,
+Dialogue: 0,0:01:24.34,0:01:24.39,Sub,,0,0,0,,yang kecil{\alpha&HFF&} tidak dilupakan,
+Dialogue: 0,0:01:24.39,0:01:24.49,Sub,,0,0,0,,yang kecil t{\alpha&HFF&}idak dilupakan,
+Dialogue: 0,0:01:24.49,0:01:24.54,Sub,,0,0,0,,yang kecil ti{\alpha&HFF&}dak dilupakan,
+Dialogue: 0,0:01:24.54,0:01:24.59,Sub,,0,0,0,,yang kecil tid{\alpha&HFF&}ak dilupakan,
+Dialogue: 0,0:01:24.59,0:01:24.64,Sub,,0,0,0,,yang kecil tida{\alpha&HFF&}k dilupakan,
+Dialogue: 0,0:01:24.64,0:01:24.69,Sub,,0,0,0,,yang kecil tidak{\alpha&HFF&} dilupakan,
+Dialogue: 0,0:01:24.69,0:01:24.79,Sub,,0,0,0,,yang kecil tidak d{\alpha&HFF&}ilupakan,
+Dialogue: 0,0:01:24.79,0:01:24.84,Sub,,0,0,0,,yang kecil tidak di{\alpha&HFF&}lupakan,
+Dialogue: 0,0:01:24.84,0:01:24.89,Sub,,0,0,0,,yang kecil tidak dil{\alpha&HFF&}upakan,
+Dialogue: 0,0:01:24.89,0:01:24.94,Sub,,0,0,0,,yang kecil tidak dilu{\alpha&HFF&}pakan,
+Dialogue: 0,0:01:24.94,0:01:24.99,Sub,,0,0,0,,yang kecil tidak dilup{\alpha&HFF&}akan,
+Dialogue: 0,0:01:24.99,0:01:25.04,Sub,,0,0,0,,yang kecil tidak dilupa{\alpha&HFF&}kan,
+Dialogue: 0,0:01:25.04,0:01:25.09,Sub,,0,0,0,,yang kecil tidak dilupak{\alpha&HFF&}an,
+Dialogue: 0,0:01:25.09,0:01:25.14,Sub,,0,0,0,,yang kecil tidak dilupaka{\alpha&HFF&}n,
+Dialogue: 0,0:01:25.14,0:01:25.19,Sub,,0,0,0,,yang kecil tidak dilupakan{\alpha&HFF&},
+Dialogue: 0,0:01:25.19,0:01:26.44,Sub,,0,0,0,,{\fad(0,180)}yang kecil tidak dilupakan,
+Dialogue: 0,0:01:26.43,0:01:26.48,Sub,,0,0,0,,y{\alpha&HFF&}ang besar tidak disembunyikan.
+Dialogue: 0,0:01:26.48,0:01:26.53,Sub,,0,0,0,,ya{\alpha&HFF&}ng besar tidak disembunyikan.
+Dialogue: 0,0:01:26.53,0:01:26.58,Sub,,0,0,0,,yan{\alpha&HFF&}g besar tidak disembunyikan.
+Dialogue: 0,0:01:26.58,0:01:26.62,Sub,,0,0,0,,yang{\alpha&HFF&} besar tidak disembunyikan.
+Dialogue: 0,0:01:26.62,0:01:26.72,Sub,,0,0,0,,yang b{\alpha&HFF&}esar tidak disembunyikan.
+Dialogue: 0,0:01:26.72,0:01:26.77,Sub,,0,0,0,,yang be{\alpha&HFF&}sar tidak disembunyikan.
+Dialogue: 0,0:01:26.77,0:01:26.82,Sub,,0,0,0,,yang bes{\alpha&HFF&}ar tidak disembunyikan.
+Dialogue: 0,0:01:26.82,0:01:26.87,Sub,,0,0,0,,yang besa{\alpha&HFF&}r tidak disembunyikan.
+Dialogue: 0,0:01:26.87,0:01:26.92,Sub,,0,0,0,,yang besar{\alpha&HFF&} tidak disembunyikan.
+Dialogue: 0,0:01:26.92,0:01:27.01,Sub,,0,0,0,,yang besar t{\alpha&HFF&}idak disembunyikan.
+Dialogue: 0,0:01:27.01,0:01:27.06,Sub,,0,0,0,,yang besar ti{\alpha&HFF&}dak disembunyikan.
+Dialogue: 0,0:01:27.06,0:01:27.11,Sub,,0,0,0,,yang besar tid{\alpha&HFF&}ak disembunyikan.
+Dialogue: 0,0:01:27.11,0:01:27.16,Sub,,0,0,0,,yang besar tida{\alpha&HFF&}k disembunyikan.
+Dialogue: 0,0:01:27.16,0:01:27.21,Sub,,0,0,0,,yang besar tidak{\alpha&HFF&} disembunyikan.
+Dialogue: 0,0:01:27.21,0:01:27.30,Sub,,0,0,0,,yang besar tidak d{\alpha&HFF&}isembunyikan.
+Dialogue: 0,0:01:27.30,0:01:27.35,Sub,,0,0,0,,yang besar tidak di{\alpha&HFF&}sembunyikan.
+Dialogue: 0,0:01:27.35,0:01:27.40,Sub,,0,0,0,,yang besar tidak dis{\alpha&HFF&}embunyikan.
+Dialogue: 0,0:01:27.40,0:01:27.45,Sub,,0,0,0,,yang besar tidak dise{\alpha&HFF&}mbunyikan.
+Dialogue: 0,0:01:27.45,0:01:27.50,Sub,,0,0,0,,yang besar tidak disem{\alpha&HFF&}bunyikan.
+Dialogue: 0,0:01:27.50,0:01:27.55,Sub,,0,0,0,,yang besar tidak disemb{\alpha&HFF&}unyikan.
+Dialogue: 0,0:01:27.55,0:01:27.59,Sub,,0,0,0,,yang besar tidak disembu{\alpha&HFF&}nyikan.
+Dialogue: 0,0:01:27.59,0:01:27.64,Sub,,0,0,0,,yang besar tidak disembun{\alpha&HFF&}yikan.
+Dialogue: 0,0:01:27.64,0:01:27.69,Sub,,0,0,0,,yang besar tidak disembuny{\alpha&HFF&}ikan.
+Dialogue: 0,0:01:27.69,0:01:27.74,Sub,,0,0,0,,yang besar tidak disembunyi{\alpha&HFF&}kan.
+Dialogue: 0,0:01:27.74,0:01:27.79,Sub,,0,0,0,,yang besar tidak disembunyik{\alpha&HFF&}an.
+Dialogue: 0,0:01:27.79,0:01:27.84,Sub,,0,0,0,,yang besar tidak disembunyika{\alpha&HFF&}n.
+Dialogue: 0,0:01:27.84,0:01:27.89,Sub,,0,0,0,,yang besar tidak disembunyikan{\alpha&HFF&}.
+Dialogue: 0,0:01:27.89,0:01:29.18,Sub,,0,0,0,,{\fad(0,180)}yang besar tidak disembunyikan.
+Dialogue: 0,0:01:29.17,0:01:29.22,Sub,,0,0,0,,M{\alpha&HFF&}ereka melihat apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.22,0:01:29.27,Sub,,0,0,0,,Me{\alpha&HFF&}reka melihat apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.27,0:01:29.31,Sub,,0,0,0,,Mer{\alpha&HFF&}eka melihat apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.31,0:01:29.36,Sub,,0,0,0,,Mere{\alpha&HFF&}ka melihat apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.36,0:01:29.41,Sub,,0,0,0,,Merek{\alpha&HFF&}a melihat apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.41,0:01:29.46,Sub,,0,0,0,,Mereka{\alpha&HFF&} melihat apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.46,0:01:29.55,Sub,,0,0,0,,Mereka m{\alpha&HFF&}elihat apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.55,0:01:29.60,Sub,,0,0,0,,Mereka me{\alpha&HFF&}lihat apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.60,0:01:29.65,Sub,,0,0,0,,Mereka mel{\alpha&HFF&}ihat apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.65,0:01:29.70,Sub,,0,0,0,,Mereka meli{\alpha&HFF&}hat apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.70,0:01:29.74,Sub,,0,0,0,,Mereka melih{\alpha&HFF&}at apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.74,0:01:29.79,Sub,,0,0,0,,Mereka meliha{\alpha&HFF&}t apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.79,0:01:29.84,Sub,,0,0,0,,Mereka melihat{\alpha&HFF&} apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.84,0:01:29.93,Sub,,0,0,0,,Mereka melihat a{\alpha&HFF&}pa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.93,0:01:29.98,Sub,,0,0,0,,Mereka melihat ap{\alpha&HFF&}a yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:29.98,0:01:30.03,Sub,,0,0,0,,Mereka melihat apa{\alpha&HFF&} yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.03,0:01:30.12,Sub,,0,0,0,,Mereka melihat apa y{\alpha&HFF&}ang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.12,0:01:30.17,Sub,,0,0,0,,Mereka melihat apa ya{\alpha&HFF&}ng telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.17,0:01:30.22,Sub,,0,0,0,,Mereka melihat apa yan{\alpha&HFF&}g telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.22,0:01:30.27,Sub,,0,0,0,,Mereka melihat apa yang{\alpha&HFF&} telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.27,0:01:30.36,Sub,,0,0,0,,Mereka melihat apa yang t{\alpha&HFF&}elah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.36,0:01:30.41,Sub,,0,0,0,,Mereka melihat apa yang te{\alpha&HFF&}lah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.41,0:01:30.46,Sub,,0,0,0,,Mereka melihat apa yang tel{\alpha&HFF&}ah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.46,0:01:30.51,Sub,,0,0,0,,Mereka melihat apa yang tela{\alpha&HFF&}h dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.51,0:01:30.55,Sub,,0,0,0,,Mereka melihat apa yang telah{\alpha&HFF&} dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.55,0:01:30.65,Sub,,0,0,0,,Mereka melihat apa yang telah d{\alpha&HFF&}ikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.65,0:01:30.70,Sub,,0,0,0,,Mereka melihat apa yang telah di{\alpha&HFF&}kirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.70,0:01:30.75,Sub,,0,0,0,,Mereka melihat apa yang telah dik{\alpha&HFF&}irim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.75,0:01:30.79,Sub,,0,0,0,,Mereka melihat apa yang telah diki{\alpha&HFF&}rim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.79,0:01:30.84,Sub,,0,0,0,,Mereka melihat apa yang telah dikir{\alpha&HFF&}im oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.84,0:01:30.89,Sub,,0,0,0,,Mereka melihat apa yang telah dikiri{\alpha&HFF&}m oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.89,0:01:30.94,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim{\alpha&HFF&} oleh tangan mereka sendiri.
+Dialogue: 0,0:01:30.94,0:01:31.03,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim o{\alpha&HFF&}leh tangan mereka sendiri.
+Dialogue: 0,0:01:31.03,0:01:31.08,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim ol{\alpha&HFF&}eh tangan mereka sendiri.
+Dialogue: 0,0:01:31.08,0:01:31.13,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim ole{\alpha&HFF&}h tangan mereka sendiri.
+Dialogue: 0,0:01:31.13,0:01:31.17,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh{\alpha&HFF&} tangan mereka sendiri.
+Dialogue: 0,0:01:31.17,0:01:31.27,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh t{\alpha&HFF&}angan mereka sendiri.
+Dialogue: 0,0:01:31.27,0:01:31.32,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh ta{\alpha&HFF&}ngan mereka sendiri.
+Dialogue: 0,0:01:31.32,0:01:31.37,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tan{\alpha&HFF&}gan mereka sendiri.
+Dialogue: 0,0:01:31.37,0:01:31.41,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tang{\alpha&HFF&}an mereka sendiri.
+Dialogue: 0,0:01:31.41,0:01:31.46,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tanga{\alpha&HFF&}n mereka sendiri.
+Dialogue: 0,0:01:31.46,0:01:31.51,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan{\alpha&HFF&} mereka sendiri.
+Dialogue: 0,0:01:31.51,0:01:31.60,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan m{\alpha&HFF&}ereka sendiri.
+Dialogue: 0,0:01:31.60,0:01:31.65,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan me{\alpha&HFF&}reka sendiri.
+Dialogue: 0,0:01:31.65,0:01:31.70,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan mer{\alpha&HFF&}eka sendiri.
+Dialogue: 0,0:01:31.70,0:01:31.75,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan mere{\alpha&HFF&}ka sendiri.
+Dialogue: 0,0:01:31.75,0:01:31.80,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan merek{\alpha&HFF&}a sendiri.
+Dialogue: 0,0:01:31.80,0:01:31.84,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan mereka{\alpha&HFF&} sendiri.
+Dialogue: 0,0:01:31.84,0:01:31.94,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan mereka s{\alpha&HFF&}endiri.
+Dialogue: 0,0:01:31.94,0:01:31.99,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan mereka se{\alpha&HFF&}ndiri.
+Dialogue: 0,0:01:31.99,0:01:32.03,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan mereka sen{\alpha&HFF&}diri.
+Dialogue: 0,0:01:32.03,0:01:32.08,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan mereka send{\alpha&HFF&}iri.
+Dialogue: 0,0:01:32.08,0:01:32.13,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan mereka sendi{\alpha&HFF&}ri.
+Dialogue: 0,0:01:32.13,0:01:32.18,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan mereka sendir{\alpha&HFF&}i.
+Dialogue: 0,0:01:32.18,0:01:32.22,Sub,,0,0,0,,Mereka melihat apa yang telah dikirim oleh tangan mereka sendiri{\alpha&HFF&}.
+Dialogue: 0,0:01:32.22,0:01:34.22,Sub,,0,0,0,,{\fad(0,180)}Mereka melihat apa yang telah dikirim oleh tangan mereka sendiri.
+Dialogue: 0,0:01:34.27,0:01:34.32,Sub,,0,0,0,,N{\alpha&HFF&}amun Tuhanmu tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:34.32,0:01:34.37,Sub,,0,0,0,,Na{\alpha&HFF&}mun Tuhanmu tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:34.37,0:01:34.42,Sub,,0,0,0,,Nam{\alpha&HFF&}un Tuhanmu tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:34.42,0:01:34.47,Sub,,0,0,0,,Namu{\alpha&HFF&}n Tuhanmu tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:34.47,0:01:34.52,Sub,,0,0,0,,Namun{\alpha&HFF&} Tuhanmu tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:34.52,0:01:34.62,Sub,,0,0,0,,Namun T{\alpha&HFF&}uhanmu tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:34.62,0:01:34.67,Sub,,0,0,0,,Namun Tu{\alpha&HFF&}hanmu tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:34.67,0:01:34.72,Sub,,0,0,0,,Namun Tuh{\alpha&HFF&}anmu tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:34.72,0:01:34.77,Sub,,0,0,0,,Namun Tuha{\alpha&HFF&}nmu tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:34.77,0:01:34.82,Sub,,0,0,0,,Namun Tuhan{\alpha&HFF&}mu tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:34.82,0:01:34.87,Sub,,0,0,0,,Namun Tuhanm{\alpha&HFF&}u tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:34.87,0:01:34.92,Sub,,0,0,0,,Namun Tuhanmu{\alpha&HFF&} tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:34.92,0:01:35.02,Sub,,0,0,0,,Namun Tuhanmu t{\alpha&HFF&}idak menzalimi sesiapa pun,
+Dialogue: 0,0:01:35.02,0:01:35.07,Sub,,0,0,0,,Namun Tuhanmu ti{\alpha&HFF&}dak menzalimi sesiapa pun,
+Dialogue: 0,0:01:35.07,0:01:35.12,Sub,,0,0,0,,Namun Tuhanmu tid{\alpha&HFF&}ak menzalimi sesiapa pun,
+Dialogue: 0,0:01:35.12,0:01:35.17,Sub,,0,0,0,,Namun Tuhanmu tida{\alpha&HFF&}k menzalimi sesiapa pun,
+Dialogue: 0,0:01:35.17,0:01:35.22,Sub,,0,0,0,,Namun Tuhanmu tidak{\alpha&HFF&} menzalimi sesiapa pun,
+Dialogue: 0,0:01:35.22,0:01:35.32,Sub,,0,0,0,,Namun Tuhanmu tidak m{\alpha&HFF&}enzalimi sesiapa pun,
+Dialogue: 0,0:01:35.32,0:01:35.37,Sub,,0,0,0,,Namun Tuhanmu tidak me{\alpha&HFF&}nzalimi sesiapa pun,
+Dialogue: 0,0:01:35.37,0:01:35.42,Sub,,0,0,0,,Namun Tuhanmu tidak men{\alpha&HFF&}zalimi sesiapa pun,
+Dialogue: 0,0:01:35.42,0:01:35.47,Sub,,0,0,0,,Namun Tuhanmu tidak menz{\alpha&HFF&}alimi sesiapa pun,
+Dialogue: 0,0:01:35.47,0:01:35.52,Sub,,0,0,0,,Namun Tuhanmu tidak menza{\alpha&HFF&}limi sesiapa pun,
+Dialogue: 0,0:01:35.52,0:01:35.57,Sub,,0,0,0,,Namun Tuhanmu tidak menzal{\alpha&HFF&}imi sesiapa pun,
+Dialogue: 0,0:01:35.57,0:01:35.62,Sub,,0,0,0,,Namun Tuhanmu tidak menzali{\alpha&HFF&}mi sesiapa pun,
+Dialogue: 0,0:01:35.62,0:01:35.67,Sub,,0,0,0,,Namun Tuhanmu tidak menzalim{\alpha&HFF&}i sesiapa pun,
+Dialogue: 0,0:01:35.67,0:01:35.72,Sub,,0,0,0,,Namun Tuhanmu tidak menzalimi{\alpha&HFF&} sesiapa pun,
+Dialogue: 0,0:01:35.72,0:01:35.82,Sub,,0,0,0,,Namun Tuhanmu tidak menzalimi s{\alpha&HFF&}esiapa pun,
+Dialogue: 0,0:01:35.82,0:01:35.87,Sub,,0,0,0,,Namun Tuhanmu tidak menzalimi se{\alpha&HFF&}siapa pun,
+Dialogue: 0,0:01:35.87,0:01:35.92,Sub,,0,0,0,,Namun Tuhanmu tidak menzalimi ses{\alpha&HFF&}iapa pun,
+Dialogue: 0,0:01:35.92,0:01:35.97,Sub,,0,0,0,,Namun Tuhanmu tidak menzalimi sesi{\alpha&HFF&}apa pun,
+Dialogue: 0,0:01:35.97,0:01:36.02,Sub,,0,0,0,,Namun Tuhanmu tidak menzalimi sesia{\alpha&HFF&}pa pun,
+Dialogue: 0,0:01:36.02,0:01:36.07,Sub,,0,0,0,,Namun Tuhanmu tidak menzalimi sesiap{\alpha&HFF&}a pun,
+Dialogue: 0,0:01:36.07,0:01:36.12,Sub,,0,0,0,,Namun Tuhanmu tidak menzalimi sesiapa{\alpha&HFF&} pun,
+Dialogue: 0,0:01:36.12,0:01:36.22,Sub,,0,0,0,,Namun Tuhanmu tidak menzalimi sesiapa p{\alpha&HFF&}un,
+Dialogue: 0,0:01:36.22,0:01:36.27,Sub,,0,0,0,,Namun Tuhanmu tidak menzalimi sesiapa pu{\alpha&HFF&}n,
+Dialogue: 0,0:01:36.27,0:01:36.32,Sub,,0,0,0,,Namun Tuhanmu tidak menzalimi sesiapa pun{\alpha&HFF&},
+Dialogue: 0,0:01:36.32,0:01:37.80,Sub,,0,0,0,,{\fad(0,180)}Namun Tuhanmu tidak menzalimi sesiapa pun,
+Dialogue: 0,0:01:37.79,0:01:37.84,Sub,,0,0,0,,s{\alpha&HFF&}etiap jiwa akan bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:37.84,0:01:37.89,Sub,,0,0,0,,se{\alpha&HFF&}tiap jiwa akan bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:37.89,0:01:37.94,Sub,,0,0,0,,set{\alpha&HFF&}iap jiwa akan bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:37.94,0:01:37.99,Sub,,0,0,0,,seti{\alpha&HFF&}ap jiwa akan bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:37.99,0:01:38.04,Sub,,0,0,0,,setia{\alpha&HFF&}p jiwa akan bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.04,0:01:38.09,Sub,,0,0,0,,setiap{\alpha&HFF&} jiwa akan bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.09,0:01:38.19,Sub,,0,0,0,,setiap j{\alpha&HFF&}iwa akan bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.19,0:01:38.24,Sub,,0,0,0,,setiap ji{\alpha&HFF&}wa akan bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.24,0:01:38.29,Sub,,0,0,0,,setiap jiw{\alpha&HFF&}a akan bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.29,0:01:38.34,Sub,,0,0,0,,setiap jiwa{\alpha&HFF&} akan bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.34,0:01:38.44,Sub,,0,0,0,,setiap jiwa a{\alpha&HFF&}kan bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.44,0:01:38.49,Sub,,0,0,0,,setiap jiwa ak{\alpha&HFF&}an bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.49,0:01:38.54,Sub,,0,0,0,,setiap jiwa aka{\alpha&HFF&}n bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.54,0:01:38.59,Sub,,0,0,0,,setiap jiwa akan{\alpha&HFF&} bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.59,0:01:38.69,Sub,,0,0,0,,setiap jiwa akan b{\alpha&HFF&}ertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.69,0:01:38.74,Sub,,0,0,0,,setiap jiwa akan be{\alpha&HFF&}rtemu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.74,0:01:38.79,Sub,,0,0,0,,setiap jiwa akan ber{\alpha&HFF&}temu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.79,0:01:38.84,Sub,,0,0,0,,setiap jiwa akan bert{\alpha&HFF&}emu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.84,0:01:38.89,Sub,,0,0,0,,setiap jiwa akan berte{\alpha&HFF&}mu dengan hakikat amalannya.
+Dialogue: 0,0:01:38.89,0:01:38.94,Sub,,0,0,0,,setiap jiwa akan bertem{\alpha&HFF&}u dengan hakikat amalannya.
+Dialogue: 0,0:01:38.94,0:01:38.99,Sub,,0,0,0,,setiap jiwa akan bertemu{\alpha&HFF&} dengan hakikat amalannya.
+Dialogue: 0,0:01:38.99,0:01:39.09,Sub,,0,0,0,,setiap jiwa akan bertemu d{\alpha&HFF&}engan hakikat amalannya.
+Dialogue: 0,0:01:39.09,0:01:39.14,Sub,,0,0,0,,setiap jiwa akan bertemu de{\alpha&HFF&}ngan hakikat amalannya.
+Dialogue: 0,0:01:39.14,0:01:39.19,Sub,,0,0,0,,setiap jiwa akan bertemu den{\alpha&HFF&}gan hakikat amalannya.
+Dialogue: 0,0:01:39.19,0:01:39.24,Sub,,0,0,0,,setiap jiwa akan bertemu deng{\alpha&HFF&}an hakikat amalannya.
+Dialogue: 0,0:01:39.24,0:01:39.29,Sub,,0,0,0,,setiap jiwa akan bertemu denga{\alpha&HFF&}n hakikat amalannya.
+Dialogue: 0,0:01:39.29,0:01:39.34,Sub,,0,0,0,,setiap jiwa akan bertemu dengan{\alpha&HFF&} hakikat amalannya.
+Dialogue: 0,0:01:39.34,0:01:39.44,Sub,,0,0,0,,setiap jiwa akan bertemu dengan h{\alpha&HFF&}akikat amalannya.
+Dialogue: 0,0:01:39.44,0:01:39.49,Sub,,0,0,0,,setiap jiwa akan bertemu dengan ha{\alpha&HFF&}kikat amalannya.
+Dialogue: 0,0:01:39.49,0:01:39.54,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hak{\alpha&HFF&}ikat amalannya.
+Dialogue: 0,0:01:39.54,0:01:39.59,Sub,,0,0,0,,setiap jiwa akan bertemu dengan haki{\alpha&HFF&}kat amalannya.
+Dialogue: 0,0:01:39.59,0:01:39.64,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hakik{\alpha&HFF&}at amalannya.
+Dialogue: 0,0:01:39.64,0:01:39.69,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hakika{\alpha&HFF&}t amalannya.
+Dialogue: 0,0:01:39.69,0:01:39.74,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hakikat{\alpha&HFF&} amalannya.
+Dialogue: 0,0:01:39.74,0:01:39.84,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hakikat a{\alpha&HFF&}malannya.
+Dialogue: 0,0:01:39.84,0:01:39.89,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hakikat am{\alpha&HFF&}alannya.
+Dialogue: 0,0:01:39.89,0:01:39.94,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hakikat ama{\alpha&HFF&}lannya.
+Dialogue: 0,0:01:39.94,0:01:39.99,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hakikat amal{\alpha&HFF&}annya.
+Dialogue: 0,0:01:39.99,0:01:40.04,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hakikat amala{\alpha&HFF&}nnya.
+Dialogue: 0,0:01:40.04,0:01:40.09,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hakikat amalan{\alpha&HFF&}nya.
+Dialogue: 0,0:01:40.09,0:01:40.14,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hakikat amalann{\alpha&HFF&}ya.
+Dialogue: 0,0:01:40.14,0:01:40.19,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hakikat amalanny{\alpha&HFF&}a.
+Dialogue: 0,0:01:40.19,0:01:40.24,Sub,,0,0,0,,setiap jiwa akan bertemu dengan hakikat amalannya{\alpha&HFF&}.
+Dialogue: 0,0:01:40.24,0:01:41.84,Sub,,0,0,0,,{\fad(0,180)}setiap jiwa akan bertemu dengan hakikat amalannya.
+Dialogue: 0,0:01:41.83,0:01:41.88,Sub,,0,0,0,,H{\alpha&HFF&}ari itu pasti. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:41.88,0:01:41.93,Sub,,0,0,0,,Ha{\alpha&HFF&}ri itu pasti. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:41.93,0:01:41.98,Sub,,0,0,0,,Har{\alpha&HFF&}i itu pasti. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:41.98,0:01:42.03,Sub,,0,0,0,,Hari{\alpha&HFF&} itu pasti. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.03,0:01:42.13,Sub,,0,0,0,,Hari i{\alpha&HFF&}tu pasti. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.13,0:01:42.18,Sub,,0,0,0,,Hari it{\alpha&HFF&}u pasti. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.18,0:01:42.23,Sub,,0,0,0,,Hari itu{\alpha&HFF&} pasti. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.23,0:01:42.33,Sub,,0,0,0,,Hari itu p{\alpha&HFF&}asti. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.33,0:01:42.38,Sub,,0,0,0,,Hari itu pa{\alpha&HFF&}sti. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.38,0:01:42.43,Sub,,0,0,0,,Hari itu pas{\alpha&HFF&}ti. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.43,0:01:42.48,Sub,,0,0,0,,Hari itu past{\alpha&HFF&}i. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.48,0:01:42.53,Sub,,0,0,0,,Hari itu pasti{\alpha&HFF&}. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.53,0:01:42.58,Sub,,0,0,0,,Hari itu pasti.{\alpha&HFF&} Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.58,0:01:42.68,Sub,,0,0,0,,Hari itu pasti. P{\alpha&HFF&}ersoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.68,0:01:42.73,Sub,,0,0,0,,Hari itu pasti. Pe{\alpha&HFF&}rsoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.73,0:01:42.78,Sub,,0,0,0,,Hari itu pasti. Per{\alpha&HFF&}soalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.78,0:01:42.83,Sub,,0,0,0,,Hari itu pasti. Pers{\alpha&HFF&}oalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.83,0:01:42.88,Sub,,0,0,0,,Hari itu pasti. Perso{\alpha&HFF&}alannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.88,0:01:42.93,Sub,,0,0,0,,Hari itu pasti. Persoa{\alpha&HFF&}lannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.93,0:01:42.98,Sub,,0,0,0,,Hari itu pasti. Persoal{\alpha&HFF&}annya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:42.98,0:01:43.03,Sub,,0,0,0,,Hari itu pasti. Persoala{\alpha&HFF&}nnya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:43.03,0:01:43.08,Sub,,0,0,0,,Hari itu pasti. Persoalan{\alpha&HFF&}nya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:43.08,0:01:43.13,Sub,,0,0,0,,Hari itu pasti. Persoalann{\alpha&HFF&}ya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:43.13,0:01:43.18,Sub,,0,0,0,,Hari itu pasti. Persoalanny{\alpha&HFF&}a bukan sama ada ia akan datang,
+Dialogue: 0,0:01:43.18,0:01:43.23,Sub,,0,0,0,,Hari itu pasti. Persoalannya{\alpha&HFF&} bukan sama ada ia akan datang,
+Dialogue: 0,0:01:43.23,0:01:43.33,Sub,,0,0,0,,Hari itu pasti. Persoalannya b{\alpha&HFF&}ukan sama ada ia akan datang,
+Dialogue: 0,0:01:43.33,0:01:43.38,Sub,,0,0,0,,Hari itu pasti. Persoalannya bu{\alpha&HFF&}kan sama ada ia akan datang,
+Dialogue: 0,0:01:43.38,0:01:43.43,Sub,,0,0,0,,Hari itu pasti. Persoalannya buk{\alpha&HFF&}an sama ada ia akan datang,
+Dialogue: 0,0:01:43.43,0:01:43.48,Sub,,0,0,0,,Hari itu pasti. Persoalannya buka{\alpha&HFF&}n sama ada ia akan datang,
+Dialogue: 0,0:01:43.48,0:01:43.53,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan{\alpha&HFF&} sama ada ia akan datang,
+Dialogue: 0,0:01:43.53,0:01:43.63,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan s{\alpha&HFF&}ama ada ia akan datang,
+Dialogue: 0,0:01:43.63,0:01:43.68,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sa{\alpha&HFF&}ma ada ia akan datang,
+Dialogue: 0,0:01:43.68,0:01:43.73,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sam{\alpha&HFF&}a ada ia akan datang,
+Dialogue: 0,0:01:43.73,0:01:43.78,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama{\alpha&HFF&} ada ia akan datang,
+Dialogue: 0,0:01:43.78,0:01:43.88,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama a{\alpha&HFF&}da ia akan datang,
+Dialogue: 0,0:01:43.88,0:01:43.93,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ad{\alpha&HFF&}a ia akan datang,
+Dialogue: 0,0:01:43.93,0:01:43.98,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada{\alpha&HFF&} ia akan datang,
+Dialogue: 0,0:01:43.98,0:01:44.08,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada i{\alpha&HFF&}a akan datang,
+Dialogue: 0,0:01:44.08,0:01:44.13,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada ia{\alpha&HFF&} akan datang,
+Dialogue: 0,0:01:44.13,0:01:44.23,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada ia a{\alpha&HFF&}kan datang,
+Dialogue: 0,0:01:44.23,0:01:44.28,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada ia ak{\alpha&HFF&}an datang,
+Dialogue: 0,0:01:44.28,0:01:44.33,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada ia aka{\alpha&HFF&}n datang,
+Dialogue: 0,0:01:44.33,0:01:44.38,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada ia akan{\alpha&HFF&} datang,
+Dialogue: 0,0:01:44.38,0:01:44.48,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada ia akan d{\alpha&HFF&}atang,
+Dialogue: 0,0:01:44.48,0:01:44.53,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada ia akan da{\alpha&HFF&}tang,
+Dialogue: 0,0:01:44.53,0:01:44.58,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada ia akan dat{\alpha&HFF&}ang,
+Dialogue: 0,0:01:44.58,0:01:44.63,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada ia akan data{\alpha&HFF&}ng,
+Dialogue: 0,0:01:44.63,0:01:44.68,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada ia akan datan{\alpha&HFF&}g,
+Dialogue: 0,0:01:44.68,0:01:44.73,Sub,,0,0,0,,Hari itu pasti. Persoalannya bukan sama ada ia akan datang{\alpha&HFF&},
+Dialogue: 0,0:01:44.73,0:01:47.58,Sub,,0,0,0,,{\fad(0,180)}Hari itu pasti. Persoalannya bukan sama ada ia akan datang,
+Dialogue: 0,0:01:47.57,0:01:47.62,Sub,,0,0,0,,t{\alpha&HFF&}etapi apa yang sedang kita siapkan untuknya.
+Dialogue: 0,0:01:47.62,0:01:47.67,Sub,,0,0,0,,te{\alpha&HFF&}tapi apa yang sedang kita siapkan untuknya.
+Dialogue: 0,0:01:47.67,0:01:47.71,Sub,,0,0,0,,tet{\alpha&HFF&}api apa yang sedang kita siapkan untuknya.
+Dialogue: 0,0:01:47.71,0:01:47.76,Sub,,0,0,0,,teta{\alpha&HFF&}pi apa yang sedang kita siapkan untuknya.
+Dialogue: 0,0:01:47.76,0:01:47.81,Sub,,0,0,0,,tetap{\alpha&HFF&}i apa yang sedang kita siapkan untuknya.
+Dialogue: 0,0:01:47.81,0:01:47.86,Sub,,0,0,0,,tetapi{\alpha&HFF&} apa yang sedang kita siapkan untuknya.
+Dialogue: 0,0:01:47.86,0:01:47.95,Sub,,0,0,0,,tetapi a{\alpha&HFF&}pa yang sedang kita siapkan untuknya.
+Dialogue: 0,0:01:47.95,0:01:48.00,Sub,,0,0,0,,tetapi ap{\alpha&HFF&}a yang sedang kita siapkan untuknya.
+Dialogue: 0,0:01:48.00,0:01:48.05,Sub,,0,0,0,,tetapi apa{\alpha&HFF&} yang sedang kita siapkan untuknya.
+Dialogue: 0,0:01:48.05,0:01:48.14,Sub,,0,0,0,,tetapi apa y{\alpha&HFF&}ang sedang kita siapkan untuknya.
+Dialogue: 0,0:01:48.14,0:01:48.19,Sub,,0,0,0,,tetapi apa ya{\alpha&HFF&}ng sedang kita siapkan untuknya.
+Dialogue: 0,0:01:48.19,0:01:48.24,Sub,,0,0,0,,tetapi apa yan{\alpha&HFF&}g sedang kita siapkan untuknya.
+Dialogue: 0,0:01:48.24,0:01:48.29,Sub,,0,0,0,,tetapi apa yang{\alpha&HFF&} sedang kita siapkan untuknya.
+Dialogue: 0,0:01:48.29,0:01:48.38,Sub,,0,0,0,,tetapi apa yang s{\alpha&HFF&}edang kita siapkan untuknya.
+Dialogue: 0,0:01:48.38,0:01:48.43,Sub,,0,0,0,,tetapi apa yang se{\alpha&HFF&}dang kita siapkan untuknya.
+Dialogue: 0,0:01:48.43,0:01:48.48,Sub,,0,0,0,,tetapi apa yang sed{\alpha&HFF&}ang kita siapkan untuknya.
+Dialogue: 0,0:01:48.48,0:01:48.53,Sub,,0,0,0,,tetapi apa yang seda{\alpha&HFF&}ng kita siapkan untuknya.
+Dialogue: 0,0:01:48.53,0:01:48.57,Sub,,0,0,0,,tetapi apa yang sedan{\alpha&HFF&}g kita siapkan untuknya.
+Dialogue: 0,0:01:48.57,0:01:48.62,Sub,,0,0,0,,tetapi apa yang sedang{\alpha&HFF&} kita siapkan untuknya.
+Dialogue: 0,0:01:48.62,0:01:48.72,Sub,,0,0,0,,tetapi apa yang sedang k{\alpha&HFF&}ita siapkan untuknya.
+Dialogue: 0,0:01:48.72,0:01:48.76,Sub,,0,0,0,,tetapi apa yang sedang ki{\alpha&HFF&}ta siapkan untuknya.
+Dialogue: 0,0:01:48.76,0:01:48.81,Sub,,0,0,0,,tetapi apa yang sedang kit{\alpha&HFF&}a siapkan untuknya.
+Dialogue: 0,0:01:48.81,0:01:48.86,Sub,,0,0,0,,tetapi apa yang sedang kita{\alpha&HFF&} siapkan untuknya.
+Dialogue: 0,0:01:48.86,0:01:48.96,Sub,,0,0,0,,tetapi apa yang sedang kita s{\alpha&HFF&}iapkan untuknya.
+Dialogue: 0,0:01:48.96,0:01:49.00,Sub,,0,0,0,,tetapi apa yang sedang kita si{\alpha&HFF&}apkan untuknya.
+Dialogue: 0,0:01:49.00,0:01:49.05,Sub,,0,0,0,,tetapi apa yang sedang kita sia{\alpha&HFF&}pkan untuknya.
+Dialogue: 0,0:01:49.05,0:01:49.10,Sub,,0,0,0,,tetapi apa yang sedang kita siap{\alpha&HFF&}kan untuknya.
+Dialogue: 0,0:01:49.10,0:01:49.15,Sub,,0,0,0,,tetapi apa yang sedang kita siapk{\alpha&HFF&}an untuknya.
+Dialogue: 0,0:01:49.15,0:01:49.19,Sub,,0,0,0,,tetapi apa yang sedang kita siapka{\alpha&HFF&}n untuknya.
+Dialogue: 0,0:01:49.19,0:01:49.24,Sub,,0,0,0,,tetapi apa yang sedang kita siapkan{\alpha&HFF&} untuknya.
+Dialogue: 0,0:01:49.24,0:01:49.34,Sub,,0,0,0,,tetapi apa yang sedang kita siapkan u{\alpha&HFF&}ntuknya.
+Dialogue: 0,0:01:49.34,0:01:49.39,Sub,,0,0,0,,tetapi apa yang sedang kita siapkan un{\alpha&HFF&}tuknya.
+Dialogue: 0,0:01:49.39,0:01:49.43,Sub,,0,0,0,,tetapi apa yang sedang kita siapkan unt{\alpha&HFF&}uknya.
+Dialogue: 0,0:01:49.43,0:01:49.48,Sub,,0,0,0,,tetapi apa yang sedang kita siapkan untu{\alpha&HFF&}knya.
+Dialogue: 0,0:01:49.48,0:01:49.53,Sub,,0,0,0,,tetapi apa yang sedang kita siapkan untuk{\alpha&HFF&}nya.
+Dialogue: 0,0:01:49.53,0:01:49.58,Sub,,0,0,0,,tetapi apa yang sedang kita siapkan untukn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:49.58,0:01:49.62,Sub,,0,0,0,,tetapi apa yang sedang kita siapkan untukny{\alpha&HFF&}a.
+Dialogue: 0,0:01:49.62,0:01:49.67,Sub,,0,0,0,,tetapi apa yang sedang kita siapkan untuknya{\alpha&HFF&}.
+Dialogue: 0,0:01:49.67,0:01:51.50,Sub,,0,0,0,,{\fad(0,180)}tetapi apa yang sedang kita siapkan untuknya.

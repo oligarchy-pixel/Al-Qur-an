@@ -1,0 +1,575 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,D{\alpha&HFF&}ua orang di dalam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Du{\alpha&HFF&}a orang di dalam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.20,0:00:00.24,Sub,,0,0,0,,Dua{\alpha&HFF&} orang di dalam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.24,0:00:00.34,Sub,,0,0,0,,Dua o{\alpha&HFF&}rang di dalam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.34,0:00:00.39,Sub,,0,0,0,,Dua or{\alpha&HFF&}ang di dalam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.39,0:00:00.44,Sub,,0,0,0,,Dua ora{\alpha&HFF&}ng di dalam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.44,0:00:00.48,Sub,,0,0,0,,Dua oran{\alpha&HFF&}g di dalam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.48,0:00:00.53,Sub,,0,0,0,,Dua orang{\alpha&HFF&} di dalam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.53,0:00:00.63,Sub,,0,0,0,,Dua orang d{\alpha&HFF&}i dalam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.63,0:00:00.68,Sub,,0,0,0,,Dua orang di{\alpha&HFF&} dalam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.68,0:00:00.77,Sub,,0,0,0,,Dua orang di d{\alpha&HFF&}alam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.77,0:00:00.82,Sub,,0,0,0,,Dua orang di da{\alpha&HFF&}lam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.82,0:00:00.87,Sub,,0,0,0,,Dua orang di dal{\alpha&HFF&}am gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.87,0:00:00.92,Sub,,0,0,0,,Dua orang di dala{\alpha&HFF&}m gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.92,0:00:00.96,Sub,,0,0,0,,Dua orang di dalam{\alpha&HFF&} gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:00.96,0:00:01.06,Sub,,0,0,0,,Dua orang di dalam g{\alpha&HFF&}ua, dan Allah yang ketiga.
+Dialogue: 0,0:00:01.06,0:00:01.11,Sub,,0,0,0,,Dua orang di dalam gu{\alpha&HFF&}a, dan Allah yang ketiga.
+Dialogue: 0,0:00:01.11,0:00:01.16,Sub,,0,0,0,,Dua orang di dalam gua{\alpha&HFF&}, dan Allah yang ketiga.
+Dialogue: 0,0:00:01.16,0:00:01.20,Sub,,0,0,0,,Dua orang di dalam gua,{\alpha&HFF&} dan Allah yang ketiga.
+Dialogue: 0,0:00:01.20,0:00:01.30,Sub,,0,0,0,,Dua orang di dalam gua, d{\alpha&HFF&}an Allah yang ketiga.
+Dialogue: 0,0:00:01.30,0:00:01.35,Sub,,0,0,0,,Dua orang di dalam gua, da{\alpha&HFF&}n Allah yang ketiga.
+Dialogue: 0,0:00:01.35,0:00:01.40,Sub,,0,0,0,,Dua orang di dalam gua, dan{\alpha&HFF&} Allah yang ketiga.
+Dialogue: 0,0:00:01.40,0:00:01.49,Sub,,0,0,0,,Dua orang di dalam gua, dan A{\alpha&HFF&}llah yang ketiga.
+Dialogue: 0,0:00:01.49,0:00:01.54,Sub,,0,0,0,,Dua orang di dalam gua, dan Al{\alpha&HFF&}lah yang ketiga.
+Dialogue: 0,0:00:01.54,0:00:01.59,Sub,,0,0,0,,Dua orang di dalam gua, dan All{\alpha&HFF&}ah yang ketiga.
+Dialogue: 0,0:00:01.59,0:00:01.64,Sub,,0,0,0,,Dua orang di dalam gua, dan Alla{\alpha&HFF&}h yang ketiga.
+Dialogue: 0,0:00:01.64,0:00:01.68,Sub,,0,0,0,,Dua orang di dalam gua, dan Allah{\alpha&HFF&} yang ketiga.
+Dialogue: 0,0:00:01.68,0:00:01.78,Sub,,0,0,0,,Dua orang di dalam gua, dan Allah y{\alpha&HFF&}ang ketiga.
+Dialogue: 0,0:00:01.78,0:00:01.83,Sub,,0,0,0,,Dua orang di dalam gua, dan Allah ya{\alpha&HFF&}ng ketiga.
+Dialogue: 0,0:00:01.83,0:00:01.88,Sub,,0,0,0,,Dua orang di dalam gua, dan Allah yan{\alpha&HFF&}g ketiga.
+Dialogue: 0,0:00:01.88,0:00:01.92,Sub,,0,0,0,,Dua orang di dalam gua, dan Allah yang{\alpha&HFF&} ketiga.
+Dialogue: 0,0:00:01.92,0:00:02.02,Sub,,0,0,0,,Dua orang di dalam gua, dan Allah yang k{\alpha&HFF&}etiga.
+Dialogue: 0,0:00:02.02,0:00:02.07,Sub,,0,0,0,,Dua orang di dalam gua, dan Allah yang ke{\alpha&HFF&}tiga.
+Dialogue: 0,0:00:02.07,0:00:02.12,Sub,,0,0,0,,Dua orang di dalam gua, dan Allah yang ket{\alpha&HFF&}iga.
+Dialogue: 0,0:00:02.12,0:00:02.16,Sub,,0,0,0,,Dua orang di dalam gua, dan Allah yang keti{\alpha&HFF&}ga.
+Dialogue: 0,0:00:02.16,0:00:02.21,Sub,,0,0,0,,Dua orang di dalam gua, dan Allah yang ketig{\alpha&HFF&}a.
+Dialogue: 0,0:00:02.21,0:00:02.26,Sub,,0,0,0,,Dua orang di dalam gua, dan Allah yang ketiga{\alpha&HFF&}.
+Dialogue: 0,0:00:02.26,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Dua orang di dalam gua, dan Allah yang ketiga.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,H{\alpha&HFF&}ijrah dan Gua Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Hi{\alpha&HFF&}jrah dan Gua Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Hij{\alpha&HFF&}rah dan Gua Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Hijr{\alpha&HFF&}ah dan Gua Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Hijra{\alpha&HFF&}h dan Gua Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Hijrah{\alpha&HFF&} dan Gua Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:03.70,0:00:03.80,Sub,,0,0,0,,Hijrah d{\alpha&HFF&}an Gua Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Hijrah da{\alpha&HFF&}n Gua Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:03.85,0:00:03.90,Sub,,0,0,0,,Hijrah dan{\alpha&HFF&} Gua Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:03.90,0:00:04.00,Sub,,0,0,0,,Hijrah dan G{\alpha&HFF&}ua Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Hijrah dan Gu{\alpha&HFF&}a Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.05,0:00:04.10,Sub,,0,0,0,,Hijrah dan Gua{\alpha&HFF&} Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.10,0:00:04.20,Sub,,0,0,0,,Hijrah dan Gua T{\alpha&HFF&}hur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Hijrah dan Gua Th{\alpha&HFF&}ur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Hijrah dan Gua Thu{\alpha&HFF&}r. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Hijrah dan Gua Thur{\alpha&HFF&}. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Hijrah dan Gua Thur.{\alpha&HFF&} Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.40,0:00:04.50,Sub,,0,0,0,,Hijrah dan Gua Thur. J{\alpha&HFF&}angan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.50,0:00:04.55,Sub,,0,0,0,,Hijrah dan Gua Thur. Ja{\alpha&HFF&}ngan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Hijrah dan Gua Thur. Jan{\alpha&HFF&}gan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Hijrah dan Gua Thur. Jang{\alpha&HFF&}an bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Hijrah dan Gua Thur. Janga{\alpha&HFF&}n bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.70,0:00:04.75,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan{\alpha&HFF&} bersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.75,0:00:04.85,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan b{\alpha&HFF&}ersedih, Allah bersama kita.
+Dialogue: 0,0:00:04.85,0:00:04.90,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan be{\alpha&HFF&}rsedih, Allah bersama kita.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan ber{\alpha&HFF&}sedih, Allah bersama kita.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bers{\alpha&HFF&}edih, Allah bersama kita.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan berse{\alpha&HFF&}dih, Allah bersama kita.
+Dialogue: 0,0:00:05.05,0:00:05.10,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersed{\alpha&HFF&}ih, Allah bersama kita.
+Dialogue: 0,0:00:05.10,0:00:05.15,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedi{\alpha&HFF&}h, Allah bersama kita.
+Dialogue: 0,0:00:05.15,0:00:05.20,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih{\alpha&HFF&}, Allah bersama kita.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih,{\alpha&HFF&} Allah bersama kita.
+Dialogue: 0,0:00:05.25,0:00:05.35,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, A{\alpha&HFF&}llah bersama kita.
+Dialogue: 0,0:00:05.35,0:00:05.40,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Al{\alpha&HFF&}lah bersama kita.
+Dialogue: 0,0:00:05.40,0:00:05.45,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, All{\alpha&HFF&}ah bersama kita.
+Dialogue: 0,0:00:05.45,0:00:05.50,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Alla{\alpha&HFF&}h bersama kita.
+Dialogue: 0,0:00:05.50,0:00:05.55,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Allah{\alpha&HFF&} bersama kita.
+Dialogue: 0,0:00:05.55,0:00:05.65,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Allah b{\alpha&HFF&}ersama kita.
+Dialogue: 0,0:00:05.65,0:00:05.70,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Allah be{\alpha&HFF&}rsama kita.
+Dialogue: 0,0:00:05.70,0:00:05.75,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Allah ber{\alpha&HFF&}sama kita.
+Dialogue: 0,0:00:05.75,0:00:05.80,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Allah bers{\alpha&HFF&}ama kita.
+Dialogue: 0,0:00:05.80,0:00:05.85,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Allah bersa{\alpha&HFF&}ma kita.
+Dialogue: 0,0:00:05.85,0:00:05.90,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Allah bersam{\alpha&HFF&}a kita.
+Dialogue: 0,0:00:05.90,0:00:05.95,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Allah bersama{\alpha&HFF&} kita.
+Dialogue: 0,0:00:05.95,0:00:06.05,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Allah bersama k{\alpha&HFF&}ita.
+Dialogue: 0,0:00:06.05,0:00:06.10,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Allah bersama ki{\alpha&HFF&}ta.
+Dialogue: 0,0:00:06.10,0:00:06.15,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Allah bersama kit{\alpha&HFF&}a.
+Dialogue: 0,0:00:06.15,0:00:06.20,Sub,,0,0,0,,Hijrah dan Gua Thur. Jangan bersedih, Allah bersama kita{\alpha&HFF&}.
+Dialogue: 0,0:00:06.20,0:00:08.51,Sub,,0,0,0,,{\fad(0,180)}Hijrah dan Gua Thur. Jangan bersedih, Allah bersama kita.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,R{\alpha&HFF&}asulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:08.60,0:00:08.65,Sub,,0,0,0,,Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:08.65,0:00:08.70,Sub,,0,0,0,,Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:08.70,0:00:08.75,Sub,,0,0,0,,Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:08.75,0:00:08.80,Sub,,0,0,0,,Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:08.80,0:00:08.85,Sub,,0,0,0,,Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:08.85,0:00:08.90,Sub,,0,0,0,,Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:08.90,0:00:08.95,Sub,,0,0,0,,Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:08.95,0:00:09.00,Sub,,0,0,0,,Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.00,0:00:09.10,Sub,,0,0,0,,Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.10,0:00:09.15,Sub,,0,0,0,,Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.15,0:00:09.20,Sub,,0,0,0,,Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.20,0:00:09.25,Sub,,0,0,0,,Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.25,0:00:09.30,Sub,,0,0,0,,Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.30,0:00:09.35,Sub,,0,0,0,,Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.35,0:00:09.40,Sub,,0,0,0,,Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.40,0:00:09.45,Sub,,0,0,0,,Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.45,0:00:09.50,Sub,,0,0,0,,Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.50,0:00:09.55,Sub,,0,0,0,,Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.55,0:00:09.65,Sub,,0,0,0,,Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.65,0:00:09.70,Sub,,0,0,0,,Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.70,0:00:09.75,Sub,,0,0,0,,Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.75,0:00:09.80,Sub,,0,0,0,,Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.80,0:00:09.85,Sub,,0,0,0,,Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.85,0:00:09.90,Sub,,0,0,0,,Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:09.90,0:00:10.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.00,0:00:10.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.05,0:00:10.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi was{\alpha&HFF&}allam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.10,0:00:10.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.15,0:00:10.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.20,0:00:10.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.25,0:00:10.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.30,0:00:10.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam{\alpha&HFF&} berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.35,0:00:10.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam b{\alpha&HFF&}erhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.45,0:00:10.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam be{\alpha&HFF&}rhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam ber{\alpha&HFF&}hijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.55,0:00:10.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berh{\alpha&HFF&}ijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.60,0:00:10.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhi{\alpha&HFF&}jrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.65,0:00:10.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhij{\alpha&HFF&}rah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.70,0:00:10.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijr{\alpha&HFF&}ah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.75,0:00:10.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijra{\alpha&HFF&}h dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.80,0:00:10.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah{\alpha&HFF&} dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.85,0:00:10.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah d{\alpha&HFF&}ari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:10.95,0:00:11.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah da{\alpha&HFF&}ri Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.00,0:00:11.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dar{\alpha&HFF&}i Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.05,0:00:11.10,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari{\alpha&HFF&} Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.10,0:00:11.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari M{\alpha&HFF&}akkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.20,0:00:11.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Ma{\alpha&HFF&}kkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.25,0:00:11.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Mak{\alpha&HFF&}kah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.30,0:00:11.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makk{\alpha&HFF&}ah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.35,0:00:11.40,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makka{\alpha&HFF&}h bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.40,0:00:11.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah{\alpha&HFF&} bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.45,0:00:11.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah b{\alpha&HFF&}ersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.55,0:00:11.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah be{\alpha&HFF&}rsama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.60,0:00:11.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah ber{\alpha&HFF&}sama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.65,0:00:11.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bers{\alpha&HFF&}ama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.70,0:00:11.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersa{\alpha&HFF&}ma Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.75,0:00:11.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersam{\alpha&HFF&}a Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.80,0:00:11.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama{\alpha&HFF&} Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.85,0:00:11.95,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama A{\alpha&HFF&}bu Bakar as-Siddiq.
+Dialogue: 0,0:00:11.95,0:00:12.00,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Ab{\alpha&HFF&}u Bakar as-Siddiq.
+Dialogue: 0,0:00:12.00,0:00:12.05,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu{\alpha&HFF&} Bakar as-Siddiq.
+Dialogue: 0,0:00:12.05,0:00:12.15,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu B{\alpha&HFF&}akar as-Siddiq.
+Dialogue: 0,0:00:12.15,0:00:12.20,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Ba{\alpha&HFF&}kar as-Siddiq.
+Dialogue: 0,0:00:12.20,0:00:12.25,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bak{\alpha&HFF&}ar as-Siddiq.
+Dialogue: 0,0:00:12.25,0:00:12.30,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Baka{\alpha&HFF&}r as-Siddiq.
+Dialogue: 0,0:00:12.30,0:00:12.35,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar{\alpha&HFF&} as-Siddiq.
+Dialogue: 0,0:00:12.35,0:00:12.45,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar a{\alpha&HFF&}s-Siddiq.
+Dialogue: 0,0:00:12.45,0:00:12.50,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as{\alpha&HFF&}-Siddiq.
+Dialogue: 0,0:00:12.50,0:00:12.55,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-{\alpha&HFF&}Siddiq.
+Dialogue: 0,0:00:12.55,0:00:12.60,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-S{\alpha&HFF&}iddiq.
+Dialogue: 0,0:00:12.60,0:00:12.65,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Si{\alpha&HFF&}ddiq.
+Dialogue: 0,0:00:12.65,0:00:12.70,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Sid{\alpha&HFF&}diq.
+Dialogue: 0,0:00:12.70,0:00:12.75,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Sidd{\alpha&HFF&}iq.
+Dialogue: 0,0:00:12.75,0:00:12.80,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddi{\alpha&HFF&}q.
+Dialogue: 0,0:00:12.80,0:00:12.85,Sub,,0,0,0,,Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq{\alpha&HFF&}.
+Dialogue: 0,0:00:12.85,0:00:15.71,Sub,,0,0,0,,{\fad(0,180)}Rasulullah sallallahu alaihi wasallam berhijrah dari Makkah bersama Abu Bakar as-Siddiq.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,M{\alpha&HFF&}ereka bersembunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:15.75,0:00:15.79,Sub,,0,0,0,,Me{\alpha&HFF&}reka bersembunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:15.79,0:00:15.84,Sub,,0,0,0,,Mer{\alpha&HFF&}eka bersembunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:15.84,0:00:15.88,Sub,,0,0,0,,Mere{\alpha&HFF&}ka bersembunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:15.88,0:00:15.93,Sub,,0,0,0,,Merek{\alpha&HFF&}a bersembunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:15.93,0:00:15.97,Sub,,0,0,0,,Mereka{\alpha&HFF&} bersembunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:15.97,0:00:16.06,Sub,,0,0,0,,Mereka b{\alpha&HFF&}ersembunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.06,0:00:16.11,Sub,,0,0,0,,Mereka be{\alpha&HFF&}rsembunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.11,0:00:16.15,Sub,,0,0,0,,Mereka ber{\alpha&HFF&}sembunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.15,0:00:16.20,Sub,,0,0,0,,Mereka bers{\alpha&HFF&}embunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.20,0:00:16.24,Sub,,0,0,0,,Mereka berse{\alpha&HFF&}mbunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.24,0:00:16.29,Sub,,0,0,0,,Mereka bersem{\alpha&HFF&}bunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.29,0:00:16.33,Sub,,0,0,0,,Mereka bersemb{\alpha&HFF&}unyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.33,0:00:16.38,Sub,,0,0,0,,Mereka bersembu{\alpha&HFF&}nyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.38,0:00:16.42,Sub,,0,0,0,,Mereka bersembun{\alpha&HFF&}yi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.42,0:00:16.47,Sub,,0,0,0,,Mereka bersembuny{\alpha&HFF&}i di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.47,0:00:16.51,Sub,,0,0,0,,Mereka bersembunyi{\alpha&HFF&} di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.51,0:00:16.60,Sub,,0,0,0,,Mereka bersembunyi d{\alpha&HFF&}i Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.60,0:00:16.65,Sub,,0,0,0,,Mereka bersembunyi di{\alpha&HFF&} Gua Thur selama tiga malam.
+Dialogue: 0,0:00:16.65,0:00:16.74,Sub,,0,0,0,,Mereka bersembunyi di G{\alpha&HFF&}ua Thur selama tiga malam.
+Dialogue: 0,0:00:16.74,0:00:16.78,Sub,,0,0,0,,Mereka bersembunyi di Gu{\alpha&HFF&}a Thur selama tiga malam.
+Dialogue: 0,0:00:16.78,0:00:16.83,Sub,,0,0,0,,Mereka bersembunyi di Gua{\alpha&HFF&} Thur selama tiga malam.
+Dialogue: 0,0:00:16.83,0:00:16.92,Sub,,0,0,0,,Mereka bersembunyi di Gua T{\alpha&HFF&}hur selama tiga malam.
+Dialogue: 0,0:00:16.92,0:00:16.96,Sub,,0,0,0,,Mereka bersembunyi di Gua Th{\alpha&HFF&}ur selama tiga malam.
+Dialogue: 0,0:00:16.96,0:00:17.01,Sub,,0,0,0,,Mereka bersembunyi di Gua Thu{\alpha&HFF&}r selama tiga malam.
+Dialogue: 0,0:00:17.01,0:00:17.05,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur{\alpha&HFF&} selama tiga malam.
+Dialogue: 0,0:00:17.05,0:00:17.14,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur s{\alpha&HFF&}elama tiga malam.
+Dialogue: 0,0:00:17.14,0:00:17.19,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur se{\alpha&HFF&}lama tiga malam.
+Dialogue: 0,0:00:17.19,0:00:17.23,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur sel{\alpha&HFF&}ama tiga malam.
+Dialogue: 0,0:00:17.23,0:00:17.28,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur sela{\alpha&HFF&}ma tiga malam.
+Dialogue: 0,0:00:17.28,0:00:17.32,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur selam{\alpha&HFF&}a tiga malam.
+Dialogue: 0,0:00:17.32,0:00:17.37,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur selama{\alpha&HFF&} tiga malam.
+Dialogue: 0,0:00:17.37,0:00:17.46,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur selama t{\alpha&HFF&}iga malam.
+Dialogue: 0,0:00:17.46,0:00:17.50,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur selama ti{\alpha&HFF&}ga malam.
+Dialogue: 0,0:00:17.50,0:00:17.55,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur selama tig{\alpha&HFF&}a malam.
+Dialogue: 0,0:00:17.55,0:00:17.59,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur selama tiga{\alpha&HFF&} malam.
+Dialogue: 0,0:00:17.59,0:00:17.68,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur selama tiga m{\alpha&HFF&}alam.
+Dialogue: 0,0:00:17.68,0:00:17.73,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur selama tiga ma{\alpha&HFF&}lam.
+Dialogue: 0,0:00:17.73,0:00:17.77,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur selama tiga mal{\alpha&HFF&}am.
+Dialogue: 0,0:00:17.77,0:00:17.82,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur selama tiga mala{\alpha&HFF&}m.
+Dialogue: 0,0:00:17.82,0:00:17.86,Sub,,0,0,0,,Mereka bersembunyi di Gua Thur selama tiga malam{\alpha&HFF&}.
+Dialogue: 0,0:00:17.86,0:00:19.70,Sub,,0,0,0,,{\fad(0,180)}Mereka bersembunyi di Gua Thur selama tiga malam.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,P{\alpha&HFF&}ara pemburu Quraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:22.95,0:00:23.00,Sub,,0,0,0,,Pa{\alpha&HFF&}ra pemburu Quraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.00,0:00:23.05,Sub,,0,0,0,,Par{\alpha&HFF&}a pemburu Quraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.05,0:00:23.10,Sub,,0,0,0,,Para{\alpha&HFF&} pemburu Quraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.10,0:00:23.20,Sub,,0,0,0,,Para p{\alpha&HFF&}emburu Quraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.20,0:00:23.25,Sub,,0,0,0,,Para pe{\alpha&HFF&}mburu Quraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.25,0:00:23.30,Sub,,0,0,0,,Para pem{\alpha&HFF&}buru Quraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.30,0:00:23.35,Sub,,0,0,0,,Para pemb{\alpha&HFF&}uru Quraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.35,0:00:23.40,Sub,,0,0,0,,Para pembu{\alpha&HFF&}ru Quraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.40,0:00:23.45,Sub,,0,0,0,,Para pembur{\alpha&HFF&}u Quraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.45,0:00:23.50,Sub,,0,0,0,,Para pemburu{\alpha&HFF&} Quraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.50,0:00:23.60,Sub,,0,0,0,,Para pemburu Q{\alpha&HFF&}uraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.60,0:00:23.65,Sub,,0,0,0,,Para pemburu Qu{\alpha&HFF&}raisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.65,0:00:23.70,Sub,,0,0,0,,Para pemburu Qur{\alpha&HFF&}aisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.70,0:00:23.75,Sub,,0,0,0,,Para pemburu Qura{\alpha&HFF&}isy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.75,0:00:23.80,Sub,,0,0,0,,Para pemburu Qurai{\alpha&HFF&}sy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.80,0:00:23.85,Sub,,0,0,0,,Para pemburu Qurais{\alpha&HFF&}y tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.85,0:00:23.90,Sub,,0,0,0,,Para pemburu Quraisy{\alpha&HFF&} tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:23.90,0:00:24.00,Sub,,0,0,0,,Para pemburu Quraisy t{\alpha&HFF&}iba betul-betul di mulut gua.
+Dialogue: 0,0:00:24.00,0:00:24.05,Sub,,0,0,0,,Para pemburu Quraisy ti{\alpha&HFF&}ba betul-betul di mulut gua.
+Dialogue: 0,0:00:24.05,0:00:24.10,Sub,,0,0,0,,Para pemburu Quraisy tib{\alpha&HFF&}a betul-betul di mulut gua.
+Dialogue: 0,0:00:24.10,0:00:24.15,Sub,,0,0,0,,Para pemburu Quraisy tiba{\alpha&HFF&} betul-betul di mulut gua.
+Dialogue: 0,0:00:24.15,0:00:24.25,Sub,,0,0,0,,Para pemburu Quraisy tiba b{\alpha&HFF&}etul-betul di mulut gua.
+Dialogue: 0,0:00:24.25,0:00:24.30,Sub,,0,0,0,,Para pemburu Quraisy tiba be{\alpha&HFF&}tul-betul di mulut gua.
+Dialogue: 0,0:00:24.30,0:00:24.35,Sub,,0,0,0,,Para pemburu Quraisy tiba bet{\alpha&HFF&}ul-betul di mulut gua.
+Dialogue: 0,0:00:24.35,0:00:24.40,Sub,,0,0,0,,Para pemburu Quraisy tiba betu{\alpha&HFF&}l-betul di mulut gua.
+Dialogue: 0,0:00:24.40,0:00:24.45,Sub,,0,0,0,,Para pemburu Quraisy tiba betul{\alpha&HFF&}-betul di mulut gua.
+Dialogue: 0,0:00:24.45,0:00:24.50,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-{\alpha&HFF&}betul di mulut gua.
+Dialogue: 0,0:00:24.50,0:00:24.55,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-b{\alpha&HFF&}etul di mulut gua.
+Dialogue: 0,0:00:24.55,0:00:24.60,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-be{\alpha&HFF&}tul di mulut gua.
+Dialogue: 0,0:00:24.60,0:00:24.65,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-bet{\alpha&HFF&}ul di mulut gua.
+Dialogue: 0,0:00:24.65,0:00:24.70,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-betu{\alpha&HFF&}l di mulut gua.
+Dialogue: 0,0:00:24.70,0:00:24.75,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-betul{\alpha&HFF&} di mulut gua.
+Dialogue: 0,0:00:24.75,0:00:24.85,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-betul d{\alpha&HFF&}i mulut gua.
+Dialogue: 0,0:00:24.85,0:00:24.90,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-betul di{\alpha&HFF&} mulut gua.
+Dialogue: 0,0:00:24.90,0:00:25.00,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-betul di m{\alpha&HFF&}ulut gua.
+Dialogue: 0,0:00:25.00,0:00:25.05,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-betul di mu{\alpha&HFF&}lut gua.
+Dialogue: 0,0:00:25.05,0:00:25.10,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-betul di mul{\alpha&HFF&}ut gua.
+Dialogue: 0,0:00:25.10,0:00:25.15,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-betul di mulu{\alpha&HFF&}t gua.
+Dialogue: 0,0:00:25.15,0:00:25.20,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-betul di mulut{\alpha&HFF&} gua.
+Dialogue: 0,0:00:25.20,0:00:25.30,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-betul di mulut g{\alpha&HFF&}ua.
+Dialogue: 0,0:00:25.30,0:00:25.35,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-betul di mulut gu{\alpha&HFF&}a.
+Dialogue: 0,0:00:25.35,0:00:25.40,Sub,,0,0,0,,Para pemburu Quraisy tiba betul-betul di mulut gua{\alpha&HFF&}.
+Dialogue: 0,0:00:25.40,0:00:27.55,Sub,,0,0,0,,{\fad(0,180)}Para pemburu Quraisy tiba betul-betul di mulut gua.
+Dialogue: 0,0:00:30.10,0:00:30.14,Sub,,0,0,0,,A{\alpha&HFF&}bu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.14,0:00:30.19,Sub,,0,0,0,,Ab{\alpha&HFF&}u Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.19,0:00:30.23,Sub,,0,0,0,,Abu{\alpha&HFF&} Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.23,0:00:30.32,Sub,,0,0,0,,Abu B{\alpha&HFF&}akar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.32,0:00:30.36,Sub,,0,0,0,,Abu Ba{\alpha&HFF&}kar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.36,0:00:30.41,Sub,,0,0,0,,Abu Bak{\alpha&HFF&}ar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.41,0:00:30.45,Sub,,0,0,0,,Abu Baka{\alpha&HFF&}r berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.45,0:00:30.49,Sub,,0,0,0,,Abu Bakar{\alpha&HFF&} berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.49,0:00:30.58,Sub,,0,0,0,,Abu Bakar b{\alpha&HFF&}erbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.58,0:00:30.63,Sub,,0,0,0,,Abu Bakar be{\alpha&HFF&}rbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.63,0:00:30.67,Sub,,0,0,0,,Abu Bakar ber{\alpha&HFF&}bisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.67,0:00:30.71,Sub,,0,0,0,,Abu Bakar berb{\alpha&HFF&}isik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.71,0:00:30.76,Sub,,0,0,0,,Abu Bakar berbi{\alpha&HFF&}sik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.76,0:00:30.80,Sub,,0,0,0,,Abu Bakar berbis{\alpha&HFF&}ik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.80,0:00:30.84,Sub,,0,0,0,,Abu Bakar berbisi{\alpha&HFF&}k: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.84,0:00:30.89,Sub,,0,0,0,,Abu Bakar berbisik{\alpha&HFF&}: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.89,0:00:30.93,Sub,,0,0,0,,Abu Bakar berbisik:{\alpha&HFF&} Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:30.93,0:00:31.02,Sub,,0,0,0,,Abu Bakar berbisik: S{\alpha&HFF&}ekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.02,0:00:31.06,Sub,,0,0,0,,Abu Bakar berbisik: Se{\alpha&HFF&}kiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.06,0:00:31.11,Sub,,0,0,0,,Abu Bakar berbisik: Sek{\alpha&HFF&}iranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.11,0:00:31.15,Sub,,0,0,0,,Abu Bakar berbisik: Seki{\alpha&HFF&}ranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.15,0:00:31.19,Sub,,0,0,0,,Abu Bakar berbisik: Sekir{\alpha&HFF&}anya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.19,0:00:31.24,Sub,,0,0,0,,Abu Bakar berbisik: Sekira{\alpha&HFF&}nya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.24,0:00:31.28,Sub,,0,0,0,,Abu Bakar berbisik: Sekiran{\alpha&HFF&}ya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.28,0:00:31.33,Sub,,0,0,0,,Abu Bakar berbisik: Sekirany{\alpha&HFF&}a mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.33,0:00:31.37,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya{\alpha&HFF&} mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.37,0:00:31.46,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya m{\alpha&HFF&}ereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.46,0:00:31.50,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya me{\alpha&HFF&}reka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.50,0:00:31.55,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mer{\alpha&HFF&}eka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.55,0:00:31.59,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mere{\alpha&HFF&}ka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.59,0:00:31.63,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya merek{\alpha&HFF&}a melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.63,0:00:31.68,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka{\alpha&HFF&} melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.68,0:00:31.76,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka m{\alpha&HFF&}elihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.76,0:00:31.81,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka me{\alpha&HFF&}lihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.81,0:00:31.85,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka mel{\alpha&HFF&}ihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.85,0:00:31.90,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka meli{\alpha&HFF&}hat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.90,0:00:31.94,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melih{\alpha&HFF&}at ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.94,0:00:31.98,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka meliha{\alpha&HFF&}t ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:31.98,0:00:32.03,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat{\alpha&HFF&} ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:32.03,0:00:32.11,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat k{\alpha&HFF&}e bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:32.11,0:00:32.16,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke{\alpha&HFF&} bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:32.16,0:00:32.25,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke b{\alpha&HFF&}awah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:32.25,0:00:32.29,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke ba{\alpha&HFF&}wah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:32.29,0:00:32.33,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke baw{\alpha&HFF&}ah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:32.33,0:00:32.38,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawa{\alpha&HFF&}h kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:32.38,0:00:32.42,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah{\alpha&HFF&} kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:32.42,0:00:32.51,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah k{\alpha&HFF&}aki, pasti mereka nampak kita.
+Dialogue: 0,0:00:32.51,0:00:32.55,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah ka{\alpha&HFF&}ki, pasti mereka nampak kita.
+Dialogue: 0,0:00:32.55,0:00:32.60,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kak{\alpha&HFF&}i, pasti mereka nampak kita.
+Dialogue: 0,0:00:32.60,0:00:32.64,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki{\alpha&HFF&}, pasti mereka nampak kita.
+Dialogue: 0,0:00:32.64,0:00:32.68,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki,{\alpha&HFF&} pasti mereka nampak kita.
+Dialogue: 0,0:00:32.68,0:00:32.77,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, p{\alpha&HFF&}asti mereka nampak kita.
+Dialogue: 0,0:00:32.77,0:00:32.82,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pa{\alpha&HFF&}sti mereka nampak kita.
+Dialogue: 0,0:00:32.82,0:00:32.86,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pas{\alpha&HFF&}ti mereka nampak kita.
+Dialogue: 0,0:00:32.86,0:00:32.90,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, past{\alpha&HFF&}i mereka nampak kita.
+Dialogue: 0,0:00:32.90,0:00:32.95,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti{\alpha&HFF&} mereka nampak kita.
+Dialogue: 0,0:00:32.95,0:00:33.03,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti m{\alpha&HFF&}ereka nampak kita.
+Dialogue: 0,0:00:33.03,0:00:33.08,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti me{\alpha&HFF&}reka nampak kita.
+Dialogue: 0,0:00:33.08,0:00:33.12,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mer{\alpha&HFF&}eka nampak kita.
+Dialogue: 0,0:00:33.12,0:00:33.17,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mere{\alpha&HFF&}ka nampak kita.
+Dialogue: 0,0:00:33.17,0:00:33.21,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti merek{\alpha&HFF&}a nampak kita.
+Dialogue: 0,0:00:33.21,0:00:33.25,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka{\alpha&HFF&} nampak kita.
+Dialogue: 0,0:00:33.25,0:00:33.34,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka n{\alpha&HFF&}ampak kita.
+Dialogue: 0,0:00:33.34,0:00:33.38,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka na{\alpha&HFF&}mpak kita.
+Dialogue: 0,0:00:33.38,0:00:33.43,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nam{\alpha&HFF&}pak kita.
+Dialogue: 0,0:00:33.43,0:00:33.47,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka namp{\alpha&HFF&}ak kita.
+Dialogue: 0,0:00:33.47,0:00:33.52,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampa{\alpha&HFF&}k kita.
+Dialogue: 0,0:00:33.52,0:00:33.56,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak{\alpha&HFF&} kita.
+Dialogue: 0,0:00:33.56,0:00:33.65,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak k{\alpha&HFF&}ita.
+Dialogue: 0,0:00:33.65,0:00:33.69,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak ki{\alpha&HFF&}ta.
+Dialogue: 0,0:00:33.69,0:00:33.74,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kit{\alpha&HFF&}a.
+Dialogue: 0,0:00:33.74,0:00:33.78,Sub,,0,0,0,,Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita{\alpha&HFF&}.
+Dialogue: 0,0:00:33.78,0:00:35.88,Sub,,0,0,0,,{\fad(0,180)}Abu Bakar berbisik: Sekiranya mereka melihat ke bawah kaki, pasti mereka nampak kita.
+Dialogue: 0,0:00:37.30,0:00:37.35,Sub,,0,0,0,,A{\alpha&HFF&}llah melindungi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:37.35,0:00:37.40,Sub,,0,0,0,,Al{\alpha&HFF&}lah melindungi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:37.40,0:00:37.45,Sub,,0,0,0,,All{\alpha&HFF&}ah melindungi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:37.45,0:00:37.50,Sub,,0,0,0,,Alla{\alpha&HFF&}h melindungi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:37.50,0:00:37.55,Sub,,0,0,0,,Allah{\alpha&HFF&} melindungi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:37.55,0:00:37.65,Sub,,0,0,0,,Allah m{\alpha&HFF&}elindungi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:37.65,0:00:37.70,Sub,,0,0,0,,Allah me{\alpha&HFF&}lindungi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:37.70,0:00:37.75,Sub,,0,0,0,,Allah mel{\alpha&HFF&}indungi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:37.75,0:00:37.80,Sub,,0,0,0,,Allah meli{\alpha&HFF&}ndungi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:37.80,0:00:37.85,Sub,,0,0,0,,Allah melin{\alpha&HFF&}dungi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:37.85,0:00:37.90,Sub,,0,0,0,,Allah melind{\alpha&HFF&}ungi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:37.90,0:00:37.95,Sub,,0,0,0,,Allah melindu{\alpha&HFF&}ngi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:37.95,0:00:38.00,Sub,,0,0,0,,Allah melindun{\alpha&HFF&}gi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.00,0:00:38.05,Sub,,0,0,0,,Allah melindung{\alpha&HFF&}i mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.05,0:00:38.10,Sub,,0,0,0,,Allah melindungi{\alpha&HFF&} mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.10,0:00:38.20,Sub,,0,0,0,,Allah melindungi m{\alpha&HFF&}ereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.20,0:00:38.25,Sub,,0,0,0,,Allah melindungi me{\alpha&HFF&}reka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.25,0:00:38.30,Sub,,0,0,0,,Allah melindungi mer{\alpha&HFF&}eka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.30,0:00:38.35,Sub,,0,0,0,,Allah melindungi mere{\alpha&HFF&}ka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.35,0:00:38.40,Sub,,0,0,0,,Allah melindungi merek{\alpha&HFF&}a berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.40,0:00:38.45,Sub,,0,0,0,,Allah melindungi mereka{\alpha&HFF&} berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.45,0:00:38.55,Sub,,0,0,0,,Allah melindungi mereka b{\alpha&HFF&}erdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.55,0:00:38.60,Sub,,0,0,0,,Allah melindungi mereka be{\alpha&HFF&}rdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.60,0:00:38.65,Sub,,0,0,0,,Allah melindungi mereka ber{\alpha&HFF&}dua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.65,0:00:38.70,Sub,,0,0,0,,Allah melindungi mereka berd{\alpha&HFF&}ua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.70,0:00:38.75,Sub,,0,0,0,,Allah melindungi mereka berdu{\alpha&HFF&}a, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.75,0:00:38.80,Sub,,0,0,0,,Allah melindungi mereka berdua{\alpha&HFF&}, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.80,0:00:38.85,Sub,,0,0,0,,Allah melindungi mereka berdua,{\alpha&HFF&} dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.85,0:00:38.95,Sub,,0,0,0,,Allah melindungi mereka berdua, d{\alpha&HFF&}an hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:38.95,0:00:39.00,Sub,,0,0,0,,Allah melindungi mereka berdua, da{\alpha&HFF&}n hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:39.00,0:00:39.05,Sub,,0,0,0,,Allah melindungi mereka berdua, dan{\alpha&HFF&} hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:39.05,0:00:39.15,Sub,,0,0,0,,Allah melindungi mereka berdua, dan h{\alpha&HFF&}ijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:39.15,0:00:39.20,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hi{\alpha&HFF&}jrah ke Madinah pun selesai.
+Dialogue: 0,0:00:39.20,0:00:39.25,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hij{\alpha&HFF&}rah ke Madinah pun selesai.
+Dialogue: 0,0:00:39.25,0:00:39.30,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijr{\alpha&HFF&}ah ke Madinah pun selesai.
+Dialogue: 0,0:00:39.30,0:00:39.35,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijra{\alpha&HFF&}h ke Madinah pun selesai.
+Dialogue: 0,0:00:39.35,0:00:39.40,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah{\alpha&HFF&} ke Madinah pun selesai.
+Dialogue: 0,0:00:39.40,0:00:39.50,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah k{\alpha&HFF&}e Madinah pun selesai.
+Dialogue: 0,0:00:39.50,0:00:39.55,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke{\alpha&HFF&} Madinah pun selesai.
+Dialogue: 0,0:00:39.55,0:00:39.65,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke M{\alpha&HFF&}adinah pun selesai.
+Dialogue: 0,0:00:39.65,0:00:39.70,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Ma{\alpha&HFF&}dinah pun selesai.
+Dialogue: 0,0:00:39.70,0:00:39.75,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Mad{\alpha&HFF&}inah pun selesai.
+Dialogue: 0,0:00:39.75,0:00:39.80,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madi{\alpha&HFF&}nah pun selesai.
+Dialogue: 0,0:00:39.80,0:00:39.85,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madin{\alpha&HFF&}ah pun selesai.
+Dialogue: 0,0:00:39.85,0:00:39.90,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madina{\alpha&HFF&}h pun selesai.
+Dialogue: 0,0:00:39.90,0:00:39.95,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madinah{\alpha&HFF&} pun selesai.
+Dialogue: 0,0:00:39.95,0:00:40.05,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madinah p{\alpha&HFF&}un selesai.
+Dialogue: 0,0:00:40.05,0:00:40.10,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madinah pu{\alpha&HFF&}n selesai.
+Dialogue: 0,0:00:40.10,0:00:40.15,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madinah pun{\alpha&HFF&} selesai.
+Dialogue: 0,0:00:40.15,0:00:40.25,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madinah pun s{\alpha&HFF&}elesai.
+Dialogue: 0,0:00:40.25,0:00:40.30,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madinah pun se{\alpha&HFF&}lesai.
+Dialogue: 0,0:00:40.30,0:00:40.35,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madinah pun sel{\alpha&HFF&}esai.
+Dialogue: 0,0:00:40.35,0:00:40.40,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madinah pun sele{\alpha&HFF&}sai.
+Dialogue: 0,0:00:40.40,0:00:40.45,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madinah pun seles{\alpha&HFF&}ai.
+Dialogue: 0,0:00:40.45,0:00:40.50,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madinah pun selesa{\alpha&HFF&}i.
+Dialogue: 0,0:00:40.50,0:00:40.55,Sub,,0,0,0,,Allah melindungi mereka berdua, dan hijrah ke Madinah pun selesai{\alpha&HFF&}.
+Dialogue: 0,0:00:40.55,0:00:42.62,Sub,,0,0,0,,{\fad(0,180)}Allah melindungi mereka berdua, dan hijrah ke Madinah pun selesai.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,J{\alpha&HFF&}anganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Ja{\alpha&HFF&}nganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Jan{\alpha&HFF&}ganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:44.70,0:00:44.75,Sub,,0,0,0,,Jang{\alpha&HFF&}anlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:44.75,0:00:44.80,Sub,,0,0,0,,Janga{\alpha&HFF&}nlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:44.80,0:00:44.85,Sub,,0,0,0,,Jangan{\alpha&HFF&}lah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:44.85,0:00:44.90,Sub,,0,0,0,,Janganl{\alpha&HFF&}ah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:44.90,0:00:44.95,Sub,,0,0,0,,Janganla{\alpha&HFF&}h engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:44.95,0:00:45.00,Sub,,0,0,0,,Janganlah{\alpha&HFF&} engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.00,0:00:45.10,Sub,,0,0,0,,Janganlah e{\alpha&HFF&}ngkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.10,0:00:45.15,Sub,,0,0,0,,Janganlah en{\alpha&HFF&}gkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.15,0:00:45.20,Sub,,0,0,0,,Janganlah eng{\alpha&HFF&}kau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.20,0:00:45.25,Sub,,0,0,0,,Janganlah engk{\alpha&HFF&}au bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.25,0:00:45.30,Sub,,0,0,0,,Janganlah engka{\alpha&HFF&}u bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.30,0:00:45.35,Sub,,0,0,0,,Janganlah engkau{\alpha&HFF&} bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.35,0:00:45.45,Sub,,0,0,0,,Janganlah engkau b{\alpha&HFF&}ersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.45,0:00:45.50,Sub,,0,0,0,,Janganlah engkau be{\alpha&HFF&}rsedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.50,0:00:45.55,Sub,,0,0,0,,Janganlah engkau ber{\alpha&HFF&}sedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.55,0:00:45.60,Sub,,0,0,0,,Janganlah engkau bers{\alpha&HFF&}edih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.60,0:00:45.65,Sub,,0,0,0,,Janganlah engkau berse{\alpha&HFF&}dih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.65,0:00:45.70,Sub,,0,0,0,,Janganlah engkau bersed{\alpha&HFF&}ih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.70,0:00:45.75,Sub,,0,0,0,,Janganlah engkau bersedi{\alpha&HFF&}h, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.75,0:00:45.80,Sub,,0,0,0,,Janganlah engkau bersedih{\alpha&HFF&}, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,Janganlah engkau bersedih,{\alpha&HFF&} sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.85,0:00:45.95,Sub,,0,0,0,,Janganlah engkau bersedih, s{\alpha&HFF&}esungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:45.95,0:00:46.00,Sub,,0,0,0,,Janganlah engkau bersedih, se{\alpha&HFF&}sungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.00,0:00:46.05,Sub,,0,0,0,,Janganlah engkau bersedih, ses{\alpha&HFF&}ungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.05,0:00:46.10,Sub,,0,0,0,,Janganlah engkau bersedih, sesu{\alpha&HFF&}ngguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.10,0:00:46.15,Sub,,0,0,0,,Janganlah engkau bersedih, sesun{\alpha&HFF&}gguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Janganlah engkau bersedih, sesung{\alpha&HFF&}guhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.20,0:00:46.25,Sub,,0,0,0,,Janganlah engkau bersedih, sesungg{\alpha&HFF&}uhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.25,0:00:46.30,Sub,,0,0,0,,Janganlah engkau bersedih, sesunggu{\alpha&HFF&}hnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.30,0:00:46.35,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguh{\alpha&HFF&}nya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.35,0:00:46.40,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhn{\alpha&HFF&}ya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.40,0:00:46.45,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhny{\alpha&HFF&}a Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya{\alpha&HFF&} Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.50,0:00:46.60,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya A{\alpha&HFF&}llah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.60,0:00:46.65,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Al{\alpha&HFF&}lah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.65,0:00:46.70,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya All{\alpha&HFF&}ah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.70,0:00:46.75,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Alla{\alpha&HFF&}h bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.75,0:00:46.80,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah{\alpha&HFF&} bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.80,0:00:46.90,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah b{\alpha&HFF&}ersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.90,0:00:46.95,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah be{\alpha&HFF&}rsama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:46.95,0:00:47.00,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah ber{\alpha&HFF&}sama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.00,0:00:47.05,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bers{\alpha&HFF&}ama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.05,0:00:47.10,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersa{\alpha&HFF&}ma kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.10,0:00:47.15,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersam{\alpha&HFF&}a kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.15,0:00:47.20,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama{\alpha&HFF&} kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.20,0:00:47.30,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama k{\alpha&HFF&}ita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama ki{\alpha&HFF&}ta. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.35,0:00:47.40,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kit{\alpha&HFF&}a. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.40,0:00:47.45,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita{\alpha&HFF&}. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita.{\alpha&HFF&} Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.50,0:00:47.60,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. S{\alpha&HFF&}urah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.60,0:00:47.65,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Su{\alpha&HFF&}rah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.65,0:00:47.70,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Sur{\alpha&HFF&}ah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.70,0:00:47.75,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Sura{\alpha&HFF&}h at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.75,0:00:47.80,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah{\alpha&HFF&} at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.80,0:00:47.90,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah a{\alpha&HFF&}t-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.90,0:00:47.95,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at{\alpha&HFF&}-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:47.95,0:00:48.00,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-{\alpha&HFF&}Taubah, ayat empat puluh.
+Dialogue: 0,0:00:48.00,0:00:48.05,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-T{\alpha&HFF&}aubah, ayat empat puluh.
+Dialogue: 0,0:00:48.05,0:00:48.10,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Ta{\alpha&HFF&}ubah, ayat empat puluh.
+Dialogue: 0,0:00:48.10,0:00:48.15,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Tau{\alpha&HFF&}bah, ayat empat puluh.
+Dialogue: 0,0:00:48.15,0:00:48.20,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taub{\alpha&HFF&}ah, ayat empat puluh.
+Dialogue: 0,0:00:48.20,0:00:48.25,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Tauba{\alpha&HFF&}h, ayat empat puluh.
+Dialogue: 0,0:00:48.25,0:00:48.30,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah{\alpha&HFF&}, ayat empat puluh.
+Dialogue: 0,0:00:48.30,0:00:48.35,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah,{\alpha&HFF&} ayat empat puluh.
+Dialogue: 0,0:00:48.35,0:00:48.45,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, a{\alpha&HFF&}yat empat puluh.
+Dialogue: 0,0:00:48.45,0:00:48.50,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ay{\alpha&HFF&}at empat puluh.
+Dialogue: 0,0:00:48.50,0:00:48.55,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, aya{\alpha&HFF&}t empat puluh.
+Dialogue: 0,0:00:48.55,0:00:48.60,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat{\alpha&HFF&} empat puluh.
+Dialogue: 0,0:00:48.60,0:00:48.70,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat e{\alpha&HFF&}mpat puluh.
+Dialogue: 0,0:00:48.70,0:00:48.75,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat em{\alpha&HFF&}pat puluh.
+Dialogue: 0,0:00:48.75,0:00:48.80,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat emp{\alpha&HFF&}at puluh.
+Dialogue: 0,0:00:48.80,0:00:48.85,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empa{\alpha&HFF&}t puluh.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat{\alpha&HFF&} puluh.
+Dialogue: 0,0:00:48.90,0:00:49.00,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat p{\alpha&HFF&}uluh.
+Dialogue: 0,0:00:49.00,0:00:49.05,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat pu{\alpha&HFF&}luh.
+Dialogue: 0,0:00:49.05,0:00:49.10,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat pul{\alpha&HFF&}uh.
+Dialogue: 0,0:00:49.10,0:00:49.15,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat pulu{\alpha&HFF&}h.
+Dialogue: 0,0:00:49.15,0:00:49.20,Sub,,0,0,0,,Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh{\alpha&HFF&}.
+Dialogue: 0,0:00:49.20,0:00:52.04,Sub,,0,0,0,,{\fad(0,180)}Janganlah engkau bersedih, sesungguhnya Allah bersama kita. Surah at-Taubah, ayat empat puluh.
+Dialogue: 0,0:00:54.35,0:00:54.40,Sub,,0,0,0,,K{\alpha&HFF&}etika semua jalan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:54.40,0:00:54.45,Sub,,0,0,0,,Ke{\alpha&HFF&}tika semua jalan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:54.45,0:00:54.50,Sub,,0,0,0,,Ket{\alpha&HFF&}ika semua jalan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:54.50,0:00:54.55,Sub,,0,0,0,,Keti{\alpha&HFF&}ka semua jalan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:54.55,0:00:54.60,Sub,,0,0,0,,Ketik{\alpha&HFF&}a semua jalan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:54.60,0:00:54.65,Sub,,0,0,0,,Ketika{\alpha&HFF&} semua jalan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:54.65,0:00:54.75,Sub,,0,0,0,,Ketika s{\alpha&HFF&}emua jalan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:54.75,0:00:54.80,Sub,,0,0,0,,Ketika se{\alpha&HFF&}mua jalan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:54.80,0:00:54.85,Sub,,0,0,0,,Ketika sem{\alpha&HFF&}ua jalan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:54.85,0:00:54.90,Sub,,0,0,0,,Ketika semu{\alpha&HFF&}a jalan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:54.90,0:00:54.95,Sub,,0,0,0,,Ketika semua{\alpha&HFF&} jalan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:54.95,0:00:55.05,Sub,,0,0,0,,Ketika semua j{\alpha&HFF&}alan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.05,0:00:55.10,Sub,,0,0,0,,Ketika semua ja{\alpha&HFF&}lan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.10,0:00:55.15,Sub,,0,0,0,,Ketika semua jal{\alpha&HFF&}an tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.15,0:00:55.20,Sub,,0,0,0,,Ketika semua jala{\alpha&HFF&}n tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.20,0:00:55.25,Sub,,0,0,0,,Ketika semua jalan{\alpha&HFF&} tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.25,0:00:55.35,Sub,,0,0,0,,Ketika semua jalan t{\alpha&HFF&}ertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.35,0:00:55.40,Sub,,0,0,0,,Ketika semua jalan te{\alpha&HFF&}rtutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.40,0:00:55.45,Sub,,0,0,0,,Ketika semua jalan ter{\alpha&HFF&}tutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.45,0:00:55.50,Sub,,0,0,0,,Ketika semua jalan tert{\alpha&HFF&}utup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.50,0:00:55.55,Sub,,0,0,0,,Ketika semua jalan tertu{\alpha&HFF&}tup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.55,0:00:55.60,Sub,,0,0,0,,Ketika semua jalan tertut{\alpha&HFF&}up, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.60,0:00:55.65,Sub,,0,0,0,,Ketika semua jalan tertutu{\alpha&HFF&}p, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.65,0:00:55.70,Sub,,0,0,0,,Ketika semua jalan tertutup{\alpha&HFF&}, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.70,0:00:55.75,Sub,,0,0,0,,Ketika semua jalan tertutup,{\alpha&HFF&} Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.75,0:00:55.85,Sub,,0,0,0,,Ketika semua jalan tertutup, A{\alpha&HFF&}llah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.85,0:00:55.90,Sub,,0,0,0,,Ketika semua jalan tertutup, Al{\alpha&HFF&}lah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.90,0:00:55.95,Sub,,0,0,0,,Ketika semua jalan tertutup, All{\alpha&HFF&}ah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:55.95,0:00:56.00,Sub,,0,0,0,,Ketika semua jalan tertutup, Alla{\alpha&HFF&}h tetap bersama hamba-Nya.
+Dialogue: 0,0:00:56.00,0:00:56.05,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah{\alpha&HFF&} tetap bersama hamba-Nya.
+Dialogue: 0,0:00:56.05,0:00:56.15,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah t{\alpha&HFF&}etap bersama hamba-Nya.
+Dialogue: 0,0:00:56.15,0:00:56.20,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah te{\alpha&HFF&}tap bersama hamba-Nya.
+Dialogue: 0,0:00:56.20,0:00:56.25,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tet{\alpha&HFF&}ap bersama hamba-Nya.
+Dialogue: 0,0:00:56.25,0:00:56.30,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah teta{\alpha&HFF&}p bersama hamba-Nya.
+Dialogue: 0,0:00:56.30,0:00:56.35,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap{\alpha&HFF&} bersama hamba-Nya.
+Dialogue: 0,0:00:56.35,0:00:56.45,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap b{\alpha&HFF&}ersama hamba-Nya.
+Dialogue: 0,0:00:56.45,0:00:56.50,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap be{\alpha&HFF&}rsama hamba-Nya.
+Dialogue: 0,0:00:56.50,0:00:56.55,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap ber{\alpha&HFF&}sama hamba-Nya.
+Dialogue: 0,0:00:56.55,0:00:56.60,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bers{\alpha&HFF&}ama hamba-Nya.
+Dialogue: 0,0:00:56.60,0:00:56.65,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bersa{\alpha&HFF&}ma hamba-Nya.
+Dialogue: 0,0:00:56.65,0:00:56.70,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bersam{\alpha&HFF&}a hamba-Nya.
+Dialogue: 0,0:00:56.70,0:00:56.75,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bersama{\alpha&HFF&} hamba-Nya.
+Dialogue: 0,0:00:56.75,0:00:56.85,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bersama h{\alpha&HFF&}amba-Nya.
+Dialogue: 0,0:00:56.85,0:00:56.90,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bersama ha{\alpha&HFF&}mba-Nya.
+Dialogue: 0,0:00:56.90,0:00:56.95,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bersama ham{\alpha&HFF&}ba-Nya.
+Dialogue: 0,0:00:56.95,0:00:57.00,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bersama hamb{\alpha&HFF&}a-Nya.
+Dialogue: 0,0:00:57.00,0:00:57.05,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bersama hamba{\alpha&HFF&}-Nya.
+Dialogue: 0,0:00:57.05,0:00:57.10,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bersama hamba-{\alpha&HFF&}Nya.
+Dialogue: 0,0:00:57.10,0:00:57.15,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bersama hamba-N{\alpha&HFF&}ya.
+Dialogue: 0,0:00:57.15,0:00:57.20,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bersama hamba-Ny{\alpha&HFF&}a.
+Dialogue: 0,0:00:57.20,0:00:57.25,Sub,,0,0,0,,Ketika semua jalan tertutup, Allah tetap bersama hamba-Nya{\alpha&HFF&}.
+Dialogue: 0,0:00:57.25,0:00:58.46,Sub,,0,0,0,,{\fad(0,180)}Ketika semua jalan tertutup, Allah tetap bersama hamba-Nya.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.

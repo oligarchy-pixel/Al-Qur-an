@@ -1,0 +1,923 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,50,&H00FFFFFF,&H00FFFFFF,&H50000000,&H78000000,0,0,0,0,100,100,0,0,1,3.2,2,2,100,100,130,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:00.30,Sub,,0,0,0,,I{\alpha&HFF&}nilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.30,0:00:00.35,Sub,,0,0,0,,In{\alpha&HFF&}ilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.35,0:00:00.40,Sub,,0,0,0,,Ini{\alpha&HFF&}lah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.40,0:00:00.45,Sub,,0,0,0,,Inil{\alpha&HFF&}ah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.45,0:00:00.50,Sub,,0,0,0,,Inila{\alpha&HFF&}h salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.50,0:00:00.55,Sub,,0,0,0,,Inilah{\alpha&HFF&} salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.55,0:00:00.65,Sub,,0,0,0,,Inilah s{\alpha&HFF&}alasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.65,0:00:00.70,Sub,,0,0,0,,Inilah sa{\alpha&HFF&}lasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Inilah sal{\alpha&HFF&}asilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.75,0:00:00.80,Sub,,0,0,0,,Inilah sala{\alpha&HFF&}silah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.80,0:00:00.85,Sub,,0,0,0,,Inilah salas{\alpha&HFF&}ilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Inilah salasi{\alpha&HFF&}lah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.90,0:00:00.95,Sub,,0,0,0,,Inilah salasil{\alpha&HFF&}ah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:00.95,0:00:01.00,Sub,,0,0,0,,Inilah salasila{\alpha&HFF&}h nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.00,0:00:01.05,Sub,,0,0,0,,Inilah salasilah{\alpha&HFF&} nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.05,0:00:01.15,Sub,,0,0,0,,Inilah salasilah n{\alpha&HFF&}asab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.15,0:00:01.20,Sub,,0,0,0,,Inilah salasilah na{\alpha&HFF&}sab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.20,0:00:01.25,Sub,,0,0,0,,Inilah salasilah nas{\alpha&HFF&}ab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.25,0:00:01.30,Sub,,0,0,0,,Inilah salasilah nasa{\alpha&HFF&}b Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.30,0:00:01.35,Sub,,0,0,0,,Inilah salasilah nasab{\alpha&HFF&} Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.35,0:00:01.45,Sub,,0,0,0,,Inilah salasilah nasab B{\alpha&HFF&}aginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.45,0:00:01.50,Sub,,0,0,0,,Inilah salasilah nasab Ba{\alpha&HFF&}ginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.50,0:00:01.55,Sub,,0,0,0,,Inilah salasilah nasab Bag{\alpha&HFF&}inda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.55,0:00:01.60,Sub,,0,0,0,,Inilah salasilah nasab Bagi{\alpha&HFF&}nda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.60,0:00:01.65,Sub,,0,0,0,,Inilah salasilah nasab Bagin{\alpha&HFF&}da Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.65,0:00:01.70,Sub,,0,0,0,,Inilah salasilah nasab Bagind{\alpha&HFF&}a Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.70,0:00:01.75,Sub,,0,0,0,,Inilah salasilah nasab Baginda{\alpha&HFF&} Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.75,0:00:01.85,Sub,,0,0,0,,Inilah salasilah nasab Baginda R{\alpha&HFF&}asulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.85,0:00:01.90,Sub,,0,0,0,,Inilah salasilah nasab Baginda Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.90,0:00:01.95,Sub,,0,0,0,,Inilah salasilah nasab Baginda Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:01.95,0:00:02.00,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.00,0:00:02.05,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.05,0:00:02.10,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.10,0:00:02.15,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.15,0:00:02.20,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.20,0:00:02.25,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.25,0:00:02.30,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.30,0:00:02.40,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.40,0:00:02.45,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.45,0:00:02.50,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.50,0:00:02.55,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.55,0:00:02.60,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.60,0:00:02.65,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.65,0:00:02.70,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.70,0:00:02.75,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.75,0:00:02.80,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.80,0:00:02.85,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.85,0:00:02.95,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:02.95,0:00:03.00,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.00,0:00:03.05,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.05,0:00:03.10,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.10,0:00:03.15,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.15,0:00:03.20,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.20,0:00:03.30,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.30,0:00:03.35,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.35,0:00:03.40,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi was{\alpha&HFF&}allam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.55,0:00:03.60,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.60,0:00:03.65,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam{\alpha&HFF&}, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam,{\alpha&HFF&} hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.70,0:00:03.80,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, h{\alpha&HFF&}ingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hi{\alpha&HFF&}ngga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.85,0:00:03.90,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hin{\alpha&HFF&}gga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.90,0:00:03.95,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hing{\alpha&HFF&}ga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:03.95,0:00:04.00,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingg{\alpha&HFF&}a kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:04.00,0:00:04.05,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga{\alpha&HFF&} kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:04.05,0:00:04.15,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga k{\alpha&HFF&}epada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:04.15,0:00:04.20,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga ke{\alpha&HFF&}pada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:04.20,0:00:04.25,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kep{\alpha&HFF&}ada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepa{\alpha&HFF&}da Nabi Adam alaihissalam.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepad{\alpha&HFF&}a Nabi Adam alaihissalam.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada{\alpha&HFF&} Nabi Adam alaihissalam.
+Dialogue: 0,0:00:04.40,0:00:04.50,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada N{\alpha&HFF&}abi Adam alaihissalam.
+Dialogue: 0,0:00:04.50,0:00:04.55,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Na{\alpha&HFF&}bi Adam alaihissalam.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nab{\alpha&HFF&}i Adam alaihissalam.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi{\alpha&HFF&} Adam alaihissalam.
+Dialogue: 0,0:00:04.65,0:00:04.75,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi A{\alpha&HFF&}dam alaihissalam.
+Dialogue: 0,0:00:04.75,0:00:04.80,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Ad{\alpha&HFF&}am alaihissalam.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Ada{\alpha&HFF&}m alaihissalam.
+Dialogue: 0,0:00:04.85,0:00:04.90,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam{\alpha&HFF&} alaihissalam.
+Dialogue: 0,0:00:04.90,0:00:05.00,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam a{\alpha&HFF&}laihissalam.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam al{\alpha&HFF&}aihissalam.
+Dialogue: 0,0:00:05.05,0:00:05.10,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam ala{\alpha&HFF&}ihissalam.
+Dialogue: 0,0:00:05.10,0:00:05.15,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alai{\alpha&HFF&}hissalam.
+Dialogue: 0,0:00:05.15,0:00:05.20,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaih{\alpha&HFF&}issalam.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihi{\alpha&HFF&}ssalam.
+Dialogue: 0,0:00:05.25,0:00:05.30,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihis{\alpha&HFF&}salam.
+Dialogue: 0,0:00:05.30,0:00:05.35,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihiss{\alpha&HFF&}alam.
+Dialogue: 0,0:00:05.35,0:00:05.40,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissa{\alpha&HFF&}lam.
+Dialogue: 0,0:00:05.40,0:00:05.45,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissal{\alpha&HFF&}am.
+Dialogue: 0,0:00:05.45,0:00:05.50,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissala{\alpha&HFF&}m.
+Dialogue: 0,0:00:05.50,0:00:05.55,Sub,,0,0,0,,Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam{\alpha&HFF&}.
+Dialogue: 0,0:00:05.55,0:00:07.26,Sub,,0,0,0,,{\fad(0,180)}Inilah salasilah nasab Baginda Rasulullah sallallahu alaihi wasallam, hingga kepada Nabi Adam alaihissalam.
+Dialogue: 0,0:00:07.25,0:00:07.30,Sub,,0,0,0,,A{\alpha&HFF&}yahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.30,0:00:07.35,Sub,,0,0,0,,Ay{\alpha&HFF&}ahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.35,0:00:07.40,Sub,,0,0,0,,Aya{\alpha&HFF&}handa baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.40,0:00:07.45,Sub,,0,0,0,,Ayah{\alpha&HFF&}anda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.45,0:00:07.50,Sub,,0,0,0,,Ayaha{\alpha&HFF&}nda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.50,0:00:07.55,Sub,,0,0,0,,Ayahan{\alpha&HFF&}da baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.55,0:00:07.60,Sub,,0,0,0,,Ayahand{\alpha&HFF&}a baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.60,0:00:07.65,Sub,,0,0,0,,Ayahanda{\alpha&HFF&} baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.65,0:00:07.75,Sub,,0,0,0,,Ayahanda b{\alpha&HFF&}aginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.75,0:00:07.80,Sub,,0,0,0,,Ayahanda ba{\alpha&HFF&}ginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.80,0:00:07.85,Sub,,0,0,0,,Ayahanda bag{\alpha&HFF&}inda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.85,0:00:07.90,Sub,,0,0,0,,Ayahanda bagi{\alpha&HFF&}nda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.90,0:00:07.95,Sub,,0,0,0,,Ayahanda bagin{\alpha&HFF&}da, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:07.95,0:00:08.00,Sub,,0,0,0,,Ayahanda bagind{\alpha&HFF&}a, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.00,0:00:08.05,Sub,,0,0,0,,Ayahanda baginda{\alpha&HFF&}, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.05,0:00:08.10,Sub,,0,0,0,,Ayahanda baginda,{\alpha&HFF&} Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.10,0:00:08.20,Sub,,0,0,0,,Ayahanda baginda, A{\alpha&HFF&}bdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.20,0:00:08.25,Sub,,0,0,0,,Ayahanda baginda, Ab{\alpha&HFF&}dullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.25,0:00:08.30,Sub,,0,0,0,,Ayahanda baginda, Abd{\alpha&HFF&}ullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.30,0:00:08.35,Sub,,0,0,0,,Ayahanda baginda, Abdu{\alpha&HFF&}llah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.35,0:00:08.40,Sub,,0,0,0,,Ayahanda baginda, Abdul{\alpha&HFF&}lah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.40,0:00:08.45,Sub,,0,0,0,,Ayahanda baginda, Abdull{\alpha&HFF&}ah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.45,0:00:08.50,Sub,,0,0,0,,Ayahanda baginda, Abdulla{\alpha&HFF&}h bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,Ayahanda baginda, Abdullah{\alpha&HFF&} bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.55,0:00:08.65,Sub,,0,0,0,,Ayahanda baginda, Abdullah b{\alpha&HFF&}in Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.65,0:00:08.70,Sub,,0,0,0,,Ayahanda baginda, Abdullah bi{\alpha&HFF&}n Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.70,0:00:08.75,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin{\alpha&HFF&} Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.75,0:00:08.85,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin A{\alpha&HFF&}bdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.85,0:00:08.90,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Ab{\alpha&HFF&}dul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.90,0:00:08.95,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abd{\alpha&HFF&}ul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:08.95,0:00:09.00,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdu{\alpha&HFF&}l Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.00,0:00:09.05,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul{\alpha&HFF&} Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.05,0:00:09.15,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul M{\alpha&HFF&}uttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.15,0:00:09.20,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Mu{\alpha&HFF&}ttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.20,0:00:09.25,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Mut{\alpha&HFF&}talib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.25,0:00:09.30,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Mutt{\alpha&HFF&}alib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.30,0:00:09.35,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Mutta{\alpha&HFF&}lib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.35,0:00:09.40,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttal{\alpha&HFF&}ib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.40,0:00:09.45,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttali{\alpha&HFF&}b. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.45,0:00:09.50,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib{\alpha&HFF&}. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.50,0:00:09.55,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib.{\alpha&HFF&} Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.55,0:00:09.65,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. B{\alpha&HFF&}onda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.65,0:00:09.70,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bo{\alpha&HFF&}nda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.70,0:00:09.75,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bon{\alpha&HFF&}da baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.75,0:00:09.80,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bond{\alpha&HFF&}a baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.80,0:00:09.85,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda{\alpha&HFF&} baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.85,0:00:09.95,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda b{\alpha&HFF&}aginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:09.95,0:00:10.00,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda ba{\alpha&HFF&}ginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.00,0:00:10.05,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda bag{\alpha&HFF&}inda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.05,0:00:10.10,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda bagi{\alpha&HFF&}nda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.10,0:00:10.15,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda bagin{\alpha&HFF&}da, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.15,0:00:10.20,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda bagind{\alpha&HFF&}a, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.20,0:00:10.25,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda{\alpha&HFF&}, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.25,0:00:10.30,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda,{\alpha&HFF&} Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.30,0:00:10.40,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, A{\alpha&HFF&}minah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.40,0:00:10.45,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Am{\alpha&HFF&}inah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.45,0:00:10.50,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Ami{\alpha&HFF&}nah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Amin{\alpha&HFF&}ah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.55,0:00:10.60,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Amina{\alpha&HFF&}h binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.60,0:00:10.65,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah{\alpha&HFF&} binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.65,0:00:10.75,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah b{\alpha&HFF&}inti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.75,0:00:10.80,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah bi{\alpha&HFF&}nti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.80,0:00:10.85,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah bin{\alpha&HFF&}ti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.85,0:00:10.90,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah bint{\alpha&HFF&}i Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.90,0:00:10.95,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti{\alpha&HFF&} Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:10.95,0:00:11.05,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti W{\alpha&HFF&}ahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.05,0:00:11.10,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wa{\alpha&HFF&}hb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.10,0:00:11.15,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wah{\alpha&HFF&}b. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.15,0:00:11.20,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb{\alpha&HFF&}. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.20,0:00:11.25,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb.{\alpha&HFF&} Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.25,0:00:11.35,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. D{\alpha&HFF&}atuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.35,0:00:11.40,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Da{\alpha&HFF&}tuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.40,0:00:11.45,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Dat{\alpha&HFF&}uk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.45,0:00:11.50,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datu{\alpha&HFF&}k baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.50,0:00:11.55,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk{\alpha&HFF&} baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.55,0:00:11.65,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk b{\alpha&HFF&}aginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.65,0:00:11.70,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk ba{\alpha&HFF&}ginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.70,0:00:11.75,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk bag{\alpha&HFF&}inda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.75,0:00:11.80,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk bagi{\alpha&HFF&}nda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.80,0:00:11.85,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk bagin{\alpha&HFF&}da, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.85,0:00:11.90,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk bagind{\alpha&HFF&}a, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.90,0:00:11.95,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda{\alpha&HFF&}, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:11.95,0:00:12.00,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda,{\alpha&HFF&} Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.00,0:00:12.10,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, A{\alpha&HFF&}bdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.10,0:00:12.15,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Ab{\alpha&HFF&}dul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.15,0:00:12.20,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abd{\alpha&HFF&}ul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.20,0:00:12.25,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdu{\alpha&HFF&}l Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.25,0:00:12.30,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul{\alpha&HFF&} Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.30,0:00:12.40,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul M{\alpha&HFF&}uttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.40,0:00:12.45,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Mu{\alpha&HFF&}ttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.45,0:00:12.50,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Mut{\alpha&HFF&}talib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.50,0:00:12.55,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Mutt{\alpha&HFF&}alib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.55,0:00:12.60,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Mutta{\alpha&HFF&}lib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.60,0:00:12.65,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttal{\alpha&HFF&}ib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.65,0:00:12.70,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttali{\alpha&HFF&}b dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.70,0:00:12.75,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib{\alpha&HFF&} dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.75,0:00:12.85,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib d{\alpha&HFF&}an Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.85,0:00:12.90,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib da{\alpha&HFF&}n Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.90,0:00:12.95,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan{\alpha&HFF&} Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:12.95,0:00:13.05,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan W{\alpha&HFF&}ahb bin Abdu Manaf.
+Dialogue: 0,0:00:13.05,0:00:13.10,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wa{\alpha&HFF&}hb bin Abdu Manaf.
+Dialogue: 0,0:00:13.10,0:00:13.15,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wah{\alpha&HFF&}b bin Abdu Manaf.
+Dialogue: 0,0:00:13.15,0:00:13.20,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb{\alpha&HFF&} bin Abdu Manaf.
+Dialogue: 0,0:00:13.20,0:00:13.30,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb b{\alpha&HFF&}in Abdu Manaf.
+Dialogue: 0,0:00:13.30,0:00:13.35,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bi{\alpha&HFF&}n Abdu Manaf.
+Dialogue: 0,0:00:13.35,0:00:13.40,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin{\alpha&HFF&} Abdu Manaf.
+Dialogue: 0,0:00:13.40,0:00:13.50,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin A{\alpha&HFF&}bdu Manaf.
+Dialogue: 0,0:00:13.50,0:00:13.55,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Ab{\alpha&HFF&}du Manaf.
+Dialogue: 0,0:00:13.55,0:00:13.60,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abd{\alpha&HFF&}u Manaf.
+Dialogue: 0,0:00:13.60,0:00:13.65,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu{\alpha&HFF&} Manaf.
+Dialogue: 0,0:00:13.65,0:00:13.75,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu M{\alpha&HFF&}anaf.
+Dialogue: 0,0:00:13.75,0:00:13.80,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Ma{\alpha&HFF&}naf.
+Dialogue: 0,0:00:13.80,0:00:13.85,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Man{\alpha&HFF&}af.
+Dialogue: 0,0:00:13.85,0:00:13.90,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Mana{\alpha&HFF&}f.
+Dialogue: 0,0:00:13.90,0:00:13.95,Sub,,0,0,0,,Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf{\alpha&HFF&}.
+Dialogue: 0,0:00:13.95,0:00:18.11,Sub,,0,0,0,,{\fad(0,180)}Ayahanda baginda, Abdullah bin Abdul Muttalib. Bonda baginda, Aminah binti Wahb. Datuk baginda, Abdul Muttalib dan Wahb bin Abdu Manaf.
+Dialogue: 0,0:00:18.10,0:00:18.15,Sub,,0,0,0,,B{\alpha&HFF&}aginda Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.15,0:00:18.20,Sub,,0,0,0,,Ba{\alpha&HFF&}ginda Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.20,0:00:18.25,Sub,,0,0,0,,Bag{\alpha&HFF&}inda Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.25,0:00:18.30,Sub,,0,0,0,,Bagi{\alpha&HFF&}nda Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.30,0:00:18.35,Sub,,0,0,0,,Bagin{\alpha&HFF&}da Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.35,0:00:18.40,Sub,,0,0,0,,Bagind{\alpha&HFF&}a Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.40,0:00:18.45,Sub,,0,0,0,,Baginda{\alpha&HFF&} Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.45,0:00:18.55,Sub,,0,0,0,,Baginda R{\alpha&HFF&}asulullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.55,0:00:18.60,Sub,,0,0,0,,Baginda Ra{\alpha&HFF&}sulullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.60,0:00:18.65,Sub,,0,0,0,,Baginda Ras{\alpha&HFF&}ulullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.65,0:00:18.70,Sub,,0,0,0,,Baginda Rasu{\alpha&HFF&}lullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.70,0:00:18.75,Sub,,0,0,0,,Baginda Rasul{\alpha&HFF&}ullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.75,0:00:18.80,Sub,,0,0,0,,Baginda Rasulu{\alpha&HFF&}llah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.80,0:00:18.85,Sub,,0,0,0,,Baginda Rasulul{\alpha&HFF&}lah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.85,0:00:18.90,Sub,,0,0,0,,Baginda Rasulull{\alpha&HFF&}ah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.90,0:00:18.95,Sub,,0,0,0,,Baginda Rasululla{\alpha&HFF&}h sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:18.95,0:00:19.00,Sub,,0,0,0,,Baginda Rasulullah{\alpha&HFF&} sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.00,0:00:19.10,Sub,,0,0,0,,Baginda Rasulullah s{\alpha&HFF&}allallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.10,0:00:19.15,Sub,,0,0,0,,Baginda Rasulullah sa{\alpha&HFF&}llallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.15,0:00:19.20,Sub,,0,0,0,,Baginda Rasulullah sal{\alpha&HFF&}lallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.20,0:00:19.25,Sub,,0,0,0,,Baginda Rasulullah sall{\alpha&HFF&}allahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.25,0:00:19.30,Sub,,0,0,0,,Baginda Rasulullah salla{\alpha&HFF&}llahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.30,0:00:19.35,Sub,,0,0,0,,Baginda Rasulullah sallal{\alpha&HFF&}lahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.35,0:00:19.40,Sub,,0,0,0,,Baginda Rasulullah sallall{\alpha&HFF&}ahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.40,0:00:19.45,Sub,,0,0,0,,Baginda Rasulullah sallalla{\alpha&HFF&}hu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.45,0:00:19.50,Sub,,0,0,0,,Baginda Rasulullah sallallah{\alpha&HFF&}u alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.50,0:00:19.55,Sub,,0,0,0,,Baginda Rasulullah sallallahu{\alpha&HFF&} alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.55,0:00:19.65,Sub,,0,0,0,,Baginda Rasulullah sallallahu a{\alpha&HFF&}laihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.65,0:00:19.70,Sub,,0,0,0,,Baginda Rasulullah sallallahu al{\alpha&HFF&}aihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.70,0:00:19.75,Sub,,0,0,0,,Baginda Rasulullah sallallahu ala{\alpha&HFF&}ihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.75,0:00:19.80,Sub,,0,0,0,,Baginda Rasulullah sallallahu alai{\alpha&HFF&}hi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.80,0:00:19.85,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaih{\alpha&HFF&}i wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.85,0:00:19.90,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi{\alpha&HFF&} wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:19.90,0:00:20.00,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi w{\alpha&HFF&}asallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:20.00,0:00:20.05,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wa{\alpha&HFF&}sallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:20.05,0:00:20.10,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi was{\alpha&HFF&}allam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:20.10,0:00:20.15,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasa{\alpha&HFF&}llam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:20.15,0:00:20.20,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasal{\alpha&HFF&}lam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:20.20,0:00:20.25,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasall{\alpha&HFF&}am, Muhammad bin Abdullah.
+Dialogue: 0,0:00:20.25,0:00:20.30,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasalla{\alpha&HFF&}m, Muhammad bin Abdullah.
+Dialogue: 0,0:00:20.30,0:00:20.35,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam{\alpha&HFF&}, Muhammad bin Abdullah.
+Dialogue: 0,0:00:20.35,0:00:20.40,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam,{\alpha&HFF&} Muhammad bin Abdullah.
+Dialogue: 0,0:00:20.40,0:00:20.50,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, M{\alpha&HFF&}uhammad bin Abdullah.
+Dialogue: 0,0:00:20.50,0:00:20.55,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Mu{\alpha&HFF&}hammad bin Abdullah.
+Dialogue: 0,0:00:20.55,0:00:20.60,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muh{\alpha&HFF&}ammad bin Abdullah.
+Dialogue: 0,0:00:20.60,0:00:20.65,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muha{\alpha&HFF&}mmad bin Abdullah.
+Dialogue: 0,0:00:20.65,0:00:20.70,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muham{\alpha&HFF&}mad bin Abdullah.
+Dialogue: 0,0:00:20.70,0:00:20.75,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhamm{\alpha&HFF&}ad bin Abdullah.
+Dialogue: 0,0:00:20.75,0:00:20.80,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhamma{\alpha&HFF&}d bin Abdullah.
+Dialogue: 0,0:00:20.80,0:00:20.85,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhammad{\alpha&HFF&} bin Abdullah.
+Dialogue: 0,0:00:20.85,0:00:20.95,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhammad b{\alpha&HFF&}in Abdullah.
+Dialogue: 0,0:00:20.95,0:00:21.00,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhammad bi{\alpha&HFF&}n Abdullah.
+Dialogue: 0,0:00:21.00,0:00:21.05,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhammad bin{\alpha&HFF&} Abdullah.
+Dialogue: 0,0:00:21.05,0:00:21.15,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhammad bin A{\alpha&HFF&}bdullah.
+Dialogue: 0,0:00:21.15,0:00:21.20,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhammad bin Ab{\alpha&HFF&}dullah.
+Dialogue: 0,0:00:21.20,0:00:21.25,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhammad bin Abd{\alpha&HFF&}ullah.
+Dialogue: 0,0:00:21.25,0:00:21.30,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdu{\alpha&HFF&}llah.
+Dialogue: 0,0:00:21.30,0:00:21.35,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdul{\alpha&HFF&}lah.
+Dialogue: 0,0:00:21.35,0:00:21.40,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdull{\alpha&HFF&}ah.
+Dialogue: 0,0:00:21.40,0:00:21.45,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdulla{\alpha&HFF&}h.
+Dialogue: 0,0:00:21.45,0:00:21.50,Sub,,0,0,0,,Baginda Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdullah{\alpha&HFF&}.
+Dialogue: 0,0:00:21.50,0:00:23.38,Sub,,0,0,0,,{\fad(0,180)}Baginda Rasulullah sallallahu alaihi wasallam, Muhammad bin Abdullah.
+Dialogue: 0,0:00:23.37,0:00:23.42,Sub,,0,0,0,,A{\alpha&HFF&}bdullah, ayahanda baginda.
+Dialogue: 0,0:00:23.42,0:00:23.46,Sub,,0,0,0,,Ab{\alpha&HFF&}dullah, ayahanda baginda.
+Dialogue: 0,0:00:23.46,0:00:23.51,Sub,,0,0,0,,Abd{\alpha&HFF&}ullah, ayahanda baginda.
+Dialogue: 0,0:00:23.51,0:00:23.56,Sub,,0,0,0,,Abdu{\alpha&HFF&}llah, ayahanda baginda.
+Dialogue: 0,0:00:23.56,0:00:23.61,Sub,,0,0,0,,Abdul{\alpha&HFF&}lah, ayahanda baginda.
+Dialogue: 0,0:00:23.61,0:00:23.66,Sub,,0,0,0,,Abdull{\alpha&HFF&}ah, ayahanda baginda.
+Dialogue: 0,0:00:23.66,0:00:23.71,Sub,,0,0,0,,Abdulla{\alpha&HFF&}h, ayahanda baginda.
+Dialogue: 0,0:00:23.71,0:00:23.76,Sub,,0,0,0,,Abdullah{\alpha&HFF&}, ayahanda baginda.
+Dialogue: 0,0:00:23.76,0:00:23.80,Sub,,0,0,0,,Abdullah,{\alpha&HFF&} ayahanda baginda.
+Dialogue: 0,0:00:23.80,0:00:23.90,Sub,,0,0,0,,Abdullah, a{\alpha&HFF&}yahanda baginda.
+Dialogue: 0,0:00:23.90,0:00:23.95,Sub,,0,0,0,,Abdullah, ay{\alpha&HFF&}ahanda baginda.
+Dialogue: 0,0:00:23.95,0:00:24.00,Sub,,0,0,0,,Abdullah, aya{\alpha&HFF&}handa baginda.
+Dialogue: 0,0:00:24.00,0:00:24.05,Sub,,0,0,0,,Abdullah, ayah{\alpha&HFF&}anda baginda.
+Dialogue: 0,0:00:24.05,0:00:24.10,Sub,,0,0,0,,Abdullah, ayaha{\alpha&HFF&}nda baginda.
+Dialogue: 0,0:00:24.10,0:00:24.14,Sub,,0,0,0,,Abdullah, ayahan{\alpha&HFF&}da baginda.
+Dialogue: 0,0:00:24.14,0:00:24.19,Sub,,0,0,0,,Abdullah, ayahand{\alpha&HFF&}a baginda.
+Dialogue: 0,0:00:24.19,0:00:24.24,Sub,,0,0,0,,Abdullah, ayahanda{\alpha&HFF&} baginda.
+Dialogue: 0,0:00:24.24,0:00:24.34,Sub,,0,0,0,,Abdullah, ayahanda b{\alpha&HFF&}aginda.
+Dialogue: 0,0:00:24.34,0:00:24.39,Sub,,0,0,0,,Abdullah, ayahanda ba{\alpha&HFF&}ginda.
+Dialogue: 0,0:00:24.39,0:00:24.44,Sub,,0,0,0,,Abdullah, ayahanda bag{\alpha&HFF&}inda.
+Dialogue: 0,0:00:24.44,0:00:24.48,Sub,,0,0,0,,Abdullah, ayahanda bagi{\alpha&HFF&}nda.
+Dialogue: 0,0:00:24.48,0:00:24.53,Sub,,0,0,0,,Abdullah, ayahanda bagin{\alpha&HFF&}da.
+Dialogue: 0,0:00:24.53,0:00:24.58,Sub,,0,0,0,,Abdullah, ayahanda bagind{\alpha&HFF&}a.
+Dialogue: 0,0:00:24.58,0:00:24.63,Sub,,0,0,0,,Abdullah, ayahanda baginda{\alpha&HFF&}.
+Dialogue: 0,0:00:24.63,0:00:26.31,Sub,,0,0,0,,{\fad(0,180)}Abdullah, ayahanda baginda.
+Dialogue: 0,0:00:28.30,0:00:28.35,Sub,,0,0,0,,A{\alpha&HFF&}bdul Muttalib.
+Dialogue: 0,0:00:28.35,0:00:28.40,Sub,,0,0,0,,Ab{\alpha&HFF&}dul Muttalib.
+Dialogue: 0,0:00:28.40,0:00:28.45,Sub,,0,0,0,,Abd{\alpha&HFF&}ul Muttalib.
+Dialogue: 0,0:00:28.45,0:00:28.50,Sub,,0,0,0,,Abdu{\alpha&HFF&}l Muttalib.
+Dialogue: 0,0:00:28.50,0:00:28.55,Sub,,0,0,0,,Abdul{\alpha&HFF&} Muttalib.
+Dialogue: 0,0:00:28.55,0:00:28.65,Sub,,0,0,0,,Abdul M{\alpha&HFF&}uttalib.
+Dialogue: 0,0:00:28.65,0:00:28.70,Sub,,0,0,0,,Abdul Mu{\alpha&HFF&}ttalib.
+Dialogue: 0,0:00:28.70,0:00:28.75,Sub,,0,0,0,,Abdul Mut{\alpha&HFF&}talib.
+Dialogue: 0,0:00:28.75,0:00:28.80,Sub,,0,0,0,,Abdul Mutt{\alpha&HFF&}alib.
+Dialogue: 0,0:00:28.80,0:00:28.85,Sub,,0,0,0,,Abdul Mutta{\alpha&HFF&}lib.
+Dialogue: 0,0:00:28.85,0:00:28.90,Sub,,0,0,0,,Abdul Muttal{\alpha&HFF&}ib.
+Dialogue: 0,0:00:28.90,0:00:28.95,Sub,,0,0,0,,Abdul Muttali{\alpha&HFF&}b.
+Dialogue: 0,0:00:28.95,0:00:29.00,Sub,,0,0,0,,Abdul Muttalib{\alpha&HFF&}.
+Dialogue: 0,0:00:29.00,0:00:30.84,Sub,,0,0,0,,{\fad(0,180)}Abdul Muttalib.
+Dialogue: 0,0:00:31.20,0:00:31.26,Sub,,0,0,0,,H{\alpha&HFF&}asyim.
+Dialogue: 0,0:00:31.26,0:00:31.31,Sub,,0,0,0,,Ha{\alpha&HFF&}syim.
+Dialogue: 0,0:00:31.31,0:00:31.37,Sub,,0,0,0,,Has{\alpha&HFF&}yim.
+Dialogue: 0,0:00:31.37,0:00:31.43,Sub,,0,0,0,,Hasy{\alpha&HFF&}im.
+Dialogue: 0,0:00:31.43,0:00:31.49,Sub,,0,0,0,,Hasyi{\alpha&HFF&}m.
+Dialogue: 0,0:00:31.49,0:00:31.54,Sub,,0,0,0,,Hasyim{\alpha&HFF&}.
+Dialogue: 0,0:00:31.54,0:00:33.23,Sub,,0,0,0,,{\fad(0,180)}Hasyim.
+Dialogue: 0,0:00:34.10,0:00:34.15,Sub,,0,0,0,,A{\alpha&HFF&}bdu Manaf.
+Dialogue: 0,0:00:34.15,0:00:34.20,Sub,,0,0,0,,Ab{\alpha&HFF&}du Manaf.
+Dialogue: 0,0:00:34.20,0:00:34.25,Sub,,0,0,0,,Abd{\alpha&HFF&}u Manaf.
+Dialogue: 0,0:00:34.25,0:00:34.30,Sub,,0,0,0,,Abdu{\alpha&HFF&} Manaf.
+Dialogue: 0,0:00:34.30,0:00:34.40,Sub,,0,0,0,,Abdu M{\alpha&HFF&}anaf.
+Dialogue: 0,0:00:34.40,0:00:34.45,Sub,,0,0,0,,Abdu Ma{\alpha&HFF&}naf.
+Dialogue: 0,0:00:34.45,0:00:34.50,Sub,,0,0,0,,Abdu Man{\alpha&HFF&}af.
+Dialogue: 0,0:00:34.50,0:00:34.55,Sub,,0,0,0,,Abdu Mana{\alpha&HFF&}f.
+Dialogue: 0,0:00:34.55,0:00:34.60,Sub,,0,0,0,,Abdu Manaf{\alpha&HFF&}.
+Dialogue: 0,0:00:34.60,0:00:36.75,Sub,,0,0,0,,{\fad(0,180)}Abdu Manaf.
+Dialogue: 0,0:00:37.00,0:00:37.07,Sub,,0,0,0,,Q{\alpha&HFF&}usai.
+Dialogue: 0,0:00:37.07,0:00:37.13,Sub,,0,0,0,,Qu{\alpha&HFF&}sai.
+Dialogue: 0,0:00:37.13,0:00:37.20,Sub,,0,0,0,,Qus{\alpha&HFF&}ai.
+Dialogue: 0,0:00:37.20,0:00:37.27,Sub,,0,0,0,,Qusa{\alpha&HFF&}i.
+Dialogue: 0,0:00:37.27,0:00:37.33,Sub,,0,0,0,,Qusai{\alpha&HFF&}.
+Dialogue: 0,0:00:37.33,0:00:39.04,Sub,,0,0,0,,{\fad(0,180)}Qusai.
+Dialogue: 0,0:00:39.90,0:00:39.97,Sub,,0,0,0,,K{\alpha&HFF&}ilab.
+Dialogue: 0,0:00:39.97,0:00:40.03,Sub,,0,0,0,,Ki{\alpha&HFF&}lab.
+Dialogue: 0,0:00:40.03,0:00:40.10,Sub,,0,0,0,,Kil{\alpha&HFF&}ab.
+Dialogue: 0,0:00:40.10,0:00:40.17,Sub,,0,0,0,,Kila{\alpha&HFF&}b.
+Dialogue: 0,0:00:40.17,0:00:40.23,Sub,,0,0,0,,Kilab{\alpha&HFF&}.
+Dialogue: 0,0:00:40.23,0:00:41.90,Sub,,0,0,0,,{\fad(0,180)}Kilab.
+Dialogue: 0,0:00:42.80,0:00:42.86,Sub,,0,0,0,,M{\alpha&HFF&}urrah.
+Dialogue: 0,0:00:42.86,0:00:42.91,Sub,,0,0,0,,Mu{\alpha&HFF&}rrah.
+Dialogue: 0,0:00:42.91,0:00:42.97,Sub,,0,0,0,,Mur{\alpha&HFF&}rah.
+Dialogue: 0,0:00:42.97,0:00:43.03,Sub,,0,0,0,,Murr{\alpha&HFF&}ah.
+Dialogue: 0,0:00:43.03,0:00:43.09,Sub,,0,0,0,,Murra{\alpha&HFF&}h.
+Dialogue: 0,0:00:43.09,0:00:43.14,Sub,,0,0,0,,Murrah{\alpha&HFF&}.
+Dialogue: 0,0:00:43.14,0:00:44.78,Sub,,0,0,0,,{\fad(0,180)}Murrah.
+Dialogue: 0,0:00:45.20,0:00:45.27,Sub,,0,0,0,,K{\alpha&HFF&}a'ab.
+Dialogue: 0,0:00:45.27,0:00:45.33,Sub,,0,0,0,,Ka{\alpha&HFF&}'ab.
+Dialogue: 0,0:00:45.33,0:00:45.40,Sub,,0,0,0,,Ka'{\alpha&HFF&}ab.
+Dialogue: 0,0:00:45.40,0:00:45.47,Sub,,0,0,0,,Ka'a{\alpha&HFF&}b.
+Dialogue: 0,0:00:45.47,0:00:45.53,Sub,,0,0,0,,Ka'ab{\alpha&HFF&}.
+Dialogue: 0,0:00:45.53,0:00:47.18,Sub,,0,0,0,,{\fad(0,180)}Ka'ab.
+Dialogue: 0,0:00:47.60,0:00:47.67,Sub,,0,0,0,,L{\alpha&HFF&}u'ai.
+Dialogue: 0,0:00:47.67,0:00:47.73,Sub,,0,0,0,,Lu{\alpha&HFF&}'ai.
+Dialogue: 0,0:00:47.73,0:00:47.80,Sub,,0,0,0,,Lu'{\alpha&HFF&}ai.
+Dialogue: 0,0:00:47.80,0:00:47.87,Sub,,0,0,0,,Lu'a{\alpha&HFF&}i.
+Dialogue: 0,0:00:47.87,0:00:47.93,Sub,,0,0,0,,Lu'ai{\alpha&HFF&}.
+Dialogue: 0,0:00:47.93,0:00:49.48,Sub,,0,0,0,,{\fad(0,180)}Lu'ai.
+Dialogue: 0,0:00:50.00,0:00:50.06,Sub,,0,0,0,,G{\alpha&HFF&}halib.
+Dialogue: 0,0:00:50.06,0:00:50.11,Sub,,0,0,0,,Gh{\alpha&HFF&}alib.
+Dialogue: 0,0:00:50.11,0:00:50.17,Sub,,0,0,0,,Gha{\alpha&HFF&}lib.
+Dialogue: 0,0:00:50.17,0:00:50.23,Sub,,0,0,0,,Ghal{\alpha&HFF&}ib.
+Dialogue: 0,0:00:50.23,0:00:50.29,Sub,,0,0,0,,Ghali{\alpha&HFF&}b.
+Dialogue: 0,0:00:50.29,0:00:50.34,Sub,,0,0,0,,Ghalib{\alpha&HFF&}.
+Dialogue: 0,0:00:50.34,0:00:51.97,Sub,,0,0,0,,{\fad(0,180)}Ghalib.
+Dialogue: 0,0:00:52.40,0:00:52.45,Sub,,0,0,0,,F{\alpha&HFF&}ihr, digelar Quraisy.
+Dialogue: 0,0:00:52.45,0:00:52.50,Sub,,0,0,0,,Fi{\alpha&HFF&}hr, digelar Quraisy.
+Dialogue: 0,0:00:52.50,0:00:52.55,Sub,,0,0,0,,Fih{\alpha&HFF&}r, digelar Quraisy.
+Dialogue: 0,0:00:52.55,0:00:52.60,Sub,,0,0,0,,Fihr{\alpha&HFF&}, digelar Quraisy.
+Dialogue: 0,0:00:52.60,0:00:52.65,Sub,,0,0,0,,Fihr,{\alpha&HFF&} digelar Quraisy.
+Dialogue: 0,0:00:52.65,0:00:52.75,Sub,,0,0,0,,Fihr, d{\alpha&HFF&}igelar Quraisy.
+Dialogue: 0,0:00:52.75,0:00:52.80,Sub,,0,0,0,,Fihr, di{\alpha&HFF&}gelar Quraisy.
+Dialogue: 0,0:00:52.80,0:00:52.85,Sub,,0,0,0,,Fihr, dig{\alpha&HFF&}elar Quraisy.
+Dialogue: 0,0:00:52.85,0:00:52.90,Sub,,0,0,0,,Fihr, dige{\alpha&HFF&}lar Quraisy.
+Dialogue: 0,0:00:52.90,0:00:52.95,Sub,,0,0,0,,Fihr, digel{\alpha&HFF&}ar Quraisy.
+Dialogue: 0,0:00:52.95,0:00:53.00,Sub,,0,0,0,,Fihr, digela{\alpha&HFF&}r Quraisy.
+Dialogue: 0,0:00:53.00,0:00:53.05,Sub,,0,0,0,,Fihr, digelar{\alpha&HFF&} Quraisy.
+Dialogue: 0,0:00:53.05,0:00:53.15,Sub,,0,0,0,,Fihr, digelar Q{\alpha&HFF&}uraisy.
+Dialogue: 0,0:00:53.15,0:00:53.20,Sub,,0,0,0,,Fihr, digelar Qu{\alpha&HFF&}raisy.
+Dialogue: 0,0:00:53.20,0:00:53.25,Sub,,0,0,0,,Fihr, digelar Qur{\alpha&HFF&}aisy.
+Dialogue: 0,0:00:53.25,0:00:53.30,Sub,,0,0,0,,Fihr, digelar Qura{\alpha&HFF&}isy.
+Dialogue: 0,0:00:53.30,0:00:53.35,Sub,,0,0,0,,Fihr, digelar Qurai{\alpha&HFF&}sy.
+Dialogue: 0,0:00:53.35,0:00:53.40,Sub,,0,0,0,,Fihr, digelar Qurais{\alpha&HFF&}y.
+Dialogue: 0,0:00:53.40,0:00:53.45,Sub,,0,0,0,,Fihr, digelar Quraisy{\alpha&HFF&}.
+Dialogue: 0,0:00:53.45,0:00:55.44,Sub,,0,0,0,,{\fad(0,180)}Fihr, digelar Quraisy.
+Dialogue: 0,0:00:55.43,0:00:55.50,Sub,,0,0,0,,M{\alpha&HFF&}alik.
+Dialogue: 0,0:00:55.50,0:00:55.57,Sub,,0,0,0,,Ma{\alpha&HFF&}lik.
+Dialogue: 0,0:00:55.57,0:00:55.63,Sub,,0,0,0,,Mal{\alpha&HFF&}ik.
+Dialogue: 0,0:00:55.63,0:00:55.70,Sub,,0,0,0,,Mali{\alpha&HFF&}k.
+Dialogue: 0,0:00:55.70,0:00:55.77,Sub,,0,0,0,,Malik{\alpha&HFF&}.
+Dialogue: 0,0:00:55.77,0:00:57.50,Sub,,0,0,0,,{\fad(0,180)}Malik.
+Dialogue: 0,0:00:57.83,0:00:57.88,Sub,,0,0,0,,A{\alpha&HFF&}n-Nadhr.
+Dialogue: 0,0:00:57.88,0:00:57.93,Sub,,0,0,0,,An{\alpha&HFF&}-Nadhr.
+Dialogue: 0,0:00:57.93,0:00:57.98,Sub,,0,0,0,,An-{\alpha&HFF&}Nadhr.
+Dialogue: 0,0:00:57.98,0:00:58.03,Sub,,0,0,0,,An-N{\alpha&HFF&}adhr.
+Dialogue: 0,0:00:58.03,0:00:58.08,Sub,,0,0,0,,An-Na{\alpha&HFF&}dhr.
+Dialogue: 0,0:00:58.08,0:00:58.13,Sub,,0,0,0,,An-Nad{\alpha&HFF&}hr.
+Dialogue: 0,0:00:58.13,0:00:58.18,Sub,,0,0,0,,An-Nadh{\alpha&HFF&}r.
+Dialogue: 0,0:00:58.18,0:00:58.23,Sub,,0,0,0,,An-Nadhr{\alpha&HFF&}.
+Dialogue: 0,0:00:58.23,0:01:00.01,Sub,,0,0,0,,{\fad(0,180)}An-Nadhr.
+Dialogue: 0,0:01:00.73,0:01:00.78,Sub,,0,0,0,,K{\alpha&HFF&}inanah.
+Dialogue: 0,0:01:00.78,0:01:00.83,Sub,,0,0,0,,Ki{\alpha&HFF&}nanah.
+Dialogue: 0,0:01:00.83,0:01:00.88,Sub,,0,0,0,,Kin{\alpha&HFF&}anah.
+Dialogue: 0,0:01:00.88,0:01:00.93,Sub,,0,0,0,,Kina{\alpha&HFF&}nah.
+Dialogue: 0,0:01:00.93,0:01:00.98,Sub,,0,0,0,,Kinan{\alpha&HFF&}ah.
+Dialogue: 0,0:01:00.98,0:01:01.03,Sub,,0,0,0,,Kinana{\alpha&HFF&}h.
+Dialogue: 0,0:01:01.03,0:01:01.08,Sub,,0,0,0,,Kinanah{\alpha&HFF&}.
+Dialogue: 0,0:01:01.08,0:01:02.83,Sub,,0,0,0,,{\fad(0,180)}Kinanah.
+Dialogue: 0,0:01:03.13,0:01:03.18,Sub,,0,0,0,,K{\alpha&HFF&}huzaimah.
+Dialogue: 0,0:01:03.18,0:01:03.23,Sub,,0,0,0,,Kh{\alpha&HFF&}uzaimah.
+Dialogue: 0,0:01:03.23,0:01:03.28,Sub,,0,0,0,,Khu{\alpha&HFF&}zaimah.
+Dialogue: 0,0:01:03.28,0:01:03.33,Sub,,0,0,0,,Khuz{\alpha&HFF&}aimah.
+Dialogue: 0,0:01:03.33,0:01:03.38,Sub,,0,0,0,,Khuza{\alpha&HFF&}imah.
+Dialogue: 0,0:01:03.38,0:01:03.43,Sub,,0,0,0,,Khuzai{\alpha&HFF&}mah.
+Dialogue: 0,0:01:03.43,0:01:03.48,Sub,,0,0,0,,Khuzaim{\alpha&HFF&}ah.
+Dialogue: 0,0:01:03.48,0:01:03.53,Sub,,0,0,0,,Khuzaima{\alpha&HFF&}h.
+Dialogue: 0,0:01:03.53,0:01:03.58,Sub,,0,0,0,,Khuzaimah{\alpha&HFF&}.
+Dialogue: 0,0:01:03.58,0:01:05.25,Sub,,0,0,0,,{\fad(0,180)}Khuzaimah.
+Dialogue: 0,0:01:05.53,0:01:05.58,Sub,,0,0,0,,M{\alpha&HFF&}udrikah.
+Dialogue: 0,0:01:05.58,0:01:05.63,Sub,,0,0,0,,Mu{\alpha&HFF&}drikah.
+Dialogue: 0,0:01:05.63,0:01:05.68,Sub,,0,0,0,,Mud{\alpha&HFF&}rikah.
+Dialogue: 0,0:01:05.68,0:01:05.73,Sub,,0,0,0,,Mudr{\alpha&HFF&}ikah.
+Dialogue: 0,0:01:05.73,0:01:05.78,Sub,,0,0,0,,Mudri{\alpha&HFF&}kah.
+Dialogue: 0,0:01:05.78,0:01:05.83,Sub,,0,0,0,,Mudrik{\alpha&HFF&}ah.
+Dialogue: 0,0:01:05.83,0:01:05.88,Sub,,0,0,0,,Mudrika{\alpha&HFF&}h.
+Dialogue: 0,0:01:05.88,0:01:05.93,Sub,,0,0,0,,Mudrikah{\alpha&HFF&}.
+Dialogue: 0,0:01:05.93,0:01:07.68,Sub,,0,0,0,,{\fad(0,180)}Mudrikah.
+Dialogue: 0,0:01:08.43,0:01:08.50,Sub,,0,0,0,,I{\alpha&HFF&}lyas.
+Dialogue: 0,0:01:08.50,0:01:08.57,Sub,,0,0,0,,Il{\alpha&HFF&}yas.
+Dialogue: 0,0:01:08.57,0:01:08.63,Sub,,0,0,0,,Ily{\alpha&HFF&}as.
+Dialogue: 0,0:01:08.63,0:01:08.70,Sub,,0,0,0,,Ilya{\alpha&HFF&}s.
+Dialogue: 0,0:01:08.70,0:01:08.77,Sub,,0,0,0,,Ilyas{\alpha&HFF&}.
+Dialogue: 0,0:01:08.77,0:01:10.61,Sub,,0,0,0,,{\fad(0,180)}Ilyas.
+Dialogue: 0,0:01:11.33,0:01:11.39,Sub,,0,0,0,,M{\alpha&HFF&}udhar.
+Dialogue: 0,0:01:11.39,0:01:11.45,Sub,,0,0,0,,Mu{\alpha&HFF&}dhar.
+Dialogue: 0,0:01:11.45,0:01:11.50,Sub,,0,0,0,,Mud{\alpha&HFF&}har.
+Dialogue: 0,0:01:11.50,0:01:11.56,Sub,,0,0,0,,Mudh{\alpha&HFF&}ar.
+Dialogue: 0,0:01:11.56,0:01:11.62,Sub,,0,0,0,,Mudha{\alpha&HFF&}r.
+Dialogue: 0,0:01:11.62,0:01:11.68,Sub,,0,0,0,,Mudhar{\alpha&HFF&}.
+Dialogue: 0,0:01:11.68,0:01:13.41,Sub,,0,0,0,,{\fad(0,180)}Mudhar.
+Dialogue: 0,0:01:13.73,0:01:13.80,Sub,,0,0,0,,N{\alpha&HFF&}izar.
+Dialogue: 0,0:01:13.80,0:01:13.87,Sub,,0,0,0,,Ni{\alpha&HFF&}zar.
+Dialogue: 0,0:01:13.87,0:01:13.93,Sub,,0,0,0,,Niz{\alpha&HFF&}ar.
+Dialogue: 0,0:01:13.93,0:01:14.00,Sub,,0,0,0,,Niza{\alpha&HFF&}r.
+Dialogue: 0,0:01:14.00,0:01:14.07,Sub,,0,0,0,,Nizar{\alpha&HFF&}.
+Dialogue: 0,0:01:14.07,0:01:15.85,Sub,,0,0,0,,{\fad(0,180)}Nizar.
+Dialogue: 0,0:01:16.13,0:01:16.20,Sub,,0,0,0,,M{\alpha&HFF&}a'ad.
+Dialogue: 0,0:01:16.20,0:01:16.27,Sub,,0,0,0,,Ma{\alpha&HFF&}'ad.
+Dialogue: 0,0:01:16.27,0:01:16.33,Sub,,0,0,0,,Ma'{\alpha&HFF&}ad.
+Dialogue: 0,0:01:16.33,0:01:16.40,Sub,,0,0,0,,Ma'a{\alpha&HFF&}d.
+Dialogue: 0,0:01:16.40,0:01:16.47,Sub,,0,0,0,,Ma'ad{\alpha&HFF&}.
+Dialogue: 0,0:01:16.47,0:01:18.14,Sub,,0,0,0,,{\fad(0,180)}Ma'ad.
+Dialogue: 0,0:01:18.53,0:01:18.58,Sub,,0,0,0,,A{\alpha&HFF&}dnan. Nasab hingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:18.58,0:01:18.63,Sub,,0,0,0,,Ad{\alpha&HFF&}nan. Nasab hingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:18.63,0:01:18.68,Sub,,0,0,0,,Adn{\alpha&HFF&}an. Nasab hingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:18.68,0:01:18.73,Sub,,0,0,0,,Adna{\alpha&HFF&}n. Nasab hingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:18.73,0:01:18.78,Sub,,0,0,0,,Adnan{\alpha&HFF&}. Nasab hingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:18.78,0:01:18.83,Sub,,0,0,0,,Adnan.{\alpha&HFF&} Nasab hingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:18.83,0:01:18.93,Sub,,0,0,0,,Adnan. N{\alpha&HFF&}asab hingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:18.93,0:01:18.98,Sub,,0,0,0,,Adnan. Na{\alpha&HFF&}sab hingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:18.98,0:01:19.03,Sub,,0,0,0,,Adnan. Nas{\alpha&HFF&}ab hingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:19.03,0:01:19.08,Sub,,0,0,0,,Adnan. Nasa{\alpha&HFF&}b hingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:19.08,0:01:19.13,Sub,,0,0,0,,Adnan. Nasab{\alpha&HFF&} hingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:19.13,0:01:19.23,Sub,,0,0,0,,Adnan. Nasab h{\alpha&HFF&}ingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:19.23,0:01:19.28,Sub,,0,0,0,,Adnan. Nasab hi{\alpha&HFF&}ngga Adnan disepakati para ulama.
+Dialogue: 0,0:01:19.28,0:01:19.33,Sub,,0,0,0,,Adnan. Nasab hin{\alpha&HFF&}gga Adnan disepakati para ulama.
+Dialogue: 0,0:01:19.33,0:01:19.38,Sub,,0,0,0,,Adnan. Nasab hing{\alpha&HFF&}ga Adnan disepakati para ulama.
+Dialogue: 0,0:01:19.38,0:01:19.43,Sub,,0,0,0,,Adnan. Nasab hingg{\alpha&HFF&}a Adnan disepakati para ulama.
+Dialogue: 0,0:01:19.43,0:01:19.48,Sub,,0,0,0,,Adnan. Nasab hingga{\alpha&HFF&} Adnan disepakati para ulama.
+Dialogue: 0,0:01:19.48,0:01:19.58,Sub,,0,0,0,,Adnan. Nasab hingga A{\alpha&HFF&}dnan disepakati para ulama.
+Dialogue: 0,0:01:19.58,0:01:19.63,Sub,,0,0,0,,Adnan. Nasab hingga Ad{\alpha&HFF&}nan disepakati para ulama.
+Dialogue: 0,0:01:19.63,0:01:19.68,Sub,,0,0,0,,Adnan. Nasab hingga Adn{\alpha&HFF&}an disepakati para ulama.
+Dialogue: 0,0:01:19.68,0:01:19.73,Sub,,0,0,0,,Adnan. Nasab hingga Adna{\alpha&HFF&}n disepakati para ulama.
+Dialogue: 0,0:01:19.73,0:01:19.78,Sub,,0,0,0,,Adnan. Nasab hingga Adnan{\alpha&HFF&} disepakati para ulama.
+Dialogue: 0,0:01:19.78,0:01:19.88,Sub,,0,0,0,,Adnan. Nasab hingga Adnan d{\alpha&HFF&}isepakati para ulama.
+Dialogue: 0,0:01:19.88,0:01:19.93,Sub,,0,0,0,,Adnan. Nasab hingga Adnan di{\alpha&HFF&}sepakati para ulama.
+Dialogue: 0,0:01:19.93,0:01:19.98,Sub,,0,0,0,,Adnan. Nasab hingga Adnan dis{\alpha&HFF&}epakati para ulama.
+Dialogue: 0,0:01:19.98,0:01:20.03,Sub,,0,0,0,,Adnan. Nasab hingga Adnan dise{\alpha&HFF&}pakati para ulama.
+Dialogue: 0,0:01:20.03,0:01:20.08,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disep{\alpha&HFF&}akati para ulama.
+Dialogue: 0,0:01:20.08,0:01:20.13,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepa{\alpha&HFF&}kati para ulama.
+Dialogue: 0,0:01:20.13,0:01:20.18,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepak{\alpha&HFF&}ati para ulama.
+Dialogue: 0,0:01:20.18,0:01:20.23,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepaka{\alpha&HFF&}ti para ulama.
+Dialogue: 0,0:01:20.23,0:01:20.28,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepakat{\alpha&HFF&}i para ulama.
+Dialogue: 0,0:01:20.28,0:01:20.33,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepakati{\alpha&HFF&} para ulama.
+Dialogue: 0,0:01:20.33,0:01:20.43,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepakati p{\alpha&HFF&}ara ulama.
+Dialogue: 0,0:01:20.43,0:01:20.48,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepakati pa{\alpha&HFF&}ra ulama.
+Dialogue: 0,0:01:20.48,0:01:20.53,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepakati par{\alpha&HFF&}a ulama.
+Dialogue: 0,0:01:20.53,0:01:20.58,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepakati para{\alpha&HFF&} ulama.
+Dialogue: 0,0:01:20.58,0:01:20.68,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepakati para u{\alpha&HFF&}lama.
+Dialogue: 0,0:01:20.68,0:01:20.73,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepakati para ul{\alpha&HFF&}ama.
+Dialogue: 0,0:01:20.73,0:01:20.78,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepakati para ula{\alpha&HFF&}ma.
+Dialogue: 0,0:01:20.78,0:01:20.83,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepakati para ulam{\alpha&HFF&}a.
+Dialogue: 0,0:01:20.83,0:01:20.88,Sub,,0,0,0,,Adnan. Nasab hingga Adnan disepakati para ulama{\alpha&HFF&}.
+Dialogue: 0,0:01:20.88,0:01:22.68,Sub,,0,0,0,,{\fad(0,180)}Adnan. Nasab hingga Adnan disepakati para ulama.
+Dialogue: 0,0:01:22.67,0:01:22.77,Sub,,0,0,0,,U{\alpha&HFF&}dd.
+Dialogue: 0,0:01:22.77,0:01:22.87,Sub,,0,0,0,,Ud{\alpha&HFF&}d.
+Dialogue: 0,0:01:22.87,0:01:22.97,Sub,,0,0,0,,Udd{\alpha&HFF&}.
+Dialogue: 0,0:01:22.97,0:01:24.59,Sub,,0,0,0,,{\fad(0,180)}Udd.
+Dialogue: 0,0:01:25.07,0:01:25.12,Sub,,0,0,0,,M{\alpha&HFF&}uqawwam.
+Dialogue: 0,0:01:25.12,0:01:25.17,Sub,,0,0,0,,Mu{\alpha&HFF&}qawwam.
+Dialogue: 0,0:01:25.17,0:01:25.22,Sub,,0,0,0,,Muq{\alpha&HFF&}awwam.
+Dialogue: 0,0:01:25.22,0:01:25.27,Sub,,0,0,0,,Muqa{\alpha&HFF&}wwam.
+Dialogue: 0,0:01:25.27,0:01:25.32,Sub,,0,0,0,,Muqaw{\alpha&HFF&}wam.
+Dialogue: 0,0:01:25.32,0:01:25.37,Sub,,0,0,0,,Muqaww{\alpha&HFF&}am.
+Dialogue: 0,0:01:25.37,0:01:25.42,Sub,,0,0,0,,Muqawwa{\alpha&HFF&}m.
+Dialogue: 0,0:01:25.42,0:01:25.47,Sub,,0,0,0,,Muqawwam{\alpha&HFF&}.
+Dialogue: 0,0:01:25.47,0:01:27.29,Sub,,0,0,0,,{\fad(0,180)}Muqawwam.
+Dialogue: 0,0:01:27.47,0:01:27.53,Sub,,0,0,0,,N{\alpha&HFF&}ahur.
+Dialogue: 0,0:01:27.53,0:01:27.60,Sub,,0,0,0,,Na{\alpha&HFF&}hur.
+Dialogue: 0,0:01:27.60,0:01:27.67,Sub,,0,0,0,,Nah{\alpha&HFF&}ur.
+Dialogue: 0,0:01:27.67,0:01:27.73,Sub,,0,0,0,,Nahu{\alpha&HFF&}r.
+Dialogue: 0,0:01:27.73,0:01:27.80,Sub,,0,0,0,,Nahur{\alpha&HFF&}.
+Dialogue: 0,0:01:27.80,0:01:29.52,Sub,,0,0,0,,{\fad(0,180)}Nahur.
+Dialogue: 0,0:01:29.87,0:01:29.92,Sub,,0,0,0,,T{\alpha&HFF&}airah.
+Dialogue: 0,0:01:29.92,0:01:29.98,Sub,,0,0,0,,Ta{\alpha&HFF&}irah.
+Dialogue: 0,0:01:29.98,0:01:30.04,Sub,,0,0,0,,Tai{\alpha&HFF&}rah.
+Dialogue: 0,0:01:30.04,0:01:30.10,Sub,,0,0,0,,Tair{\alpha&HFF&}ah.
+Dialogue: 0,0:01:30.10,0:01:30.15,Sub,,0,0,0,,Taira{\alpha&HFF&}h.
+Dialogue: 0,0:01:30.15,0:01:30.21,Sub,,0,0,0,,Tairah{\alpha&HFF&}.
+Dialogue: 0,0:01:30.21,0:01:31.84,Sub,,0,0,0,,{\fad(0,180)}Tairah.
+Dialogue: 0,0:01:32.27,0:01:32.32,Sub,,0,0,0,,Y{\alpha&HFF&}a'rub.
+Dialogue: 0,0:01:32.32,0:01:32.38,Sub,,0,0,0,,Ya{\alpha&HFF&}'rub.
+Dialogue: 0,0:01:32.38,0:01:32.44,Sub,,0,0,0,,Ya'{\alpha&HFF&}rub.
+Dialogue: 0,0:01:32.44,0:01:32.50,Sub,,0,0,0,,Ya'r{\alpha&HFF&}ub.
+Dialogue: 0,0:01:32.50,0:01:32.55,Sub,,0,0,0,,Ya'ru{\alpha&HFF&}b.
+Dialogue: 0,0:01:32.55,0:01:32.61,Sub,,0,0,0,,Ya'rub{\alpha&HFF&}.
+Dialogue: 0,0:01:32.61,0:01:34.30,Sub,,0,0,0,,{\fad(0,180)}Ya'rub.
+Dialogue: 0,0:01:34.67,0:01:34.72,Sub,,0,0,0,,Y{\alpha&HFF&}asyjub.
+Dialogue: 0,0:01:34.72,0:01:34.77,Sub,,0,0,0,,Ya{\alpha&HFF&}syjub.
+Dialogue: 0,0:01:34.77,0:01:34.82,Sub,,0,0,0,,Yas{\alpha&HFF&}yjub.
+Dialogue: 0,0:01:34.82,0:01:34.87,Sub,,0,0,0,,Yasy{\alpha&HFF&}jub.
+Dialogue: 0,0:01:34.87,0:01:34.92,Sub,,0,0,0,,Yasyj{\alpha&HFF&}ub.
+Dialogue: 0,0:01:34.92,0:01:34.97,Sub,,0,0,0,,Yasyju{\alpha&HFF&}b.
+Dialogue: 0,0:01:34.97,0:01:35.02,Sub,,0,0,0,,Yasyjub{\alpha&HFF&}.
+Dialogue: 0,0:01:35.02,0:01:36.88,Sub,,0,0,0,,{\fad(0,180)}Yasyjub.
+Dialogue: 0,0:01:37.07,0:01:37.13,Sub,,0,0,0,,N{\alpha&HFF&}abit.
+Dialogue: 0,0:01:37.13,0:01:37.20,Sub,,0,0,0,,Na{\alpha&HFF&}bit.
+Dialogue: 0,0:01:37.20,0:01:37.27,Sub,,0,0,0,,Nab{\alpha&HFF&}it.
+Dialogue: 0,0:01:37.27,0:01:37.33,Sub,,0,0,0,,Nabi{\alpha&HFF&}t.
+Dialogue: 0,0:01:37.33,0:01:37.40,Sub,,0,0,0,,Nabit{\alpha&HFF&}.
+Dialogue: 0,0:01:37.40,0:01:39.06,Sub,,0,0,0,,{\fad(0,180)}Nabit.
+Dialogue: 0,0:01:39.47,0:01:39.52,Sub,,0,0,0,,N{\alpha&HFF&}abi Ismail alaihissalam.
+Dialogue: 0,0:01:39.52,0:01:39.57,Sub,,0,0,0,,Na{\alpha&HFF&}bi Ismail alaihissalam.
+Dialogue: 0,0:01:39.57,0:01:39.62,Sub,,0,0,0,,Nab{\alpha&HFF&}i Ismail alaihissalam.
+Dialogue: 0,0:01:39.62,0:01:39.67,Sub,,0,0,0,,Nabi{\alpha&HFF&} Ismail alaihissalam.
+Dialogue: 0,0:01:39.67,0:01:39.77,Sub,,0,0,0,,Nabi I{\alpha&HFF&}smail alaihissalam.
+Dialogue: 0,0:01:39.77,0:01:39.82,Sub,,0,0,0,,Nabi Is{\alpha&HFF&}mail alaihissalam.
+Dialogue: 0,0:01:39.82,0:01:39.87,Sub,,0,0,0,,Nabi Ism{\alpha&HFF&}ail alaihissalam.
+Dialogue: 0,0:01:39.87,0:01:39.92,Sub,,0,0,0,,Nabi Isma{\alpha&HFF&}il alaihissalam.
+Dialogue: 0,0:01:39.92,0:01:39.97,Sub,,0,0,0,,Nabi Ismai{\alpha&HFF&}l alaihissalam.
+Dialogue: 0,0:01:39.97,0:01:40.02,Sub,,0,0,0,,Nabi Ismail{\alpha&HFF&} alaihissalam.
+Dialogue: 0,0:01:40.02,0:01:40.12,Sub,,0,0,0,,Nabi Ismail a{\alpha&HFF&}laihissalam.
+Dialogue: 0,0:01:40.12,0:01:40.17,Sub,,0,0,0,,Nabi Ismail al{\alpha&HFF&}aihissalam.
+Dialogue: 0,0:01:40.17,0:01:40.22,Sub,,0,0,0,,Nabi Ismail ala{\alpha&HFF&}ihissalam.
+Dialogue: 0,0:01:40.22,0:01:40.27,Sub,,0,0,0,,Nabi Ismail alai{\alpha&HFF&}hissalam.
+Dialogue: 0,0:01:40.27,0:01:40.32,Sub,,0,0,0,,Nabi Ismail alaih{\alpha&HFF&}issalam.
+Dialogue: 0,0:01:40.32,0:01:40.37,Sub,,0,0,0,,Nabi Ismail alaihi{\alpha&HFF&}ssalam.
+Dialogue: 0,0:01:40.37,0:01:40.42,Sub,,0,0,0,,Nabi Ismail alaihis{\alpha&HFF&}salam.
+Dialogue: 0,0:01:40.42,0:01:40.47,Sub,,0,0,0,,Nabi Ismail alaihiss{\alpha&HFF&}alam.
+Dialogue: 0,0:01:40.47,0:01:40.52,Sub,,0,0,0,,Nabi Ismail alaihissa{\alpha&HFF&}lam.
+Dialogue: 0,0:01:40.52,0:01:40.57,Sub,,0,0,0,,Nabi Ismail alaihissal{\alpha&HFF&}am.
+Dialogue: 0,0:01:40.57,0:01:40.62,Sub,,0,0,0,,Nabi Ismail alaihissala{\alpha&HFF&}m.
+Dialogue: 0,0:01:40.62,0:01:40.67,Sub,,0,0,0,,Nabi Ismail alaihissalam{\alpha&HFF&}.
+Dialogue: 0,0:01:40.67,0:01:43.01,Sub,,0,0,0,,{\fad(0,180)}Nabi Ismail alaihissalam.
+Dialogue: 0,0:01:45.73,0:01:45.78,Sub,,0,0,0,,N{\alpha&HFF&}abi Ibrahim alaihissalam, Khalilullah.
+Dialogue: 0,0:01:45.78,0:01:45.83,Sub,,0,0,0,,Na{\alpha&HFF&}bi Ibrahim alaihissalam, Khalilullah.
+Dialogue: 0,0:01:45.83,0:01:45.88,Sub,,0,0,0,,Nab{\alpha&HFF&}i Ibrahim alaihissalam, Khalilullah.
+Dialogue: 0,0:01:45.88,0:01:45.93,Sub,,0,0,0,,Nabi{\alpha&HFF&} Ibrahim alaihissalam, Khalilullah.
+Dialogue: 0,0:01:45.93,0:01:46.03,Sub,,0,0,0,,Nabi I{\alpha&HFF&}brahim alaihissalam, Khalilullah.
+Dialogue: 0,0:01:46.03,0:01:46.08,Sub,,0,0,0,,Nabi Ib{\alpha&HFF&}rahim alaihissalam, Khalilullah.
+Dialogue: 0,0:01:46.08,0:01:46.13,Sub,,0,0,0,,Nabi Ibr{\alpha&HFF&}ahim alaihissalam, Khalilullah.
+Dialogue: 0,0:01:46.13,0:01:46.18,Sub,,0,0,0,,Nabi Ibra{\alpha&HFF&}him alaihissalam, Khalilullah.
+Dialogue: 0,0:01:46.18,0:01:46.23,Sub,,0,0,0,,Nabi Ibrah{\alpha&HFF&}im alaihissalam, Khalilullah.
+Dialogue: 0,0:01:46.23,0:01:46.28,Sub,,0,0,0,,Nabi Ibrahi{\alpha&HFF&}m alaihissalam, Khalilullah.
+Dialogue: 0,0:01:46.28,0:01:46.33,Sub,,0,0,0,,Nabi Ibrahim{\alpha&HFF&} alaihissalam, Khalilullah.
+Dialogue: 0,0:01:46.33,0:01:46.43,Sub,,0,0,0,,Nabi Ibrahim a{\alpha&HFF&}laihissalam, Khalilullah.
+Dialogue: 0,0:01:46.43,0:01:46.48,Sub,,0,0,0,,Nabi Ibrahim al{\alpha&HFF&}aihissalam, Khalilullah.
+Dialogue: 0,0:01:46.48,0:01:46.53,Sub,,0,0,0,,Nabi Ibrahim ala{\alpha&HFF&}ihissalam, Khalilullah.
+Dialogue: 0,0:01:46.53,0:01:46.58,Sub,,0,0,0,,Nabi Ibrahim alai{\alpha&HFF&}hissalam, Khalilullah.
+Dialogue: 0,0:01:46.58,0:01:46.63,Sub,,0,0,0,,Nabi Ibrahim alaih{\alpha&HFF&}issalam, Khalilullah.
+Dialogue: 0,0:01:46.63,0:01:46.68,Sub,,0,0,0,,Nabi Ibrahim alaihi{\alpha&HFF&}ssalam, Khalilullah.
+Dialogue: 0,0:01:46.68,0:01:46.73,Sub,,0,0,0,,Nabi Ibrahim alaihis{\alpha&HFF&}salam, Khalilullah.
+Dialogue: 0,0:01:46.73,0:01:46.78,Sub,,0,0,0,,Nabi Ibrahim alaihiss{\alpha&HFF&}alam, Khalilullah.
+Dialogue: 0,0:01:46.78,0:01:46.83,Sub,,0,0,0,,Nabi Ibrahim alaihissa{\alpha&HFF&}lam, Khalilullah.
+Dialogue: 0,0:01:46.83,0:01:46.88,Sub,,0,0,0,,Nabi Ibrahim alaihissal{\alpha&HFF&}am, Khalilullah.
+Dialogue: 0,0:01:46.88,0:01:46.93,Sub,,0,0,0,,Nabi Ibrahim alaihissala{\alpha&HFF&}m, Khalilullah.
+Dialogue: 0,0:01:46.93,0:01:46.98,Sub,,0,0,0,,Nabi Ibrahim alaihissalam{\alpha&HFF&}, Khalilullah.
+Dialogue: 0,0:01:46.98,0:01:47.03,Sub,,0,0,0,,Nabi Ibrahim alaihissalam,{\alpha&HFF&} Khalilullah.
+Dialogue: 0,0:01:47.03,0:01:47.13,Sub,,0,0,0,,Nabi Ibrahim alaihissalam, K{\alpha&HFF&}halilullah.
+Dialogue: 0,0:01:47.13,0:01:47.18,Sub,,0,0,0,,Nabi Ibrahim alaihissalam, Kh{\alpha&HFF&}alilullah.
+Dialogue: 0,0:01:47.18,0:01:47.23,Sub,,0,0,0,,Nabi Ibrahim alaihissalam, Kha{\alpha&HFF&}lilullah.
+Dialogue: 0,0:01:47.23,0:01:47.28,Sub,,0,0,0,,Nabi Ibrahim alaihissalam, Khal{\alpha&HFF&}ilullah.
+Dialogue: 0,0:01:47.28,0:01:47.33,Sub,,0,0,0,,Nabi Ibrahim alaihissalam, Khali{\alpha&HFF&}lullah.
+Dialogue: 0,0:01:47.33,0:01:47.38,Sub,,0,0,0,,Nabi Ibrahim alaihissalam, Khalil{\alpha&HFF&}ullah.
+Dialogue: 0,0:01:47.38,0:01:47.43,Sub,,0,0,0,,Nabi Ibrahim alaihissalam, Khalilu{\alpha&HFF&}llah.
+Dialogue: 0,0:01:47.43,0:01:47.48,Sub,,0,0,0,,Nabi Ibrahim alaihissalam, Khalilul{\alpha&HFF&}lah.
+Dialogue: 0,0:01:47.48,0:01:47.53,Sub,,0,0,0,,Nabi Ibrahim alaihissalam, Khalilull{\alpha&HFF&}ah.
+Dialogue: 0,0:01:47.53,0:01:47.58,Sub,,0,0,0,,Nabi Ibrahim alaihissalam, Khalilulla{\alpha&HFF&}h.
+Dialogue: 0,0:01:47.58,0:01:47.63,Sub,,0,0,0,,Nabi Ibrahim alaihissalam, Khalilullah{\alpha&HFF&}.
+Dialogue: 0,0:01:47.63,0:01:48.84,Sub,,0,0,0,,{\fad(0,180)}Nabi Ibrahim alaihissalam, Khalilullah.
+Dialogue: 0,0:01:48.83,0:01:48.88,Sub,,0,0,0,,T{\alpha&HFF&}arah, dikenali juga sebagai Azar.
+Dialogue: 0,0:01:48.88,0:01:48.93,Sub,,0,0,0,,Ta{\alpha&HFF&}rah, dikenali juga sebagai Azar.
+Dialogue: 0,0:01:48.93,0:01:48.98,Sub,,0,0,0,,Tar{\alpha&HFF&}ah, dikenali juga sebagai Azar.
+Dialogue: 0,0:01:48.98,0:01:49.03,Sub,,0,0,0,,Tara{\alpha&HFF&}h, dikenali juga sebagai Azar.
+Dialogue: 0,0:01:49.03,0:01:49.08,Sub,,0,0,0,,Tarah{\alpha&HFF&}, dikenali juga sebagai Azar.
+Dialogue: 0,0:01:49.08,0:01:49.13,Sub,,0,0,0,,Tarah,{\alpha&HFF&} dikenali juga sebagai Azar.
+Dialogue: 0,0:01:49.13,0:01:49.23,Sub,,0,0,0,,Tarah, d{\alpha&HFF&}ikenali juga sebagai Azar.
+Dialogue: 0,0:01:49.23,0:01:49.28,Sub,,0,0,0,,Tarah, di{\alpha&HFF&}kenali juga sebagai Azar.
+Dialogue: 0,0:01:49.28,0:01:49.33,Sub,,0,0,0,,Tarah, dik{\alpha&HFF&}enali juga sebagai Azar.
+Dialogue: 0,0:01:49.33,0:01:49.38,Sub,,0,0,0,,Tarah, dike{\alpha&HFF&}nali juga sebagai Azar.
+Dialogue: 0,0:01:49.38,0:01:49.42,Sub,,0,0,0,,Tarah, diken{\alpha&HFF&}ali juga sebagai Azar.
+Dialogue: 0,0:01:49.42,0:01:49.47,Sub,,0,0,0,,Tarah, dikena{\alpha&HFF&}li juga sebagai Azar.
+Dialogue: 0,0:01:49.47,0:01:49.52,Sub,,0,0,0,,Tarah, dikenal{\alpha&HFF&}i juga sebagai Azar.
+Dialogue: 0,0:01:49.52,0:01:49.57,Sub,,0,0,0,,Tarah, dikenali{\alpha&HFF&} juga sebagai Azar.
+Dialogue: 0,0:01:49.57,0:01:49.67,Sub,,0,0,0,,Tarah, dikenali j{\alpha&HFF&}uga sebagai Azar.
+Dialogue: 0,0:01:49.67,0:01:49.72,Sub,,0,0,0,,Tarah, dikenali ju{\alpha&HFF&}ga sebagai Azar.
+Dialogue: 0,0:01:49.72,0:01:49.77,Sub,,0,0,0,,Tarah, dikenali jug{\alpha&HFF&}a sebagai Azar.
+Dialogue: 0,0:01:49.77,0:01:49.82,Sub,,0,0,0,,Tarah, dikenali juga{\alpha&HFF&} sebagai Azar.
+Dialogue: 0,0:01:49.82,0:01:49.92,Sub,,0,0,0,,Tarah, dikenali juga s{\alpha&HFF&}ebagai Azar.
+Dialogue: 0,0:01:49.92,0:01:49.97,Sub,,0,0,0,,Tarah, dikenali juga se{\alpha&HFF&}bagai Azar.
+Dialogue: 0,0:01:49.97,0:01:50.02,Sub,,0,0,0,,Tarah, dikenali juga seb{\alpha&HFF&}agai Azar.
+Dialogue: 0,0:01:50.02,0:01:50.07,Sub,,0,0,0,,Tarah, dikenali juga seba{\alpha&HFF&}gai Azar.
+Dialogue: 0,0:01:50.07,0:01:50.11,Sub,,0,0,0,,Tarah, dikenali juga sebag{\alpha&HFF&}ai Azar.
+Dialogue: 0,0:01:50.11,0:01:50.16,Sub,,0,0,0,,Tarah, dikenali juga sebaga{\alpha&HFF&}i Azar.
+Dialogue: 0,0:01:50.16,0:01:50.21,Sub,,0,0,0,,Tarah, dikenali juga sebagai{\alpha&HFF&} Azar.
+Dialogue: 0,0:01:50.21,0:01:50.31,Sub,,0,0,0,,Tarah, dikenali juga sebagai A{\alpha&HFF&}zar.
+Dialogue: 0,0:01:50.31,0:01:50.36,Sub,,0,0,0,,Tarah, dikenali juga sebagai Az{\alpha&HFF&}ar.
+Dialogue: 0,0:01:50.36,0:01:50.41,Sub,,0,0,0,,Tarah, dikenali juga sebagai Aza{\alpha&HFF&}r.
+Dialogue: 0,0:01:50.41,0:01:50.46,Sub,,0,0,0,,Tarah, dikenali juga sebagai Azar{\alpha&HFF&}.
+Dialogue: 0,0:01:50.46,0:01:51.74,Sub,,0,0,0,,{\fad(0,180)}Tarah, dikenali juga sebagai Azar.
+Dialogue: 0,0:01:51.73,0:01:51.80,Sub,,0,0,0,,N{\alpha&HFF&}ahur.
+Dialogue: 0,0:01:51.80,0:01:51.87,Sub,,0,0,0,,Na{\alpha&HFF&}hur.
+Dialogue: 0,0:01:51.87,0:01:51.93,Sub,,0,0,0,,Nah{\alpha&HFF&}ur.
+Dialogue: 0,0:01:51.93,0:01:52.00,Sub,,0,0,0,,Nahu{\alpha&HFF&}r.
+Dialogue: 0,0:01:52.00,0:01:52.07,Sub,,0,0,0,,Nahur{\alpha&HFF&}.
+Dialogue: 0,0:01:52.07,0:01:53.78,Sub,,0,0,0,,{\fad(0,180)}Nahur.
+Dialogue: 0,0:01:54.13,0:01:54.20,Sub,,0,0,0,,S{\alpha&HFF&}arug.
+Dialogue: 0,0:01:54.20,0:01:54.27,Sub,,0,0,0,,Sa{\alpha&HFF&}rug.
+Dialogue: 0,0:01:54.27,0:01:54.33,Sub,,0,0,0,,Sar{\alpha&HFF&}ug.
+Dialogue: 0,0:01:54.33,0:01:54.40,Sub,,0,0,0,,Saru{\alpha&HFF&}g.
+Dialogue: 0,0:01:54.40,0:01:54.47,Sub,,0,0,0,,Sarug{\alpha&HFF&}.
+Dialogue: 0,0:01:54.47,0:01:56.38,Sub,,0,0,0,,{\fad(0,180)}Sarug.
+Dialogue: 0,0:01:56.53,0:01:56.61,Sub,,0,0,0,,R{\alpha&HFF&}a'u.
+Dialogue: 0,0:01:56.61,0:01:56.69,Sub,,0,0,0,,Ra{\alpha&HFF&}'u.
+Dialogue: 0,0:01:56.69,0:01:56.77,Sub,,0,0,0,,Ra'{\alpha&HFF&}u.
+Dialogue: 0,0:01:56.77,0:01:56.85,Sub,,0,0,0,,Ra'u{\alpha&HFF&}.
+Dialogue: 0,0:01:56.85,0:01:58.47,Sub,,0,0,0,,{\fad(0,180)}Ra'u.
+Dialogue: 0,0:01:58.93,0:01:59.00,Sub,,0,0,0,,F{\alpha&HFF&}alij.
+Dialogue: 0,0:01:59.00,0:01:59.07,Sub,,0,0,0,,Fa{\alpha&HFF&}lij.
+Dialogue: 0,0:01:59.07,0:01:59.13,Sub,,0,0,0,,Fal{\alpha&HFF&}ij.
+Dialogue: 0,0:01:59.13,0:01:59.20,Sub,,0,0,0,,Fali{\alpha&HFF&}j.
+Dialogue: 0,0:01:59.20,0:01:59.27,Sub,,0,0,0,,Falij{\alpha&HFF&}.
+Dialogue: 0,0:01:59.27,0:02:00.98,Sub,,0,0,0,,{\fad(0,180)}Falij.
+Dialogue: 0,0:02:01.33,0:02:01.38,Sub,,0,0,0,,A{\alpha&HFF&}bir, Nabi Hud alaihissalam.
+Dialogue: 0,0:02:01.38,0:02:01.43,Sub,,0,0,0,,Ab{\alpha&HFF&}ir, Nabi Hud alaihissalam.
+Dialogue: 0,0:02:01.43,0:02:01.48,Sub,,0,0,0,,Abi{\alpha&HFF&}r, Nabi Hud alaihissalam.
+Dialogue: 0,0:02:01.48,0:02:01.53,Sub,,0,0,0,,Abir{\alpha&HFF&}, Nabi Hud alaihissalam.
+Dialogue: 0,0:02:01.53,0:02:01.58,Sub,,0,0,0,,Abir,{\alpha&HFF&} Nabi Hud alaihissalam.
+Dialogue: 0,0:02:01.58,0:02:01.68,Sub,,0,0,0,,Abir, N{\alpha&HFF&}abi Hud alaihissalam.
+Dialogue: 0,0:02:01.68,0:02:01.73,Sub,,0,0,0,,Abir, Na{\alpha&HFF&}bi Hud alaihissalam.
+Dialogue: 0,0:02:01.73,0:02:01.78,Sub,,0,0,0,,Abir, Nab{\alpha&HFF&}i Hud alaihissalam.
+Dialogue: 0,0:02:01.78,0:02:01.83,Sub,,0,0,0,,Abir, Nabi{\alpha&HFF&} Hud alaihissalam.
+Dialogue: 0,0:02:01.83,0:02:01.93,Sub,,0,0,0,,Abir, Nabi H{\alpha&HFF&}ud alaihissalam.
+Dialogue: 0,0:02:01.93,0:02:01.98,Sub,,0,0,0,,Abir, Nabi Hu{\alpha&HFF&}d alaihissalam.
+Dialogue: 0,0:02:01.98,0:02:02.03,Sub,,0,0,0,,Abir, Nabi Hud{\alpha&HFF&} alaihissalam.
+Dialogue: 0,0:02:02.03,0:02:02.13,Sub,,0,0,0,,Abir, Nabi Hud a{\alpha&HFF&}laihissalam.
+Dialogue: 0,0:02:02.13,0:02:02.18,Sub,,0,0,0,,Abir, Nabi Hud al{\alpha&HFF&}aihissalam.
+Dialogue: 0,0:02:02.18,0:02:02.23,Sub,,0,0,0,,Abir, Nabi Hud ala{\alpha&HFF&}ihissalam.
+Dialogue: 0,0:02:02.23,0:02:02.28,Sub,,0,0,0,,Abir, Nabi Hud alai{\alpha&HFF&}hissalam.
+Dialogue: 0,0:02:02.28,0:02:02.33,Sub,,0,0,0,,Abir, Nabi Hud alaih{\alpha&HFF&}issalam.
+Dialogue: 0,0:02:02.33,0:02:02.38,Sub,,0,0,0,,Abir, Nabi Hud alaihi{\alpha&HFF&}ssalam.
+Dialogue: 0,0:02:02.38,0:02:02.43,Sub,,0,0,0,,Abir, Nabi Hud alaihis{\alpha&HFF&}salam.
+Dialogue: 0,0:02:02.43,0:02:02.48,Sub,,0,0,0,,Abir, Nabi Hud alaihiss{\alpha&HFF&}alam.
+Dialogue: 0,0:02:02.48,0:02:02.53,Sub,,0,0,0,,Abir, Nabi Hud alaihissa{\alpha&HFF&}lam.
+Dialogue: 0,0:02:02.53,0:02:02.58,Sub,,0,0,0,,Abir, Nabi Hud alaihissal{\alpha&HFF&}am.
+Dialogue: 0,0:02:02.58,0:02:02.63,Sub,,0,0,0,,Abir, Nabi Hud alaihissala{\alpha&HFF&}m.
+Dialogue: 0,0:02:02.63,0:02:02.68,Sub,,0,0,0,,Abir, Nabi Hud alaihissalam{\alpha&HFF&}.
+Dialogue: 0,0:02:02.68,0:02:04.24,Sub,,0,0,0,,{\fad(0,180)}Abir, Nabi Hud alaihissalam.
+Dialogue: 0,0:02:04.23,0:02:04.29,Sub,,0,0,0,,S{\alpha&HFF&}yalih.
+Dialogue: 0,0:02:04.29,0:02:04.35,Sub,,0,0,0,,Sy{\alpha&HFF&}alih.
+Dialogue: 0,0:02:04.35,0:02:04.40,Sub,,0,0,0,,Sya{\alpha&HFF&}lih.
+Dialogue: 0,0:02:04.40,0:02:04.46,Sub,,0,0,0,,Syal{\alpha&HFF&}ih.
+Dialogue: 0,0:02:04.46,0:02:04.52,Sub,,0,0,0,,Syali{\alpha&HFF&}h.
+Dialogue: 0,0:02:04.52,0:02:04.58,Sub,,0,0,0,,Syalih{\alpha&HFF&}.
+Dialogue: 0,0:02:04.58,0:02:06.39,Sub,,0,0,0,,{\fad(0,180)}Syalih.
+Dialogue: 0,0:02:06.63,0:02:06.68,Sub,,0,0,0,,A{\alpha&HFF&}rfakhsyad.
+Dialogue: 0,0:02:06.68,0:02:06.73,Sub,,0,0,0,,Ar{\alpha&HFF&}fakhsyad.
+Dialogue: 0,0:02:06.73,0:02:06.78,Sub,,0,0,0,,Arf{\alpha&HFF&}akhsyad.
+Dialogue: 0,0:02:06.78,0:02:06.83,Sub,,0,0,0,,Arfa{\alpha&HFF&}khsyad.
+Dialogue: 0,0:02:06.83,0:02:06.88,Sub,,0,0,0,,Arfak{\alpha&HFF&}hsyad.
+Dialogue: 0,0:02:06.88,0:02:06.93,Sub,,0,0,0,,Arfakh{\alpha&HFF&}syad.
+Dialogue: 0,0:02:06.93,0:02:06.98,Sub,,0,0,0,,Arfakhs{\alpha&HFF&}yad.
+Dialogue: 0,0:02:06.98,0:02:07.03,Sub,,0,0,0,,Arfakhsy{\alpha&HFF&}ad.
+Dialogue: 0,0:02:07.03,0:02:07.08,Sub,,0,0,0,,Arfakhsya{\alpha&HFF&}d.
+Dialogue: 0,0:02:07.08,0:02:07.13,Sub,,0,0,0,,Arfakhsyad{\alpha&HFF&}.
+Dialogue: 0,0:02:07.13,0:02:09.04,Sub,,0,0,0,,{\fad(0,180)}Arfakhsyad.
+Dialogue: 0,0:02:09.03,0:02:09.13,Sub,,0,0,0,,S{\alpha&HFF&}am.
+Dialogue: 0,0:02:09.13,0:02:09.23,Sub,,0,0,0,,Sa{\alpha&HFF&}m.
+Dialogue: 0,0:02:09.23,0:02:09.33,Sub,,0,0,0,,Sam{\alpha&HFF&}.
+Dialogue: 0,0:02:09.33,0:02:11.15,Sub,,0,0,0,,{\fad(0,180)}Sam.
+Dialogue: 0,0:02:11.43,0:02:11.48,Sub,,0,0,0,,N{\alpha&HFF&}abi Nuh alaihissalam.
+Dialogue: 0,0:02:11.48,0:02:11.53,Sub,,0,0,0,,Na{\alpha&HFF&}bi Nuh alaihissalam.
+Dialogue: 0,0:02:11.53,0:02:11.58,Sub,,0,0,0,,Nab{\alpha&HFF&}i Nuh alaihissalam.
+Dialogue: 0,0:02:11.58,0:02:11.63,Sub,,0,0,0,,Nabi{\alpha&HFF&} Nuh alaihissalam.
+Dialogue: 0,0:02:11.63,0:02:11.73,Sub,,0,0,0,,Nabi N{\alpha&HFF&}uh alaihissalam.
+Dialogue: 0,0:02:11.73,0:02:11.78,Sub,,0,0,0,,Nabi Nu{\alpha&HFF&}h alaihissalam.
+Dialogue: 0,0:02:11.78,0:02:11.83,Sub,,0,0,0,,Nabi Nuh{\alpha&HFF&} alaihissalam.
+Dialogue: 0,0:02:11.83,0:02:11.93,Sub,,0,0,0,,Nabi Nuh a{\alpha&HFF&}laihissalam.
+Dialogue: 0,0:02:11.93,0:02:11.98,Sub,,0,0,0,,Nabi Nuh al{\alpha&HFF&}aihissalam.
+Dialogue: 0,0:02:11.98,0:02:12.03,Sub,,0,0,0,,Nabi Nuh ala{\alpha&HFF&}ihissalam.
+Dialogue: 0,0:02:12.03,0:02:12.08,Sub,,0,0,0,,Nabi Nuh alai{\alpha&HFF&}hissalam.
+Dialogue: 0,0:02:12.08,0:02:12.13,Sub,,0,0,0,,Nabi Nuh alaih{\alpha&HFF&}issalam.
+Dialogue: 0,0:02:12.13,0:02:12.18,Sub,,0,0,0,,Nabi Nuh alaihi{\alpha&HFF&}ssalam.
+Dialogue: 0,0:02:12.18,0:02:12.23,Sub,,0,0,0,,Nabi Nuh alaihis{\alpha&HFF&}salam.
+Dialogue: 0,0:02:12.23,0:02:12.28,Sub,,0,0,0,,Nabi Nuh alaihiss{\alpha&HFF&}alam.
+Dialogue: 0,0:02:12.28,0:02:12.33,Sub,,0,0,0,,Nabi Nuh alaihissa{\alpha&HFF&}lam.
+Dialogue: 0,0:02:12.33,0:02:12.38,Sub,,0,0,0,,Nabi Nuh alaihissal{\alpha&HFF&}am.
+Dialogue: 0,0:02:12.38,0:02:12.43,Sub,,0,0,0,,Nabi Nuh alaihissala{\alpha&HFF&}m.
+Dialogue: 0,0:02:12.43,0:02:12.48,Sub,,0,0,0,,Nabi Nuh alaihissalam{\alpha&HFF&}.
+Dialogue: 0,0:02:12.48,0:02:14.34,Sub,,0,0,0,,{\fad(0,180)}Nabi Nuh alaihissalam.
+Dialogue: 0,0:02:14.33,0:02:14.40,Sub,,0,0,0,,L{\alpha&HFF&}amik.
+Dialogue: 0,0:02:14.40,0:02:14.47,Sub,,0,0,0,,La{\alpha&HFF&}mik.
+Dialogue: 0,0:02:14.47,0:02:14.53,Sub,,0,0,0,,Lam{\alpha&HFF&}ik.
+Dialogue: 0,0:02:14.53,0:02:14.60,Sub,,0,0,0,,Lami{\alpha&HFF&}k.
+Dialogue: 0,0:02:14.60,0:02:14.67,Sub,,0,0,0,,Lamik{\alpha&HFF&}.
+Dialogue: 0,0:02:14.67,0:02:16.43,Sub,,0,0,0,,{\fad(0,180)}Lamik.
+Dialogue: 0,0:02:16.73,0:02:16.78,Sub,,0,0,0,,M{\alpha&HFF&}atusyalakh.
+Dialogue: 0,0:02:16.78,0:02:16.83,Sub,,0,0,0,,Ma{\alpha&HFF&}tusyalakh.
+Dialogue: 0,0:02:16.83,0:02:16.88,Sub,,0,0,0,,Mat{\alpha&HFF&}usyalakh.
+Dialogue: 0,0:02:16.88,0:02:16.93,Sub,,0,0,0,,Matu{\alpha&HFF&}syalakh.
+Dialogue: 0,0:02:16.93,0:02:16.98,Sub,,0,0,0,,Matus{\alpha&HFF&}yalakh.
+Dialogue: 0,0:02:16.98,0:02:17.03,Sub,,0,0,0,,Matusy{\alpha&HFF&}alakh.
+Dialogue: 0,0:02:17.03,0:02:17.08,Sub,,0,0,0,,Matusya{\alpha&HFF&}lakh.
+Dialogue: 0,0:02:17.08,0:02:17.13,Sub,,0,0,0,,Matusyal{\alpha&HFF&}akh.
+Dialogue: 0,0:02:17.13,0:02:17.18,Sub,,0,0,0,,Matusyala{\alpha&HFF&}kh.
+Dialogue: 0,0:02:17.18,0:02:17.23,Sub,,0,0,0,,Matusyalak{\alpha&HFF&}h.
+Dialogue: 0,0:02:17.23,0:02:17.28,Sub,,0,0,0,,Matusyalakh{\alpha&HFF&}.
+Dialogue: 0,0:02:17.28,0:02:19.13,Sub,,0,0,0,,{\fad(0,180)}Matusyalakh.
+Dialogue: 0,0:02:19.13,0:02:19.18,Sub,,0,0,0,,N{\alpha&HFF&}abi Idris alaihissalam.
+Dialogue: 0,0:02:19.18,0:02:19.23,Sub,,0,0,0,,Na{\alpha&HFF&}bi Idris alaihissalam.
+Dialogue: 0,0:02:19.23,0:02:19.28,Sub,,0,0,0,,Nab{\alpha&HFF&}i Idris alaihissalam.
+Dialogue: 0,0:02:19.28,0:02:19.33,Sub,,0,0,0,,Nabi{\alpha&HFF&} Idris alaihissalam.
+Dialogue: 0,0:02:19.33,0:02:19.43,Sub,,0,0,0,,Nabi I{\alpha&HFF&}dris alaihissalam.
+Dialogue: 0,0:02:19.43,0:02:19.48,Sub,,0,0,0,,Nabi Id{\alpha&HFF&}ris alaihissalam.
+Dialogue: 0,0:02:19.48,0:02:19.53,Sub,,0,0,0,,Nabi Idr{\alpha&HFF&}is alaihissalam.
+Dialogue: 0,0:02:19.53,0:02:19.58,Sub,,0,0,0,,Nabi Idri{\alpha&HFF&}s alaihissalam.
+Dialogue: 0,0:02:19.58,0:02:19.63,Sub,,0,0,0,,Nabi Idris{\alpha&HFF&} alaihissalam.
+Dialogue: 0,0:02:19.63,0:02:19.73,Sub,,0,0,0,,Nabi Idris a{\alpha&HFF&}laihissalam.
+Dialogue: 0,0:02:19.73,0:02:19.78,Sub,,0,0,0,,Nabi Idris al{\alpha&HFF&}aihissalam.
+Dialogue: 0,0:02:19.78,0:02:19.83,Sub,,0,0,0,,Nabi Idris ala{\alpha&HFF&}ihissalam.
+Dialogue: 0,0:02:19.83,0:02:19.88,Sub,,0,0,0,,Nabi Idris alai{\alpha&HFF&}hissalam.
+Dialogue: 0,0:02:19.88,0:02:19.93,Sub,,0,0,0,,Nabi Idris alaih{\alpha&HFF&}issalam.
+Dialogue: 0,0:02:19.93,0:02:19.98,Sub,,0,0,0,,Nabi Idris alaihi{\alpha&HFF&}ssalam.
+Dialogue: 0,0:02:19.98,0:02:20.03,Sub,,0,0,0,,Nabi Idris alaihis{\alpha&HFF&}salam.
+Dialogue: 0,0:02:20.03,0:02:20.08,Sub,,0,0,0,,Nabi Idris alaihiss{\alpha&HFF&}alam.
+Dialogue: 0,0:02:20.08,0:02:20.13,Sub,,0,0,0,,Nabi Idris alaihissa{\alpha&HFF&}lam.
+Dialogue: 0,0:02:20.13,0:02:20.18,Sub,,0,0,0,,Nabi Idris alaihissal{\alpha&HFF&}am.
+Dialogue: 0,0:02:20.18,0:02:20.23,Sub,,0,0,0,,Nabi Idris alaihissala{\alpha&HFF&}m.
+Dialogue: 0,0:02:20.23,0:02:20.28,Sub,,0,0,0,,Nabi Idris alaihissalam{\alpha&HFF&}.
+Dialogue: 0,0:02:20.28,0:02:22.04,Sub,,0,0,0,,{\fad(0,180)}Nabi Idris alaihissalam.
+Dialogue: 0,0:02:22.03,0:02:22.10,Sub,,0,0,0,,Y{\alpha&HFF&}arid.
+Dialogue: 0,0:02:22.10,0:02:22.17,Sub,,0,0,0,,Ya{\alpha&HFF&}rid.
+Dialogue: 0,0:02:22.17,0:02:22.23,Sub,,0,0,0,,Yar{\alpha&HFF&}id.
+Dialogue: 0,0:02:22.23,0:02:22.30,Sub,,0,0,0,,Yari{\alpha&HFF&}d.
+Dialogue: 0,0:02:22.30,0:02:22.37,Sub,,0,0,0,,Yarid{\alpha&HFF&}.
+Dialogue: 0,0:02:22.37,0:02:24.03,Sub,,0,0,0,,{\fad(0,180)}Yarid.
+Dialogue: 0,0:02:24.43,0:02:24.48,Sub,,0,0,0,,M{\alpha&HFF&}ahlail.
+Dialogue: 0,0:02:24.48,0:02:24.53,Sub,,0,0,0,,Ma{\alpha&HFF&}hlail.
+Dialogue: 0,0:02:24.53,0:02:24.58,Sub,,0,0,0,,Mah{\alpha&HFF&}lail.
+Dialogue: 0,0:02:24.58,0:02:24.63,Sub,,0,0,0,,Mahl{\alpha&HFF&}ail.
+Dialogue: 0,0:02:24.63,0:02:24.68,Sub,,0,0,0,,Mahla{\alpha&HFF&}il.
+Dialogue: 0,0:02:24.68,0:02:24.73,Sub,,0,0,0,,Mahlai{\alpha&HFF&}l.
+Dialogue: 0,0:02:24.73,0:02:24.78,Sub,,0,0,0,,Mahlail{\alpha&HFF&}.
+Dialogue: 0,0:02:24.78,0:02:26.53,Sub,,0,0,0,,{\fad(0,180)}Mahlail.
+Dialogue: 0,0:02:26.83,0:02:26.89,Sub,,0,0,0,,Q{\alpha&HFF&}ainan.
+Dialogue: 0,0:02:26.89,0:02:26.95,Sub,,0,0,0,,Qa{\alpha&HFF&}inan.
+Dialogue: 0,0:02:26.95,0:02:27.00,Sub,,0,0,0,,Qai{\alpha&HFF&}nan.
+Dialogue: 0,0:02:27.00,0:02:27.06,Sub,,0,0,0,,Qain{\alpha&HFF&}an.
+Dialogue: 0,0:02:27.06,0:02:27.12,Sub,,0,0,0,,Qaina{\alpha&HFF&}n.
+Dialogue: 0,0:02:27.12,0:02:27.18,Sub,,0,0,0,,Qainan{\alpha&HFF&}.
+Dialogue: 0,0:02:27.18,0:02:28.89,Sub,,0,0,0,,{\fad(0,180)}Qainan.
+Dialogue: 0,0:02:29.23,0:02:29.30,Sub,,0,0,0,,A{\alpha&HFF&}nusy.
+Dialogue: 0,0:02:29.30,0:02:29.37,Sub,,0,0,0,,An{\alpha&HFF&}usy.
+Dialogue: 0,0:02:29.37,0:02:29.43,Sub,,0,0,0,,Anu{\alpha&HFF&}sy.
+Dialogue: 0,0:02:29.43,0:02:29.50,Sub,,0,0,0,,Anus{\alpha&HFF&}y.
+Dialogue: 0,0:02:29.50,0:02:29.57,Sub,,0,0,0,,Anusy{\alpha&HFF&}.
+Dialogue: 0,0:02:29.57,0:02:31.41,Sub,,0,0,0,,{\fad(0,180)}Anusy.
+Dialogue: 0,0:02:31.63,0:02:31.68,Sub,,0,0,0,,N{\alpha&HFF&}abi Syith alaihissalam.
+Dialogue: 0,0:02:31.68,0:02:31.73,Sub,,0,0,0,,Na{\alpha&HFF&}bi Syith alaihissalam.
+Dialogue: 0,0:02:31.73,0:02:31.78,Sub,,0,0,0,,Nab{\alpha&HFF&}i Syith alaihissalam.
+Dialogue: 0,0:02:31.78,0:02:31.83,Sub,,0,0,0,,Nabi{\alpha&HFF&} Syith alaihissalam.
+Dialogue: 0,0:02:31.83,0:02:31.93,Sub,,0,0,0,,Nabi S{\alpha&HFF&}yith alaihissalam.
+Dialogue: 0,0:02:31.93,0:02:31.98,Sub,,0,0,0,,Nabi Sy{\alpha&HFF&}ith alaihissalam.
+Dialogue: 0,0:02:31.98,0:02:32.03,Sub,,0,0,0,,Nabi Syi{\alpha&HFF&}th alaihissalam.
+Dialogue: 0,0:02:32.03,0:02:32.08,Sub,,0,0,0,,Nabi Syit{\alpha&HFF&}h alaihissalam.
+Dialogue: 0,0:02:32.08,0:02:32.13,Sub,,0,0,0,,Nabi Syith{\alpha&HFF&} alaihissalam.
+Dialogue: 0,0:02:32.13,0:02:32.23,Sub,,0,0,0,,Nabi Syith a{\alpha&HFF&}laihissalam.
+Dialogue: 0,0:02:32.23,0:02:32.28,Sub,,0,0,0,,Nabi Syith al{\alpha&HFF&}aihissalam.
+Dialogue: 0,0:02:32.28,0:02:32.33,Sub,,0,0,0,,Nabi Syith ala{\alpha&HFF&}ihissalam.
+Dialogue: 0,0:02:32.33,0:02:32.38,Sub,,0,0,0,,Nabi Syith alai{\alpha&HFF&}hissalam.
+Dialogue: 0,0:02:32.38,0:02:32.43,Sub,,0,0,0,,Nabi Syith alaih{\alpha&HFF&}issalam.
+Dialogue: 0,0:02:32.43,0:02:32.48,Sub,,0,0,0,,Nabi Syith alaihi{\alpha&HFF&}ssalam.
+Dialogue: 0,0:02:32.48,0:02:32.53,Sub,,0,0,0,,Nabi Syith alaihis{\alpha&HFF&}salam.
+Dialogue: 0,0:02:32.53,0:02:32.58,Sub,,0,0,0,,Nabi Syith alaihiss{\alpha&HFF&}alam.
+Dialogue: 0,0:02:32.58,0:02:32.63,Sub,,0,0,0,,Nabi Syith alaihissa{\alpha&HFF&}lam.
+Dialogue: 0,0:02:32.63,0:02:32.68,Sub,,0,0,0,,Nabi Syith alaihissal{\alpha&HFF&}am.
+Dialogue: 0,0:02:32.68,0:02:32.73,Sub,,0,0,0,,Nabi Syith alaihissala{\alpha&HFF&}m.
+Dialogue: 0,0:02:32.73,0:02:32.78,Sub,,0,0,0,,Nabi Syith alaihissalam{\alpha&HFF&}.
+Dialogue: 0,0:02:32.78,0:02:34.54,Sub,,0,0,0,,{\fad(0,180)}Nabi Syith alaihissalam.
+Dialogue: 0,0:02:34.53,0:02:34.58,Sub,,0,0,0,,N{\alpha&HFF&}abi Adam alaihissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:34.58,0:02:34.63,Sub,,0,0,0,,Na{\alpha&HFF&}bi Adam alaihissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:34.63,0:02:34.68,Sub,,0,0,0,,Nab{\alpha&HFF&}i Adam alaihissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:34.68,0:02:34.73,Sub,,0,0,0,,Nabi{\alpha&HFF&} Adam alaihissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:34.73,0:02:34.83,Sub,,0,0,0,,Nabi A{\alpha&HFF&}dam alaihissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:34.83,0:02:34.88,Sub,,0,0,0,,Nabi Ad{\alpha&HFF&}am alaihissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:34.88,0:02:34.92,Sub,,0,0,0,,Nabi Ada{\alpha&HFF&}m alaihissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:34.92,0:02:34.97,Sub,,0,0,0,,Nabi Adam{\alpha&HFF&} alaihissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:34.97,0:02:35.07,Sub,,0,0,0,,Nabi Adam a{\alpha&HFF&}laihissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.07,0:02:35.12,Sub,,0,0,0,,Nabi Adam al{\alpha&HFF&}aihissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.12,0:02:35.17,Sub,,0,0,0,,Nabi Adam ala{\alpha&HFF&}ihissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.17,0:02:35.22,Sub,,0,0,0,,Nabi Adam alai{\alpha&HFF&}hissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.22,0:02:35.27,Sub,,0,0,0,,Nabi Adam alaih{\alpha&HFF&}issalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.27,0:02:35.32,Sub,,0,0,0,,Nabi Adam alaihi{\alpha&HFF&}ssalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.32,0:02:35.37,Sub,,0,0,0,,Nabi Adam alaihis{\alpha&HFF&}salam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.37,0:02:35.41,Sub,,0,0,0,,Nabi Adam alaihiss{\alpha&HFF&}alam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.41,0:02:35.46,Sub,,0,0,0,,Nabi Adam alaihissa{\alpha&HFF&}lam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.46,0:02:35.51,Sub,,0,0,0,,Nabi Adam alaihissal{\alpha&HFF&}am, bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.51,0:02:35.56,Sub,,0,0,0,,Nabi Adam alaihissala{\alpha&HFF&}m, bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.56,0:02:35.61,Sub,,0,0,0,,Nabi Adam alaihissalam{\alpha&HFF&}, bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.61,0:02:35.66,Sub,,0,0,0,,Nabi Adam alaihissalam,{\alpha&HFF&} bapa seluruh umat manusia.
+Dialogue: 0,0:02:35.66,0:02:35.76,Sub,,0,0,0,,Nabi Adam alaihissalam, b{\alpha&HFF&}apa seluruh umat manusia.
+Dialogue: 0,0:02:35.76,0:02:35.81,Sub,,0,0,0,,Nabi Adam alaihissalam, ba{\alpha&HFF&}pa seluruh umat manusia.
+Dialogue: 0,0:02:35.81,0:02:35.85,Sub,,0,0,0,,Nabi Adam alaihissalam, bap{\alpha&HFF&}a seluruh umat manusia.
+Dialogue: 0,0:02:35.85,0:02:35.90,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa{\alpha&HFF&} seluruh umat manusia.
+Dialogue: 0,0:02:35.90,0:02:36.00,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa s{\alpha&HFF&}eluruh umat manusia.
+Dialogue: 0,0:02:36.00,0:02:36.05,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa se{\alpha&HFF&}luruh umat manusia.
+Dialogue: 0,0:02:36.05,0:02:36.10,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa sel{\alpha&HFF&}uruh umat manusia.
+Dialogue: 0,0:02:36.10,0:02:36.15,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa selu{\alpha&HFF&}ruh umat manusia.
+Dialogue: 0,0:02:36.15,0:02:36.20,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa selur{\alpha&HFF&}uh umat manusia.
+Dialogue: 0,0:02:36.20,0:02:36.25,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluru{\alpha&HFF&}h umat manusia.
+Dialogue: 0,0:02:36.25,0:02:36.29,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluruh{\alpha&HFF&} umat manusia.
+Dialogue: 0,0:02:36.29,0:02:36.39,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluruh u{\alpha&HFF&}mat manusia.
+Dialogue: 0,0:02:36.39,0:02:36.44,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluruh um{\alpha&HFF&}at manusia.
+Dialogue: 0,0:02:36.44,0:02:36.49,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluruh uma{\alpha&HFF&}t manusia.
+Dialogue: 0,0:02:36.49,0:02:36.54,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluruh umat{\alpha&HFF&} manusia.
+Dialogue: 0,0:02:36.54,0:02:36.64,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluruh umat m{\alpha&HFF&}anusia.
+Dialogue: 0,0:02:36.64,0:02:36.69,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluruh umat ma{\alpha&HFF&}nusia.
+Dialogue: 0,0:02:36.69,0:02:36.74,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluruh umat man{\alpha&HFF&}usia.
+Dialogue: 0,0:02:36.74,0:02:36.78,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluruh umat manu{\alpha&HFF&}sia.
+Dialogue: 0,0:02:36.78,0:02:36.83,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluruh umat manus{\alpha&HFF&}ia.
+Dialogue: 0,0:02:36.83,0:02:36.88,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluruh umat manusi{\alpha&HFF&}a.
+Dialogue: 0,0:02:36.88,0:02:36.93,Sub,,0,0,0,,Nabi Adam alaihissalam, bapa seluruh umat manusia{\alpha&HFF&}.
+Dialogue: 0,0:02:36.93,0:02:37.89,Sub,,0,0,0,,{\fad(0,180)}Nabi Adam alaihissalam, bapa seluruh umat manusia.
+Dialogue: 0,0:02:37.88,0:02:37.93,Sub,,0,0,0,,S{\alpha&HFF&}impan dan kongsikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:37.93,0:02:37.98,Sub,,0,0,0,,Si{\alpha&HFF&}mpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:37.98,0:02:38.03,Sub,,0,0,0,,Sim{\alpha&HFF&}pan dan kongsikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.03,0:02:38.08,Sub,,0,0,0,,Simp{\alpha&HFF&}an dan kongsikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.08,0:02:38.13,Sub,,0,0,0,,Simpa{\alpha&HFF&}n dan kongsikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.13,0:02:38.18,Sub,,0,0,0,,Simpan{\alpha&HFF&} dan kongsikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.18,0:02:38.28,Sub,,0,0,0,,Simpan d{\alpha&HFF&}an kongsikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.28,0:02:38.33,Sub,,0,0,0,,Simpan da{\alpha&HFF&}n kongsikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.33,0:02:38.38,Sub,,0,0,0,,Simpan dan{\alpha&HFF&} kongsikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.38,0:02:38.48,Sub,,0,0,0,,Simpan dan k{\alpha&HFF&}ongsikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.48,0:02:38.53,Sub,,0,0,0,,Simpan dan ko{\alpha&HFF&}ngsikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.53,0:02:38.58,Sub,,0,0,0,,Simpan dan kon{\alpha&HFF&}gsikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.58,0:02:38.63,Sub,,0,0,0,,Simpan dan kong{\alpha&HFF&}sikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.63,0:02:38.68,Sub,,0,0,0,,Simpan dan kongs{\alpha&HFF&}ikan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.68,0:02:38.73,Sub,,0,0,0,,Simpan dan kongsi{\alpha&HFF&}kan sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.73,0:02:38.78,Sub,,0,0,0,,Simpan dan kongsik{\alpha&HFF&}an sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.78,0:02:38.83,Sub,,0,0,0,,Simpan dan kongsika{\alpha&HFF&}n sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.83,0:02:38.88,Sub,,0,0,0,,Simpan dan kongsikan{\alpha&HFF&} sebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.88,0:02:38.98,Sub,,0,0,0,,Simpan dan kongsikan s{\alpha&HFF&}ebagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:38.98,0:02:39.03,Sub,,0,0,0,,Simpan dan kongsikan se{\alpha&HFF&}bagai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.03,0:02:39.08,Sub,,0,0,0,,Simpan dan kongsikan seb{\alpha&HFF&}agai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.08,0:02:39.13,Sub,,0,0,0,,Simpan dan kongsikan seba{\alpha&HFF&}gai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.13,0:02:39.18,Sub,,0,0,0,,Simpan dan kongsikan sebag{\alpha&HFF&}ai peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.18,0:02:39.23,Sub,,0,0,0,,Simpan dan kongsikan sebaga{\alpha&HFF&}i peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.23,0:02:39.28,Sub,,0,0,0,,Simpan dan kongsikan sebagai{\alpha&HFF&} peringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.28,0:02:39.38,Sub,,0,0,0,,Simpan dan kongsikan sebagai p{\alpha&HFF&}eringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.38,0:02:39.43,Sub,,0,0,0,,Simpan dan kongsikan sebagai pe{\alpha&HFF&}ringatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.43,0:02:39.48,Sub,,0,0,0,,Simpan dan kongsikan sebagai per{\alpha&HFF&}ingatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.48,0:02:39.53,Sub,,0,0,0,,Simpan dan kongsikan sebagai peri{\alpha&HFF&}ngatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.53,0:02:39.58,Sub,,0,0,0,,Simpan dan kongsikan sebagai perin{\alpha&HFF&}gatan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.58,0:02:39.63,Sub,,0,0,0,,Simpan dan kongsikan sebagai pering{\alpha&HFF&}atan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.63,0:02:39.68,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringa{\alpha&HFF&}tan. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.68,0:02:39.73,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringat{\alpha&HFF&}an. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.73,0:02:39.78,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringata{\alpha&HFF&}n. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.78,0:02:39.83,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan{\alpha&HFF&}. Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.83,0:02:39.88,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan.{\alpha&HFF&} Ikuti alurziyadahku.
+Dialogue: 0,0:02:39.88,0:02:39.98,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. I{\alpha&HFF&}kuti alurziyadahku.
+Dialogue: 0,0:02:39.98,0:02:40.03,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ik{\alpha&HFF&}uti alurziyadahku.
+Dialogue: 0,0:02:40.03,0:02:40.08,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Iku{\alpha&HFF&}ti alurziyadahku.
+Dialogue: 0,0:02:40.08,0:02:40.13,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikut{\alpha&HFF&}i alurziyadahku.
+Dialogue: 0,0:02:40.13,0:02:40.18,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti{\alpha&HFF&} alurziyadahku.
+Dialogue: 0,0:02:40.18,0:02:40.28,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti a{\alpha&HFF&}lurziyadahku.
+Dialogue: 0,0:02:40.28,0:02:40.33,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti al{\alpha&HFF&}urziyadahku.
+Dialogue: 0,0:02:40.33,0:02:40.38,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alu{\alpha&HFF&}rziyadahku.
+Dialogue: 0,0:02:40.38,0:02:40.43,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alur{\alpha&HFF&}ziyadahku.
+Dialogue: 0,0:02:40.43,0:02:40.48,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurz{\alpha&HFF&}iyadahku.
+Dialogue: 0,0:02:40.48,0:02:40.53,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurzi{\alpha&HFF&}yadahku.
+Dialogue: 0,0:02:40.53,0:02:40.58,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziy{\alpha&HFF&}adahku.
+Dialogue: 0,0:02:40.58,0:02:40.63,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziya{\alpha&HFF&}dahku.
+Dialogue: 0,0:02:40.63,0:02:40.68,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyad{\alpha&HFF&}ahku.
+Dialogue: 0,0:02:40.68,0:02:40.73,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyada{\alpha&HFF&}hku.
+Dialogue: 0,0:02:40.73,0:02:40.78,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadah{\alpha&HFF&}ku.
+Dialogue: 0,0:02:40.78,0:02:40.83,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahk{\alpha&HFF&}u.
+Dialogue: 0,0:02:40.83,0:02:40.88,Sub,,0,0,0,,Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku{\alpha&HFF&}.
+Dialogue: 0,0:02:40.88,0:02:43.83,Sub,,0,0,0,,{\fad(0,180)}Simpan dan kongsikan sebagai peringatan. Ikuti alurziyadahku.

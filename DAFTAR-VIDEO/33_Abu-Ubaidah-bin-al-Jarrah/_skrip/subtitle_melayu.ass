@@ -1,0 +1,577 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,48,&H00FFFFFF,&H00FFFFFF,&H64000000,&H64000000,0,0,0,0,100,100,0,0,3,10,0,2,110,110,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.15,Sub,,0,0,0,,A{\alpha&HFF&}minul Ummah, orang kepercayaan umat ini.
+Dialogue: 0,0:00:00.15,0:00:00.20,Sub,,0,0,0,,Am{\alpha&HFF&}inul Ummah, orang kepercayaan umat ini.
+Dialogue: 0,0:00:00.20,0:00:00.25,Sub,,0,0,0,,Ami{\alpha&HFF&}nul Ummah, orang kepercayaan umat ini.
+Dialogue: 0,0:00:00.25,0:00:00.30,Sub,,0,0,0,,Amin{\alpha&HFF&}ul Ummah, orang kepercayaan umat ini.
+Dialogue: 0,0:00:00.30,0:00:00.35,Sub,,0,0,0,,Aminu{\alpha&HFF&}l Ummah, orang kepercayaan umat ini.
+Dialogue: 0,0:00:00.35,0:00:00.40,Sub,,0,0,0,,Aminul{\alpha&HFF&} Ummah, orang kepercayaan umat ini.
+Dialogue: 0,0:00:00.40,0:00:00.50,Sub,,0,0,0,,Aminul U{\alpha&HFF&}mmah, orang kepercayaan umat ini.
+Dialogue: 0,0:00:00.50,0:00:00.55,Sub,,0,0,0,,Aminul Um{\alpha&HFF&}mah, orang kepercayaan umat ini.
+Dialogue: 0,0:00:00.55,0:00:00.60,Sub,,0,0,0,,Aminul Umm{\alpha&HFF&}ah, orang kepercayaan umat ini.
+Dialogue: 0,0:00:00.60,0:00:00.65,Sub,,0,0,0,,Aminul Umma{\alpha&HFF&}h, orang kepercayaan umat ini.
+Dialogue: 0,0:00:00.65,0:00:00.70,Sub,,0,0,0,,Aminul Ummah{\alpha&HFF&}, orang kepercayaan umat ini.
+Dialogue: 0,0:00:00.70,0:00:00.75,Sub,,0,0,0,,Aminul Ummah,{\alpha&HFF&} orang kepercayaan umat ini.
+Dialogue: 0,0:00:00.75,0:00:00.85,Sub,,0,0,0,,Aminul Ummah, o{\alpha&HFF&}rang kepercayaan umat ini.
+Dialogue: 0,0:00:00.85,0:00:00.90,Sub,,0,0,0,,Aminul Ummah, or{\alpha&HFF&}ang kepercayaan umat ini.
+Dialogue: 0,0:00:00.90,0:00:00.95,Sub,,0,0,0,,Aminul Ummah, ora{\alpha&HFF&}ng kepercayaan umat ini.
+Dialogue: 0,0:00:00.95,0:00:01.00,Sub,,0,0,0,,Aminul Ummah, oran{\alpha&HFF&}g kepercayaan umat ini.
+Dialogue: 0,0:00:01.00,0:00:01.05,Sub,,0,0,0,,Aminul Ummah, orang{\alpha&HFF&} kepercayaan umat ini.
+Dialogue: 0,0:00:01.05,0:00:01.15,Sub,,0,0,0,,Aminul Ummah, orang k{\alpha&HFF&}epercayaan umat ini.
+Dialogue: 0,0:00:01.15,0:00:01.20,Sub,,0,0,0,,Aminul Ummah, orang ke{\alpha&HFF&}percayaan umat ini.
+Dialogue: 0,0:00:01.20,0:00:01.25,Sub,,0,0,0,,Aminul Ummah, orang kep{\alpha&HFF&}ercayaan umat ini.
+Dialogue: 0,0:00:01.25,0:00:01.30,Sub,,0,0,0,,Aminul Ummah, orang kepe{\alpha&HFF&}rcayaan umat ini.
+Dialogue: 0,0:00:01.30,0:00:01.35,Sub,,0,0,0,,Aminul Ummah, orang keper{\alpha&HFF&}cayaan umat ini.
+Dialogue: 0,0:00:01.35,0:00:01.40,Sub,,0,0,0,,Aminul Ummah, orang keperc{\alpha&HFF&}ayaan umat ini.
+Dialogue: 0,0:00:01.40,0:00:01.45,Sub,,0,0,0,,Aminul Ummah, orang keperca{\alpha&HFF&}yaan umat ini.
+Dialogue: 0,0:00:01.45,0:00:01.50,Sub,,0,0,0,,Aminul Ummah, orang kepercay{\alpha&HFF&}aan umat ini.
+Dialogue: 0,0:00:01.50,0:00:01.55,Sub,,0,0,0,,Aminul Ummah, orang kepercaya{\alpha&HFF&}an umat ini.
+Dialogue: 0,0:00:01.55,0:00:01.60,Sub,,0,0,0,,Aminul Ummah, orang kepercayaa{\alpha&HFF&}n umat ini.
+Dialogue: 0,0:00:01.60,0:00:01.65,Sub,,0,0,0,,Aminul Ummah, orang kepercayaan{\alpha&HFF&} umat ini.
+Dialogue: 0,0:00:01.65,0:00:01.75,Sub,,0,0,0,,Aminul Ummah, orang kepercayaan u{\alpha&HFF&}mat ini.
+Dialogue: 0,0:00:01.75,0:00:01.80,Sub,,0,0,0,,Aminul Ummah, orang kepercayaan um{\alpha&HFF&}at ini.
+Dialogue: 0,0:00:01.80,0:00:01.85,Sub,,0,0,0,,Aminul Ummah, orang kepercayaan uma{\alpha&HFF&}t ini.
+Dialogue: 0,0:00:01.85,0:00:01.90,Sub,,0,0,0,,Aminul Ummah, orang kepercayaan umat{\alpha&HFF&} ini.
+Dialogue: 0,0:00:01.90,0:00:02.00,Sub,,0,0,0,,Aminul Ummah, orang kepercayaan umat i{\alpha&HFF&}ni.
+Dialogue: 0,0:00:02.00,0:00:02.05,Sub,,0,0,0,,Aminul Ummah, orang kepercayaan umat in{\alpha&HFF&}i.
+Dialogue: 0,0:00:02.05,0:00:02.10,Sub,,0,0,0,,Aminul Ummah, orang kepercayaan umat ini{\alpha&HFF&}.
+Dialogue: 0,0:00:02.10,0:00:03.41,Sub,,0,0,0,,{\fad(0,180)}Aminul Ummah, orang kepercayaan umat ini.
+Dialogue: 0,0:00:03.40,0:00:03.45,Sub,,0,0,0,,A{\alpha&HFF&}bu Ubaidah bin al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:03.45,0:00:03.50,Sub,,0,0,0,,Ab{\alpha&HFF&}u Ubaidah bin al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:03.50,0:00:03.55,Sub,,0,0,0,,Abu{\alpha&HFF&} Ubaidah bin al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:03.55,0:00:03.65,Sub,,0,0,0,,Abu U{\alpha&HFF&}baidah bin al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:03.65,0:00:03.70,Sub,,0,0,0,,Abu Ub{\alpha&HFF&}aidah bin al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:03.70,0:00:03.75,Sub,,0,0,0,,Abu Uba{\alpha&HFF&}idah bin al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:03.75,0:00:03.80,Sub,,0,0,0,,Abu Ubai{\alpha&HFF&}dah bin al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:03.80,0:00:03.85,Sub,,0,0,0,,Abu Ubaid{\alpha&HFF&}ah bin al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:03.85,0:00:03.90,Sub,,0,0,0,,Abu Ubaida{\alpha&HFF&}h bin al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:03.90,0:00:03.95,Sub,,0,0,0,,Abu Ubaidah{\alpha&HFF&} bin al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:03.95,0:00:04.05,Sub,,0,0,0,,Abu Ubaidah b{\alpha&HFF&}in al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:04.05,0:00:04.10,Sub,,0,0,0,,Abu Ubaidah bi{\alpha&HFF&}n al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:04.10,0:00:04.15,Sub,,0,0,0,,Abu Ubaidah bin{\alpha&HFF&} al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:04.15,0:00:04.25,Sub,,0,0,0,,Abu Ubaidah bin a{\alpha&HFF&}l-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:04.25,0:00:04.30,Sub,,0,0,0,,Abu Ubaidah bin al{\alpha&HFF&}-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:04.30,0:00:04.35,Sub,,0,0,0,,Abu Ubaidah bin al-{\alpha&HFF&}Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:04.35,0:00:04.40,Sub,,0,0,0,,Abu Ubaidah bin al-J{\alpha&HFF&}arrah, radhiallahu anhu.
+Dialogue: 0,0:00:04.40,0:00:04.45,Sub,,0,0,0,,Abu Ubaidah bin al-Ja{\alpha&HFF&}rrah, radhiallahu anhu.
+Dialogue: 0,0:00:04.45,0:00:04.50,Sub,,0,0,0,,Abu Ubaidah bin al-Jar{\alpha&HFF&}rah, radhiallahu anhu.
+Dialogue: 0,0:00:04.50,0:00:04.55,Sub,,0,0,0,,Abu Ubaidah bin al-Jarr{\alpha&HFF&}ah, radhiallahu anhu.
+Dialogue: 0,0:00:04.55,0:00:04.60,Sub,,0,0,0,,Abu Ubaidah bin al-Jarra{\alpha&HFF&}h, radhiallahu anhu.
+Dialogue: 0,0:00:04.60,0:00:04.65,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah{\alpha&HFF&}, radhiallahu anhu.
+Dialogue: 0,0:00:04.65,0:00:04.70,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah,{\alpha&HFF&} radhiallahu anhu.
+Dialogue: 0,0:00:04.70,0:00:04.80,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, r{\alpha&HFF&}adhiallahu anhu.
+Dialogue: 0,0:00:04.80,0:00:04.85,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, ra{\alpha&HFF&}dhiallahu anhu.
+Dialogue: 0,0:00:04.85,0:00:04.90,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, rad{\alpha&HFF&}hiallahu anhu.
+Dialogue: 0,0:00:04.90,0:00:04.95,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, radh{\alpha&HFF&}iallahu anhu.
+Dialogue: 0,0:00:04.95,0:00:05.00,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, radhi{\alpha&HFF&}allahu anhu.
+Dialogue: 0,0:00:05.00,0:00:05.05,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, radhia{\alpha&HFF&}llahu anhu.
+Dialogue: 0,0:00:05.05,0:00:05.10,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, radhial{\alpha&HFF&}lahu anhu.
+Dialogue: 0,0:00:05.10,0:00:05.15,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, radhiall{\alpha&HFF&}ahu anhu.
+Dialogue: 0,0:00:05.15,0:00:05.20,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, radhialla{\alpha&HFF&}hu anhu.
+Dialogue: 0,0:00:05.20,0:00:05.25,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, radhiallah{\alpha&HFF&}u anhu.
+Dialogue: 0,0:00:05.25,0:00:05.30,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, radhiallahu{\alpha&HFF&} anhu.
+Dialogue: 0,0:00:05.30,0:00:05.40,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, radhiallahu a{\alpha&HFF&}nhu.
+Dialogue: 0,0:00:05.40,0:00:05.45,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, radhiallahu an{\alpha&HFF&}hu.
+Dialogue: 0,0:00:05.45,0:00:05.50,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, radhiallahu anh{\alpha&HFF&}u.
+Dialogue: 0,0:00:05.50,0:00:05.55,Sub,,0,0,0,,Abu Ubaidah bin al-Jarrah, radhiallahu anhu{\alpha&HFF&}.
+Dialogue: 0,0:00:05.55,0:00:08.51,Sub,,0,0,0,,{\fad(0,180)}Abu Ubaidah bin al-Jarrah, radhiallahu anhu.
+Dialogue: 0,0:00:08.50,0:00:08.55,Sub,,0,0,0,,A{\alpha&HFF&}bu Ubaidah memimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:08.55,0:00:08.60,Sub,,0,0,0,,Ab{\alpha&HFF&}u Ubaidah memimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:08.60,0:00:08.65,Sub,,0,0,0,,Abu{\alpha&HFF&} Ubaidah memimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:08.65,0:00:08.74,Sub,,0,0,0,,Abu U{\alpha&HFF&}baidah memimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:08.74,0:00:08.79,Sub,,0,0,0,,Abu Ub{\alpha&HFF&}aidah memimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:08.79,0:00:08.84,Sub,,0,0,0,,Abu Uba{\alpha&HFF&}idah memimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:08.84,0:00:08.89,Sub,,0,0,0,,Abu Ubai{\alpha&HFF&}dah memimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:08.89,0:00:08.94,Sub,,0,0,0,,Abu Ubaid{\alpha&HFF&}ah memimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:08.94,0:00:08.99,Sub,,0,0,0,,Abu Ubaida{\alpha&HFF&}h memimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:08.99,0:00:09.04,Sub,,0,0,0,,Abu Ubaidah{\alpha&HFF&} memimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:09.04,0:00:09.13,Sub,,0,0,0,,Abu Ubaidah m{\alpha&HFF&}emimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:09.13,0:00:09.18,Sub,,0,0,0,,Abu Ubaidah me{\alpha&HFF&}mimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:09.18,0:00:09.23,Sub,,0,0,0,,Abu Ubaidah mem{\alpha&HFF&}impin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:09.23,0:00:09.28,Sub,,0,0,0,,Abu Ubaidah memi{\alpha&HFF&}mpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:09.28,0:00:09.33,Sub,,0,0,0,,Abu Ubaidah memim{\alpha&HFF&}pin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:09.33,0:00:09.38,Sub,,0,0,0,,Abu Ubaidah memimp{\alpha&HFF&}in tentera Islam di negeri Syam.
+Dialogue: 0,0:00:09.38,0:00:09.43,Sub,,0,0,0,,Abu Ubaidah memimpi{\alpha&HFF&}n tentera Islam di negeri Syam.
+Dialogue: 0,0:00:09.43,0:00:09.48,Sub,,0,0,0,,Abu Ubaidah memimpin{\alpha&HFF&} tentera Islam di negeri Syam.
+Dialogue: 0,0:00:09.48,0:00:09.57,Sub,,0,0,0,,Abu Ubaidah memimpin t{\alpha&HFF&}entera Islam di negeri Syam.
+Dialogue: 0,0:00:09.57,0:00:09.62,Sub,,0,0,0,,Abu Ubaidah memimpin te{\alpha&HFF&}ntera Islam di negeri Syam.
+Dialogue: 0,0:00:09.62,0:00:09.67,Sub,,0,0,0,,Abu Ubaidah memimpin ten{\alpha&HFF&}tera Islam di negeri Syam.
+Dialogue: 0,0:00:09.67,0:00:09.72,Sub,,0,0,0,,Abu Ubaidah memimpin tent{\alpha&HFF&}era Islam di negeri Syam.
+Dialogue: 0,0:00:09.72,0:00:09.77,Sub,,0,0,0,,Abu Ubaidah memimpin tente{\alpha&HFF&}ra Islam di negeri Syam.
+Dialogue: 0,0:00:09.77,0:00:09.82,Sub,,0,0,0,,Abu Ubaidah memimpin tenter{\alpha&HFF&}a Islam di negeri Syam.
+Dialogue: 0,0:00:09.82,0:00:09.87,Sub,,0,0,0,,Abu Ubaidah memimpin tentera{\alpha&HFF&} Islam di negeri Syam.
+Dialogue: 0,0:00:09.87,0:00:09.96,Sub,,0,0,0,,Abu Ubaidah memimpin tentera I{\alpha&HFF&}slam di negeri Syam.
+Dialogue: 0,0:00:09.96,0:00:10.01,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Is{\alpha&HFF&}lam di negeri Syam.
+Dialogue: 0,0:00:10.01,0:00:10.06,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Isl{\alpha&HFF&}am di negeri Syam.
+Dialogue: 0,0:00:10.06,0:00:10.11,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Isla{\alpha&HFF&}m di negeri Syam.
+Dialogue: 0,0:00:10.11,0:00:10.16,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam{\alpha&HFF&} di negeri Syam.
+Dialogue: 0,0:00:10.16,0:00:10.26,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam d{\alpha&HFF&}i negeri Syam.
+Dialogue: 0,0:00:10.26,0:00:10.31,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam di{\alpha&HFF&} negeri Syam.
+Dialogue: 0,0:00:10.31,0:00:10.40,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam di n{\alpha&HFF&}egeri Syam.
+Dialogue: 0,0:00:10.40,0:00:10.45,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam di ne{\alpha&HFF&}geri Syam.
+Dialogue: 0,0:00:10.45,0:00:10.50,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam di neg{\alpha&HFF&}eri Syam.
+Dialogue: 0,0:00:10.50,0:00:10.55,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam di nege{\alpha&HFF&}ri Syam.
+Dialogue: 0,0:00:10.55,0:00:10.60,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam di neger{\alpha&HFF&}i Syam.
+Dialogue: 0,0:00:10.60,0:00:10.65,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam di negeri{\alpha&HFF&} Syam.
+Dialogue: 0,0:00:10.65,0:00:10.74,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam di negeri S{\alpha&HFF&}yam.
+Dialogue: 0,0:00:10.74,0:00:10.79,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam di negeri Sy{\alpha&HFF&}am.
+Dialogue: 0,0:00:10.79,0:00:10.84,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam di negeri Sya{\alpha&HFF&}m.
+Dialogue: 0,0:00:10.84,0:00:10.89,Sub,,0,0,0,,Abu Ubaidah memimpin tentera Islam di negeri Syam{\alpha&HFF&}.
+Dialogue: 0,0:00:10.89,0:00:12.77,Sub,,0,0,0,,{\fad(0,180)}Abu Ubaidah memimpin tentera Islam di negeri Syam.
+Dialogue: 0,0:00:15.70,0:00:15.75,Sub,,0,0,0,,W{\alpha&HFF&}abak taun melanda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:15.75,0:00:15.80,Sub,,0,0,0,,Wa{\alpha&HFF&}bak taun melanda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:15.80,0:00:15.84,Sub,,0,0,0,,Wab{\alpha&HFF&}ak taun melanda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:15.84,0:00:15.89,Sub,,0,0,0,,Waba{\alpha&HFF&}k taun melanda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:15.89,0:00:15.94,Sub,,0,0,0,,Wabak{\alpha&HFF&} taun melanda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:15.94,0:00:16.03,Sub,,0,0,0,,Wabak t{\alpha&HFF&}aun melanda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.03,0:00:16.08,Sub,,0,0,0,,Wabak ta{\alpha&HFF&}un melanda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.08,0:00:16.13,Sub,,0,0,0,,Wabak tau{\alpha&HFF&}n melanda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.13,0:00:16.18,Sub,,0,0,0,,Wabak taun{\alpha&HFF&} melanda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.18,0:00:16.27,Sub,,0,0,0,,Wabak taun m{\alpha&HFF&}elanda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.27,0:00:16.32,Sub,,0,0,0,,Wabak taun me{\alpha&HFF&}landa Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.32,0:00:16.37,Sub,,0,0,0,,Wabak taun mel{\alpha&HFF&}anda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.37,0:00:16.42,Sub,,0,0,0,,Wabak taun mela{\alpha&HFF&}nda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.42,0:00:16.47,Sub,,0,0,0,,Wabak taun melan{\alpha&HFF&}da Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.47,0:00:16.51,Sub,,0,0,0,,Wabak taun meland{\alpha&HFF&}a Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.51,0:00:16.56,Sub,,0,0,0,,Wabak taun melanda{\alpha&HFF&} Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.56,0:00:16.66,Sub,,0,0,0,,Wabak taun melanda S{\alpha&HFF&}yam dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.66,0:00:16.70,Sub,,0,0,0,,Wabak taun melanda Sy{\alpha&HFF&}am dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.70,0:00:16.75,Sub,,0,0,0,,Wabak taun melanda Sya{\alpha&HFF&}m dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.75,0:00:16.80,Sub,,0,0,0,,Wabak taun melanda Syam{\alpha&HFF&} dan meragut banyak nyawa.
+Dialogue: 0,0:00:16.80,0:00:16.90,Sub,,0,0,0,,Wabak taun melanda Syam d{\alpha&HFF&}an meragut banyak nyawa.
+Dialogue: 0,0:00:16.90,0:00:16.94,Sub,,0,0,0,,Wabak taun melanda Syam da{\alpha&HFF&}n meragut banyak nyawa.
+Dialogue: 0,0:00:16.94,0:00:16.99,Sub,,0,0,0,,Wabak taun melanda Syam dan{\alpha&HFF&} meragut banyak nyawa.
+Dialogue: 0,0:00:16.99,0:00:17.09,Sub,,0,0,0,,Wabak taun melanda Syam dan m{\alpha&HFF&}eragut banyak nyawa.
+Dialogue: 0,0:00:17.09,0:00:17.13,Sub,,0,0,0,,Wabak taun melanda Syam dan me{\alpha&HFF&}ragut banyak nyawa.
+Dialogue: 0,0:00:17.13,0:00:17.18,Sub,,0,0,0,,Wabak taun melanda Syam dan mer{\alpha&HFF&}agut banyak nyawa.
+Dialogue: 0,0:00:17.18,0:00:17.23,Sub,,0,0,0,,Wabak taun melanda Syam dan mera{\alpha&HFF&}gut banyak nyawa.
+Dialogue: 0,0:00:17.23,0:00:17.28,Sub,,0,0,0,,Wabak taun melanda Syam dan merag{\alpha&HFF&}ut banyak nyawa.
+Dialogue: 0,0:00:17.28,0:00:17.33,Sub,,0,0,0,,Wabak taun melanda Syam dan meragu{\alpha&HFF&}t banyak nyawa.
+Dialogue: 0,0:00:17.33,0:00:17.37,Sub,,0,0,0,,Wabak taun melanda Syam dan meragut{\alpha&HFF&} banyak nyawa.
+Dialogue: 0,0:00:17.37,0:00:17.47,Sub,,0,0,0,,Wabak taun melanda Syam dan meragut b{\alpha&HFF&}anyak nyawa.
+Dialogue: 0,0:00:17.47,0:00:17.52,Sub,,0,0,0,,Wabak taun melanda Syam dan meragut ba{\alpha&HFF&}nyak nyawa.
+Dialogue: 0,0:00:17.52,0:00:17.57,Sub,,0,0,0,,Wabak taun melanda Syam dan meragut ban{\alpha&HFF&}yak nyawa.
+Dialogue: 0,0:00:17.57,0:00:17.61,Sub,,0,0,0,,Wabak taun melanda Syam dan meragut bany{\alpha&HFF&}ak nyawa.
+Dialogue: 0,0:00:17.61,0:00:17.66,Sub,,0,0,0,,Wabak taun melanda Syam dan meragut banya{\alpha&HFF&}k nyawa.
+Dialogue: 0,0:00:17.66,0:00:17.71,Sub,,0,0,0,,Wabak taun melanda Syam dan meragut banyak{\alpha&HFF&} nyawa.
+Dialogue: 0,0:00:17.71,0:00:17.80,Sub,,0,0,0,,Wabak taun melanda Syam dan meragut banyak n{\alpha&HFF&}yawa.
+Dialogue: 0,0:00:17.80,0:00:17.85,Sub,,0,0,0,,Wabak taun melanda Syam dan meragut banyak ny{\alpha&HFF&}awa.
+Dialogue: 0,0:00:17.85,0:00:17.90,Sub,,0,0,0,,Wabak taun melanda Syam dan meragut banyak nya{\alpha&HFF&}wa.
+Dialogue: 0,0:00:17.90,0:00:17.95,Sub,,0,0,0,,Wabak taun melanda Syam dan meragut banyak nyaw{\alpha&HFF&}a.
+Dialogue: 0,0:00:17.95,0:00:18.00,Sub,,0,0,0,,Wabak taun melanda Syam dan meragut banyak nyawa{\alpha&HFF&}.
+Dialogue: 0,0:00:18.00,0:00:19.86,Sub,,0,0,0,,{\fad(0,180)}Wabak taun melanda Syam dan meragut banyak nyawa.
+Dialogue: 0,0:00:22.90,0:00:22.95,Sub,,0,0,0,,K{\alpha&HFF&}halifah Umar bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:22.95,0:00:23.00,Sub,,0,0,0,,Kh{\alpha&HFF&}alifah Umar bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.00,0:00:23.05,Sub,,0,0,0,,Kha{\alpha&HFF&}lifah Umar bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.05,0:00:23.10,Sub,,0,0,0,,Khal{\alpha&HFF&}ifah Umar bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.10,0:00:23.15,Sub,,0,0,0,,Khali{\alpha&HFF&}fah Umar bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.15,0:00:23.20,Sub,,0,0,0,,Khalif{\alpha&HFF&}ah Umar bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.20,0:00:23.25,Sub,,0,0,0,,Khalifa{\alpha&HFF&}h Umar bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.25,0:00:23.30,Sub,,0,0,0,,Khalifah{\alpha&HFF&} Umar bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.30,0:00:23.40,Sub,,0,0,0,,Khalifah U{\alpha&HFF&}mar bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.40,0:00:23.45,Sub,,0,0,0,,Khalifah Um{\alpha&HFF&}ar bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.45,0:00:23.50,Sub,,0,0,0,,Khalifah Uma{\alpha&HFF&}r bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.50,0:00:23.55,Sub,,0,0,0,,Khalifah Umar{\alpha&HFF&} bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.55,0:00:23.65,Sub,,0,0,0,,Khalifah Umar b{\alpha&HFF&}in al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.65,0:00:23.70,Sub,,0,0,0,,Khalifah Umar bi{\alpha&HFF&}n al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.70,0:00:23.75,Sub,,0,0,0,,Khalifah Umar bin{\alpha&HFF&} al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.75,0:00:23.85,Sub,,0,0,0,,Khalifah Umar bin a{\alpha&HFF&}l-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.85,0:00:23.90,Sub,,0,0,0,,Khalifah Umar bin al{\alpha&HFF&}-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.90,0:00:23.95,Sub,,0,0,0,,Khalifah Umar bin al-{\alpha&HFF&}Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:23.95,0:00:24.00,Sub,,0,0,0,,Khalifah Umar bin al-K{\alpha&HFF&}hattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.00,0:00:24.05,Sub,,0,0,0,,Khalifah Umar bin al-Kh{\alpha&HFF&}attab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.05,0:00:24.10,Sub,,0,0,0,,Khalifah Umar bin al-Kha{\alpha&HFF&}ttab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.10,0:00:24.15,Sub,,0,0,0,,Khalifah Umar bin al-Khat{\alpha&HFF&}tab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.15,0:00:24.20,Sub,,0,0,0,,Khalifah Umar bin al-Khatt{\alpha&HFF&}ab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.20,0:00:24.25,Sub,,0,0,0,,Khalifah Umar bin al-Khatta{\alpha&HFF&}b memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.25,0:00:24.30,Sub,,0,0,0,,Khalifah Umar bin al-Khattab{\alpha&HFF&} memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.30,0:00:24.40,Sub,,0,0,0,,Khalifah Umar bin al-Khattab m{\alpha&HFF&}emintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.40,0:00:24.45,Sub,,0,0,0,,Khalifah Umar bin al-Khattab me{\alpha&HFF&}mintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.45,0:00:24.50,Sub,,0,0,0,,Khalifah Umar bin al-Khattab mem{\alpha&HFF&}intanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.50,0:00:24.55,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memi{\alpha&HFF&}ntanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.55,0:00:24.60,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memin{\alpha&HFF&}tanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.60,0:00:24.65,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memint{\alpha&HFF&}anya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.65,0:00:24.70,Sub,,0,0,0,,Khalifah Umar bin al-Khattab meminta{\alpha&HFF&}nya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.70,0:00:24.75,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintan{\alpha&HFF&}ya keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.75,0:00:24.80,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintany{\alpha&HFF&}a keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.80,0:00:24.85,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya{\alpha&HFF&} keluar dari kawasan wabak.
+Dialogue: 0,0:00:24.85,0:00:24.95,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya k{\alpha&HFF&}eluar dari kawasan wabak.
+Dialogue: 0,0:00:24.95,0:00:25.00,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya ke{\alpha&HFF&}luar dari kawasan wabak.
+Dialogue: 0,0:00:25.00,0:00:25.05,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya kel{\alpha&HFF&}uar dari kawasan wabak.
+Dialogue: 0,0:00:25.05,0:00:25.10,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya kelu{\alpha&HFF&}ar dari kawasan wabak.
+Dialogue: 0,0:00:25.10,0:00:25.15,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya kelua{\alpha&HFF&}r dari kawasan wabak.
+Dialogue: 0,0:00:25.15,0:00:25.20,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar{\alpha&HFF&} dari kawasan wabak.
+Dialogue: 0,0:00:25.20,0:00:25.30,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar d{\alpha&HFF&}ari kawasan wabak.
+Dialogue: 0,0:00:25.30,0:00:25.35,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar da{\alpha&HFF&}ri kawasan wabak.
+Dialogue: 0,0:00:25.35,0:00:25.40,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dar{\alpha&HFF&}i kawasan wabak.
+Dialogue: 0,0:00:25.40,0:00:25.45,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari{\alpha&HFF&} kawasan wabak.
+Dialogue: 0,0:00:25.45,0:00:25.55,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari k{\alpha&HFF&}awasan wabak.
+Dialogue: 0,0:00:25.55,0:00:25.60,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari ka{\alpha&HFF&}wasan wabak.
+Dialogue: 0,0:00:25.60,0:00:25.65,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari kaw{\alpha&HFF&}asan wabak.
+Dialogue: 0,0:00:25.65,0:00:25.70,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari kawa{\alpha&HFF&}san wabak.
+Dialogue: 0,0:00:25.70,0:00:25.75,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari kawas{\alpha&HFF&}an wabak.
+Dialogue: 0,0:00:25.75,0:00:25.80,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari kawasa{\alpha&HFF&}n wabak.
+Dialogue: 0,0:00:25.80,0:00:25.85,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari kawasan{\alpha&HFF&} wabak.
+Dialogue: 0,0:00:25.85,0:00:25.95,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari kawasan w{\alpha&HFF&}abak.
+Dialogue: 0,0:00:25.95,0:00:26.00,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari kawasan wa{\alpha&HFF&}bak.
+Dialogue: 0,0:00:26.00,0:00:26.05,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari kawasan wab{\alpha&HFF&}ak.
+Dialogue: 0,0:00:26.05,0:00:26.10,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari kawasan waba{\alpha&HFF&}k.
+Dialogue: 0,0:00:26.10,0:00:26.15,Sub,,0,0,0,,Khalifah Umar bin al-Khattab memintanya keluar dari kawasan wabak{\alpha&HFF&}.
+Dialogue: 0,0:00:26.15,0:00:28.36,Sub,,0,0,0,,{\fad(0,180)}Khalifah Umar bin al-Khattab memintanya keluar dari kawasan wabak.
+Dialogue: 0,0:00:30.10,0:00:30.14,Sub,,0,0,0,,A{\alpha&HFF&}bu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.14,0:00:30.18,Sub,,0,0,0,,Ab{\alpha&HFF&}u Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.18,0:00:30.23,Sub,,0,0,0,,Abu{\alpha&HFF&} Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.23,0:00:30.31,Sub,,0,0,0,,Abu U{\alpha&HFF&}baidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.31,0:00:30.35,Sub,,0,0,0,,Abu Ub{\alpha&HFF&}aidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.35,0:00:30.39,Sub,,0,0,0,,Abu Uba{\alpha&HFF&}idah memilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.39,0:00:30.43,Sub,,0,0,0,,Abu Ubai{\alpha&HFF&}dah memilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.43,0:00:30.48,Sub,,0,0,0,,Abu Ubaid{\alpha&HFF&}ah memilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.48,0:00:30.52,Sub,,0,0,0,,Abu Ubaida{\alpha&HFF&}h memilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.52,0:00:30.56,Sub,,0,0,0,,Abu Ubaidah{\alpha&HFF&} memilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.56,0:00:30.64,Sub,,0,0,0,,Abu Ubaidah m{\alpha&HFF&}emilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.64,0:00:30.69,Sub,,0,0,0,,Abu Ubaidah me{\alpha&HFF&}milih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.69,0:00:30.73,Sub,,0,0,0,,Abu Ubaidah mem{\alpha&HFF&}ilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.73,0:00:30.77,Sub,,0,0,0,,Abu Ubaidah memi{\alpha&HFF&}lih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.77,0:00:30.81,Sub,,0,0,0,,Abu Ubaidah memil{\alpha&HFF&}ih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.81,0:00:30.85,Sub,,0,0,0,,Abu Ubaidah memili{\alpha&HFF&}h untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.85,0:00:30.89,Sub,,0,0,0,,Abu Ubaidah memilih{\alpha&HFF&} untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.89,0:00:30.98,Sub,,0,0,0,,Abu Ubaidah memilih u{\alpha&HFF&}ntuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:30.98,0:00:31.02,Sub,,0,0,0,,Abu Ubaidah memilih un{\alpha&HFF&}tuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.02,0:00:31.06,Sub,,0,0,0,,Abu Ubaidah memilih unt{\alpha&HFF&}uk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.06,0:00:31.10,Sub,,0,0,0,,Abu Ubaidah memilih untu{\alpha&HFF&}k kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.10,0:00:31.14,Sub,,0,0,0,,Abu Ubaidah memilih untuk{\alpha&HFF&} kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.14,0:00:31.23,Sub,,0,0,0,,Abu Ubaidah memilih untuk k{\alpha&HFF&}ekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.23,0:00:31.27,Sub,,0,0,0,,Abu Ubaidah memilih untuk ke{\alpha&HFF&}kal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.27,0:00:31.31,Sub,,0,0,0,,Abu Ubaidah memilih untuk kek{\alpha&HFF&}al bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.31,0:00:31.35,Sub,,0,0,0,,Abu Ubaidah memilih untuk keka{\alpha&HFF&}l bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.35,0:00:31.40,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal{\alpha&HFF&} bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.40,0:00:31.48,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal b{\alpha&HFF&}ersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.48,0:00:31.52,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal be{\alpha&HFF&}rsama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.52,0:00:31.56,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal ber{\alpha&HFF&}sama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.56,0:00:31.60,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bers{\alpha&HFF&}ama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.60,0:00:31.65,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersa{\alpha&HFF&}ma tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.65,0:00:31.69,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersam{\alpha&HFF&}a tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.69,0:00:31.73,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama{\alpha&HFF&} tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.73,0:00:31.81,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama t{\alpha&HFF&}enteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.81,0:00:31.86,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama te{\alpha&HFF&}nteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.86,0:00:31.90,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama ten{\alpha&HFF&}teranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.90,0:00:31.94,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tent{\alpha&HFF&}eranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.94,0:00:31.98,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tente{\alpha&HFF&}ranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:31.98,0:00:32.02,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenter{\alpha&HFF&}anya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:32.02,0:00:32.06,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tentera{\alpha&HFF&}nya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:32.06,0:00:32.11,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteran{\alpha&HFF&}ya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:32.11,0:00:32.15,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenterany{\alpha&HFF&}a dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:32.15,0:00:32.19,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya{\alpha&HFF&} dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:32.19,0:00:32.27,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya d{\alpha&HFF&}an tidak meninggalkan mereka.
+Dialogue: 0,0:00:32.27,0:00:32.31,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya da{\alpha&HFF&}n tidak meninggalkan mereka.
+Dialogue: 0,0:00:32.31,0:00:32.36,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan{\alpha&HFF&} tidak meninggalkan mereka.
+Dialogue: 0,0:00:32.36,0:00:32.44,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan t{\alpha&HFF&}idak meninggalkan mereka.
+Dialogue: 0,0:00:32.44,0:00:32.48,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan ti{\alpha&HFF&}dak meninggalkan mereka.
+Dialogue: 0,0:00:32.48,0:00:32.52,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tid{\alpha&HFF&}ak meninggalkan mereka.
+Dialogue: 0,0:00:32.52,0:00:32.57,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tida{\alpha&HFF&}k meninggalkan mereka.
+Dialogue: 0,0:00:32.57,0:00:32.61,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak{\alpha&HFF&} meninggalkan mereka.
+Dialogue: 0,0:00:32.61,0:00:32.69,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak m{\alpha&HFF&}eninggalkan mereka.
+Dialogue: 0,0:00:32.69,0:00:32.73,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak me{\alpha&HFF&}ninggalkan mereka.
+Dialogue: 0,0:00:32.73,0:00:32.77,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak men{\alpha&HFF&}inggalkan mereka.
+Dialogue: 0,0:00:32.77,0:00:32.82,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meni{\alpha&HFF&}nggalkan mereka.
+Dialogue: 0,0:00:32.82,0:00:32.86,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak menin{\alpha&HFF&}ggalkan mereka.
+Dialogue: 0,0:00:32.86,0:00:32.90,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak mening{\alpha&HFF&}galkan mereka.
+Dialogue: 0,0:00:32.90,0:00:32.94,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meningg{\alpha&HFF&}alkan mereka.
+Dialogue: 0,0:00:32.94,0:00:32.98,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meningga{\alpha&HFF&}lkan mereka.
+Dialogue: 0,0:00:32.98,0:00:33.03,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggal{\alpha&HFF&}kan mereka.
+Dialogue: 0,0:00:33.03,0:00:33.07,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalk{\alpha&HFF&}an mereka.
+Dialogue: 0,0:00:33.07,0:00:33.11,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalka{\alpha&HFF&}n mereka.
+Dialogue: 0,0:00:33.11,0:00:33.15,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan{\alpha&HFF&} mereka.
+Dialogue: 0,0:00:33.15,0:00:33.23,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan m{\alpha&HFF&}ereka.
+Dialogue: 0,0:00:33.23,0:00:33.28,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan me{\alpha&HFF&}reka.
+Dialogue: 0,0:00:33.28,0:00:33.32,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan mer{\alpha&HFF&}eka.
+Dialogue: 0,0:00:33.32,0:00:33.36,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan mere{\alpha&HFF&}ka.
+Dialogue: 0,0:00:33.36,0:00:33.40,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan merek{\alpha&HFF&}a.
+Dialogue: 0,0:00:33.40,0:00:33.44,Sub,,0,0,0,,Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka{\alpha&HFF&}.
+Dialogue: 0,0:00:33.44,0:00:35.48,Sub,,0,0,0,,{\fad(0,180)}Abu Ubaidah memilih untuk kekal bersama tenteranya dan tidak meninggalkan mereka.
+Dialogue: 0,0:00:37.30,0:00:37.34,Sub,,0,0,0,,D{\alpha&HFF&}ia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.34,0:00:37.38,Sub,,0,0,0,,Di{\alpha&HFF&}a wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.38,0:00:37.41,Sub,,0,0,0,,Dia{\alpha&HFF&} wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.41,0:00:37.49,Sub,,0,0,0,,Dia w{\alpha&HFF&}afat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.49,0:00:37.53,Sub,,0,0,0,,Dia wa{\alpha&HFF&}fat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.53,0:00:37.56,Sub,,0,0,0,,Dia waf{\alpha&HFF&}at kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.56,0:00:37.60,Sub,,0,0,0,,Dia wafa{\alpha&HFF&}t kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.60,0:00:37.64,Sub,,0,0,0,,Dia wafat{\alpha&HFF&} kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.64,0:00:37.72,Sub,,0,0,0,,Dia wafat k{\alpha&HFF&}erana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.72,0:00:37.75,Sub,,0,0,0,,Dia wafat ke{\alpha&HFF&}rana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.75,0:00:37.79,Sub,,0,0,0,,Dia wafat ker{\alpha&HFF&}ana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.79,0:00:37.83,Sub,,0,0,0,,Dia wafat kera{\alpha&HFF&}na wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.83,0:00:37.87,Sub,,0,0,0,,Dia wafat keran{\alpha&HFF&}a wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.87,0:00:37.91,Sub,,0,0,0,,Dia wafat kerana{\alpha&HFF&} wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.91,0:00:37.98,Sub,,0,0,0,,Dia wafat kerana w{\alpha&HFF&}abak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:37.98,0:00:38.02,Sub,,0,0,0,,Dia wafat kerana wa{\alpha&HFF&}bak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.02,0:00:38.06,Sub,,0,0,0,,Dia wafat kerana wab{\alpha&HFF&}ak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.06,0:00:38.09,Sub,,0,0,0,,Dia wafat kerana waba{\alpha&HFF&}k itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.09,0:00:38.13,Sub,,0,0,0,,Dia wafat kerana wabak{\alpha&HFF&} itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.13,0:00:38.21,Sub,,0,0,0,,Dia wafat kerana wabak i{\alpha&HFF&}tu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.21,0:00:38.25,Sub,,0,0,0,,Dia wafat kerana wabak it{\alpha&HFF&}u, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.25,0:00:38.28,Sub,,0,0,0,,Dia wafat kerana wabak itu{\alpha&HFF&}, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.28,0:00:38.32,Sub,,0,0,0,,Dia wafat kerana wabak itu,{\alpha&HFF&} sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.32,0:00:38.40,Sub,,0,0,0,,Dia wafat kerana wabak itu, s{\alpha&HFF&}ebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.40,0:00:38.43,Sub,,0,0,0,,Dia wafat kerana wabak itu, se{\alpha&HFF&}bagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.43,0:00:38.47,Sub,,0,0,0,,Dia wafat kerana wabak itu, seb{\alpha&HFF&}agai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.47,0:00:38.51,Sub,,0,0,0,,Dia wafat kerana wabak itu, seba{\alpha&HFF&}gai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.51,0:00:38.55,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebag{\alpha&HFF&}ai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.55,0:00:38.59,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebaga{\alpha&HFF&}i pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.59,0:00:38.62,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai{\alpha&HFF&} pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.62,0:00:38.70,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai p{\alpha&HFF&}emimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.70,0:00:38.74,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pe{\alpha&HFF&}mimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.74,0:00:38.77,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pem{\alpha&HFF&}impin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.77,0:00:38.81,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemi{\alpha&HFF&}mpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.81,0:00:38.85,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemim{\alpha&HFF&}pin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.85,0:00:38.89,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimp{\alpha&HFF&}in yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.89,0:00:38.93,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpi{\alpha&HFF&}n yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.93,0:00:38.96,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin{\alpha&HFF&} yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:38.96,0:00:39.04,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin y{\alpha&HFF&}ang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:39.04,0:00:39.08,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin ya{\alpha&HFF&}ng amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:39.08,0:00:39.12,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yan{\alpha&HFF&}g amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:39.12,0:00:39.15,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang{\alpha&HFF&} amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:39.15,0:00:39.23,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang a{\alpha&HFF&}manah hingga ke akhir hayat.
+Dialogue: 0,0:00:39.23,0:00:39.27,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang am{\alpha&HFF&}anah hingga ke akhir hayat.
+Dialogue: 0,0:00:39.27,0:00:39.30,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang ama{\alpha&HFF&}nah hingga ke akhir hayat.
+Dialogue: 0,0:00:39.30,0:00:39.34,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang aman{\alpha&HFF&}ah hingga ke akhir hayat.
+Dialogue: 0,0:00:39.34,0:00:39.38,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amana{\alpha&HFF&}h hingga ke akhir hayat.
+Dialogue: 0,0:00:39.38,0:00:39.42,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah{\alpha&HFF&} hingga ke akhir hayat.
+Dialogue: 0,0:00:39.42,0:00:39.49,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah h{\alpha&HFF&}ingga ke akhir hayat.
+Dialogue: 0,0:00:39.49,0:00:39.53,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hi{\alpha&HFF&}ngga ke akhir hayat.
+Dialogue: 0,0:00:39.53,0:00:39.57,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hin{\alpha&HFF&}gga ke akhir hayat.
+Dialogue: 0,0:00:39.57,0:00:39.61,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hing{\alpha&HFF&}ga ke akhir hayat.
+Dialogue: 0,0:00:39.61,0:00:39.64,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingg{\alpha&HFF&}a ke akhir hayat.
+Dialogue: 0,0:00:39.64,0:00:39.68,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga{\alpha&HFF&} ke akhir hayat.
+Dialogue: 0,0:00:39.68,0:00:39.76,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga k{\alpha&HFF&}e akhir hayat.
+Dialogue: 0,0:00:39.76,0:00:39.80,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke{\alpha&HFF&} akhir hayat.
+Dialogue: 0,0:00:39.80,0:00:39.87,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke a{\alpha&HFF&}khir hayat.
+Dialogue: 0,0:00:39.87,0:00:39.91,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke ak{\alpha&HFF&}hir hayat.
+Dialogue: 0,0:00:39.91,0:00:39.95,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akh{\alpha&HFF&}ir hayat.
+Dialogue: 0,0:00:39.95,0:00:39.99,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhi{\alpha&HFF&}r hayat.
+Dialogue: 0,0:00:39.99,0:00:40.02,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir{\alpha&HFF&} hayat.
+Dialogue: 0,0:00:40.02,0:00:40.10,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir h{\alpha&HFF&}ayat.
+Dialogue: 0,0:00:40.10,0:00:40.14,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir ha{\alpha&HFF&}yat.
+Dialogue: 0,0:00:40.14,0:00:40.17,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hay{\alpha&HFF&}at.
+Dialogue: 0,0:00:40.17,0:00:40.21,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir haya{\alpha&HFF&}t.
+Dialogue: 0,0:00:40.21,0:00:40.25,Sub,,0,0,0,,Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat{\alpha&HFF&}.
+Dialogue: 0,0:00:40.25,0:00:42.21,Sub,,0,0,0,,{\fad(0,180)}Dia wafat kerana wabak itu, sebagai pemimpin yang amanah hingga ke akhir hayat.
+Dialogue: 0,0:00:44.55,0:00:44.60,Sub,,0,0,0,,S{\alpha&HFF&}etiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.60,0:00:44.65,Sub,,0,0,0,,Se{\alpha&HFF&}tiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.65,0:00:44.70,Sub,,0,0,0,,Set{\alpha&HFF&}iap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.70,0:00:44.75,Sub,,0,0,0,,Seti{\alpha&HFF&}ap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.75,0:00:44.80,Sub,,0,0,0,,Setia{\alpha&HFF&}p umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.80,0:00:44.85,Sub,,0,0,0,,Setiap{\alpha&HFF&} umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.85,0:00:44.95,Sub,,0,0,0,,Setiap u{\alpha&HFF&}mat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:44.95,0:00:45.00,Sub,,0,0,0,,Setiap um{\alpha&HFF&}at mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.00,0:00:45.05,Sub,,0,0,0,,Setiap uma{\alpha&HFF&}t mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.05,0:00:45.10,Sub,,0,0,0,,Setiap umat{\alpha&HFF&} mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.10,0:00:45.20,Sub,,0,0,0,,Setiap umat m{\alpha&HFF&}empunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.20,0:00:45.25,Sub,,0,0,0,,Setiap umat me{\alpha&HFF&}mpunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.25,0:00:45.30,Sub,,0,0,0,,Setiap umat mem{\alpha&HFF&}punyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.30,0:00:45.35,Sub,,0,0,0,,Setiap umat memp{\alpha&HFF&}unyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.35,0:00:45.40,Sub,,0,0,0,,Setiap umat mempu{\alpha&HFF&}nyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.40,0:00:45.45,Sub,,0,0,0,,Setiap umat mempun{\alpha&HFF&}yai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.45,0:00:45.50,Sub,,0,0,0,,Setiap umat mempuny{\alpha&HFF&}ai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.50,0:00:45.55,Sub,,0,0,0,,Setiap umat mempunya{\alpha&HFF&}i orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.55,0:00:45.60,Sub,,0,0,0,,Setiap umat mempunyai{\alpha&HFF&} orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.60,0:00:45.70,Sub,,0,0,0,,Setiap umat mempunyai o{\alpha&HFF&}rang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.70,0:00:45.75,Sub,,0,0,0,,Setiap umat mempunyai or{\alpha&HFF&}ang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.75,0:00:45.80,Sub,,0,0,0,,Setiap umat mempunyai ora{\alpha&HFF&}ng kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.80,0:00:45.85,Sub,,0,0,0,,Setiap umat mempunyai oran{\alpha&HFF&}g kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.85,0:00:45.90,Sub,,0,0,0,,Setiap umat mempunyai orang{\alpha&HFF&} kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:45.90,0:00:46.00,Sub,,0,0,0,,Setiap umat mempunyai orang k{\alpha&HFF&}epercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.00,0:00:46.05,Sub,,0,0,0,,Setiap umat mempunyai orang ke{\alpha&HFF&}percayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.05,0:00:46.10,Sub,,0,0,0,,Setiap umat mempunyai orang kep{\alpha&HFF&}ercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.10,0:00:46.15,Sub,,0,0,0,,Setiap umat mempunyai orang kepe{\alpha&HFF&}rcayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.15,0:00:46.20,Sub,,0,0,0,,Setiap umat mempunyai orang keper{\alpha&HFF&}cayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.20,0:00:46.25,Sub,,0,0,0,,Setiap umat mempunyai orang keperc{\alpha&HFF&}ayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.25,0:00:46.30,Sub,,0,0,0,,Setiap umat mempunyai orang keperca{\alpha&HFF&}yaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.30,0:00:46.35,Sub,,0,0,0,,Setiap umat mempunyai orang kepercay{\alpha&HFF&}aan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.35,0:00:46.40,Sub,,0,0,0,,Setiap umat mempunyai orang kepercaya{\alpha&HFF&}an, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.40,0:00:46.45,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaa{\alpha&HFF&}n, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.45,0:00:46.50,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan{\alpha&HFF&}, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.50,0:00:46.55,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan,{\alpha&HFF&} dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.55,0:00:46.65,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, d{\alpha&HFF&}an orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.65,0:00:46.70,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, da{\alpha&HFF&}n orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.70,0:00:46.75,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan{\alpha&HFF&} orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.75,0:00:46.85,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan o{\alpha&HFF&}rang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.85,0:00:46.90,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan or{\alpha&HFF&}ang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.90,0:00:46.95,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan ora{\alpha&HFF&}ng kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:46.95,0:00:47.00,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan oran{\alpha&HFF&}g kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.00,0:00:47.05,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang{\alpha&HFF&} kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.05,0:00:47.15,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang k{\alpha&HFF&}epercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.15,0:00:47.20,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang ke{\alpha&HFF&}percayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.20,0:00:47.25,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kep{\alpha&HFF&}ercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.25,0:00:47.30,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepe{\alpha&HFF&}rcayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.30,0:00:47.35,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang keper{\alpha&HFF&}cayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.35,0:00:47.40,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang keperc{\alpha&HFF&}ayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.40,0:00:47.45,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang keperca{\alpha&HFF&}yaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.45,0:00:47.50,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercay{\alpha&HFF&}aan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.50,0:00:47.55,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercaya{\alpha&HFF&}an umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.55,0:00:47.60,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaa{\alpha&HFF&}n umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.60,0:00:47.65,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan{\alpha&HFF&} umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.65,0:00:47.75,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan u{\alpha&HFF&}mat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.75,0:00:47.80,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan um{\alpha&HFF&}at ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.80,0:00:47.85,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan uma{\alpha&HFF&}t ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.85,0:00:47.90,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat{\alpha&HFF&} ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:47.90,0:00:48.00,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat i{\alpha&HFF&}ni ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.00,0:00:48.05,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat in{\alpha&HFF&}i ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.05,0:00:48.10,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini{\alpha&HFF&} ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.10,0:00:48.20,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini i{\alpha&HFF&}alah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.20,0:00:48.25,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ia{\alpha&HFF&}lah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.25,0:00:48.30,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ial{\alpha&HFF&}ah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.30,0:00:48.35,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini iala{\alpha&HFF&}h Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.35,0:00:48.40,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah{\alpha&HFF&} Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.40,0:00:48.50,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah A{\alpha&HFF&}bu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.50,0:00:48.55,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Ab{\alpha&HFF&}u Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.55,0:00:48.60,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu{\alpha&HFF&} Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.60,0:00:48.70,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu U{\alpha&HFF&}baidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.70,0:00:48.75,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ub{\alpha&HFF&}aidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.75,0:00:48.80,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Uba{\alpha&HFF&}idah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.80,0:00:48.85,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubai{\alpha&HFF&}dah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.85,0:00:48.90,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaid{\alpha&HFF&}ah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.90,0:00:48.95,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaida{\alpha&HFF&}h bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:48.95,0:00:49.00,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah{\alpha&HFF&} bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.00,0:00:49.10,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah b{\alpha&HFF&}in al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.10,0:00:49.15,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bi{\alpha&HFF&}n al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.15,0:00:49.20,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin{\alpha&HFF&} al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.20,0:00:49.30,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin a{\alpha&HFF&}l-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.30,0:00:49.35,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al{\alpha&HFF&}-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.35,0:00:49.40,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-{\alpha&HFF&}Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.40,0:00:49.45,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-J{\alpha&HFF&}arrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.45,0:00:49.50,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Ja{\alpha&HFF&}rrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.50,0:00:49.55,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jar{\alpha&HFF&}rah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.55,0:00:49.60,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarr{\alpha&HFF&}ah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.60,0:00:49.65,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarra{\alpha&HFF&}h. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.65,0:00:49.70,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah{\alpha&HFF&}. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.70,0:00:49.75,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah.{\alpha&HFF&} Hadis riwayat Bukhari.
+Dialogue: 0,0:00:49.75,0:00:49.85,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. H{\alpha&HFF&}adis riwayat Bukhari.
+Dialogue: 0,0:00:49.85,0:00:49.90,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Ha{\alpha&HFF&}dis riwayat Bukhari.
+Dialogue: 0,0:00:49.90,0:00:49.95,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Had{\alpha&HFF&}is riwayat Bukhari.
+Dialogue: 0,0:00:49.95,0:00:50.00,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadi{\alpha&HFF&}s riwayat Bukhari.
+Dialogue: 0,0:00:50.00,0:00:50.05,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis{\alpha&HFF&} riwayat Bukhari.
+Dialogue: 0,0:00:50.05,0:00:50.15,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis r{\alpha&HFF&}iwayat Bukhari.
+Dialogue: 0,0:00:50.15,0:00:50.20,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis ri{\alpha&HFF&}wayat Bukhari.
+Dialogue: 0,0:00:50.20,0:00:50.25,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riw{\alpha&HFF&}ayat Bukhari.
+Dialogue: 0,0:00:50.25,0:00:50.30,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwa{\alpha&HFF&}yat Bukhari.
+Dialogue: 0,0:00:50.30,0:00:50.35,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riway{\alpha&HFF&}at Bukhari.
+Dialogue: 0,0:00:50.35,0:00:50.40,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwaya{\alpha&HFF&}t Bukhari.
+Dialogue: 0,0:00:50.40,0:00:50.45,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat{\alpha&HFF&} Bukhari.
+Dialogue: 0,0:00:50.45,0:00:50.55,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat B{\alpha&HFF&}ukhari.
+Dialogue: 0,0:00:50.55,0:00:50.60,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bu{\alpha&HFF&}khari.
+Dialogue: 0,0:00:50.60,0:00:50.65,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Buk{\alpha&HFF&}hari.
+Dialogue: 0,0:00:50.65,0:00:50.70,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukh{\alpha&HFF&}ari.
+Dialogue: 0,0:00:50.70,0:00:50.75,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukha{\alpha&HFF&}ri.
+Dialogue: 0,0:00:50.75,0:00:50.80,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhar{\alpha&HFF&}i.
+Dialogue: 0,0:00:50.80,0:00:50.85,Sub,,0,0,0,,Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari{\alpha&HFF&}.
+Dialogue: 0,0:00:50.85,0:00:54.36,Sub,,0,0,0,,{\fad(0,180)}Setiap umat mempunyai orang kepercayaan, dan orang kepercayaan umat ini ialah Abu Ubaidah bin al-Jarrah. Hadis riwayat Bukhari.
+Dialogue: 0,0:00:54.35,0:00:54.39,Sub,,0,0,0,,P{\alpha&HFF&}emimpin sejati tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.39,0:00:54.43,Sub,,0,0,0,,Pe{\alpha&HFF&}mimpin sejati tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.43,0:00:54.47,Sub,,0,0,0,,Pem{\alpha&HFF&}impin sejati tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.47,0:00:54.51,Sub,,0,0,0,,Pemi{\alpha&HFF&}mpin sejati tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.51,0:00:54.55,Sub,,0,0,0,,Pemim{\alpha&HFF&}pin sejati tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.55,0:00:54.59,Sub,,0,0,0,,Pemimp{\alpha&HFF&}in sejati tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.59,0:00:54.63,Sub,,0,0,0,,Pemimpi{\alpha&HFF&}n sejati tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.63,0:00:54.67,Sub,,0,0,0,,Pemimpin{\alpha&HFF&} sejati tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.67,0:00:54.75,Sub,,0,0,0,,Pemimpin s{\alpha&HFF&}ejati tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.75,0:00:54.79,Sub,,0,0,0,,Pemimpin se{\alpha&HFF&}jati tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.79,0:00:54.83,Sub,,0,0,0,,Pemimpin sej{\alpha&HFF&}ati tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.83,0:00:54.87,Sub,,0,0,0,,Pemimpin seja{\alpha&HFF&}ti tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.87,0:00:54.91,Sub,,0,0,0,,Pemimpin sejat{\alpha&HFF&}i tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.91,0:00:54.95,Sub,,0,0,0,,Pemimpin sejati{\alpha&HFF&} tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:54.95,0:00:55.03,Sub,,0,0,0,,Pemimpin sejati t{\alpha&HFF&}idak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.03,0:00:55.07,Sub,,0,0,0,,Pemimpin sejati ti{\alpha&HFF&}dak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.07,0:00:55.11,Sub,,0,0,0,,Pemimpin sejati tid{\alpha&HFF&}ak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.11,0:00:55.15,Sub,,0,0,0,,Pemimpin sejati tida{\alpha&HFF&}k meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.15,0:00:55.19,Sub,,0,0,0,,Pemimpin sejati tidak{\alpha&HFF&} meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.19,0:00:55.27,Sub,,0,0,0,,Pemimpin sejati tidak m{\alpha&HFF&}eninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.27,0:00:55.31,Sub,,0,0,0,,Pemimpin sejati tidak me{\alpha&HFF&}ninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.31,0:00:55.36,Sub,,0,0,0,,Pemimpin sejati tidak men{\alpha&HFF&}inggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.36,0:00:55.40,Sub,,0,0,0,,Pemimpin sejati tidak meni{\alpha&HFF&}nggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.40,0:00:55.44,Sub,,0,0,0,,Pemimpin sejati tidak menin{\alpha&HFF&}ggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.44,0:00:55.48,Sub,,0,0,0,,Pemimpin sejati tidak mening{\alpha&HFF&}galkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.48,0:00:55.52,Sub,,0,0,0,,Pemimpin sejati tidak meningg{\alpha&HFF&}alkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.52,0:00:55.56,Sub,,0,0,0,,Pemimpin sejati tidak meningga{\alpha&HFF&}lkan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.56,0:00:55.60,Sub,,0,0,0,,Pemimpin sejati tidak meninggal{\alpha&HFF&}kan orang yang dipimpinnya.
+Dialogue: 0,0:00:55.60,0:00:55.64,Sub,,0,0,0,,Pemimpin sejati tidak meninggalk{\alpha&HFF&}an orang yang dipimpinnya.
+Dialogue: 0,0:00:55.64,0:00:55.68,Sub,,0,0,0,,Pemimpin sejati tidak meninggalka{\alpha&HFF&}n orang yang dipimpinnya.
+Dialogue: 0,0:00:55.68,0:00:55.72,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan{\alpha&HFF&} orang yang dipimpinnya.
+Dialogue: 0,0:00:55.72,0:00:55.80,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan o{\alpha&HFF&}rang yang dipimpinnya.
+Dialogue: 0,0:00:55.80,0:00:55.84,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan or{\alpha&HFF&}ang yang dipimpinnya.
+Dialogue: 0,0:00:55.84,0:00:55.88,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan ora{\alpha&HFF&}ng yang dipimpinnya.
+Dialogue: 0,0:00:55.88,0:00:55.92,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan oran{\alpha&HFF&}g yang dipimpinnya.
+Dialogue: 0,0:00:55.92,0:00:55.96,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang{\alpha&HFF&} yang dipimpinnya.
+Dialogue: 0,0:00:55.96,0:00:56.04,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang y{\alpha&HFF&}ang dipimpinnya.
+Dialogue: 0,0:00:56.04,0:00:56.08,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang ya{\alpha&HFF&}ng dipimpinnya.
+Dialogue: 0,0:00:56.08,0:00:56.12,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yan{\alpha&HFF&}g dipimpinnya.
+Dialogue: 0,0:00:56.12,0:00:56.16,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yang{\alpha&HFF&} dipimpinnya.
+Dialogue: 0,0:00:56.16,0:00:56.24,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yang d{\alpha&HFF&}ipimpinnya.
+Dialogue: 0,0:00:56.24,0:00:56.28,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yang di{\alpha&HFF&}pimpinnya.
+Dialogue: 0,0:00:56.28,0:00:56.32,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yang dip{\alpha&HFF&}impinnya.
+Dialogue: 0,0:00:56.32,0:00:56.36,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yang dipi{\alpha&HFF&}mpinnya.
+Dialogue: 0,0:00:56.36,0:00:56.40,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yang dipim{\alpha&HFF&}pinnya.
+Dialogue: 0,0:00:56.40,0:00:56.44,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yang dipimp{\alpha&HFF&}innya.
+Dialogue: 0,0:00:56.44,0:00:56.48,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yang dipimpi{\alpha&HFF&}nnya.
+Dialogue: 0,0:00:56.48,0:00:56.52,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yang dipimpin{\alpha&HFF&}nya.
+Dialogue: 0,0:00:56.52,0:00:56.56,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yang dipimpinn{\alpha&HFF&}ya.
+Dialogue: 0,0:00:56.56,0:00:56.60,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yang dipimpinny{\alpha&HFF&}a.
+Dialogue: 0,0:00:56.60,0:00:56.64,Sub,,0,0,0,,Pemimpin sejati tidak meninggalkan orang yang dipimpinnya{\alpha&HFF&}.
+Dialogue: 0,0:00:56.64,0:00:58.46,Sub,,0,0,0,,{\fad(0,180)}Pemimpin sejati tidak meninggalkan orang yang dipimpinnya.
+Dialogue: 0,0:00:58.45,0:00:58.50,Sub,,0,0,0,,I{\alpha&HFF&}kuti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.50,0:00:58.55,Sub,,0,0,0,,Ik{\alpha&HFF&}uti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.55,0:00:58.60,Sub,,0,0,0,,Iku{\alpha&HFF&}ti alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.60,0:00:58.65,Sub,,0,0,0,,Ikut{\alpha&HFF&}i alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.65,0:00:58.70,Sub,,0,0,0,,Ikuti{\alpha&HFF&} alurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.70,0:00:58.80,Sub,,0,0,0,,Ikuti a{\alpha&HFF&}lurziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.80,0:00:58.85,Sub,,0,0,0,,Ikuti al{\alpha&HFF&}urziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.85,0:00:58.90,Sub,,0,0,0,,Ikuti alu{\alpha&HFF&}rziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.90,0:00:58.95,Sub,,0,0,0,,Ikuti alur{\alpha&HFF&}ziyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:58.95,0:00:59.00,Sub,,0,0,0,,Ikuti alurz{\alpha&HFF&}iyadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.00,0:00:59.05,Sub,,0,0,0,,Ikuti alurzi{\alpha&HFF&}yadahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.05,0:00:59.10,Sub,,0,0,0,,Ikuti alurziy{\alpha&HFF&}adahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.10,0:00:59.15,Sub,,0,0,0,,Ikuti alurziya{\alpha&HFF&}dahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.15,0:00:59.20,Sub,,0,0,0,,Ikuti alurziyad{\alpha&HFF&}ahku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.20,0:00:59.25,Sub,,0,0,0,,Ikuti alurziyada{\alpha&HFF&}hku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.25,0:00:59.30,Sub,,0,0,0,,Ikuti alurziyadah{\alpha&HFF&}ku untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.30,0:00:59.35,Sub,,0,0,0,,Ikuti alurziyadahk{\alpha&HFF&}u untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.35,0:00:59.40,Sub,,0,0,0,,Ikuti alurziyadahku{\alpha&HFF&} untuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.40,0:00:59.50,Sub,,0,0,0,,Ikuti alurziyadahku u{\alpha&HFF&}ntuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.50,0:00:59.55,Sub,,0,0,0,,Ikuti alurziyadahku un{\alpha&HFF&}tuk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.55,0:00:59.60,Sub,,0,0,0,,Ikuti alurziyadahku unt{\alpha&HFF&}uk kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.60,0:00:59.65,Sub,,0,0,0,,Ikuti alurziyadahku untu{\alpha&HFF&}k kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.65,0:00:59.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk{\alpha&HFF&} kisah sahabat seterusnya.
+Dialogue: 0,0:00:59.70,0:00:59.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk k{\alpha&HFF&}isah sahabat seterusnya.
+Dialogue: 0,0:00:59.80,0:00:59.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk ki{\alpha&HFF&}sah sahabat seterusnya.
+Dialogue: 0,0:00:59.85,0:00:59.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kis{\alpha&HFF&}ah sahabat seterusnya.
+Dialogue: 0,0:00:59.90,0:00:59.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisa{\alpha&HFF&}h sahabat seterusnya.
+Dialogue: 0,0:00:59.95,0:01:00.00,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah{\alpha&HFF&} sahabat seterusnya.
+Dialogue: 0,0:01:00.00,0:01:00.10,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah s{\alpha&HFF&}ahabat seterusnya.
+Dialogue: 0,0:01:00.10,0:01:00.15,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sa{\alpha&HFF&}habat seterusnya.
+Dialogue: 0,0:01:00.15,0:01:00.20,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sah{\alpha&HFF&}abat seterusnya.
+Dialogue: 0,0:01:00.20,0:01:00.25,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah saha{\alpha&HFF&}bat seterusnya.
+Dialogue: 0,0:01:00.25,0:01:00.30,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahab{\alpha&HFF&}at seterusnya.
+Dialogue: 0,0:01:00.30,0:01:00.35,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahaba{\alpha&HFF&}t seterusnya.
+Dialogue: 0,0:01:00.35,0:01:00.40,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat{\alpha&HFF&} seterusnya.
+Dialogue: 0,0:01:00.40,0:01:00.50,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat s{\alpha&HFF&}eterusnya.
+Dialogue: 0,0:01:00.50,0:01:00.55,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat se{\alpha&HFF&}terusnya.
+Dialogue: 0,0:01:00.55,0:01:00.60,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat set{\alpha&HFF&}erusnya.
+Dialogue: 0,0:01:00.60,0:01:00.65,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat sete{\alpha&HFF&}rusnya.
+Dialogue: 0,0:01:00.65,0:01:00.70,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seter{\alpha&HFF&}usnya.
+Dialogue: 0,0:01:00.70,0:01:00.75,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seteru{\alpha&HFF&}snya.
+Dialogue: 0,0:01:00.75,0:01:00.80,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterus{\alpha&HFF&}nya.
+Dialogue: 0,0:01:00.80,0:01:00.85,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusn{\alpha&HFF&}ya.
+Dialogue: 0,0:01:00.85,0:01:00.90,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusny{\alpha&HFF&}a.
+Dialogue: 0,0:01:00.90,0:01:00.95,Sub,,0,0,0,,Ikuti alurziyadahku untuk kisah sahabat seterusnya{\alpha&HFF&}.
+Dialogue: 0,0:01:00.95,0:01:03.12,Sub,,0,0,0,,{\fad(0,180)}Ikuti alurziyadahku untuk kisah sahabat seterusnya.
