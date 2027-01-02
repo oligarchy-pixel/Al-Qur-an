@@ -7,7 +7,7 @@ Episode baru seri sahabat: isi kunci `narasi` dalam ANIMASI/seri/episodes.py (li
 import os, sys, glob, json, re, ast
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from inti import narasikan, burn_subtitle, latar_bersih, campur, tulis_wav, ganti_audio, read_audio, SR
+from inti import narasikan, burn_subtitle, latar_bersih, campur, tulis_wav, ganti_audio, read_audio, bersih_suara, SR, LATAR_DB
 import ms_seri, en_seri, ms_lain, en_lain, ms_akhirat, ms_vo_asli
 
 REPO = os.path.dirname(os.path.dirname(HERE))
@@ -96,14 +96,14 @@ def vo_asli_audio(n, voice_rms=0.11):
     """Campur semula voice-over asal dengan latar yang dibersihkan (tanpa dengung, efek bunyi direndahkan)."""
     import subprocess, numpy as np
     path = mp4(n); sk = os.path.join(os.path.dirname(path), "_skrip")
-    if not os.path.exists(os.path.join(sk, "suara_latar.m4a")):
+    if LATAR_DB is not None and not os.path.exists(os.path.join(sk, "suara_latar.m4a")):
         subprocess.run([sys.executable, os.path.join(HERE, "latar_tanpa_vo.py"), f"{n:02d}"], check=True)
     vo_path = os.path.join(UPLOADS, [f for f in os.listdir(UPLOADS) if f.startswith(VO_FILE[n])][0])
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
                                capture_output=True, text=True).stdout)
     N = int(dur * SR); vo = read_audio(vo_path); vo = np.pad(vo, (0, max(0, N - len(vo))))[:N]
     vo = vo / (np.sqrt(np.mean(vo[np.abs(vo) > 0.01] ** 2)) + 1e-9) * voice_rms
-    ganti_audio(path, tulis_wav(campur(latar_bersih(os.path.join(sk, "suara_latar.m4a"), N), vo)))
+    ganti_audio(path, tulis_wav(campur(latar_bersih(os.path.join(sk, "suara_latar.m4a"), N, LATAR_DB), bersih_suara(vo))))
 
 def jalankan_audio(n):
     """Perbaiki audio sahaja (gambar & subtitle dikekalkan)."""

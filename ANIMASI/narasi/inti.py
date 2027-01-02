@@ -138,14 +138,17 @@ def _video_asli(mp4, asli=None):
             os.replace(src + ".part", src)
     return src
 
-LATAR_DB = float(os.environ.get("NARASI_LATAR_DB", "-40"))
+# Tanpa musik latar & efek bunyi: hanya suara narasi. Tetapkan NARASI_LATAR_DB=-40 (misalnya) untuk menghidupkannya semula.
+_l = os.environ.get("NARASI_LATAR_DB", "mati")
+LATAR_DB = None if _l == "mati" else float(_l)
 PUNCAK_DB = -30.0   # batas atas kuat latar dalam jendela 50 ms
 # Pembersih suara latar: buang dengung/bunyi rendah (<200 Hz) dan desis tinggi, ratakan lonjakan efek bunyi yang keras.
 FILTER_LATAR = ("highpass=f=200:poles=2,highpass=f=200:poles=2,lowpass=f=7000,"
                 "acompressor=threshold=-32dB:ratio=10:attack=3:release=250:makeup=1,alimiter=limit=0.5:attack=2:release=80")
 
 def latar_bersih(path, n, rms_db=LATAR_DB):
-    """Suara latar yang sudah dibersihkan dan dikecilkan, panjang n sampel."""
+    """Suara latar yang sudah dibersihkan dan dikecilkan, panjang n sampel. rms_db=None: senyap (tanpa latar)."""
+    if rms_db is None: return np.zeros(n)
     tmp = os.path.join(CACHE, "latar_%d.f32" % os.getpid())
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", path, "-af", FILTER_LATAR, "-ac", "1", "-ar", str(SR), "-f", "f32le", tmp], check=True)
     bed = np.fromfile(tmp, np.float32).astype(np.float64); os.remove(tmp)
@@ -163,6 +166,16 @@ def campur(bed, vo, duck=0.2):
     env = smooth((np.abs(vo) > 0.004).astype(float), int(0.25 * SR))
     env = np.clip(smooth(env, int(0.15 * SR)) * 1.6, 0, 1)
     return bed * (1 - (1 - duck) * env) + vo
+
+def bersih_suara(x):
+    """Saring suara narasi: buang bunyi rendah < 70 Hz (dengung) dan desis latar."""
+    tmp_i = os.path.join(CACHE, "vo_i_%d.f32" % os.getpid()); tmp_o = tmp_i.replace("vo_i", "vo_o")
+    x.astype(np.float32).tofile(tmp_i)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", tmp_i,
+                    "-af", "highpass=f=70:poles=2,afftdn=nr=12:nf=-50,agate=threshold=0.004:ratio=4:attack=5:release=120",
+                    "-f", "f32le", "-ar", str(SR), "-ac", "1", tmp_o], check=True)
+    y = np.fromfile(tmp_o, np.float32).astype(np.float64); os.remove(tmp_i); os.remove(tmp_o)
+    return np.pad(y, (0, max(0, len(x) - len(y))))[:len(x)]
 
 def tulis_wav(mix):
     wav = os.path.join(CACHE, "mix_%d.wav" % os.getpid())
@@ -202,7 +215,7 @@ def narasikan(mp4, lines, margin_v=130, kotak=False, duck=0.2, voice_rms=0.11, b
         flag = ""
         if end > t1 + 0.05: flag = " LEWAT"; lewat += 1
         if report: print(f"  {start:6.2f}-{end:6.2f} (slot s/d {t1:6.2f}) laju {rate:+3d}%{flag}  {en[:60]}")
-    wav = tulis_wav(campur(bed, vo, duck))
+    wav = tulis_wav(campur(bed, bersih_suara(vo), duck))
     if hanya_audio:
         ganti_audio(mp4, wav); return cues, lewat
     ass = os.path.join(sk, "subtitle_melayu.ass"); make_ass(cues, ass, margin_v, kotak)
