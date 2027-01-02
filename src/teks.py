@@ -5,7 +5,7 @@ M=[('\u064b\u06ed','\u08f0'),('\u064c\u06ed','\u08f1'),('\u064d\u06e2','\u08f2')
 def fix(w):
     w=re.sub('([\u064b\u064c\u064d])(\u0651)',r'\2\1',w)
     for a,b in M: w=w.replace(a,b)
-    return w
+    return re.sub(r'(?<=\S) (?=[\u06d6-\u06dc])','',w)
 k=json.load(open(f));k={v:[fix(w) for w in ws] for v,ws in k.items()};json.dump(k,open(f,'w'),ensure_ascii=False)
 A={str(a['no']):a['arab'] for a in json.load(open(R+'/data/quran_ms.json'))[N-1]['ayat']}
 T='\u064b\u064c\u064d\u08f0\u08f1\u08f2\u064e\u064f\u0650\u0651\u06e1\u06e2\u06ed';C=lambda s:collections.Counter(c for c in s if c in T)
