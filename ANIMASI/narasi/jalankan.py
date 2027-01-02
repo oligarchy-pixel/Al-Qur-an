@@ -1,12 +1,13 @@
 """Narasi AI bahasa Inggeris + subtitle Melayu mengetik untuk semua video DAFTAR-VIDEO.
 Pakai:  python3 jalankan.py 1 5 6 8 9-33        (nombor atau julat)
         python3 jalankan.py semua
+        python3 jalankan.py --audio semua   (audio sahaja: latar dibersihkan, gambar & subtitle tidak diubah)
 02, 03, 04, 07 sudah ada voice-over Inggeris asal: hanya subtitle Melayu dibakar (audio tidak diubah).
 Episode baru seri sahabat: isi kunci `narasi` dalam ANIMASI/seri/episodes.py (lihat NARASI.md); batch.py memanggil modul ini."""
 import os, sys, glob, json, re, ast
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from inti import narasikan, burn_subtitle
+from inti import narasikan, burn_subtitle, latar_bersih, campur, tulis_wav, ganti_audio, read_audio, SR
 import ms_seri, en_seri, ms_lain, en_lain, ms_akhirat, ms_vo_asli
 
 REPO = os.path.dirname(os.path.dirname(HERE))
@@ -88,6 +89,29 @@ def vo_asli(n):
     shutil.copy(_video_asli(path), path)              # mula daripada video asal supaya subtitle tidak bertindih
     burn_subtitle(path, [(a, b, t) for (a, b, _), t in zip(W, subs)], VO_ASLI[n], False)
 
+VO_FILE = {2: "8f432c42", 3: "0ba3d274", 4: "693f7f68", 7: "1b66721d"}   # voice-over Inggeris asal (muat naik pengguna)
+UPLOADS = "/root/.claude/uploads/06fbf1ed-987f-5f23-8ee6-ea05fd4d4a70"
+
+def vo_asli_audio(n, voice_rms=0.11):
+    """Campur semula voice-over asal dengan latar yang dibersihkan (tanpa dengung, efek bunyi direndahkan)."""
+    import subprocess, numpy as np
+    path = mp4(n); sk = os.path.join(os.path.dirname(path), "_skrip")
+    if not os.path.exists(os.path.join(sk, "suara_latar.m4a")):
+        subprocess.run([sys.executable, os.path.join(HERE, "latar_tanpa_vo.py"), f"{n:02d}"], check=True)
+    vo_path = os.path.join(UPLOADS, [f for f in os.listdir(UPLOADS) if f.startswith(VO_FILE[n])][0])
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                               capture_output=True, text=True).stdout)
+    N = int(dur * SR); vo = read_audio(vo_path); vo = np.pad(vo, (0, max(0, N - len(vo))))[:N]
+    vo = vo / (np.sqrt(np.mean(vo[np.abs(vo) > 0.01] ** 2)) + 1e-9) * voice_rms
+    ganti_audio(path, tulis_wav(campur(latar_bersih(os.path.join(sk, "suara_latar.m4a"), N), vo)))
+
+def jalankan_audio(n):
+    """Perbaiki audio sahaja (gambar & subtitle dikekalkan)."""
+    print(f"== audio {n:02d} {os.path.basename(mp4(n))}", flush=True)
+    if n in VO_ASLI: vo_asli_audio(n); return 0
+    fn, mv, kotak = PLAN.get(n, (lambda: lines_seri(n), 120, True))
+    return narasikan(mp4(n), fn(), hanya_audio=True, report=False)[1]
+
 def jalankan(n):
     print(f"== {n:02d} {os.path.basename(mp4(n))}", flush=True)
     if n in VO_ASLI: vo_asli(n); return 0
@@ -104,6 +128,7 @@ def nombor(args):
     return out
 
 if __name__ == "__main__":
-    tot = 0
-    for n in nombor(sys.argv[1:]): tot += jalankan(n)
+    tot = 0; a = sys.argv[1:]
+    f = jalankan_audio if a and a[0] == "--audio" else jalankan
+    for n in nombor([x for x in a if x != "--audio"]): tot += f(n)
     print(f"SELESAI, baris melebihi slot: {tot}", flush=True)

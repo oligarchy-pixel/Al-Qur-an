@@ -138,17 +138,52 @@ def _video_asli(mp4, asli=None):
             os.replace(src + ".part", src)
     return src
 
-def narasikan(mp4, lines, margin_v=130, kotak=False, duck=0.3, voice_rms=0.11, bed_rms_db=None, report=True, asli=None):
+LATAR_DB = float(os.environ.get("NARASI_LATAR_DB", "-40"))   # kuat suara latar (RMS dBFS); narasi kira-kira -19 dBFS
+# Pembersih suara latar: buang dengung/bunyi rendah (<200 Hz) dan desis tinggi, ratakan lonjakan efek bunyi yang keras.
+FILTER_LATAR = ("highpass=f=200:poles=2,highpass=f=200:poles=2,lowpass=f=7000,"
+                "acompressor=threshold=-32dB:ratio=10:attack=3:release=250:makeup=1,alimiter=limit=0.5:attack=2:release=80")
+
+def latar_bersih(path, n, rms_db=LATAR_DB):
+    """Suara latar yang sudah dibersihkan dan dikecilkan, panjang n sampel."""
+    tmp = os.path.join(CACHE, "latar_%d.f32" % os.getpid())
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", path, "-af", FILTER_LATAR, "-ac", "1", "-ar", str(SR), "-f", "f32le", tmp], check=True)
+    bed = np.fromfile(tmp, np.float32).astype(np.float64); os.remove(tmp)
+    bed = np.pad(bed, (0, max(0, n - len(bed))))[:n]
+    r = np.sqrt(np.mean(bed ** 2))
+    return bed * (10 ** (rms_db / 20) / r) if r > 1e-6 else bed
+
+def campur(bed, vo, duck=0.2):
+    """Latar diredam lagi (ducking) ketika suara berbunyi."""
+    env = smooth((np.abs(vo) > 0.004).astype(float), int(0.25 * SR))
+    env = np.clip(smooth(env, int(0.15 * SR)) * 1.6, 0, 1)
+    return bed * (1 - (1 - duck) * env) + vo
+
+def tulis_wav(mix):
+    wav = os.path.join(CACHE, "mix_%d.wav" % os.getpid())
+    with wave.open(wav, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((np.clip(mix / max(1.0, np.abs(mix).max() / 0.98), -1, 1) * 32767).astype(np.int16).tobytes())
+    return wav
+
+AUD = ["-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "160k"]
+
+def ganti_audio(mp4, wav):
+    """Ganti audio saja; gambar (termasuk subtitle yang sudah dibakar) disalin apa adanya."""
+    tmp = mp4 + ".tmp.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", *AUD,
+                    "-movflags", "+faststart", "-shortest", tmp], check=True)
+    os.replace(tmp, mp4); os.remove(wav)
+
+def narasikan(mp4, lines, margin_v=130, kotak=False, duck=0.2, voice_rms=0.11, bed_rms_db=LATAR_DB, report=True, asli=None, hanya_audio=False):
+    """hanya_audio=True: gambar & subtitle video sekarang dikekalkan, hanya audio dibuat semula."""
     folder = os.path.dirname(mp4); sk = os.path.join(folder, "_skrip"); os.makedirs(sk, exist_ok=True)
-    src = _video_asli(mp4, asli)
+    src = mp4 if hanya_audio else _video_asli(mp4, asli)
     bed_path = os.path.join(sk, "suara_latar.m4a")
     if not os.path.exists(bed_path):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-vn", "-c:a", "copy", bed_path], check=True)
-    bed = read_audio(bed_path)
-    if bed_rms_db is not None: bed *= 10 ** (bed_rms_db / 20) / (np.sqrt(np.mean(bed ** 2)) + 1e-9)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
                                capture_output=True, text=True).stdout)
-    n = int(dur * SR); bed = np.pad(bed, (0, max(0, n - len(bed))))[:n]
+    n = int(dur * SR); bed = latar_bersih(bed_path, n, bed_rms_db)
     vo = np.zeros(n); prev_end = 0.0; cues = []; lewat = 0
     for t0, t1, en, ms in lines:
         if not en: continue
@@ -161,18 +196,12 @@ def narasikan(mp4, lines, margin_v=130, kotak=False, duck=0.3, voice_rms=0.11, b
         flag = ""
         if end > t1 + 0.05: flag = " LEWAT"; lewat += 1
         if report: print(f"  {start:6.2f}-{end:6.2f} (slot s/d {t1:6.2f}) laju {rate:+3d}%{flag}  {en[:60]}")
-    env = smooth((np.abs(vo) > 0.004).astype(float), int(0.25 * SR))
-    env = np.clip(smooth(env, int(0.15 * SR)) * 1.6, 0, 1)
-    mix = bed * (1 - (1 - duck) * env) + vo
-    wav = os.path.join(CACHE, "mix_%d.wav" % os.getpid())
-    with wave.open(wav, "wb") as w:
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
-        w.writeframes((np.clip(mix / max(1.0, np.abs(mix).max() / 0.98), -1, 1) * 32767).astype(np.int16).tobytes())
+    wav = tulis_wav(campur(bed, vo, duck))
+    if hanya_audio:
+        ganti_audio(mp4, wav); return cues, lewat
     ass = os.path.join(sk, "subtitle_melayu.ass"); make_ass(cues, ass, margin_v, kotak)
     tmp = mp4 + ".tmp.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-i", wav, "-map", "0:v", "-map", "1:a",
-                    "-vf", f"subtitles=filename='{ass}'", *ENC,
-                    "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "160k",
-                    "-movflags", "+faststart", "-shortest", tmp], check=True)
+                    "-vf", f"subtitles=filename='{ass}'", *ENC, *AUD, "-movflags", "+faststart", "-shortest", tmp], check=True)
     os.replace(tmp, mp4); os.remove(wav)
     return cues, lewat

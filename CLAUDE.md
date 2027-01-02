@@ -19,7 +19,9 @@ Cara menjalankannya ada di `ANIMASI/narasi/NARASI.md`.
   - Teks Indonesia: "shalallahu alaihi wasallam" (bukan SAW atau ﷺ), "alaihissalam", "radhiyallahu 'anhu", "Hadis Riwayat …", "Surah … ayat …".
   - Narasi Inggris dan subtitle Melayu: "sallallahu alaihi wasallam", "radhiyallahu anhu" / "radhiallahu anhu".
 - **Jangan menggambarkan:** para nabi dan malaikat tidak digambarkan; sahabat tanpa wajah; tidak ada kekerasan grafis.
-- **Suara:** tidak boleh ada dengung (drone); bunyi "ting" boleh.
+- **Suara:** tidak boleh ada dengung (drone) dan tidak boleh ada efek suara yang bising atau mengganggu; bunyi "ting" boleh asal lembut.
+  Suara AI harus terdengar jelas. Musik latar disaring di bawah 200 Hz, lonjakan diratakan, kerasnya sekitar −40 dBFS RMS,
+  dan diredam lagi saat narasi berbicara. Semua ini otomatis lewat `latar_bersih()` di `ANIMASI/narasi/inti.py`.
 - **Tampilan:** teks di tengah; watermark @alurziyadahku rapi dan tidak mengganggu.
 - **Arsip:** setiap video disimpan di `DAFTAR-VIDEO/NN_Judul/` dengan nomor berurutan.
 - **Git:** commit dan push setelah setiap pekerjaan.
