@@ -4,9 +4,9 @@ const rng=s=>()=>((s=Math.imul(s^s>>>15,1|s))^(s+=Math.imul(s^s>>>7,61|s)),((s^s
 const mix=(a,b,k)=>a+(b-a)*k, cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
 const cache={};
 // lapisan statik dengan margin 200 px agar kamera bebas bergerak
-function layer(key,draw){ if(!cache[key]){const k=document.createElement('canvas');k.width=W+400;k.height=H+400;const g=k.getContext('2d');g.translate(200,200);draw(g);cache[key]=k} return cache[key]}
+function layer(key,draw){ if(!cache[key]){const k=document.createElement('canvas');const Q=window.Q||1;k.width=(W+400)*Q;k.height=(H+400)*Q;const g=k.getContext('2d');g.scale(Q,Q);g.translate(200,200);draw(g);cache[key]=k} return cache[key]}
 function cam(c,x,y,z,fn){c.save();c.translate(W/2,H*.62);c.scale(z,z);c.translate(-W/2+x,-H*.62+y);fn();c.restore()}
-const put=(c,key,draw)=>c.drawImage(layer(key,draw),-200,-200);
+const put=(c,key,draw)=>c.drawImage(layer(key,draw),-200,-200,W+400,H+400);
 function grad(c,y0,y1,st){const g=c.createLinearGradient(0,y0,0,y1);st.forEach(([o,k])=>g.addColorStop(o,k));return g}
 function sky(c,st,y1=1300){c.fillStyle=grad(c,0,y1,st);c.fillRect(-300,-300,W+600,H+600)}
 function glow(c,x,y,r,rgb,a=1,sy=1){c.save();c.translate(x,y);c.scale(1,sy);const g=c.createRadialGradient(0,0,0,0,0,r);g.addColorStop(0,`rgba(${rgb},${a})`);g.addColorStop(.35,`rgba(${rgb},${a*.45})`);g.addColorStop(1,`rgba(${rgb},0)`);c.globalCompositeOperation='screen';c.fillStyle=g;c.fillRect(-r,-r,2*r,2*r);c.restore()}
