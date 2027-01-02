@@ -21,14 +21,28 @@ if os.path.isdir(SITE): shutil.rmtree(SITE)
 def site_file(key, src, name):
     dst = os.path.join(SITE, key, name); os.makedirs(os.path.dirname(dst), exist_ok=True)
     shutil.copy(src, dst); return name
+ARSIP_CACHE = os.path.join(os.environ.get("ARSIP_CACHE", "/tmp/claude-0/s/168649344305/scratchpad/arsip_kecil"))
+def versi_arsip(src):
+    """Video di atas batas file halaman (30 MB) dipadatkan menjadi SATU file (resolusi sama, encode 2 lintasan)
+    supaya bisa diputar langsung dan diunduh utuh. Master HD di DAFTAR-VIDEO tidak diubah."""
+    if os.path.getsize(src) <= CHUNK: return src
+    import hashlib
+    h = hashlib.sha1(open(src, "rb").read()).hexdigest()[:16]
+    os.makedirs(ARSIP_CACHE, exist_ok=True); out = os.path.join(ARSIP_CACHE, h + ".mp4")
+    if os.path.exists(out): return out
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src], capture_output=True, text=True).stdout)
+    vb = int((28.5e6 * 8 / dur - 130e3) / 1000)
+    log = os.path.join(ARSIP_CACHE, h + "_2pass")
+    base = ["ffmpeg", "-v", "error", "-y", "-i", src, "-c:v", "libx264", "-preset", "slow", "-b:v", f"{vb}k", "-maxrate", f"{int(vb*1.6)}k", "-bufsize", f"{vb*2}k",
+            "-pix_fmt", "yuv420p", "-passlogfile", log]
+    subprocess.run(base + ["-pass", "1", "-an", "-f", "mp4", "/dev/null"], check=True)
+    subprocess.run(base + ["-pass", "2", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out + ".tmp.mp4"], check=True)
+    os.replace(out + ".tmp.mp4", out)
+    for f in glob.glob(log + "*"): os.remove(f)
+    assert os.path.getsize(out) <= 32 * 2**20, (src, os.path.getsize(out))
+    return out
 def site_video(key, src, no):
-    if os.path.getsize(src) <= CHUNK: return [site_file(key, src, f"v/{no:02d}.mp4")]
-    parts = []; os.makedirs(os.path.join(SITE, key, "v"), exist_ok=True)
-    with open(src, "rb") as f:
-        k = 1
-        while (b := f.read(CHUNK)):
-            name = f"v/{no:02d}_bagian{k}.mp4"; open(os.path.join(SITE, key, name), "wb").write(b); parts.append(name); k += 1
-    return parts
+    return [site_file(key, versi_arsip(src), f"v/{no:02d}.mp4")]
 def cover_local(hk, c):
     name = f"c/{os.path.basename(c)}"
     for k in {"utama", hk}: site_file(k, c, name)
@@ -127,6 +141,7 @@ for d in sorted(os.listdir(base)):
                       covers=[dict(label=label(c), url=RAW + quote(rel(c)), file=os.path.basename(c),
                                    local=cover_local(hk, c)) for c in covers],
                       img=thumb(vert[0]) if vert else frame_thumb(mp4), caps=caps))
+    items[-1]["mb"] = round(os.path.getsize(os.path.join(SITE, hk, items[-1]["parts"][0])) / 1e6, 1)   # ukuran file yang diunduh dari arsip
     print(f"{no:02d} {items[-1]['name'][:40]:40s} {w}x{h} {dur:5.1f}s {mb:5.1f}MB cover={len(covers)} caption={'+'.join(caps) or '-'}")
 
 total = sum(i["dur"] for i in items)
@@ -176,11 +191,14 @@ summary{cursor:pointer;font-weight:600;min-height:32px}
 .tabs{display:flex;gap:6px;margin:8px 0}
 .tabs button{font:600 13px Inter;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;min-height:36px}
 .tabs button[aria-pressed=true]{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
-.cap{white-space:pre-wrap;font-size:14px;line-height:1.5;max-height:260px;overflow:auto;background:light-dark(#f7f2e6,#0a1813);border-radius:10px;padding:10px;border:1px solid var(--line)}
-.tags{font-size:14px;color:var(--gold);word-break:break-word}
+.cap{-webkit-user-select:text;user-select:text;white-space:pre-wrap;font-size:14px;line-height:1.5;max-height:260px;overflow:auto;background:light-dark(#f7f2e6,#0a1813);border-radius:10px;padding:10px;border:1px solid var(--line)}
+.tags{-webkit-user-select:all;user-select:all;font-size:14px;color:var(--gold);word-break:break-word}
 .back{color:#d8e6dc;margin:0 0 6px}.back a{color:#e3bd6d}
 a.b small{font-weight:400;opacity:.8}
 .ok{color:#2f9e6a;font-size:14px;min-height:18px;font-weight:600}
+.manual textarea{width:100%;font:14px/1.5 inherit;border-radius:10px;padding:10px;border:2px solid #e3bd6d;background:light-dark(#fff,#0a1813);color:inherit;-webkit-user-select:text;user-select:text}
+.where{position:absolute;left:50%;top:calc(50% + 48px);transform:translateX(-50%);white-space:nowrap;font-size:13px;color:#fff;background:rgba(7,19,15,.78);padding:3px 10px;border-radius:999px}
+a.play{display:grid;place-items:center;text-decoration:none}
 .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;border:2px solid #e3bd6d;background:rgba(7,19,15,.72);color:#e3bd6d;font-size:28px;cursor:pointer}
 .cov video{width:100%;height:100%;display:block;background:#000}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mut);font-size:14px}
@@ -216,14 +234,16 @@ const card = v => {
   const langs = Object.keys(v.caps);
   return `<article class="card" id="ep${String(v.no).padStart(2, "0")}" data-no="${v.no}">
   <div class="cov"><img loading="lazy" src="${v.img}" alt="Cover ${esc(v.name)}"><span class="no">${String(v.no).padStart(2, "0")}</span>
-    <button class="play" data-play aria-label="Putar ${esc(v.name)}">▶</button></div>
+    ${v.home !== HERE && URLS[v.home]
+      ? `<a class="play" href="${esc(URLS[v.home])}#ep${String(v.no).padStart(2, "0")}" target="_blank" rel="noopener" aria-label="Putar ${esc(v.name)} di ${esc(TITLES[v.home])}">▶</a><span class="where">Putar &amp; unduh di ${esc(TITLES[v.home])}</span>`
+      : `<button class="play" data-play aria-label="Putar ${esc(v.name)}">▶</button>`}</div>
   <div class="body">
     <div class="ser">${esc(v.series)}</div>
     <h2>${esc(v.name)}</h2>
     ${langs[0] && v.caps[langs[0]].title ? `<p class="en">${esc(v.caps[langs[0]].title)}</p>` : ""}
     <div class="meta">${mm(v.dur)} · ${v.w}×${v.h} · ${v.mb} MB</div>
     <div class="acts">
-      ${DL && v.home !== HERE && URLS[v.home]
+      ${v.home !== HERE && URLS[v.home]
         ? `<a class="b p" href="${esc(URLS[v.home])}#ep${String(v.no).padStart(2, "0")}" target="_blank" rel="noopener">⬇ Unduh video HD <small>(${esc(TITLES[v.home])})</small></a>`
         : `<a class="b p" data-dl="video" href="${esc(v.video)}" target="_blank" rel="noopener">⬇ Unduh video HD</a>`}
       ${v.covers.map((c, i) => `<a class="b s" data-dl="cover" data-i="${i}" href="${esc(c.url)}" target="_blank" rel="noopener">⬇ ${esc(c.label)}</a>`).join("")}
@@ -242,7 +262,8 @@ const capbox = (v, lang) => {
   <div class="cap">${esc(c.caption)}</div>
   <div class="acts" style="margin-top:8px"><button class="b s" data-copy="caption">Salin caption</button><button class="b s" data-copy="all">Salin caption + hashtag</button></div>
   ${c.tags ? `<p class="tags">${esc(c.tags)}</p><div class="acts"><button class="b s" data-copy="tags">Salin hashtag</button></div>` : ""}
-  <div class="ok cp" aria-live="polite"></div>`;
+  <div class="ok cp" aria-live="polite"></div>
+  <div class="manual" hidden><textarea readonly rows="6" aria-label="Teks untuk disalin"></textarea></div>`;
 };
 const capText = (c) => [c.title && "TITLE\\n" + c.title, c.alts && c.alts.length && "ALTERNATIVE TITLES\\n" + c.alts.map(a => "- " + a).join("\\n"), "CAPTION\\n" + c.caption, c.tags && "HASHTAGS\\n" + c.tags].filter(Boolean).join("\\n\\n\\n") + "\\n";
 const grid = document.getElementById("grid"), q = document.getElementById("q");
@@ -258,13 +279,23 @@ const render = () => {
   document.getElementById("none").hidden = list.length > 0;
 };
 const say = (el, sel, t, keep) => { const m = el.querySelector(sel); m.textContent = t; if (!keep) setTimeout(() => { if (m.textContent === t) m.textContent = ""; }, 4000); };
-const copy = async (text, el) => {
+const copy = async (text, btn) => {
+  const el = btn.closest(".card") || document.body;
   let ok = false;
   try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
-    const t = document.createElement("textarea"); t.value = text; document.body.appendChild(t); t.select();
+    const t = document.createElement("textarea"); t.value = text; t.setAttribute("readonly", "");
+    t.style.cssText = "position:fixed;top:0;left:0;width:2px;height:2px;opacity:0";
+    document.body.appendChild(t); t.focus(); t.select(); t.setSelectionRange(0, text.length);
     try { ok = document.execCommand("copy"); } catch (e2) {} t.remove();
   }
-  say(el, ".cp", ok ? "Tersalin." : "Gagal menyalin — pilih teksnya lalu salin manual.");
+  const box = el.querySelector(".manual");
+  if (ok) { if (box) box.hidden = true; say(el, ".cp", "Tersalin ✓"); return; }
+  // aplikasi menolak menyalin otomatis: tampilkan teksnya sudah terpilih, tinggal tekan Salin
+  if (box) {
+    box.hidden = false; const ta = box.querySelector("textarea"); ta.value = text;
+    ta.focus(); ta.select(); ta.setSelectionRange(0, text.length);
+    say(el, ".cp", "Teks sudah dipilih di kotak bawah — tekan lama lalu pilih Salin.", true);
+  }
 };
 // unduhan langsung di halaman claude.ai; di luar itu tombol membuka file di GitHub
 let DL = null;
@@ -307,11 +338,12 @@ grid.addEventListener("click", e => {
     return;
   }
   if (b.hasAttribute("data-play")) {
-    if (v.home !== HERE) { say(el, ".st", URLS[v.home] ? "Video ini tersimpan di " + TITLES[v.home] + " — tekan Unduh video HD." : "Video belum tersedia di halaman ini."); return; }
+    if (v.home !== HERE) { say(el, ".st", "Video belum tersedia di halaman ini."); return; }
     const cov = el.querySelector(".cov"), vid = document.createElement("video");
     vid.controls = true; vid.playsInline = true; vid.autoplay = true;
     cov.replaceChildren(vid);
-    if (v.parts.length === 1) vid.src = v.parts[0];
+    vid.onerror = () => say(el, ".st", "Video gagal diputar. Coba muat ulang halaman.", true);
+    if (v.parts.length === 1) { vid.src = v.parts[0]; vid.play?.().catch(() => {}); }
     else { say(el, ".st", "Memuat video…", true); (cache[v.no] ||= fetchParts(v, el)).then(bl => { vid.src = URL.createObjectURL(bl); say(el, ".st", ""); }).catch(() => say(el, ".st", "Video tidak bisa dimuat di sini.")); }
     return;
   }
