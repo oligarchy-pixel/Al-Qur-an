@@ -93,6 +93,7 @@ VO_FILE = {2: "8f432c42", 3: "0ba3d274", 4: "693f7f68", 7: "1b66721d"}   # voice
 UPLOADS = "/root/.claude/uploads/06fbf1ed-987f-5f23-8ee6-ea05fd4d4a70"
 
 def vo_asli_audio(n, voice_rms=0.11):
+    from sfx import sfx_lain
     """Campur semula voice-over asal dengan latar yang dibersihkan (tanpa dengung, efek bunyi direndahkan)."""
     import subprocess, numpy as np
     path = mp4(n); sk = os.path.join(os.path.dirname(path), "_skrip")
@@ -103,20 +104,30 @@ def vo_asli_audio(n, voice_rms=0.11):
                                capture_output=True, text=True).stdout)
     N = int(dur * SR); vo = read_audio(vo_path); vo = np.pad(vo, (0, max(0, N - len(vo))))[:N]
     vo = vo / (np.sqrt(np.mean(vo[np.abs(vo) > 0.01] ** 2)) + 1e-9) * voice_rms
-    ganti_audio(path, tulis_wav(campur(latar_bersih(os.path.join(sk, "suara_latar.m4a"), N, LATAR_DB), bersih_suara(vo, kuat=True))))
+    fx = sfx_lain(n, dur); fx = np.pad(fx, (0, max(0, N - len(fx))))[:N]
+    ganti_audio(path, tulis_wav(campur(latar_bersih(os.path.join(sk, "suara_latar.m4a"), N, LATAR_DB) + fx, bersih_suara(vo, kuat=True), duck=0.35)))
 
 def jalankan_audio(n):
     """Perbaiki audio sahaja (gambar & subtitle dikekalkan)."""
     print(f"== audio {n:02d} {os.path.basename(mp4(n))}", flush=True)
     if n in VO_ASLI: vo_asli_audio(n); return 0
+    return narasikan(mp4(n), *rencana(n)[:1], hanya_audio=True, report=False, sfx=sfx_untuk(n))[1]
+
+def rencana(n):
     fn, mv, kotak = PLAN.get(n, (lambda: lines_seri(n), 120, True))
-    return narasikan(mp4(n), fn(), hanya_audio=True, report=False)[1]
+    return fn(), mv, kotak
+
+def sfx_untuk(n):
+    """Efek suara lembut yang sesuai episode (sfx.py)."""
+    from sfx import sfx_seri, sfx_lain
+    if n in PLAN: ls = PLAN[n][0](); return lambda dur: sfx_lain(n, dur, ls)
+    return lambda dur: sfx_seri(n, dur)
 
 def jalankan(n):
     print(f"== {n:02d} {os.path.basename(mp4(n))}", flush=True)
     if n in VO_ASLI: vo_asli(n); return 0
     fn, mv, kotak = PLAN.get(n, (lambda: lines_seri(n), 120, True))
-    cues, lewat = narasikan(mp4(n), fn(), margin_v=mv, kotak=kotak)
+    cues, lewat = narasikan(mp4(n), fn(), margin_v=mv, kotak=kotak, sfx=sfx_untuk(n))
     return lewat
 
 def nombor(args):

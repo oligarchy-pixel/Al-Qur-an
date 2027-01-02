@@ -7,6 +7,7 @@ Teks di layar tetap bahasa Indonesia.
 ## File
 | File | Isi |
 |---|---|
+| `sfx.py` | Efek suara lembut per episode: `sfx_seri(n, durasi)` memilih bunyi menurut jenis adegan di `episodes.py` (ride = derap kuda, night = jangkrik, scroll = halaman, market = gumam pasar + koin, dst.); `sfx_lain()` untuk video 01–08. Tanpa musik, dengung, atau dentuman; dibuang < 150 Hz; puncak −30 dBFS. |
 | `inti.py` | `narasikan()`: suara TTS (disaring dengan `bersih_suara()`), tanpa musik latar atau efek (`LATAR_DB` mati), subtitle ASS mengetik, satu kali encode. `burn_subtitle()`: untuk video yang sudah bersuara. |
 | `jalankan.py` | Jadwal waktu per video, lalu memanggil `inti.py`. `python3 jalankan.py semua` atau `python3 jalankan.py 9-33 1 5`. |
 | `en_seri.py`, `ms_seri.py` | Narasi Inggris dan subtitle Melayu seri sahabat 09–33. |

@@ -27,9 +27,9 @@ for ep in EPISODES:
     shutil.copy(os.path.join(out, "video.mp4"), vid)
     # narasi AI bahasa Inggeris + subtitle Melayu mengetik (wajib untuk setiap episode; lihat ANIMASI/narasi/NARASI.md)
     sys.path.insert(0, os.path.join(REPO, "ANIMASI", "narasi"))
-    from jalankan import lines_seri
+    from jalankan import lines_seri, sfx_untuk
     from inti import narasikan
-    _, lewat = narasikan(vid, lines_seri(n), margin_v=120, kotak=True, asli=os.path.join(out, "video.mp4"))
+    _, lewat = narasikan(vid, lines_seri(n), margin_v=120, kotak=True, asli=os.path.join(out, "video.mp4"), sfx=sfx_untuk(n))
     if lewat: print(f"  perhatian: {lewat} baris narasi melebihi slot, pendekkan teksnya", flush=True)
     shutil.copy(os.path.join(out, "cover.png"), os.path.join(folder, f"{n:02d}_cover_9x16.png"))
     shutil.copy(os.path.join(out, "caption.txt"), os.path.join(folder, f"{n:02d}_caption_EN.txt"))

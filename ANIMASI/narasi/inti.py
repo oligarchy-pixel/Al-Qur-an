@@ -196,8 +196,9 @@ def ganti_audio(mp4, wav):
                     "-movflags", "+faststart", "-shortest", tmp], check=True)
     os.replace(tmp, mp4); os.remove(wav)
 
-def narasikan(mp4, lines, margin_v=130, kotak=False, duck=0.2, voice_rms=0.11, bed_rms_db=LATAR_DB, report=True, asli=None, hanya_audio=False):
-    """hanya_audio=True: gambar & subtitle video sekarang dikekalkan, hanya audio dibuat semula."""
+def narasikan(mp4, lines, margin_v=130, kotak=False, duck=0.35, voice_rms=0.11, bed_rms_db=LATAR_DB, report=True, asli=None, hanya_audio=False, sfx=None):
+    """hanya_audio=True: gambar & subtitle video sekarang dikekalkan, hanya audio dibuat semula.
+    sfx: fungsi sfx(durasi) -> larik efek suara lembut (lihat sfx.py); dicampur di bawah narasi dan diredam saat narasi berbunyi."""
     folder = os.path.dirname(mp4); sk = os.path.join(folder, "_skrip"); os.makedirs(sk, exist_ok=True)
     src = mp4 if hanya_audio else _video_asli(mp4, asli)
     bed_path = os.path.join(sk, "suara_latar.m4a")
@@ -206,6 +207,7 @@ def narasikan(mp4, lines, margin_v=130, kotak=False, duck=0.2, voice_rms=0.11, b
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
                                capture_output=True, text=True).stdout)
     n = int(dur * SR); bed = latar_bersih(bed_path, n, bed_rms_db)
+    if sfx is not None: fx = sfx(dur); bed = bed + np.pad(fx, (0, max(0, n - len(fx))))[:n]
     vo = np.zeros(n); prev_end = 0.0; cues = []; lewat = 0
     for t0, t1, en, ms in lines:
         if not en: continue
