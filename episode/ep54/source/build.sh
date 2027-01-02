@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+cd /home/claude/proj54 && python3 mkcap.py >/dev/null && cat cap54.js ep54_base.js ep54_beats.js ep54_ep9.js ep54_extra.js ep54_new.js ep54_comp.js ep54_c41.js ep54_c42.js ep54_c43.js ep54_c44.js ep54_c45.js ep54_c46.js wave54.js ep54_c47.js ep54_c48.js ep54_c49.js ep54_c50.js ep54_c51.js ep54_c52.js ep54_c53.js ep54_c54.js ep54_data.js > ep54.js && node --check ep54.js && echo built
