@@ -58,8 +58,8 @@ class Lapis:
             t += 1 / rate
 
     def camel_bell(self, t0, g=0.35):
-        lt = self.seg(0.8)
-        s = sum(a * np.sin(2 * np.pi * f * lt) for f, a in ((980, 1), (1530, 0.5), (2310, 0.3))) * np.exp(-lt / 0.2)
+        lt = self.seg(0.5); k = self.rng.uniform(0.9, 1.15)          # nada berbeda tiap bunyi, cepat hilang
+        s = sum(a * np.sin(2 * np.pi * f * k * lt) for f, a in ((980, 1), (1530, 0.5), (2310, 0.3))) * np.exp(-lt / 0.09)
         self.add(s * np.clip(lt / 0.003, 0, 1), t0, g)
 
     def page(self, t0, g=0.5):
